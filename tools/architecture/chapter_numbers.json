@@ -148,13 +148,14 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-D",
-      "destination_file": "subcore_03.040_apex_accountability_leg.md",
+      "destination_file": "definitions/apex_accountability_leg.md",
       "status": "active",
       "machine_number": "03040",
       "layer_digit": "0",
       "ordinal_name": "S3-D",
       "pre_reorganization_2026_11_20": "05005",
-      "pre_subcore_2026_11_20": "03005"
+      "pre_subcore_2026_11_20": "03005",
+      "apex_id": "Def.A^"
     },
     {
       "old_id": "Chapter 5",
@@ -164,13 +165,14 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-E",
-      "destination_file": "subcore_03.045_apex_continuity_aim.md",
+      "destination_file": "definitions/apex_continuity_aim.md",
       "status": "active",
       "machine_number": "03045",
       "layer_digit": "0",
       "ordinal_name": "S3-E",
       "pre_reorganization_2026_11_20": "05010",
-      "pre_subcore_2026_11_20": "03010"
+      "pre_subcore_2026_11_20": "03010",
+      "apex_id": "Def.C^"
     },
     {
       "old_id": "Chapter 2",
@@ -195,13 +197,14 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-F",
-      "destination_file": "subcore_03.050_apex_flourishing_aim.md",
+      "destination_file": "definitions/apex_flourishing_aim.md",
       "status": "active",
       "machine_number": "03050",
       "layer_digit": "0",
       "ordinal_name": "S3-F",
       "pre_reorganization_2026_11_20": "05015",
-      "pre_subcore_2026_11_20": "03015"
+      "pre_subcore_2026_11_20": "03015",
+      "apex_id": "Def.F^"
     },
     {
       "old_id": "Chapter 5",
@@ -211,13 +214,14 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-G",
-      "destination_file": "subcore_03.055_apex_oversight_leg.md",
+      "destination_file": "definitions/apex_oversight_leg.md",
       "status": "active",
       "machine_number": "03055",
       "layer_digit": "0",
       "ordinal_name": "S3-G",
       "pre_reorganization_2026_11_20": "05020",
-      "pre_subcore_2026_11_20": "03020"
+      "pre_subcore_2026_11_20": "03020",
+      "apex_id": "Def.O^"
     },
     {
       "old_id": "Chapter 3",
@@ -242,13 +246,14 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-H",
-      "destination_file": "subcore_03.060_apex_participation_leg.md",
+      "destination_file": "definitions/apex_participation_leg.md",
       "status": "active",
       "machine_number": "03060",
       "layer_digit": "0",
       "ordinal_name": "S3-H",
       "pre_reorganization_2026_11_20": "05025",
-      "pre_subcore_2026_11_20": "03025"
+      "pre_subcore_2026_11_20": "03025",
+      "apex_id": "Def.P^"
     },
     {
       "old_id": "Chapter 5",
@@ -258,13 +263,14 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-I",
-      "destination_file": "subcore_03.065_apex_timeliness_leg.md",
+      "destination_file": "definitions/apex_timeliness_leg.md",
       "status": "active",
       "machine_number": "03065",
       "layer_digit": "0",
       "ordinal_name": "S3-I",
       "pre_reorganization_2026_11_20": "05030",
-      "pre_subcore_2026_11_20": "03030"
+      "pre_subcore_2026_11_20": "03030",
+      "apex_id": "Def.T^"
     },
     {
       "old_id": "Chapter 4",
@@ -289,13 +295,25 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-J",
-      "destination_file": "subcore_03.070_band_accountability.md",
+      "destination_file": "core_03.000_definitions_home.md",
       "status": "active",
       "machine_number": "03070",
       "layer_digit": "0",
       "ordinal_name": "S3-J",
       "pre_reorganization_2026_11_20": "05035",
-      "pre_subcore_2026_11_20": "03035"
+      "pre_subcore_2026_11_20": "03035",
+      "definition_band": "Accountability",
+      "topic_files": [
+        "definitions/accountability_and_redress.md",
+        "definitions/capture_and_resistance.md",
+        "definitions/force_and_coercion.md",
+        "definitions/forums_and_routing.md",
+        "definitions/governance_architecture.md",
+        "definitions/harm_and_proportionality.md",
+        "definitions/markets_incentives_innovation.md",
+        "definitions/standing.md",
+        "definitions/truth_and_publication.md"
+      ]
     },
     {
       "old_id": "Chapter 5",
@@ -305,13 +323,33 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-K",
-      "destination_file": "subcore_03.075_band_continuity.md",
+      "destination_file": "core_03.000_definitions_home.md",
       "status": "active",
       "machine_number": "03075",
       "layer_digit": "0",
       "ordinal_name": "S3-K",
       "pre_reorganization_2026_11_20": "05040",
-      "pre_subcore_2026_11_20": "03040"
+      "pre_subcore_2026_11_20": "03040",
+      "definition_band": "Continuity",
+      "topic_files": [
+        "definitions/adoption_and_transition.md",
+        "definitions/capture_and_resistance.md",
+        "definitions/ecology_and_sustainability.md",
+        "definitions/efficiency_capacity_dependency.md",
+        "definitions/forums_and_routing.md",
+        "definitions/institutional_certification.md",
+        "definitions/labor_and_economic_floor.md",
+        "definitions/living_conditions_and_belonging.md",
+        "definitions/materiality_and_scrutiny.md",
+        "definitions/privacy_and_information.md",
+        "definitions/reopening_and_review.md",
+        "definitions/safety_resilience_emergency.md",
+        "definitions/standing.md",
+        "definitions/stewardship_and_trust.md",
+        "definitions/system_certification.md",
+        "definitions/systems_institutions_charters.md",
+        "definitions/timing_and_urgency.md"
+      ]
     },
     {
       "old_id": "Chapter 5",
@@ -321,14 +359,21 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-L",
-      "destination_file": "subcore_03.080_band_integrative.md",
+      "destination_file": "core_03.000_definitions_home.md",
       "status": "active",
       "machine_number": "03080",
       "layer_digit": "0",
       "ordinal_name": "S3-L",
       "pre_reorganization_2026_11_20": "05045",
       "pre_subcore_2026_11_20": "03045",
-      "pre_renumber_subcore_2026_11_20": "SUB-03045"
+      "pre_renumber_subcore_2026_11_20": "SUB-03045",
+      "definition_band": "Integrative",
+      "topic_files": [
+        "definitions/corpus_and_authority.md",
+        "definitions/interpretation_and_compliance.md",
+        "definitions/markets_incentives_innovation.md",
+        "definitions/privacy_and_information.md"
+      ]
     },
     {
       "old_id": "Chapter 5",
@@ -338,13 +383,21 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-M",
-      "destination_file": "subcore_03.085_band_oversight.md",
+      "destination_file": "core_03.000_definitions_home.md",
       "status": "active",
       "machine_number": "03085",
       "layer_digit": "0",
       "ordinal_name": "S3-M",
       "pre_reorganization_2026_11_20": "05050",
-      "pre_subcore_2026_11_20": "03050"
+      "pre_subcore_2026_11_20": "03050",
+      "definition_band": "Oversight",
+      "topic_files": [
+        "definitions/adoption_and_transition.md",
+        "definitions/materiality_and_scrutiny.md",
+        "definitions/privacy_and_information.md",
+        "definitions/transparency_and_audit.md",
+        "definitions/truth_and_publication.md"
+      ]
     },
     {
       "old_id": "Chapter 5",
@@ -354,13 +407,23 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-N",
-      "destination_file": "subcore_03.090_band_participation.md",
+      "destination_file": "core_03.000_definitions_home.md",
       "status": "active",
       "machine_number": "03090",
       "layer_digit": "0",
       "ordinal_name": "S3-N",
       "pre_reorganization_2026_11_20": "05055",
-      "pre_subcore_2026_11_20": "03055"
+      "pre_subcore_2026_11_20": "03055",
+      "definition_band": "Participation",
+      "topic_files": [
+        "definitions/agency_consent_expression.md",
+        "definitions/collective_choice_and_association.md",
+        "definitions/community_and_fairness.md",
+        "definitions/development_family_care.md",
+        "definitions/living_conditions_and_belonging.md",
+        "definitions/privacy_and_information.md",
+        "definitions/sentience_and_personhood.md"
+      ]
     },
     {
       "old_id": "Chapter 5",
@@ -370,13 +433,14 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-O",
-      "destination_file": "subcore_03.068_apex_constitutional_performance.md",
+      "destination_file": "definitions/apex_constitutional_performance.md",
       "status": "active",
       "machine_number": "03095",
       "layer_digit": "0",
       "ordinal_name": "S3-O",
       "pre_reorganization_2026_11_20": "05060",
-      "pre_subcore_2026_11_20": "03060"
+      "pre_subcore_2026_11_20": "03060",
+      "apex_id": "Def.M^"
     },
     {
       "old_id": "Chapter 6 Part A",

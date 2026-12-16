@@ -22,9 +22,9 @@
 
 - Upstream:
   - [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression and Substantive Test 1;
-  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy), and related
-  - [Corpus](subcore_03.080_band_integrative.md#corpus) boundary concepts.
+  - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), and related
+  - [Corpus](definitions/corpus_and_authority.md#defi13-corpus) boundary concepts.
 - Subsections:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -35,8 +35,8 @@
 - Read with:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Justice safeguards, restitution, and rehabilitation*) where this chapter's rules cite them for carrying out decisions across jurisdictions;
   - [Chapter Thirteen §5 — *Enforcement realism*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)where cited in Chapter Sixteen §4.3;
-  - [Corpus and Authority Stack](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack) (**Def.I1** cluster — read with
-  - [Corpus](subcore_03.080_band_integrative.md#corpus) for custody and adoption).
+  - [Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** cluster — read with
+  - [Corpus](definitions/corpus_and_authority.md#defi13-corpus) for custody and adoption).
 </details>
 
 <br>
@@ -86,8 +86,8 @@ New rights and stronger safeguards need an easy way in, so the text can improve 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): the Constitution does not hide behind other law or override it in secret;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): its relation to other law is stated so anyone can see it;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): the Constitution does not hide behind other law or override it in secret;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): its relation to other law is stated so anyone can see it;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients keep their protections wherever the Constitution applies;
     - [Continuity](core_00.000_preamble.md#continuity): the Constitution can grow while staying whole;
@@ -104,7 +104,7 @@ New rights and stronger safeguards need an easy way in, so the text can improve 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty-Three](#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) chapter frame; [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression (expansion must not violate Substantive Test 1).
-- Downstream: [Chapter Twenty-Two §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_22.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (22.000 §10.1) continuity during change; [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) (*including Chapters Two and Three consistency checks in operative text*).
+- Downstream: [Chapter Twenty-Two §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_22.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (22.000 §10.1) continuity during change; [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*including Chapters Two and Three consistency checks in operative text*).
 - Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) when additions implicate new rights or classes.
 </details>
 
@@ -122,10 +122,10 @@ Constitutional change may add new rights, safeguards, accountability mechanisms,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-Two §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_22.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (22.000 §10.1) continuity of supremacy during amendment; [Chapter Three *Authority Stack and Internal Hierarchy*](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) (S3-L).
+- Upstream: [Chapter Twenty-Two §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_22.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (22.000 §10.1) continuity of supremacy during amendment; [Chapter Three *Authority Stack and Internal Hierarchy*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (S3-L).
 - Subsections: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Downstream: [§6](#6-disputes-involving-external-legal-orders) external tribunals and preserved internal review pathways; [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression on internal-hierarchy maneuvers.
-- Read with: [Chapter Three *Authority Stack and Internal Hierarchy*](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) (S3-L) as cross-linked from §4.1 operative text.
+- Read with: [Chapter Three *Authority Stack and Internal Hierarchy*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (S3-L) as cross-linked from §4.1 operative text.
 </details>
 
 <br>
@@ -139,14 +139,14 @@ Constitutional change may add new rights, safeguards, accountability mechanisms,
 
 - Upstream: [§5](#5-supremacy-relative-to-other-binding-norms) supremacy framing.
 - Downstream: [§5.2](#52-stricter-external-protections) stricter-external overlay; [§5.3](#53-conflict-disclosure-and-mitigation) irreconcilable-conflict duties.
-- Read with: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) for the boundary between source-layer authority and [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) last-resort hierarchy.
+- Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) for the boundary between source-layer authority and [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) last-resort hierarchy.
 </details>
 
 <br>
 
 *In plain terms: the binding corpus and its definitions control how compliance is read for adopters, alongside adopted implementation in its lane — but nothing in that stack can be used to walk back Chapter Twenty-One floors or Chapter Three supremacy rules.*
 
-For adopting entities, [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) in Chapter Three governs the relationship between this Constitution, its integrated definitions, and adopted implementation text, subject to **Chapter Twenty-One** non-regression requirements. Adopted implementation text governs for systems, stewardship, designated institutional relationships, forum operations, and cross-implementation joint structure within the stated scope of adoption.
+For adopting entities, [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) in Chapter Three governs the relationship between this Constitution, its integrated definitions, and adopted implementation text, subject to **Chapter Twenty-One** non-regression requirements. Adopted implementation text governs for systems, stewardship, designated institutional relationships, forum operations, and cross-implementation joint structure within the stated scope of adoption.
 
 <a id="52-stricter-external-protections"></a>
 #### 5.2 Stricter External Protections
@@ -183,7 +183,7 @@ Where external requirements appear irreconcilable with constitutional Rights Flo
 - pursue feasible harmonization and least-harm sequencing.
 - **not** treat external norms as a pretext for selective compliance, forum shopping, reincorporation arbitrage, or evasion of Rights-Floor obligations.
 
-**External prohibitions on protected characteristics or conduct.** An external prohibition or penalty does not by itself make a [Protected Characteristic](subcore_03.090_band_participation.md#protected-characteristics) or conduct protected by this Constitution a constitutional violation. This includes, for example, sexual orientation and consensual same-sex relationships where protected by this Constitution.
+**External prohibitions on protected characteristics or conduct.** An external prohibition or penalty does not by itself make a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or conduct protected by this Constitution a constitutional violation. This includes, for example, sexual orientation and consensual same-sex relationships where protected by this Constitution.
 
 An adopter must not voluntarily discriminate against, punish, report, or assist external enforcement against a covered sentient on the ground of such a characteristic or protected conduct. Where a binding external demand requires action that conflicts with these protections, the adopter must document and review the demand under this section, exhaust available lawful challenges and means of narrowing it, protect sensitive information, and pursue the least harmful available course. Constitutional review and remedy pathways remain available under [§6.2 Preserved Internal Review Pathways](#62-preserved-internal-review-pathways). This rule does not itself displace applicable external law or guarantee protection from action by external authorities, as provided in [§7.1 Non-Displacement and Limited Binding Effect](#71-non-displacement-and-limited-binding-effect).
 
@@ -211,7 +211,7 @@ Cross-jurisdiction coordination and anti-evasion execution follow **[CS-4.320](c
 
 - Upstream: [§6](#6-disputes-involving-external-legal-orders) external-dispute frame.
 - Downstream: [§6.2](#62-preserved-internal-review-pathways) when external process is slow or inadequate.
-- Read with: Truth and auditability obligations in [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) as applicable to record preservation.
+- Read with: Truth and auditability obligations in [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md), [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) as applicable to record preservation.
 </details>
 
 <br>
@@ -247,7 +247,7 @@ Constitutional interpretation, appeal, and review pathways under **Article XXIX-
   - [Chapter Twenty-Four §5](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (24.000 §5)(*model constitution; who may adopt; what non-adoption means for enforcement*).
 - Subsections: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - Downstream: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) apply only within the limited binding effect stated here; [Chapter Twenty-Two §12](core_22.000_amendment_ratification.md#12-ratification-and-adoption) (22.000 §12)remains the sole adoption procedure.
-- Read with: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) (*supremacy within valid source, adoption, and governance-layer scope*); [Chapter Twenty-Four §5](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (24.000 §5)(*partial adoption must not shrink land, consultation, or FPIC duties the entity already bears*).
+- Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*supremacy within valid source, adoption, and governance-layer scope*); [Chapter Twenty-Four §5](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (24.000 §5)(*partial adoption must not shrink land, consultation, or FPIC duties the entity already bears*).
 </details>
 
 <br>

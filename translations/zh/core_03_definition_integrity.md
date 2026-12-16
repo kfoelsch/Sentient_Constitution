@@ -90,7 +90,7 @@
 
 - 上游：原则：[第三章，第 1 节 — 定义完整性与反规避约束](#1-定义完整性与反规避约束)；[第二章，§2 定义完整性要求](core_02_definition_structure.md#2-定义完整性要求)；[第二章，§2.2 因结构或适用削弱而不合规](core_02_definition_structure.md#22-因结构或适用削弱而不合规)。
 - 下游：第 [2.1](#21-常见规避模式) 至 [2.6](#26-不确定性完整性与不利用约束) 节中的类型目录；[3. 不合规认定画像](#3-不合规认定画像)；[第四章，第 5 节 — 合规证据标准](core_04_burden_traceability_verification.md#5-合规证据标准)；[第四章，第 3 节 — 可追溯性的可观察性要求](core_04_burden_traceability_verification.md#3-可追溯性的可观察性要求)；[第九章 §7](../../core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)（*系统对齐认证重开与反规避指针*）；[第十一章——持续记录](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)。
-- 一并阅读：[第二章，§1 — 宗旨与角色](core_02_definition_structure.md#1-宗旨与角色)，关于完整功能系统条件下的整系统联合满足规则；[第二章，§2.4 歧义下的解释规则](core_02_definition_structure.md#24-歧义下的解释规则) — 削弱保障、收窄必须被评估者，或使真实世界结果变差的解释无效；[第四章，第 5 节 — 合规证据标准](core_04_burden_traceability_verification.md#5-合规证据标准) — 证据必须在本节规则下展示合规；在此处会构成不合规的证明，未满足举证责任；[不合规](../../core_05.045_band_integrative.md#non-compliance)。
+- 一并阅读：[第二章，§1 — 宗旨与角色](core_02_definition_structure.md#1-宗旨与角色)，关于完整功能系统条件下的整系统联合满足规则；[第二章，§2.4 歧义下的解释规则](core_02_definition_structure.md#24-歧义下的解释规则) — 削弱保障、收窄必须被评估者，或使真实世界结果变差的解释无效；[第四章，第 5 节 — 合规证据标准](core_04_burden_traceability_verification.md#5-合规证据标准) — 证据必须在本节规则下展示合规；在此处会构成不合规的证明，未满足举证责任；[不合规](../../definitions/interpretation_and_compliance.md#non-compliance)。
 
 </details>
 

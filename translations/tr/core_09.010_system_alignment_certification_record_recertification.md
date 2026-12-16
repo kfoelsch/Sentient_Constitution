@@ -20,13 +20,13 @@
   - [İkinci ila Dördüncü Bölümler](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (*tanım, ispat yükü, izlenebilirlik ve doğrulama temeli*);
   - [Sistem Sertifikasyon Kaydı](../../core_05.040_band_continuity.md#system-certification-record) (*Beşinci Bölümdeki anlamı*);
   - [Maddi Bağlayıcı Eylem Kaydı](../../core_05.035_band_accountability.md#materially-binding-act-record);
-  - [Kayıt Bütünlüğü](../../core_05.035_band_accountability.md#record-integrity) (*Sistem Sertifikasyon Kaydına uygulanan güvenilirlik kuralı*);
+  - [Kayıt Bütünlüğü](../../definitions/accountability_and_redress.md#record-integrity) (*Sistem Sertifikasyon Kaydına uygulanan güvenilirlik kuralı*);
   - [Sekizinci Bölüm §8 Eylem Kayıtları ve Atfedilebilir Devirler](../../core_08.000_functional_independence_separation_of_duties.md#8-act-records-and-attributable-handoffs) (8.000 §8); anayasal ölçüm olarak doğruluk ve epistemik bütünlük için gözetim ölçüm ailesi;
-  - [**Def.O1** *Madde XVI: Denetim, Şeffaflık ve Bağımsız Doğrulama*](../../core_05.050_band_oversight.md#defo1-transparency-auditability-and-verification).
+  - [**Def.O1** *Madde XVI: Denetim, Şeffaflık ve Bağımsız Doğrulama*](../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - Alt bağlantılar: [§9](#9-yeniden-sertifikasyon-ve-yeniden-açma) (*yeniden sertifikasyon ve yeniden açılma*); [§11.3](#113-doğrulanmış-girdi-kapısı-bir-belgelendirme-kaydı-yalnızca-sınırlı-izlenebilir-itiraz-edilebilir-ve-şunlar-altında-doğrulanmış-olduğunda-sekizinci-bölüm-güzergâhına-beslenebilir) (*doğrulanmış girdi kapısı*); [On Beşinci Bölüm §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*forum dava kayıtları ve standing kayıtlarına itirazlar*) (15.000 §2.3).
 - Birlikte okuyun:
   - [Madde XVI: Denetim, Şeffaflık ve Bağımsız Doğrulama](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification);
-  - [Kanıtın Korunması](../../core_05.050_band_oversight.md#evidence-preservation);
+  - [Kanıtın Korunması](../../definitions/transparency_and_audit.md#evidence-preservation);
   - **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*Bilgi türleri ve işleme*) ve [CS-6.310 — Veri sınıflandırmaları](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**;
   - **[CS-9.305](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-part-a-system-classification-machinery) (*Sistem sınıflandırma mekanizması*) ve [CS-9.310 — Sistem etki sınıflandırmaları](../../corpus_systems/cs_09.310_system_impact_classifications.md#cs-9310-part-b-system-impact-classifications)**;
   - **CS-6.345** (*Sistem yaşam döngüsü*);
@@ -111,7 +111,7 @@ Uygulanan değerlendirmelerin bulguları yoksa kayıt eksiktir: önemli etkisi o
 <a id="82-transparency-and-auditability-of-the-system-certification-record"></a>
 #### 8.2 Sistem Sertifikasyon Kaydının Şeffaflığı ve Denetlenebilirliği
 *Yalın dille: Sentientler bir Sistem Sertifikasyon Kaydını okuyup kontrol edemiyorsa kayıt işlevini yerine getiremez. Bu bölüm, şeffaflık ve denetlenebilirliği soyut idealler olarak değil, Sistem Sertifikasyon Kaydının somut gereklilikleri olarak düzenler. Dörtlünün **gözetim** ayağı altında gözetim denetimi gerektirir. Sistem uyum sertifikasyonu özellikle büyük bir denetim sürecidir ve burada belirtilen tabanları karşılamalıdır. [Madde XVI](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) veya diğer denetim biçimlerinin sahibi değildir ve bunların yerini almaz. Sentientlerin itiraz edebilmesi gerekliliği [§10 Sertifikasyona İtiraz](#10-sertifikasyona-itiraz) bölümündedir.*
-Bu bölüm [Şeffaflık](../../core_05.050_band_oversight.md#transparency) ve [Denetlenebilirlik](../../core_05.050_band_oversight.md#auditability) gerekliliklerini Sistem Sertifikasyon Kayıtlarına uygular. Bunlar, bütün Sistem Sertifikasyon Kaydını kapsayan [Kayıt Bütünlüğünün](../../core_05.035_band_accountability.md#record-integrity) “erişilebilir” ve “yeniden oluşturulabilir” parçalarıdır ([§8 Sistem Sertifikasyon Kaydı](#8-sistem-belgelendirme-kaydı)). Kanonik terimlerin yeri ve sorumluluk sınırları [Önsöz — anayasal sorumluluk sicilinde](../../core_00.000_preamble.md#4-principles-definitions-and-rights) ve [Yetki Katmanı ve İç Hiyerarşide](../../core_05.045_band_integrative.md#owner-non-relocation) bulunur. [Anayasal Dörtlü](../../core_00.000_preamble.md#constitutional-tetrad) kapsamında:
+Bu bölüm [Şeffaflık](../../definitions/transparency_and_audit.md#transparency) ve [Denetlenebilirlik](../../definitions/transparency_and_audit.md#auditability) gerekliliklerini Sistem Sertifikasyon Kayıtlarına uygular. Bunlar, bütün Sistem Sertifikasyon Kaydını kapsayan [Kayıt Bütünlüğünün](../../definitions/accountability_and_redress.md#record-integrity) “erişilebilir” ve “yeniden oluşturulabilir” parçalarıdır ([§8 Sistem Sertifikasyon Kaydı](#8-sistem-belgelendirme-kaydı)). Kanonik terimlerin yeri ve sorumluluk sınırları [Önsöz — anayasal sorumluluk sicilinde](../../core_00.000_preamble.md#4-principles-definitions-and-rights) ve [Yetki Katmanı ve İç Hiyerarşide](../../definitions/corpus_and_authority.md#owner-non-relocation) bulunur. [Anayasal Dörtlü](../../core_00.000_preamble.md#constitutional-tetrad) kapsamında:
 **Denetlenebilirlik** — sentientler Sistem Sertifikasyon Kaydını yeniden oluşturup kontrol edebilmelidir:
   - Kayıt Sürümleri arasında neyin değiştiği, her değişikliği kimin, hangi yetkiyle ve kimin isteğiyle yaptığı; yeni bir Sistem Sertifikasyon Kaydı içinse, önceki tamamlanmış Sistem Sertifikasyon Kaydından bu yana neyin değiştiği;
   - [§8](#8-sistem-belgelendirme-kaydı) (*her yeniden sertifikasyonun veya yeniden açılan incelemenin izlediği tamamlanmış Sistem Sertifikasyon Kaydı*);
@@ -199,7 +199,7 @@ Bir **Sistem belgelendirme kaydı** **kapsama-sınırlı** ve **zamana-sınırl�
   - **[CS-3 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)** altında sistem-sınıfı yanlış hizalanması ya da gecikmiş yeniden değerlendirme;
   - veri-türü ya da işleme yanlış hizalanması, **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** altında gecikmiş ya da atlanmış periyodik veri-türü yeniden değerlendirmesi;
   - sınıflama yanlış hizalanması;
-  - [Kapsam belgesi](../../core_05.040_band_continuity.md) değişikliği, kapsam belgesi–davranış uyumsuzluğu, belgelenmiş kapsamın maddi olarak dışında işlem, ya da gecikmiş periyodik kapsam belgesi incelemesi;
+  - [Kapsam belgesi](../../core_03.000_definitions_home.md#continuity-band) değişikliği, kapsam belgesi–davranış uyumsuzluğu, belgelenmiş kapsamın maddi olarak dışında işlem, ya da gecikmiş periyodik kapsam belgesi incelemesi;
   - Sistemi portföyünde tutan bir Kurumun yönetişim ihlali (yönetişimin başarısız olduğuna karar verilmesi, yönetişimle ilgili bir ret veya iptal gerekçesi ya da başka bir Sistemin yanlış hizalanmasının nedenini Kuruma bağlayan bulgu); yalnızca önemliyse yeniden açar — [Bölüm On §9.6](../../core_10.000_institutional_alignment_certification.md#96-reopening-the-institutions-systems) uyarınca;
 - **Belgelendirme kaydına yansıyan alan yanlış hizalanması**, şunlar dahil:
   - [§3.1](core_07_a_system_alignment_certification_evaluation.md#31-sistemik-kapsam-ve-risk-etkenleri) altında maddi risk-değerlendirme ya da risk-açıklama kusuru ya da yanlış hizalanması;
@@ -222,8 +222,8 @@ Bir **Sistem belgelendirme kaydı** **kapsama-sınırlı** ve **zamana-sınırl�
 
 Belgelendirme iki statüden birindedir. Her statünün kendi aralığı, [§8.1 Asgari kayıt içeriği](#81-asgari-kayıt-içerikleri) uyarınca Sistem Belgelendirme Kaydında belirtilir:
 
-- **[Geçici belgelendirme](../../core_05.040_band_continuity.md#provisional-certification)** sistemin ilk belgelendirme statüsüdür (yeni devreye alınan sistemler dâhil); başarısız yeniden belgelendirme, yeniden açılan inceleme veya uyumsuzluk bulan yeni inceleme sonrasında belgelendirilen sistem de bu statüdedir. Geçici aralık, aynı sistem sınıfındaki tam belgelendirme aralığından kısadır. Güven sınırları kayıtta belirtilir.
-- **[Tam belgelendirme](../../core_05.040_band_continuity.md#full-certification)** yalnızca geçici statüdeki sistemin yeniden belgelendirilmesinde ve aşağıdaki üç koşulun tamamı sağlandığında kazanılır:
+- **[Geçici belgelendirme](../../definitions/system_certification.md#provisional-certification)** sistemin ilk belgelendirme statüsüdür (yeni devreye alınan sistemler dâhil); başarısız yeniden belgelendirme, yeniden açılan inceleme veya uyumsuzluk bulan yeni inceleme sonrasında belgelendirilen sistem de bu statüdedir. Geçici aralık, aynı sistem sınıfındaki tam belgelendirme aralığından kısadır. Güven sınırları kayıtta belirtilir.
+- **[Tam belgelendirme](../../definitions/system_certification.md#full-certification)** yalnızca geçici statüdeki sistemin yeniden belgelendirilmesinde ve aşağıdaki üç koşulun tamamı sağlandığında kazanılır:
   1. benimsenen belgenin gerektirdiği sayıda, art arda temiz geçici yeniden belgelendirme tamamlanmış olmalı: en az bir, üst sistem sınıflarında daha fazla;
   2. güncel uyumsuzluk bulunmamalı: kayıtta açık uyumsuzluk, giderilmemiş kusur, gecikmiş kontrol veya başarısız regresyon testi olmamalı; ve
   3. izleme göstergelerinin hiçbiri yaklaşan uyumsuzluğa işaret etmemeli: kayıttaki tetikleyiciler ve eğilim ölçütleri eşik aşımı veya eşiğe yönelen eğilim göstermemeli.
@@ -273,7 +273,7 @@ Neden tespiti şu sınırlar içinde işler:
 Uyumsuzluk tasarımdan kaynaklanıyorsa:
 
 - yeniden tasarım uygulanıp doğrulanana kadar temiz yeniden belgelendirme sayısı sıfır kalır;
-- nedeni bulan forum veya [B Bölümü §6.2 Gözetim sırası](core_09.005_system_alignment_certification_record_process.md#62-gözetim-sırası) uyarınca sıradaki görevlendirilen forum, yeniden tasarımı [eşleşen kabul hedef süresi](../../core_05.040_band_continuity.md#tier-window) içinde doğrular; bunu ilk geçici yeniden belgelendirmede de yapabilir;
+- nedeni bulan forum veya [B Bölümü §6.2 Gözetim sırası](core_09.005_system_alignment_certification_record_process.md#62-gözetim-sırası) uyarınca sıradaki görevlendirilen forum, yeniden tasarımı [eşleşen kabul hedef süresi](../../definitions/timing_and_urgency.md#tier-window) içinde doğrular; bunu ilk geçici yeniden belgelendirmede de yapabilir;
 - yeniden tasarım doğrulanmadan yapılan **bileşen değerlendirmesi** (B Bölümü §6.1'in tanımladığı belgelendirme geçişinin bir bileşene ait kısmı), ne kadar temiz olursa olsun temiz toplamına eklenmez; ve
 - sistemin işletilme biçimindeki değişiklik bu adımı karşılamaz.
 
@@ -344,7 +344,7 @@ Sistemin statüsü, temiz yeniden belgelendirme sayısı ve izleme göstergeleri
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [itiraz edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [itiraz edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -353,7 +353,7 @@ Sistem Sertifikasyon Kaydı, sentientler yanlış olduğunda karşı çıkabiliy
 
 Bu bölüm, [§9 Yeniden sertifikasyon ve yeniden açma](#9-yeniden-sertifikasyon-ve-yeniden-açma) ile birlikte, Faz VI (İşletim) alt evresi VIa’nın parçasıdır. Etkilenen tarafların Sistem Sertifikasyon Kaydına nasıl itiraz edeceğini açıklar. Yayımlanan kayıt itiraz yolu sonuç yayımlandığında açılır ([§10.1 Yol ne zaman açılır](#101-yol-ne-zaman-açılır)).
 
-[Anayasal Dörtlü](../../core_00.000_preamble.md#constitutional-tetrad) kapsamında [itiraz edilebilirlik](../../core_05.035_band_accountability.md#contestability) hesap verebilirliği uygular ve katılımı açık tutar. [Madde XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) itiraz süreleri zamanındalığı uygular.
+[Anayasal Dörtlü](../../core_00.000_preamble.md#constitutional-tetrad) kapsamında [itiraz edilebilirlik](../../definitions/accountability_and_redress.md#contestability) hesap verebilirliği uygular ve katılımı açık tutar. [Madde XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) itiraz süreleri zamanındalığı uygular.
 
 Etkilenen tarafların gerçek itiraz yolları olmalıdır. Kayıt §10.2 yollarını belirtmeli; içerik, kapsam, sınıflandırma varsayımları, kanıta dayanma, gözetim bütünlüğü, sonuç ve devam eden güveni itiraza elverişli kılmalıdır. Mekanizmalar törensel değil, işlevsel ve erişilebilir olmalıdır. İtiraz incelemeyi açabilmeli, önemli hata veya bütünlük riski inandırıcı biçimde gösterilince güvenerek kullanmayı durdurabilmeli/sınırlayabilmeli ve hukuki yetkisi olan forum ailesine yönlendirebilmelidir. Yükümlülükler sistem sınıfı ve maddi etkiye göre ölçeklenir; maddi etki varken sisteme deneysel, iç, kişisel, yalıtılmış veya yalnızca teknik denmesiyle ortadan kalkmaz.
 

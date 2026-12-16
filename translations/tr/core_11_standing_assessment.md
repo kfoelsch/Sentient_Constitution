@@ -116,9 +116,9 @@ Bölüm On İki'deki ölçüm, tek başına güç kullanma, alıkoyma ya da baş
 
 - Üst kaynaklar: [Bölüm Bir §16 — Sorumlu yönetim ayrıntıları](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth); [Bölüm İki ila Dört](core_02_definition_structure.md); [Bölüm Beş](core_05__definitions_home.md#chapter-five-foundational-definitions).
 - Sonraki adımlar: [§2](#2-question-1--what-happened) (*Soru 1*); [§4](#4-standing-record-operational-requirements) (*doğrulama ve kayıt gereklilikleri*); [§5](#5-record-custody-and-opening-authority) (*kayıt emaneti ve açma yetkisi*); [§6](#6-handling-a-standing-record) (*standing kaydının ele alınması*); [Bölüm On İki §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*Soru 2 ölçümü*); [Bölüm On İki §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*ölçüm girdilerinin boyutları*); [Bölüm On İki §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*yol tanımlayıcı katalogları*); [Bölüm On İki §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*slot dilbilgisi ve ortak ölçekleme*); [Bölüm On İki §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*anayasal kaynağa göre eksen ataması*); [Bölüm On İki §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*iki eksen için birleşik orantılı LEQU ölçeği*); [Bölüm On Üç](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Soru 3*).
-- [Önemlilik](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Önemlilik](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Zarar](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -243,7 +243,7 @@ Bir algılayanın, kurumun ya da sistemin standing kaydı bulunmaması olağan d
   - olağan ticaret; veya
   - etkilenen taraf olarak katılım.
   Güvene duyarlı belirli koşullu yollar için yayımlanmış yeterlilik eşikleri, [On Üçüncü Bölüm §7.2 Yeterlilik eşikleri ve izinler](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances) uyarınca istisnadır; koşullu yolun neden güvene duyarlı olduğunu belirtmelidir.
-- Bir özne hakkında standing kaydı açıldığında **§4** gereğince özneye bildirim yapılmalıdır. Bildirim ancak belgelenmiş bir [Kanıtı Koruma](core_05_band_oversight.md#evidence-preservation) ya da Güvenlik ihtiyacı bunu haklı kılıyorsa ve yalnızca sınırlı, belirlenmiş bir süre için ertelenebilir. Bildirim standing kaydını itiraz edilebilir kılar: standing kaydının varlığını bilmeyen özne ona itiraz edemez ya da onu düzeltemez.
+- Bir özne hakkında standing kaydı açıldığında **§4** gereğince özneye bildirim yapılmalıdır. Bildirim ancak belgelenmiş bir [Kanıtı Koruma](definitions/transparency_and_audit.md#evidence-preservation) ya da Güvenlik ihtiyacı bunu haklı kılıyorsa ve yalnızca sınırlı, belirlenmiş bir süre için ertelenebilir. Bildirim standing kaydını itiraz edilebilir kılar: standing kaydının varlığını bilmeyen özne ona itiraz edemez ya da onu düzeltemez.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -665,7 +665,7 @@ Bu araçlar, **§4.1** kapsamındaki alanları ayrı ayrı görünür ve itiraza
   - [§4.4](#44-versioning) (*sürümleme*);
   - [§2.7](#27-forum-boundary) (*forumlar kayıt açabilir, güncelleyebilir, düzeltebilir veya geçersiz kılabilir*);
   - [İkinci ila Dördüncü Bölümler](core_02_definition_structure.md) (*kayıt, doğrulama ve izlenebilirlik*);
-  - [Kanıtın Korunması](core_05_band_oversight.md#evidence-preservation) (*kanıtın muhafaza zinciri*).
+  - [Kanıtın Korunması](definitions/transparency_and_audit.md#evidence-preservation) (*kanıtın muhafaza zinciri*).
 - Dörtlü'nün bacakları: **hesap verebilirlik** (her kayıt girişinden adı belirtilmiş bir aktör hesap verir); **gözetim** (hiçbir taraf kendi iddiasını doğrulamaz). Birincil amaçlar: **Gelişim** ve **Süreklilik**.
 - Birlikte okuyun:
   - [Beşinci Bölüm *Sistem Şartı*](../../core_05.040_band_continuity.md#system-charter) (5.040) ve
@@ -727,7 +727,7 @@ Bir güzergâh kaydının her açılması, düzeltilmesi, sona erdirilmesi veya 
 
 Her güzergâh kaydının adı belirlenmiş bir [**kayıt sorumlusu**](../../core_05.035_band_accountability.md#record-custodian) vardır. Bu sorumlu güzergâh kaydını saklar, **4.4. bölüm** uyarınca sürümlemeyi denetler, **4.1. bölüm** uyarınca itiraz yolunu yayımlar ve güzergâh kaydının sürekliliğinden hesap verir. Bu görev, kayıt açma yetkilisininkinden ayrı bir koltuktur ([§5.1 Görevlerin ayrılması](#51-separation-of-duties)).
 
-- **Sorumluluk kesintiye uğramamalıdır:** Bir sorumlu lağvedildiğinde, çıkar çatışmasına düştüğünde veya değiştirildiğinde, sorumluluk tüm denetim iziyle birlikte [Kanıtın Korunması](core_05_band_oversight.md#evidence-preservation) uyarınca Sistem Şartının, Kurum Şartının veya yedek atamanın belirlediği halefe; bunların hiçbiri belirlenmemişse Yedek Kayıt Sorumlusuna devredilir (**CF-15.415 §9** (*Yedek Kayıt Sorumlusu*)).
+- **Sorumluluk kesintiye uğramamalıdır:** Bir sorumlu lağvedildiğinde, çıkar çatışmasına düştüğünde veya değiştirildiğinde, sorumluluk tüm denetim iziyle birlikte [Kanıtın Korunması](definitions/transparency_and_audit.md#evidence-preservation) uyarınca Sistem Şartının, Kurum Şartının veya yedek atamanın belirlediği halefe; bunların hiçbiri belirlenmemişse Yedek Kayıt Sorumlusuna devredilir (**CF-15.415 §9** (*Yedek Kayıt Sorumlusu*)).
 - **Yedek Kayıt Sorumlusu hareket edemezse:** **2.7. bölüm** kapsamındaki denetleyici forum güzergâh kaydını elinde tutar veya **CI-8.205 §6** (*Sistem ve Kurum Şartı içerikleri, inceleme ve oluşturma şablonu*) 10. alanındaki ölçütleri karşılayan bir kayıt tutucu belirler. Kaydın konusu olan kişi, talepte bulunan kişi veya itiraz eden kişi güzergâh kaydını derhâl bu foruma götürebilir; güzergâh kaydını elinde tutan veya kayıt tutucusunu belirleyen forum bu kayda yapılan itirazı dinlemez.
 - **Tek bir güzergâh kaydı veya kayıtların tümü:** Yalnızca bir güzergâh kaydı çıkar çatışmasındaysa, yalnızca o güzergâh kaydı taşınır (aşağıdaki *Tek bir güzergâh kaydında çıkar çatışması yaşayan sorumlu* bölümüne bakın); sorumlunun kendisi sona erdiğinde veya görevine devam edemediğinde, elinde tuttuğu tüm güzergâh kayıtları kendi izleriyle birlikte taşınır.
 
@@ -772,7 +772,7 @@ Bazen adı belirlenmiş sorumlu, *Kendi kaydının sorumlusu olamaz* hükmü uya
 
 - **Dışlanan sorumlu:** Dışlanan sorumlu:
   - **Kayda geçirir:** talebi ve çıkar çatışmasını, aşağıdaki *Atfedilmiş kayıt* hükmü uyarınca güzergâh kaydına işler.
-  - **Korur:** güzergâh kaydını ve kanıtlarını [Kanıtın Korunması](core_05_band_oversight.md#evidence-preservation) uyarınca değiştirmeden muhafaza eder.
+  - **Korur:** güzergâh kaydını ve kanıtlarını [Kanıtın Korunması](definitions/transparency_and_audit.md#evidence-preservation) uyarınca değiştirmeden muhafaza eder.
   - **Açık tutar:** yayımlanmış itiraz yolunu.
   - **Kayda geçirmez:** çıkar çatışması sürdüğü müddetçe güzergâh kaydının yeni bir sürümünü oluşturmaz.
 - **Sorumluluğun devredileceği yer:** Bu güzergâh kaydının sorumluluğu, tüm denetim iziyle birlikte şunlardan birine geçer:
@@ -938,12 +938,12 @@ Bunların hiçbiri bir güzergâh kaydının mutlaka var olmasını gerektirmez.
   - [§2.2](#22-silence-is-the-default) (*doğrulanmış tetikleyici; kaydın konusuna bildirim*);
   - [§4.1](#41-minimum-record-contents) (*asgari içerik; inceleme durumu*);
   - [§4.4](#44-versioning) (*sürümleme*);
-  - [Kanıtın Korunması](core_05_band_oversight.md#evidence-preservation) (*kanıtın muhafaza zinciri*).
+  - [Kanıtın Korunması](definitions/transparency_and_audit.md#evidence-preservation) (*kanıtın muhafaza zinciri*).
 - Dörtlü'nün bacakları: **hesap verebilirlik** (her kayıt girişinden adı belirtilmiş bir aktör hesap verir); **gözetim** (hiçbir taraf kendi iddiasını doğrulamaz). Birincil amaçlar: **Gelişim** ve **Süreklilik**.
 - Birlikte okuyun:
   - [Dördüncü Bölüm §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*doğrulama koltuğunun kayıt tutanların ve tarafların beyanlarına uyguladığı kanıt standardı*);
-  - [İyi niyet](../../core_05.035_band_accountability.md#good-faith) (*doğruluk karinesi değil, samimiyet karinesi*);
-  - [İtiraz edilebilirlik](../../core_05.035_band_accountability.md#contestability) ve
+  - [İyi niyet](../../definitions/truth_and_publication.md#good-faith) (*doğruluk karinesi değil, samimiyet karinesi*);
+  - [İtiraz edilebilirlik](../../definitions/accountability_and_redress.md#contestability) ve
   - [XIII-A Maddesi](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*güzergâh kaydında ileri sürülen itiraz, herhangi bir başvurudan önce kayda geçirilir ve yönlendirilir*);
   - [On Beşinci Bölüm §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*güzergâh kayıtları foruma ulaştıktan sonraki itirazlar*);
   - [On Beşinci Bölüm §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*sorumluluk süresini uzatamayacağı kademe süreleri*) ve
@@ -966,7 +966,7 @@ Bunların hiçbiri bir güzergâh kaydının mutlaka var olmasını gerektirmez.
 - **Destekleme, çürütme, anlaşma:** Önceki kayıt tutanın desteği tek başına bir katkıyı doğrulamaz; çürütmesi tek başına onu geçersiz kılmaz; kaydın konusuyla veya itiraz edenle aynı fikirde olması da kendi başına hiçbir şeyi karara bağlamaz.
 - **Erişilebilirlik:** Önceki kayıt tutanın erişilebilir olup olmaması güzergâh kaydını ne dondurur ne de tamamlar: önceki kayıt tutana ulaşılamıyorsa, bu durum güzergâh kaydında belirtilir ve kalan doğrulanmış materyaller üzerinden devam edilir.
 - **Ağırlığı kimin belirlediği:** Bir kayıt tutanın beyanına ne kadar ağırlık verileceği, sorumluluk değil, doğrulama koltuğunun İkinci ila Dördüncü Bölümler kapsamındaki değerlendirme konusudur.
-- **İyi niyet ve doğruluk:** Aksini gösteren bir işaret yoksa doğrulayıcı yetkili, kayıt tutanın beyanını [İyi Niyet](../../core_05.035_band_accountability.md#good-faith) çerçevesinde sunulduğu gibi değerlendirir; ancak iyi niyet samimiyetle ilgilidir, doğrulukla değil. Doğruluk, [Dördüncü Bölüm §5 Uyum Kanıtı Standardı](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) uyarınca destekleyici kanıtlarla belirlenir.
+- **İyi niyet ve doğruluk:** Aksini gösteren bir işaret yoksa doğrulayıcı yetkili, kayıt tutanın beyanını [İyi Niyet](../../definitions/truth_and_publication.md#good-faith) çerçevesinde sunulduğu gibi değerlendirir; ancak iyi niyet samimiyetle ilgilidir, doğrulukla değil. Doğruluk, [Dördüncü Bölüm §5 Uyum Kanıtı Standardı](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) uyarınca destekleyici kanıtlarla belirlenir.
 - **Destekleyici kanıtı olan beyanlar:** Güncel günlüklerle, önceki sürümlerle, denetimlerle veya bağımsız doğrulamayla uyuşan bir beyan, bu materyallerin ağırlığını taşır.
 - **Tek başına kalan beyanlar:** Tek başına kalan bir beyan, tanıklıktır ve yükü kendi başına taşımaz. Talepte bulunanın, kaydın konusunun, itiraz edenin veya bunların kontrol hattındaki bir makamın beyanı bu amaçla kendi kendine tanıklıktır.
 - **Bir eksikliği açıklayan beyanlar:** Beyan, güzergâh kaydının *neden* olduğu gibi bırakıldığını açıklıyorsa — örneğin önceki kayıt tutan bir unsurun doğrulanmadığı için atlandığını söylüyorsa — o zamanki güzergâh kaydı durumuna ve o sırada doğrulanmamış olana ilişkin kanıttır; atlanan olgunun sonradan doğrulanıp doğrulanmadığına karar vermez. Bu kararı, mevcut materyalleri esas alarak doğrulama koltuğu verir.
@@ -993,8 +993,8 @@ Güzergâh kaydındaki her değişiklik şu koşullara göre iz bırakır:
 
 İtiraz, ulaştığı andan itibaren şu koşullara göre ele alınır:
 
-- **Askıya alma değil, durum:** [*İtiraz altında*](../../core_05.035_band_accountability.md#under-challenge) bir askıya alma değil, bir durumdur: güzergâh kaydı incelenebilir kalır, önceki sürümleri yerinde kalır ve itiraz konusu sürümün On Üçüncü Bölüm kapsamındaki bir etki için dayanak alınması yalnızca itiraz koltuğu veya bir forum böyle bir karar verirse duraklatılır.
-- **Kayda geçir, durumu belirle, bildir, yönlendir:** [İtiraz edilebilirlik](../../core_05.035_band_accountability.md#contestability) bir forumda başlamaz. Etkilenen bir taraf güzergâh kaydına, bir sürüme veya ondan kaynaklandığı ileri sürülen bir etkiye itiraz ettiğinde — sorumluya, kayıt açma yetkilisine ya da kurumun herhangi bir makamına — sorumlu, itiraz ulaştığı anda:
+- **Askıya alma değil, durum:** [*İtiraz altında*](../../definitions/accountability_and_redress.md#under-challenge) bir askıya alma değil, bir durumdur: güzergâh kaydı incelenebilir kalır, önceki sürümleri yerinde kalır ve itiraz konusu sürümün On Üçüncü Bölüm kapsamındaki bir etki için dayanak alınması yalnızca itiraz koltuğu veya bir forum böyle bir karar verirse duraklatılır.
+- **Kayda geçir, durumu belirle, bildir, yönlendir:** [İtiraz edilebilirlik](../../definitions/accountability_and_redress.md#contestability) bir forumda başlamaz. Etkilenen bir taraf güzergâh kaydına, bir sürüme veya ondan kaynaklandığı ileri sürülen bir etkiye itiraz ettiğinde — sorumluya, kayıt açma yetkilisine ya da kurumun herhangi bir makamına — sorumlu, itiraz ulaştığı anda:
   - **Kayda geçirir:** itirazı yukarıdaki *Atfedilmiş kayıt girişi* hükmü uyarınca güzergâh kaydına işler;
   - **Durumu belirler:** **4.1. bölüm** uyarınca inceleme durumunu *itiraz altında* olarak belirler;
   - **Bildirimde bulunur:** kaydın konusuna ve talepte bulunanlara bildirir; ve

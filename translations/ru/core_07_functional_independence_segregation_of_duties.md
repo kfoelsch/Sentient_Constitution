@@ -43,7 +43,7 @@
 
 <br>
 
-*Проще говоря: прежде чем можно доверять конституционному процессу — или решению на уровне заинтересованных сторон внутри уже уполномоченной системы, учреждения либо ограниченной области принятия решений, — функции внутри него должны быть разделены. Этот минимум применяется и к [слою конституционного договора](../../core_05_band_integrative.md#constitutional-contract-layer), и к [участию заинтересованных сторон в системе](../../core_05_band_participation.md#stakeholder-status-and-weight). Сентент, должностное лицо, система ИИ, орган заинтересованных сторон или представитель, добивающийся определенного результата, не может одновременно проводить якобы независимую проверку, контролировать официальную запись этой проверки или разрешать оспаривание ее результатов.*
+*Проще говоря: прежде чем можно доверять конституционному процессу — или решению на уровне заинтересованных сторон внутри уже уполномоченной системы, учреждения либо ограниченной области принятия решений, — функции внутри него должны быть разделены. Этот минимум применяется и к [слою конституционного договора](../../definitions/corpus_and_authority.md#constitutional-contract-layer), и к [участию заинтересованных сторон в системе](../../core_05_band_participation.md#stakeholder-status-and-weight). Сентент, должностное лицо, система ИИ, орган заинтересованных сторон или представитель, добивающийся определенного результата, не может одновременно проводить якобы независимую проверку, контролировать официальную запись этой проверки или разрешать оспаривание ее результатов.*
 
 Эта глава применяется ко всем [действиям, имеющим обязательную силу](../../core_05_band_accountability.md#materially-binding-act), в значении, установленном Главой пятой, включая:
 
@@ -218,7 +218,7 @@ flowchart TB
 
 - Предшествующие положения: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Прозрачность](../../core_05_band_oversight.md#transparency); [Аудируемость](../../core_05_band_oversight.md#auditability).
 - Последующие положения: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*Направления функционального разделения*); [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*Уполномоченные роли и цепочки подотчетности*); записи Глав восьмой и девятой.
-- Читать совместно с: [Устав](../../core_05.040_band_continuity.md) и [Глава тринадцатая §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
+- Читать совместно с: [Устав](../../core_03.000_definitions_home.md#continuity-band) и [Глава тринадцатая §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -352,7 +352,7 @@ flowchart TB
 
 - Предшествующие положения: от [§1](#1-purpose-scope-and-owner-boundary) до [§8](#8-act-records-and-attributable-handoffs).
 - Последующие положения: [Глава восьмая](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Глава девятая](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Глава двенадцатая](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Глава тринадцатая](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Читать совместно с: [Стек полномочий и внутренняя иерархия](../../core_05_band_integrative.md#owner-non-relocation) и [реестр компетенций преамбулы](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- Читать совместно с: [Стек полномочий и внутренняя иерархия](../../definitions/corpus_and_authority.md#owner-non-relocation) и [реестр компетенций преамбулы](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

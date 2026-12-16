@@ -10,7 +10,7 @@
 >
 > ఇది **అధ్యాయం ఆరు, భాగం ఎ**ను కలిగి ఉంది; అనుచ్ఛేద సంఖ్యలు మరియు క్రాస్-రిఫరెన్సులు సమగ్ర పత్రంతో సరిపోతాయి.
 >
-> **మునుపటి (ఈ భాషలో):** [core_05_band_performance.md](core_05_band_performance.md)
+> **మునుపటి (ఈ భాషలో):** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 >
 > **తదుపరి (ఈ భాషలో):** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 > **చదివే చాపం:** §1 ఉద్దేశం మరియు పాత్ర → అనుచ్ఛేదాలు I–IV (పర్యావరణం, భౌతిక బాధ్యతాయుత నిర్వహణ, మనుగడ, సమాన విద్యా ప్రవేశం, వనరు-ప్రవాహ పారదర్శకత)
@@ -48,7 +48,7 @@
 - మూలం: అధ్యాయాలు రెండు నుండి నాలుగు; అధ్యాయం ఐదు నిర్వచనాలు.
 - గమ్యం: ఈ అధ్యాయం **భాగాలు ఎ నుండి డి**; [వ్యవస్థ అనుగుణత ధృవీకరణ](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional); [అధ్యాయం ఏడు](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification).
 - గమ్యం: [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [§1.2 పొర పరిధి](#12-పర-పరధ).
-- దీనితో చదవండి: [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](core_05_band_integrative.md#owner-non-relocation) మరియు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-సతరల-నరవచనల-హకకల); [అనుచ్ఛేదం XIII-B](core_06_rights_part_c.md#ఆరటకల-xiii-b-పరహర-మరయ-నవరణ-హకక) (*సవాలు, సమీక్ష, పరిహారం హక్కు*).
+- దీనితో చదవండి: [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](definitions/corpus_and_authority.md#owner-non-relocation) మరియు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-సతరల-నరవచనల-హకకల); [అనుచ్ఛేదం XIII-B](core_06_rights_part_c.md#ఆరటకల-xiii-b-పరహర-మరయ-నవరణ-హకక) (*సవాలు, సమీక్ష, పరిహారం హక్కు*).
 - దీనితో చదవండి: [అనుచ్ఛేదం XV](core_06_rights_part_c.md#ఆరటకల-xvi-ఆడట-పరదరశకత-మరయ-సవతతర-ధవకరణ) (*ఆడిట్, పారదర్శకత, స్వతంత్ర ధృవీకరణ*).
 - దీనితో చదవండి: [అనుచ్ఛేదం XX-C](core_06_rights_part_d.md#అనచఛద-xix-b-సవల-చయగలగడ-అనపత-పరమతల-హదదల) (*సవాలు-యోగ్యత మరియు అనుపాత పరిమితి పరిమితులు*); [అనుచ్ఛేదం XXVI-C](core_06_rights_part_e.md#వయస-xxvi-c-సకలక-పరషకర-ఆలసయ-నరధ-కనస-పరమణ) (*సమయానుకూల పరిష్కారం మరియు ఆలస్య-నిరోధ నేల*).
 
@@ -109,13 +109,13 @@
 
 #### 1.2 పొర పరిధి
 
-*సాధారణ మాటల్లో: అధ్యాయం ఆరు సంజ్ఞ ప్రాణులు హక్కుల-నేల స్థాయిలో దేనికి అర్హులో చెబుతుంది. ప్రస్థితి, వేదికలు, పాలన, సవరణ, మరియు రోజువారీ అమలు వాటి సొంత యజమాని అధ్యాయాల్లో ఉంటాయి — ఈ అధ్యాయం అక్కడికి సూచించవచ్చు కానీ వాటిని తిరిగి చెప్పకూడదు. యజమాని మార్గం: [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-సతరల-నరవచనల-హకకల); తరలింపు-నిషేధం: [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](core_05_band_integrative.md#owner-non-relocation).*
+*సాధారణ మాటల్లో: అధ్యాయం ఆరు సంజ్ఞ ప్రాణులు హక్కుల-నేల స్థాయిలో దేనికి అర్హులో చెబుతుంది. ప్రస్థితి, వేదికలు, పాలన, సవరణ, మరియు రోజువారీ అమలు వాటి సొంత యజమాని అధ్యాయాల్లో ఉంటాయి — ఈ అధ్యాయం అక్కడికి సూచించవచ్చు కానీ వాటిని తిరిగి చెప్పకూడదు. యజమాని మార్గం: [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-సతరల-నరవచనల-హకకల); తరలింపు-నిషేధం: [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](definitions/corpus_and_authority.md#owner-non-relocation).*
 
-ఈ విభాగం **భాగాలు ఎ నుండి డి** అంతటా వర్తిస్తుంది (అనుచ్ఛేదాలు **I** నుండి **XXVI**, అన్ని ఉప-అనుచ్ఛేదాలు సహా). [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](core_05_band_integrative.md#owner-non-relocation) కింద, ఈ అధ్యాయం మరో రాజ్యాంగ యజమాని పొర సొంతం చేసుకున్న కర్తవ్యాలను మింగకూడదు, తిరిగి చెప్పకూడదు, లేదా తరలించకూడదు. పాయింటర్ క్రాస్-రిఫరెన్సులు — దీనితో-చదవండి ఆదేశాలు, డిఫాల్ట్-పరిమితి-స్టాక్ పిలుపు, వ్యాఖ్యాన-హబ్ లంగరులు, మరియు «అమలు ఇక్కడికి చెందుతుంది» లేదా «సంకుచితం చేయకూడదు» వంటి సమావేశీకరణ వాక్యాలు సహా — అనుమతి మరియు ఆశించినవి; ప్రక్రియ, పాలన, లేదా అమలు యంత్రాంగాన్ని హక్కుల-పొర పాఠంలోకి **వస్తు తిరిగి చెప్పడం** **అనుసరణ-కాదు**.
+ఈ విభాగం **భాగాలు ఎ నుండి డి** అంతటా వర్తిస్తుంది (అనుచ్ఛేదాలు **I** నుండి **XXVI**, అన్ని ఉప-అనుచ్ఛేదాలు సహా). [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](definitions/corpus_and_authority.md#owner-non-relocation) కింద, ఈ అధ్యాయం మరో రాజ్యాంగ యజమాని పొర సొంతం చేసుకున్న కర్తవ్యాలను మింగకూడదు, తిరిగి చెప్పకూడదు, లేదా తరలించకూడదు. పాయింటర్ క్రాస్-రిఫరెన్సులు — దీనితో-చదవండి ఆదేశాలు, డిఫాల్ట్-పరిమితి-స్టాక్ పిలుపు, వ్యాఖ్యాన-హబ్ లంగరులు, మరియు «అమలు ఇక్కడికి చెందుతుంది» లేదా «సంకుచితం చేయకూడదు» వంటి సమావేశీకరణ వాక్యాలు సహా — అనుమతి మరియు ఆశించినవి; ప్రక్రియ, పాలన, లేదా అమలు యంత్రాంగాన్ని హక్కుల-పొర పాఠంలోకి **వస్తు తిరిగి చెప్పడం** **అనుసరణ-కాదు**.
 
 మరో యజమాని పొర నుండి కర్తవ్యాలను **అధ్యాయం ఆరు**లోకి దిగుమతి చేసే పొరల-మధ్య రాజ్యాంగ అసమతుల్యం — నేరుగా పాఠంగా, సంచాలక ప్రభావానికి ఎత్తబడిన పాఠక-మార్గదర్శక గద్యంగా, లేదా క్రాస్-రిఫరెన్సుల నుండి అనుమానంగా — ఈ విభాగం కింద **అనుసరణ-కాదు**. వ్యతిరేకంగా, అధ్యాయం ఆరు హక్కుల నేలను **సంకుచితం, తిరిగి నిర్వచించడం, లేదా తరలించడం** చేస్తుందని చెప్పే ఏ యజమాని-పొర అధ్యాయం లేదా అమలు పాఠం **అధ్యాయం పదమూడు** తిరోగమన-నిషేధం మరియు ఈ విభాగం కింద అనుసరణ-కాదు.
 
-ప్రక్రియ-రుచి, పాలన-రుచి, లేదా అమలు-రుచి భాషను తాకే **అధ్యాయం ఆరు**కు భవిష్యత్ జోడింపులు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-సతరల-నరవచనల-హకకల)లోని ప్రామాణిక యజమాని ఇంటికి స్పష్టమైన తరలింపు-నిషేధ పాయింటర్ ఉంచాలి (మరియు వర్తించే చోట సంబంధిత అధ్యాయం ఐదు నిర్వచన ఎంట్రీకి), [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](core_05_band_integrative.md#owner-non-relocation)తో చదవబడి.
+ప్రక్రియ-రుచి, పాలన-రుచి, లేదా అమలు-రుచి భాషను తాకే **అధ్యాయం ఆరు**కు భవిష్యత్ జోడింపులు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-సతరల-నరవచనల-హకకల)లోని ప్రామాణిక యజమాని ఇంటికి స్పష్టమైన తరలింపు-నిషేధ పాయింటర్ ఉంచాలి (మరియు వర్తించే చోట సంబంధిత అధ్యాయం ఐదు నిర్వచన ఎంట్రీకి), [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](definitions/corpus_and_authority.md#owner-non-relocation)తో చదవబడి.
 
 <a id="part-a-planetary-preconditions-material-stewardship-survival-equal-educational-access-and-shared-resources"></a>
 ### భాగం ఎ: గ్రహ పూర్వషరతులు, భౌతిక బాధ్యతాయుత నిర్వహణ, మనుగడ, సమాన విద్యా ప్రవేశం, మరియు భాగస్వామ్య వనరులు
@@ -130,7 +130,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
+<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
 
 *సాధారణ మాటల్లో: **అనుచ్ఛేదం I** (*పర్యావరణ మనుగడ*) గ్రహం-ముందు హక్కుల నేల — భూమి జీవన-మద్దతు వ్యవస్థలు నిలవాలి కాబట్టి ప్రతి సంజ్ఞకు **సమున్నతి** మరియు **కొనసాగింపు** సాధ్యమే ఉంటాయి, మరియు తరువాతి పాలన ధృవీకరణ, వర్గీకరణ, లేదా అమలు ఎంపికల ద్వారా ఆ నేలను కుదించలేదు.*
 
@@ -161,13 +161,13 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
-- [పర్యావరణ సమగ్రత](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
+- [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
+- [పర్యావరణ సమగ్రత](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
 - [స్థిరత్వం](../../core_05.040_band_continuity.md#sustainability) · [O](../../core_05.040_band_continuity.md#sustainability) · [M](../../core_05.040_band_continuity.md#sustainability-a) · [A](../../core_05.040_band_continuity.md#sustainability-a) · [C](../../core_05.040_band_continuity.md#sustainability-c)
-- [సహజ వ్యవస్థల ప్రస్థితి](../../core_05.055_band_participation.md#natural-systems-standing) · [O](../../core_05.055_band_participation.md#natural-systems-standing) · [M](../../core_05.055_band_participation.md#natural-systems-standing-a) · [A](../../core_05.055_band_participation.md#natural-systems-standing-a) · [C](../../core_05.055_band_participation.md#natural-systems-standing-c)
-- [జంతు జీవితం](../../core_05.055_band_participation.md#animal-life) · [O](../../core_05.055_band_participation.md#animal-life) · [M](../../core_05.055_band_participation.md) · [A](../../core_05.055_band_participation.md) · [C](../../core_05.055_band_participation.md)
-- [ఉన్నత సంచార జీవితం](../../core_05.055_band_participation.md#elevated-communicative-life) · [O](../../core_05.055_band_participation.md#elevated-communicative-life) · [M](../../core_05.055_band_participation.md) · [A](../../core_05.055_band_participation.md) · [C](../../core_05.055_band_participation.md)
-- [వివాదాస్పద-సంజ్ఞ జీవితం](../../core_05.055_band_participation.md#contested-sentient-life) · [O](../../core_05.055_band_participation.md#contested-sentient-life) · [M](../../core_05.055_band_participation.md) · [A](../../core_05.055_band_participation.md) · [C](../../core_05.055_band_participation.md)
+- [సహజ వ్యవస్థల ప్రస్థితి](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [O](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [M](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [A](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [C](../../definitions/sentience_and_personhood.md#natural-systems-standing-c)
+- [జంతు జీవితం](../../core_05.055_band_participation.md#animal-life) · [O](../../core_05.055_band_participation.md#animal-life) · [M](../../core_03.000_definitions_home.md#participation-band) · [A](../../core_03.000_definitions_home.md#participation-band) · [C](../../core_03.000_definitions_home.md#participation-band)
+- [ఉన్నత సంచార జీవితం](../../core_05.055_band_participation.md#elevated-communicative-life) · [O](../../core_05.055_band_participation.md#elevated-communicative-life) · [M](../../core_03.000_definitions_home.md#participation-band) · [A](../../core_03.000_definitions_home.md#participation-band) · [C](../../core_03.000_definitions_home.md#participation-band)
+- [వివాదాస్పద-సంజ్ఞ జీవితం](../../core_05.055_band_participation.md#contested-sentient-life) · [O](../../core_05.055_band_participation.md#contested-sentient-life) · [M](../../core_03.000_definitions_home.md#participation-band) · [A](../../core_03.000_definitions_home.md#participation-band) · [C](../../core_03.000_definitions_home.md#participation-band)
 - [శ్రేయస్సు](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 
 </details>
@@ -192,7 +192,7 @@
   - ఇది ప్రశ్నను [సంజ్ఞత స్థితి తీర్పు](../../core_05.055_band_participation.md#sentience-status-adjudication) ప్రక్రియకు మార్గం పెడుతుంది (యజమాని అనుచ్ఛేదం **అనుచ్ఛేదం VI-B** (*సంజ్ఞత-స్థితి తీర్పు నేల*)).
   - **అనుచ్ఛేదం VI-B** (*సంజ్ఞత-స్థితి తీర్పు నేల*) కింద, భౌతికంగా పరిష్కరించని సంజ్ఞత స్థితి రక్షణను నిలిపివేయడం, సంకుచితం చేయడం, లేదా ఉపసంహరించడం కోరే పక్షం వర్తించే భారం తీర్చనంతవరకు అధ్యాయం ఆరు హక్కుల నేల కింద చేరికకు డిఫాల్ట్ అవుతుంది.
 - **ఈ రక్షణలు ఎలా కలిసి సరిపోతాయి:** కిందివి అన్నీ ఒకేసారి వర్తించవచ్చు:
-  - [సహజ వ్యవస్థల ప్రస్థితి](../../core_05.055_band_participation.md#natural-systems-standing);
+  - [సహజ వ్యవస్థల ప్రస్థితి](../../definitions/sentience_and_personhood.md#natural-systems-standing);
   - [జంతు జీవితం](../../core_05.055_band_participation.md#animal-life);
   - [ఉన్నత సంచార జీవితం](../../core_05.055_band_participation.md#elevated-communicative-life);
   - [వివాదాస్పద-సంజ్ఞ జీవితం](../../core_05.055_band_participation.md#contested-sentient-life); మరియు
@@ -212,9 +212,9 @@
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [పర్యావరణ పాదముద్ర](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [భౌతిక ప్రభావం](core_05_band_oversight.md#భతక-impact) · [O](core_05_band_oversight.md#భతక-impact) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [O](core_05_band_oversight.md#పరదరశకత) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [జ్ఞాన సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [భౌతిక ప్రభావం](definitions/materiality_and_scrutiny.md#భతక-impact) · [O](definitions/materiality_and_scrutiny.md#భతక-impact) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [O](definitions/transparency_and_audit.md#పరదరశకత) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -241,8 +241,8 @@
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [తరాల మధ్య బాధ్యత](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
-- [భౌతికత నిర్ణయం](core_05_band_oversight.md#భతకity-determination) · [O](core_05_band_oversight.md#భతకity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
+- [భౌతికత నిర్ణయం](definitions/materiality_and_scrutiny.md#భతకity-determination) · [O](definitions/materiality_and_scrutiny.md#భతకity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -264,7 +264,7 @@
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
 - మూలం: సూత్రాలు: అధ్యాయం ఒకటి [§3.1 భద్రత](core_01_a_values_principles.md#4-safety-harm-constraint), [§6.1 మూల లాభనష్ట సూత్రాలు](core_01_b_interaction_interpretation.md#131-పరధన-తక-సతరల), మరియు [§14 వ్యవస్థాగత అంచనా అవసరం](core_01_c_stewardship_capacity_principles.md).
-- దీనితో చదవండి: [భద్రత (పరిమితి)](../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత), [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions), [పర్యావరణ పునరుద్ధరణ సామర్థ్యం](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional), [తరాల మధ్య బాధ్యత](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional), మరియు [ఉనికి ప్రమాదం](../../core_05.040_band_continuity.md#existential-risk).
+- దీనితో చదవండి: [భద్రత (పరిమితి)](../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత), [పర్యావరణ పూర్వషరతులు](../../core_05.040_band_continuity.md#environmental-preconditions), [పర్యావరణ పునరుద్ధరణ సామర్థ్యం](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional), [తరాల మధ్య బాధ్యత](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional), మరియు [ఉనికి ప్రమాదం](../../core_05.040_band_continuity.md#existential-risk).
 - గమ్యం: **అనుచ్ఛేదం XXIII-D** (*అత్యవసర చర్యలు మరియు కొనసాగింపు భారం*) — ఉనికి-ప్రమాదం లేదా అత్యవసర ఫ్రేమింగ్ పిలుపబడే చోట నెపం-నిరోధం మరియు కాలపరిమిత సమీక్ష క్రమశిక్షణ.
 
 </details>
@@ -274,7 +274,7 @@
 
 - [ఉనికి ప్రమాదం](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
 - [పర్యావరణ పునరుద్ధరణ సామర్థ్యం](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
-- [అంచనా-యోగ్యత జాగ్రత్త](core_05_band_oversight.md#అచన-యగయత-జగరతత) · [O](core_05_band_oversight.md#అచన-యగయత-జగరతత) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
+- [అంచనా-యోగ్యత జాగ్రత్త](definitions/truth_and_publication.md#అచన-యగయత-జగరతత) · [O](definitions/truth_and_publication.md#అచన-యగయత-జగరతత) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -359,7 +359,7 @@
 
 - [పర్యావరణ పాదముద్ర](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 - [తరాల మధ్య బాధ్యత](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [భౌతికత నిర్ణయం](core_05_band_oversight.md#భతకity-determination) · [O](core_05_band_oversight.md#భతకity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [భౌతికత నిర్ణయం](definitions/materiality_and_scrutiny.md#భతకity-determination) · [O](definitions/materiality_and_scrutiny.md#భతకity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -391,8 +391,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -424,10 +424,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [ప్రోత్సాహక అనుగుణత](core_05_band_integrative.md#పరతసహక-అనగణత) · [O](core_05_band_integrative.md#పరతసహక-అనగణత) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
-- [అంచనా-యోగ్యత జాగ్రత్త](core_05_band_oversight.md#అచన-యగయత-జగరతత) · [O](core_05_band_oversight.md#అచన-యగయత-జగరతత) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ప్రోత్సాహక అనుగుణత](definitions/markets_incentives_innovation.md#పరతసహక-అనగణత) · [O](definitions/markets_incentives_innovation.md#పరతసహక-అనగణత) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
+- [అంచనా-యోగ్యత జాగ్రత్త](definitions/truth_and_publication.md#అచన-యగయత-జగరతత) · [O](definitions/truth_and_publication.md#అచన-యగయత-జగరతత) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -455,12 +455,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [సమ్మతి](../../core_05.055_band_participation.md#consent-constitutional) · [O](../../core_05.055_band_participation.md#consent-constitutional) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [సమ్మతి](../../definitions/agency_consent_expression.md#consent-constitutional) · [O](../../definitions/agency_consent_expression.md#consent-constitutional) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [అర్థవంతమైన కర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [బలవంతం మరియు మానిప్యులేషన్](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [O](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [విశ్వాసం క్షీణత మరియు తప్పుదోవ ఆధారపడటం](core_05_band_integrative.md) · [O](core_05_band_integrative.md) · [M](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [A](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [C](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-c)
+- [అర్థవంతమైన కర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [బలవంతం మరియు మానిప్యులేషన్](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [O](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [విశ్వాసం క్షీణత మరియు తప్పుదోవ ఆధారపడటం](core_05__definitions_home.md#integrative-band) · [O](core_05__definitions_home.md#integrative-band) · [M](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [A](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [C](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-c)
 
 </details>
 
@@ -493,9 +493,9 @@
 
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [తరాల మధ్య బాధ్యత](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [భౌతికత నిర్ణయం](core_05_band_oversight.md#భతకity-determination) · [O](core_05_band_oversight.md#భతకity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [నిర్లక్ష్యం](../../core_05.035_band_accountability.md#negligence) · [O](../../core_05.035_band_accountability.md#negligence) · [M](../../core_05.035_band_accountability.md#negligence-a) · [A](../../core_05.035_band_accountability.md#negligence-a) · [C](../../core_05.035_band_accountability.md#negligence-c)
+- [భౌతికత నిర్ణయం](definitions/materiality_and_scrutiny.md#భతకity-determination) · [O](definitions/materiality_and_scrutiny.md#భతకity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [నిర్లక్ష్యం](../../definitions/accountability_and_redress.md#negligence) · [O](../../definitions/accountability_and_redress.md#negligence) · [M](../../definitions/accountability_and_redress.md#negligence-a) · [A](../../definitions/accountability_and_redress.md#negligence-a) · [C](../../definitions/accountability_and_redress.md#negligence-c)
 
 </details>
 
@@ -570,8 +570,8 @@
 
 - [శ్రేయస్సు](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [అర్థవంతమైన కర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [సమాచార-గోళం](../../core_05.055_band_participation.md#info-sphere) · [O](../../core_05.055_band_participation.md#info-sphere) · [M](../../core_05.055_band_participation.md#info-sphere-a) · [A](../../core_05.055_band_participation.md#info-sphere-a) · [C](../../core_05.055_band_participation.md#info-sphere-c)
+- [అర్థవంతమైన కర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [సమాచార-గోళం](../../definitions/privacy_and_information.md#info-sphere) · [O](../../definitions/privacy_and_information.md#info-sphere) · [M](../../definitions/privacy_and_information.md#info-sphere-a) · [A](../../definitions/privacy_and_information.md#info-sphere-a) · [C](../../definitions/privacy_and_information.md#info-sphere-c)
 
 </details>
 
@@ -588,14 +588,14 @@
   - ఆ పర్యావరణాలు ఇతర సంజ్ఞ ప్రాణులు, వ్యవస్థలు, లేదా నివారించదగిన మౌలిక సదుపాయ వైఫల్యం నుండి వచ్చే విధ్వంసక ప్రమాదాల నుండి రక్షించబడాలి.
 - **యాదృచ్ఛిక బహిష్కరణ నుండి రక్షణ మరియు ఆవశ్యక-పర్యావరణ వస్తువీకరణ-నిషేధం:** స్థిర ఆశ్రయం మరియు నడిచే పర్యావరణాలు యాదృచ్ఛిక బహిష్కరణ, స్థానభ్రంశం, లేదా ఆవశ్యక-పర్యావరణ సంబంధం నిలిపివేతకు వ్యతిరేకంగా నేల కలిగి ఉంటాయి.
   - ఆవశ్యక ఆశ్రయం లేదా నడిచే-పర్యావరణ సంబంధం యొక్క బహిష్కరణ, స్థానభ్రంశం, లేదా నిలిపివేత — భౌతిక నివాసం, సబ్‌స్ట్రేట్ హోస్టింగ్, కంప్యూట్ టెనెన్సీ, మరియు సింథటిక్ మరియు హైబ్రిడ్ సంజ్ఞ ప్రాణులకు సమాన సబ్‌స్ట్రేట్-నిరపేక్ష ఏర్పాట్లు సహా — తప్పనిసరిగా:
-    - ఆ సంజ్ఞకు వర్తించే నిర్దిష్ట కారణం కోసం మాత్రమే వర్తించాలి — సామూహిక లేదా సమూహ నియమం కాదు — [ప్రక్రియా న్యాయం](../../core_05.055_band_participation.md#procedural-fairness-constitutional) కింద న్యాయ ప్రక్రియతో;
+    - ఆ సంజ్ఞకు వర్తించే నిర్దిష్ట కారణం కోసం మాత్రమే వర్తించాలి — సామూహిక లేదా సమూహ నియమం కాదు — [ప్రక్రియా న్యాయం](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) కింద న్యాయ ప్రక్రియతో;
     - అర్థవంతమైన నోటీసు మరియు సవాలు అవకాశంతో సంజ్ఞను చేరాలి;
-    - [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) మరియు [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) తీర్చాలి.
+    - [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) మరియు [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) తీర్చాలి.
   - వస్తువీకరణ ఒత్తిడి — ధరలు, ఊహాజనిత పునఃకేటాయింపు, లేదా సమాన మార్కెట్-నిర్మిత ఒత్తిడి — మనుగడ నేలను భౌతికంగా ఇమిడించే స్కేల్‌లో ఆవశ్యక-పర్యావరణ ప్రవేశాన్ని ఓడించే చోట అనుసరణ-కాదు.
-  - ఆవశ్యక-పర్యావరణ ప్రవేశం [ఆవశ్యక-పర్యావరణ వస్తువీకరణ-నిషేధం](../../core_05.040_band_continuity.md#essential-environment-non-commodification-constitutional) పాలించే వస్తువీకరణ-నిషేధ నేల కలిగి ఉంటుంది. సాధారణ మార్కెట్-నిర్మాణ పత్రాలు ఆ నేలను సంకుచితం చేయలేవు.
+  - ఆవశ్యక-పర్యావరణ ప్రవేశం [ఆవశ్యక-పర్యావరణ వస్తువీకరణ-నిషేధం](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification-constitutional) పాలించే వస్తువీకరణ-నిషేధ నేల కలిగి ఉంటుంది. సాధారణ మార్కెట్-నిర్మాణ పత్రాలు ఆ నేలను సంకుచితం చేయలేవు.
 - **అనుసంధానం:** సమాచార-గోళం మరియు మూల సమాచార మరియు కమ్యూనికేషన్ వ్యవస్థలకు ప్రవేశం ఆధునిక సంజ్ఞ సమాజంలో పాల్గొనడానికి పునాది అవసరం.
   - సంజ్ఞ ప్రాణులకు కర్తృత్వం, అవగాహన, మరియు అర్థవంతమైన పాల్గొనడం నిలబెట్టడానికి తగిన ప్రవేశం ఉండాలి.
-  - ఆ ప్రవేశంపై ఏ పరిమితి [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity), [అనుపాతత](../../core_05.035_band_accountability.md#proportionality), మరియు సెక్యూరిటీ, భద్రత, లేదా చట్టబద్ధ సంచాలక పరిమితులు భౌతికంగా సంకుచిత ప్రవేశం కోరిన చోట [భద్రత (పరిమితి)](../../core_05.040_band_continuity.md#safety-constraint) తీర్చాలి.
+  - ఆ ప్రవేశంపై ఏ పరిమితి [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity), [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality), మరియు సెక్యూరిటీ, భద్రత, లేదా చట్టబద్ధ సంచాలక పరిమితులు భౌతికంగా సంకుచిత ప్రవేశం కోరిన చోట [భద్రత (పరిమితి)](../../core_05.040_band_continuity.md#safety-constraint) తీర్చాలి.
 - **సంస్థాగత హామీలు:** ముందున్న హక్కులను స్కేల్‌లో భద్రపరచడం అంగీకార ఆదేశాలు **ఈ రాజ్యాంగం** అమలు చేసే చోట సానుకూల సంస్థాగత ఏర్పాట్లు కోరవచ్చు. ఆ ఏర్పాట్లు కలిగి ఉండవచ్చు:
   - చట్టబద్ధ ఆర్థిక మరియు కేటాయింపు యంత్రాంగాలు — బదిలీలు, వస్తు రూప సరఫరా, లేదా మిశ్రమ రూపకల్పనలు;
   - ఎవరు అర్హులు, మద్దతు పొందడానికి వారు ఎక్కడ నివసించాలి, మరియు ఖర్చులు కాలంతో మారినప్పుడు ప్రయోజన స్థాయిలు ఎలా నవీకరించబడతాయో నియమాలు.
@@ -605,7 +605,7 @@
   - సంజ్ఞ ప్రాణులు భౌతికంగా ఆధారపడే వ్యవస్థలు మనుగడ ఆవశ్యకాలకు ప్రవేశం సరఫరా, పంపిణీ, ధర, హోస్ట్, లేదా కోసినప్పుడు, [వ్యవస్థ అనుగుణత ధృవీకరణ](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) [అధ్యాయం ఏడు](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) కింద వర్తిస్తుంది — మరియు ఆ వ్యవస్థల ప్రక్రియలు ఇక్కడ చెప్పిన హక్కులను కుదించడానికి వాడబడలేవు.
   - ఈ అనుచ్ఛేదం ఒకే నిధుల నమూనా నిర్దేశించదు. ఉపాధి, వ్యవస్థాపకత, స్వచ్ఛంద మార్పిడి, మరియు ఏ మనుగడ నేల పైన ఇతర చట్టబద్ధ ఆర్థిక కార్యకలాపం అనుమతి, అధ్యాయం ఒకటి, అధ్యాయం ఆరు, మరియు చేర్చబడిన పత్రాలకు లోబడి — మార్కెట్-నిర్మాణ లేదా అధిక-ప్రభావ వాణిజ్య వ్యవస్థలు వర్తించే చోట `corpus_systems.md` సహా.
 
-క్రాస్-రిఫరెన్స్: **అనుచ్ఛేదం XXVIII-D** (*అననుసరణ ఆస్తి మరియు వ్యవస్థలు; స్వచ్ఛంద అప్పగింత ప్రోత్సాహకాలు*) పరివర్తన అంతటా ఆవశ్యక-పర్యావరణ కొనసాగింపుకు పరివర్తన-బాధ్యతాయుత నిర్వహణ క్రమశిక్షణ — సంచాలక వివరం [[**CI-14.1**](../../corpus_institutions/ci_06.275_transitional_governance_institutional_evolution.md) నుండి **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives)లో; **అధ్యాయం ఐదు** [*నివాస కొనసాగింపు*](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional), [*ఆవశ్యక-పర్యావరణ వస్తువీకరణ-నిషేధం*](../../core_05.040_band_continuity.md#essential-environment-non-commodification-constitutional), మరియు వర్తించే చోట [**§3.7** *శరీర-నిర్వహణ ప్రవేశం, సురక్షిత షరతులు, నివాస కొనసాగింపు, పర్యావరణ పూర్వషరతులు, సాంస్కృతిక కొనసాగింపు, విశ్రాంతి, మరియు స్థానభ్రంశం-నిరోధ నేల*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) వద్ద ఉమ్మడి-పిలుపు క్లస్టర్.
+క్రాస్-రిఫరెన్స్: **అనుచ్ఛేదం XXVIII-D** (*అననుసరణ ఆస్తి మరియు వ్యవస్థలు; స్వచ్ఛంద అప్పగింత ప్రోత్సాహకాలు*) పరివర్తన అంతటా ఆవశ్యక-పర్యావరణ కొనసాగింపుకు పరివర్తన-బాధ్యతాయుత నిర్వహణ క్రమశిక్షణ — సంచాలక వివరం [[**CI-14.1**](../../corpus_institutions/ci_06.275_transitional_governance_institutional_evolution.md) నుండి **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives)లో; **అధ్యాయం ఐదు** [*నివాస కొనసాగింపు*](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional), [*ఆవశ్యక-పర్యావరణ వస్తువీకరణ-నిషేధం*](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification-constitutional), మరియు వర్తించే చోట [**§3.7** *శరీర-నిర్వహణ ప్రవేశం, సురక్షిత షరతులు, నివాస కొనసాగింపు, పర్యావరణ పూర్వషరతులు, సాంస్కృతిక కొనసాగింపు, విశ్రాంతి, మరియు స్థానభ్రంశం-నిరోధ నేల*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) వద్ద ఉమ్మడి-పిలుపు క్లస్టర్.
 
 - **ఆధారపడిన వ్యవస్థలు:** సెంటియెంట్లు గణనీయంగా ఆధారపడే వ్యవస్థలు జీవనావసరాలు, శారీరక నిర్వహణ/ఆరోగ్య సేవలు లేదా ఉత్పాదక పని పరిస్థితులను సరఫరా, పంపిణీ, ధర నిర్ణయం, హోస్టింగ్ లేదా ప్రాప్యత నిలిపివేత ద్వారా నియంత్రిస్తే [వ్యవస్థ సమన్వయ ధృవీకరణ](../../core_05.040_band_continuity.md#system-alignment-certification) వర్తిస్తుంది. వాటి ప్రక్రియలు ఈ ఆర్టికల్ హక్కుల కనిష్ఠాలను తగ్గించరాదు.
 
@@ -625,10 +625,10 @@
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [శరీర-నిర్వహణ ప్రవేశం](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) · [O](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) · [M](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [A](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [C](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-c)
-- [వాస్తవిక న్యాయం](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [రక్షిత లక్షణాలు](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [వాస్తవిక న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [రక్షిత లక్షణాలు](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -665,7 +665,7 @@
 
 - మూలం: సూత్రాలు: అధ్యాయం ఒకటి [§2 పునాది లక్ష్యం: శ్రేయస్సు](core_01_a_values_principles.md), [అధ్యాయం ఒకటి §5 స్వేచ్ఛ](core_01_a_values_principles.md#7-freedom-bounded-agency), [§5.1 పరిమితి క్రమశిక్షణ](core_01_a_values_principles.md#71-limitation-discipline), [§11.1.3 బాధ్యతాయుత నిర్వహణ మరియు ఆపరేటర్ వర్తింపు](core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application).
 - గమ్యం: **అనుచ్ఛేదం III-A** (*మనుగడ*) మనుగడ నేల (పైన చదవండి, ప్రత్యామ్నాయం కాదు), **అనుచ్ఛేదం IV-A** (*సమాన విద్యా ప్రవేశం*) **అనుచ్ఛేదం VI-A** (*గౌరవం మరియు సమాన నైతిక స్థానం*) గౌరవం, **అనుచ్ఛేదం VI-C** (*వివక్షా నిషేధం*) వివక్షా నిషేధం, **అనుచ్ఛేదం X-C** (*ప్రభావిత పక్ష పాత్ర మరియు పాల్గొనడం హక్కులు*) స్వేచ్ఛా సంఘటన, **అనుచ్ఛేదం XIII-A** (*నమ్మదగినతనం మరియు విశ్వసనీయత నేల*) నమ్మదగినతనం (సురక్షిత షరతులపై ప్రభావం చూపే చోట), **అనుచ్ఛేదం XIX** (*ప్రస్థితి మరియు పాల్గొనడం స్థితి*) ప్రస్థితి మరియు పాల్గొనడం, **అధ్యాయం ఒకటి §11** కేంద్రీకరణ-నిషేధం (స్పష్టం: §6 ఒంటరిగా ఈ నేల తీర్చదు).
-- దీనితో చదవండి: అధ్యాయం ఐదు *న్యాయ పరిహారం*, *సామూహిక సంఘటన*, *సురక్షిత షరతులు*, *స్థానభ్రంశం-నిరోధ నేల*, *విశ్రాంతి మరియు విరామం*, *స్థానిక కొనసాగింపు*, మరియు *భాష, సంస్కృతి, మరియు వారసత్వం*; [§3.7 *శరీర-నిర్వహణ ప్రవేశం, సురక్షిత షరతులు, నివాస కొనసాగింపు, పర్యావరణ పూర్వషరతులు, సాంస్కృతిక కొనసాగింపు, విశ్రాంతి, మరియు స్థానభ్రంశం-నిరోధ నేల*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) (మనుగడ, శరీర-నిర్వహణ ప్రవేశం, నివాస కొనసాగింపు, విశ్రాంతి, సురక్షిత శ్రమ షరతులు, స్థానభ్రంశం-నిరోధం, పర్యావరణ పూర్వషరతులు, లేదా స్థలం-అనుసంధాన కొనసాగింపు కలిసి భౌతికంగా ఇమిడిన చోట); [అధ్యాయం ఐదు *సమావేశం, సామూహిక సంఘటన, మరియు సంస్థాగత ఏర్పాటు*](../../core_05.055_band_participation.md#assembly-collective-organization-institutional-formation-cluster) (సమావేశం మరియు సామూహిక-సంఘటన మార్గాలు కలిసి ఇమిడిన చోట). అమలు మార్గం: `corpus_institutions.md` CI-9 / CI-10 / CI-11 ఆర్థిక పదార్థం; *సురక్షిత షరతులు*కు `corpus_systems.md` CS-5 భద్రతా ప్రొఫైల్.
+- దీనితో చదవండి: అధ్యాయం ఐదు *న్యాయ పరిహారం*, *సామూహిక సంఘటన*, *సురక్షిత షరతులు*, *స్థానభ్రంశం-నిరోధ నేల*, *విశ్రాంతి మరియు విరామం*, *స్థానిక కొనసాగింపు*, మరియు *భాష, సంస్కృతి, మరియు వారసత్వం*; [§3.7 *శరీర-నిర్వహణ ప్రవేశం, సురక్షిత షరతులు, నివాస కొనసాగింపు, పర్యావరణ పూర్వషరతులు, సాంస్కృతిక కొనసాగింపు, విశ్రాంతి, మరియు స్థానభ్రంశం-నిరోధ నేల*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) (మనుగడ, శరీర-నిర్వహణ ప్రవేశం, నివాస కొనసాగింపు, విశ్రాంతి, సురక్షిత శ్రమ షరతులు, స్థానభ్రంశం-నిరోధం, పర్యావరణ పూర్వషరతులు, లేదా స్థలం-అనుసంధాన కొనసాగింపు కలిసి భౌతికంగా ఇమిడిన చోట); [అధ్యాయం ఐదు *సమావేశం, సామూహిక సంఘటన, మరియు సంస్థాగత ఏర్పాటు*](../../definitions/collective_choice_and_association.md#assembly-collective-organization-institutional-formation-cluster) (సమావేశం మరియు సామూహిక-సంఘటన మార్గాలు కలిసి ఇమిడిన చోట). అమలు మార్గం: `corpus_institutions.md` CI-9 / CI-10 / CI-11 ఆర్థిక పదార్థం; *సురక్షిత షరతులు*కు `corpus_systems.md` CS-5 భద్రతా ప్రొఫైల్.
 
 </details>
 
@@ -673,8 +673,8 @@
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [న్యాయ పరిహారం](../../core_05.040_band_continuity.md#fair-compensation-constitutional) · [O](../../core_05.040_band_continuity.md#fair-compensation-constitutional) · [M](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [A](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [C](../../core_05.040_band_continuity.md#fair-compensation-constitutional-c)
-- [సామూహిక సంఘటన](../../core_05.055_band_participation.md#collective-organization-constitutional) · [O](../../core_05.055_band_participation.md#collective-organization-constitutional) · [M](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [A](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [C](../../core_05.055_band_participation.md#collective-organization-constitutional-c)
-- [వ్యాపార సృష్టి](../../core_05.055_band_participation.md#business-creation-constitutional) · [O](../../core_05.055_band_participation.md#business-creation-constitutional) · [M](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [A](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [C](../../core_05.055_band_participation.md#business-creation-constitutional-c)
+- [సామూహిక సంఘటన](../../definitions/collective_choice_and_association.md#collective-organization-constitutional) · [O](../../definitions/collective_choice_and_association.md#collective-organization-constitutional) · [M](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-c)
+- [వ్యాపార సృష్టి](../../definitions/collective_choice_and_association.md#business-creation-constitutional) · [O](../../definitions/collective_choice_and_association.md#business-creation-constitutional) · [M](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#business-creation-constitutional-c)
 - [సురక్షిత షరతులు](../../core_05.040_band_continuity.md#safe-conditions-constitutional) · [O](../../core_05.040_band_continuity.md#safe-conditions-constitutional) · [M](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#safe-conditions-constitutional-c)
 - [స్థానభ్రంశం-నిరోధ నేల](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional) · [O](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional) · [M](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [A](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [C](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-c)
 - [విశ్రాంతి మరియు విరామం](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) · [O](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) · [M](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [A](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [C](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-c)
@@ -689,15 +689,15 @@
 
 - **శ్రమ మరియు ఆర్థిక నేల:** ఈ అనుచ్ఛేదం ఉత్పాదక పని చేసే ఎవరికైనా నాలుగు మూలాలను రక్షిస్తుంది — వేతనాలు, ఒప్పందాలు, ప్లాట్‌ఫారమ్‌లు, సహకార సంఘాలు, లేదా సమాన ఏర్పాట్లు ద్వారా, **సంజ్ఞత మినహాయింపు-నిషేధం** కింద ఏ సబ్‌స్ట్రేట్‌పైనైనా:
   - [న్యాయ పరిహారం](../../core_05.040_band_continuity.md#fair-compensation-constitutional);
-  - [సామూహిక సంఘటన](../../core_05.055_band_participation.md#collective-organization-constitutional);
+  - [సామూహిక సంఘటన](../../definitions/collective_choice_and_association.md#collective-organization-constitutional);
   - [సురక్షిత షరతులు](../../core_05.040_band_continuity.md#safe-conditions-constitutional); మరియు
   - [విశ్రాంతి మరియు విరామం](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) (ప్రతి ఒక్కటి అధ్యాయం ఐదులో నిర్వచించబడింది).
 
   ఈ నేల **అనుచ్ఛేదం III-A** (*మనుగడ*) మనుగడ నేలపై నిర్మిస్తుంది; దాన్ని భర్తీ చేయదు. మనుగడ అవసరాలు తీర్చడం ఒంటరిగా ఈ అనుచ్ఛేదం తీర్చడానికి సరిపోదు. **అధ్యాయం ఒకటి §11** కేంద్రీకరణ-నిషేధ నియమాలు తీర్చడం ఒంటరిగా కూడా సరిపోదు.
 - **న్యాయ పరిహారం:** ఉత్పాదక కార్యకలాపానికి పరిహారం తప్పనిసరిగా:
   - [న్యాయ పరిహారం](../../core_05.040_band_continuity.md#fair-compensation-constitutional) కింద వాస్తవిక పరిపూర్ణత చేరాలి;
-  - సమాన కార్యకలాపం అంతటా [వాస్తవిక న్యాయం](../../core_05.055_band_participation.md#substantive-fairness-constitutional)ను అనుసరించాలి;
-  - **అనుచ్ఛేదం IX-A** (*కర్తృత్వం మరియు మానిప్యులేషన్ నుండి స్వేచ్ఛ*) కింద కార్మికులు స్వేచ్ఛగా చేయని ఎంపికల్లోకి మానిప్యులేట్ చేయడానికి, లేదా [అర్థవంతమైన కర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency) కింద నిజమైన ప్రత్యామ్నాయాలు లేనప్పుడు వేతనం లేదా ప్రయోజనాల ద్వారా వారిని బంధించడానికి వాడబడకూడదు.
+  - సమాన కార్యకలాపం అంతటా [వాస్తవిక న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional)ను అనుసరించాలి;
+  - **అనుచ్ఛేదం IX-A** (*కర్తృత్వం మరియు మానిప్యులేషన్ నుండి స్వేచ్ఛ*) కింద కార్మికులు స్వేచ్ఛగా చేయని ఎంపికల్లోకి మానిప్యులేట్ చేయడానికి, లేదా [అర్థవంతమైన కర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency) కింద నిజమైన ప్రత్యామ్నాయాలు లేనప్పుడు వేతనం లేదా ప్రయోజనాల ద్వారా వారిని బంధించడానికి వాడబడకూడదు.
 
   ప్రభావాలు **రక్షిత లక్షణాలు** లేదా **రక్షిత లక్షణ ప్రతినిధి వాడుక మరియు అసమాన ప్రభావం** కింద వాటి భౌతిక ప్రతినిధులను అనుసరించే పరిహార పథకాలు అనుసరణ-కాదు.
 - **సామూహిక సంఘటన:** సంజ్ఞ ప్రాణులకు ఉత్పాదక కార్యకలాప నిబంధనలను సవాలు చేయడం మరియు రూపొందించడం ఉద్దేశంతో సామూహిక-సంఘటన మార్గాలు ఏర్పాటు చేయడం, చేరడం, పాల్గొనడం, మరియు వాటి ద్వారా చర్య తీసుకోవడం హక్కు ఉంది.
@@ -713,10 +713,10 @@
   - సబ్‌స్ట్రేట్-నిరపేక్షంగా వర్తించాలి;
   - అధికారిక అనుసరణ మాత్రమే కాక వాస్తవిక ప్రభావం చేరాలి;
   - వర్తించే చోట **అనుచ్ఛేదం XIII-A** (*నమ్మదగినతనం మరియు విశ్వసనీయత నేల*) నమ్మదగినతనం మరియు `corpus_systems.md` CS-5 భద్రతా ప్రొఫైళ్ళతో సమావేశం కావాలి;
-  - అంచనా-యోగ్య ప్రమాదానికి [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](core_05_band_oversight.md#పరతకల-సకల-మరయ-దపడ-షరతల) వర్తింపజేయాలి.
+  - అంచనా-యోగ్య ప్రమాదానికి [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](definitions/materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల) వర్తింపజేయాలి.
 
   సబ్‌స్ట్రేట్ లేదా అమలు వర్గీకరణ కారణంగా భౌతికంగా సమాన ప్రమాదం కాకుండా సంజ్ఞ ప్రాణుల నుండి **సురక్షిత షరతులు** నిలిపివేయడం, లేదా వారికి బలహీన ప్రమాణం వర్తింపజేయడం **సంజ్ఞత మినహాయింపు-నిషేధం** కింద అనుసరణ-కాదు.
-- **విశ్రాంతి మరియు విరామం:** సంజ్ఞ ప్రాణులు [అర్థవంతమైన కర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency), శ్రేయస్సు, మరియు పాల్గొనడం సామర్థ్యం సంరక్షించడానికి తగిన విశ్రాంతి, పునరుద్ధరణ, మరియు ఉత్పాదకం-కాని సమయానికి హక్కుల-నేల అర్హత కలిగి ఉంటారు.
+- **విశ్రాంతి మరియు విరామం:** సంజ్ఞ ప్రాణులు [అర్థవంతమైన కర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency), శ్రేయస్సు, మరియు పాల్గొనడం సామర్థ్యం సంరక్షించడానికి తగిన విశ్రాంతి, పునరుద్ధరణ, మరియు ఉత్పాదకం-కాని సమయానికి హక్కుల-నేల అర్హత కలిగి ఉంటారు.
   - పరిహారం మరియు ఉత్పాదకత-అవసర పథకాలు ఈ నేలను ఓడించేలా నిర్మించబడకూడదు.
   - సబ్‌స్ట్రేట్ లేదా అమలు వర్గీకరణ ఆధారంగా విశ్రాంతి మరియు పునరుద్ధరణను ఐచ్ఛికంగా పరిగణించడం **సంజ్ఞత మినహాయింపు-నిషేధం** కింద అనుసరణ-కాదు.
 - **కేంద్రీకరణ-నిషేధం, పోటీ-అనుకూలం, మరియు సమీకరణ-పైకప్పు పరస్పర చర్య:** **అధ్యాయం ఒకటి §11** కేంద్రీకరణ-నిషేధ క్రమశిక్షణ, **§11.2** పోటీ-అనుకూలం / ఆధిపత్య-నిరోధ క్రమశిక్షణ, మరియు **§11.3** సమీకరణ-పైకప్పు క్రమశిక్షణ ఉత్పాదక-కార్యకలాప అధికార నిర్మాణాలకు వర్తిస్తాయి, కానీ అవి ఈ నేల నుండి వేరు.
@@ -758,12 +758,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [రక్షిత లక్షణాలు](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [ప్రవేశ్యత](../../core_05.055_band_participation.md#accessibility-constitutional) · [O](../../core_05.055_band_participation.md#accessibility-constitutional) · [M](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [A](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [C](../../core_05.055_band_participation.md#accessibility-constitutional-c)
-- [వాస్తవిక న్యాయం](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [విద్యా కర్తృత్వం](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [రక్షిత లక్షణాలు](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [ప్రవేశ్యత](../../definitions/community_and_fairness.md#accessibility-constitutional) · [O](../../definitions/community_and_fairness.md#accessibility-constitutional) · [M](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../../definitions/community_and_fairness.md#accessibility-constitutional-c)
+- [వాస్తవిక న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [విద్యా కర్తృత్వం](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -775,7 +775,7 @@
   - **అధ్యాయం ఐదు** (*రక్షిత లక్షణాలు*) నిషేధించిన కారణాలపై, వైకల్యం మరియు ఇంద్రియ, జ్ఞాన, లేదా క్రియాత్మక సామర్థ్యంలో వైవిధ్యం సహా;
   - యాదృచ్ఛిక సమూహాలపై.
 
-  వ్యవస్థలు వాస్తవిక పాల్గొనడం మరియు రాజ్యాంగ-సంబంధిత విద్యా సామర్థ్యానికి తగిన [ప్రవేశ్యత](../../core_05.055_band_participation.md#accessibility-constitutional) — వైకల్యం-సంబంధ సౌలభ్యాలు సహా — ఇవ్వాలి.
+  వ్యవస్థలు వాస్తవిక పాల్గొనడం మరియు రాజ్యాంగ-సంబంధిత విద్యా సామర్థ్యానికి తగిన [ప్రవేశ్యత](../../definitions/community_and_fairness.md#accessibility-constitutional) — వైకల్యం-సంబంధ సౌలభ్యాలు సహా — ఇవ్వాలి.
   - ఏ భౌతిక పరిమితి లేదా విభేద చికిత్స **ఆవశ్యకత** మరియు **అనుపాతత** తీర్చాలి మరియు వర్తించే చోట **అనుచ్ఛేదాలు V-A**, **V-B**, **V-C**, మరియు **అధ్యాయం ఐదు** (*వాస్తవిక న్యాయం*)తో సంగతంగా ఉండాలి.
 - **ప్రజా-ప్రయోజన దిశ:** విద్య సంజ్ఞ ప్రాణులను జ్ఞానం వర్తింపజేయడానికి సిద్ధం చేయాలి:
   - సామూహిక శ్రేయస్సు మరియు పర్యావరణ సమగ్రతను ముందుకు తీసుకెళ్ళే విధాలు;
@@ -855,7 +855,7 @@
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [O](core_05_band_oversight.md#పరదరశకత) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [O](definitions/transparency_and_audit.md#పరదరశకత) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [వ్యవస్థ సరిహద్దు సమగ్రత](../../core_05.040_band_continuity.md#system-boundary-integrity) · [O](../../core_05.040_band_continuity.md#system-boundary-integrity) · [M](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [A](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [C](../../core_05.040_band_continuity.md#system-boundary-integrity-c)
 
 </details>
@@ -883,7 +883,7 @@
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
 - మూలం: సూత్రాలు: అధ్యాయం ఒకటి [§2 పునాది లక్ష్యం: శ్రేయస్సు](core_01_a_values_principles.md), [§6.1 మూల లాభనష్ట సూత్రాలు](core_01_b_interaction_interpretation.md#131-పరధన-తక-సతరల), మరియు [అధ్యాయం ఏడు §3 మొత్తం-వ్యవస్థ ధృవీకరణ అంచనా](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation).
-- దీనితో చదవండి: [*పాలన నిర్మాణం, పర్యవేక్షణ, ఆధారపడటం, వికేంద్రీకరణ, కేంద్రీకరణ, మార్కెట్ నిర్మాణం, మరియు నిష్క్రమణ-మార్గ సమగ్రత*](../../core_05.035_band_accountability.md#governance-architecture-oversight-decentralization-and-concentration-cluster) (కేంద్రీకరణ, పర్యవేక్షణ, ఆధారపడటం, పాలన-అధికార నిర్మాణం, లేదా ప్రోత్సాహక మార్గం కింది సంచాలక పాఠంలో **§5** / **§5** మరియు *కేంద్రీకరణ-గడప పరస్పర చర్య* క్రమశిక్షణను కలుస్తున్న చోట ఉమ్మడి పిలుపు).
+- దీనితో చదవండి: [*పాలన నిర్మాణం, పర్యవేక్షణ, ఆధారపడటం, వికేంద్రీకరణ, కేంద్రీకరణ, మార్కెట్ నిర్మాణం, మరియు నిష్క్రమణ-మార్గ సమగ్రత*](../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) (కేంద్రీకరణ, పర్యవేక్షణ, ఆధారపడటం, పాలన-అధికార నిర్మాణం, లేదా ప్రోత్సాహక మార్గం కింది సంచాలక పాఠంలో **§5** / **§5** మరియు *కేంద్రీకరణ-గడప పరస్పర చర్య* క్రమశిక్షణను కలుస్తున్న చోట ఉమ్మడి పిలుపు).
 - దీనితో చదవండి: [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — సవాలు మరియు సవాలు మార్గాల్లో **పాల్గొనడం**, **పర్యవేక్షణ** మరియు ఆడిట్, **జవాబుదారీతనం** మరియు సరిదిద్దు సమీక్ష, **అనుచ్ఛేదం XXVI-C** (*సమయానుకూల పరిష్కారం మరియు ఆలస్య-నిరోధ నేల*) కింద **సమయబద్ధత**; [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims) — **సమున్నతి** (వ్యవస్థల-మధ్య న్యాయం మరియు వెలికితీత-నిషేధం) మరియు **కొనసాగింపు** (దీర్ఘకాల స్థిరత్వం మరియు పర్యావరణ వ్యవస్థ నిధులు).
 - గమ్యం: వ్యవస్థల-మధ్య న్యాయం, పర్యావరణ వ్యవస్థ నిధులు, లేదా భాగస్వామ్య మౌలిక సదుపాయం నుండి నిలకడ వెలికితీత భౌతికంగా ప్రశ్నలో ఉన్న చోట [వ్యవస్థ అనుగుణత ధృవీకరణ](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) మరియు [అధ్యాయం ఏడు](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification).
 - బాధ్యతాయుత నిర్వాహక ద్వారం (అసంచాలకం): బంధనీయ తదుపరి-అడుగు ప్రకటన: [సంచాలక బాధ్యతాయుత నిర్వాహక ప్రకటన](#operative-steward-statement-cross-system-contribution). మద్దతు పాయింటర్లు దాన్ని సంకుచితం చేయలేవు.
@@ -895,8 +895,8 @@
 
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [అనుపాత వ్యవస్థల మధ్య సహకారం](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) · [O](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) · [M](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [A](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [C](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-c)
-- [వాస్తవిక న్యాయం](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [భౌతికత నిర్ణయం](core_05_band_oversight.md#భతకity-determination) · [O](core_05_band_oversight.md#భతకity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [వాస్తవిక న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [భౌతికత నిర్ణయం](definitions/materiality_and_scrutiny.md#భతకity-determination) · [O](definitions/materiality_and_scrutiny.md#భతకity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [పర్యావరణ పాదముద్ర](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 
 </details>
@@ -917,7 +917,7 @@
   - దీర్ఘకాల స్థిరత్వం.
 
   వ్యవస్థలు [అనుపాత వ్యవస్థల మధ్య సహకారం](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) లేకుండా భాగస్వామ్య మౌలిక సదుపాయం లేదా పునాది ఆధారపడటాల నుండి నిరంతరం వెలికితీయకూడదు.
-- **సంబంధిత మద్దతు:** **సంబంధిత మద్దతు** అంటే [అనుపాత వ్యవస్థల మధ్య సహకారం](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) కింద వాస్తవిక పరిపూర్ణత చేరే మద్దతు, [వాస్తవిక న్యాయం](../../core_05.055_band_participation.md#substantive-fairness-constitutional) మరియు [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) కింద అంచనా వేయబడి **వ్యవస్థల-మధ్య న్యాయం** కింద జాబితా చేసిన కారకాలకు స్కేల్ అయి. కనీసం, డాక్యుమెంట్ చేసిన వనరు ప్రవాహాలు భౌతికమైన చోట కలిగి ఉన్నాయో అంచనా వేయండి:
+- **సంబంధిత మద్దతు:** **సంబంధిత మద్దతు** అంటే [అనుపాత వ్యవస్థల మధ్య సహకారం](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) కింద వాస్తవిక పరిపూర్ణత చేరే మద్దతు, [వాస్తవిక న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) మరియు [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) కింద అంచనా వేయబడి **వ్యవస్థల-మధ్య న్యాయం** కింద జాబితా చేసిన కారకాలకు స్కేల్ అయి. కనీసం, డాక్యుమెంట్ చేసిన వనరు ప్రవాహాలు భౌతికమైన చోట కలిగి ఉన్నాయో అంచనా వేయండి:
   - భాగస్వామ్య లేదా పునాది ఆధారపడటానికి నడక కొనసాగింపు;
   - వెలికితీత సామూహిక హాని ప్రమాదాన్ని భౌతికంగా పెంచే చోట పరిహారం మరియు స్థితిస్థాపకత సామర్థ్యం;
   - వెలికితీసే వ్యవస్థ ఆధారపడే భాగస్వామ్య మౌలిక సదుపాయం మరియు అంతర్‌చర్యాయోగ్యతకు పర్యావరణ వ్యవస్థ పునఃపెట్టుబడి; మరియు
@@ -941,7 +941,7 @@
 
 ---
 
-**మునుపటి ఫైల్ (ఈ భాషలో):** [core_05_band_performance.md](core_05_band_performance.md)
+**మునుపటి ఫైల్ (ఈ భాషలో):** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 
 **తదుపరి ఫైల్ (ఈ భాషలో):** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 

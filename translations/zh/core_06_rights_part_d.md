@@ -99,11 +99,11 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
 - [参与者地位](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [氧](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [中号](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [一个](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [C](../../core_05.035_band_accountability.md#participant-standing-constitutional-c)
-- [利益相关者](../../core_05.055_band_participation.md#stakeholder) · [氧](../../core_05.055_band_participation.md#stakeholder) · [中号](../../core_05.055_band_participation.md#stakeholder-a) · [一个](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
-- [重大影响](../../core_05.050_band_oversight.md#material-impact) · [氧](../../core_05.050_band_oversight.md#material-impact) · [中号](../../core_05.050_band_oversight.md#material-impact-a) · [一个](../../core_05.050_band_oversight.md#material-impact-a) · [C](../../core_05.050_band_oversight.md#material-impact-c)
-- [尊严和平等的道德地位](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [氧](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [中号](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [一个](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
-- [补救和补救](../../core_05.035_band_accountability.md#redress-and-remediation) · [氧](../../core_05.035_band_accountability.md#redress-and-remediation) · [中号](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [一个](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [利益相关者](../../definitions/collective_choice_and_association.md#stakeholder) · [氧](../../definitions/collective_choice_and_association.md#stakeholder) · [中号](../../definitions/collective_choice_and_association.md#stakeholder-a) · [一个](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
+- [重大影响](../../definitions/materiality_and_scrutiny.md#material-impact) · [氧](../../definitions/materiality_and_scrutiny.md#material-impact) · [中号](../../definitions/materiality_and_scrutiny.md#material-impact-a) · [一个](../../definitions/materiality_and_scrutiny.md#material-impact-a) · [C](../../definitions/materiality_and_scrutiny.md#material-impact-c)
+- [尊严和平等的道德地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [氧](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [中号](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [一个](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [补救和补救](../../definitions/accountability_and_redress.md#redress-and-remediation) · [氧](../../definitions/accountability_and_redress.md#redress-and-remediation) · [中号](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [一个](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -113,7 +113,7 @@ flowchart TB
 
 这篇文章指出 **宪法楼层** 的地位和参与地位 [两个宪法目标](core_00_preamble.md#two-constitutional-aims)：
 
-- **芊芊：** 感知者可以通过有效的、多元的、可审计的命名途径来持有和争夺角色资格——无需用常设标签来取代尊严、权利底线最低限度或利益相关者地位 [重大影响](core_05_band_oversight.md#实质影响) 存在；命名途径的资格取决于当前的、可观察的、有争议的证据，而不仅仅是品牌、规模或过去的声誉。
+- **芊芊：** 感知者可以通过有效的、多元的、可审计的命名途径来持有和争夺角色资格——无需用常设标签来取代尊严、权利底线最低限度或利益相关者地位 [重大影响](definitions/materiality_and_scrutiny.md#实质影响) 存在；命名途径的资格取决于当前的、可观察的、有争议的证据，而不仅仅是品牌、规模或过去的声誉。
 - **连续性：** 常设纪律随着时间的推移可以修改——限制仍然是相称的，在纠正后可以恢复，并且不得硬化为永久排除在基本宪法的声音之外，除非 **第十一章** **违反宪法的不当行为** 分类和 [**第十三章 §4.1 权利和资格**](core_12_governance.md#41-entitlement-and-eligibility) 明确保留持久的政治发言权 **全额归还**。
 
 合法追求贯穿始终 [宪法四联体](core_00_preamble.md#constitutional-tetrad)，缩放至 [物质桩](core_00_preamble.md#material-stake)：
@@ -154,8 +154,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [尊严和平等的道德地位](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [氧](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [中号](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [一个](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
-- [利益相关者权重](../../core_05.055_band_participation.md#stakeholder-weight) · [氧](../../core_05.055_band_participation.md#stakeholder-weight) · [中号](../../core_05.055_band_participation.md#stakeholder-weight-a) · [一个](../../core_05.055_band_participation.md#stakeholder-weight-a) · [C](../../core_05.055_band_participation.md#stakeholder-weight-c)
+- [尊严和平等的道德地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [氧](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [中号](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [一个](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [利益相关者权重](../../definitions/collective_choice_and_association.md#stakeholder-weight) · [氧](../../definitions/collective_choice_and_association.md#stakeholder-weight) · [中号](../../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [一个](../../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-weight-c)
 - [参与者地位](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [氧](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [中号](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [一个](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [C](../../core_05.035_band_accountability.md#participant-standing-constitutional-c)
 - [能力栏](../../core_05.035_band_accountability.md#competency-bar) · [氧](../../core_05.035_band_accountability.md#competency-bar) · [中号](../../core_05.035_band_accountability.md#competency-bar-a) · [一个](../../core_05.035_band_accountability.md#competency-bar-a) · [C](../../core_05.035_band_accountability.md#competency-bar-c)
 - [能力许可](../../core_05.035_band_accountability.md#competency-clearance) · [氧](../../core_05.035_band_accountability.md#competency-clearance) · [中号](../../core_05.035_band_accountability.md#competency-clearance-a) · [一个](../../core_05.035_band_accountability.md#competency-clearance-a) · [C](../../core_05.035_band_accountability.md#competency-clearance-c)
@@ -178,7 +178,7 @@ flowchart TB
   - 非正式的、同行组织的、互助的、维护、修理、教学或社区管理的经验，如果满足与正式机构经验相同的可证明标准，则必须得到认可。
 - **违规性质及立锁：** [违规性质](../../core_05.035_band_accountability.md#violation-nature-chapter-six) 仅当基于可审计、可争议的调查结果满足以下条件时，才可能影响常设效力： **第二章至第四章** 和 [第九章](core_08_standing_assessment.md#verified-inputs-for-standing) ——不仅仅是指控、摄入标签、临时路线或论坛阶段的叙述。
   - 一个 [常设锁](../../core_05.035_band_accountability.md#standing-lock) 是能力审查的限制性对应。虽然经核实的违规行为仍未得到解决或实质上未得到补救，但它可能会阻止或限制信任、角色、权威、信用、监督、认可、 **治理投票**， 或者 **利益相关者参与** 下的途径 [第十章 §4.2 预防——普通立锁](core_09_standing_integration.md#42-prevention--general-standing-locks)。
-  - **治理投票** 是合法性-机制/基础治理-投票路径。 **利益相关者参与** 是在已授权领域内的权益加权影响力和具有约束力的利益相关者选择。两个指定的途径都不能替代另一个途径，并且 **利益相关者参与** 锁定不擦除 [利益相关者](../../core_05.055_band_participation.md#stakeholder) 地位。
+  - **治理投票** 是合法性-机制/基础治理-投票路径。 **利益相关者参与** 是在已授权领域内的权益加权影响力和具有约束力的利益相关者选择。两个指定的途径都不能替代另一个途径，并且 **利益相关者参与** 锁定不擦除 [利益相关者](../../definitions/collective_choice_and_association.md#stakeholder) 地位。
   - 站立锁定不是尊严等级、权利底线减少、自动报复或合并功绩分数。
   - 每个常设锁定必须确定被阻止或限制的效果、受保护的主体或利益、纠正条件、审查路径和重新评估点，并保持必要性、相称性、可审计性和可争议性。
   - 如果经核实未能回避需要回避且公正性受到重大损害的论坛角色，则会造成 **论坛服务常设锁** 中所述 [第十章 §5.5 特殊锁具](core_09_standing_integration.md#55-special-locks)。恢复论坛服务需要严格的独立恢复；普通的道歉、先前的贡献、声誉、专业知识的缺乏或人员的需求本身并不能满足这条道路。
@@ -207,16 +207,16 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [氧](../../core_05.035_band_accountability.md#proportionality) · [中号](../../core_05.035_band_accountability.md#proportionality-a) · [一个](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [氧](../../core_05.035_band_accountability.md#necessity) · [中号](../../core_05.035_band_accountability.md#necessity-a) · [一个](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [程序公正](../../core_05.055_band_participation.md#procedural-fairness) · [氧](../../core_05.055_band_participation.md#procedural-fairness) · [中号](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [一个](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [可审计性](../../core_05.050_band_oversight.md#auditability) · [氧](../../core_05.050_band_oversight.md#auditability) · [中号](../../core_05.050_band_oversight.md#auditability-a) · [一个](../../core_05.050_band_oversight.md#auditability-a) · [C](../../core_05.050_band_oversight.md#auditability-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [氧](../../definitions/harm_and_proportionality.md#proportionality) · [中号](../../definitions/harm_and_proportionality.md#proportionality-a) · [一个](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [氧](../../definitions/harm_and_proportionality.md#necessity) · [中号](../../definitions/harm_and_proportionality.md#necessity-a) · [一个](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [程序公正](../../definitions/community_and_fairness.md#procedural-fairness) · [氧](../../definitions/community_and_fairness.md#procedural-fairness) · [中号](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [一个](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [可审计性](../../definitions/transparency_and_audit.md#auditability) · [氧](../../definitions/transparency_and_audit.md#auditability) · [中号](../../definitions/transparency_and_audit.md#auditability-a) · [一个](../../definitions/transparency_and_audit.md#auditability-a) · [C](../../definitions/transparency_and_audit.md#auditability-c)
 - [违规性质](../../core_05.035_band_accountability.md#violation-nature-chapter-six) · [氧](../../core_05.035_band_accountability.md#violation-nature-chapter-six) · [中号](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [一个](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [C](../../core_05.035_band_accountability.md#violation-nature-chapter-six-c)
 - [能力栏](../../core_05.035_band_accountability.md#competency-bar) · [氧](../../core_05.035_band_accountability.md#competency-bar) · [中号](../../core_05.035_band_accountability.md#competency-bar-a) · [一个](../../core_05.035_band_accountability.md#competency-bar-a) · [C](../../core_05.035_band_accountability.md#competency-bar-c)
 - [能力许可](../../core_05.035_band_accountability.md#competency-clearance) · [氧](../../core_05.035_band_accountability.md#competency-clearance) · [中号](../../core_05.035_band_accountability.md#competency-clearance-a) · [一个](../../core_05.035_band_accountability.md#competency-clearance-a) · [C](../../core_05.035_band_accountability.md#competency-clearance-c)
 - [常设锁](../../core_05.035_band_accountability.md#standing-lock) · [氧](../../core_05.035_band_accountability.md#standing-lock) · [中号](../../core_05.035_band_accountability.md#standing-lock-a) · [一个](../../core_05.035_band_accountability.md#standing-lock-a) · [C](../../core_05.035_band_accountability.md#standing-lock-c)
-- [补救和补救](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [氧](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [中号](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [一个](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [补救和补救](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [氧](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [中号](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [一个](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 - [贡献性质](../../core_05.035_band_accountability.md#contribution-nature) · [氧](../../core_05.035_band_accountability.md#contribution-nature) · [中号](../../core_05.035_band_accountability.md#contribution-nature-a) · [一个](../../core_05.035_band_accountability.md#contribution-nature-a) · [C](../../core_05.035_band_accountability.md#contribution-nature-c)
 
 </details>
@@ -272,18 +272,18 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [问责制](core_05_apex_accountability_leg.md#accountability) · [氧](core_05_apex_accountability_leg.md#accountability) · [中号](core_05_apex_accountability_leg.md#accountability-m) · [一个](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [问责制](definitions/apex_accountability_leg.md#accountability) · [氧](definitions/apex_accountability_leg.md#accountability) · [中号](definitions/apex_accountability_leg.md#accountability-m) · [一个](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [常设锁](../../core_05.035_band_accountability.md#standing-lock) · [氧](../../core_05.035_band_accountability.md#standing-lock) · [中号](../../core_05.035_band_accountability.md#standing-lock-a) · [一个](../../core_05.035_band_accountability.md#standing-lock-a) · [C](../../core_05.035_band_accountability.md#standing-lock-c)
 - [能力栏](../../core_05.035_band_accountability.md#competency-bar) · [氧](../../core_05.035_band_accountability.md#competency-bar) · [中号](../../core_05.035_band_accountability.md#competency-bar-a) · [一个](../../core_05.035_band_accountability.md#competency-bar-a) · [C](../../core_05.035_band_accountability.md#competency-bar-c)
 - [能力许可](../../core_05.035_band_accountability.md#competency-clearance) · [氧](../../core_05.035_band_accountability.md#competency-clearance) · [中号](../../core_05.035_band_accountability.md#competency-clearance-a) · [一个](../../core_05.035_band_accountability.md#competency-clearance-a) · [C](../../core_05.035_band_accountability.md#competency-clearance-c)
 - [参与者地位](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [氧](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [中号](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [一个](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [C](../../core_05.035_band_accountability.md#participant-standing-constitutional-c)
-- [集体责任失败](../../core_05.035_band_accountability.md#collective-accountability-failure) · [氧](../../core_05.035_band_accountability.md#collective-accountability-failure) · [中号](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [一个](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [C](../../core_05.035_band_accountability.md#collective-accountability-failure-c)
+- [集体责任失败](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [氧](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [中号](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [一个](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](../../definitions/accountability_and_redress.md#collective-accountability-failure-c)
 - [相信](../../core_05.040_band_continuity.md#trust) · [氧](../../core_05.040_band_continuity.md#trust) · [中号](../../core_05.040_band_continuity.md#trust-a) · [一个](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
-- [基本宪法选择](core_05_band_integrative.md#基础宪法选择) · [氧](core_05_band_integrative.md#基础宪法选择) · [中号](core_05_band_integrative.md#foundational-constitutional-choice-a) · [一个](core_05_band_integrative.md#foundational-constitutional-choice-a) · [C](core_05_band_integrative.md#foundational-constitutional-choice-c)
-- [程序公正](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [氧](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [中号](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [一个](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [氧](../../core_05.035_band_accountability.md#necessity) · [中号](../../core_05.035_band_accountability.md#necessity-a) · [一个](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [氧](../../core_05.035_band_accountability.md#proportionality) · [中号](../../core_05.035_band_accountability.md#proportionality-a) · [一个](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [受保护的特性](../../core_05.055_band_participation.md#protected-characteristics) · [氧](../../core_05.055_band_participation.md#protected-characteristics) · [中号](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [一个](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [基本宪法选择](definitions/corpus_and_authority.md#基础宪法选择) · [氧](definitions/corpus_and_authority.md#基础宪法选择) · [中号](definitions/corpus_and_authority.md#foundational-constitutional-choice-a) · [一个](definitions/corpus_and_authority.md#foundational-constitutional-choice-a) · [C](definitions/corpus_and_authority.md#foundational-constitutional-choice-c)
+- [程序公正](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [氧](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [中号](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [一个](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [氧](../../definitions/harm_and_proportionality.md#necessity) · [中号](../../definitions/harm_and_proportionality.md#necessity-a) · [一个](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [氧](../../definitions/harm_and_proportionality.md#proportionality) · [中号](../../definitions/harm_and_proportionality.md#proportionality-a) · [一个](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [受保护的特性](../../definitions/community_and_fairness.md#protected-characteristics) · [氧](../../definitions/community_and_fairness.md#protected-characteristics) · [中号](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [一个](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 
 </details>
 
@@ -330,10 +330,10 @@ flowchart TB
 
 - [Violation Nature](../../core_05.035_band_accountability.md#violation-nature) · [O](../../core_05.035_band_accountability.md#violation-nature) · [M](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [A](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [C](../../core_05.035_band_accountability.md#violation-nature-chapter-six-c)
 - [Standing Lock](../../core_05.035_band_accountability.md#standing-lock) · [O](../../core_05.035_band_accountability.md#standing-lock) · [M](../../core_05.035_band_accountability.md#standing-lock-a) · [A](../../core_05.035_band_accountability.md#standing-lock-a) · [C](../../core_05.035_band_accountability.md#standing-lock-c)
-- [Accountability](../../core_05.005_apex_accountability_leg.md#accountability) · [O](../../core_05.005_apex_accountability_leg.md#accountability) · [M](../../core_05.005_apex_accountability_leg.md#accountability-m) · [A](../../core_05.005_apex_accountability_leg.md#accountability-a) · [C](../../core_05.005_apex_accountability_leg.md#accountability-c)
-- [Collective Accountability Failure](../../core_05.035_band_accountability.md#collective-accountability-failure) · [O](../../core_05.035_band_accountability.md#collective-accountability-failure) · [M](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [A](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [C](../../core_05.035_band_accountability.md#collective-accountability-failure-c)
-- [Proportionality](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [Redress and Remediation](../../core_05.035_band_accountability.md#redress-and-remediation) · [O](../../core_05.035_band_accountability.md#redress-and-remediation) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [Accountability](../../definitions/apex_accountability_leg.md#accountability) · [O](../../definitions/apex_accountability_leg.md#accountability) · [M](../../definitions/apex_accountability_leg.md#accountability-m) · [A](../../definitions/apex_accountability_leg.md#accountability-a) · [C](../../definitions/apex_accountability_leg.md#accountability-c)
+- [Collective Accountability Failure](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [O](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [M](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](../../definitions/accountability_and_redress.md#collective-accountability-failure-c)
+- [Proportionality](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [Redress and Remediation](../../definitions/accountability_and_redress.md#redress-and-remediation) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -367,8 +367,8 @@ flowchart TB
 
 本条规定投票锁定和特别锁定的限制：
 
-- **投票锁定仅针对指定路径：** 一个路径的锁定不延伸到另一个路径。**governance-voting** 是通过正当性机制授权治理权力的基础治理投票；**stakeholder-participation** 是在已获授权的系统、机构或决策领域内，按利益权重施加影响并作出有约束力的利益相关方选择。前者本身不剥夺按利益权重行使的发声权；后者本身不剥夺基础治理投票，也不抹去[利益相关方](../../core_05.055_band_participation.md#stakeholder)身份。
-- **政治发声纪律：** 限制参与授予治理权力的身份锁定，必须依据针对该有感知者本人行为的已核实认定，并经由符合[程序公正](../../core_05.055_band_participation.md#procedural-fairness)的公平程序；符合**第一章**的**必要性**与**相称性**；严格限于特定不当行为类别；并提供真实而非仅具形式的恢复路径。不得依据群体成员身份。身份锁定不得在**基础宪法选择**（**第五章**）中造成长期剥夺政治发声权。把宽泛不当行为类别纳入取消资格范围，或按**受保护特征**及其实质代理因素施加锁定，均不合规。
+- **投票锁定仅针对指定路径：** 一个路径的锁定不延伸到另一个路径。**governance-voting** 是通过正当性机制授权治理权力的基础治理投票；**stakeholder-participation** 是在已获授权的系统、机构或决策领域内，按利益权重施加影响并作出有约束力的利益相关方选择。前者本身不剥夺按利益权重行使的发声权；后者本身不剥夺基础治理投票，也不抹去[利益相关方](../../definitions/collective_choice_and_association.md#stakeholder)身份。
+- **政治发声纪律：** 限制参与授予治理权力的身份锁定，必须依据针对该有感知者本人行为的已核实认定，并经由符合[程序公正](../../definitions/community_and_fairness.md#procedural-fairness)的公平程序；符合**第一章**的**必要性**与**相称性**；严格限于特定不当行为类别；并提供真实而非仅具形式的恢复路径。不得依据群体成员身份。身份锁定不得在**基础宪法选择**（**第五章**）中造成长期剥夺政治发声权。把宽泛不当行为类别纳入取消资格范围，或按**受保护特征**及其实质代理因素施加锁定，均不合规。
   - **唯一例外：** 根据[第十二章](core_10_a_misconduct_designation.md#chapter-twelve-part-a-anti-constitutional-misconduct--designation)针对已核实的最严重宪法攻击作出的反宪法不当行为最终认定，可暂停基础治理投票权，直至**完全赔偿**。该暂停不属于身份锁定；规则和保障见[第十四章 §4.1](core_12_governance.md#41-entitlement-and-eligibility)。
 - **特别锁定**见[第十一章 §5.5](core_09_standing_integration.md#55-special-locks)：
   - **论坛服务身份锁定：** 已核实未在必须回避时退出论坛角色且实质损害公正性的，将产生此锁定。恢复服务需要严格、独立的恢复核验；通常道歉、过往贡献、声誉、专家稀缺或人员需要均不能单独满足条件。
@@ -388,8 +388,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [程序公正](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [氧](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [中号](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [一个](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [程序公正](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [氧](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [中号](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [一个](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -421,10 +421,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [裁决及争议解决](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution) · [氧](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution) · [中号](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [一个](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [裁决及争议解决](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution) · [氧](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution) · [中号](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [一个](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [残酷](../../core_05.035_band_accountability.md#cruelty) · [氧](../../core_05.035_band_accountability.md#cruelty) · [中号](../../core_05.035_band_accountability.md#cruelty-a) · [一个](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
-- [补救和补救](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [氧](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [中号](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [一个](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [问责制](core_05_apex_accountability_leg.md#accountability) · [氧](core_05_apex_accountability_leg.md#accountability) · [中号](core_05_apex_accountability_leg.md#accountability-m) · [一个](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [补救和补救](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [氧](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [中号](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [一个](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [问责制](definitions/apex_accountability_leg.md#accountability) · [氧](definitions/apex_accountability_leg.md#accountability) · [中号](definitions/apex_accountability_leg.md#accountability-m) · [一个](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -455,12 +455,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
 - [安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [氧](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [中号](../../core_05.040_band_continuity.md#safety-constraint-a) · [一个](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [补救和补救](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [氧](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [中号](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [一个](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [问责制](core_05_apex_accountability_leg.md#accountability) · [氧](core_05_apex_accountability_leg.md#accountability) · [中号](core_05_apex_accountability_leg.md#accountability-m) · [一个](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [氧](../../core_05.035_band_accountability.md#necessity) · [中号](../../core_05.035_band_accountability.md#necessity-a) · [一个](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [氧](../../core_05.035_band_accountability.md#proportionality) · [中号](../../core_05.035_band_accountability.md#proportionality-a) · [一个](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [补救和补救](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [氧](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [中号](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [一个](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [问责制](definitions/apex_accountability_leg.md#accountability) · [氧](definitions/apex_accountability_leg.md#accountability) · [中号](definitions/apex_accountability_leg.md#accountability-m) · [一个](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [氧](../../definitions/harm_and_proportionality.md#necessity) · [中号](../../definitions/harm_and_proportionality.md#necessity-a) · [一个](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [氧](../../definitions/harm_and_proportionality.md#proportionality) · [中号](../../definitions/harm_and_proportionality.md#proportionality-a) · [一个](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [可逆性](../../core_05.040_band_continuity.md#reversibility-constitutional) · [氧](../../core_05.040_band_continuity.md#reversibility-constitutional) · [中号](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [一个](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -523,13 +523,13 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
 - [系统性锁定](../../core_05.040_band_continuity.md#systemic-lock-in) · [氧](../../core_05.040_band_continuity.md#systemic-lock-in) · [中号](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [一个](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [搬迁](../../core_05.055_band_participation.md#movement-and-relocation) · [氧](../../core_05.055_band_participation.md#movement-and-relocation) · [中号](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [一个](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [C](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-c)
-- [避免违规行为](../../core_05.055_band_participation.md#refuge-from-non-compliance) · [氧](../../core_05.055_band_participation.md#refuge-from-non-compliance) · [中号](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [一个](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [C](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-c)
-- [非无国籍状态](../../core_05.055_band_participation.md#non-statelessness) · [氧](../../core_05.055_band_participation.md#non-statelessness) · [中号](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [一个](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [C](../../core_05.055_band_participation.md#non-statelessness-constitutional-c)
-- [有意义的代理](../../core_05.055_band_participation.md#meaningful-agency) · [氧](../../core_05.055_band_participation.md#meaningful-agency) · [中号](../../core_05.055_band_participation.md#meaningful-agency-a) · [一个](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [搬迁](../../definitions/living_conditions_and_belonging.md#movement-and-relocation) · [氧](../../definitions/living_conditions_and_belonging.md#movement-and-relocation) · [中号](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [一个](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-c)
+- [避免违规行为](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance) · [氧](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance) · [中号](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [一个](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [非无国籍状态](../../definitions/living_conditions_and_belonging.md#non-statelessness) · [氧](../../definitions/living_conditions_and_belonging.md#non-statelessness) · [中号](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [一个](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [有意义的代理](../../definitions/agency_consent_expression.md#meaningful-agency) · [氧](../../definitions/agency_consent_expression.md#meaningful-agency) · [中号](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [一个](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 - [依赖性](../../core_05.040_band_continuity.md#dependency) · [氧](../../core_05.040_band_continuity.md#dependency) · [中号](../../core_05.040_band_continuity.md#dependency-a) · [一个](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [氧](../../core_05.035_band_accountability.md#necessity) · [中号](../../core_05.035_band_accountability.md#necessity-a) · [一个](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [氧](../../core_05.035_band_accountability.md#proportionality) · [中号](../../core_05.035_band_accountability.md#proportionality-a) · [一个](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [氧](../../definitions/harm_and_proportionality.md#necessity) · [中号](../../definitions/harm_and_proportionality.md#necessity-a) · [一个](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [氧](../../definitions/harm_and_proportionality.md#proportionality) · [中号](../../definitions/harm_and_proportionality.md#proportionality-a) · [一个](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -539,7 +539,7 @@ flowchart TB
 
 这篇文章指出 **宪法楼层** 互操作性、可移植性、移动、避难和出口完整性 [两个宪法目标](core_00_preamble.md#two-constitutional-aims)：
 
-- **芊芊：** 感知者可以跨系统和管辖区进行选择、切换和协调，而无需强制锁定、排斥 [感知不排斥](../../core_05.055_band_participation.md#sentience-non-exclusion)，或代理拒绝——通过可用的可移植性、互惠互操作性以及移动和避难的真实路径 [重大影响](core_05_band_oversight.md#实质影响) 存在。
+- **芊芊：** 感知者可以跨系统和管辖区进行选择、切换和协调，而无需强制锁定、排斥 [感知不排斥](../../core_05.055_band_participation.md#sentience-non-exclusion)，或代理拒绝——通过可用的可移植性、互惠互操作性以及移动和避难的真实路径 [重大影响](definitions/materiality_and_scrutiny.md#实质影响) 存在。
 - **连续性：** 随着依赖性加深、运营商发生变化或司法管辖区发生变化，退出、可移植性、避难和承认义务将保持持久——系统和制度不得强化陷阱架构、在未经通知的情况下缩小整合条款，或在结构失效或关系结束时使感知者无国籍。
 
 合法追求贯穿始终 [宪法四联体](core_00_preamble.md#constitutional-tetrad)，缩放至 [物质桩](core_00_preamble.md#material-stake)：
@@ -553,7 +553,7 @@ flowchart TB
 
 - 该权利不需要不安全或不合理的暴露。
 - 它确实需要实践中真实的过渡条件——而不仅仅是形式上的。
-- 它符合 **第五章** [*系统性锁定*](../../core_05.040_band_continuity.md#systemic-lock-in) 阅读与 **[第五章*治理架构、监督、依赖性、权力下放、集中、市场结构和退出路径完整性*](../../core_05.035_band_accountability.md#governance-architecture-oversight-decentralization-and-concentration-cluster)** 当依赖、耦合或取消赎回权对于反锁定分析很重要时，与 **[第五章*迁徙、避难、非无国籍状态和退出完整性*](../../core_05.050_band_oversight.md#oversight-dependent-clusters)** 其中退出、可移植性、避难、承认或无国籍状态在实质上是相互依赖的，并且具有互操作性、可移植性、退出完整性和合理约束的合并实施要求。
+- 它符合 **第五章** [*系统性锁定*](../../core_05.040_band_continuity.md#systemic-lock-in) 阅读与 **[第五章*治理架构、监督、依赖性、权力下放、集中、市场结构和退出路径完整性*](../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)** 当依赖、耦合或取消赎回权对于反锁定分析很重要时，与 **[第五章*迁徙、避难、非无国籍状态和退出完整性*](../../core_03.000_definitions_home.md#oversight-band)** 其中退出、可移植性、避难、承认或无国籍状态在实质上是相互依赖的，并且具有互操作性、可移植性、退出完整性和合理约束的合并实施要求。
 
 *文章邻居：*
 
@@ -575,9 +575,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [有意义的代理](../../core_05.055_band_participation.md#meaningful-agency) · [氧](../../core_05.055_band_participation.md#meaningful-agency) · [中号](../../core_05.055_band_participation.md#meaningful-agency-a) · [一个](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [有意义的代理](../../definitions/agency_consent_expression.md#meaningful-agency) · [氧](../../definitions/agency_consent_expression.md#meaningful-agency) · [中号](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [一个](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 - [系统性锁定](../../core_05.040_band_continuity.md#systemic-lock-in) · [氧](../../core_05.040_band_continuity.md#systemic-lock-in) · [中号](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [一个](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [氧](../../core_05.035_band_accountability.md#proportionality) · [中号](../../core_05.035_band_accountability.md#proportionality-a) · [一个](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [氧](../../definitions/harm_and_proportionality.md#proportionality) · [中号](../../definitions/harm_and_proportionality.md#proportionality-a) · [一个](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -607,8 +607,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
 - [依赖性](../../core_05.040_band_continuity.md#dependency) · [氧](../../core_05.040_band_continuity.md#dependency) · [中号](../../core_05.040_band_continuity.md#dependency-a) · [一个](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [可行性](../../core_05.035_band_accountability.md#feasibility) · [氧](../../core_05.035_band_accountability.md#feasibility) · [中号](../../core_05.035_band_accountability.md#feasibility-a) · [一个](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [氧](../../core_05.035_band_accountability.md#proportionality) · [中号](../../core_05.035_band_accountability.md#proportionality-a) · [一个](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [可行性](../../definitions/harm_and_proportionality.md#feasibility) · [氧](../../definitions/harm_and_proportionality.md#feasibility) · [中号](../../definitions/harm_and_proportionality.md#feasibility-a) · [一个](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [氧](../../definitions/harm_and_proportionality.md#proportionality) · [中号](../../definitions/harm_and_proportionality.md#proportionality-a) · [一个](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -635,7 +635,7 @@ flowchart TB
 
 - [系统性锁定](../../core_05.040_band_continuity.md#systemic-lock-in) · [氧](../../core_05.040_band_continuity.md#systemic-lock-in) · [中号](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [一个](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [依赖性](../../core_05.040_band_continuity.md#dependency) · [氧](../../core_05.040_band_continuity.md#dependency) · [中号](../../core_05.040_band_continuity.md#dependency-a) · [一个](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [有意义的代理](../../core_05.055_band_participation.md#meaningful-agency) · [氧](../../core_05.055_band_participation.md#meaningful-agency) · [中号](../../core_05.055_band_participation.md#meaningful-agency-a) · [一个](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [有意义的代理](../../definitions/agency_consent_expression.md#meaningful-agency) · [氧](../../definitions/agency_consent_expression.md#meaningful-agency) · [中号](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [一个](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -681,24 +681,24 @@ flowchart TB
 
 - 上游：原则：第一章 [§4 安全](core_01_a_values_principles.md#4-safety-harm-constraint), [第一章 §7 自由](core_01_a_values_principles.md#7-freedom-bounded-agency), [§13.1.3 比例性](core_01_b_interaction_interpretation.md#1313-比例原则), [§7.1 限制纪律](core_01_a_values_principles.md#71-limitation-discipline)。
 - 下游： **第六条-A** （*尊严和平等的道德地位*）尊严地板， **第 VI-C 条** （*非歧视*）非歧视， **第十二条** （*利益相关者系统参与、代表和正当程序*）利益相关者参与， **第十九条** （*站立和参与状态*）站立和参与状态路由， **第十三章§6.1** （*紧急措施和持续负担*）紧急措施限制， **第二十八条** （*过渡治理、连续性和重新基线*）过渡治理。
-- 阅读： [第五章*迁徙、避难、非无国籍状态和退出完整性*](core_05_band_oversight.md#监督依赖集群); *移动和搬迁*、*违规避难*、*非无国籍*、*感知非排斥*； *系统性锁定*和*占用连续性*，其中涉及退出、托管终止、驱逐或实质性搬迁； **第 I-A 条** （*环境先决条件和生态完整性*）系统或项目使一个地方不适宜居住； **第二十一条-A** （*可移植权*）通过 **第二十一条-C** （*反锁定规则*）用于基板可移植性和退出完整性机制； **第二十八条** （*过渡治理、连续性和重新基线*）过渡识别机制。
+- 阅读： [第五章*迁徙、避难、非无国籍状态和退出完整性*](core_05__definitions_home.md#监督依赖集群); *移动和搬迁*、*违规避难*、*非无国籍*、*感知非排斥*； *系统性锁定*和*占用连续性*，其中涉及退出、托管终止、驱逐或实质性搬迁； **第 I-A 条** （*环境先决条件和生态完整性*）系统或项目使一个地方不适宜居住； **第二十一条-A** （*可移植权*）通过 **第二十一条-C** （*反锁定规则*）用于基板可移植性和退出完整性机制； **第二十八条** （*过渡治理、连续性和重新基线*）过渡识别机制。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [搬迁](../../core_05.055_band_participation.md#movement-and-relocation-constitutional) · [氧](../../core_05.055_band_participation.md#movement-and-relocation-constitutional) · [中号](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [一个](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [C](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-c)
-- [避免违规行为](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional) · [氧](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional) · [中号](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [一个](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [C](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-c)
-- [非无国籍状态](../../core_05.055_band_participation.md#non-statelessness-constitutional) · [氧](../../core_05.055_band_participation.md#non-statelessness-constitutional) · [中号](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [一个](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [C](../../core_05.055_band_participation.md#non-statelessness-constitutional-c)
+- [搬迁](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional) · [氧](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional) · [中号](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [一个](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-c)
+- [避免违规行为](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional) · [氧](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional) · [中号](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [一个](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [非无国籍状态](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional) · [氧](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional) · [中号](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [一个](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 - [系统性锁定](../../core_05.040_band_continuity.md#systemic-lock-in) · [氧](../../core_05.040_band_continuity.md#systemic-lock-in) · [中号](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [一个](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [占用连续性](../../core_05.040_band_continuity.md#occupancy-continuity) · [氧](../../core_05.040_band_continuity.md#occupancy-continuity) · [中号](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional-a) · [一个](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional-a) · [C](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [氧](../../core_05.035_band_accountability.md#necessity) · [中号](../../core_05.035_band_accountability.md#necessity-a) · [一个](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [氧](../../core_05.035_band_accountability.md#proportionality) · [中号](../../core_05.035_band_accountability.md#proportionality-a) · [一个](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [程序公正](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [氧](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [中号](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [一个](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [可行性](../../core_05.035_band_accountability.md#feasibility) · [氧](../../core_05.035_band_accountability.md#feasibility) · [中号](../../core_05.035_band_accountability.md#feasibility-a) · [一个](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [补救和补救](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [氧](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [中号](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [一个](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [受保护的特性](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [氧](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [中号](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [一个](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [氧](../../definitions/harm_and_proportionality.md#necessity) · [中号](../../definitions/harm_and_proportionality.md#necessity-a) · [一个](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [氧](../../definitions/harm_and_proportionality.md#proportionality) · [中号](../../definitions/harm_and_proportionality.md#proportionality-a) · [一个](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [程序公正](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [氧](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [中号](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [一个](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [可行性](../../definitions/harm_and_proportionality.md#feasibility) · [氧](../../definitions/harm_and_proportionality.md#feasibility) · [中号](../../definitions/harm_and_proportionality.md#feasibility-a) · [一个](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [补救和补救](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [氧](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [中号](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [一个](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [受保护的特性](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [氧](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [中号](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [一个](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 
 </details>
 
@@ -706,7 +706,7 @@ flowchart TB
 
 *通俗地说：每个有感知者都有权在辖区之间迁徙，可逃离实质违反本宪法的政权，并且始终有至少一个政权负责保障其基本权利。原籍政权仍承担首要承认责任；若它消失或拒绝承担责任，共享或联邦安排必须填补空缺。官僚拖延和不符合“不得排除有感知者”原则的借口，不能成为变相拒绝。气候导致居所不适宜居住，是否本身构成避难理由，由采纳方决定；本条既不要求也不禁止。*
 
-有感知者享有有意义的迁徙、移民、避难与承认权；不得违反[不得排除有感知者](../../core_05.055_band_participation.md#sentience-non-exclusion)、以代理方式拒绝或造成无国籍状态。本条与[第五章“迁徙、避难、非无国籍与退出完整性”](../../core_05.050_band_oversight.md#oversight-dependent-clusters)一致，但不要求任何特定采纳方大规模接纳他者。
+有感知者享有有意义的迁徙、移民、避难与承认权；不得违反[不得排除有感知者](../../core_05.055_band_participation.md#sentience-non-exclusion)、以代理方式拒绝或造成无国籍状态。本条与[第五章“迁徙、避难、非无国籍与退出完整性”](../../core_03.000_definitions_home.md#oversight-band)一致，但不要求任何特定采纳方大规模接纳他者。
 
 - **与可移植性和退出完整性的衔接：** 第 XXI 条规定互操作性、可移植性与退出完整性；本条规定实体、辖区之间及政权之间迁徙的权利。
   - 同一行为同时涉及两者时（例如合成有感知者通过底层可移植性跨联邦迁移），两条均适用，且任何一条均不得缩窄另一条。
@@ -783,7 +783,7 @@ flowchart TB
 - **保障内容：**不得使任何有感知者失去一个愿意并能够履行以下职责的政权：
   - 承认其基本权利底线；
   - 依据第 XIX 条《资格与参与状态》裁定其资格；
-  - 提供[救济与补救](../../core_05.035_band_accountability.md#redress-and-remediation)途径。
+  - 提供[救济与补救](../../definitions/accountability_and_redress.md#redress-and-remediation)途径。
 
   三项职责都必须真实可用，而非徒具形式：有感知者能够通过愿意听取其案件的论坛实际使用这些途径。本条构成**不得归零政权承认底线**，并依照[不得排除有感知者](../../core_05.055_band_participation.md#sentience-non-exclusion)适用。
 - **承认不等于接纳居住或公民身份：**承认表示政权对上述三项职责负责。承认本身不赋予在该政权居住、由其托管或享有完整政治特许权的资格，符合第五章关于承认与接纳的区分。
@@ -852,11 +852,11 @@ flowchart TB
 - [宪政效率](../../core_05.040_band_continuity.md#constitutional-efficiency) · [氧](../../core_05.040_band_continuity.md#constitutional-efficiency) · [中号](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [一个](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [可避免的负担](../../core_05.040_band_continuity.md#avoidable-burden) · [氧](../../core_05.040_band_continuity.md#avoidable-burden) · [中号](../../core_05.040_band_continuity.md#avoidable-burden-a) · [一个](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
 - [安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [氧](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [中号](../../core_05.040_band_continuity.md#safety-constraint-a) · [一个](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [真理（宪法约束）](../../core_05.050_band_oversight.md#truth-constitutional-constraint) · [氧](../../core_05.050_band_oversight.md#truth-constitutional-constraint-o) · [中号](../../core_05.050_band_oversight.md#truth-constitutional-constraint-a) · [一个](../../core_05.050_band_oversight.md#truth-constitutional-constraint-a) · [C](../../core_05.050_band_oversight.md#truth-constitutional-constraint-c)
-- [实质性](../../core_05.050_band_oversight.md#materiality) · [氧](../../core_05.050_band_oversight.md#materiality) · [中号](../../core_05.050_band_oversight.md#materiality-determination-a) · [一个](../../core_05.050_band_oversight.md#materiality-determination-a) · [C](../../core_05.050_band_oversight.md#materiality-determination-c)
-- [有意义的代理](../../core_05.055_band_participation.md#meaningful-agency) · [氧](../../core_05.055_band_participation.md#meaningful-agency) · [中号](../../core_05.055_band_participation.md#meaningful-agency-a) · [一个](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [可审计性](../../core_05.050_band_oversight.md#auditability) · [氧](../../core_05.050_band_oversight.md#auditability) · [中号](../../core_05.050_band_oversight.md#auditability-a) · [一个](../../core_05.050_band_oversight.md#auditability-a) · [C](../../core_05.050_band_oversight.md#auditability-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [真理（宪法约束）](../../definitions/truth_and_publication.md#truth-constitutional-constraint) · [氧](../../definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [中号](../../definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [一个](../../definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](../../definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [实质性](../../definitions/materiality_and_scrutiny.md#materiality) · [氧](../../definitions/materiality_and_scrutiny.md#materiality) · [中号](../../definitions/materiality_and_scrutiny.md#materiality-determination-a) · [一个](../../definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](../../definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [有意义的代理](../../definitions/agency_consent_expression.md#meaningful-agency) · [氧](../../definitions/agency_consent_expression.md#meaningful-agency) · [中号](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [一个](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [可审计性](../../definitions/transparency_and_audit.md#auditability) · [氧](../../definitions/transparency_and_audit.md#auditability) · [中号](../../definitions/transparency_and_audit.md#auditability-a) · [一个](../../definitions/transparency_and_audit.md#auditability-a) · [C](../../definitions/transparency_and_audit.md#auditability-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -866,14 +866,14 @@ flowchart TB
 
 这篇文章指出 **宪法楼层** 为了便于理解和复杂性管理 [两个宪法目标](core_00_preamble.md#two-constitutional-aims)：
 
-- **芊芊：** 感知者可以理解对生存、环境先决条件、信息圈完整性和影响产生重大影响的系统 [有意义的代理](../../core_05.055_band_participation.md#meaningful-agency) — 足以参与、依赖准确的信息，并在没有专家访问权限的情况下挑战问题所在。
+- **芊芊：** 感知者可以理解对生存、环境先决条件、信息圈完整性和影响产生重大影响的系统 [有意义的代理](../../definitions/agency_consent_expression.md#meaningful-agency) — 足以参与、依赖准确的信息，并在没有专家访问权限的情况下挑战问题所在。
 - **连续性：** 可理解性和复杂性纪律跨越时间、规模和加深的依赖性——随着风险的增加，系统不能悄然变得更难以审计、挑战或纠正，并且 [可避免的负担](../../core_05.040_band_continuity.md#avoidable-burden) 不得侵蚀 [生产能力](../../core_05.040_band_continuity.md#productive-capacity) 或者 [宪政效率](../../core_05.040_band_continuity.md#constitutional-efficiency) 不抵消宪法利益。
 
 合法追求贯穿始终 [宪法四联体](core_00_preamble.md#constitutional-tetrad)，缩放至 [物质桩](core_00_preamble.md#material-stake)：
 
 - **参与：** 理解与角色和影响相称的物质操作、限制、依赖性和故障模式，以及挑战阻碍有意义的机构或明智选择的复杂性。
 - **监督：** 通过分层解释、复杂性审计以及与分类和风险相称的披露行为，审核人员可以验证系统的功能以及它们如何失败。
-- **责任：** 管理员必须对不必要的复杂性、隐藏的层次或阻碍的理解障碍负责 [可审计性](../../core_05.050_band_oversight.md#auditability) 或者 [可竞争性](../../core_05.035_band_accountability.md#contestability) ——并修复管理缺陷，即在没有宪法依据的情况下，复杂性浪费了能力。
+- **责任：** 管理员必须对不必要的复杂性、隐藏的层次或阻碍的理解障碍负责 [可审计性](../../definitions/transparency_and_audit.md#auditability) 或者 [可竞争性](../../definitions/accountability_and_redress.md#contestability) ——并修复管理缺陷，即在没有宪法依据的情况下，复杂性浪费了能力。
 - **时效性：** 在复杂性审查、障碍纠正和可访问的披露之前，延迟、不透明或仅限专家的表面将使理解、挑战或有效补救变得遥不可及。
 
 感知者有权对对生存、环境先决条件、信息圈完整性和有意义的代理产生重大影响的系统进行适当的理解。这项权利保护对系统如何运行、它依赖什么、它的局限性以及它如何失败的实际理解——而不仅仅是正式通知。
@@ -899,9 +899,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [透明度](../../core_05.050_band_oversight.md#transparency) · [氧](../../core_05.050_band_oversight.md#transparency) · [中号](../../core_05.050_band_oversight.md#transparency-a) · [一个](../../core_05.050_band_oversight.md#transparency-a) · [C](../../core_05.050_band_oversight.md#transparency-c)
-- [重大影响](../../core_05.050_band_oversight.md#material-impact) · [氧](../../core_05.050_band_oversight.md#material-impact) · [中号](../../core_05.050_band_oversight.md#material-impact-a) · [一个](../../core_05.050_band_oversight.md#material-impact-a) · [C](../../core_05.050_band_oversight.md#material-impact-c)
-- [可行性](../../core_05.035_band_accountability.md#feasibility) · [氧](../../core_05.035_band_accountability.md#feasibility) · [中号](../../core_05.035_band_accountability.md#feasibility-a) · [一个](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
+- [透明度](../../definitions/transparency_and_audit.md#transparency) · [氧](../../definitions/transparency_and_audit.md#transparency) · [中号](../../definitions/transparency_and_audit.md#transparency-a) · [一个](../../definitions/transparency_and_audit.md#transparency-a) · [C](../../definitions/transparency_and_audit.md#transparency-c)
+- [重大影响](../../definitions/materiality_and_scrutiny.md#material-impact) · [氧](../../definitions/materiality_and_scrutiny.md#material-impact) · [中号](../../definitions/materiality_and_scrutiny.md#material-impact-a) · [一个](../../definitions/materiality_and_scrutiny.md#material-impact-a) · [C](../../definitions/materiality_and_scrutiny.md#material-impact-c)
+- [可行性](../../definitions/harm_and_proportionality.md#feasibility) · [氧](../../definitions/harm_and_proportionality.md#feasibility) · [中号](../../definitions/harm_and_proportionality.md#feasibility-a) · [一个](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
 
 </details>
 
@@ -930,7 +930,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [可审计性](../../core_05.050_band_oversight.md#auditability) · [氧](../../core_05.050_band_oversight.md#auditability) · [中号](../../core_05.050_band_oversight.md#auditability-a) · [一个](../../core_05.050_band_oversight.md#auditability-a) · [C](../../core_05.050_band_oversight.md#auditability-c)
+- [可审计性](../../definitions/transparency_and_audit.md#auditability) · [氧](../../definitions/transparency_and_audit.md#auditability) · [中号](../../definitions/transparency_and_audit.md#auditability-a) · [一个](../../definitions/transparency_and_audit.md#auditability-a) · [C](../../definitions/transparency_and_audit.md#auditability-c)
 - [依赖性](../../core_05.040_band_continuity.md#dependency) · [氧](../../core_05.040_band_continuity.md#dependency) · [中号](../../core_05.040_band_continuity.md#dependency-a) · [一个](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [系统边界完整性](../../core_05.040_band_continuity.md#system-boundary-integrity) · [氧](../../core_05.040_band_continuity.md#system-boundary-integrity) · [中号](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [一个](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [C](../../core_05.040_band_continuity.md#system-boundary-integrity-c)
 
@@ -953,7 +953,7 @@ flowchart TB
   - **[corpus_systems.md](../../corpus_systems.md)，CS-6 — *可理解性和复杂性管理***;
   - 通过了演示和架构实施要求。
 
-  如果 CS-6（*可理解性和复杂性管理*）和合并的实施发生冲突，则适用的要求与 [最充分的保护效果](../../core_05.045_band_integrative.md#fullest-protective-effect) 管辖。
+  如果 CS-6（*可理解性和复杂性管理*）和合并的实施发生冲突，则适用的要求与 [最充分的保护效果](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) 管辖。
 
 <a id="article-xxiii-root-cause-analysis-and-adaptive-response"></a>
 
@@ -971,11 +971,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [实质性](../../core_05.050_band_oversight.md#materiality) · [氧](../../core_05.050_band_oversight.md#materiality) · [中号](../../core_05.050_band_oversight.md#materiality-determination-a) · [一个](../../core_05.050_band_oversight.md#materiality-determination-a) · [C](../../core_05.050_band_oversight.md#materiality-determination-c)
+- [实质性](../../definitions/materiality_and_scrutiny.md#materiality) · [氧](../../definitions/materiality_and_scrutiny.md#materiality) · [中号](../../definitions/materiality_and_scrutiny.md#materiality-determination-a) · [一个](../../definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](../../definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [系统捕获](../../core_05.040_band_continuity.md#system-capture) · [氧](../../core_05.040_band_continuity.md#system-capture) · [中号](../../core_05.040_band_continuity.md#system-capture-a) · [一个](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [反捕获](../../core_05.040_band_continuity.md#anti-capture) · [氧](../../core_05.040_band_continuity.md#anti-capture) · [中号](../../core_05.040_band_continuity.md#anti-capture-a) · [一个](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
-- [可审计性](../../core_05.050_band_oversight.md#auditability) · [氧](../../core_05.050_band_oversight.md#auditability) · [中号](../../core_05.050_band_oversight.md#auditability-a) · [一个](../../core_05.050_band_oversight.md#auditability-a) · [C](../../core_05.050_band_oversight.md#auditability-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [可审计性](../../definitions/transparency_and_audit.md#auditability) · [氧](../../definitions/transparency_and_audit.md#auditability) · [中号](../../definitions/transparency_and_audit.md#auditability-a) · [一个](../../definitions/transparency_and_audit.md#auditability-a) · [C](../../definitions/transparency_and_audit.md#auditability-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1016,9 +1016,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [问责制](core_05_apex_accountability_leg.md#accountability) · [氧](core_05_apex_accountability_leg.md#accountability) · [中号](core_05_apex_accountability_leg.md#accountability-m) · [一个](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [可审计性](../../core_05.050_band_oversight.md#auditability) · [氧](../../core_05.050_band_oversight.md#auditability) · [中号](../../core_05.050_band_oversight.md#auditability-a) · [一个](../../core_05.050_band_oversight.md#auditability-a) · [C](../../core_05.050_band_oversight.md#auditability-c)
-- [可预见性](../../core_05.050_band_oversight.md#foreseeability) · [氧](../../core_05.050_band_oversight.md#foreseeability) · [中号](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [一个](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+- [问责制](definitions/apex_accountability_leg.md#accountability) · [氧](definitions/apex_accountability_leg.md#accountability) · [中号](definitions/apex_accountability_leg.md#accountability-m) · [一个](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [可审计性](../../definitions/transparency_and_audit.md#auditability) · [氧](../../definitions/transparency_and_audit.md#auditability) · [中号](../../definitions/transparency_and_audit.md#auditability-a) · [一个](../../definitions/transparency_and_audit.md#auditability-a) · [C](../../definitions/transparency_and_audit.md#auditability-c)
+- [可预见性](../../definitions/truth_and_publication.md#foreseeability) · [氧](../../definitions/truth_and_publication.md#foreseeability) · [中号](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [一个](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 </details>
 
@@ -1051,7 +1051,7 @@ flowchart TB
 
 - [可逆性](../../core_05.040_band_continuity.md#reversibility-constitutional) · [氧](../../core_05.040_band_continuity.md#reversibility-constitutional) · [中号](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [一个](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [风险](../../core_05.040_band_continuity.md#risk) · [氧](../../core_05.040_band_continuity.md#risk) · [中号](../../core_05.040_band_continuity.md#risk-a) · [一个](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [可审计性](core_05_band_oversight.md#可审计性) · [氧](core_05_band_oversight.md#可审计性) · [中号](core_05_band_oversight.md#auditability-a) · [一个](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [可审计性](definitions/transparency_and_audit.md#可审计性) · [氧](definitions/transparency_and_audit.md#可审计性) · [中号](definitions/transparency_and_audit.md#auditability-a) · [一个](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -1079,19 +1079,19 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">痕迹</span></strong></summary>
 
 - 上游：原则：第一章 [§13.1.5 权利冲突程序](core_01_b_interaction_interpretation.md#1315-rights-collision-decision-test), [§5 真相](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), [§18 管理纪律下的治理](core_01_c_stewardship_capacity_principles.md#18-受托责任纪律下的治理)， 和 [§20 综合应用](core_01_c_stewardship_capacity_principles.md#20-综合适用)。
-- 阅读： [宪法四联体](core_00_preamble.md#constitutional-tetrad); [两个宪法目标](core_00_preamble.md#two-constitutional-aims) — **芊芊** 和 **连续性**; [权限堆栈和内部层次结构](core_05_band_integrative.md#authority-stack), [论坛家庭，宪法](../../core_05.035_band_accountability.md#forum-family-constitutional), [系统捕获](../../core_05.040_band_continuity.md#system-capture)， 和 [反捕获](../../core_05.040_band_continuity.md#anti-capture) 在 **第五章**。
+- 阅读： [宪法四联体](core_00_preamble.md#constitutional-tetrad); [两个宪法目标](core_00_preamble.md#two-constitutional-aims) — **芊芊** 和 **连续性**; [权限堆栈和内部层次结构](definitions/corpus_and_authority.md#authority-stack), [论坛家庭，宪法](../../core_05.035_band_accountability.md#forum-family-constitutional), [系统捕获](../../core_05.040_band_continuity.md#system-capture)， 和 [反捕获](../../core_05.040_band_continuity.md#anti-capture) 在 **第五章**。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [权限堆栈和内部层次结构](core_05_band_integrative.md#authority-stack) · [氧](core_05_band_integrative.md#authority-stack) · [中号](core_05_band_integrative.md#authority-stack-a) · [一个](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [权限堆栈和内部层次结构](definitions/corpus_and_authority.md#authority-stack) · [氧](definitions/corpus_and_authority.md#authority-stack) · [中号](definitions/corpus_and_authority.md#authority-stack-a) · [一个](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 - [论坛家庭，宪法](../../core_05.035_band_accountability.md#forum-family-constitutional) · [氧](../../core_05.035_band_accountability.md#forum-family-constitutional) · [中号](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [一个](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [C](../../core_05.035_band_accountability.md#forum-family-constitutional-c)
 - [系统捕获](../../core_05.040_band_continuity.md#system-capture) · [氧](../../core_05.040_band_continuity.md#system-capture) · [中号](../../core_05.040_band_continuity.md#system-capture-a) · [一个](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [反捕获](../../core_05.040_band_continuity.md#anti-capture) · [氧](../../core_05.040_band_continuity.md#anti-capture) · [中号](../../core_05.040_band_continuity.md#anti-capture-a) · [一个](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
-- [可审计性](core_05_band_oversight.md#可审计性) · [氧](core_05_band_oversight.md#可审计性) · [中号](core_05_band_oversight.md#auditability-a) · [一个](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [可审计性](definitions/transparency_and_audit.md#可审计性) · [氧](definitions/transparency_and_audit.md#可审计性) · [中号](definitions/transparency_and_audit.md#auditability-a) · [一个](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1135,8 +1135,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
 - [论坛家庭，宪法](../../core_05.035_band_accountability.md#forum-family-constitutional) · [氧](../../core_05.035_band_accountability.md#forum-family-constitutional) · [中号](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [一个](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [C](../../core_05.035_band_accountability.md#forum-family-constitutional-c)
-- [权限堆栈和内部层次结构](core_05_band_integrative.md#authority-stack) · [氧](core_05_band_integrative.md#authority-stack) · [中号](core_05_band_integrative.md#authority-stack-a) · [一个](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [权限堆栈和内部层次结构](definitions/corpus_and_authority.md#authority-stack) · [氧](definitions/corpus_and_authority.md#authority-stack) · [中号](definitions/corpus_and_authority.md#authority-stack-a) · [一个](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1177,7 +1177,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [程序公正](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [氧](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [中号](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [一个](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
+- [程序公正](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [氧](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [中号](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [一个](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [系统捕获](../../core_05.040_band_continuity.md#system-capture) · [氧](../../core_05.040_band_continuity.md#system-capture) · [中号](../../core_05.040_band_continuity.md#system-capture-a) · [一个](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [论坛家庭，宪法](../../core_05.035_band_accountability.md#forum-family-constitutional) · [氧](../../core_05.035_band_accountability.md#forum-family-constitutional) · [中号](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [一个](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [C](../../core_05.035_band_accountability.md#forum-family-constitutional-c)
 
@@ -1212,9 +1212,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [问责制](core_05_apex_accountability_leg.md#accountability) · [氧](core_05_apex_accountability_leg.md#accountability) · [中号](core_05_apex_accountability_leg.md#accountability-m) · [一个](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [可审计性](core_05_band_oversight.md#可审计性) · [氧](core_05_band_oversight.md#可审计性) · [中号](core_05_band_oversight.md#auditability-a) · [一个](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [可竞争性](../../core_05.035_band_accountability.md#contestability) · [氧](../../core_05.035_band_accountability.md#contestability) · [中号](../../core_05.035_band_accountability.md#contestability-a) · [一个](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [问责制](definitions/apex_accountability_leg.md#accountability) · [氧](definitions/apex_accountability_leg.md#accountability) · [中号](definitions/apex_accountability_leg.md#accountability-m) · [一个](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [可审计性](definitions/transparency_and_audit.md#可审计性) · [氧](definitions/transparency_and_audit.md#可审计性) · [中号](definitions/transparency_and_audit.md#auditability-a) · [一个](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [可竞争性](../../definitions/accountability_and_redress.md#contestability) · [氧](../../definitions/accountability_and_redress.md#contestability) · [中号](../../definitions/accountability_and_redress.md#contestability-a) · [一个](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1256,8 +1256,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [问责制](core_05_apex_accountability_leg.md#accountability) · [氧](core_05_apex_accountability_leg.md#accountability) · [中号](core_05_apex_accountability_leg.md#accountability-m) · [一个](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [程序公正](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [氧](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [中号](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [一个](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
+- [问责制](definitions/apex_accountability_leg.md#accountability) · [氧](definitions/apex_accountability_leg.md#accountability) · [中号](definitions/apex_accountability_leg.md#accountability-m) · [一个](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [程序公正](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [氧](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [中号](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [一个](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [系统捕获](../../core_05.040_band_continuity.md#system-capture) · [氧](../../core_05.040_band_continuity.md#system-capture) · [中号](../../core_05.040_band_continuity.md#system-capture-a) · [一个](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>

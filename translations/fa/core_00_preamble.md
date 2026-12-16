@@ -42,11 +42,11 @@
 
 **پرسش نخست:** نظام در این پرسش شکست می‌خورد اگر هر یک از رفتارهای زیر پاداش نگیرد یا آشکارا یا پنهانی مجازات شود:
 
-- گزارش با حسن نیتِ یک مشکل ([گزارش‌دهی حمایت‌شده (افشاگری)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing))
+- گزارش با حسن نیتِ یک مشکل ([گزارش‌دهی حمایت‌شده (افشاگری)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - اعتراض به یک تصمیم
 - نپذیرفتنِ مشارکت در تخلف ([فصل یک §17.5 وظیفهٔ مقاومت](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-مجازات می‌تواند کنارگذاشتن، تلافی ([تلافی علیه گزارش‌دهی حمایت‌شده و مداخله در دسترسی](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)) یا فرسوده‌کردن باشد.
+مجازات می‌تواند کنارگذاشتن، تلافی ([تلافی علیه گزارش‌دهی حمایت‌شده و مداخله در دسترسی](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) یا فرسوده‌کردن باشد.
 
 **پرسش دوم:** نظام در این پرسش شکست می‌خورد اگر هر یک از این رفتارها آشکارا یا پنهانی سود داشته باشد:
 
@@ -63,7 +63,7 @@
 
 این پرسش‌ها هر کسی را که دربارهٔ آنچه نظام پاداش می‌دهد یا مجازات می‌کند تصمیم می‌گیرد ملزم می‌کنند. این شامل گردانندگان، نهادها و سرپرستانی است که دستمزد، ارتقا، دسترسی، هدف‌ها و رتبه‌بندی‌ها را تعیین می‌کنند. طراحان نظام‌هایی را نیز دربرمی‌گیرد که هوش مصنوعی را آموزش می‌دهند یا بهینه می‌کنند، زیرا هدف‌ها و سیگنال‌های بازخورد آن‌ها دقیقاً به این معنا پاداش‌اند. سرپرستان انسانی و هوش مصنوعی تابع یک معیارند ([فصل یک §17.1 معیار سرپرستی مشترک](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)).
 
-فصل یک این پرسش‌ها را به قواعد مشوق‌ها تبدیل می‌کند: [فصل یک §19.1.1 مشوق‌ها باید چه کنند](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) پشتوانهٔ پرسش نخست است و [فصل یک §19.1.2 مشوق‌ها نباید چه کنند](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) پشتوانهٔ پرسش دوم. با سنجش آنچه واقعاً رخ می‌دهد پاسخ دهید، نه با پذیرفتن ادعاها. [هم‌سویی مشوق‌ها](core_05_band_integrative.md#incentive-alignment) و [واگرایی شاخص جانشین](core_05_band_oversight.md#proxy-divergence) چگونگی را می‌گویند و [**منافع مادی**](#material-stake) تعیین می‌کند بررسی تا چه اندازه دقیق باشد. چهار وظیفهٔ بخش ۱ پاسخ‌ها را صادقانه نگه می‌دارند.
+فصل یک این پرسش‌ها را به قواعد مشوق‌ها تبدیل می‌کند: [فصل یک §19.1.1 مشوق‌ها باید چه کنند](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) پشتوانهٔ پرسش نخست است و [فصل یک §19.1.2 مشوق‌ها نباید چه کنند](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) پشتوانهٔ پرسش دوم. با سنجش آنچه واقعاً رخ می‌دهد پاسخ دهید، نه با پذیرفتن ادعاها. [هم‌سویی مشوق‌ها](definitions/markets_incentives_innovation.md#incentive-alignment) و [واگرایی شاخص جانشین](definitions/materiality_and_scrutiny.md#proxy-divergence) چگونگی را می‌گویند و [**منافع مادی**](#material-stake) تعیین می‌کند بررسی تا چه اندازه دقیق باشد. چهار وظیفهٔ بخش ۱ پاسخ‌ها را صادقانه نگه می‌دارند.
 
 ### 1. مدل
 
@@ -81,7 +81,7 @@
 - <a id="flourishing"></a>**شکوفایی** — بهزیستی حس‌مند پایدار از راه حقیقت، ایمنی، اعتمادپذیری و عاملیت معنادار
 - <a id="continuity"></a>**پیوستگی** — پایداری افق بلند، ماندگاری، تاب‌آوری و بهزیستی بوم‌شناختی
 
-آن هدف‌ها باید با هم دنبال شوند، همیشه درون قیدهای اصول غیرقابل‌مذاکره و حمایت‌های حقوق مقرر در این قانون اساسی. [**چهارگانهٔ قانون اساسی**](#constitutional-tetrad) حاکم است بر اینکه آن پیگیری چگونه مشروع می‌ماند: **مشارکت**، **نظارت**، **پاسخگویی** و **به‌هنگامی** مقیاس‌شده با [**منافع مادی**](#material-stake). تعریف‌های الزام‌آور پاهای چهارگانه و هدف‌های قانون اساسی در فصل پنجم زندگی می‌کنند: [مشارکت](core_05_apex_participation_leg.md#participation-constitutional)، [نظارت](core_05_apex_oversight_leg.md#oversight-constitutional)، [پاسخگویی](core_05_apex_accountability_leg.md#accountability)، [به‌هنگامی](core_05_apex_timeliness_leg.md#timeliness-constitutional)، [شکوفایی](core_05_apex_flourishing_aim.md#flourishing-constitutional) و [پیوستگی](core_05_apex_continuity_aim.md#continuity-aim-constitutional).
+آن هدف‌ها باید با هم دنبال شوند، همیشه درون قیدهای اصول غیرقابل‌مذاکره و حمایت‌های حقوق مقرر در این قانون اساسی. [**چهارگانهٔ قانون اساسی**](#constitutional-tetrad) حاکم است بر اینکه آن پیگیری چگونه مشروع می‌ماند: **مشارکت**، **نظارت**، **پاسخگویی** و **به‌هنگامی** مقیاس‌شده با [**منافع مادی**](#material-stake). تعریف‌های الزام‌آور پاهای چهارگانه و هدف‌های قانون اساسی در فصل پنجم زندگی می‌کنند: [مشارکت](definitions/apex_participation_leg.md#participation-constitutional)، [نظارت](definitions/apex_oversight_leg.md#oversight-constitutional)، [پاسخگویی](definitions/apex_accountability_leg.md#accountability)، [به‌هنگامی](definitions/apex_timeliness_leg.md#timeliness-constitutional)، [شکوفایی](definitions/apex_flourishing_aim.md#flourishing-constitutional) و [پیوستگی](definitions/apex_continuity_aim.md#continuity-aim-constitutional).
 
 <a id="2-measurements-overview"></a>
 
@@ -96,19 +96,19 @@
 
 سنجش بر پایهٔ این قانون اساسی [**دو پرسش بنیادین**](#two-fundamental-questions) را دربارهٔ آنچه نظام‌ها واقعاً انجام می‌دهند مطرح می‌کند، نه آنچه ادعا می‌کنند. اندازه‌گیری‌ها نمره برای خودشان نیستند؛ ابزارهایی برای تضمین پیامدهای پایدار، تاب‌آور و مهربان هم‌راستا با بهزیستی حس‌مندان و سلامت بوم‌شناختی زمین‌اند. این تکلیف از راه [دو هدف قانون اساسی](#two-constitutional-aims) صورت الزام‌آور می‌یابد: **شکوفایی** و **پیوستگی**.
 
-اندازه‌گیری‌ها باید به آن هدف‌ها و به حمایت‌های حقوق مقرر در این قانون اساسی ردگیری‌پذیر بمانند. توان عملیاتی خام، بهره‌برداری، شمار نیرو، درآمد، تأخیر پاسخ یا دیگر جانشین‌های راحت نمی‌توانند جای عملکرد قانون اساسی را بگیرند جایی که [واگرایی شاخص جانشین](core_05_band_oversight.md#proxy-divergence) پیش‌بینی‌پذیر است.
+اندازه‌گیری‌ها باید به آن هدف‌ها و به حمایت‌های حقوق مقرر در این قانون اساسی ردگیری‌پذیر بمانند. توان عملیاتی خام، بهره‌برداری، شمار نیرو، درآمد، تأخیر پاسخ یا دیگر جانشین‌های راحت نمی‌توانند جای عملکرد قانون اساسی را بگیرند جایی که [واگرایی شاخص جانشین](definitions/materiality_and_scrutiny.md#proxy-divergence) پیش‌بینی‌پذیر است.
 
 نمای زیر **رده‌های** اندازه‌گیری را فهرست می‌کند که به [دو هدف قانون اساسی](#two-constitutional-aims) و [چهارگانهٔ قانون اساسی](#constitutional-tetrad) نگاشته شده‌اند. هر رده یک پرسش به زبان ساده و **زیررده‌های** نام‌گذاری‌شده دارد. هر رده به **خانهٔ خانوادهٔ اندازه‌گیری فصل پنجم** پیوند دارد — جایی که جدول خانواده، کاربرد قانون اساسی و مسیر تعریف زندگی می‌کند — و هر زیررده به تعریف قانونی فصل پنجمش پیوند دارد. **اهمیت مادی** ردهٔ اندازه‌گیری جدا نیست. تعیین می‌کند هر ردهٔ زیر با چه نیرویی اعمال شود، بر پایهٔ [**منافع مادی**](#material-stake) — چقدر اثر، وابستگی و خطر در میان است. **عملکرد قانون اساسی** عرضی است — ابزاری برای هر دو هدف. از [جدول تقاطع اندازه‌گیری فصل پنجم](core_05__definitions_home.md#chapter-five-measurement-crosswalk) استفاده کنید تا خانه‌های قانونی را از هر ردهٔ زیر ردگیری کنید.
 
 | رده | پرسش ساده | زیررده‌ها |
 |---|---|---|
-| **[شکوفایی](core_05_apex_flourishing_aim.md#flourishing-measurement-family)** | آیا حس‌مندان واقعاً در زندگی، ایمنی و دسترسی به ضروریات نگه داشته می‌شوند؟ | [بهزیستی](../../core_05.040_band_continuity.md#wellbeing) · [ایمنی، آسیب و خطر](../../core_05.040_band_continuity.md#safety-constraint) · [دسترسی به کف بقا](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
-| **[پیوستگی](core_05_apex_continuity_aim.md#continuity-measurement-family)** | آیا حس‌مندان و نظام‌ها می‌توانند دوام بیاورند — بوم‌شناختی، قابل‌اتکا و از میان شکست؟ | [ردپای بوم‌شناختی و پیش‌شرط‌های محیطی](../../core_05.040_band_continuity.md#ecological-footprint) · [تاب‌آوری، برگشت‌پذیری و خطر سیستمی](../../core_05.040_band_continuity.md#reversibility-constitutional) · [وابستگی و جریان منابع](../../core_05.040_band_continuity.md#dependency) · [پشتیبانی میان‌سیستمی](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[مشارکت](core_05_apex_participation_leg.md#participation-measurement-family)** | آیا حس‌مندان اثرپذیر می‌توانند منصفانه شرکت کنند — صدا، دسترسی، یادگیری و حریم خصوصی؟ | [انصاف، دسترسی و عاملیت](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [حریم خصوصی و مدیریت مسئولانهٔ داده](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
-| **[نظارت](core_05_apex_oversight_leg.md#oversight-measurement-family)** | آیا حس‌مندان می‌توانند ببینند، راستی‌آزمایی کنند و به آنچه نظام‌ها بازنمایی می‌کنند تکیه کنند؟ | [حقیقت و یکپارچگی معرفتی](core_05_band_oversight.md#truth-constitutional-constraint) · [اعتمادپذیری](../../core_05.040_band_continuity.md#trustworthiness) |
-| **[پاسخگویی](core_05_apex_accountability_leg.md#accountability-measurement-family)** | آیا ساختار پاداش، قدرت بازار و جواب‌دهی تکالیف را واقعی نگه می‌دارند؟ | [هم‌راستایی انگیزه و یکپارچگی شاخص جانشین](core_05_band_integrative.md#incentive-alignment) · [ساختار بازار و قابلیت رقابت](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[به‌هنگامی](core_05_apex_timeliness_leg.md#timeliness-measurement-family)** | آیا اختلاف‌ها، اصلاح‌ها و ترمیم‌ها حل می‌شوند وقتی جبران هنوز اهمیت دارد؟ | [حل به‌هنگام](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [انضباط ضدتأخیر و مسیرهای حل](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) |
-| **[عملکرد قانون اساسی](core_05_band_performance.md#performance-measurement-family)** | آیا پیامدهای قانون اساسی با کارایی و بدون اتلاف بی‌فایده تحویل می‌شوند؟ | [کارایی قانون اساسی](../../core_05.040_band_continuity.md#constitutional-efficiency) · [بار قابل‌اجتناب](../../core_05.040_band_continuity.md#avoidable-burden) · [ظرفیت مولد](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
+| **[شکوفایی](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | آیا حس‌مندان واقعاً در زندگی، ایمنی و دسترسی به ضروریات نگه داشته می‌شوند؟ | [بهزیستی](../../core_05.040_band_continuity.md#wellbeing) · [ایمنی، آسیب و خطر](../../core_05.040_band_continuity.md#safety-constraint) · [دسترسی به کف بقا](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
+| **[پیوستگی](definitions/apex_continuity_aim.md#continuity-measurement-family)** | آیا حس‌مندان و نظام‌ها می‌توانند دوام بیاورند — بوم‌شناختی، قابل‌اتکا و از میان شکست؟ | [ردپای بوم‌شناختی و پیش‌شرط‌های محیطی](../../core_05.040_band_continuity.md#ecological-footprint) · [تاب‌آوری، برگشت‌پذیری و خطر سیستمی](../../core_05.040_band_continuity.md#reversibility-constitutional) · [وابستگی و جریان منابع](../../core_05.040_band_continuity.md#dependency) · [پشتیبانی میان‌سیستمی](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
+| **[مشارکت](definitions/apex_participation_leg.md#participation-measurement-family)** | آیا حس‌مندان اثرپذیر می‌توانند منصفانه شرکت کنند — صدا، دسترسی، یادگیری و حریم خصوصی؟ | [انصاف، دسترسی و عاملیت](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [حریم خصوصی و مدیریت مسئولانهٔ داده](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[نظارت](definitions/apex_oversight_leg.md#oversight-measurement-family)** | آیا حس‌مندان می‌توانند ببینند، راستی‌آزمایی کنند و به آنچه نظام‌ها بازنمایی می‌کنند تکیه کنند؟ | [حقیقت و یکپارچگی معرفتی](definitions/truth_and_publication.md#truth-constitutional-constraint) · [اعتمادپذیری](../../core_05.040_band_continuity.md#trustworthiness) |
+| **[پاسخگویی](definitions/apex_accountability_leg.md#accountability-measurement-family)** | آیا ساختار پاداش، قدرت بازار و جواب‌دهی تکالیف را واقعی نگه می‌دارند؟ | [هم‌راستایی انگیزه و یکپارچگی شاخص جانشین](definitions/markets_incentives_innovation.md#incentive-alignment) · [ساختار بازار و قابلیت رقابت](../../core_05.035_band_accountability.md#market-structure-constitutional) |
+| **[به‌هنگامی](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | آیا اختلاف‌ها، اصلاح‌ها و ترمیم‌ها حل می‌شوند وقتی جبران هنوز اهمیت دارد؟ | [حل به‌هنگام](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [انضباط ضدتأخیر و مسیرهای حل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[عملکرد قانون اساسی](definitions/apex_constitutional_performance.md#performance-measurement-family)** | آیا پیامدهای قانون اساسی با کارایی و بدون اتلاف بی‌فایده تحویل می‌شوند؟ | [کارایی قانون اساسی](../../core_05.040_band_continuity.md#constitutional-efficiency) · [بار قابل‌اجتناب](../../core_05.040_band_continuity.md#avoidable-burden) · [ظرفیت مولد](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 این رده‌های اندازه‌گیری نشان می‌دهند چه چیزی اهمیت دارد — اما به‌تنهایی هر عدد، فرمول تأمین مالی، قاعدهٔ واسط، فهرست تسهیل، سنجهٔ فنی یا طراحی ارزیابی را تعیین نمی‌کنند. فقط وقتی الزام‌آور می‌شوند که فصلی مشخص یا سندی پذیرفته‌شده صریحاً آن‌ها را بخواهد.
 
@@ -140,7 +140,7 @@
 - **سوابق ردپا** ([فصل یازدهم](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — هرگاه رفتار یا آسیب از نظر قانون اساسی اهمیت داشته باشد، واقعیت‌های راستی‌آزمایی‌شده را در پرونده‌های رسمی مشارکت یا نقض ثبت کنید؛ شایعه و شهرت کافی نیست.
 - **اصلاح و جبران** ([فصل سیزدهم §5.1 (*جبران و اصلاح*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — شکست زیربنایی را اصلاح کنید و برای آسیب‌دیدگان تصدیق، ترمیم، بازگردانی یا غرامت متناسب فراهم کنید.
 - **بازبینی انجمن** ([فصل پانزدهم](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture))
-  - اختلاف‌های عادی درون نظام‌های ازپیش‌مجاز نخست مسیر اعتراض منتشرشدهٔ [مشارکت سیستمی طرف‌های اثرپذیر](../../core_05.055_band_participation.md#stakeholder-status-and-weight) را به‌کار می‌گیرند
+  - اختلاف‌های عادی درون نظام‌های ازپیش‌مجاز نخست مسیر اعتراض منتشرشدهٔ [مشارکت سیستمی طرف‌های اثرپذیر](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) را به‌کار می‌گیرند
   - اگر آن مسیر هنوز مورد اعتراض، غایب، تسخیرشده، یا ناتوان از دادن جبران باشد، بر پایهٔ منافع اولیه از راه مجمع‌های تحت نظارت مسیر بدهید
   - آن مجمع‌ها شاهد، انتقال مشروع، و ساعت‌های به‌هنگام را زیر **اصل XXVI-C** (*حل به‌هنگام و کف ضدتأخیر*) پشتیبانی می‌کنند
 
@@ -151,21 +151,21 @@
 
 حکمرانی برای برآوردن [**چهارگانهٔ قانون اساسی**](#constitutional-tetrad) زیر قانون اساسی ما دو لایهٔ مرتبط اما متمایز دارد:
 
-- [**لایهٔ قرارداد قانون اساسی**](core_05_band_integrative.md#constitutional-contract-layer) بر مجوز خودِ قدرت حکمرانی حاکم است — چه کسی می‌تواند حکمرانی کند، با چه سازوکار مشروعیت، و زیر چه گستره و شروط ماندگار.
-- [**مشارکت سیستمی طرف‌های اثرپذیر**](../../core_05.055_band_participation.md#stakeholder-status-and-weight) بر مشارکت، نمایندگی، قابلیت اعتراض، و [فرایند عادلانه](../../core_05.035_band_accountability.md#due-process-constitutional) بدهکار به حس‌مندانی حاکم است که نظام‌ها، نهادها و حوزه‌های تصمیم محدود ازپیش‌مجاز بر آن‌ها اثر مادی دارند.
+- [**لایهٔ قرارداد قانون اساسی**](definitions/corpus_and_authority.md#constitutional-contract-layer) بر مجوز خودِ قدرت حکمرانی حاکم است — چه کسی می‌تواند حکمرانی کند، با چه سازوکار مشروعیت، و زیر چه گستره و شروط ماندگار.
+- [**مشارکت سیستمی طرف‌های اثرپذیر**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) بر مشارکت، نمایندگی، قابلیت اعتراض، و [فرایند عادلانه](../../definitions/accountability_and_redress.md#due-process-constitutional) بدهکار به حس‌مندانی حاکم است که نظام‌ها، نهادها و حوزه‌های تصمیم محدود ازپیش‌مجاز بر آن‌ها اثر مادی دارند.
 
 این لایه‌ها ممکن است در عمل همپوشانی کنند. آن همپوشانی آن‌ها را یکی نمی‌کند. مشارکت در سطح طرف‌های اثرپذیر در نظام‌های ازپیش‌مجاز جایگزین مجوز قانون اساسی نیست. مسیر اعتراض منتشرشده، رأی مشارکت، یا نمرهٔ اعتماد به‌تنهایی تعیین نمی‌کند چه کسی می‌تواند حکمرانی کند.
 
 اعتراض‌پذیری در لایهٔ مشارکت، گام نخست معمول اختلاف‌ها در سامانه‌های ازپیش‌مجاز است: sentientهای متأثر ابتدا از مسیر اعتراض منتشرشده استفاده می‌کنند. [بازبینی مستقل انجمن](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture) جای آن مسیر را نمی‌گیرد و مسیر نیز جای بازبینی انجمن را نمی‌گیرد، وقتی اختلاف همچنان محل اعتراض است، مسیر وجود ندارد یا تصرف شده، یا نمی‌تواند جبران لازم را اعطا کند. [ترتیب‌بندی اختلاف](../../core_15.000_forum.md#dispute-sequencing) در فصل پانزدهم زمان برعهده‌گرفتن ارجاع به انجمن را بیان می‌کند.
 
-مجوز قانون اساسی نیز تکالیف بدهکار زیر لایهٔ [مشارکت سیستمی طرف‌های اثرپذیر](../../core_05.055_band_participation.md#stakeholder-status-and-weight) را پاک نمی‌کند. آن تکالیف هنوز شامل مشارکت، نمایندگی، [قابلیت اعتراض](../../core_05.035_band_accountability.md#contestability) و [فرایند عادلانه](../../core_05.035_band_accountability.md#due-process-constitutional) برای حس‌مندانی است که نظام‌ها، نهادها و حوزه‌های تصمیم محدود ازپیش‌مجاز بر آن‌ها اثر مادی دارند.
+مجوز قانون اساسی نیز تکالیف بدهکار زیر لایهٔ [مشارکت سیستمی طرف‌های اثرپذیر](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) را پاک نمی‌کند. آن تکالیف هنوز شامل مشارکت، نمایندگی، [قابلیت اعتراض](../../definitions/accountability_and_redress.md#contestability) و [فرایند عادلانه](../../definitions/accountability_and_redress.md#due-process-constitutional) برای حس‌مندانی است که نظام‌ها، نهادها و حوزه‌های تصمیم محدود ازپیش‌مجاز بر آن‌ها اثر مادی دارند.
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. اصول، تعریف‌ها و حقوق
 
 *به زبان ساده: فصل‌های یکم تا ششم مالک ارزش‌ها، چگونه واژه‌ها ساخته و سنجیده می‌شوند، فرهنگ لغت، و کف حقوق‌اند؛ فصل‌های بعدی باید آن خانه‌ها را احترام کنند، نه آرام جابه‌جا کنند.*
 
-بخش‌های **4 تا 7** **فهرست مثبت مالکان** این قانون اساسی‌اند: هر بلوک حوزهٔ ماهوی را نام می‌گذارد که فصلش (یا پیکرهٔ همراه) مالک آن است و چه می‌سازد. ادعاهای مالک یک‌خطی الزام‌آور نیز در گشایش هر فصل شماره‌دار ظاهر می‌شوند. لایه‌های دیگر می‌توانند به مالک اشاره کنند — نباید آرام بازنویسی یا جابه‌جایش کنند؛ آن انضباط عدم‌جابه‌جایی زیر [پشتهٔ اختیار و سلسله‌مراتب درونی](core_05_band_integrative.md#authority-stack) زندگی می‌کند.
+بخش‌های **4 تا 7** **فهرست مثبت مالکان** این قانون اساسی‌اند: هر بلوک حوزهٔ ماهوی را نام می‌گذارد که فصلش (یا پیکرهٔ همراه) مالک آن است و چه می‌سازد. ادعاهای مالک یک‌خطی الزام‌آور نیز در گشایش هر فصل شماره‌دار ظاهر می‌شوند. لایه‌های دیگر می‌توانند به مالک اشاره کنند — نباید آرام بازنویسی یا جابه‌جایش کنند؛ آن انضباط عدم‌جابه‌جایی زیر [پشتهٔ اختیار و سلسله‌مراتب درونی](definitions/corpus_and_authority.md#authority-stack) زندگی می‌کند.
 
 فصل‌های **یکم تا ششم** ارزش‌ها، واژگان، ماشین راستی‌آزمایی، و کف حقوقی را می‌دهند که هرچه بعد می‌آید باید احترام کند — از جمله [زنجیره‌های عملی فرایندهای کلیدی](#5-key-practical-process-pipelines) در بخش 5، فصل‌های حکمرانی و مسیر تغییر در بخش 6، و [پیکرهٔ اجرای همراه](#7-companion-implementation-corpus) در بخش 7.
 
@@ -193,7 +193,7 @@
 
 **فصل پنجم — تعریف‌های بنیادین** ([`core_05__definitions_home.md`](core_05__definitions_home.md#chapter-five-foundational-definitions))
 
-- **مالک چیست:** پشتهٔ تعریف قانونی را می‌دهد — نوارهای نظارت، مشارکت، پاسخگویی، پیوستگی و یکپارچه — به‌علاوهٔ [پشتهٔ اختیار و سلسله‌مراتب درونی](core_05_band_integrative.md#authority-stack)، [پیکره](core_05_band_integrative.md#corpus)، و قواعد مرزی مرتبط.
+- **مالک چیست:** پشتهٔ تعریف قانونی را می‌دهد — نوارهای نظارت، مشارکت، پاسخگویی، پیوستگی و یکپارچه — به‌علاوهٔ [پشتهٔ اختیار و سلسله‌مراتب درونی](definitions/corpus_and_authority.md#authority-stack)، [پیکره](definitions/corpus_and_authority.md#corpus)، و قواعد مرزی مرتبط.
 - **چه می‌سازد:** واژگان دقیق قانون اساسی برای تفسیر، حسابرسی و داوری. **پشتهٔ تعریف** است، نه کف حقوق؛ حقوق الزام‌آور در فصل ششم زندگی می‌کنند. مسیر حوزهٔ مالک برای کل سند در همین فهرست دیباچه زندگی می‌کند (بخش‌های 4–7).
 
 **فصل ششم — حقوق بنیادین** ([بخش الف](core_06_rights_part_a.md) · [بخش ب](core_06_rights_part_b.md) · [بخش ج](core_06_rights_part_c.md) · [بخش د](core_06_rights_part_d.md))
@@ -258,7 +258,7 @@
   - چگونه امور انتقال یا ادغام می‌شوند
   - چگونه قواعد ضدخودداوری مانع می‌شوند مجمع‌های تسخیرشده تنها خانهٔ نهایی باشند
   - ساعت‌ها زیر **اصل XXV-C** (*حل به‌هنگام و کف ضدتأخیر*) مانع می‌شوند پرونده‌ها آن‌قدر حل‌نشده بمانند که جبران دیگر اهمیت نداشته باشد
-- **چه می‌سازد:** **یافته‌های راستی‌آزمایی‌شده** که ممکن است سوابق ردپا را باز یا به‌روز کنند، به‌علاوهٔ مسیرگذاری مشروع به‌سوی جبران و [حل به‌هنگام](../../core_05.035_band_accountability.md#timely-resolution-constitutional). مجمع‌ها بر زنجیره نظارت می‌کنند؛ جای اندازه‌گیری ردپای فصل هشتم را نمی‌گیرند.
+- **چه می‌سازد:** **یافته‌های راستی‌آزمایی‌شده** که ممکن است سوابق ردپا را باز یا به‌روز کنند، به‌علاوهٔ مسیرگذاری مشروع به‌سوی جبران و [حل به‌هنگام](../../definitions/accountability_and_redress.md#timely-resolution-constitutional). مجمع‌ها بر زنجیره نظارت می‌کنند؛ جای اندازه‌گیری ردپای فصل هشتم را نمی‌گیرند.
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 چگونه زنجیرهٔ کامل به هم می‌نشیند
@@ -286,8 +286,8 @@
 
 **فصل دوازدهم — قرارداد قانون اساسی، مشروعیت و مدیریت مسئولانه** ([`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
-- **مالک چیست:** مالک [**لایهٔ قرارداد قانون اساسی**](core_05_band_integrative.md#constitutional-contract-layer) است — چه کسی می‌تواند حکمرانی کند، با چه سازوکار مشروعیت، زیر چه گستره و شروط ماندگار، و با چه خصلت مدیریت مسئولانه باید نگه داشته شود.
-- **چه می‌سازد:** الزامات مجوز و مشروعیت متمایز از [**مشارکت سیستمی طرف‌های اثرپذیر**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) در نظام‌های ازپیش‌مجاز — قواعد خودِ قدرت حکمرانی، نه فقط مشارکت درون آن.
+- **مالک چیست:** مالک [**لایهٔ قرارداد قانون اساسی**](definitions/corpus_and_authority.md#constitutional-contract-layer) است — چه کسی می‌تواند حکمرانی کند، با چه سازوکار مشروعیت، زیر چه گستره و شروط ماندگار، و با چه خصلت مدیریت مسئولانه باید نگه داشته شود.
+- **چه می‌سازد:** الزامات مجوز و مشروعیت متمایز از [**مشارکت سیستمی طرف‌های اثرپذیر**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) در نظام‌های ازپیش‌مجاز — قواعد خودِ قدرت حکمرانی، نه فقط مشارکت درون آن.
 
 **فصل سیزدهم — عدم‌عقب‌گرد** ([`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity))
 
@@ -321,7 +321,7 @@
 - **[corpus_institutions](../../corpus_institutions.md)** — تشکیل نهادی، حکمرانی، نظارت، تناسب، و انضباط انحلال.
 - **[corpus_forum](../../corpus_forum.md)** — عملیات مجمع: تشکیل هیئت، کناره‌گیری، خطوط بازبینی، جزئیات مسیرگذاری، و پشتیبانی استنادی.
 
-وقتی پذیرنده‌ای آن‌ها را به‌طور معتبر زیر [فصل شانزدهم](../../core_20.000_incorporation.md) ادغام کند، این پرونده‌ها به‌عنوان متن اجرا درون گسترهٔ پذیرش الزام می‌آورند. معنای قانون اساسی حس‌مندان هنوز کنترل می‌کند — آن‌ها فصل‌های بالا را **اجرا می‌کنند، تنگ نمی‌کنند**. قفل ویرایش، زنجیره‌های نگهداری، و قاعدهٔ منع ناهم‌راستایی خاموش متن پذیرفته‌شده را به آنچه واقعاً تصویب شد ردگیری‌پذیر نگه می‌دارند. فهرست قانونی و قواعد مرز در [فصل پنجم — پیکره](core_05_band_integrative.md#corpus) زندگی می‌کنند.
+وقتی پذیرنده‌ای آن‌ها را به‌طور معتبر زیر [فصل شانزدهم](../../core_20.000_incorporation.md) ادغام کند، این پرونده‌ها به‌عنوان متن اجرا درون گسترهٔ پذیرش الزام می‌آورند. معنای قانون اساسی حس‌مندان هنوز کنترل می‌کند — آن‌ها فصل‌های بالا را **اجرا می‌کنند، تنگ نمی‌کنند**. قفل ویرایش، زنجیره‌های نگهداری، و قاعدهٔ منع ناهم‌راستایی خاموش متن پذیرفته‌شده را به آنچه واقعاً تصویب شد ردگیری‌پذیر نگه می‌دارند. فهرست قانونی و قواعد مرز در [فصل پنجم — پیکره](definitions/corpus_and_authority.md#corpus) زندگی می‌کنند.
 
 اصول، تعریف‌ها، حقوق، زنجیره‌های فرایند، حکمرانی، قواعد اصلاح، و اجرای ادغام‌شده باید با هم خوانده شوند تا مقصود حمایتی قانون اساسی حفظ شود.
 

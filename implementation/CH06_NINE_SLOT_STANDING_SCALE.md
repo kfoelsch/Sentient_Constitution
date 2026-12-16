@@ -8,7 +8,7 @@
 
 **Constitutional guardrails (summary)**
 
-- **Verified inputs only** (demonstrable Contribution Axis; [Violation Nature](../subcore_03.070_band_accountability_3.md#violation-nature) for the Violation Axis) per [Verified inputs for standing](../subcore_10.020_standing_assessment.md#45-verified-input-gate).
+- **Verified inputs only** (demonstrable Contribution Axis; [Violation Nature](../definitions/standing.md#defa317-violation-nature) for the Violation Axis) per [Verified inputs for standing](../subcore_10.020_standing_assessment.md#45-verified-input-gate).
 - **Constitutional-outcome baseline controls.** Both axes use the unified Subcore 10-D thresholds. Numeric estimates must not count raw efficiency, output, prestige, wealth, utilization, burden shifting, allegations, or disfavored status as impact.
 - **Recency and currentness** apply only at **Question 3** as gate/readiness inputs under [Chapter Eleven §3.1](../core_11.000_contribution_consequences.md#31-recency-and-currentness). They must not alter a Chapter Ten contribution Standing Record, or a Subcore 10-D Contribution Axis slot, LEQU measurement, descriptor, or historical recognition. Any stored recency-weighted `C*` value is legacy interoperability data only and must not derive a slot.
 - **Unresolved** violation findings are **not** time-discounted for standing integration.

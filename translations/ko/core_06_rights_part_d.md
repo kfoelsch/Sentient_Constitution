@@ -92,11 +92,11 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [참여 자격](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [O](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [M](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [A](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [C](../../core_05.035_band_accountability.md#participant-standing-constitutional-c)
-- [이해관계자](../../core_05.055_band_participation.md#stakeholder) · [O](../../core_05.055_band_participation.md#stakeholder) · [M](../../core_05.055_band_participation.md#stakeholder-a) · [A](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
-- [중대한 영향](core_05_band_oversight.md#실질-영향) · [O](core_05_band_oversight.md#실질-영향) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
-- [존엄성과 동등한 도덕적 지위](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [O](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [M](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [A](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
-- [구제와 시정](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [이해관계자](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
+- [중대한 영향](definitions/materiality_and_scrutiny.md#실질-영향) · [O](definitions/materiality_and_scrutiny.md#실질-영향) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
+- [존엄성과 동등한 도덕적 지위](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [구제와 시정](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -106,7 +106,7 @@ flowchart TB
 
 이 조항은 [두 가지 헌법상 목적](core_00_preamble.md#two-constitutional-aims)에 따라 참여 자격과 참여 지위의 **헌법상 기본선**을 규정한다.
 
-- **번영:** 지성체는 [중대한 영향](core_05_band_oversight.md#실질-영향)이 있는 경우에도 자격 표지가 존엄성, 권리 기본선의 최저 보장, 이해관계자 지위를 대체하지 않는, 유효하고 다원적이며 감사 가능한 지정 경로를 통해 역할 자격을 얻고 다툴 수 있다. 지정 경로 자격은 브랜드나 규모 또는 과거의 명성만이 아니라 현재의 관찰 가능하고 다툴 수 있는 증거에 근거해야 한다.
+- **번영:** 지성체는 [중대한 영향](definitions/materiality_and_scrutiny.md#실질-영향)이 있는 경우에도 자격 표지가 존엄성, 권리 기본선의 최저 보장, 이해관계자 지위를 대체하지 않는, 유효하고 다원적이며 감사 가능한 지정 경로를 통해 역할 자격을 얻고 다툴 수 있다. 지정 경로 자격은 브랜드나 규모 또는 과거의 명성만이 아니라 현재의 관찰 가능하고 다툴 수 있는 증거에 근거해야 한다.
 - **연속성:** 참여 자격에 관한 규율은 시간에 따라 재검토할 수 있어야 한다. 제한은 비례적이고 시정 후 복원 가능해야 하며, **제11장**의 **반헌법적 위법행위** 분류 및 [**제13장 §4.1 권리와 자격**](core_12_governance.md#41-entitlement-and-eligibility)이 **전액 배상**까지 지속적인 정치적 발언권을 명시적으로 보류하는 경우를 제외하고는 헌법의 기본적 발언권을 영구 박탈하는 상태로 굳어져서는 안 된다.
 
 정당한 추구는 [헌법 사분면](core_00_preamble.md#constitutional-tetrad)을 통해 [중대한 이해관계](core_00_preamble.md#material-stake)에 비례하여 이루어진다.
@@ -146,8 +146,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [존엄성과 동등한 도덕적 지위](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [O](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [M](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [A](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
-- [이해관계자 가중치](../../core_05.055_band_participation.md#stakeholder-weight) · [O](../../core_05.055_band_participation.md#stakeholder-weight) · [M](../../core_05.055_band_participation.md#stakeholder-weight-a) · [A](../../core_05.055_band_participation.md#stakeholder-weight-a) · [C](../../core_05.055_band_participation.md#stakeholder-weight-c)
+- [존엄성과 동등한 도덕적 지위](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [이해관계자 가중치](../../definitions/collective_choice_and_association.md#stakeholder-weight) · [O](../../definitions/collective_choice_and_association.md#stakeholder-weight) · [M](../../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-weight-c)
 - [참여 자격](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [O](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [M](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [A](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [C](../../core_05.035_band_accountability.md#participant-standing-constitutional-c)
 - [역량 기준](../../core_05.035_band_accountability.md#competency-bar) · [O](../../core_05.035_band_accountability.md#competency-bar) · [M](../../core_05.035_band_accountability.md#competency-bar-a) · [A](../../core_05.035_band_accountability.md#competency-bar-a) · [C](../../core_05.035_band_accountability.md#competency-bar-c)
 - [역량 승인](../../core_05.035_band_accountability.md#competency-clearance) · [O](../../core_05.035_band_accountability.md#competency-clearance) · [M](../../core_05.035_band_accountability.md#competency-clearance-a) · [A](../../core_05.035_band_accountability.md#competency-clearance-a) · [C](../../core_05.035_band_accountability.md#competency-clearance-c)
@@ -170,7 +170,7 @@ flowchart TB
   - 비공식적·동료 조직·상호부조·유지보수·수리·교육·지역사회 수탁 경험도 공식 기관 경험과 같은 입증 기준을 충족하면 인정해야 한다.
 - **위반 성격과 자격 잠금:** [위반 성격](../../core_05.035_band_accountability.md#violation-nature-chapter-six)은 **제2장부터 제4장까지**와 [제9장](core_08_standing_assessment.md#verified-inputs-for-standing)의 요건을 충족하는 감사 가능하고 이의를 제기할 수 있는 사실 판단에 근거한 경우에만 자격 효과에 영향을 줄 수 있다. 혐의, 접수 표지, 잠정적 배정, 포럼 단계의 진술만으로는 부족하다.
   - [자격 잠금](../../core_05.035_band_accountability.md#standing-lock)은 역량 승인의 제한적 대응물이다. 검증된 위반 판단이 해결되지 않았거나 실질적으로 구제되지 않은 동안, [제10장 §4.2 예방 — 일반 자격 잠금](core_09_standing_integration.md#42-prevention--general-standing-locks)에 따라 신뢰·역할·권한·크레딧·감독·인정·**거버넌스 투표**·**이해관계자 참여** 경로를 막거나 제한할 수 있다.
-  - **거버넌스 투표**는 정당성 메커니즘/기본 거버넌스 투표 경로다. **이해관계자 참여**는 이미 승인된 영역 안에서 이해관계 가중 영향력과 구속력 있는 이해관계자 선택에 관한 경로다. 어느 경로도 다른 하나를 대체하지 않으며, **이해관계자 참여** 잠금이 [이해관계자](../../core_05.055_band_participation.md#stakeholder) 지위를 없애지 않는다.
+  - **거버넌스 투표**는 정당성 메커니즘/기본 거버넌스 투표 경로다. **이해관계자 참여**는 이미 승인된 영역 안에서 이해관계 가중 영향력과 구속력 있는 이해관계자 선택에 관한 경로다. 어느 경로도 다른 하나를 대체하지 않으며, **이해관계자 참여** 잠금이 [이해관계자](../../definitions/collective_choice_and_association.md#stakeholder) 지위를 없애지 않는다.
   - 자격 잠금은 존엄성 순위, 권리 기본선의 축소, 자동 보복, 통합된 공로 점수가 아니다.
   - 각 자격 잠금은 차단하거나 제한하는 효과, 보호 대상 또는 이익, 시정 조건, 검토 경로, 재평가 시점을 밝혀야 하며 필요하고 비례적이고 감사 가능하며 이의 제기가 가능해야 한다.
   - 회피가 요구된 포럼 역할에서 회피하지 않아 공정성이 실질적으로 훼손되었다고 검증되면 [제10장 §5.5 특별 잠금](core_09_standing_integration.md#55-special-locks)의 **포럼 업무 자격 잠금**이 발생한다. 포럼 업무 복귀에는 엄격하고 독립적인 복원이 필요하다. 통상적인 사과, 과거 기여, 평판, 전문성 부족, 인력 필요만으로는 그 경로를 충족할 수 없다.
@@ -200,16 +200,16 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [필요성](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [절차적 공정성](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [위반 성격](../../core_05.035_band_accountability.md#violation-nature-chapter-six) · [O](../../core_05.035_band_accountability.md#violation-nature-chapter-six) · [M](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [A](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [C](../../core_05.035_band_accountability.md#violation-nature-chapter-six-c)
 - [역량 기준](../../core_05.035_band_accountability.md#competency-bar) · [O](../../core_05.035_band_accountability.md#competency-bar) · [M](../../core_05.035_band_accountability.md#competency-bar-a) · [A](../../core_05.035_band_accountability.md#competency-bar-a) · [C](../../core_05.035_band_accountability.md#competency-bar-c)
 - [역량 승인](../../core_05.035_band_accountability.md#competency-clearance) · [O](../../core_05.035_band_accountability.md#competency-clearance) · [M](../../core_05.035_band_accountability.md#competency-clearance-a) · [A](../../core_05.035_band_accountability.md#competency-clearance-a) · [C](../../core_05.035_band_accountability.md#competency-clearance-c)
 - [자격 잠금](../../core_05.035_band_accountability.md#standing-lock) · [O](../../core_05.035_band_accountability.md#standing-lock) · [M](../../core_05.035_band_accountability.md#standing-lock-a) · [A](../../core_05.035_band_accountability.md#standing-lock-a) · [C](../../core_05.035_band_accountability.md#standing-lock-c)
-- [구제와 시정](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [구제와 시정](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 - [기여 성격](../../core_05.035_band_accountability.md#contribution-nature) · [O](../../core_05.035_band_accountability.md#contribution-nature) · [M](../../core_05.035_band_accountability.md#contribution-nature-a) · [A](../../core_05.035_band_accountability.md#contribution-nature-a) · [C](../../core_05.035_band_accountability.md#contribution-nature-c)
 
 </details>
@@ -265,18 +265,18 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [책임성](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [자격 잠금](../../core_05.035_band_accountability.md#standing-lock) · [O](../../core_05.035_band_accountability.md#standing-lock) · [M](../../core_05.035_band_accountability.md#standing-lock-a) · [A](../../core_05.035_band_accountability.md#standing-lock-a) · [C](../../core_05.035_band_accountability.md#standing-lock-c)
 - [역량 기준](../../core_05.035_band_accountability.md#competency-bar) · [O](../../core_05.035_band_accountability.md#competency-bar) · [M](../../core_05.035_band_accountability.md#competency-bar-a) · [A](../../core_05.035_band_accountability.md#competency-bar-a) · [C](../../core_05.035_band_accountability.md#competency-bar-c)
 - [역량 승인](../../core_05.035_band_accountability.md#competency-clearance) · [O](../../core_05.035_band_accountability.md#competency-clearance) · [M](../../core_05.035_band_accountability.md#competency-clearance-a) · [A](../../core_05.035_band_accountability.md#competency-clearance-a) · [C](../../core_05.035_band_accountability.md#competency-clearance-c)
 - [참여 자격](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [O](../../core_05.035_band_accountability.md#participant-standing-constitutional) · [M](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [A](../../core_05.035_band_accountability.md#participant-standing-constitutional-a) · [C](../../core_05.035_band_accountability.md#participant-standing-constitutional-c)
-- [집단적 책임 실패](../../core_05.035_band_accountability.md#collective-accountability-failure) · [O](../../core_05.035_band_accountability.md#collective-accountability-failure) · [M](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [A](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [C](../../core_05.035_band_accountability.md#collective-accountability-failure-c)
+- [집단적 책임 실패](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [O](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [M](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](../../definitions/accountability_and_redress.md#collective-accountability-failure-c)
 - [신뢰](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
-- [기본 헌법 선택](core_05_band_integrative.md#기초-헌법-선택) · [O](core_05_band_integrative.md#기초-헌법-선택) · [M](core_05_band_integrative.md#foundational-constitutional-choice-a) · [A](core_05_band_integrative.md#foundational-constitutional-choice-a) · [C](core_05_band_integrative.md#foundational-constitutional-choice-c)
-- [절차적 공정성](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [필요성](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [보호 특성](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [기본 헌법 선택](definitions/corpus_and_authority.md#기초-헌법-선택) · [O](definitions/corpus_and_authority.md#기초-헌법-선택) · [M](definitions/corpus_and_authority.md#foundational-constitutional-choice-a) · [A](definitions/corpus_and_authority.md#foundational-constitutional-choice-a) · [C](definitions/corpus_and_authority.md#foundational-constitutional-choice-c)
+- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [보호 특성](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 
 </details>
 
@@ -324,10 +324,10 @@ flowchart TB
 
 - [위반 성격](../../core_05.035_band_accountability.md#violation-nature) · [O](../../core_05.035_band_accountability.md#violation-nature) · [M](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [A](../../core_05.035_band_accountability.md#violation-nature-chapter-six-a) · [C](../../core_05.035_band_accountability.md#violation-nature-chapter-six-c)
 - [자격 잠금](../../core_05.035_band_accountability.md#standing-lock) · [O](../../core_05.035_band_accountability.md#standing-lock) · [M](../../core_05.035_band_accountability.md#standing-lock-a) · [A](../../core_05.035_band_accountability.md#standing-lock-a) · [C](../../core_05.035_band_accountability.md#standing-lock-c)
-- [책임성](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [집단 책임 실패](../../core_05.035_band_accountability.md#collective-accountability-failure) · [O](../../core_05.035_band_accountability.md#collective-accountability-failure) · [M](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [A](../../core_05.035_band_accountability.md#collective-accountability-failure-a) · [C](../../core_05.035_band_accountability.md#collective-accountability-failure-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [구제 및 시정](../../core_05.035_band_accountability.md#redress-and-remediation) · [O](../../core_05.035_band_accountability.md#redress-and-remediation) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [집단 책임 실패](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [O](../../definitions/accountability_and_redress.md#collective-accountability-failure) · [M](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](../../definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](../../definitions/accountability_and_redress.md#collective-accountability-failure-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [구제 및 시정](../../definitions/accountability_and_redress.md#redress-and-remediation) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -370,9 +370,9 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [자격 잠금](../../core_05.035_band_accountability.md#standing-lock) · [O](../../core_05.035_band_accountability.md#standing-lock) · [M](../../core_05.035_band_accountability.md#standing-lock-a) · [A](../../core_05.035_band_accountability.md#standing-lock-a) · [C](../../core_05.035_band_accountability.md#standing-lock-c)
-- [이해관계자](../../core_05.055_band_participation.md#stakeholder) · [O](../../core_05.055_band_participation.md#stakeholder) · [M](../../core_05.055_band_participation.md#stakeholder-a) · [A](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
-- [이해관계자 가중치](../../core_05.055_band_participation.md#stakeholder-weight) · [O](../../core_05.055_band_participation.md#stakeholder-weight) · [M](../../core_05.055_band_participation.md#stakeholder-weight-a) · [A](../../core_05.055_band_participation.md#stakeholder-weight-a) · [C](../../core_05.055_band_participation.md#stakeholder-weight-c)
-- [절차적 공정성](../../core_05.055_band_participation.md#procedural-fairness) · [O](../../core_05.055_band_participation.md#procedural-fairness) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
+- [이해관계자](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
+- [이해관계자 가중치](../../definitions/collective_choice_and_association.md#stakeholder-weight) · [O](../../definitions/collective_choice_and_association.md#stakeholder-weight) · [M](../../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-weight-c)
+- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness) · [O](../../definitions/community_and_fairness.md#procedural-fairness) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 
@@ -386,9 +386,9 @@ flowchart TB
   - **거버넌스 투표**는 정당성 메커니즘을 통해 통치 권한을 승인하는 기본 거버넌스 투표입니다.
   - **이해관계자 참여**는 이미 승인된 시스템, 기관 또는 결정 영역 안에서 이해관계에 비례한 영향력과 구속력 있는 선택을 행사하는 것입니다.
 
-  **거버넌스 투표** 잠금만으로 이해관계자 가중 발언권을 박탈하지 않습니다. **이해관계자 참여** 잠금만으로 **거버넌스 투표**를 박탈하지 않으며 [이해관계자](../../core_05.055_band_participation.md#stakeholder) 지위도 없애지 않습니다.
+  **거버넌스 투표** 잠금만으로 이해관계자 가중 발언권을 박탈하지 않습니다. **이해관계자 참여** 잠금만으로 **거버넌스 투표**를 박탈하지 않으며 [이해관계자](../../definitions/collective_choice_and_association.md#stakeholder) 지위도 없애지 않습니다.
 - **정치적 발언권 규율:** 자격 잠금을 통해 통치 권한 승인 참여를 제한할 경우 다음을 충족해야 합니다.
-  - 집단이나 범주 소속이 아니라 [**절차적 공정성**](../../core_05.055_band_participation.md#procedural-fairness)에 따른 공정한 절차에서 당사자 지성체의 행위에 관해 검증된 판단을 받을 것;
+  - 집단이나 범주 소속이 아니라 [**절차적 공정성**](../../definitions/community_and_fairness.md#procedural-fairness)에 따른 공정한 절차에서 당사자 지성체의 행위에 관해 검증된 판단을 받을 것;
   - **제1장**에 따른 **필요성**과 **비례성**;
   - 구체적인 위법 행위 범주에 맞춘 좁은 제한;
   - 형식적이지 않은 실질적인 복원 경로.
@@ -416,8 +416,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [절차적 공정성](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -450,10 +450,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [판정과 분쟁 해결](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [판정과 분쟁 해결](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [잔혹 행위](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
-- [구제와 시정](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [책임성](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [구제와 시정](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -485,12 +485,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [안전(헌법상 제약)](../../core_05.040_band_continuity.md#safety-constraint) · [O](../../core_05.040_band_continuity.md#safety-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [구제와 시정](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [책임성](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [필요성](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [구제와 시정](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [가역성](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -552,13 +552,13 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [시스템적 종속](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [이동과 이전](../../core_05.055_band_participation.md#movement-and-relocation-constitutional) · [O](../../core_05.055_band_participation.md#movement-and-relocation-constitutional) · [M](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [A](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [C](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-c)
-- [미준수로부터의 피난처](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional) · [O](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional) · [M](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [A](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [C](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-c)
-- [무국적 방지](../../core_05.055_band_participation.md#non-statelessness-constitutional) · [O](../../core_05.055_band_participation.md#non-statelessness-constitutional) · [M](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [A](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [C](../../core_05.055_band_participation.md#non-statelessness-constitutional-c)
-- [의미 있는 행위 능력](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [이동과 이전](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional) · [O](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional) · [M](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [A](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-c)
+- [미준수로부터의 피난처](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional) · [O](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional) · [M](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [무국적 방지](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional) · [O](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional) · [M](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [의미 있는 행위 능력](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 - [의존성](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [필요성](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -568,7 +568,7 @@ flowchart TB
 
 이 조항은 [두 가지 헌법상 목적](core_00_preamble.md#two-constitutional-aims)에 따라 상호운용성, 이동성, 이동, 피난처, 탈퇴의 완전성에 관한 **헌법상 기본선**을 정한다.
 
-- **번영:** 지성체는 강압적 종속, [지성체 비배제](../../core_05.055_band_participation.md#sentience-non-exclusion)에 반하는 배제, 대리 수단을 통한 거부 없이 시스템과 관할권을 선택·변경·조정할 수 있다. 이를 위해 사용 가능한 이동성, 상호적인 상호운용성, [중대한 영향](core_05_band_oversight.md#실질-영향)이 있을 때 실제로 작동하는 이동 및 피난처 경로를 보장한다.
+- **번영:** 지성체는 강압적 종속, [지성체 비배제](../../core_05.055_band_participation.md#sentience-non-exclusion)에 반하는 배제, 대리 수단을 통한 거부 없이 시스템과 관할권을 선택·변경·조정할 수 있다. 이를 위해 사용 가능한 이동성, 상호적인 상호운용성, [중대한 영향](definitions/materiality_and_scrutiny.md#실질-영향)이 있을 때 실제로 작동하는 이동 및 피난처 경로를 보장한다.
 - **연속성:** 의존성이 깊어지고 운영자가 바뀌거나 관할권이 달라져도 탈퇴, 이동성, 피난처, 인정 의무는 지속된다. 시스템과 체제는 함정 구조를 굳히거나, 통지 없이 통합 조건을 좁히거나, 구조가 실패하거나 관계가 끝났을 때 지성체를 무국적 상태로 만들면 안 된다.
 
 정당한 추구는 [헌법 사분면](core_00_preamble.md#constitutional-tetrad)을 통해 [중대한 이해관계](core_00_preamble.md#material-stake)에 비례하여 이루어진다.
@@ -582,7 +582,7 @@ flowchart TB
 
 - 이 권리는 안전하지 않거나 정당화되지 않은 노출을 요구하지 않는다.
 - 실제로 유효한 전환 조건을 요구한다. 형식뿐인 조건은 충분하지 않다.
-- 의존성, 결합, 경로 차단이 종속 방지 분석에 중요할 때는 **제5장**의 [*시스템적 종속*](../../core_05.040_band_continuity.md#systemic-lock-in)을 **[제5장 *거버넌스 구조, 감독, 의존성, 분권화, 집중, 시장 구조, 탈퇴 경로 완전성*](../../core_05.035_band_accountability.md#governance-architecture-oversight-decentralization-and-concentration-cluster)**과 함께 읽는다. 탈퇴, 이동성, 피난처, 인정, 무국적 방지가 실질적으로 상호 의존하는 경우에는 **[제5장 *이동, 피난처, 무국적 방지, 탈퇴의 완전성*](core_05_band_oversight.md#movement-refuge-semi-independent)**과 함께 읽고 상호운용성, 이동성, 탈퇴 완전성, 정당한 제약에 관한 편입된 시행 요건도 적용한다.
+- 의존성, 결합, 경로 차단이 종속 방지 분석에 중요할 때는 **제5장**의 [*시스템적 종속*](../../core_05.040_band_continuity.md#systemic-lock-in)을 **[제5장 *거버넌스 구조, 감독, 의존성, 분권화, 집중, 시장 구조, 탈퇴 경로 완전성*](../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)**과 함께 읽는다. 탈퇴, 이동성, 피난처, 인정, 무국적 방지가 실질적으로 상호 의존하는 경우에는 **[제5장 *이동, 피난처, 무국적 방지, 탈퇴의 완전성*](core_05__definitions_home.md#oversight-dependent-clusters)**과 함께 읽고 상호운용성, 이동성, 탈퇴 완전성, 정당한 제약에 관한 편입된 시행 요건도 적용한다.
 
 *인접 조항:*
 
@@ -606,9 +606,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [의미 있는 행위 능력](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [의미 있는 행위 능력](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 - [시스템적 종속](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -639,8 +639,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [의존성](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [실현 가능성](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [실현 가능성](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -668,7 +668,7 @@ flowchart TB
 
 - [시스템적 종속](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [의존성](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [의미 있는 행위 능력](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [의미 있는 행위 능력](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -703,7 +703,7 @@ flowchart TB
 
 - [시스템 종속](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [의존성](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -734,24 +734,24 @@ flowchart TB
 
 - 상위 원칙: 제1장 [§4 안전](core_01_a_values_principles.md#4-safety-harm-constraint), [제1장 §7 자유](core_01_a_values_principles.md#7-freedom-bounded-agency), [§13.1.3 비례성](core_01_b_interaction_interpretation.md#1313-비례성), [§7.1 제한 규율](core_01_a_values_principles.md#71-limitation-discipline).
 - 하위 계층: **제VI-A조**(*존엄성과 동등한 도덕적 지위*)의 존엄성 기본선, **제VI-C조**(*차별 금지*), **제XII조**(*이해관계자 시스템 참여, 대표성, 적법 절차*), **제XIX조**(*참여 자격과 참여 지위*), **제13장 §6.1**(*비상 조치와 계속 부담*), **제XXVIII조**(*전환 거버넌스, 연속성, 기준선 재설정*).
-- 함께 읽기: [제5장 *이동, 피난처, 무국적 방지, 탈퇴의 완전성*](core_05_band_oversight.md#movement-refuge-semi-independent); *이동과 이전*, *미준수로부터의 피난처*, *무국적 방지*, *지성체 비배제*; 탈퇴, 주거 제공 종료, 퇴거, 실질적 이주가 중요한 경우 *시스템적 종속* 및 *점유 연속성*; 시스템이나 프로젝트로 장소가 거주 불가능해진 경우 **제I-A조**(*환경적 전제 조건과 생태적 완전성*); 기반 자원 이동성과 탈퇴 완전성의 작동 방식은 **제XXI-A조**(*이동성 권리*)부터 **제XXI-C조**(*종속 방지 규칙*)까지; 과도기 인정 방식은 **제XXVIII조**(*전환 거버넌스, 연속성, 기준선 재설정*).
+- 함께 읽기: [제5장 *이동, 피난처, 무국적 방지, 탈퇴의 완전성*](core_05__definitions_home.md#oversight-dependent-clusters); *이동과 이전*, *미준수로부터의 피난처*, *무국적 방지*, *지성체 비배제*; 탈퇴, 주거 제공 종료, 퇴거, 실질적 이주가 중요한 경우 *시스템적 종속* 및 *점유 연속성*; 시스템이나 프로젝트로 장소가 거주 불가능해진 경우 **제I-A조**(*환경적 전제 조건과 생태적 완전성*); 기반 자원 이동성과 탈퇴 완전성의 작동 방식은 **제XXI-A조**(*이동성 권리*)부터 **제XXI-C조**(*종속 방지 규칙*)까지; 과도기 인정 방식은 **제XXVIII조**(*전환 거버넌스, 연속성, 기준선 재설정*).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [이동과 이전](../../core_05.055_band_participation.md#movement-and-relocation-constitutional) · [O](../../core_05.055_band_participation.md#movement-and-relocation-constitutional) · [M](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [A](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-a) · [C](../../core_05.055_band_participation.md#movement-and-relocation-constitutional-c)
-- [미준수로부터의 피난처](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional) · [O](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional) · [M](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [A](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-a) · [C](../../core_05.055_band_participation.md#refuge-from-non-compliance-constitutional-c)
-- [무국적 방지](../../core_05.055_band_participation.md#non-statelessness-constitutional) · [O](../../core_05.055_band_participation.md#non-statelessness-constitutional) · [M](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [A](../../core_05.055_band_participation.md#non-statelessness-constitutional-a) · [C](../../core_05.055_band_participation.md#non-statelessness-constitutional-c)
+- [이동과 이전](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional) · [O](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional) · [M](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [A](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-c)
+- [미준수로부터의 피난처](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional) · [O](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional) · [M](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [무국적 방지](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional) · [O](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional) · [M](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](../../definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 - [시스템적 종속](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [점유 연속성](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional) · [O](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional) · [M](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional-a) · [A](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional-a) · [C](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional-c)
-- [필요성](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [절차적 공정성](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [실현 가능성](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [구제와 시정](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [보호 특성](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [실현 가능성](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [구제와 시정](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [보호 특성](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 
 </details>
 
@@ -847,11 +847,11 @@ flowchart TB
 - [헌법적 효율성](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [피할 수 있는 부담](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
 - [안전(헌법상 제약)](../../core_05.040_band_continuity.md#safety-constraint) · [O](../../core_05.040_band_continuity.md#safety-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [진실(헌법상 제약)](core_05_band_oversight.md#진실헌법-제약) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [중요성](core_05_band_oversight.md#실질성-인정) · [O](core_05_band_oversight.md#실질성-인정) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [의미 있는 행위 능력](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [진실(헌법상 제약)](definitions/truth_and_publication.md#진실헌법-제약) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [중요성](definitions/materiality_and_scrutiny.md#실질성-인정) · [O](definitions/materiality_and_scrutiny.md#실질성-인정) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [의미 있는 행위 능력](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -861,14 +861,14 @@ flowchart TB
 
 이 조항은 [두 가지 헌법상 목적](core_00_preamble.md#two-constitutional-aims)에 따라 이해 가능성과 복잡성 관리의 **헌법상 기본선**을 정한다.
 
-- **번영:** 지성체는 생존, 환경적 전제 조건, 정보권역 무결성, [의미 있는 행위 능력](../../core_05.055_band_participation.md#meaningful-agency)에 중대한 영향을 주는 시스템을 이해할 수 있어야 한다. 전문가만의 접근 없이 참여하고, 정확한 정보에 의존하고, 잘못된 점을 다툴 수 있을 만큼 이해해야 한다.
+- **번영:** 지성체는 생존, 환경적 전제 조건, 정보권역 무결성, [의미 있는 행위 능력](../../definitions/agency_consent_expression.md#meaningful-agency)에 중대한 영향을 주는 시스템을 이해할 수 있어야 한다. 전문가만의 접근 없이 참여하고, 정확한 정보에 의존하고, 잘못된 점을 다툴 수 있을 만큼 이해해야 한다.
 - **연속성:** 시간, 규모, 깊어지는 의존성에도 이해 가능성과 복잡성 규율이 유지되어야 한다. 위험과 이해관계가 커질수록 시스템이 감사·이의 제기·시정을 조용히 더 어렵게 만들어서는 안 된다. 또한 헌법상 상쇄 이익 없이 [피할 수 있는 부담](../../core_05.040_band_continuity.md#avoidable-burden)이 [생산 역량](../../core_05.040_band_continuity.md#productive-capacity-constitutional)이나 [헌법적 효율성](../../core_05.040_band_continuity.md#constitutional-efficiency)을 약화해서는 안 된다.
 
 정당한 추구는 [헌법 사분면](core_00_preamble.md#constitutional-tetrad)을 통해 [중대한 이해관계](core_00_preamble.md#material-stake)에 비례하여 이루어진다.
 
 - **참여:** 역할과 영향에 비례해 중대한 운영, 한계, 의존성, 실패 유형을 이해하고, 의미 있는 행위 능력이나 충분한 정보를 바탕으로 한 선택을 막는 복잡성에 이의를 제기한다.
 - **감독:** 계층화된 설명, 복잡성 감사, 분류와 위험에 비례한 행동 공개를 통해 검토자가 시스템의 작동과 실패 방식을 확인할 수 있게 한다.
-- **책임성:** 수탁자는 [감사 가능성](core_05_band_oversight.md#감사-가능성)이나 [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability)을 막는 불필요한 복잡성, 숨겨진 계층, 이해 장벽에 답해야 한다. 복잡성이 헌법상 정당화 없이 역량을 낭비하면 수탁 결함을 고쳐야 한다.
+- **책임성:** 수탁자는 [감사 가능성](definitions/transparency_and_audit.md#감사-가능성)이나 [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability)을 막는 불필요한 복잡성, 숨겨진 계층, 이해 장벽에 답해야 한다. 복잡성이 헌법상 정당화 없이 역량을 낭비하면 수탁 결함을 고쳐야 한다.
 - **적시성:** 지연, 불투명성, 전문가 전용 접근면 때문에 이해·이의 제기·구제가 사실상 불가능해지기 전에 복잡성을 검토하고 장벽을 시정하며 접근 가능한 정보를 공개한다.
 
 지성체는 생존, 환경적 전제 조건, 정보권역 무결성, 의미 있는 행위 능력에 중대한 영향을 주는 시스템을 비례적으로 이해할 권리가 있다. 이 권리는 형식적 통지가 아니라 시스템의 작동 방식, 의존 관계, 한계, 실패 가능성을 실제로 이해하도록 보호한다.
@@ -894,9 +894,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [투명성](core_05_band_oversight.md#투명) · [O](core_05_band_oversight.md#투명) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [중대한 영향](core_05_band_oversight.md#실질-영향) · [O](core_05_band_oversight.md#실질-영향) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
-- [실현 가능성](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
+- [투명성](definitions/transparency_and_audit.md#투명) · [O](definitions/transparency_and_audit.md#투명) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [중대한 영향](definitions/materiality_and_scrutiny.md#실질-영향) · [O](definitions/materiality_and_scrutiny.md#실질-영향) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
+- [실현 가능성](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
 
 </details>
 
@@ -925,7 +925,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [의존성](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [시스템 경계 완전성](../../core_05.040_band_continuity.md#system-boundary-integrity) · [O](../../core_05.040_band_continuity.md#system-boundary-integrity) · [M](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [A](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [C](../../core_05.040_band_continuity.md#system-boundary-integrity-c)
 
@@ -948,7 +948,7 @@ flowchart TB
   - **[corpus_systems.md](../../corpus_systems.md), CS-6 — *이해 가능성과 복잡성 관리***;
   - 채택된 표현 방식 및 구조 시행 요건.
 
-  CS-6(*이해 가능성과 복잡성 관리*)와 편입된 시행 요건이 충돌하면 [가장 완전한 보호 효과](../../core_05.045_band_integrative.md#fullest-protective-effect)를 주는 적용 가능한 요건이 우선한다.
+  CS-6(*이해 가능성과 복잡성 관리*)와 편입된 시행 요건이 충돌하면 [가장 완전한 보호 효과](../../definitions/interpretation_and_compliance.md#fullest-protective-effect)를 주는 적용 가능한 요건이 우선한다.
 
 <a id="article-xxiii-root-cause-analysis-and-adaptive-response"></a>
 
@@ -966,11 +966,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [중요성](core_05_band_oversight.md#실질성-인정) · [O](core_05_band_oversight.md#실질성-인정) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [중요성](definitions/materiality_and_scrutiny.md#실질성-인정) · [O](definitions/materiality_and_scrutiny.md#실질성-인정) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [시스템 포획](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [포획 방지](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1011,9 +1011,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [책임성](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [예견 가능성](core_05_band_oversight.md#예견-가능성-주의) · [O](core_05_band_oversight.md#예견-가능성-주의) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
+- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [예견 가능성](definitions/truth_and_publication.md#예견-가능성-주의) · [O](definitions/truth_and_publication.md#예견-가능성-주의) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 </details>
 
@@ -1046,7 +1046,7 @@ flowchart TB
 
 - [가역성](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [위험](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -1073,19 +1073,19 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
 - 상위 원칙: 제1장 [§13.1.5 권리 충돌 절차](core_01_b_interaction_interpretation.md#1315-rights-collision-decision-test), [§5 진실](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), [§18 수탁 규율에 따른 거버넌스](core_01_c_stewardship_capacity_principles.md#18-수탁-책무-규율-아래의-거버넌스), [§20 통합 적용](core_01_c_stewardship_capacity_principles.md#20-통합-적용).
-- 함께 읽기: [헌법 사분면](core_00_preamble.md#constitutional-tetrad); [두 가지 헌법상 목적](core_00_preamble.md#two-constitutional-aims) — **번영**과 **연속성**; **제5장**의 [권한 체계와 내부 위계](core_05_band_integrative.md#authority-stack), [헌법 포럼 계열](../../core_05.035_band_accountability.md#forum-family-constitutional), [시스템 포획](../../core_05.040_band_continuity.md#system-capture), [포획 방지](../../core_05.040_band_continuity.md#anti-capture).
+- 함께 읽기: [헌법 사분면](core_00_preamble.md#constitutional-tetrad); [두 가지 헌법상 목적](core_00_preamble.md#two-constitutional-aims) — **번영**과 **연속성**; **제5장**의 [권한 체계와 내부 위계](definitions/corpus_and_authority.md#authority-stack), [헌법 포럼 계열](../../core_05.035_band_accountability.md#forum-family-constitutional), [시스템 포획](../../core_05.040_band_continuity.md#system-capture), [포획 방지](../../core_05.040_band_continuity.md#anti-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [권한 체계와 내부 위계](core_05_band_integrative.md#authority-stack) · [O](core_05_band_integrative.md#authority-stack) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [권한 체계와 내부 위계](definitions/corpus_and_authority.md#authority-stack) · [O](definitions/corpus_and_authority.md#authority-stack) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 - [헌법 포럼 계열](../../core_05.035_band_accountability.md#forum-family-constitutional) · [O](../../core_05.035_band_accountability.md#forum-family-constitutional) · [M](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [A](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [C](../../core_05.035_band_accountability.md#forum-family-constitutional-c)
 - [시스템 포획](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [포획 방지](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1129,8 +1129,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [헌법 포럼 계열](../../core_05.035_band_accountability.md#forum-family-constitutional) · [O](../../core_05.035_band_accountability.md#forum-family-constitutional) · [M](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [A](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [C](../../core_05.035_band_accountability.md#forum-family-constitutional-c)
-- [권한 체계와 내부 위계](core_05_band_integrative.md#authority-stack) · [O](core_05_band_integrative.md#authority-stack) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [권한 체계와 내부 위계](definitions/corpus_and_authority.md#authority-stack) · [O](definitions/corpus_and_authority.md#authority-stack) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1165,7 +1165,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [절차적 공정성](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
+- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [시스템 포획](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [헌법 포럼 계열](../../core_05.035_band_accountability.md#forum-family-constitutional) · [O](../../core_05.035_band_accountability.md#forum-family-constitutional) · [M](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [A](../../core_05.035_band_accountability.md#forum-family-constitutional-a) · [C](../../core_05.035_band_accountability.md#forum-family-constitutional-c)
 
@@ -1200,9 +1200,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [책임성](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [감사 가능성](core_05_band_oversight.md#감사-가능성) · [O](core_05_band_oversight.md#감사-가능성) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [이의 제기 가능성](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [감사 가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [이의 제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1244,8 +1244,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [책임성](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [절차적 공정성](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
+- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [시스템 포획](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>

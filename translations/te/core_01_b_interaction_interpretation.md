@@ -25,20 +25,20 @@
 
 - [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — **భాగస్వామ్యం**, **పర్యవేక్షణ**, **జవాబుదారీతనం**, **కాలానుగుణత**; ఇవి [ప్రాధాన్యమైన భౌతిక ప్రయోజనం](core_00_preamble.md#material-stake) మేరకు స్థాయీకరించబడతాయి
 - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims) — [వికాసం](core_00_preamble.md#flourishing) మరియు [నిరంతరత](core_00_preamble.md#continuity) (రాజ్యాంగంలోని **నిరంతరత లక్ష్యం**; కార్పస్‌లోని ఇతర చోట్ల ఉన్న కార్యాచరణ లేదా ప్రోటోకాల్ నిరంతరతకు భిన్నమైనది)
-- [ప్రాధాన్యమైన భౌతిక ప్రయోజనం](core_00_preamble.md#material-stake) — చతుష్టయ బాధ్యతల కోసం ప్రభావం, ఆధారపడటం, ప్రమాదం స్థాయీకరణ; సమగ్ర భౌతికత ([భౌతికత](../../core_05.050_band_oversight.md#materiality))తో పాటు కింద ఉన్న అధ్యాయం ఐదు అంశాలతో చదవాలి
+- [ప్రాధాన్యమైన భౌతిక ప్రయోజనం](core_00_preamble.md#material-stake) — చతుష్టయ బాధ్యతల కోసం ప్రభావం, ఆధారపడటం, ప్రమాదం స్థాయీకరణ; సమగ్ర భౌతికత ([భౌతికత](../../definitions/materiality_and_scrutiny.md#materiality))తో పాటు కింద ఉన్న అధ్యాయం ఐదు అంశాలతో చదవాలి
 
 **అధ్యాయం ఐదు ప్రాక్సీ నిర్వచనాలు** (O/M/A/C సంతృప్తి — భౌతికంగా సంబంధితమైనప్పుడు అధ్యాయాలు రెండు నుంచి నాలుగు వరకు జాడను అనుసరించాలి):
 
 - [శ్రేయస్సు](../../core_05.040_band_continuity.md#wellbeing) (వికాస లక్ష్యం)
-- [పర్యవేక్షణ](../../core_05.020_apex_oversight_leg.md#oversight), [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability), [సవాలు చేయగల సామర్థ్యం](../../core_05.035_band_accountability.md#contestability), [పాలన](../../core_05.035_band_accountability.md#governance), [వర్గీకరణ స్థాయికి అనుగుణమైన పాలన](core_05_band_oversight.md#వరగకరణ-సకల-పలన)
-- [భౌతికమైనది](core_05_band_oversight.md#భతక), [భౌతిక ప్రభావం](core_05_band_oversight.md#భతక-impact), [భౌతిక ప్రమాదం](core_05_band_oversight.md#భతక-risk), [భౌతికత](../../core_05.050_band_oversight.md#materiality) (విడ్జెట్లు దీనికి **భౌతికత** అని పేరు పెడతాయి), [వ్యవస్థాగత భౌతికత](../../core_05.040_band_continuity.md#systemic-materiality) — సమూహం: [భౌతికత, ప్రభావం, ప్రమాదం, ప్రాక్సీ సమగ్రత](core_05_band_oversight.md#భతకత-పరభవ-పరమద-మరయ-పరతనధ-సమగరత)
+- [పర్యవేక్షణ](../../definitions/apex_oversight_leg.md#oversight), [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability), [సవాలు చేయగల సామర్థ్యం](../../definitions/accountability_and_redress.md#contestability), [పాలన](../../core_05.035_band_accountability.md#governance), [వర్గీకరణ స్థాయికి అనుగుణమైన పాలన](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన)
+- [భౌతికమైనది](definitions/materiality_and_scrutiny.md#భతక), [భౌతిక ప్రభావం](definitions/materiality_and_scrutiny.md#భతక-impact), [భౌతిక ప్రమాదం](definitions/materiality_and_scrutiny.md#భతక-risk), [భౌతికత](../../definitions/materiality_and_scrutiny.md#materiality) (విడ్జెట్లు దీనికి **భౌతికత** అని పేరు పెడతాయి), [వ్యవస్థాగత భౌతికత](../../core_05.040_band_continuity.md#systemic-materiality) — సమూహం: [భౌతికత, ప్రభావం, ప్రమాదం, ప్రాక్సీ సమగ్రత](definitions/materiality_and_scrutiny.md#భతకత-పరభవ-పరమద-మరయ-పరతనధ-సమగరత)
 
 **అధ్యాయం ఐదు §3పై ఆధారపడే ప్రధాన సమూహాలు** (సంయుక్త ఆహ్వాన సమూహాలు — భౌతికంగా సంబంధితమైనప్పుడు అధ్యాయాలు రెండు నుంచి నాలుగుతో కలిపి చదవాలి):
 
-- [భాగస్వామ్యుల స్థితి మరియు బరువు](../../core_05.055_band_participation.md#stakeholder-status-and-weight) (భాగస్వామ్యుల వ్యవస్థ భాగస్వామ్య పొర)
-- [రాజ్యాంగ ఒప్పంద పొర](core_05_band_integrative.md#రజయగ-ఒపపద-పర) మరియు [పాలన నిర్మాణం, పర్యవేక్షణ, ఆధారపడటం, వికేంద్రీకరణ, కేంద్రీకరణ, మార్కెట్ నిర్మాణం, నిష్క్రమణ మార్గ సమగ్రత](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
-- [కార్పస్ మరియు అధికార స్థాయి క్రమం](core_05_band_integrative.md#defi1-సకలన-మరయ-అధకర-సటక)
-- [జవాబుదారీతనం, సవాలు చేయగల సామర్థ్యం, సమిష్టి జవాబుదారీతనం వైఫల్యం](core_05_apex_accountability_leg.md#accountability)
+- [భాగస్వామ్యుల స్థితి మరియు బరువు](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) (భాగస్వామ్యుల వ్యవస్థ భాగస్వామ్య పొర)
+- [రాజ్యాంగ ఒప్పంద పొర](definitions/corpus_and_authority.md#రజయగ-ఒపపద-పర) మరియు [పాలన నిర్మాణం, పర్యవేక్షణ, ఆధారపడటం, వికేంద్రీకరణ, కేంద్రీకరణ, మార్కెట్ నిర్మాణం, నిష్క్రమణ మార్గ సమగ్రత](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
+- [కార్పస్ మరియు అధికార స్థాయి క్రమం](definitions/corpus_and_authority.md#defi1-సకలన-మరయ-అధకర-సటక)
+- [జవాబుదారీతనం, సవాలు చేయగల సామర్థ్యం, సమిష్టి జవాబుదారీతనం వైఫల్యం](definitions/apex_accountability_leg.md#accountability)
 
 **CJS-3** (*కార్యాచరణ సమూహాల గ్రంథాలయం (oDef)*) — అమలుల మధ్య ఉమ్మడి కార్యాచరణ పదాల కోసం కార్యాచరణ సమూహాల దిక్సూచి; ఈ అధ్యాయంలోని చతుష్టయం, లక్ష్యాలు, ప్రాధాన్యమైన భౌతిక ప్రయోజన స్థాయీకరణతో కలిపి చదవాలి:
 
@@ -55,7 +55,7 @@
 
 - **సూత్రాలు ఘర్షణపడినప్పుడు** ([§13 రాజ్యాంగ ఘర్షణ పరిష్కార ప్రక్రియ](#13-రజయగ-ఘరషణ-పరషకర-పరకరయ)): భద్రత మరియు సత్యానికి మొదటి ప్రాధాన్యం; సులభమైన పరిష్కారం కోసం చతుష్టయాన్ని బలహీనపరచకుండా, ఇతర ప్రతి తూకం దానిని కాపాడాలి.
 - **ఒక విలువను అతిగా ముందుకు నెట్టినప్పుడు** ([§14 సంపూర్ణ అధిగమన నిషేధం](#14-prohibition-on-absolute-override)): ఏ విలువను, లేదా రెండు లక్ష్యాల్లో దేనినీ, భౌతిక ప్రయోజనం కోరేదానికంటే దిగువకు ఒక భాగాన్ని ఖాళీ చేయడానికి ఉపయోగించరాదు.
-- **రాజ్యాంగాన్ని చదివినప్పుడు లేదా అన్వయించినప్పుడు** ([§15 రాజ్యాంగ వ్యాఖ్యానం](#15-constitutional-interpretation)): అదే చర్యకు పేరు మార్చడం, దానిని విభజించడం లేదా వేరే మార్గంలో నడిపించడం ద్వారా అవసరాన్ని తప్పించుకోలేరు; సందిగ్ధతను [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) వైపు అర్థం చేసుకోవాలి.
+- **రాజ్యాంగాన్ని చదివినప్పుడు లేదా అన్వయించినప్పుడు** ([§15 రాజ్యాంగ వ్యాఖ్యానం](#15-constitutional-interpretation)): అదే చర్యకు పేరు మార్చడం, దానిని విభజించడం లేదా వేరే మార్గంలో నడిపించడం ద్వారా అవసరాన్ని తప్పించుకోలేరు; సందిగ్ధతను [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) వైపు అర్థం చేసుకోవాలి.
 
 **భాగం B ప్రతి భాగాన్ని ఎక్కడ కలిగి ఉంది.** ప్రతి విభాగపు జాడ అది కలిపే ప్రతి భాగాన్ని జాబితా చేస్తుంది. ఈ పట్టిక ప్రధాన స్థానాలను సూచిస్తుంది.
 
@@ -83,7 +83,7 @@
 
 - దీనితో కలిసి చదవండి: [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — విధానం, వెల్లడింపు, రాజ్యాంగ ఘర్షణల నిర్వహణ, పరిహారంలో భాగస్వామ్యం, పర్యవేక్షణ, జవాబుదారీతనం, కాలానుకూలత; అలాగే [సార్థక ప్రయోజనం](core_00_preamble.md#material-stake) స్థాయీకరణ.
 - పూర్వాధారం: సూత్రాలు: [3. మౌలిక లక్ష్యం: శ్రేయస్సు](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [4 భద్రత](core_01_a_values_principles.md#4-safety-harm-constraint), [5 సత్యం](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), [6. విశ్వాసం](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [7. స్వేచ్ఛ (పరిమిత స్వయంప్రేరణ)](core_01_a_values_principles.md#7-freedom-bounded-agency), మరియు [§16 సంరక్షక బాధ్యతను లోతుగా అర్థం చేసుకోవడం](core_01_c_stewardship_capacity_principles.md#16-ధరమపలనన-లతగ-పరశలచడ).
-- అనంతర ఆధారాలు: [13.2.1 జ్ఞాన సమగ్రతను కాపాడటం](#1321-జఞన-సమగరత-పరరకషణ), [రాజ్యాంగ ఘర్షణ నమోదు](../../core_05.045_band_integrative.md#constitutional-collision-record), [ప్రామాణిక మధ్యంతర వైఖరి](#default-interim-posture), మరియు [14. సంపూర్ణ అధిగమన నిషేధం](#14-prohibition-on-absolute-override).
+- అనంతర ఆధారాలు: [13.2.1 జ్ఞాన సమగ్రతను కాపాడటం](#1321-జఞన-సమగరత-పరరకషణ), [రాజ్యాంగ ఘర్షణ నమోదు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record), [ప్రామాణిక మధ్యంతర వైఖరి](#default-interim-posture), మరియు [14. సంపూర్ణ అధిగమన నిషేధం](#14-prohibition-on-absolute-override).
 - [ఆరవ అధ్యాయం: మౌలిక హక్కులు](core_06_rights_part_a.md#అధయయ-ఆర-పనద-హకకల) అంతటా అధికరణాల మధ్య ఘర్షణలను నియంత్రిస్తుంది.
   - దీన్ని [అధికరణ XXIV: రాజ్యాంగ వ్యాఖ్యానం, సమీక్ష, స్వాధీనీకరణ నిరోధక రక్షణలు](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) మరియు [అధికరణ XX: ధృవీకరించిన ఉల్లంఘన తర్వాత న్యాయం](core_06_rights_part_d.md#article-xx-justice-after-verified-violation) తో కలిసి చదవండి.
   - సమీక్ష, అత్యవసర పరిస్థితి లేదా రాజ్యాంగ ఘర్షణకు సంబంధించిన ప్రశ్నలు వచ్చినప్పుడు దీన్ని వర్తింపజేయండి.
@@ -93,11 +93,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · అనుసరణ</span></strong></summary>
 
-- [రాజ్యాంగ ఘర్షణ](../../core_05.045_band_integrative.md#constitutional-collision) · [O](../../core_05.045_band_integrative.md#constitutional-collision) · [M](../../core_05.045_band_integrative.md#constitutional-collision-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-c)
-- [భాగస్వామ్యం](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [పర్యవేక్షణ](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [కాలానుకూలత](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [O](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [M](core_05_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](core_05_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](core_05_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [రాజ్యాంగ ఘర్షణ](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-c)
+- [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [కాలానుకూలత](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [O](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [M](definitions/apex_timeliness_leg.md#timeliness-constitutional-m) · [A](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) · [C](definitions/apex_timeliness_leg.md#timeliness-constitutional-c)
 
 </details>
 
@@ -106,9 +106,9 @@
 *సరళంగా చెప్పాలంటే: రాజ్యాంగ ఘర్షణలు తప్పవు — **భద్రత**, **సత్యం** ముందుంటాయి. ఆ తర్వాత పరిమితులు అనుపాతబద్ధంగా, అవసరమైనవిగా, హానిని తగ్గించేవిగా, సాధ్యమైనంత తేలికగా ఉండాలి. సౌకర్యం కోసం సత్యాన్ని దాచరాదు; వెసులుబాటు కోసం గోప్యతను తొలగించరాదు; స్వేచ్ఛపై పరిమితులు [§7.1 పరిమితుల క్రమశిక్షణ](core_01_a_values_principles.md#71-limitation-discipline) ప్రకారం వర్తిస్తాయి; హక్కులకు సంబంధించిన రాజ్యాంగ ఘర్షణలకు లిఖితపూర్వక నిర్ణయ పరీక్ష అవసరం; అనుసరణ గురించి తప్పుడు చిత్రం చూపే కొలమానాలకు విలువ ఉండదు. [ఎనిమిదవ అధ్యాయం §3.2 కాల-స్థిరత్వ పరిమితి](core_07_a_system_alignment_certification_evaluation.md#32-time-consistency-constraint) ప్రకారం స్వల్పకాలిక ఆప్టిమైజేషన్ మదింపులో ఉత్తీర్ణం కాలేదు. **§13.1** (*మౌలిక పరస్పర-త్యాగ సూత్రాలు*) నుంచి **§13.3** (*తప్పించగల భారాన్ని తగ్గించడం*) వరకు పరస్పర-త్యాగ నియమాలు, వెల్లడింపు మరియు గోప్యత పరిమితులు, రాజ్యాంగ ఘర్షణ విధానం ఉన్నాయి.*
 
 భాగం బ మూడు సందర్భాల్లో చతుష్టయాన్ని సమగ్రంగా ఉంచుతుంది:
-- **[రాజ్యాంగ ఘర్షణలు](../../core_05.045_band_integrative.md#constitutional-collision) (ఈ విభాగం):** ఏ అంశాన్నీ బలహీనపరచకుండా వాటిని పరిష్కరిస్తుంది.
+- **[రాజ్యాంగ ఘర్షణలు](../../definitions/interpretation_and_compliance.md#constitutional-collision) (ఈ విభాగం):** ఏ అంశాన్నీ బలహీనపరచకుండా వాటిని పరిష్కరిస్తుంది.
 - **మితిమీరిన అధిక్రమణ ([§14 సంపూర్ణ అధిగమన నిషేధం](#14-prohibition-on-absolute-override)):** ఏ ఒక్క విలువనైనా, రెండు లక్ష్యాల్లో దేనినైనా, మిగిలిన వాటిపై అధిగమించడానికి లేదా సార్థక ప్రయోజనం కోరే స్థాయికంటే దిగువన ఏ అంశాన్నైనా సారరహితం చేయడానికి నిషేధిస్తుంది.
-- **చదవడం మరియు అన్వయం ([§15 రాజ్యాంగ వ్యాఖ్యానం](#15-constitutional-interpretation)):** ఒకే చర్యకు పేరుమార్చడం, విభజించడం లేదా దారి మళ్లించడం ద్వారా అవసరాన్ని తప్పించడాన్ని నిషేధిస్తుంది; అస్పష్టతను [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) దిశగా అర్థం చేసుకుంటుంది.
+- **చదవడం మరియు అన్వయం ([§15 రాజ్యాంగ వ్యాఖ్యానం](#15-constitutional-interpretation)):** ఒకే చర్యకు పేరుమార్చడం, విభజించడం లేదా దారి మళ్లించడం ద్వారా అవసరాన్ని తప్పించడాన్ని నిషేధిస్తుంది; అస్పష్టతను [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) దిశగా అర్థం చేసుకుంటుంది.
 
 విలువలు లేదా పరిమితులు ఘర్షణ పడినప్పుడు:
 - **ప్రాధాన్యత:** వాటిని ఉల్లంఘించకుండా ఘర్షణను పరిష్కరించడం సాధ్యం కానప్పుడు **భద్రత**, **సత్యం** ప్రాధాన్యం పొందుతాయి.
@@ -169,8 +169,8 @@ flowchart TB
 
 *పరిధి.* [§13.1 ప్రధాన తూకం సూత్రాలు](#131-పరధన-తక-సతరల) — తూకం క్రమంలో అవసరం, హాని తగ్గింపు, హాని అనే పదాల నిర్వచనాలు.
 
-- [అవసరం](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [హాని తగ్గింపు (తూకం ఎంపిక)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [అవసరం](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [హాని తగ్గింపు (తూకం ఎంపిక)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [హాని](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 
 </details>
@@ -230,10 +230,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [అవసరం](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [సాధ్యత](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [స్వేచ్ఛ (పరిమిత స్వయంకర్తృత్వం)](../../core_05.055_band_participation.md#freedom-bounded-agency) · [O](../../core_05.055_band_participation.md#freedom-bounded-agency) · [M](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [A](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [C](../../core_05.055_band_participation.md#freedom-bounded-agency-c)
-- [అర్థవంతమైన స్వయంకర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [అవసరం](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [సాధ్యత](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [స్వేచ్ఛ (పరిమిత స్వయంకర్తృత్వం)](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../definitions/agency_consent_expression.md#freedom-bounded-agency-c)
+- [అర్థవంతమైన స్వయంకర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -256,7 +256,7 @@ flowchart TB
 - హక్కులపై భౌతిక ప్రభావం ఉన్నప్పుడు ఖర్చు తగ్గింపు మాత్రమే;
 - ఆంక్ష ఇప్పటికే అమల్లో ఉందనే వాస్తవం.
 
-**వర్తింపు పరిధి.** ఈ ఉపవిభాగం ప్రతి రాజ్యాంగపరమైన ఆంక్షకు వర్తిస్తుంది—[§13.1.5 హక్కుల ఘర్షణ విధానం](#1315-rights-collision-decision-test) కింద వచ్చే రాజ్యాంగపరమైన సంఘర్షణ సందర్భాలకే పరిమితం కాదు. ఒక ఆంక్ష [స్వేచ్ఛ (పరిమిత స్వయంకర్తృత్వం)](../../core_05.055_band_participation.md#freedom-bounded-agency), [అర్థవంతమైన స్వయంకర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency) లేదా [సమ్మతి](../../core_05.055_band_participation.md#consent)పై గణనీయమైన భారం మోపితే, అవసరతకు ఇచ్చే సమర్థన కూడా దానికి తగినంత కఠినంగా ఉండాలి.
+**వర్తింపు పరిధి.** ఈ ఉపవిభాగం ప్రతి రాజ్యాంగపరమైన ఆంక్షకు వర్తిస్తుంది—[§13.1.5 హక్కుల ఘర్షణ విధానం](#1315-rights-collision-decision-test) కింద వచ్చే రాజ్యాంగపరమైన సంఘర్షణ సందర్భాలకే పరిమితం కాదు. ఒక ఆంక్ష [స్వేచ్ఛ (పరిమిత స్వయంకర్తృత్వం)](../../definitions/agency_consent_expression.md#freedom-bounded-agency), [అర్థవంతమైన స్వయంకర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency) లేదా [సమ్మతి](../../definitions/agency_consent_expression.md#consent)పై గణనీయమైన భారం మోపితే, అవసరతకు ఇచ్చే సమర్థన కూడా దానికి తగినంత కఠినంగా ఉండాలి.
 <a id="1312-harm-minimization"></a>
 ##### 13.1.2 హానిని కనిష్ఠీకరించడం
 <details>
@@ -269,7 +269,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [హాని కనిష్ఠీకరణ (తూకం వేసి ఎంపిక)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [హాని కనిష్ఠీకరణ (తూకం వేసి ఎంపిక)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [హాని](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [పర్యావరణ సమగ్రత](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [పర్యావరణ పునరుద్ధరణ సామర్థ్యం](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
@@ -322,7 +322,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుగుణత</span></strong></summary>
 
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [తిరిగి సరిదిద్దలేని హాని](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [అస్తిత్వపరమైన ప్రమాదం](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
@@ -330,8 +330,8 @@ flowchart TB
 - [వ్యవస్థాత్మక బంధనం](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [తిరోగమన సామర్థ్యం](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [పర్యవేక్షణ](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -339,13 +339,13 @@ flowchart TB
 
 *సరళంగా చెప్పాలంటే: పరిమితి పరిమాణం, అది ఎదుర్కొనే హాని పరిమాణానికి సరిపోతుందో అనుపాతికత తనిఖీ చేస్తుంది. అవసరమైన, హానిని తగ్గించే ఎంపికైనా, దాని పరిధి, కాలం లేదా తీవ్రత వాస్తవంగా పణంగా ఉన్నదానికి మించి ఉంటే విఫలమవుతుంది. ప్రమాదం తిరుగులేనిదిగా, వ్యవస్థాత్మకంగా లేదా ఆధారపడే పరిస్థితిని సృష్టించేదిగా మారే కొద్దీ, బలమైన సమర్థన, పరిశీలన అవసరం. అధికారానికీ ఇదే తగిన పాలన నియమం వర్తిస్తుంది: ఎక్కువగా మంజూరైన అధికారం లేదా ప్రభావవంతమైన పాత్ర జవాబుదారీతనం, పర్యవేక్షణను పెంచాలి; తగ్గించకూడదు.*
 
-రాజ్యాంగ **విలువలపై** పరిమితులు — **ఆరవ అధ్యాయం**లోని **హక్కుల కనిష్ఠ హద్దు** రక్షణలతో పాటు [§13 రాజ్యాంగ సంఘర్షణ పరిష్కార ప్రక్రియ](#13-రజయగ-ఘరషణ-పరషకర-పరకరయ) కింద రాజీకి లోబడే ఇతర సూత్రాలు, రక్షణలు సహా — చట్టబద్ధంగా పరిష్కరించే **హాని** లేదా **వ్యవస్థాత్మక ప్రభావం** యొక్క పరిమాణం, సంభావ్యతకు అనుపాతంగా ఉండాలి; అలాగే **ఐదవ అధ్యాయం**లోని [అనుపాతత](../../core_05.035_band_accountability.md#proportionality)కు అనుగుణంగా ఉండాలి.
+రాజ్యాంగ **విలువలపై** పరిమితులు — **ఆరవ అధ్యాయం**లోని **హక్కుల కనిష్ఠ హద్దు** రక్షణలతో పాటు [§13 రాజ్యాంగ సంఘర్షణ పరిష్కార ప్రక్రియ](#13-రజయగ-ఘరషణ-పరషకర-పరకరయ) కింద రాజీకి లోబడే ఇతర సూత్రాలు, రక్షణలు సహా — చట్టబద్ధంగా పరిష్కరించే **హాని** లేదా **వ్యవస్థాత్మక ప్రభావం** యొక్క పరిమాణం, సంభావ్యతకు అనుపాతంగా ఉండాలి; అలాగే **ఐదవ అధ్యాయం**లోని [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality)కు అనుగుణంగా ఉండాలి.
 
 **వర్గీకరణ కనిష్ఠ హద్దు.** ఏ వ్యవస్థనూ దానికి వర్తించే అత్యున్నత వర్గీకరణ కోరే స్థాయి కంటే తక్కువ స్థాయిలో పాలించరాదు. తక్కువ స్థాయి పరిపాలనా లేబుల్, వర్తించే అత్యున్నత ప్రమాదం, ఆధారపడటం, హక్కులు లేదా వ్యవస్థపై ప్రభావ వర్గీకరణ కోరే పరిశీలనను తగ్గించలేదు.
 
-**అధికారానికి అనుగుణమైన జవాబుదారీతనం.** అధిక అధీకృత అధికారం, గణనీయ పరిణామాలున్న పాత్ర లేదా సంస్థాగత ప్రభావం కలిగినవారికి తగిన పాలన లేకపోవడాన్ని కూడా అనుపాతత నిషేధిస్తుంది: [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability), [పర్యవేక్షణ](core_05_apex_oversight_leg.md#oversight-constitutional) తీవ్రత ఆ అధికారంతో పాటు పెరగాలి; తగ్గకూడదు.
+**అధికారానికి అనుగుణమైన జవాబుదారీతనం.** అధిక అధీకృత అధికారం, గణనీయ పరిణామాలున్న పాత్ర లేదా సంస్థాగత ప్రభావం కలిగినవారికి తగిన పాలన లేకపోవడాన్ని కూడా అనుపాతత నిషేధిస్తుంది: [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability), [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-constitutional) తీవ్రత ఆ అధికారంతో పాటు పెరగాలి; తగ్గకూడదు.
 
-**పెరిగిన హద్దులు.** చర్యలు తిరిగి సరిదిద్దలేని హాని, వ్యవస్థాత్మక బంధనం, అస్తిత్వపరమైన ప్రమాదం లేదా పర్యావరణ పునరుద్ధరణ సామర్థ్యం తిరిగి సాధించలేని నష్టానికి దారితీసే ప్రమాదాన్ని సృష్టించినప్పుడు, వ్యవస్థలు [పెరిగిన పరిశీలన](../../core_05.050_band_oversight.md#heightened-scrutiny)ను, సాధ్యమైన చోట సమర్థన మరియు తిరోగమన సామర్థ్యానికి పెరిగిన హద్దులను అమలు చేయాలి.
+**పెరిగిన హద్దులు.** చర్యలు తిరిగి సరిదిద్దలేని హాని, వ్యవస్థాత్మక బంధనం, అస్తిత్వపరమైన ప్రమాదం లేదా పర్యావరణ పునరుద్ధరణ సామర్థ్యం తిరిగి సాధించలేని నష్టానికి దారితీసే ప్రమాదాన్ని సృష్టించినప్పుడు, వ్యవస్థలు [పెరిగిన పరిశీలన](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny)ను, సాధ్యమైన చోట సమర్థన మరియు తిరోగమన సామర్థ్యానికి పెరిగిన హద్దులను అమలు చేయాలి.
 
 **మరింత పెంపు.** భౌతికంగా సంబంధిత సూచికలు వర్తించినప్పుడు ఆ హద్దులు మళ్లీ పెరగాలి; వీటిలో ఇవి ఉంటాయి:
 - తిరిగి సరిదిద్దలేని స్థితికి గురయ్యే అవకాశం
@@ -367,12 +367,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [భద్రత (రాజ్యాంగ పరిమితి)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [గౌరవం మరియు సమాన నైతిక స్థానం](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [O](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [M](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [A](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
+- [గౌరవం మరియు సమాన నైతిక స్థానం](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
 - [క్రూరత్వం](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [హాని](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [తిరిగి సరిచేయలేని హాని](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -388,7 +388,7 @@ flowchart TB
 
 ###### గౌరవ సూత్రాలు
 
-**గౌరవ సూత్రాలు** తరువాతి రెండు సూత్రాలు: [హక్కుల-అడుగు కనిష్ఠాల సూత్రం](#rights-floor-minimums-principle), [అవమానకరంకాని ప్రక్రియ సూత్రం](#anti-degrading-process-principle). ఇవి కలిసి [గౌరవం, సమాన నైతిక స్థితిని](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) సంపూర్ణ కనిష్ఠాలుగా కార్యరూపం చేస్తాయి: ఏ sentient నుంచి శాశ్వతంగా తీసివేయరానిది ఏమిటి, ఏ ప్రక్రియలో వారిని ఎలా చూడాలి. కనీస జీవనాధార ప్రాప్తి, ప్రాథమిక సవాలు, సమీక్ష, అప్పీల్ హక్కులు — స్థితి లెక్కలోకి వచ్చే వ్యక్తిగా పరిగణించడానికి కావలసిన కనీస పరిస్థితులు కాబట్టి గౌరవ సూత్రాల్లో ఉంటాయి. సమాన స్థితి, దానిని నిరాకరించరాని రక్షిత ఆధారాలు [ఆర్టికల్ VI-A](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*గౌరవం, సమాన నైతిక స్థితి*)లో పేర్కొనబడ్డాయి.
+**గౌరవ సూత్రాలు** తరువాతి రెండు సూత్రాలు: [హక్కుల-అడుగు కనిష్ఠాల సూత్రం](#rights-floor-minimums-principle), [అవమానకరంకాని ప్రక్రియ సూత్రం](#anti-degrading-process-principle). ఇవి కలిసి [గౌరవం, సమాన నైతిక స్థితిని](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) సంపూర్ణ కనిష్ఠాలుగా కార్యరూపం చేస్తాయి: ఏ sentient నుంచి శాశ్వతంగా తీసివేయరానిది ఏమిటి, ఏ ప్రక్రియలో వారిని ఎలా చూడాలి. కనీస జీవనాధార ప్రాప్తి, ప్రాథమిక సవాలు, సమీక్ష, అప్పీల్ హక్కులు — స్థితి లెక్కలోకి వచ్చే వ్యక్తిగా పరిగణించడానికి కావలసిన కనీస పరిస్థితులు కాబట్టి గౌరవ సూత్రాల్లో ఉంటాయి. సమాన స్థితి, దానిని నిరాకరించరాని రక్షిత ఆధారాలు [ఆర్టికల్ VI-A](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*గౌరవం, సమాన నైతిక స్థితి*)లో పేర్కొనబడ్డాయి.
 
 <a id="rights-floor-minimums-principle"></a>
 
@@ -424,7 +424,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record) · [O](../../core_05.045_band_integrative.md#constitutional-collision-record) · [M](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-record-c)
+- [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-c)
 
 </details>
 
@@ -441,7 +441,7 @@ flowchart TB
 - **స్పష్ట అనుమతి లేకపోతే తాత్కాలికం:** హక్కుల-కనీస హామీలకు సంబంధించిన మరింత బలమైన నియమం దీర్ఘకాలిక ఆంక్షకు స్పష్టంగా అనుమతించకపోతే, ఆంక్ష తాత్కాలికంగా ఉండాలి.
 - **పునరుద్ధరణ మార్గం:** సాధ్యమైనప్పుడు, ఆంక్షలో నిర్దిష్ట వ్యవధి లేదా సమీక్షా క్రమంతో పాటు, సాక్ష్యాలు, మారిన పరిస్థితులు లేదా ఆశించిన ఫలితాలనుంచి గమనించిన వ్యత్యాసంతో ముడిపడిన పునరుద్ధరణ, వెనక్కి తీసుకోవడం లేదా మళ్లీ అంచనా వేయడానికి సంబంధించిన షరతులు ఉండాలి.
 <a id="1315-rights-collision-decision-test"></a>
-**రాజ్యాంగ ఘర్షణ రికార్డు మరియు పునర్నిర్మాణ సామర్థ్యం.** ప్రాముఖ్యమైన పరిమితి లేదా రాజ్యాంగ ఘర్షణకు తూకం వరుస (§13.1.1 (*అవసరం*) నుంచి §13.1.5 (*అత్యల్ప పరిమితి, కాలపరిమితి, సమీక్షించగల పరిమితి సూత్రం*)) వర్తించినప్పుడు, ప్రభావిత పక్షాలు, సమీక్షకులు నిర్ణయాన్ని అర్థం చేసుకుని, సవాలు చేసి, స్వతంత్రంగా పునర్నిర్మించగల స్పష్టతతో పత్రబద్ధమైన, ఆడిట్ చేయగల [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record) (సంక్షిప్తంగా **ఘర్షణ రికార్డు**) ఉండాలి. కనీసం ఈ రికార్డులో ఇవి ఉండాలి:
+**రాజ్యాంగ ఘర్షణ రికార్డు మరియు పునర్నిర్మాణ సామర్థ్యం.** ప్రాముఖ్యమైన పరిమితి లేదా రాజ్యాంగ ఘర్షణకు తూకం వరుస (§13.1.1 (*అవసరం*) నుంచి §13.1.5 (*అత్యల్ప పరిమితి, కాలపరిమితి, సమీక్షించగల పరిమితి సూత్రం*)) వర్తించినప్పుడు, ప్రభావిత పక్షాలు, సమీక్షకులు నిర్ణయాన్ని అర్థం చేసుకుని, సవాలు చేసి, స్వతంత్రంగా పునర్నిర్మించగల స్పష్టతతో పత్రబద్ధమైన, ఆడిట్ చేయగల [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) (సంక్షిప్తంగా **ఘర్షణ రికార్డు**) ఉండాలి. కనీసం ఈ రికార్డులో ఇవి ఉండాలి:
 - **వర్తించే నియమం మరియు ప్రమాణాలు:** ఆధారంగా తీసుకున్న రాజ్యాంగ నిబంధన, దాన్ని ప్రేరేపించిన గణనీయమైన వాస్తవాలు.
 - **పరిశీలించిన ప్రత్యామ్నాయాలు:** ఏమీ చేయకపోవడాన్ని కూడా కలుపుకుని, వాస్తవంగా సాధ్యమైన ప్రత్యామ్నాయాలు మరియు వాటిని తిరస్కరించడానికి స్పష్టమైన కారణాలు — [§13.1.1 ఆవశ్యకత](#1311-అవసర)లోని ప్రత్యామ్నాయ-విశ్లేషణ అవసరాన్ని నెరవేర్చేవి.
 - **సాక్ష్యాలు, అనిశ్చితి నిర్వహణ:** ఎంచుకున్న ఎంపిక యొక్క ఆవశ్యకత, హాని స్వరూపం, అనుపాతబద్ధతకు మద్దతిచ్చే సాక్ష్యాలు; అనిశ్చితిని ఎలా నిర్వహించారో కూడా.
@@ -455,7 +455,7 @@ flowchart TB
 ఘర్షణ నమోదుపై గోప్యతా పరిమితులు [§13.2 జ్ఞాన సంబంధిత బహిర్గత పరిమితులు](#132-జఞన-సబధత-బహరగత-పరమతల)ను తీరుస్తూ ఉండాలి. పూర్తి బహిరంగ వెల్లడింపు సాధ్యం కానప్పుడు, సాధ్యమైనంత గరిష్ఠ పాక్షిక వెల్లడింపుతో పాటు స్వతంత్ర సమీక్షకులకు ప్రవేశం కొనసాగాలి.
 
 <a id="default-interim-posture"></a>
-**రాజ్యాంగ ఘర్షణ పెండింగ్‌లో ఉన్నప్పుడు ప్రామాణిక మధ్యంతర వైఖరి.** [రాజ్యాంగ ఘర్షణ నమోదు](../../core_05.045_band_integrative.md#constitutional-collision-record) ప్రక్రియ, [ఆర్టికల్ XXIV](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) (*రాజ్యాంగ వ్యాఖ్యానం, సమీక్ష మరియు స్వాధీనీకరణ నిరోధక రక్షణలు*) ఘర్షణను పరిష్కరించే వరకు, ఒక పరిరక్షకుడు తాత్కాలికంగా వ్యవహరించి విజేతను సృష్టించకుండా మధ్యంతర విధానం స్థిరంగా ఉంటుంది:
+**రాజ్యాంగ ఘర్షణ పెండింగ్‌లో ఉన్నప్పుడు ప్రామాణిక మధ్యంతర వైఖరి.** [రాజ్యాంగ ఘర్షణ నమోదు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) ప్రక్రియ, [ఆర్టికల్ XXIV](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) (*రాజ్యాంగ వ్యాఖ్యానం, సమీక్ష మరియు స్వాధీనీకరణ నిరోధక రక్షణలు*) ఘర్షణను పరిష్కరించే వరకు, ఒక పరిరక్షకుడు తాత్కాలికంగా వ్యవహరించి విజేతను సృష్టించకుండా మధ్యంతర విధానం స్థిరంగా ఉంటుంది:
 
 - **సాక్ష్యాలను భద్రపరచండి:** తొలగింపు, లీక్ లేదా తిరుగులేని ప్రచురణ ద్వారా రాజ్యాంగ ఘర్షణను నిరర్థకం చేయవద్దు.
 - **తిరుగులేని చర్యలను నిలిపివేయండి**, అవి ఘర్షణలోని ఒక వ్యాఖ్యానాన్ని అందుబాటులో లేకుండా చేస్తే — వెనక్కి తిప్పలేని చర్య రాజ్యాంగ ఘర్షణను ముగిస్తే, ఒక పక్షపు వాదనను నిరర్థకం చేస్తే లేదా వ్యాఖ్యానం పరిష్కారమయ్యే ముందే విజేతను సృష్టిస్తే, ఆ చర్య తీసుకోకండి.
@@ -480,14 +480,14 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [జ్ఞాన సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [విశ్వాసం](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [గోప్యత (సమాచార)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
-- [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [ముందుగా ఊహించగలగడం](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతబద్ధత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [ముందుగా ఊహించగలగడం](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతబద్ధత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -508,14 +508,14 @@ flowchart TB
   - సంస్థాగత ప్రయోజనం.
 - **ఆలస్యమైన బహిర్గతం** మరియు **పరిమిత బహిర్గతం** — కింది షరతులు ఉన్నప్పుడే అనుమతించబడతాయి:
   - [§13.2.1 జ్ఞాన సమగ్రత పరిరక్షణ](#1321-జఞన-సమగరత-పరరకషణ) షరతులు నెరవేరాలి;
-  - [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity), [అనుపాతబద్ధత](../../core_05.035_band_accountability.md#proportionality) పాటించాలి; మరియు
-  - సాధ్యమైనంత గరిష్ఠ [జ్ఞాన సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) నిలిచి ఉండాలి.
+  - [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity), [అనుపాతబద్ధత](../../definitions/harm_and_proportionality.md#proportionality) పాటించాలి; మరియు
+  - సాధ్యమైనంత గరిష్ఠ [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) నిలిచి ఉండాలి.
 - [§13.2.3 గోప్యత మరియు సమాచార స్వీయ-నిర్ణయం](#1323-గపయత-మరయ-సమచర-సవయనరణయ) ప్రకారం **గోప్యతను కాపాడే బహిర్గత పరిమితి**:
   - [అత్యల్ప-పరిమిత, కాలపరిమితి గల మరియు సమీక్షించదగిన నియంత్రణ సూత్రం](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle) ప్రకారం మాత్రమే అనుమతించబడుతుంది;
-  - గోప్యతకు పారదర్శకత, ఆడిట్, భద్రత లేదా జవాబుదారీతనంతో ఘర్షణ ఉన్నప్పుడు, [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record) అవసరాల ప్రకారం ఆ ఘర్షణను పరిష్కరించాలి;
+  - గోప్యతకు పారదర్శకత, ఆడిట్, భద్రత లేదా జవాబుదారీతనంతో ఘర్షణ ఉన్నప్పుడు, [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) అవసరాల ప్రకారం ఆ ఘర్షణను పరిష్కరించాలి;
   - గోప్యత స్వయంచాలకంగా అధీనమవదు.
 
-ప్రతి సమర్థనీయ పరిమితి [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) లోని **పర్యవేక్షణ** అంశాన్ని రక్షిత రికార్డుల ద్వారా (ఆ పరిమితికి సంబంధించిన [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record) సహా), స్వతంత్ర సమీక్ష, సురక్షిత ప్రాప్యత, తొలగింపు/మరుగుపరచడం, ఆలస్య విడుదల లేదా పోల్చదగిన రక్షణల ద్వారా కాపాడాలి. ఇది సమాచారం ఆధారిత [అభ్యంతర సామర్థ్యాన్ని](../../core_05.035_band_accountability.md#contestability) లేదా వర్తించే **అధ్యాయం ఆరు** పారదర్శకత, ఆడిట్ లేదా సమీక్ష విధులను అడ్డుకోకూడదు; అయితే [§13.2.1 జ్ఞాన సమగ్రత పరిరక్షణ](#1321-జఞన-సమగరత-పరరకషణ) స్పష్టంగా అనుమతించిన మేరకు మినహాయింపు ఉంటుంది.
+ప్రతి సమర్థనీయ పరిమితి [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) లోని **పర్యవేక్షణ** అంశాన్ని రక్షిత రికార్డుల ద్వారా (ఆ పరిమితికి సంబంధించిన [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) సహా), స్వతంత్ర సమీక్ష, సురక్షిత ప్రాప్యత, తొలగింపు/మరుగుపరచడం, ఆలస్య విడుదల లేదా పోల్చదగిన రక్షణల ద్వారా కాపాడాలి. ఇది సమాచారం ఆధారిత [అభ్యంతర సామర్థ్యాన్ని](../../definitions/accountability_and_redress.md#contestability) లేదా వర్తించే **అధ్యాయం ఆరు** పారదర్శకత, ఆడిట్ లేదా సమీక్ష విధులను అడ్డుకోకూడదు; అయితే [§13.2.1 జ్ఞాన సమగ్రత పరిరక్షణ](#1321-జఞన-సమగరత-పరరకషణ) స్పష్టంగా అనుమతించిన మేరకు మినహాయింపు ఉంటుంది.
 
 ప్రచురణ, డేటా ప్రాప్తి, పద్ధతి వెల్లడింపు లేదా ప్రతిరూపణ సామగ్రిపై భద్రతా-సున్నిత పరిమితులు ఇక్కడ, [§5.1 విజ్ఞాన-ఆధారిత విచారణ మరియు నిర్ణయ మద్దతు](core_01_a_values_principles.md#51-science-informed-inquiry-and-decision-support) కింద నియంత్రించబడతాయి. అటువంటి పరిమితులు ప్రతికూల సాక్ష్యాన్ని అణచడానికి, భద్రతా లోపాలను దాచడానికి లేదా కనిపించే ఏకాభిప్రాయాన్ని కల్పించడానికి **మారకూడదు**.
 
@@ -535,12 +535,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [జ్ఞాన సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [ముందుగా ఊహించగలగడం](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతబద్ధత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [ముందుగా ఊహించగలగడం](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతబద్ధత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -572,8 +572,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [విశ్వాసం](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [జ్ఞాన సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -589,9 +589,9 @@ flowchart TB
 
 - వీటితో కలిపి చదవండి: [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — **భాగస్వామ్య** పాదం (గోప్యత స్వేచ్ఛాయుత భావప్రకటనకు, సంఘటితమవడానికి పునాది); **పర్యవేక్షణ** పాదం (గోప్యతలోకి చొరబాట్లు కూడా తనిఖీ చేయదగినవిగా ఉండాలి); **జవాబుదారీతన** పాదం (గోప్యతకు పారదర్శకత, తనిఖీ, భద్రత లేదా జవాబుదారీతనంతో ఘర్షణ ఏర్పడితే, గోప్యతను అధీనంగా పరిగణించకుండా, దస్తావేజీకరించిన రాజ్యాంగ ఘర్షణ రికార్డు ద్వారా దాన్ని పరిష్కరించాలి); [వస్తుపరమైన పణం](core_00_preamble.md#material-stake) స్థాయికి అనుగుణంగా కొలవాలి.
 - ముందస్తు సూచనలు: సూత్రాలు: [7. స్వేచ్ఛ (పరిమిత క్రియాశీలత)](core_01_a_values_principles.md#7-freedom-bounded-agency), [4 భద్రత](core_01_a_values_principles.md#4-safety-harm-constraint), [5 సత్యం](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), మరియు [§13.2 జ్ఞానాత్మక వెల్లడి పరిమితులు](#132-జఞన-సబధత-బహరగత-పరమతల).
-- తదనంతర సూచనలు: [**Def.C3** గోప్యత (సమాచార సంబంధమైనది) — సమస్థాయి సమూహ ప్రధాన అంశం](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head), ఇందులో [గోప్యత (సమాచార సంబంధమైనది)](../../core_05.040_band_continuity.md#privacy-informational), [రక్షిత అంతర్గత స్థితి సరిహద్దు](../../core_05.040_band_continuity.md#protected-internal-state-boundary), మరియు [నిఘా సరిహద్దు](../../core_05.040_band_continuity.md#surveillance-boundary) ఉన్నాయి.
+- తదనంతర సూచనలు: [**Def.C2** గోప్యత (సమాచార సంబంధమైనది) — సమస్థాయి సమూహ ప్రధాన అంశం](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head), ఇందులో [గోప్యత (సమాచార సంబంధమైనది)](../../core_05.040_band_continuity.md#privacy-informational), [రక్షిత అంతర్గత స్థితి సరిహద్దు](../../core_05.040_band_continuity.md#protected-internal-state-boundary), మరియు [నిఘా సరిహద్దు](../../core_05.040_band_continuity.md#surveillance-boundary) ఉన్నాయి.
 - తదనంతర సూచనలు: [ఆర్టికల్ VII-A](core_06_rights_part_b.md#article-vii-a-self-ownership-of-body) (*శరీరంపై స్వీయ యాజమాన్యం*); [ఆర్టికల్ VII-B](core_06_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*మనస్సుపై స్వీయ యాజమాన్యం*); [ఆర్టికల్ IX](core_06_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*రూపసామ్యం, అనుభవ డేటా, ప్రచురణ హక్కులు*); [ఆర్టికల్ X-A](core_06_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*క్రియాశీలత మరియు తారుమారు నుంచి స్వేచ్ఛ*); [ఆర్టికల్ XIV-A](core_06_rights_part_c.md#ఆరటకల-xiv-a-సకయరట-ఇటలజనస-మరయ-రహసయ-శకత-పరమతల) (*భద్రత, నిఘా మరియు రహస్య అధికార పరిమితులు*).
-- వీటితో కలిపి చదవండి: [§13.1.5 అతి తక్కువ నిర్బంధక, కాలపరిమితి గల, సమీక్షించదగిన ఆంక్ష సూత్రం](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle); గోప్యతకు పారదర్శకత, తనిఖీ, భద్రత లేదా ఇతర రాజ్యాంగ ప్రయోజనాలతో ఘర్షణ ఏర్పడినప్పుడు [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record).
+- వీటితో కలిపి చదవండి: [§13.1.5 అతి తక్కువ నిర్బంధక, కాలపరిమితి గల, సమీక్షించదగిన ఆంక్ష సూత్రం](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle); గోప్యతకు పారదర్శకత, తనిఖీ, భద్రత లేదా ఇతర రాజ్యాంగ ప్రయోజనాలతో ఘర్షణ ఏర్పడినప్పుడు [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record).
 
 </details>
 
@@ -601,15 +601,15 @@ flowchart TB
 - [గోప్యత (సమాచార సంబంధమైనది)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [రక్షిత అంతర్గత స్థితి సరిహద్దు](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [నిఘా సరిహద్దు](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
-- [సమ్మతి](../../core_05.055_band_participation.md#consent) · [O](../../core_05.055_band_participation.md#consent) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [అవసరత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతబద్ధత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [సమ్మతి](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [అవసరత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతబద్ధత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
 <br>
 
-*సరళంగా చెప్పాలంటే: గోప్యత అనేది రాజ్యాంగ ప్రాధాన్యం కలిగిన ప్రయోజనం — కేవలం వెల్లడి లేకపోవడం మాత్రమే కాదు. అవసరత, అనుపాతబద్ధత సమర్థించే దానికంటే ఎక్కువగా వ్యక్తిగత, సంబంధిత సమాచారాన్ని వ్యవస్థలు సేకరించకూడదు, ఊహించకూడదు, సమీకరించకూడదు, నిల్వచేయకూడదు లేదా ఉపయోగించకూడదు. గోప్యతకు పారదర్శకత, తనిఖీ, భద్రత లేదా జవాబుదారీతన బాధ్యతలతో ఘర్షణ ఏర్పడితే, గోప్యతను స్వయంచాలకంగా అధీనంగా పరిగణించకుండా, [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record) అవసరాల ప్రకారం దాన్ని పరిష్కరించాలి. క్రియాశీలత, సంఘటితమవడం లేదా భావప్రకటనను అణిచివేసే నిఘా, ఇతర హక్కుల పరిమితుల మాదిరిగానే అవసరత మరియు అతి తక్కువ నిర్బంధక క్రమశిక్షణను పాటించాలి.*
+*సరళంగా చెప్పాలంటే: గోప్యత అనేది రాజ్యాంగ ప్రాధాన్యం కలిగిన ప్రయోజనం — కేవలం వెల్లడి లేకపోవడం మాత్రమే కాదు. అవసరత, అనుపాతబద్ధత సమర్థించే దానికంటే ఎక్కువగా వ్యక్తిగత, సంబంధిత సమాచారాన్ని వ్యవస్థలు సేకరించకూడదు, ఊహించకూడదు, సమీకరించకూడదు, నిల్వచేయకూడదు లేదా ఉపయోగించకూడదు. గోప్యతకు పారదర్శకత, తనిఖీ, భద్రత లేదా జవాబుదారీతన బాధ్యతలతో ఘర్షణ ఏర్పడితే, గోప్యతను స్వయంచాలకంగా అధీనంగా పరిగణించకుండా, [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) అవసరాల ప్రకారం దాన్ని పరిష్కరించాలి. క్రియాశీలత, సంఘటితమవడం లేదా భావప్రకటనను అణిచివేసే నిఘా, ఇతర హక్కుల పరిమితుల మాదిరిగానే అవసరత మరియు అతి తక్కువ నిర్బంధక క్రమశిక్షణను పాటించాలి.*
 
 **రాజ్యాంగ ప్రయోజనంగా గోప్యత.** గోప్యత — సమాచార గోప్యత, స్థల మరియు సంబంధ గోప్యత, అలాగే అన్యాయమైన నిఘా నుంచి స్వేచ్ఛ సహా — రాజ్యాంగ ప్రాధాన్యం కలిగిన ప్రయోజనం. ఇది **స్వేచ్ఛకు** ([§7 స్వేచ్ఛ (పరిమిత క్రియాశీలత)](core_01_a_values_principles.md#7-freedom-bounded-agency)), **గౌరవానికి** ([ఆర్టికల్ VI-A](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*గౌరవం మరియు సమాన నైతిక స్థానం*)), అలాగే అర్థవంతమైన క్రియాశీలత, బలవంతం లేని భాగస్వామ్యానికి అవసరమైన పరిస్థితులకు మద్దతునిస్తుంది. ఈ విభాగంలోని ప్రయోజనాల సమతుల్యత, రాజ్యాంగ ఘర్షణ విధానాల్లో దీనికి స్వతంత్ర రాజ్యాంగ ప్రాధాన్యం ఉంది.
 
@@ -626,7 +626,7 @@ flowchart TB
 **నిఘా మరియు పర్యవేక్షణ.** సజీవ జీవుల క్రియాశీలత, సంఘటితమవడం లేదా భావప్రకటనపై గణనీయ ప్రభావం చూపే పర్యవేక్షణ, పరిశీలన, లాగింగ్, అనుమాన వ్యవస్థలు [**అతి తక్కువ నిర్బంధక, కాలపరిమితి గల, సమీక్షించదగిన ఆంక్ష సూత్రం**](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)ను పాటించాలి. తక్కువ తీవ్రతగల పద్ధతి పనిచేసే చోట, నిఘా విచక్షణారహితంగా, రహస్యంగా, నిరవధికంగా ఉండకూడదు; సజీవ జీవులు ఆధారపడే వ్యవస్థను ఉపయోగించడానికి షరతుగా కూడా ఉండకూడదు. ఈ రాజ్యాంగం రక్షించే స్వేచ్ఛలను వినియోగించకుండా సజీవ జీవులను నిరుత్సాహపరిస్తే, అలాంటి నిఘాకు అనుమతి లేదు.
 
 **ఇతర ప్రయోజనాలతో రాజ్యాంగ ఘర్షణలో గోప్యత.** గోప్యతకు **భద్రత**, **సత్యం**, పారదర్శకత, తనిఖీ విధులు, జవాబుదారీతన బాధ్యతలు లేదా సమానమైన లేదా ఎక్కువ బరువున్న మరొక రాజ్యాంగ ప్రయోజనంతో గణనీయమైన ఘర్షణ ఏర్పడినప్పుడు దానిని పరిమితం చేయవచ్చు.
-- అలాంటి పరిమితులు [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record) అవసరాలను పాటించాలి; అందులో ఇవి ఉన్నాయి:
+- అలాంటి పరిమితులు [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) అవసరాలను పాటించాలి; అందులో ఇవి ఉన్నాయి:
   - ప్రత్యామ్నాయాలను నమోదు చేయడం;
   - అతి తక్కువ నిర్బంధక ఎంపికను ఎంచుకోవడం;
   - కాలపరిమితి గల పరిధి; మరియు
@@ -645,15 +645,15 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">అనుసరణ</span></strong></summary>
 
-- వీటితో కలిపి చదవండి: [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — **పర్యవేక్షణ** పాదం ([ప్రాక్సీ విచలనం](core_05_band_oversight.md#పరతనధ-వచలన) అనేది పర్యవేక్షణ-బ్యాండ్ పదం; తన రాజ్యాంగ లక్ష్యాన్ని ఇక ప్రతిబింబించని కొలమానం అనుసరణ వాదనకు ఆధారం కాలేదు); **జవాబుదారీతన** పాదం (సరిదిద్దడానికి దస్తావేజీకరించిన ఉన్నతస్థాయి ఎస్కలేషన్ మరియు సమీక్ష అవసరం); ప్రాముఖ్యమైన చోట [వస్తుపరమైన పణం](core_00_preamble.md#material-stake) స్థాయికి అనుగుణంగా కొలవాలి.
+- వీటితో కలిపి చదవండి: [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — **పర్యవేక్షణ** పాదం ([ప్రాక్సీ విచలనం](definitions/materiality_and_scrutiny.md#పరతనధ-వచలన) అనేది పర్యవేక్షణ-బ్యాండ్ పదం; తన రాజ్యాంగ లక్ష్యాన్ని ఇక ప్రతిబింబించని కొలమానం అనుసరణ వాదనకు ఆధారం కాలేదు); **జవాబుదారీతన** పాదం (సరిదిద్దడానికి దస్తావేజీకరించిన ఉన్నతస్థాయి ఎస్కలేషన్ మరియు సమీక్ష అవసరం); ప్రాముఖ్యమైన చోట [వస్తుపరమైన పణం](core_00_preamble.md#material-stake) స్థాయికి అనుగుణంగా కొలవాలి.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [ప్రాక్సీ విచలనం](core_05_band_oversight.md#పరతనధ-వచలన) · [O](core_05_band_oversight.md#పరతనధ-వచలన) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
-- [ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [ప్రాక్సీ విచలనం](definitions/materiality_and_scrutiny.md#పరతనధ-వచలన) · [O](definitions/materiality_and_scrutiny.md#పరతనధ-వచలన) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
+- [ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -661,7 +661,7 @@ flowchart TB
 
 *సరళంగా చెప్పాలంటే: ఒక కొలమానం తాను కొలవాల్సిన దాని నుంచి దూరమైతే, దానిపై ఆధారపడడం ఇక అనుసరణ కాదు. అధికారిక రికార్డులో, పత్రబద్ధమైన ఎస్కలేషన్, సమీక్షతో ఆ వ్యత్యాసాన్ని సరిచేయాలి.*
 
-కొలమానం, స్కోరు లేదా చెక్‌బాక్స్ నిజమైన దానికి బదులుగా ఉపయోగించే సూచిక మాత్రమే. ముఖ్యంగా సంబంధితమైన ఆధారాలు, ఆ సూచిక తాను కొలవాల్సిన దాన్ని (రాజ్యాంగం నిజంగా పట్టించుకునే అంశాన్ని) ఇక ప్రతిబింబించడం లేదని చూపితే, దానిపై ఆధారపడిన అనుసరణ వాదన చెల్లదు. ఈ అంతరాన్ని [ప్రాక్సీ విచలనం](core_05_band_oversight.md#పరతనధ-వచలన) అంటారు. సమస్య సరిదిద్దేవరకు ఆ వాదన చెల్లనిదిగానే ఉంటుంది.
+కొలమానం, స్కోరు లేదా చెక్‌బాక్స్ నిజమైన దానికి బదులుగా ఉపయోగించే సూచిక మాత్రమే. ముఖ్యంగా సంబంధితమైన ఆధారాలు, ఆ సూచిక తాను కొలవాల్సిన దాన్ని (రాజ్యాంగం నిజంగా పట్టించుకునే అంశాన్ని) ఇక ప్రతిబింబించడం లేదని చూపితే, దానిపై ఆధారపడిన అనుసరణ వాదన చెల్లదు. ఈ అంతరాన్ని [ప్రాక్సీ విచలనం](definitions/materiality_and_scrutiny.md#పరతనధ-వచలన) అంటారు. సమస్య సరిదిద్దేవరకు ఆ వాదన చెల్లనిదిగానే ఉంటుంది.
 
 సరిదిద్దడం రికార్డులో ఉంటేనే అది పరిగణనలోకి వస్తుంది:
 - **అనుసరించదగినది:** ఇది [నాలుగవ అధ్యాయం](core_04_burden_traceability_verification.md)లోని అనుసరణీయత నియమాలు, ఐదవ అధ్యాయంలోని ప్రాక్సీ నిర్వచనాలను పాటిస్తుంది; తప్పు ఏమిటో, ఏమి మారిందో ఎవరైనా చూడగలరు.
@@ -674,7 +674,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">జాడ అనుసరణ</span></strong></summary>
 
 - పైస్థాయి సంబంధం: [§13.1 ప్రధాన సమతుల్య సూత్రాలు](#131-పరధన-తక-సతరల) (సమతుల్య క్రమం నెరవేరిన తర్వాత వర్తిస్తుంది); [§17 పరిణామాల బాధ్యతాయుత పరిరక్షణ](core_01_c_stewardship_capacity_principles.md#17-గణనయమన-పరభవమనన-సరకషణ-బధయత-సరకషకన-పతర); [§9.2 రాజ్యాంగ సామర్థ్యం](core_01_a_values_principles.md#92-రజయగ-సమరథత).
-- వీటితో కలిపి చదవండి: రాజ్యాంగ పనితీరు కొలతల కుటుంబం (*రాజ్యాంగ కొలమానంగా నివారించగల భారం*); [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — **భాగస్వామ్య** అంశం (రాజ్యాంగపరంగా అవసరం లేని భారం [అర్థవంతమైన క్రియాశీలతను](../../core_05.055_band_participation.md#meaningful-agency) పరిమితం చేస్తుంది); **సకాలికత** అంశం (నివారించగల జాప్యం నివారించగల భారమే); **పర్యవేక్షణ**, **జవాబుదారీతనం** అంశాలు (రాజ్యాంగం అవసరమని చెప్పే భారం, దాన్ని పరిశీలించి సవాలు చేయగలిగేలా నాలుగో అధ్యాయం ఆధారాలు, జాడ అనుసరణ అవసరాలను తీరాలి); [వస్తుపరమైన వాటా](core_00_preamble.md#material-stake) ఆధారంగా స్థాయి నిర్ణయం.
+- వీటితో కలిపి చదవండి: రాజ్యాంగ పనితీరు కొలతల కుటుంబం (*రాజ్యాంగ కొలమానంగా నివారించగల భారం*); [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) — **భాగస్వామ్య** అంశం (రాజ్యాంగపరంగా అవసరం లేని భారం [అర్థవంతమైన క్రియాశీలతను](../../definitions/agency_consent_expression.md#meaningful-agency) పరిమితం చేస్తుంది); **సకాలికత** అంశం (నివారించగల జాప్యం నివారించగల భారమే); **పర్యవేక్షణ**, **జవాబుదారీతనం** అంశాలు (రాజ్యాంగం అవసరమని చెప్పే భారం, దాన్ని పరిశీలించి సవాలు చేయగలిగేలా నాలుగో అధ్యాయం ఆధారాలు, జాడ అనుసరణ అవసరాలను తీరాలి); [వస్తుపరమైన వాటా](core_00_preamble.md#material-stake) ఆధారంగా స్థాయి నిర్ణయం.
 - దిగువస్థాయి సంబంధం: [§19.1.3 పరిరక్షకులు, నిర్వాహకుల అన్వయం](core_01_c_stewardship_capacity_principles.md#1913-సరకషకతవ-మరయ-నరవహకలప-అనవరతన) (అనవసర భారం సృష్టించడాన్ని ప్రోత్సాహకాలు బహుమతించకూడదు); [ఆర్టికల్ XXII: గ్రాహ్యత, సంక్లిష్టత పరిరక్షణ](core_06_rights_part_d.md#article-xxiii-comprehensibility-and-complexity-stewardship).
 
 </details>
@@ -683,10 +683,10 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
 - [నివారించగల భారం](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [అనుపాతబద్ధత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [అవసరం](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [అనుపాతబద్ధత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [అవసరం](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 - [భద్రత (రాజ్యాంగ పరిమితి)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -694,7 +694,7 @@ flowchart TB
 
 *సరళంగా చెప్పాలంటే: ఒక ఎంపిక భద్రత, సత్యం, హక్కులు, §13.1లోని సమతుల్య నియమాలు (*ప్రధాన సమతుల్య సూత్రాలు*) తీరిన తర్వాత, స్పృహగల జీవుల సమయం, శ్రద్ధ, కృషి అతి తక్కువగా వృథా చేసే ఎంపికను ఎంచుకోండి. రాజ్యాంగపరమైన పనిని చేయని దశలను సరళీకరించండి లేదా తొలగించండి. హక్కులను రక్షించే ప్రక్రియ వృథా కాదు — కానీ సమర్థనలేని అధికారిక అడ్డంకులు వృథానే; సౌలభ్యం లేదా జడత్వం వాటిని కొనసాగించడానికి సరిపోవు.*
 
-అనేక ఎంపికలు భద్రత, సత్యం, **ఆరవ అధ్యాయం**లోని హక్కుల కనీస ప్రమాణం, [§13.1 ప్రధాన సమతుల్య సూత్రాలు](#131-పరధన-తక-సతరల), [§13.2 జ్ఞాన సంబంధిత వెల్లడింపు పరిమితులు](#132-జఞన-సబధత-బహరగత-పరమతల), [§13.1.5 హక్కుల ఘర్షణ విధానం](#1315-rights-collision-decision-test), **మరియు వర్తించే ఇతర** [రాజ్యాంగ పరిమితులు](core_05_band_integrative.md#రజయగ-పరమత) నెరవేర్చినప్పుడు, స్పృహగల జీవుల సమయం, శ్రద్ధ, కృషి, పదార్థాలు, మౌలిక సదుపాయాలు, శక్తిపై **అత్యల్ప నివారించగల భారాన్ని** మోపే ఎంపికకు వ్యవస్థలు ప్రాధాన్యం ఇవ్వాలి.
+అనేక ఎంపికలు భద్రత, సత్యం, **ఆరవ అధ్యాయం**లోని హక్కుల కనీస ప్రమాణం, [§13.1 ప్రధాన సమతుల్య సూత్రాలు](#131-పరధన-తక-సతరల), [§13.2 జ్ఞాన సంబంధిత వెల్లడింపు పరిమితులు](#132-జఞన-సబధత-బహరగత-పరమతల), [§13.1.5 హక్కుల ఘర్షణ విధానం](#1315-rights-collision-decision-test), **మరియు వర్తించే ఇతర** [రాజ్యాంగ పరిమితులు](definitions/corpus_and_authority.md#రజయగ-పరమత) నెరవేర్చినప్పుడు, స్పృహగల జీవుల సమయం, శ్రద్ధ, కృషి, పదార్థాలు, మౌలిక సదుపాయాలు, శక్తిపై **అత్యల్ప నివారించగల భారాన్ని** మోపే ఎంపికకు వ్యవస్థలు ప్రాధాన్యం ఇవ్వాలి.
 
 సరళీకరణ, ఏకీకరణ, స్వయంచాలకీకరణ, స్పష్టీకరణ లేదా అనవసర దశలను తొలగించడం ద్వారా నివారించగల భారాన్ని సరిచేయగలిగితే, ఆ సవరణే ప్రాధాన్య పరిష్కారం; అయితే అది భద్రత, సత్యం, హక్కుల కనీస ప్రమాణ రక్షణ, ఆడిట్ చేయగలగడం, సవాలు చేయగలగడం, న్యాయ ప్రక్రియ లేదా గత సమీక్షను గణనీయంగా బలహీనపరచకూడదు.
 
@@ -704,10 +704,10 @@ flowchart TB
 
 ఈ విభాగం:
 - భద్రత, సత్యం, హక్కుల కనీస ప్రమాణం, §13.1 (*ప్రధాన సమతుల్య సూత్రాలు*)లోని సమతుల్య సూత్రాలు ఇప్పటికే నెరవేర్చిన ఎంపికల సమూహం **లోపల మాత్రమే** వర్తిస్తుంది. ఆ రక్షణలను బలహీనపరచి భారాన్ని తగ్గించడానికి ఇది **అనుమతించదు**.
-- [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record)లోని **తక్కువ పరిమితితో సమర్థవంతమైన ఎంపిక** అవసరాలతో జతగా ఉంటుంది. ఈ విభాగం వర్తించే చోట, ఎంచుకున్న చర్య తక్కువ పరిమితి కలిగినదిగా, తక్కువ భారం మోపే సమర్థవంతమైన ఎంపికగా రెండూ ఉండాలి.
+- [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)లోని **తక్కువ పరిమితితో సమర్థవంతమైన ఎంపిక** అవసరాలతో జతగా ఉంటుంది. ఈ విభాగం వర్తించే చోట, ఎంచుకున్న చర్య తక్కువ పరిమితి కలిగినదిగా, తక్కువ భారం మోపే సమర్థవంతమైన ఎంపికగా రెండూ ఉండాలి.
 - రాజ్యాంగ ప్రయోజనంతో తనిఖీ చేయగల సంబంధం లేని అతిగా ఉన్న ప్రక్రియ, అతిగా ఉన్న పరిమితి, అతిగా ఉన్న భారాన్ని రాజ్యాంగ లోపాలుగా పరిగణిస్తుంది. అలాంటి లోపాలను **తొమ్మిదో అధ్యాయం** కింద సమీక్షించవచ్చు; నిర్వచనాల నుంచి ఫలితాల వరకు జాడ అనుసరణపై **నాలుగో అధ్యాయం** అవసరాల కింద సరిచేయవచ్చు.
 
-ఒక నిర్దిష్ట భారం రాజ్యాంగపరంగా అవసరమని చేసే వాదనలు **నాలుగో అధ్యాయం**లోని సాక్ష్య, జాడ అనుసరణ అవసరాలను తీరాలి. తనిఖీ చేయగల రాజ్యాంగ ఫలితంతో సంబంధం లేని భారాన్ని కొనసాగించడానికి సౌలభ్యం, సంస్థాగత జడత్వం, సంప్రదాయం లేదా అభిరుచి మాత్రమే సరిపోవు; ఇది [రాజ్యాంగ ఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record) అవసరాలకు అనుగుణంగా ఉంటుంది.
+ఒక నిర్దిష్ట భారం రాజ్యాంగపరంగా అవసరమని చేసే వాదనలు **నాలుగో అధ్యాయం**లోని సాక్ష్య, జాడ అనుసరణ అవసరాలను తీరాలి. తనిఖీ చేయగల రాజ్యాంగ ఫలితంతో సంబంధం లేని భారాన్ని కొనసాగించడానికి సౌలభ్యం, సంస్థాగత జడత్వం, సంప్రదాయం లేదా అభిరుచి మాత్రమే సరిపోవు; ఇది [రాజ్యాంగ ఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) అవసరాలకు అనుగుణంగా ఉంటుంది.
 
 ప్రోత్సాహక నిర్మాణాలు పరిరక్షకులు లేదా నిర్వాహకులపై ప్రభావం చూపినప్పుడు, ఈ విభాగం [§19.1.3 పరిరక్షకులు, నిర్వాహకుల అన్వయం](core_01_c_stewardship_capacity_principles.md#1913-సరకషకతవ-మరయ-నరవహకలప-అనవరతన)ను బలపరుస్తుంది. పరిరక్షణకు సంబంధించిన ప్రోత్సాహకాలు అనవసర భారాన్ని సృష్టించడాన్ని బహుమతించకూడదు; అదే విధంగా కేవలం ముడి ఉత్పత్తి పరిమాణాన్నీ బహుమతించకూడదు.
 <a id="14-prohibition-on-absolute-override"></a>
@@ -728,11 +728,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [అవసరం](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతబద్ధత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [హాని తగ్గింపు (రాజీ ఎంపిక)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
-- [ప్రాక్సీ వ్యత్యాసం](core_05_band_oversight.md#పరతనధ-వచలన) · [O](core_05_band_oversight.md#పరతనధ-వచలన) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [అవసరం](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతబద్ధత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [హాని తగ్గింపు (రాజీ ఎంపిక)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [ప్రాక్సీ వ్యత్యాసం](definitions/materiality_and_scrutiny.md#పరతనధ-వచలన) · [O](definitions/materiality_and_scrutiny.md#పరతనధ-వచలన) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 
 </details>
 
@@ -755,7 +755,7 @@ flowchart TB
 - దిగువ స్థాయి: [§15.1 రాజ్యాంగం చుట్టూ దాటకుండా చేసే సూత్రం](#151-constitutional-no-bypass-principle) ([§15.1.1](#1511-వభజన-వయతరక-సతర)), [§15.2 నిర్వచన పొర మరియు అవసరమైన క్రమశిక్షణలు](#152-నరవచన-సథయ-మరయ-అవసరమన-కరమశకషణల), [§15.3 అస్పష్టత పరిష్కారం](#153-సదగధత-పరషకర), [§15.4 రాజ్యాంగ అర్థ ఘర్షణ పరిష్కారం](#154-రజయగపరమన-అరథ-వరధల-పరషకర) ([§15.4.1](#1541-సమగర-పఠన) · [§15.4.2](#1542-చవర-మరగగ-అతరగత-శరణకరమ) · [§15.4.3](#1543-వలన-పర) · [§15.4.4](#1544-సయకతగ-వరతచ-వలన-చసన-బధయతల-సమషట-నరవరప)); [3. పునాది లక్ష్యం: శ్రేయస్సు](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) నుంచి [20. సమగ్ర అన్వయం](core_01_c_stewardship_capacity_principles.md#20-సమగర-అనవయ) వరకు; రాజ్యాంగ ఘర్షణ ప్రక్రియ కోసం [13. రాజ్యాంగ ఘర్షణ పరిష్కార ప్రక్రియ](#13-రజయగ-ఘరషణ-పరషకర-పరకరయ); [ఆరవ అధ్యాయం: పునాది హక్కులు](core_06_rights_part_a.md#అధయయ-ఆర-పనద-హకకల) హక్కులను కుదించరాదనే ప్రాథమిక నియమం.
 - దీనితో చదవండి: [రెండవ నుంచి నాలుగవ అధ్యాయాలు](core_02_definition_structure.md) మరియు [ఐదవ అధ్యాయం](core_05__definitions_home.md#అధయయ-ఐద-పనద-నరవచనల) — ఈ అధ్యాయంలోని ప్రతి పదానికి వ్యాఖ్యాన మరియు సాక్ష్య స్థాయి.
 - దీనితో చదవండి: [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) మరియు [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims) — సమగ్ర విలువల చట్రానికి వ్యాఖ్యాన నేపథ్యం; భౌతికంగా సంబంధితమైన చోట [భౌతిక పందెం](core_00_preamble.md#material-stake) ప్రకారం స్థాయీకరణ.
-- దీనితో చదవండి: [అధికార శ్రేణి మరియు అంతర్గత క్రమపద్ధతి](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) (*మూల-స్థాయి స్థితి*); [పదిహేడవ అధ్యాయం](../../core_20.000_incorporation.md) (*సంరక్షణ, సంచికలు, స్వీకరణ రూపకల్పన — ఘర్షణ క్రమానికి రెండవ ఆధారం కాదు*); [పద్నాలుగవ అధ్యాయం](core_13_non_regression.md) మరియు [పదిహేనవ అధ్యాయం](../../core_18.000_expansion_supremacy.md) (*[§15.4 రాజ్యాంగ అర్థ ఘర్షణ పరిష్కారం](#154-రజయగపరమన-అరథ-వరధల-పరషకర) కింద వెనుకడుగు వేయకపోవడం మరియు స్వీకర్తల క్రమపద్ధతి ద్వారాలు*).
+- దీనితో చదవండి: [అధికార శ్రేణి మరియు అంతర్గత క్రమపద్ధతి](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) (*మూల-స్థాయి స్థితి*); [పదిహేడవ అధ్యాయం](../../core_20.000_incorporation.md) (*సంరక్షణ, సంచికలు, స్వీకరణ రూపకల్పన — ఘర్షణ క్రమానికి రెండవ ఆధారం కాదు*); [పద్నాలుగవ అధ్యాయం](core_13_non_regression.md) మరియు [పదిహేనవ అధ్యాయం](../../core_18.000_expansion_supremacy.md) (*[§15.4 రాజ్యాంగ అర్థ ఘర్షణ పరిష్కారం](#154-రజయగపరమన-అరథ-వరధల-పరషకర) కింద వెనుకడుగు వేయకపోవడం మరియు స్వీకర్తల క్రమపద్ధతి ద్వారాలు*).
 - దీనితో చదవండి: సంస్థాగత వ్యాఖ్యాన రక్షణల కోసం [ఆర్టికల్ XXIV: రాజ్యాంగ వ్యాఖ్యానం, సమీక్ష మరియు స్వాధీనానికి వ్యతిరేక రక్షణలు](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) (ఈ విభాగానికి ప్రత్యామ్నాయం కాదు).
 - దీనితో చదవండి: [ఏడవ అధ్యాయం: కార్యాచరణ స్వతంత్రత మరియు విధుల విభజన](core_07_functional_independence_segregation_of_duties.md) — స్థాన నిర్మాణానికి కనీస ప్రమాణం; [§15.1 రాజ్యాంగం చుట్టూ దాటకుండా చేసే సూత్రం](#151-constitutional-no-bypass-principle)లోని తప్పించుకునే మార్గాల జాబితా దీన్ని కాపాడుతుంది (ఇక్కడ మళ్లీ వివరించలేదు).
 
@@ -764,16 +764,16 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [కార్పస్](core_05_band_integrative.md#సకలన) · [O](core_05_band_integrative.md#సకలన) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [అధికార శ్రేణి మరియు అంతర్గత క్రమపద్ధతి](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [O](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [సామానుపాతికత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [అవసరత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [కార్పస్](definitions/corpus_and_authority.md#సకలన) · [O](definitions/corpus_and_authority.md#సకలన) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [అధికార శ్రేణి మరియు అంతర్గత క్రమపద్ధతి](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [O](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [సామానుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [అవసరత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
 <br>
 
-*సరళంగా చెప్పాలంటే: ఈ రాజ్యాంగాన్ని ఒక సంపూర్ణంగా చదవాలి. మొదటి అధ్యాయం విలువలు, పరిమితులను నిర్దేశిస్తుంది; అయితే రెండవ నుంచి ఐదవ అధ్యాయాల నిర్వచన, సాక్ష్య నియమాలతో కలిపి చదివినప్పుడే ఆ పదాలకు అర్థం ఉంటుంది. ఒక భాగాన్ని ఒకటి కంటే ఎక్కువ విధాలుగా అర్థం చేసుకునే వీలుంటే, స్థిరత్వం, తిరుగులేని హానిని తగ్గించడం, సత్యమైన అవగాహన, అర్థవంతమైన స్వయంప్రతిపత్తికి ప్రాధాన్యమిస్తూ, సంజ్ఞాన సామర్థ్యం గల జీవులను మరియు రాజ్యాంగాన్ని మొత్తంగా అత్యుత్తమంగా కాపాడే అర్థాన్ని ఎంచుకోవాలి — కాగితంపై మాత్రమే అత్యంత పరిమితమైన అర్థాన్ని కాదు ([నైరూప్య కఠినత్వం](../../core_05.045_band_integrative.md#abstract-strictness)). ఈ రాజ్యాంగం స్పష్టంగా అనుమతించకపోతే ఆరవ అధ్యాయంలోని హక్కులను కుదించరాదు.*
+*సరళంగా చెప్పాలంటే: ఈ రాజ్యాంగాన్ని ఒక సంపూర్ణంగా చదవాలి. మొదటి అధ్యాయం విలువలు, పరిమితులను నిర్దేశిస్తుంది; అయితే రెండవ నుంచి ఐదవ అధ్యాయాల నిర్వచన, సాక్ష్య నియమాలతో కలిపి చదివినప్పుడే ఆ పదాలకు అర్థం ఉంటుంది. ఒక భాగాన్ని ఒకటి కంటే ఎక్కువ విధాలుగా అర్థం చేసుకునే వీలుంటే, స్థిరత్వం, తిరుగులేని హానిని తగ్గించడం, సత్యమైన అవగాహన, అర్థవంతమైన స్వయంప్రతిపత్తికి ప్రాధాన్యమిస్తూ, సంజ్ఞాన సామర్థ్యం గల జీవులను మరియు రాజ్యాంగాన్ని మొత్తంగా అత్యుత్తమంగా కాపాడే అర్థాన్ని ఎంచుకోవాలి — కాగితంపై మాత్రమే అత్యంత పరిమితమైన అర్థాన్ని కాదు ([నైరూప్య కఠినత్వం](../../definitions/interpretation_and_compliance.md#abstract-strictness)). ఈ రాజ్యాంగం స్పష్టంగా అనుమతించకపోతే ఆరవ అధ్యాయంలోని హక్కులను కుదించరాదు.*
 
 ఈ అధ్యాయంలోని ప్రతి సూత్రం [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) మరియు [రెండు రాజ్యాంగ లక్ష్యాలతో](core_00_preamble.md#two-constitutional-aims) కలిపి వర్తిస్తుంది; వీటిని [పీఠిక §1 నమూనా](core_00_preamble.md#the-model)లో స్థాపించారు. ఒక విభాగం చతుష్టయంలోని ఏదైనా అంశంతో లేదా లక్ష్యంతో భౌతికంగా సంబంధం కలిగి ఉంటే, దాని అనుసరణ ఏది సంబంధించిందో, అలాగే దాని విధులు [భౌతిక పందెం](core_00_preamble.md#material-stake)తో పాటు పెరుగుతాయో లేదో తెలియజేస్తుంది.
 
@@ -792,10 +792,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [దాటివెళ్లడం నిషేధం](../../core_05.045_band_integrative.md#no-bypass) · [O](../../core_05.045_band_integrative.md#no-bypass) · [M](../../core_05.045_band_integrative.md#no-bypass-a) · [A](../../core_05.045_band_integrative.md#no-bypass-a) · [C](../../core_05.045_band_integrative.md#no-bypass-c)
-- [సవాలు చేయగలగడం](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [ఆడిట్ చేయగలగడం](core_05_band_oversight.md#ఆడట-యగయత) · [O](core_05_band_oversight.md#ఆడట-యగయత) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [దాటివెళ్లడం నిషేధం](../../definitions/interpretation_and_compliance.md#no-bypass) · [O](../../definitions/interpretation_and_compliance.md#no-bypass) · [M](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [A](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [C](../../definitions/interpretation_and_compliance.md#no-bypass-c)
+- [సవాలు చేయగలగడం](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [ఆడిట్ చేయగలగడం](definitions/transparency_and_audit.md#ఆడట-యగయత) · [O](definitions/transparency_and_audit.md#ఆడట-యగయత) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -871,7 +871,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుగుణత</span></strong></summary>
 
-- [ఉత్పన్న సమాచారం](../../core_05.045_band_integrative.md#derived-information) · [O](../../core_05.045_band_integrative.md#derived-information) · [M](../../core_05.045_band_integrative.md#derived-information-a) · [A](../../core_05.045_band_integrative.md#derived-information-a) · [C](../../core_05.045_band_integrative.md#derived-information-c)
+- [ఉత్పన్న సమాచారం](../../definitions/privacy_and_information.md#derived-information) · [O](../../definitions/privacy_and_information.md#derived-information) · [M](../../definitions/privacy_and_information.md#derived-information-a) · [A](../../definitions/privacy_and_information.md#derived-information-a) · [C](../../definitions/privacy_and_information.md#derived-information-c)
 - [గోప్యత (సమాచార సంబంధిత)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [రక్షిత అంతర్గత స్థితి సరిహద్దు](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
@@ -881,7 +881,7 @@ flowchart TB
 
 *సరళంగా చెప్పాలంటే: తప్పించుకోరాదనే సూత్రం పేరు మార్చడం వల్ల అవసరం తొలగిపోదని చెబుతుంది; విభజన వ్యతిరేక సూత్రం ముక్కలు చేయడం వల్ల కూడా అవసరం తొలగిపోదని చెబుతుంది. ఈ విభాగం కలపడం గురించీ అదే చెబుతుంది. సమాచారం ఎలా రూపొందిందనే దాని ఆధారంగా కాక, అది ఏమి వెల్లడిస్తుందనే దాని ఆధారంగా పరిగణించబడుతుంది: హానిలేనివిగా కనిపించే భాగాలు కలిపినప్పుడు సున్నితమైన విషయాన్ని వెల్లడిస్తే, అవి సున్నితమైనవే; చైతన్యజీవులను ఇంకా గుర్తించగలిగినా లేదా రక్షిత విషయాన్ని ఇంకా పునర్నిర్మించగలిగినా, “గుర్తింపు తొలగించిన” లేదా “సమగ్రపరిచిన” అనే లేబుల్ భద్రతను నిర్ధారించదు.*
 
-సమాచారం ఎలా ఉత్పన్నమైందన్నది పక్కనపెట్టి, అది వెల్లడించే విషయానికి తగిన రక్షణ స్థాయిలో పరిగణించాలి. [ఉత్పన్న సమాచారం](../../core_05.045_band_integrative.md#derived-information), అది వెల్లడించే లేదా సాధ్యంచేసే విషయానికి వర్తించే నియమాలకు లోబడి ఉంటుంది; దాని ఇన్‌పుట్‌లకు వర్తించిన తక్కువ స్థాయి నియమాలకు కాదు.
+సమాచారం ఎలా ఉత్పన్నమైందన్నది పక్కనపెట్టి, అది వెల్లడించే విషయానికి తగిన రక్షణ స్థాయిలో పరిగణించాలి. [ఉత్పన్న సమాచారం](../../definitions/privacy_and_information.md#derived-information), అది వెల్లడించే లేదా సాధ్యంచేసే విషయానికి వర్తించే నియమాలకు లోబడి ఉంటుంది; దాని ఇన్‌పుట్‌లకు వర్తించిన తక్కువ స్థాయి నియమాలకు కాదు.
 
 **ఎప్పుడు వర్తిస్తుంది:** కింది వాటిలో ఏదైనా నిజమైతే ఉత్పన్న సమాచారం ఈ సూత్రం పరిధిలోకి వస్తుంది:
 - **కార్యాత్మక ప్రభావం:** సున్నితమైన వ్యక్తిగత సమాచారం, రక్షిత అంతర్గత స్థితులు, రక్షిత లక్షణాలు లేదా భద్రతాపరంగా సున్నితమైన వాస్తవాలు వంటి రక్షిత విషయాన్ని అది వెల్లడిస్తుంది, పునర్నిర్మిస్తుంది, సుమారుగా తెలియజేస్తుంది లేదా మళ్లీ గుర్తిస్తుంది. కార్యాత్మక ప్రభావమే ప్రధాన పరీక్ష.
@@ -905,9 +905,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [అనుపాతబద్ధత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [వర్గీకరణకు అనుగుణమైన పాలన](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [O](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [అనుపాతబద్ధత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [వర్గీకరణకు అనుగుణమైన పాలన](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [O](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -952,25 +952,25 @@ flowchart TB
 - **అనుపాతబద్ధత**, **ఆవశ్యకత**, మరియు **వ్యవస్థాగత మూల్యాంకనం**
 - **నాల్గవ అధ్యాయం**లోని సాక్ష్య, జాడను అనుసరించే అవసరాలు
 - **మూడవ అధ్యాయం**లోని నిర్వచనాల సమగ్రత, తప్పించుకునే చర్యలు, మరియు అననుసరణ
-- **[§13 రాజ్యాంగ సంఘర్షణ పరిష్కార ప్రక్రియ](#13-రజయగ-ఘరషణ-పరషకర-పరకరయ)**; పదార్థపరంగా సంబంధితమైన చోట **[రాజ్యాంగ సంఘర్షణ రికార్డు](../../core_05.045_band_integrative.md#constitutional-collision-record)** అవసరాల ప్రకారం రాజ్యాంగ సంఘర్షణను పరిష్కరించడం సహా
+- **[§13 రాజ్యాంగ సంఘర్షణ పరిష్కార ప్రక్రియ](#13-రజయగ-ఘరషణ-పరషకర-పరకరయ)**; పదార్థపరంగా సంబంధితమైన చోట **[రాజ్యాంగ సంఘర్షణ రికార్డు](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)** అవసరాల ప్రకారం రాజ్యాంగ సంఘర్షణను పరిష్కరించడం సహా
 <a id="153-ambiguity-resolution"></a>
 #### 15.3 సందిగ్ధత పరిష్కారం
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [అమూర్త కఠినత్వం](../../core_05.045_band_integrative.md#abstract-strictness) · [O](../../core_05.045_band_integrative.md#abstract-strictness) · [M](../../core_05.045_band_integrative.md#abstract-strictness-a) · [A](../../core_05.045_band_integrative.md#abstract-strictness-a) · [C](../../core_05.045_band_integrative.md#abstract-strictness-c)
-- [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
+- [అమూర్త కఠినత్వం](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [O](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [M](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [A](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [C](../../definitions/interpretation_and_compliance.md#abstract-strictness-c)
+- [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
 - [శ్రేయస్సు](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [తిరిగి సరిచేయలేని హాని](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [అర్థవంతమైన కార్యసామర్థ్యం](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [అర్థవంతమైన కార్యసామర్థ్యం](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
 <br>
 
-అధ్యాయం ఒకటిలో సందిగ్ధత ఉన్నప్పుడు, వ్యాఖ్యాతలు ఒకేసారి రెండు అంశాలను అత్యుత్తమంగా కాపాడే అర్థాన్ని ఎంచుకోవాలి: రాజ్యాంగం యొక్క [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect), అలాగే భాగస్వామ్య వ్యవస్థలను చైతన్యవంతమైన జీవుల శ్రేయస్సుతో అనుసంధానించాలనే దాని రాజ్యాంగ లక్ష్యం. వారు [అమూర్త కఠినత్వం](../../core_05.045_band_integrative.md#abstract-strictness) ఆధారంగా సందిగ్ధతను పరిష్కరించకూడదు. **అధ్యాయం ఆరు** హక్కులు ప్రభావితమైనప్పుడు, **అధ్యాయం ఒకటి** పరస్పర చర్య నియమాలు మరియు వర్తించే నిర్వచనాలు **స్పష్టంగా** అనుమతించిన సందర్భాలు మినహా, ఆ రక్షణలను **కుదించే** అర్థాలతో వ్యాఖ్యాతలు సందిగ్ధతను పరిష్కరించకూడదు.
+అధ్యాయం ఒకటిలో సందిగ్ధత ఉన్నప్పుడు, వ్యాఖ్యాతలు ఒకేసారి రెండు అంశాలను అత్యుత్తమంగా కాపాడే అర్థాన్ని ఎంచుకోవాలి: రాజ్యాంగం యొక్క [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect), అలాగే భాగస్వామ్య వ్యవస్థలను చైతన్యవంతమైన జీవుల శ్రేయస్సుతో అనుసంధానించాలనే దాని రాజ్యాంగ లక్ష్యం. వారు [అమూర్త కఠినత్వం](../../definitions/interpretation_and_compliance.md#abstract-strictness) ఆధారంగా సందిగ్ధతను పరిష్కరించకూడదు. **అధ్యాయం ఆరు** హక్కులు ప్రభావితమైనప్పుడు, **అధ్యాయం ఒకటి** పరస్పర చర్య నియమాలు మరియు వర్తించే నిర్వచనాలు **స్పష్టంగా** అనుమతించిన సందర్భాలు మినహా, ఆ రక్షణలను **కుదించే** అర్థాలతో వ్యాఖ్యాతలు సందిగ్ధతను పరిష్కరించకూడదు.
 
 సమగ్ర పఠనం తర్వాత కూడా సందిగ్ధత మిగిలితే, వ్యాఖ్యానం ఈ అంశాలకు కూడా ప్రాధాన్యత ఇవ్వాలి:
 - వ్యవస్థాగత స్థిరత్వాన్ని కాపాడటం
@@ -984,9 +984,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [కార్పస్](core_05_band_integrative.md#సకలన) · [O](core_05_band_integrative.md#సకలన) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
-- [అధికార క్రమం మరియు అంతర్గత శ్రేణీకరణ](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [O](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [కార్పస్](definitions/corpus_and_authority.md#సకలన) · [O](definitions/corpus_and_authority.md#సకలన) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
+- [అధికార క్రమం మరియు అంతర్గత శ్రేణీకరణ](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [O](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 
 </details>
 
@@ -997,8 +997,8 @@ flowchart TB
 **పాఠ్య మరియు మూల-స్థాయి ప్రాధాన్యత** వల్ల ఉత్పన్నమయ్యే వ్యాఖ్యాన ఉద్రిక్తతను పరిష్కరించడానికి ఈ ఉపవిభాగమే **ఏకైక ప్రామాణిక విధానం**.
 - ఇది వర్తించేది:
   - బద్ధమైన రాజ్యాంగ మూలం (సమగ్ర `core_*` పత్రం) లోపల; మరియు
-  - పొందుపరిచే స్థాయిలో, అక్కడ పొందుపరిచిన పాఠ్యాలను [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) ఆధారంగా ఎంచుకుంటారు.
-- మూల-స్థాయి హోదాను ఐదవ అధ్యాయంలోని [అధికార క్రమం మరియు అంతర్గత శ్రేణీకరణ](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) ప్రకారం గుర్తిస్తారు.
+  - పొందుపరిచే స్థాయిలో, అక్కడ పొందుపరిచిన పాఠ్యాలను [గరిష్ఠ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) ఆధారంగా ఎంచుకుంటారు.
+- మూల-స్థాయి హోదాను ఐదవ అధ్యాయంలోని [అధికార క్రమం మరియు అంతర్గత శ్రేణీకరణ](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) ప్రకారం గుర్తిస్తారు.
 - [అధ్యాయం పదిహేడు](../../core_20.000_incorporation.md) సంరక్షణ, ఎడిషన్ స్థిరీకరణ, మరియు ఆమోద చట్రాన్ని అందిస్తుంది. ఇది ఈ విధానాన్ని మళ్లీ పేర్కొనదు.
 - **అమలులోని రాజ్యాంగ ఘర్షణల** కోసం — పాఠ్య స్థాయిల ప్రాధాన్యత కోసం కాదు — **[§13 రాజ్యాంగ ఘర్షణ పరిష్కార ప్రక్రియ](#13-రజయగ-ఘరషణ-పరషకర-పరకరయ)**ను అనుసరించండి.
 
@@ -1012,38 +1012,38 @@ flowchart TB
 
 ముందుగా **[§15.2 నిర్వచనాత్మక పొర మరియు అవసరమైన క్రమశిక్షణలు](#152-నరవచన-సథయ-మరయ-అవసరమన-కరమశకషణల)** మరియు **[§15.3 అస్పష్టత పరిష్కారం](#153-సదగధత-పరషకర)**ను వర్తింపజేయండి:
 - **రెండవ అధ్యాయం నుంచి ఐదవ అధ్యాయం వరకు** వ్యాఖ్యానాత్మక, సాక్ష్యాధార పొరగా పనిచేస్తాయి.
-- **అస్పష్టత** నియమం సమగ్ర మొత్తంగా అత్యంత **రక్షణాత్మక** ప్రభావాన్ని మరియు సజీవుల శ్రేయస్సుతో అనుసరణను కోరుతుంది; ఇది [అమూర్త కఠినత్వాన్ని](../../core_05.045_band_integrative.md#abstract-strictness) అనుమతించదు.
+- **అస్పష్టత** నియమం సమగ్ర మొత్తంగా అత్యంత **రక్షణాత్మక** ప్రభావాన్ని మరియు సజీవుల శ్రేయస్సుతో అనుసరణను కోరుతుంది; ఇది [అమూర్త కఠినత్వాన్ని](../../definitions/interpretation_and_compliance.md#abstract-strictness) అనుమతించదు.
 - **ఆరవ అధ్యాయం** హక్కులను కుదించరాదు; అయితే **మొదటి అధ్యాయం** పరస్పర చర్య నియమాలు, వర్తించే నిర్వచనాలు **స్పష్టంగా** అనుమతించిన చోట మినహాయింపు.
 
 <a id="1542-last-resort-internal-hierarchy"></a>
 ##### 15.4.2 చివరి మార్గంగా అంతర్గత శ్రేణీక్రమం
 
-బాధ్యతాయుతమైన రాజ్యాంగ మూలంలో, **మొదటి అధ్యాయం సూత్రాలు** ఉన్నత-స్థాయి రాజ్యాంగ దిశను నియంత్రిస్తాయి. **ఆర్టికల్-స్థాయి బాధ్యతలు, హక్కుల కనీస రక్షణలు** నిర్దిష్ట కార్యాచరణ అవసరాలను నియంత్రిస్తాయి. ఈ నియమం యొక్క ప్రామాణిక ప్రకటన — మూల-స్థాయి అధికారంతో దాని సరిహద్దు, **పదిహేనవ అధ్యాయం** ప్రకారం స్వీకర్తలకు దాని అన్వయం (*స్వీకర్తల కోసం అంతర్గత శ్రేణీక్రమం*) సహా — ఐదవ అధ్యాయంలోని [అధికార స్థూపం మరియు అంతర్గత శ్రేణీక్రమం](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) సమూహంలో ఉంది.
+బాధ్యతాయుతమైన రాజ్యాంగ మూలంలో, **మొదటి అధ్యాయం సూత్రాలు** ఉన్నత-స్థాయి రాజ్యాంగ దిశను నియంత్రిస్తాయి. **ఆర్టికల్-స్థాయి బాధ్యతలు, హక్కుల కనీస రక్షణలు** నిర్దిష్ట కార్యాచరణ అవసరాలను నియంత్రిస్తాయి. ఈ నియమం యొక్క ప్రామాణిక ప్రకటన — మూల-స్థాయి అధికారంతో దాని సరిహద్దు, **పదిహేనవ అధ్యాయం** ప్రకారం స్వీకర్తలకు దాని అన్వయం (*స్వీకర్తల కోసం అంతర్గత శ్రేణీక్రమం*) సహా — ఐదవ అధ్యాయంలోని [అధికార స్థూపం మరియు అంతర్గత శ్రేణీక్రమం](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) సమూహంలో ఉంది.
 
 **§15.4.1** (*సమగ్ర పఠనం*) ప్రకారం సమగ్రంగా చదివిన తర్వాత కూడా నిజమైన అసంగతి మిగిలితే:
 - సూత్రాలకు ఆర్టికల్స్‌పై ప్రాధాన్యం ఉంటుంది;
 - స్వతంత్ర విషయపరమైన వివరణలుగా చదివిన నిర్వచనాలపై ఆర్టికల్స్‌కు ప్రాధాన్యం ఉంటుంది;
 - ప్రతి స్థాయిలో ఉపయోగించిన పదాల అర్థాన్ని ప్రామాణిక నిర్వచనాలే కొనసాగి నియంత్రిస్తాయి.
 
-ఈ శ్రేణీక్రమం చివరి మార్గంగా ఉపయోగించే వ్యాఖ్యాన నియమం. **§15.4.1** (*సమగ్ర పఠనం*) ప్రకారం సమగ్ర పఠనానంతరం కూడా నిలిచే నిజమైన అసంగతికే ఇది వర్తిస్తుంది; సాధారణ అమలులో ఒక పొర మరొకదానికి బదులుగా నిలవడానికి ఇది అనుమతించదు. **[§15.3 అస్పష్టత పరిష్కారం](#153-సదగధత-పరషకర)** మరియు **§15.4.1** (*సమగ్ర పఠనం*)లోని పరిమితులు కొనసాగుతాయి. అవి [అమూర్త కఠినత్వాన్ని](../../core_05.045_band_integrative.md#abstract-strictness) నిషేధిస్తాయి; స్పష్టంగా అనుమతించిన **మొదటి అధ్యాయం** పరస్పర చర్య నియమాలకు వెలుపల **ఆరవ అధ్యాయం** హక్కులను కుదించడాన్నీ నిషేధిస్తాయి.
+ఈ శ్రేణీక్రమం చివరి మార్గంగా ఉపయోగించే వ్యాఖ్యాన నియమం. **§15.4.1** (*సమగ్ర పఠనం*) ప్రకారం సమగ్ర పఠనానంతరం కూడా నిలిచే నిజమైన అసంగతికే ఇది వర్తిస్తుంది; సాధారణ అమలులో ఒక పొర మరొకదానికి బదులుగా నిలవడానికి ఇది అనుమతించదు. **[§15.3 అస్పష్టత పరిష్కారం](#153-సదగధత-పరషకర)** మరియు **§15.4.1** (*సమగ్ర పఠనం*)లోని పరిమితులు కొనసాగుతాయి. అవి [అమూర్త కఠినత్వాన్ని](../../definitions/interpretation_and_compliance.md#abstract-strictness) నిషేధిస్తాయి; స్పష్టంగా అనుమతించిన **మొదటి అధ్యాయం** పరస్పర చర్య నియమాలకు వెలుపల **ఆరవ అధ్యాయం** హక్కులను కుదించడాన్నీ నిషేధిస్తాయి.
 
 <a id="1543-incorporation-layer"></a>
 ##### 15.4.3 విలీనం పొర
 
 **§15.4.1** (*సమగ్ర పఠనం*) మరియు **§15.4.2** (*చివరి మార్గంగా అంతర్గత శ్రేణీక్రమం*) ప్రకారం రాజ్యాంగ పఠనం తర్వాత, ఆమోదించిన అమలు పాఠ్యంలో ఉన్న **నిర్దేశిత బాధ్యతలను** వర్తింపజేయండి — అంటే ఆమోదం నిజంగా అమల్లోకి తెచ్చిన పేరుతో పేర్కొన్న విధానపరమైన విధులు. **[పదిహేడవ అధ్యాయం](../../core_20.000_incorporation.md)** ప్రకారం **చెల్లుబాటు అయ్యే ఆమోదం మరియు విలీనం పరిధిలోనే** వాటిని వర్తింపజేయండి (రికార్డులు ఎవరి వద్ద ఉంటాయి, ఏ ఎడిషన్ స్థిరపరచబడింది, ఆమోదం ఎలా రూపొందించబడింది).
 
-క్రింది నియమాలు విలీనం చేసిన పాఠ్యాల మధ్య [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) ఆధారంగా ఎంపిక చేస్తాయి; **[§15.3 అస్పష్టత పరిష్కారం](#153-సదగధత-పరషకర)**లోని **అస్పష్టత** నియమం కూడా ఇదే ప్రమాణాన్ని ఉపయోగిస్తుంది. అవి ఎప్పుడూ [అమూర్త కఠినత్వం](../../core_05.045_band_integrative.md#abstract-strictness) ఆధారంగా ఎంపిక చేయవు.
+క్రింది నియమాలు విలీనం చేసిన పాఠ్యాల మధ్య [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) ఆధారంగా ఎంపిక చేస్తాయి; **[§15.3 అస్పష్టత పరిష్కారం](#153-సదగధత-పరషకర)**లోని **అస్పష్టత** నియమం కూడా ఇదే ప్రమాణాన్ని ఉపయోగిస్తుంది. అవి ఎప్పుడూ [అమూర్త కఠినత్వం](../../definitions/interpretation_and_compliance.md#abstract-strictness) ఆధారంగా ఎంపిక చేయవు.
 
 - **విలీనం చేసిన పాఠ్యాల మధ్య అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం:** ఆ రాజ్యాంగ పఠనానికి అనుగుణంగా అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం కలిగిన స్థాయిలో విలీనం చేసిన బాధ్యతలను వర్తింపజేయండి.
   - అదే భౌతిక పరిధి గల బాధ్యతకు అత్యంత బలమైన **రక్షణ, భద్రత, జవాబుదారీతనం, అనుసరణీయత** అవసరాలను నిలుపుకునే విలీనం చేసిన **పాఠ్యమే** ఆ స్థాయి.
-  - [అధికార స్థూపం మరియు అంతర్గత శ్రేణీక్రమం](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) ప్రకారం వచ్చిన రాజ్యాంగ పఠనంతో సుసంగతంగా ఉండే ప్రత్యామ్నాయాల మధ్య ఎంపిక చేయండి.
-  - ఇది [అమూర్త కఠినత్వం](../../core_05.045_band_integrative.md#abstract-strictness) **కాదు**.
+  - [అధికార స్థూపం మరియు అంతర్గత శ్రేణీక్రమం](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) ప్రకారం వచ్చిన రాజ్యాంగ పఠనంతో సుసంగతంగా ఉండే ప్రత్యామ్నాయాల మధ్య ఎంపిక చేయండి.
+  - ఇది [అమూర్త కఠినత్వం](../../definitions/interpretation_and_compliance.md#abstract-strictness) **కాదు**.
 - **స్పష్టంగా ఆమోదించిన ప్రాథమిక ప్రమాణం:** విలీనం చేసిన దస్త్రాల **ఎడిషన్ గుర్తింపులు లేదా సంరక్షణ రికార్డులు** లేనప్పుడు, పరస్పర విరుద్ధంగా ఉన్నప్పుడు లేదా భౌతికంగా విశ్వసనీయం కానప్పుడు:
-  - [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) కలిగిన **స్పష్టంగా ఆమోదించిన ప్రాథమిక ప్రమాణం**, **పన్నెండవ మరియు పదమూడవ అధ్యాయాల** ప్రకారం చెల్లుబాటు పునరుద్ధరించే వరకు వర్తిస్తుంది;
+  - [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) కలిగిన **స్పష్టంగా ఆమోదించిన ప్రాథమిక ప్రమాణం**, **పన్నెండవ మరియు పదమూడవ అధ్యాయాల** ప్రకారం చెల్లుబాటు పునరుద్ధరించే వరకు వర్తిస్తుంది;
   - రికార్డులు విశ్వసనీయం కానప్పుడు, ఆమోద శ్రేణి **స్పష్టంగా మద్దతు ఇచ్చే** ఆమోదంతో అనుసంధానించగల విలీనం చేసిన ఎడిషన్ లేదా **ప్రాథమిక ప్రమాణం**నే **స్పష్టంగా ఆమోదించిన ప్రాథమిక ప్రమాణం** అంటారు (సంరక్షణ క్రమశిక్షణ మరియు పదిహేడవ అధ్యాయం ప్రకారం **విచలనం నివారణ**);
-  - ఇది [అమూర్త కఠినత్వం](../../core_05.045_band_integrative.md#abstract-strictness) ద్వారా విషయపరమైన రాజ్యాంగ అస్పష్టతను పరిష్కరించడం **కాదు**.
-- **ఫైళ్ల మధ్య అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం:** అర్థవంతంగా నిర్దేశించిన ఒకే ప్రమాదానికి రెండు లేదా అంతకంటే ఎక్కువ ఆమోదిత అమలు ఫైళ్లు వేర్వేరు ప్రమాణాలు నిర్ణయిస్తే, పైనున్న రెండు నియమాలకు అనుగుణంగా [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) కలిగిన స్పష్టంగా ఆమోదించిన నియమమే నియంత్రిస్తుంది.
-  - మూల-పొర స్థితి [అధికార స్థూపం మరియు అంతర్గత శ్రేణీక్రమం](core_05_band_integrative.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) పరిధిలోనే ఉంటుంది.
+  - ఇది [అమూర్త కఠినత్వం](../../definitions/interpretation_and_compliance.md#abstract-strictness) ద్వారా విషయపరమైన రాజ్యాంగ అస్పష్టతను పరిష్కరించడం **కాదు**.
+- **ఫైళ్ల మధ్య అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం:** అర్థవంతంగా నిర్దేశించిన ఒకే ప్రమాదానికి రెండు లేదా అంతకంటే ఎక్కువ ఆమోదిత అమలు ఫైళ్లు వేర్వేరు ప్రమాణాలు నిర్ణయిస్తే, పైనున్న రెండు నియమాలకు అనుగుణంగా [అత్యంత సంపూర్ణ రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) కలిగిన స్పష్టంగా ఆమోదించిన నియమమే నియంత్రిస్తుంది.
+  - మూల-పొర స్థితి [అధికార స్థూపం మరియు అంతర్గత శ్రేణీక్రమం](definitions/corpus_and_authority.md#అధకర-సటక-మరయ-అతరగత-కరమనగత) పరిధిలోనే ఉంటుంది.
   - సంరక్షణ, ఎడిషన్లు, ఆమోద రూపకల్పన **[పదిహేడవ అధ్యాయం](../../core_20.000_incorporation.md)** పరిధిలోనే ఉంటాయి.
   - పేర్కొన్న ప్రొఫైల్, పేర్కొన్న అమలు లేబుల్ ఆ ప్రమాదానికి సంబంధించి విరుద్ధంగా కనిపించినా ఇదే నియమం వర్తిస్తుంది.
 

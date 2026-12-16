@@ -10,7 +10,7 @@
 > 이 파일은 **감지자 헌법의 일부**이며, 번호가 붙은 다른 `core_*` 파일과 함께 하나의 텍스트로 읽을 때만 구속력을 가진다. 이 파일은 시스템과 기관이 공개하는 범위 문서인 시스템 헌장과 기관 헌장의 최소 기준을 다루는 **제7장**이다. 제6장의 권리 바닥 다음, 제8장 앞에 놓이며, 제8장은 중대하게 구속력 있는 행위 안의 의석들을 분리한다.
 >
 > - **헌법상 소관:** 시스템이 시스템 헌장을 공개해야 하는 경우와 기관이 기관 헌장을 공개해야 하는 경우(L급 이상은 의무, P급은 선택), 각 헌장의 최소 기재사항, 변경·검토 방법, 해당 직책 보유자의 standing과 진정성에 대한 성립 심사.
-> - **정의 위치:** [시스템 헌장](../../core_05.040_band_continuity.md#system-charter), [기관 헌장](../../core_05.040_band_continuity.md#institutional-charter), [헌장 역할 지도](../../core_05.040_band_continuity.md#charter-role-map), [헌장 당사자](../../core_05.040_band_continuity.md#chartered-party), [운영 주체](../../core_05.050_band_oversight.md#operating-party)는 제5장에서 정의한다. 이 장은 그 용어를 적용할 뿐 다시 정의하지 않는다.
+> - **정의 위치:** [시스템 헌장](../../core_05.040_band_continuity.md#system-charter), [기관 헌장](../../core_05.040_band_continuity.md#institutional-charter), [헌장 역할 지도](../../core_05.040_band_continuity.md#charter-role-map), [헌장 당사자](../../core_05.040_band_continuity.md#chartered-party), [운영 주체](../../definitions/materiality_and_scrutiny.md#operating-party)는 제5장에서 정의한다. 이 장은 그 용어를 적용할 뿐 다시 정의하지 않는다.
 > - **이행 책임자:** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template)(*시스템 및 기관 헌장의 내용, 검토, 성립 템플릿*)에는 전체 필드 템플릿, 검토 체크리스트, 성립 절차, 성립 심사 진술 템플릿이 담겨 있다. 더 엄격하게 만들거나 필드를 추가할 수 있지만 이 장을 좁힐 수는 없다. 그 문서는 유효한 채택 범위 안에서 편입된 이행 문서로서만 구속력을 지닌다(../../[제20장 §4 채택의 틀과 권한 범위](../../core_20.000_incorporation.md#4-adoption-framing-and-scope-of-authority)). 이 장의 요건은 핵심 문서로서 구속력을 지닌다.
 > - **후속 적용자:** [제8장 §5 공표된 배치, 공석 및 대체](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution)는 헌장 역할 지도를 요구한다. 제9장은 범위 및 경계 판정을 위해 시스템 헌장을 참조하고, 제10장은 기관의 성립 심사 진술을 검사한다. [제11장 §5 기록 보관 및 개시 권한](../../core_11.000_standing_assessment.md#5-record-custody-and-opening-authority)은 이를 궤적 기록에 적용한다. [제15장 §4.3 기관 포럼](../../core_15.000_forum.md#43-institutional-forums)은 기관 헌장에 관한 분쟁을 다룬다.
 >
@@ -24,7 +24,7 @@
 - [1장 §18.1 승인된 구조로서의 거버넌스](core_01_c_stewardship_capacity_principles.md#181-governance-as-authorized-structure)(1.010 §18.1);
 - 하위 절: [§1](#1-시스템-헌장과-기관-헌장이-필요한-경우); [§2](#2-형성할-권리와-네-가지-제한); [§3](#3-시스템-헌장과-기관-헌장이-명시해야-하는-내용); [§4](#4-헌장-역할-지도와-궤적-기록-보관); [§5](#5-성립-심사-직책-보유자의-standing과-진정성); [§6](#6-보유자가-성립-심사에-실패한-경우); [§7](#7-개정검토범위-불일치).
 - 하류: [제8장](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties); [제9장](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [제10장](../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [제13장](../../core_13.000_forum.md#chapter-thirteen-forums-and-jurisdiction); [제14장](../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)과 위에서 지정한 이행 문서.
-- 함께 읽기: [권한 계층과 내부 위계](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy); [시스템 경계](../../core_05.040_band_continuity.md#system-boundaries); [시스템 경계 무결성](../../core_05.040_band_continuity.md#system-boundary-integrity); [시스템 창설](../../core_05.055_band_participation.md#system-creation); [사업 창설](../../core_05.055_band_participation.md#business-creation).
+- 함께 읽기: [권한 계층과 내부 위계](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy); [시스템 경계](../../core_05.040_band_continuity.md#system-boundaries); [시스템 경계 무결성](../../core_05.040_band_continuity.md#system-boundary-integrity); [시스템 창설](../../definitions/collective_choice_and_association.md#system-creation); [사업 창설](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -46,7 +46,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: [§2](#2-형성할-권리와-네-가지-제한); [중대한 이해관계](../../core_00.000_preamble.md#material-stake); [비례성](../../core_05.035_band_accountability.md#proportionality) 및 장 도입부의 소관 진술; [제1장 §18 수탁 책임의 규율하에 있는 통치](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [감독](../../core_05.020_apex_oversight_leg.md#oversight-constitutional); [책임성](../../core_05.005_apex_accountability_leg.md#accountability).
+- 상류: [§2](#2-형성할-권리와-네-가지-제한); [중대한 이해관계](../../core_00.000_preamble.md#material-stake); [비례성](../../definitions/harm_and_proportionality.md#proportionality) 및 장 도입부의 소관 진술; [제1장 §18 수탁 책임의 규율하에 있는 통치](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [감독](../../definitions/apex_oversight_leg.md#oversight-constitutional); [책임성](../../definitions/apex_accountability_leg.md#accountability).
 - 하류: [§3](#3-시스템-헌장과-기관-헌장이-명시해야-하는-내용); [제9장 A부 §2 시스템 등급 평가](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation)(9.005 §2)(*등급과 인증 심도*); [제9장 D부 §12.1 기관 등급](core_10.000_institutional_alignment_certification.md#21-institution-class)(9.020 §12.1)(*기관의 등급*); 등급 목록은 **CS-9.305(*시스템 분류 체계*) 및 CS-9.310**에 있다.
 - [XI-E조](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*기관 설립 및 사업 창출*).
 
@@ -57,7 +57,7 @@
 
 - [시스템 헌장](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [기관 헌장](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [분류에 맞춘 통치](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [분류에 맞춘 통치](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -106,11 +106,11 @@ L급 이상 시스템은 [시스템 헌장](../../core_05.040_band_continuity.md
 <a id="13-what-class-p-is"></a>
 #### 1.3 P급이란
 
-운영 주체는 [영역별 중요성](../../core_05.050_band_oversight.md#domain-specific-materiality)의 아홉 영역 모두에서 경계 아래에 머무는 동안에만 P급이다. 실질적으로 행위와 영향이 [사적 단위](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit) 안에 머물러야 한다.
+운영 주체는 [영역별 중요성](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)의 아홉 영역 모두에서 경계 아래에 머무는 동안에만 P급이다. 실질적으로 행위와 영향이 [사적 단위](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) 안에 머물러야 한다.
 
 - **선 넘음:** 한 영역에서 선을 넘으면 규모나 명칭에 상관없이 **CS-9.305(*시스템 분류 기계*) 및 CS-9.310**(*시스템 영향 분류*)에 따라 최소 클래스 L이 됩니다.
 - **모든 경계 아래에 머무는 경우:** 구성원 수가 얼마든 P급이다.
-- **내부에 있는 사람들:** P급 여부는 그 안에 있는 사람들에게도 달려 있다. 운영 주체가 경계를 넘은 것을 알아차린 내부자는 보고할 의무가 있고, 보고는 보호된다([영역별 중요성](../../core_05.050_band_oversight.md#domain-specific-materiality)).
+- **내부에 있는 사람들:** P급 여부는 그 안에 있는 사람들에게도 달려 있다. 운영 주체가 경계를 넘은 것을 알아차린 내부자는 보고할 의무가 있고, 보고는 보호된다([영역별 중요성](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)).
 
 8장의 4석 요구 사항은 개인 유닛 내부에 머무르는 P 클래스 운영 주체의 행위에는 적용되지 않으므로 컴퓨터를 가진 단일 지각자는 두 번째 좌석 보유자가 필요하지 않습니다. 요구 사항은 운영 주체가 다른 사람이 따라야 하거나 정착된 것으로 의존할 수 있는 [실질적 구속력 있는 법률](../../core_05.035_band_accountability.md#materially-binding-act)을 취하는 날부터 적용되며, 이는 타인에 대한 권한 영역의 선을 넘어 최소 클래스 L이 됩니다.
 
@@ -165,7 +165,7 @@ L급 이상(또는 새로 그 등급에 오른) 헌장 당사자가 시스템 �
 
 기간은 다음과 같이 적용한다.
 
-- **응답 기간:** 헌장 당사자는 요청일부터 계산하여 **CF-15.445 §3.1**(*단계 목표 및 외부 한계*)에 해당 티어별로 정한 접수 목표인 응답 기간 안에 응답한다. 시스템 헌장 또는 기관 헌장을 공표하거나 공표 예정일을 밝히거나, 이미 공표한 헌장을 안내하거나, [영역별 중요성](core_05_band_oversight.md#domain-specific-materiality)의 모든 기준 미만이라고 답하고 해당 항목이 요구하는 서면 입증 자료를 제출한다.
+- **응답 기간:** 헌장 당사자는 요청일부터 계산하여 **CF-15.445 §3.1**(*단계 목표 및 외부 한계*)에 해당 티어별로 정한 접수 목표인 응답 기간 안에 응답한다. 시스템 헌장 또는 기관 헌장을 공표하거나 공표 예정일을 밝히거나, 이미 공표한 헌장을 안내하거나, [영역별 중요성](definitions/materiality_and_scrutiny.md#domain-specific-materiality)의 모든 기준 미만이라고 답하고 해당 항목이 요구하는 서면 입증 자료를 제출한다.
 - **해결 기간:** 요청일부터 **CF-13.445 §3.1**(*단계 목표와 기한 하한*)의 해당 Tier 최종 한계 안에, 함께 제출할 성립 심사 선언과 함께 헌장을 제출한다([§5 성립 심사: 직책 보유자의 standing과 진정성](#5-성립-심사-직책-보유자의-standing과-진정성)). 아직 독립 의석이 없는 헌장 당사자는 해당 절의 규정대로 증거를 붙인 선언으로 제출한다.
 - **경계 아래라고 하는 운영 주체:** 요청은 해당 항목의 *이의 제기 경로*에 따른 분류 이의도 된다.
   - **기간의 진행:** 이의가 계류 중에도 해결 기간은 계속 진행한다.
@@ -243,7 +243,7 @@ flowchart TB
 - 업스트림: [§1](#1-when-system-and-institutional-charters-are-required); [XI-E조](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*기관 설립 및 사업 창출*).
 - 하위: [§1 시스템 헌장과 기관 헌장이 필요한 경우](#1-시스템-헌장과-기관-헌장이-필요한-경우); [§5 성립 심사: 직책 보유자의 standing과 진정성](#5-성립-심사-직책-보유자의-standing과-진정성).
 - 함께 읽기:
-  - [임시 보류](../../core_05.035_band_accountability.md#interim-hold);
+  - [임시 보류](../../definitions/accountability_and_redress.md#interim-hold);
   - [제13장 §5.2 예방 — 일반 궤적 잠금](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks)(13.000 §5.2);
   - [제13장 §6.5 특별 잠금](../../core_13.000_standing_integration.md#65-special-locks)(13.000 §6.5);
   - [제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)(15.000 §5).
@@ -265,7 +265,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### 2.1 형성할 권리
 
-누구나 새로운 시스템이나 기관, 사업을 형성할 수 있습니다. 해당 권리는 [XI-E조](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)(*기관 설립 및 사업 창출*)에 명시되어 있습니다. 이 장은 다음에 오는 의무를 추가합니다. 운영 주체가 수행하는 작업이 [도메인 특정 중요성](core_05_band_oversight.md#domain-specific-materiality)의 9개 영역 중 하나에서 다른 사람에게 중요한 경우, 수행 권한이 무엇을 주장하는지 미리 공개적으로 말해야 합니다([§1 시스템 및 기관 헌장가 필요한 경우](#1-when-system-and-institutional-charters-are-required)). 시스템 헌장 또는 기관 헌장를 채택하면 해당 권리 또는 권리 바닥 보호를 좁히기 위해 읽어서는 안 됩니다.
+누구나 새로운 시스템이나 기관, 사업을 형성할 수 있습니다. 해당 권리는 [XI-E조](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)(*기관 설립 및 사업 창출*)에 명시되어 있습니다. 이 장은 다음에 오는 의무를 추가합니다. 운영 주체가 수행하는 작업이 [도메인 특정 중요성](definitions/materiality_and_scrutiny.md#domain-specific-materiality)의 9개 영역 중 하나에서 다른 사람에게 중요한 경우, 수행 권한이 무엇을 주장하는지 미리 공개적으로 말해야 합니다([§1 시스템 및 기관 헌장가 필요한 경우](#1-when-system-and-institutional-charters-are-required)). 시스템 헌장 또는 기관 헌장를 채택하면 해당 권리 또는 권리 바닥 보호를 좁히기 위해 읽어서는 안 됩니다.
 
 **형성할 권리의 적용 대상이 아닌 경우.** [§2.2 첫 번째 제한: 감지자에 대한 미해제 lock](#22-첫-번째-제한-감지자에-대한-미해제-lock), [§2.3 두 번째 제한: 특정 검증 사실에 근거한 단기 보류](#23-두-번째-제한-특정-검증-사실에-근거한-단기-보류), [§2.4 세 번째 제한: 운영 주체 자체에 대한 lock](#24-세-번째-제한-운영-주체-자체에-대한-lock)의 세 관문을 제외하면, **Article XI-E** (*기관 형성과 사업 창설*)는 다음을 보호하지 않는다.
 
@@ -286,7 +286,7 @@ flowchart TB
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 두 번째 제한: 특정 검증 사실에 근거한 단기 보류
 
-관할권 있는 포럼이 특정하고 검증된 사실에 따라 보유자가 헌장 당사자가 밝힌 목적에 부합하지 않을 가능성이 더 높다고 판단하여 특정 [임시 보류](../../core_05.035_band_accountability.md#interim-hold)를 명령하면 이 제한이 적용된다. 명령할 수 있는 곳은 그 포럼뿐이다(../../[제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). 헌장 당사자는 스스로 누군가의 직무 취임을 금지할 수 없다. 그렇게 하면 자기 구성원의 재판관이 되기 때문이다. 전체 근거는 [제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 있으며, 이 축약형은 이를 대체하지 않는다.
+관할권 있는 포럼이 특정하고 검증된 사실에 따라 보유자가 헌장 당사자가 밝힌 목적에 부합하지 않을 가능성이 더 높다고 판단하여 특정 [임시 보류](../../definitions/accountability_and_redress.md#interim-hold)를 명령하면 이 제한이 적용된다. 명령할 수 있는 곳은 그 포럼뿐이다(../../[제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). 헌장 당사자는 스스로 누군가의 직무 취임을 금지할 수 없다. 그렇게 하면 자기 구성원의 재판관이 되기 때문이다. 전체 근거는 [제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 있으며, 이 축약형은 이를 대체하지 않는다.
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 세 번째 제한: 운영 주체 자체에 대한 lock
@@ -397,7 +397,7 @@ flowchart TB
 시스템 헌장이나 기관 헌장의 일부는 등급에 따라 조정되고 일부는 그렇지 않다.
 
 - **조정되는 사항:** 시스템 헌장이나 기관 헌장의 상세 수준, 검토 주기, 검토의 독립성은 등급과 [중대한 이해관계](../../core_00.000_preamble.md#material-stake)에 따라 조정된다.
-- **L급:** L급 시스템이나 기관의 헌장은 [분류 비례형 거버넌스](../../core_05.050_band_oversight.md#classification-scaled-governance)가 허용하는 경우 간략하게 작성하고 단순한 기록을 유지할 수 있다. 그래도 요구되는 모든 항목을 다뤄야 한다.
+- **L급:** L급 시스템이나 기관의 헌장은 [분류 비례형 거버넌스](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance)가 허용하는 경우 간략하게 작성하고 단순한 기록을 유지할 수 있다. 그래도 요구되는 모든 항목을 다뤄야 한다.
 - **검토 주기:** 시스템 헌장이나 기관 헌장이 검토 주기를 정하지 않는다. 등급이 정한다.
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -598,7 +598,7 @@ flowchart TB
 
 - 상위: [§2](#2-형성할-권리와-네-가지-제한); [§1.5](#15-시스템-헌장-또는-기관-헌장의-제출-기한); [§3](#3-시스템-헌장과-기관-헌장이-명시해야-하는-내용); [§4](#4-헌장-역할-지도와-궤적-기록-보관); [Article XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation); [두 가지 근본 질문](../../core_00.000_preamble.md#two-fundamental-questions); [제1장 §19.1.4](../../core_01.010_stewardship_capacity_principles.md#1914-role-depth-and-material-responsibility-pathways); [제1장 §19.4](../../core_01.010_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response); [제11장 §§4.2, 5.5, 6.2](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks).
 - 하위: [§6](#6-보유자가-성립-심사에-실패한-경우); [제9장 D부 §12.2](../../core_09.015_institutional_alignment_certification.md#122-institutional-evaluation-always); [제9장 A부 §3.3](core_09.000_system_alignment_certification_evaluation.md#31-governance-incentive-and-contestability-discipline); **CI-8.205 §6**.
-- 함께 읽기: [중대 통제선](../../core_05.035_band_accountability.md#material-control-line); [standing 기록](../../core_05.035_band_accountability.md#standing-record); [보호된 신고](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing); [제1장 §17.5](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist); **CI-14.205 §2**, **CI-8.210**.
+- 함께 읽기: [중대 통제선](../../core_05.035_band_accountability.md#material-control-line); [standing 기록](../../core_05.035_band_accountability.md#standing-record); [보호된 신고](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing); [제1장 §17.5](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist); **CI-14.205 §2**, **CI-8.210**.
 
 </details>
 
@@ -626,7 +626,7 @@ flowchart TB
 감지자가 대상 직책을 맡기 전에 헌장 당사자는 다음을 확인하고 기록한다.
 
 - 직무가 맡을 제한 경로를 가로막는 [궤적 잠금](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks)이나 [특별 잠금](../../core_13.000_standing_integration.md#65-special-locks)(../../[기관 권한 궤적 잠금](../../core_13.000_standing_integration.md#65-special-locks) 포함)이 유효하지 않아야 한다(**제XI-E조**(*기관 형성 및 사업 창설*)의 미해제 잠금 관문).
-- 감지자에게 해당 직책에 적용되는 [임시 보류](../../core_05.035_band_accountability.md#interim-hold)(**Article XI-E**, *기관 형성과 사업 창설*)가 유효하지 않다.
+- 감지자에게 해당 직책에 적용되는 [임시 보류](../../definitions/accountability_and_redress.md#interim-hold)(**Article XI-E**, *기관 형성과 사업 창설*)가 유효하지 않다.
 - 해당 제한 경로에 대해 공표된 [역량 기준](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances)을 충족해야 하며, 제한 경로가 역량 승인을 요구하면 그 승인을 받아야 한다. 그리고
 - 각 이해 충돌을 **CI-8.210** (*이해 충돌의 무결성·포획 방지·반부패*)에 따라 공개하고 보유자로부터 독립된 의석이 해소했으며, **CI-14.205 §2** (*역할 기준·임명 표준·해임 경로*)의 냉각 기간을 준수했다.
 
@@ -644,7 +644,7 @@ flowchart TB
 - **행위:** 같은 기능에서 보유자가 검증 가능하게 한 일. 여기에는 은폐·신고자 보복·동일 유형의 심사 무력화에 관한 검증된 기록 및 [§5.5 보유자의 발언](#55-보유자의-발언)에 따른 검증된 발언이 포함된다.
   - 기록이 없다고 나쁜 기록이 있는 것은 아니며, 초임 창립자는 이력이 없다는 이유로 진정성 심사에 실패할 수 없다.
   - 기록이 없으면 살펴볼 과거 이력이 없으므로 심사에서는 현재의 약속과 행위를 본다. 헌장 당사자가 하지 않기로 정한 한계를 서면으로 수락하고, 독립된 주체의 심사를 받아들이며, 자신에 대한 판단에 동의하지 않을 경우 이의 제기 경로를 이용한다.
-- **보호된 목소리:** 보유자는 불법적이거나 위헌적인 지시([제1장 §17.5 저항 의무](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))를 거부하고 헌법 위반, 물질적 피해, 안전 또는 진실 실패, 부패, 캡처, 남용, 보복 또는 필수 검토 방해에 대한 합리적인 의심에 대해 보호된 신고를 할 수 있는 작업 경로를 가지고 있습니다([보호된 신고 (내부고발)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)). 헌장 당사자는 두 경로 중 하나를 선의로 사용한 것에 대해 보유자에게 불이익을 주지 않을 수 있습니다.
+- **보호된 목소리:** 보유자는 불법적이거나 위헌적인 지시([제1장 §17.5 저항 의무](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))를 거부하고 헌법 위반, 물질적 피해, 안전 또는 진실 실패, 부패, 캡처, 남용, 보복 또는 필수 검토 방해에 대한 합리적인 의심에 대해 보호된 신고를 할 수 있는 작업 경로를 가지고 있습니다([보호된 신고 (내부고발)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)). 헌장 당사자는 두 경로 중 하나를 선의로 사용한 것에 대해 보유자에게 불이익을 주지 않을 수 있습니다.
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 성립 심사에 사용할 수 있는 증거
@@ -670,7 +670,7 @@ flowchart TB
 - **증거의 비중:**
   - 해를 가하려는 의도와 헌장 당사자나 직책의 영향을 받는 사람에 대한 공정한 대우와의 불일치를 보여주는 증거다.
   - 보유자의 직책이나 헌장 당사자가 그 사람들에 대한 권한을 부여할수록 비중이 커진다.
-  - 발언만으로는 [임시 보류](../../core_05.035_band_accountability.md#interim-hold)의 근거가 될 수 없다. 보류에는 행위·통제·보상에 관한 독립된 검증 사실도 필요하다.
+  - 발언만으로는 [임시 보류](../../definitions/accountability_and_redress.md#interim-hold)의 근거가 될 수 없다. 보류에는 행위·통제·보상에 관한 독립된 검증 사실도 필요하다.
   - 발언이 근거의 일부라면 명확하게 검증된 증거로 입증하고, 해소되지 않은 의심은 보류에 불리하게 고려하며, 발언 내용에 근거한 제한에 [**Article XI-B** (*표현*)](../../core_06.005_rights_part_b.md#article-xi-b-expression)이 요구하는 최고 수준의 심사를 적용했음을 기록한다.
 - **증거가 되지 않는 것:** 집단·사상·기관이 틀렸다는 견해, 거센 비판, 적법한 반대, 풍자, 인용, 보도, 학술 활동은 타인에 대한 해악이나 차별 대우를 말하거나 선동하지 않으므로 증거가 아니다. 모욕감을 느끼거나 의견이 다르다는 것만으로 해악이 되지 않는다([**Article XI-G** (*집단적 해악 경계와 집행 인터페이스*)](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
 - **확인 방법:** 발언을 검증하고 맥락 속에서 읽는다. 이미 공개된 자료, 헌장 당사자나 직책에서 또는 이에 관해 한 말, 보호된 신고를 통해 확인한다. 헌장 당사자는 발언을 찾겠다며 창립자나 보유자의 사적 발언이나 교류를 감시할 수 없다.
@@ -760,7 +760,7 @@ flowchart TB
 
 - 상위: [§5](#5-성립-심사-직책-보유자의-standing과-진정성); [§2](#2-형성할-권리와-네-가지-제한); [§1.6](#16-시스템-헌장-또는-기관-헌장이-없는-경우); [Article XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation); [제13장 §5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway).
 - 하위: [제9장 D부 §13.5](core_10.000_institutional_alignment_certification.md#7-certification-outcomes); [제8장 §3](../../core_08.000_functional_independence_separation_of_duties.md#3-independence-conflict-and-control-lines); **CI-11.210**, **CI-11.215**, **CJS-5.125 §15**.
-- 함께 읽기: [임시 보류](../../core_05.035_band_accountability.md#interim-hold); [정지](../../core_05.035_band_accountability.md#stay); **CI-16.205 §2**(*역할 기준, 임명 기준 및 해임 경로*).
+- 함께 읽기: [임시 보류](../../definitions/accountability_and_redress.md#interim-hold); [정지](../../core_05.035_band_accountability.md#stay); **CI-16.205 §2**(*역할 기준, 임명 기준 및 해임 경로*).
 
 </details>
 
@@ -796,7 +796,7 @@ flowchart TB
 성립 심사에서 임시 보류의 근거가 될 사실이 드러나면 다음과 같이 처리한다.
 
 - **회부:** 사실이 구체적이고 검증되었으며 보유자가 헌장 당사자의 명시된 목적과 정렬되지 않았을 가능성이 더 높다면 헌장 당사자는 관할 포럼에 회부한다.
-- **보류 발령 권한자:** [임시 보류](../../core_05.035_band_accountability.md#interim-hold)는 [제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 따라 해당 포럼만 발령할 수 있으며, 대상 직무의 보유자에게 성립 시뿐 아니라 언제든 발령할 수 있다.
+- **보류 발령 권한자:** [임시 보류](../../definitions/accountability_and_redress.md#interim-hold)는 [제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 따라 해당 포럼만 발령할 수 있으며, 대상 직무의 보유자에게 성립 시뿐 아니라 언제든 발령할 수 있다.
 - **헌장 당사자가 결정할 수 없음:** 헌장 당사자가 자체 구성원을 판단하게 되므로 스스로 누군가의 직책을 금지할 수 없다.
 - **포럼이 필요로 하는 것:** 사실이 구체적이고 검증되었으며, 위험이 실제일 개연성이 더 높고, 사실이 타인에 대한 중대한 피해 위험 또는 기다릴 수 없는 기관·포럼·인증의 감독 무력화 위험을 보여 주며, 더 좁은 보호조치로는 충분하지 않을 때만 포럼은 보류를 발령할 수 있다. 전체 기준은 [제15장 §5 명명된 감지자의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 있다.
 
@@ -930,7 +930,7 @@ standing 심사나 진정성 심사에서 대상 직책 보유자가 실패했�
 
 - **주기:** [제15장 §6 적시 해결, 중요성 티어, 지연 방지 규율](../../core_15.000_forum.md#review-cadence)(*검토 주기*)에 따라 등급별 주기로 한다.
 - **조기 검토 사유:**
-  - 실제 피해나 개연성 있는 피해가 적용 의무를 바꿀 만큼 큰 중대한 사건 또는 연속 사건([중대성](../../core_05.050_band_oversight.md#materiality));
+  - 실제 피해나 개연성 있는 피해가 적용 의무를 바꿀 만큼 큰 중대한 사건 또는 연속 사건([중대성](../../definitions/materiality_and_scrutiny.md#materiality));
   - 의존성 증가;
   - 등급 변경;
   - 신빙성 있는 이의 제기;
@@ -948,7 +948,7 @@ standing 심사나 진정성 심사에서 대상 직책 보유자가 실패했�
   - 각 대상 직책을 선언에 기재한 감지자가 여전히 맡고 있는가;
   - 각 보유자를 지시·지원·교체·보상할 수 있는 감지자가 선언 내용과 같은가;
   - 각 보유자의 보수와 기타 보상이 선언 내용과 일치하는가;
-- 각 보유자는 불법적이거나 위헌적인 지시([제1장 §17.5 저항 의무](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))를 거부하고 헌법 위반, 물질적 피해, 안전 또는 진실 실패, 부패, 캡처, 남용, 보복 또는 필수 검토 방해에 대한 합리적인 의심에 대해 보호된 보고를 할 수 있는 작업 방법을 여전히 가지고 있습니다([보호된 보고 (내부고발)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)).
+- 각 보유자는 불법적이거나 위헌적인 지시([제1장 §17.5 저항 의무](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))를 거부하고 헌법 위반, 물질적 피해, 안전 또는 진실 실패, 부패, 캡처, 남용, 보복 또는 필수 검토 방해에 대한 합리적인 의심에 대해 보호된 보고를 할 수 있는 작업 방법을 여전히 가지고 있습니다([보호된 보고 (내부고발)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)).
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 시스템 추가·종료·통합

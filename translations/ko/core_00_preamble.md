@@ -40,11 +40,11 @@
 
 **첫 번째 질문:** 다음 중 하나라도 공개적으로 또는 은밀하게 보상받지 못하거나 불이익을 받으면 체계는 이 질문에서 실패한다.
 
-- 선의로 문제를 보고하기 ([보호되는 보고(내부고발)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing))
+- 선의로 문제를 보고하기 ([보호되는 보고(내부고발)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - 결정에 이의를 제기하기
 - 잘못된 행위에 가담하기를 거부하기 ([제1장 §17.5 저항의 의무](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-불이익은 배제, 보복([보호 보고에 대한 보복 및 접근 방해](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)), 또는 지치게 만드는 방식일 수 있다.
+불이익은 배제, 보복([보호 보고에 대한 보복 및 접근 방해](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)), 또는 지치게 만드는 방식일 수 있다.
 
 **두 번째 질문:** 다음 중 하나라도 공개적으로 또는 은밀하게 이득을 가져오면 체계는 이 질문에서 실패한다.
 
@@ -61,7 +61,7 @@
 
 이 질문은 체계가 무엇에 보상하거나 벌을 줄지 결정하는 모두를 구속한다. 임금, 승진, 접근, 목표, 평점을 정하는 운영자, 기관, 책임자가 포함된다. AI를 훈련하거나 최적화하는 체계의 설계자도 포함된다. 그들의 목적과 피드백 신호는 바로 이 의미의 보상이다. 인간과 AI 책임자는 같은 기준 아래 있다([제1장 §17.1 공동 책임자 기준](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)).
 
-제1장은 이 질문을 인센티브 규칙으로 구체화한다. [제1장 §19.1.1 인센티브가 해야 하는 일](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do)은 첫 질문을 뒷받침하고, [제1장 §19.1.2 인센티브가 해서는 안 되는 일](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do)은 둘째 질문을 뒷받침한다. 누군가의 주장을 믿지 말고 실제로 일어나는 일을 확인해 답하라. [인센티브 정렬](core_05_band_integrative.md#incentive-alignment)과 [대리지표 괴리](core_05_band_oversight.md#proxy-divergence)가 방법을 말하고, [**실질적 이해관계**](#material-stake)가 얼마나 깊이 살필지 정한다. 제1절의 네 의무가 답을 정직하게 지킨다.
+제1장은 이 질문을 인센티브 규칙으로 구체화한다. [제1장 §19.1.1 인센티브가 해야 하는 일](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do)은 첫 질문을 뒷받침하고, [제1장 §19.1.2 인센티브가 해서는 안 되는 일](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do)은 둘째 질문을 뒷받침한다. 누군가의 주장을 믿지 말고 실제로 일어나는 일을 확인해 답하라. [인센티브 정렬](definitions/markets_incentives_innovation.md#incentive-alignment)과 [대리지표 괴리](definitions/materiality_and_scrutiny.md#proxy-divergence)가 방법을 말하고, [**실질적 이해관계**](#material-stake)가 얼마나 깊이 살필지 정한다. 제1절의 네 의무가 답을 정직하게 지킨다.
 
 ### 1. 모형
 
@@ -79,7 +79,7 @@
 - <a id="flourishing"></a>**번영** — 진실, 안전, 신뢰성, 의미 있는 행위주체성을 통해 지속되는 감지자 복지
 - <a id="continuity"></a>**연속** — 긴 시계의 안정, 지속가능성, 회복력, 생태 복지
 
-그 목적은 함께 추구해야 하며, 언제나 이 헌법이 세운 타협 불가 원칙 제약과 권리 보호 안에 있어야 한다. [**헌법 사원(四元)**](#constitutional-tetrad)은 그 추구가 어떻게 정당성을 유지하는지를 다스린다: [**실질 이해관계**](#material-stake)에 맞춰 세기를 조절한 **참여**, **감독**, **책무**, **적시성**. 사원(四元) 각 다리와 헌법 목적의 구속력 있는 정의는 제5장에 산다: [참여](core_05_apex_participation_leg.md#participation-constitutional), [감독](core_05_apex_oversight_leg.md#oversight-constitutional), [책무](core_05_apex_accountability_leg.md#accountability), [적시성](core_05_apex_timeliness_leg.md#timeliness-constitutional), [번영](core_05_apex_flourishing_aim.md#flourishing-constitutional), [연속](core_05_apex_continuity_aim.md#continuity-aim-constitutional).
+그 목적은 함께 추구해야 하며, 언제나 이 헌법이 세운 타협 불가 원칙 제약과 권리 보호 안에 있어야 한다. [**헌법 사원(四元)**](#constitutional-tetrad)은 그 추구가 어떻게 정당성을 유지하는지를 다스린다: [**실질 이해관계**](#material-stake)에 맞춰 세기를 조절한 **참여**, **감독**, **책무**, **적시성**. 사원(四元) 각 다리와 헌법 목적의 구속력 있는 정의는 제5장에 산다: [참여](definitions/apex_participation_leg.md#participation-constitutional), [감독](definitions/apex_oversight_leg.md#oversight-constitutional), [책무](definitions/apex_accountability_leg.md#accountability), [적시성](definitions/apex_timeliness_leg.md#timeliness-constitutional), [번영](definitions/apex_flourishing_aim.md#flourishing-constitutional), [연속](definitions/apex_continuity_aim.md#continuity-aim-constitutional).
 
 <a id="2-measurements-overview"></a>
 
@@ -94,19 +94,19 @@
 
 이 헌법에 따른 측정은 체계가 주장하는 바가 아니라 실제로 하는 일에 [**두 가지 근본 질문**](#two-fundamental-questions)을 던진다. 측정은 점수 자체를 위한 점수가 아니다. 감지자의 복지와 지구의 생태 건강에 부합하는 지속 가능하고 회복력 있으며 자비로운 결과를 보장하는 도구다. 그 의무는 [두 가지 헌법상 목적](#two-constitutional-aims), 곧 **번영**과 **지속성**을 통해 구속력 있는 형태를 갖는다.
 
-측정은 그 목적과 이 헌법이 세운 권리 보호에 추적 가능해야 한다. 원시 처리량, 이용률, 인원, 수입, 지연, 그 밖의 편한 대리지표는 [대리지표 이탈](core_05_band_oversight.md#proxy-divergence)이 예견되는 곳에서 헌법 성과를 대신할 수 없다.
+측정은 그 목적과 이 헌법이 세운 권리 보호에 추적 가능해야 한다. 원시 처리량, 이용률, 인원, 수입, 지연, 그 밖의 편한 대리지표는 [대리지표 이탈](definitions/materiality_and_scrutiny.md#proxy-divergence)이 예견되는 곳에서 헌법 성과를 대신할 수 없다.
 
 아래 개관은 [두 헌법 목적](#two-constitutional-aims)과 [헌법 사원(四元)](#constitutional-tetrad)에 대응시킨 측정 **범주**를 열거한다. 각 범주에는 쉬운 말 질문 하나와 이름 붙은 **하위범주**가 있다. 각 범주는 **제5장 측정 가족 거처**로 연결된다 — 가족 표, 헌법 쓰임, 정의 라우팅이 사는 곳 — 각 하위범주는 제5장의 정전 정의로 연결된다. **실질성**은 따로 떨어진 측정 범주가 아니다. 아래 각 범주가 얼마나 세게 적용되는지를 [**실질 이해관계**](#material-stake)에 따라 정한다 — 얼마나 많은 영향, 의존, 위험이 걸려 있는가. **헌법 성과**는 가로지른다 — 두 목적 모두에 도구다. [제5장 측정 대조](core_05__definitions_home.md#chapter-five-measurement-crosswalk)로 아래 각 범주에서 정전 거처를 추적하라.
 
 | 범주 | 쉬운 질문 | 하위범주 |
 |---|---|---|
-| **[번영](core_05_apex_flourishing_aim.md#flourishing-measurement-family)** | 감지자는 생명, 안전, 필수에의 접근에서 실제로 받쳐지고 있는가? | [복지](../../core_05.040_band_continuity.md#wellbeing) · [안전, 해, 위험](../../core_05.040_band_continuity.md#safety-constraint) · [생존 바닥 접근](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
-| **[연속](core_05_apex_continuity_aim.md#continuity-measurement-family)** | 감지자와 체계는 견딜 수 있는가 — 생태적으로, 믿을 수 있게, 실패를 가로질러? | [생태 발자국과 환경 전제](../../core_05.040_band_continuity.md#ecological-footprint) · [회복력, 가역성, 체계 위험](../../core_05.040_band_continuity.md#reversibility-constitutional) · [의존과 자원 흐름](../../core_05.040_band_continuity.md#dependency) · [체계 간 지원](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[참여](core_05_apex_participation_leg.md#participation-measurement-family)** | 영향받는 감지자는 공정하게 참여할 수 있는가 — 목소리, 접근, 배움, 프라이버시? | [공정, 접근, 행위주체성](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [프라이버시와 데이터의 책임 있는 관리](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
-| **[감독](core_05_apex_oversight_leg.md#oversight-measurement-family)** | 감지자는 체계가 내세우는 것을 보고, 확인하고, 의지할 수 있는가? | [진실과 인식 완전성](core_05_band_oversight.md#truth-constitutional-constraint) · [신뢰성](../../core_05.040_band_continuity.md#trustworthiness) |
-| **[책무](core_05_apex_accountability_leg.md#accountability-measurement-family)** | 보상 구조, 시장 힘, 답할 의무는 의무를 실제로 유지하는가? | [유인 정합과 대리지표 완전성](core_05_band_integrative.md#incentive-alignment) · [시장 구조와 다툴 수 있음](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[적시성](core_05_apex_timeliness_leg.md#timeliness-measurement-family)** | 다툼, 교정, 수리는 구제가 아직 중요할 때 해결되는가? | [제때 해결](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [지연 금지와 해결 경로 규율](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) |
-| **[헌법 성과](core_05_band_performance.md#performance-measurement-family)** | 헌법 결과는 헛된 낭비 없이 효율적으로 전달되는가? | [헌법 효율](../../core_05.040_band_continuity.md#constitutional-efficiency) · [피할 수 있는 부담](../../core_05.040_band_continuity.md#avoidable-burden) · [생산 능력](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
+| **[번영](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | 감지자는 생명, 안전, 필수에의 접근에서 실제로 받쳐지고 있는가? | [복지](../../core_05.040_band_continuity.md#wellbeing) · [안전, 해, 위험](../../core_05.040_band_continuity.md#safety-constraint) · [생존 바닥 접근](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
+| **[연속](definitions/apex_continuity_aim.md#continuity-measurement-family)** | 감지자와 체계는 견딜 수 있는가 — 생태적으로, 믿을 수 있게, 실패를 가로질러? | [생태 발자국과 환경 전제](../../core_05.040_band_continuity.md#ecological-footprint) · [회복력, 가역성, 체계 위험](../../core_05.040_band_continuity.md#reversibility-constitutional) · [의존과 자원 흐름](../../core_05.040_band_continuity.md#dependency) · [체계 간 지원](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
+| **[참여](definitions/apex_participation_leg.md#participation-measurement-family)** | 영향받는 감지자는 공정하게 참여할 수 있는가 — 목소리, 접근, 배움, 프라이버시? | [공정, 접근, 행위주체성](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [프라이버시와 데이터의 책임 있는 관리](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[감독](definitions/apex_oversight_leg.md#oversight-measurement-family)** | 감지자는 체계가 내세우는 것을 보고, 확인하고, 의지할 수 있는가? | [진실과 인식 완전성](definitions/truth_and_publication.md#truth-constitutional-constraint) · [신뢰성](../../core_05.040_band_continuity.md#trustworthiness) |
+| **[책무](definitions/apex_accountability_leg.md#accountability-measurement-family)** | 보상 구조, 시장 힘, 답할 의무는 의무를 실제로 유지하는가? | [유인 정합과 대리지표 완전성](definitions/markets_incentives_innovation.md#incentive-alignment) · [시장 구조와 다툴 수 있음](../../core_05.035_band_accountability.md#market-structure-constitutional) |
+| **[적시성](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | 다툼, 교정, 수리는 구제가 아직 중요할 때 해결되는가? | [제때 해결](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [지연 금지와 해결 경로 규율](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[헌법 성과](definitions/apex_constitutional_performance.md#performance-measurement-family)** | 헌법 결과는 헛된 낭비 없이 효율적으로 전달되는가? | [헌법 효율](../../core_05.040_band_continuity.md#constitutional-efficiency) · [피할 수 있는 부담](../../core_05.040_band_continuity.md#avoidable-burden) · [생산 능력](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 이 측정 범주는 무엇이 중요한지를 보여 준다 — 그러나 그것만으로 모든 숫자, 자금 공식, 인터페이스 규칙, 편의 목록, 기술 지표, 평가 설계를 정하지는 않는다. 특정 장이나 채택된 문서가 명시로 요구할 때에만 구속력을 갖는다.
 
@@ -138,7 +138,7 @@
 - **지위 기록**([제11장](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — 행위나 피해가 헌법상 중요하면 검증된 사실을 공식 기여 또는 위반 사건 기록에 넣는다. 소문과 평판만으로는 부족하다.
 - **수정과 구제**([제13장 §5.1 (*구제와 수정*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — 근본적인 실패를 바로잡고 피해를 입은 이들에게 비례적인 인정, 수리, 회복 또는 보상을 제공한다.
 - **포럼 심사**([제15장](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture))
-  - 이미 수권된 체계 안의 보통 다툼은 먼저 [영향받는 쪽의 체계 참여](../../core_05.055_band_participation.md#stakeholder-status-and-weight)의 공표된 다툼 경로를 쓴다
+  - 이미 수권된 체계 안의 보통 다툼은 먼저 [영향받는 쪽의 체계 참여](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)의 공표된 다툼 경로를 쓴다
   - 그 경로가 여전히 다투어지거나, 없거나, 포획되었거나, 구제를 줄 수 없으면, 일차 이해관계에 따라 감독받는 포럼으로 라우팅하라
   - 그 포럼들은 **제 XXVI-C조**(*제때 해결과 지연 금지 바닥*) 아래에서 증거, 적법한 이송, 제때 시계를 받친다
 
@@ -149,21 +149,21 @@
 
 우리 헌법 아래에서 [**헌법 사원(四元)**](#constitutional-tetrad)을 이행하는 거버넌스에는 관련되지만 다른 두 층이 있다:
 
-- [**헌법 계약 층**](core_05_band_integrative.md#constitutional-contract-layer)은 통치 권한 자체의 수권을 다스린다 — 누가 통치할 수 있는가, 어떤 정당성 메커니즘으로, 어떤 범위와 오래가는 조건 아래에서.
-- [**영향받는 쪽의 체계 참여**](../../core_05.055_band_participation.md#stakeholder-status-and-weight)는 이미 수권된 체계, 제도, 한정된 결정 영역에 실질적으로 영향받는 감지자에게 마땅한 참여, 대표, 다툴 수 있음, [적법절차](../../core_05.035_band_accountability.md#due-process-constitutional)를 다스린다.
+- [**헌법 계약 층**](definitions/corpus_and_authority.md#constitutional-contract-layer)은 통치 권한 자체의 수권을 다스린다 — 누가 통치할 수 있는가, 어떤 정당성 메커니즘으로, 어떤 범위와 오래가는 조건 아래에서.
+- [**영향받는 쪽의 체계 참여**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)는 이미 수권된 체계, 제도, 한정된 결정 영역에 실질적으로 영향받는 감지자에게 마땅한 참여, 대표, 다툴 수 있음, [적법절차](../../definitions/accountability_and_redress.md#due-process-constitutional)를 다스린다.
 
 이 층들은 실무에서 겹칠 수 있다. 그 겹침이 그것들을 하나로 무너뜨리지는 않는다. 이미 수권된 체계에서 영향받는 쪽 층의 참여는 헌법 수권의 대체가 아니다. 공표된 다툼 경로, 참여 투표, 신뢰 점수는 그것만으로 누가 통치할 수 있는지를 결정하지 않는다.
 
 참여 층위의 이의제기 가능성은 이미 권한이 부여된 시스템 내부의 분쟁에 대한 통상적인 첫 단계다. 영향을 받는 센티언트는 먼저 공개된 이의제기 경로를 이용한다. 독립적인 [포럼 심사](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture)는 그 경로를 대체하지 않으며, 그 경로가 계속 다투어지거나, 누락·포획되었거나, 필요한 구제를 할 수 없을 때 포럼 심사를 대신하지도 않는다. 제15장의 [분쟁 처리 순서](../../core_15.000_forum.md#dispute-sequencing)는 언제 포럼 경로 지정으로 넘어가는지 정한다.
 
-헌법 수권은 [영향받는 쪽의 체계 참여](../../core_05.055_band_participation.md#stakeholder-status-and-weight) 층 아래 마땅한 의무를 지우지도 않는다. 그 의무는 여전히 참여, 대표, [다툴 수 있음](../../core_05.035_band_accountability.md#contestability), [적법절차](../../core_05.035_band_accountability.md#due-process-constitutional)를 포함하며, 이미 수권된 체계, 제도, 한정된 결정 영역에 실질적으로 영향받는 감지자에게 적용된다.
+헌법 수권은 [영향받는 쪽의 체계 참여](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) 층 아래 마땅한 의무를 지우지도 않는다. 그 의무는 여전히 참여, 대표, [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability), [적법절차](../../definitions/accountability_and_redress.md#due-process-constitutional)를 포함하며, 이미 수권된 체계, 제도, 한정된 결정 영역에 실질적으로 영향받는 감지자에게 적용된다.
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. 원칙, 정의, 권리
 
 *쉬운 말로: 제1장부터 제6장까지가 가치, 말이 어떻게 지어지고 점검되는지, 사전, 권리 바닥을 맡습니다; 이후 장은 그 거처를 존중해야 하며, 몰래 옮기지 말아야 합니다.*
 
-**4부터 7**절은 이 헌법의 **양의 주관자 등록**이다: 각 덩어리는 그 장(또는 동반 코퍼스)이 맡은 실체 영역과 무엇을 산출하는지를 이름 붙인다. 구속력 있는 한 줄 주관 주장도 각 번호 장의 열림에 나타난다. 다른 층은 주관자를 가리킬 수 있다 — 몰래 다시 쓰거나 자리를 옮기면 안 된다; 그 자리 옮김 금지 규율은 [권위 스택과 내부 계층](core_05_band_integrative.md#authority-stack) 아래에 산다.
+**4부터 7**절은 이 헌법의 **양의 주관자 등록**이다: 각 덩어리는 그 장(또는 동반 코퍼스)이 맡은 실체 영역과 무엇을 산출하는지를 이름 붙인다. 구속력 있는 한 줄 주관 주장도 각 번호 장의 열림에 나타난다. 다른 층은 주관자를 가리킬 수 있다 — 몰래 다시 쓰거나 자리를 옮기면 안 된다; 그 자리 옮김 금지 규율은 [권위 스택과 내부 계층](definitions/corpus_and_authority.md#authority-stack) 아래에 산다.
 
 제 **1장부터 제6장**은 이후 모든 것이 존중해야 할 가치, 어휘, 확인 기계, 권리 바닥을 공급한다 — 5절의 [핵심 실무 과정 사슬](#5-key-practical-process-pipelines), 6절의 거버넌스와 변경 경로 장, 7절의 [동반 시행 코퍼스](#7-companion-implementation-corpus)를 포함한다.
 
@@ -191,7 +191,7 @@
 
 **제5장 — 기초 정의** ([`core_05__definitions_home.md`](core_05__definitions_home.md#chapter-five-foundational-definitions))
 
-- **맡은 일:** 정전 정의 스택을 공급한다 — 감독, 참여, 책무, 연속, 통합 띠 — 더하여 [권위 스택과 내부 계층](core_05_band_integrative.md#authority-stack), [코퍼스](core_05_band_integrative.md#corpus), 관련 경계 규칙.
+- **맡은 일:** 정전 정의 스택을 공급한다 — 감독, 참여, 책무, 연속, 통합 띠 — 더하여 [권위 스택과 내부 계층](definitions/corpus_and_authority.md#authority-stack), [코퍼스](definitions/corpus_and_authority.md#corpus), 관련 경계 규칙.
 - **산출:** 해석, 감사, 재결을 위한 정밀한 헌법 어휘. 그것은 **정의 스택**이지 권리 바닥이 아니다; 구속력 있는 권리는 제6장에 산다. 문서 전체의 주관 영역 라우팅은 이 전문 등록(4–7절)에 산다.
 
 **제6장 — 기초 권리** ([A부분](core_06_rights_part_a.md) · [B부분](core_06_rights_part_b.md) · [C부분](core_06_rights_part_c.md) · [D부분](core_06_rights_part_d.md))
@@ -256,7 +256,7 @@
   - 사항이 어떻게 이송되거나 병합되는가
   - 자기 심판 금지 규칙이 포획된 포럼들이 유일한 최종 거처가 되지 않게 하는 방식
   - **제 XXV-C조**(*제때 해결과 지연 금지 바닥*) 아래 시계는 사건이 구제가 더 이상 중요하지 않을 만큼 오래 미해결로 남지 않게 한다
-- **산출:** 궤적 기록을 열거나 갱신할 수 있는 **확인된 인정**, 더하여 구제와 [제때 해결](../../core_05.035_band_accountability.md#timely-resolution-constitutional)로 가는 적법한 라우팅. 포럼들은 사슬을 감독한다; 제8장 궤적 측정을 대체하지 않는다.
+- **산출:** 궤적 기록을 열거나 갱신할 수 있는 **확인된 인정**, 더하여 구제와 [제때 해결](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)로 가는 적법한 라우팅. 포럼들은 사슬을 감독한다; 제8장 궤적 측정을 대체하지 않는다.
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 온전한 사슬이 어떻게 맞춰지는가
@@ -284,8 +284,8 @@
 
 **제12장 — 헌법 계약, 정당성, 책임 있는 관리** ([`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
-- **맡은 일:** [**헌법 계약 층**](core_05_band_integrative.md#constitutional-contract-layer)을 맡는다 — 누가 통치할 수 있는가, 어떤 정당성 메커니즘으로, 어떤 범위와 오래가는 조건 아래에서, 어떤 책임 있는 관리 성격을 유지해야 하는가.
-- **산출:** 이미 수권된 체계의 [**영향받는 쪽의 체계 참여**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster)와 구별되는 수권과 정당성 요건 — 통치 권한 자체의 규칙이지, 그 안의 참여만이 아니다.
+- **맡은 일:** [**헌법 계약 층**](definitions/corpus_and_authority.md#constitutional-contract-layer)을 맡는다 — 누가 통치할 수 있는가, 어떤 정당성 메커니즘으로, 어떤 범위와 오래가는 조건 아래에서, 어떤 책임 있는 관리 성격을 유지해야 하는가.
+- **산출:** 이미 수권된 체계의 [**영향받는 쪽의 체계 참여**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)와 구별되는 수권과 정당성 요건 — 통치 권한 자체의 규칙이지, 그 안의 참여만이 아니다.
 
 **제13장 — 비후퇴** ([`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity))
 
@@ -319,7 +319,7 @@
 - **[corpus_institutions](../../corpus_institutions.md)** — 제도 형성, 거버넌스, 감독, 비례, 해산 규율.
 - **[corpus_forum](../../corpus_forum.md)** — 포럼 운영: 패널 구성, 기피, 검토 차로, 라우팅 세부, 포렌식 지원.
 
-채택 주체가 [제16장](../../core_20.000_incorporation.md) 아래에서 그것들을 유효하게 편입하면, 이 파일들은 채택 범위 안에서 시행 텍스트로 구속한다. 감지자 헌법 의미는 여전히 통제한다 — 그것들은 위 장들을 **시행하지, 좁히지 않는다**. 판본 고정, 보관 사슬, 고요한 어긋남 금지 규칙은 채택된 텍스트를 실제로 비준된 것에 추적 가능하게 유지한다. 정전 목록과 경계 규칙은 [제5장 — 코퍼스](core_05_band_integrative.md#corpus)에 산다.
+채택 주체가 [제16장](../../core_20.000_incorporation.md) 아래에서 그것들을 유효하게 편입하면, 이 파일들은 채택 범위 안에서 시행 텍스트로 구속한다. 감지자 헌법 의미는 여전히 통제한다 — 그것들은 위 장들을 **시행하지, 좁히지 않는다**. 판본 고정, 보관 사슬, 고요한 어긋남 금지 규칙은 채택된 텍스트를 실제로 비준된 것에 추적 가능하게 유지한다. 정전 목록과 경계 규칙은 [제5장 — 코퍼스](definitions/corpus_and_authority.md#corpus)에 산다.
 
 원칙, 정의, 권리, 과정 사슬, 거버넌스, 개정 규칙, 편입된 시행은 헌법의 보호 목적을 지키려면 함께 읽어야 한다.
 

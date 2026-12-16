@@ -116,9 +116,9 @@ Pengukuran Bab Dua Belas **tidak**, dengan sendirinya, mengizinkan penggunaan ke
 
 - Hulu: [Bab Satu §16 — Pengelolaan Bertanggung Jawab secara Mendalam](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth); [Bab Dua sampai Empat](core_02_definition_structure.md); [Bab Lima](core_05__definitions_home.md#chapter-five-foundational-definitions).
 - Hilir: [§2](#2-question-1--what-happened) (*Pertanyaan 1*); [§4](#4-standing-record-operational-requirements) (*persyaratan verifikasi dan catatan*); [§5](#5-record-custody-and-opening-authority) (*kustodi catatan dan kewenangan untuk membukanya*); [§6](#6-handling-a-standing-record) (*penanganan catatan status*); [Bab Dua Belas §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*pengukuran Pertanyaan 2*); [Bab Dua Belas §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*dimensi masukan pengukuran*); [Bab Dua Belas §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*katalog deskriptor jalur*); [Bab Dua Belas §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*tata bahasa slot dan penskalaan bersama*); [Bab Dua Belas §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*masukan konstitusional untuk penetapan sumbu*); [Bab Dua Belas §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*skala LEQU proporsional terpadu untuk kedua sumbu*); [Bab Tiga Belas](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Pertanyaan 3*).
-- [Materialitas](core_05_band_oversight.md#materiality) · [O](core_05_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Materialitas](definitions/materiality_and_scrutiny.md#materiality) · [O](definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Kerugian](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -244,7 +244,7 @@ Tidak adanya catatan status merupakan keadaan biasa bagi makhluk sadar, institus
   - perdagangan biasa; atau
   - partisipasi sebagai pihak terdampak.
   Pengecualiannya adalah ambang kompetensi yang diterbitkan untuk jalur berpintu tertentu yang sensitif terhadap kepercayaan berdasarkan [Bab Tiga Belas §7.2 Ambang kompetensi dan izin](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances); ambang itu harus menyatakan alasan jalur berpintu tersebut sensitif terhadap kepercayaan.
-- Ketika catatan status tentang suatu subjek dibuka, subjek harus diberi tahu sebagaimana diwajibkan **bagian 4**. Pemberitahuan hanya boleh ditunda jika kebutuhan [Pelestarian Bukti](core_05_band_oversight.md#evidence-preservation) atau Keselamatan yang terdokumentasi membenarkannya, dan hanya untuk jangka waktu yang terbatas dan ditetapkan. Pemberitahuan membuat catatan status dapat digugat: subjek yang tidak tahu bahwa catatan status ada tidak dapat menggugat atau memperbaikinya.
+- Ketika catatan status tentang suatu subjek dibuka, subjek harus diberi tahu sebagaimana diwajibkan **bagian 4**. Pemberitahuan hanya boleh ditunda jika kebutuhan [Pelestarian Bukti](definitions/transparency_and_audit.md#evidence-preservation) atau Keselamatan yang terdokumentasi membenarkannya, dan hanya untuk jangka waktu yang terbatas dan ditetapkan. Pemberitahuan membuat catatan status dapat digugat: subjek yang tidak tahu bahwa catatan status ada tidak dapat menggugat atau memperbaikinya.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -663,7 +663,7 @@ Perangkat tersebut wajib menjaga agar kolom yang diwajibkan oleh **bagian 4.1** 
   - [§4.4](#44-versioning) (*pemberian versi*);
   - [§2.7](#27-forum-boundary) (*forum dapat membuka, memperbarui, mengoreksi, atau membatalkan*);
   - [Bab Dua sampai Empat](core_02_definition_structure.md) (*catatan, verifikasi, dan keterlacakan*);
-  - [Preservasi Bukti](core_05_band_oversight.md#evidence-preservation) (*rantai kustodi bukti*).
+  - [Preservasi Bukti](definitions/transparency_and_audit.md#evidence-preservation) (*rantai kustodi bukti*).
 - Pilar Tetrad: **pertanggungjawaban** (pelaku bernama bertanggung jawab atas setiap entri); **pengawasan** (tidak ada pihak yang memverifikasi klaimnya sendiri). Tujuan utama: **Berkembang** dan **Kesinambungan**.
 - Baca bersama:
   - [Bab Lima *Piagam Sistem*](../../core_05.040_band_continuity.md#system-charter) (5.040) dan
@@ -725,7 +725,7 @@ Setiap pembukaan, koreksi, pengakhiran, atau penggantian Catatan Status diizinka
 
 Setiap Catatan Status memiliki [**kustodian catatan**](../../core_05.035_band_accountability.md#record-custodian) bernama yang memegang Catatan Status, mengendalikan pemberian versi berdasarkan **bagian 4.4**, menerbitkan jalur gugatan berdasarkan **bagian 4.1**, dan bertanggung jawab atas kesinambungan Catatan Status. Ini merupakan kursi terpisah dari kewenangan pembukaan catatan ([§5.1 Pemisahan tugas](#51-separation-of-duties)).
 
-- **Kustodi tidak boleh terputus:** Jika kustodian dibubarkan, memiliki konflik kepentingan, atau diganti, kustodi beserta seluruh jejak audit dialihkan berdasarkan [Preservasi Bukti](core_05_band_oversight.md#evidence-preservation) kepada penerus yang disebutkan dalam Piagam Sistem, Piagam Institusi, atau penetapan cadangan, atau, jika tidak ada yang disebutkan, kepada Kustodian Catatan Cadangan (**CF-15.415 §9** (*Kustodian Catatan Cadangan*)).
+- **Kustodi tidak boleh terputus:** Jika kustodian dibubarkan, memiliki konflik kepentingan, atau diganti, kustodi beserta seluruh jejak audit dialihkan berdasarkan [Preservasi Bukti](definitions/transparency_and_audit.md#evidence-preservation) kepada penerus yang disebutkan dalam Piagam Sistem, Piagam Institusi, atau penetapan cadangan, atau, jika tidak ada yang disebutkan, kepada Kustodian Catatan Cadangan (**CF-15.415 §9** (*Kustodian Catatan Cadangan*)).
 - **Jika Kustodian Catatan Cadangan tidak dapat bertindak:** Forum pengawas berdasarkan **bagian 2.7** memegang Catatan Status atau menunjuk pemegang yang memenuhi uji dalam **CI-8.205 §6** (*Isi, peninjauan, dan templat pembentukan Piagam Sistem dan Piagam Institusi*), kolom 10. Subjek, pihak pengklaim, atau pihak yang menggugat dapat segera membawa Catatan Status ke forum tersebut, dan forum yang memegang Catatan Status atau menunjuk pemegangnya tidak memeriksa gugatan atas Catatan Status itu.
 - **Satu Catatan Status atau seluruh penyimpanan:** Jika konflik hanya menyangkut satu Catatan Status, hanya Catatan Status itu yang dipindahkan (lihat *Kustodian berkonflik pada satu Catatan Status* di bawah); jika kustodian itu berakhir atau tidak dapat melanjutkan tugasnya, seluruh Catatan Status yang dipegangnya dipindahkan beserta jejaknya.
 
@@ -770,7 +770,7 @@ Kadang kustodian bernama dikecualikan berdasarkan *Tidak ada kustodi sendiri* da
 
 - **Kustodian yang dikecualikan:** Kustodian yang dikecualikan:
   - **Mencatat:** permintaan dan konflik pada Catatan Status berdasarkan *Entri teratribusi* di bawah.
-  - **Menjaga:** Catatan Status dan buktinya tanpa perubahan berdasarkan [Preservasi Bukti](core_05_band_oversight.md#evidence-preservation).
+  - **Menjaga:** Catatan Status dan buktinya tanpa perubahan berdasarkan [Preservasi Bukti](definitions/transparency_and_audit.md#evidence-preservation).
   - **Mempertahankan:** jalur gugatan yang diterbitkan tetap terbuka.
   - **Tidak memasukkan:** versi baru Catatan Status selama konflik berlangsung.
 - **Ke mana kustodi dialihkan:** Kustodi Catatan Status tersebut, beserta seluruh jejak auditnya, dialihkan kepada:
@@ -936,12 +936,12 @@ Semua ini tidak mewajibkan adanya Catatan Status. **Bagian 2.2** *Keheningan ada
   - [§2.2](#22-silence-is-the-default) (*pemicu terverifikasi; pemberitahuan kepada subjek*);
   - [§4.1](#41-minimum-record-contents) (*isi minimum; status peninjauan*);
   - [§4.4](#44-versioning) (*pemberian versi*);
-  - [Preservasi Bukti](core_05_band_oversight.md#evidence-preservation) (*rantai kustodi bukti*).
+  - [Preservasi Bukti](definitions/transparency_and_audit.md#evidence-preservation) (*rantai kustodi bukti*).
 - Pilar Tetrad: **pertanggungjawaban** (pelaku bernama bertanggung jawab atas setiap entri); **pengawasan** (tidak ada pihak yang memverifikasi klaimnya sendiri). Tujuan utama: **Berkembang** dan **Kesinambungan**.
 - Baca bersama:
   - [Bab Empat §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*standar bukti yang diterapkan kursi verifikasi pada pernyataan pencatat dan pihak*);
-  - [Itikad Baik](../../core_05.035_band_accountability.md#good-faith) (*praduga keterusterangan, bukan ketepatan*);
-  - [Dapat digugat](../../core_05.035_band_accountability.md#contestability) dan
+  - [Itikad Baik](../../definitions/truth_and_publication.md#good-faith) (*praduga keterusterangan, bukan ketepatan*);
+  - [Dapat digugat](../../definitions/accountability_and_redress.md#contestability) dan
   - [Pasal XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*gugatan yang diajukan pada Catatan Status dicatat dan dialihkan sebelum pengajuan apa pun*);
   - [Bab Lima Belas §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*gugatan atas Catatan Status setelah mencapai forum*);
   - [Bab Lima Belas §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*jangka waktu bertingkat yang tidak boleh diperpanjang kustodi*) dan
@@ -964,7 +964,7 @@ Pernyataan pencatat sebelumnya setelah kejadian dinilai berdasarkan ketentuan be
 - **Dukungan, sanggahan, persetujuan:** Dukungan pencatat sebelumnya tidak dengan sendirinya memverifikasi kontribusi; sanggahannya tidak dengan sendirinya membuktikan kontribusi itu tidak ada; persetujuannya dengan subjek atau pihak yang menggugat tidak dengan sendirinya menyelesaikan apa pun.
 - **Ketersediaan:** Ada atau tidaknya pencatat sebelumnya tidak membekukan ataupun menuntaskan Catatan Status: jika pencatat sebelumnya tidak dapat dihubungi, Catatan Status menyatakan hal itu dan proses berlanjut berdasarkan bahan terverifikasi yang masih tersedia.
 - **Siapa yang menentukan bobot:** Bobot pernyataan pencatat merupakan perkara Bab Dua sampai Empat bagi kursi verifikasi, bukan perkara kustodi.
-- **Itikad baik dan ketepatan:** Kewenangan verifikasi membaca pernyataan pencatat sebagaimana diajukan dengan [Itikad Baik](../../core_05.035_band_accountability.md#good-faith) jika tidak ada petunjuk sebaliknya, tetapi itikad baik menyangkut keterusterangan, bukan ketepatan; ketepatan ditetapkan melalui penguatan silang berdasarkan [Bab Empat §5 Standar Bukti Kepatuhan](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **Itikad baik dan ketepatan:** Kewenangan verifikasi membaca pernyataan pencatat sebagaimana diajukan dengan [Itikad Baik](../../definitions/truth_and_publication.md#good-faith) jika tidak ada petunjuk sebaliknya, tetapi itikad baik menyangkut keterusterangan, bukan ketepatan; ketepatan ditetapkan melalui penguatan silang berdasarkan [Bab Empat §5 Standar Bukti Kepatuhan](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **Pernyataan yang diperkuat silang:** Pernyataan yang sesuai dengan log sezaman, versi sebelumnya, audit, atau validasi independen memiliki bobot dari bahan-bahan tersebut.
 - **Pernyataan yang berdiri sendiri:** Pernyataan yang berdiri sendiri merupakan kesaksian dan tidak dengan sendirinya memenuhi beban pembuktian. Untuk tujuan tersebut, pernyataan dari pihak pengklaim, subjek, pihak yang menggugat, atau kantor dalam garis kendalinya merupakan pengesahan diri.
 - **Pernyataan yang menjelaskan kelalaian:** Jika pernyataan menjelaskan *mengapa* Catatan Status dibiarkan sebagaimana adanya — misalnya pencatat sebelumnya mengatakan suatu butir tidak dicantumkan karena belum diverifikasi — pernyataan itu merupakan bukti keadaan Catatan Status saat itu dan hal yang belum diverifikasi pada waktu tersebut; pernyataan itu tidak menentukan apakah fakta yang dihilangkan tersebut telah diverifikasi sejak saat itu, karena hal itu diputuskan kursi verifikasi berdasarkan bahan yang tersedia sekarang.
@@ -991,8 +991,8 @@ Setiap perubahan pada Catatan Status meninggalkan jejak dengan ketentuan berikut
 
 Sejak tiba, gugatan ditangani berdasarkan ketentuan berikut:
 
-- **Status, bukan penangguhan:** [*Sedang digugat*](../../core_05.035_band_accountability.md#under-challenge) adalah status, bukan penangguhan: Catatan Status tetap dapat diperiksa, versi sebelumnya tetap berlaku, dan penggunaan versi yang digugat untuk akibat Bab Tiga Belas hanya dihentikan jika kursi pemeriksa gugatan atau forum memerintahkannya.
-- **Catat, tetapkan status, beri tahu, alihkan:** [Kemampuan untuk menggugat](../../core_05.035_band_accountability.md#contestability) tidak baru dimulai saat perkara tiba di forum. Ketika pihak terdampak menyanggah Catatan Status, suatu versi, atau akibat yang diklaim darinya — kepada kustodian, kewenangan pembukaan catatan, atau kantor institusi mana pun — kustodian, saat menerimanya:
+- **Status, bukan penangguhan:** [*Sedang digugat*](../../definitions/accountability_and_redress.md#under-challenge) adalah status, bukan penangguhan: Catatan Status tetap dapat diperiksa, versi sebelumnya tetap berlaku, dan penggunaan versi yang digugat untuk akibat Bab Tiga Belas hanya dihentikan jika kursi pemeriksa gugatan atau forum memerintahkannya.
+- **Catat, tetapkan status, beri tahu, alihkan:** [Kemampuan untuk menggugat](../../definitions/accountability_and_redress.md#contestability) tidak baru dimulai saat perkara tiba di forum. Ketika pihak terdampak menyanggah Catatan Status, suatu versi, atau akibat yang diklaim darinya — kepada kustodian, kewenangan pembukaan catatan, atau kantor institusi mana pun — kustodian, saat menerimanya:
   - **Mencatat:** mencatat gugatan pada Catatan Status berdasarkan *Entri teratribusi* di atas;
   - **Menetapkan status:** menetapkan status peninjauan berdasarkan **bagian 4.1** menjadi *sedang digugat*;
   - **Memberi tahu:** memberi tahu subjek dan setiap pihak pengklaim; dan

@@ -50,7 +50,7 @@ This family operationalizes the **Accountability** leg of the [Constitutional Te
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Finding profile (default): `A·F·SSP` — [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile); use **CCL** layer and **structural** or **stewardship** **failure character** when undocumented authority, capture, or concentration is material; add **severity level** **T1**–**T4** per finding ([Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles) (S3-B)).
+- Finding profile (default): `A·F·SSP` — [Non-Compliance Finding Profile](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile); use **CCL** layer and **structural** or **stewardship** **failure character** when undocumented authority, capture, or concentration is material; add **severity level** **T1**–**T4** per finding ([Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles) (S3-B)).
 - Read with:
   - **Joint Structure:**
     - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
@@ -69,7 +69,7 @@ This family operationalizes the **Accountability** leg of the [Constitutional Te
       - **CI-4.215** (*Resource Stewardship and Incentive Integrity*),
       - **CI-16.210** (*Cross-Institution Coordination and Escalation*).
 - Constitutional basis:
-  - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §14.1, §6, §12.2, §19.2, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -77,14 +77,14 @@ This family operationalizes the **Accountability** leg of the [Constitutional Te
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [O](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [M](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-a) · [A](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-a) · [C](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-c)
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
+- [Non-Compliance Finding Profile](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) · [O](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) · [M](../definitions/forums_and_routing.md#non-compliance-finding-profile-a) · [A](../definitions/forums_and_routing.md#non-compliance-finding-profile-a) · [C](../definitions/forums_and_routing.md#non-compliance-finding-profile-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Governance](../definitions/governance_architecture.md#defa-s43-governance) · [O](../definitions/governance_architecture.md#defa-s43-governance) · [M](../definitions/governance_architecture.md#governance-a) · [A](../definitions/governance_architecture.md#governance-a) · [C](../definitions/governance_architecture.md#governance-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
 
 </details>
 
@@ -120,7 +120,7 @@ The sub-rules below apply that cluster minimum to specific anti-concentration, d
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold).
+- Upstream: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 - Downstream:
   - [Subcore 14-A §7.1](../subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) where concentration-based subversion is at issue;
   - [CJS-3.125 §11.2](cjs_03.125_accountability_operations.md#cjs-3125-112-anti-domination-conduct-and-remediation-catalog) (*Anti-domination conduct and remediation catalog*) (banned domination conduct and remedies);
@@ -138,7 +138,7 @@ The sub-rules below apply that cluster minimum to specific anti-concentration, d
 
 *In plain terms: adopters may choose their own numbers and triggers, but not so high that concentration never matters, not so narrow that shell companies dodge the rule, and not so weak that review never happens.*
 
-The binding threshold rules (the duty to set and act, requirement preservation, substance over form, anti-nullification, and heightened scrutiny) are in the Chapter Three definition [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold). This section states how review applies them.
+The binding threshold rules (the duty to set and act, requirement preservation, substance over form, anti-nullification, and heightened scrutiny) are in the Chapter Three definition [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold). This section states how review applies them.
 
 <a id="market-concentration-threshold-activation"></a>
 Market-concentration threshold activation
@@ -146,13 +146,13 @@ Market-concentration threshold activation
 *In plain terms: define real concentration indicators, and act when they are crossed or clearly about to be — not after harm is locked in.*
 
 - **What it is**
-  - **In scope:** Systems must define concentration indicators and thresholds, and activate mitigation when thresholds are crossed or credibly approached, under the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny rules of [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold).
+  - **In scope:** Systems must define concentration indicators and thresholds, and activate mitigation when thresholds are crossed or credibly approached, under the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny rules of [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
   - **Out of scope:** ordinary market-share commentary or competitive analysis with no adopter threshold, mitigation trigger, or concentration-floor stake.
 <a id="market-concentration-threshold-activation-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** lasting control, dependency concentration, and interface-gatekeeping metrics, available mitigation options, and the rules of [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold)
+  - **Primary measure:** lasting control, dependency concentration, and interface-gatekeeping metrics, available mitigation options, and the rules of [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)
 
-    **Primary assessment:** Reviewers must verify metrics such as lasting control, dependency concentration, and interface gatekeeping, along with available mitigation options, together with the rules of [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold).
+    **Primary assessment:** Reviewers must verify metrics such as lasting control, dependency concentration, and interface gatekeeping, along with available mitigation options, together with the rules of [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 <a id="market-concentration-threshold-activation-c"></a>
 - **What must hold**
   - **Primary failure:** Persistent concentration without effective mitigation; threshold regimes that nullify the constitutional requirements.
@@ -168,7 +168,7 @@ Market-concentration threshold activation
   - [Chapter Two §11.2 Pro-Competition and Anti-Domination](../core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (2.010 §11.2) (
   - [Chapter Two §11.2.2 Anti-Domination Prohibitions (Don'ts)](../core_02.010_values_principles_continuity_aim.md#1122-anti-domination-prohibitions-donts) (2.010 §11.2.2) principle-layer prohibitions;
   - [Chapter Two §11.2.3 Remedies](../core_02.010_values_principles_continuity_aim.md#1123-remedies) (2.010 §11.2.3) principle-layer remedy direction);
-  - [Market Structure](../subcore_03.070_band_accountability_2.md#market-structure).
+  - [Market Structure](../definitions/markets_incentives_innovation.md#defa-s53-market-structure).
 - Downstream: [Subcore 14-A §7.1](../subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) where concentration-based subversion is at issue; [Subcore 14-A §4.1](../subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A §4.1) where mobility-restriction or waiver conduct is at issue; [Chapter Two §11.3 Consolidation Ceiling](../core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (2.010 §11.3).
 - Read with:
   - [CJS-3.125 §11.1](#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable) (*Market concentration threshold-setting discipline (adopter-tunable)*);
@@ -208,9 +208,9 @@ anti-domination conduct and remediation catalog
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in anti-domination conduct and remediation catalog.
 <a id="anti-domination-conduct-and-remediation-catalog-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** reviewers must evaluate substantive control, dependency leverage, and contest-pathway usability together — applying [Contestability](../subcore_03.070_band_accountability.md#contestability), [Proxy Divergence](../subcore_03.085_band_oversight.md#proxy-divergence), and [Dependency](../subcore_03.075_band_continuity_3.md#dependency) analysis where livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depend on the arrangement
+  - **Primary measure:** reviewers must evaluate substantive control, dependency leverage, and contest-pathway usability together — applying [Contestability](../definitions/accountability_and_redress.md#defa-s16-contestability), [Proxy Divergence](../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), and [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) analysis where livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depend on the arrangement
 
-    **Primary assessment:** Reviewers must evaluate substantive control, dependency leverage, and contest-pathway usability together — applying [Contestability](../subcore_03.070_band_accountability.md#contestability), [Proxy Divergence](../subcore_03.085_band_oversight.md#proxy-divergence), and [Dependency](../subcore_03.075_band_continuity_3.md#dependency) analysis where livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depend on the arrangement.
+    **Primary assessment:** Reviewers must evaluate substantive control, dependency leverage, and contest-pathway usability together — applying [Contestability](../definitions/accountability_and_redress.md#defa-s16-contestability), [Proxy Divergence](../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), and [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) analysis where livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depend on the arrangement.
 <a id="anti-domination-conduct-and-remediation-catalog-c"></a>
 - **What must hold**
   - **Primary failure:** Conduct that matches the illustrative patterns above without rebuttal under **Necessity**, **Proportionality**, and Subcore 3-C evidence duties; efficiency, competitiveness, emergency, security, or productive-capacity framing without traceable constitutional outcomes; or failure to apply proportionate remedies where domination is substantiated.
@@ -224,7 +224,7 @@ Remedies must be proportionate to the concentration, dependency, conduct, and co
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2); [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) (2.010 §11.3.1); [Market Structure](../subcore_03.070_band_accountability_2.md#market-structure).
+- Upstream: [Chapter Two §11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2); [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) (2.010 §11.3.1); [Market Structure](../definitions/markets_incentives_innovation.md#defa-s53-market-structure).
 - Downstream: [Subcore 14-A §7.1](../subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) where concentration-based subversion is at issue; [CJS-3.125 §11.2](cjs_03.125_accountability_operations.md#cjs-3125-112-anti-domination-conduct-and-remediation-catalog) (*Anti-domination conduct and remediation catalog*) (remedy catalog on ceiling violation).
 - Read with: [CJS-3.125 §11.1](cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable) (*Market concentration threshold-setting discipline (adopter-tunable)*); [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4); [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
 </details>
@@ -247,7 +247,7 @@ Ceiling design must follow evidence about how the domain actually works. Adopter
 
 Read the cross-domain and federated-structure risk patterns in [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) when designing either ceiling type. Either ceiling type must account for dependency density, switching costs, lock-in, availability of practical substitutes, and ecological burden concentration or control over environmental preconditions where materially relevant.
 
-The presumption of non-compliance on crossing a ceiling, the standard for rebutting it, proportionate remedies, and the anti-nullification rule are in the Chapter Three definition [Consolidation Ceiling](../subcore_03.070_band_accountability_2.md#consolidation-ceiling). Remedies are drawn from **CJS-3.125 §11.2** (*Anti-domination conduct and remediation catalog*).
+The presumption of non-compliance on crossing a ceiling, the standard for rebutting it, proportionate remedies, and the anti-nullification rule are in the Chapter Three definition [Consolidation Ceiling](../definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling). Remedies are drawn from **CJS-3.125 §11.2** (*Anti-domination conduct and remediation catalog*).
 
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable"></a>
 consolidation ceiling-setting discipline (adopter-tunable)
@@ -259,9 +259,9 @@ consolidation ceiling-setting discipline (adopter-tunable)
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in consolidation ceiling-setting discipline (adopter-tunable).
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the rules of [Consolidation Ceiling](../subcore_03.070_band_accountability_2.md#consolidation-ceiling)
+  - **Primary measure:** horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the rules of [Consolidation Ceiling](../definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling)
 
-    **Primary assessment:** Reviewers must verify horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the rules of [Consolidation Ceiling](../subcore_03.070_band_accountability_2.md#consolidation-ceiling).
+    **Primary assessment:** Reviewers must verify horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the rules of [Consolidation Ceiling](../definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling).
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable-c"></a>
 - **What must hold**
   - **Primary failure:** Ceiling regimes that nullify the constitutional requirements, produce no actual review or intervention, or ignore substantive control.
@@ -315,7 +315,7 @@ Classification-scaled governance burden
     **Primary assessment:** Evaluation must verify that formation, authorization, oversight, assurance, mapping, delegated-subunit, and related institutional duties reflect the operative classification profile for affected scope.
 <a id="classification-scaled-governance-burden-c"></a>
 - **What must hold**
-  - **Primary failure:** Apply a lower institutional burden than the highest applicable class or stewardship level for affected duties, or to treat multiple classes or stewardship levels as if the lowest burden governs when a burden with the [Fullest Protective Effect](../subcore_03.080_band_integrative.md#fullest-protective-effect) applies.
+  - **Primary failure:** Apply a lower institutional burden than the highest applicable class or stewardship level for affected duties, or to treat multiple classes or stewardship levels as if the lowest burden governs when a burden with the [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) applies.
 
 *The term Constitutional lane and functional separation moved on 2026-11-20 to [Subcore 6-A](../subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes), part of the Sentient Constitution.*
 
@@ -346,9 +346,9 @@ Formation and authorization proportionality minimum
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in formation and authorization proportionality minimum.
 <a id="formation-and-authorization-proportionality-minimum-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** authorization burden, evidence burden, audit cadence, publication depth, continuity planning depth, compliance cost, and contest-integrity monitoring as one proportional package. Owner-file publication duties and local institutional formation mechanics remain with the applicable **CI** section. [Institutional Charter](../subcore_03.075_band_continuity_3.md#institutional-charter) contents, scheduled review, and formation-template fields are owned by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*)
+  - **Primary measure:** authorization burden, evidence burden, audit cadence, publication depth, continuity planning depth, compliance cost, and contest-integrity monitoring as one proportional package. Owner-file publication duties and local institutional formation mechanics remain with the applicable **CI** section. [Institutional Charter](../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) contents, scheduled review, and formation-template fields are owned by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*)
 
-    **Primary assessment:** Reviewers must verify authorization burden, evidence burden, audit cadence, publication depth, continuity planning depth, compliance cost, and contest-integrity monitoring as one proportional package. Owner-file publication duties and local institutional formation mechanics remain with the applicable **CI** section. [Institutional Charter](../subcore_03.075_band_continuity_3.md#institutional-charter) contents, scheduled review, and formation-template fields are owned by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*).
+    **Primary assessment:** Reviewers must verify authorization burden, evidence burden, audit cadence, publication depth, continuity planning depth, compliance cost, and contest-integrity monitoring as one proportional package. Owner-file publication duties and local institutional formation mechanics remain with the applicable **CI** section. [Institutional Charter](../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) contents, scheduled review, and formation-template fields are owned by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*).
 <a id="formation-and-authorization-proportionality-minimum-c"></a>
 - **What must hold**
   - **Primary failure:** Formation design if it imposes arbitrary friction on low-impact organization, under-scrutinizes high-impact or high-dependency authority, hides compliance cost, separates authorization from the classification, stewardship, dependency, and contest-integrity facts that determine burden, or authorizes an institution without a published System Charter or Institutional Charter meeting **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) where institutional formation applies.
@@ -410,7 +410,7 @@ Stewardship-role depth and non-symbolic governance boundary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Finding profile (default): `A·F·SSP` — [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile); use **substantive** or **evasive** **failure character** when restrictions persist without revalidation; add **severity level** **T1**–**T4** per finding ([Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles) (S3-B)).
+- Finding profile (default): `A·F·SSP` — [Non-Compliance Finding Profile](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile); use **substantive** or **evasive** **failure character** when restrictions persist without revalidation; add **severity level** **T1**–**T4** per finding ([Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles) (S3-B)).
 - Read with:
   - **Constitution:**
     - **[Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)**
@@ -425,7 +425,7 @@ Stewardship-role depth and non-symbolic governance boundary
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
 - Constitutional basis:
-  - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §17.1, §17.3, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -433,14 +433,14 @@ Stewardship-role depth and non-symbolic governance boundary
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [O](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [M](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-a) · [A](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-a) · [C](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-c)
-- [Proportionality](../subcore_03.070_band_accountability.md#proportionality) · [O](../subcore_03.070_band_accountability.md#proportionality) · [M](../subcore_03.070_band_accountability.md#proportionality-a) · [A](../subcore_03.070_band_accountability.md#proportionality-a) · [C](../subcore_03.070_band_accountability.md#proportionality-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
-- [Necessity](../subcore_03.070_band_accountability.md#necessity) · [O](../subcore_03.070_band_accountability.md#necessity) · [M](../subcore_03.070_band_accountability.md#necessity-a) · [A](../subcore_03.070_band_accountability.md#necessity-a) · [C](../subcore_03.070_band_accountability.md#necessity-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
+- [Non-Compliance Finding Profile](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) · [O](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) · [M](../definitions/forums_and_routing.md#non-compliance-finding-profile-a) · [A](../definitions/forums_and_routing.md#non-compliance-finding-profile-a) · [C](../definitions/forums_and_routing.md#non-compliance-finding-profile-c)
+- [Proportionality](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](../definitions/harm_and_proportionality.md#proportionality-a) · [A](../definitions/harm_and_proportionality.md#proportionality-a) · [C](../definitions/harm_and_proportionality.md#proportionality-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Governance](../definitions/governance_architecture.md#defa-s43-governance) · [O](../definitions/governance_architecture.md#defa-s43-governance) · [M](../definitions/governance_architecture.md#governance-a) · [A](../definitions/governance_architecture.md#governance-a) · [C](../definitions/governance_architecture.md#governance-c)
+- [Necessity](../definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](../definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](../definitions/harm_and_proportionality.md#necessity-a) · [A](../definitions/harm_and_proportionality.md#necessity-a) · [C](../definitions/harm_and_proportionality.md#necessity-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
 
 </details>
 
@@ -664,7 +664,7 @@ Temporal discipline and revalidation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Finding profile (default): `A·F·SSP` — [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile); use **formal** **failure character** for challenge-pathway or record defects and **substantive** where merits or binding effect is materially affected; add **severity level** **T1**–**T4** per finding ([Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles) (S3-B)).
+- Finding profile (default): `A·F·SSP` — [Non-Compliance Finding Profile](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile); use **formal** **failure character** for challenge-pathway or record defects and **substantive** where merits or binding effect is materially affected; add **severity level** **T1**–**T4** per finding ([Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles) (S3-B)).
 - Read with:
   - **Oversight and accountability:**
     - **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
@@ -686,7 +686,7 @@ Temporal discipline and revalidation
     - Topic routing (mandatory read-with): **CJS-R05** (*Appeal, secondary review, exhaustion*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-16.420** (*Appeal, Secondary Review, and Exhaustion Pathways*).
     - Topic routing (mandatory read-with): **CJS-R15** (*Contest-integrity monitoring (contest-pathway integrity, not merits)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*).
 - Constitutional basis:
-  - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §14.1, §5.2, §17, §19.1, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -694,15 +694,15 @@ Temporal discipline and revalidation
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [O](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [M](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-a) · [A](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-a) · [C](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile-c)
-- [Due Process](../subcore_03.070_band_accountability.md#due-process) · [O](../subcore_03.070_band_accountability.md#due-process) · [M](../subcore_03.070_band_accountability.md#due-process-constitutional-a) · [A](../subcore_03.070_band_accountability.md#due-process-constitutional-a) · [C](../subcore_03.070_band_accountability.md#due-process-constitutional-c)
-- [Proportionality](../subcore_03.070_band_accountability.md#proportionality) · [O](../subcore_03.070_band_accountability.md#proportionality) · [M](../subcore_03.070_band_accountability.md#proportionality-a) · [A](../subcore_03.070_band_accountability.md#proportionality-a) · [C](../subcore_03.070_band_accountability.md#proportionality-c)
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Contestability](../subcore_03.070_band_accountability.md#contestability) · [O](../subcore_03.070_band_accountability.md#contestability) · [M](../subcore_03.070_band_accountability.md#contestability-a) · [A](../subcore_03.070_band_accountability.md#contestability-a) · [C](../subcore_03.070_band_accountability.md#contestability-c)
-- [Accessibility](../subcore_03.090_band_participation.md#accessibility) · [O](../subcore_03.090_band_participation.md#accessibility) · [M](../subcore_03.090_band_participation.md#accessibility-constitutional-a) · [A](../subcore_03.090_band_participation.md#accessibility-constitutional-a) · [C](../subcore_03.090_band_participation.md#accessibility-constitutional-c)
-- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
+- [Non-Compliance Finding Profile](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) · [O](../definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) · [M](../definitions/forums_and_routing.md#non-compliance-finding-profile-a) · [A](../definitions/forums_and_routing.md#non-compliance-finding-profile-a) · [C](../definitions/forums_and_routing.md#non-compliance-finding-profile-c)
+- [Due Process](../definitions/accountability_and_redress.md#defa-s17-due-process) · [O](../definitions/accountability_and_redress.md#defa-s17-due-process) · [M](../definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](../definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](../definitions/accountability_and_redress.md#due-process-constitutional-c)
+- [Proportionality](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](../definitions/harm_and_proportionality.md#proportionality-a) · [A](../definitions/harm_and_proportionality.md#proportionality-a) · [C](../definitions/harm_and_proportionality.md#proportionality-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Contestability](../definitions/accountability_and_redress.md#defa-s16-contestability) · [O](../definitions/accountability_and_redress.md#defa-s16-contestability) · [M](../definitions/accountability_and_redress.md#contestability-a) · [A](../definitions/accountability_and_redress.md#contestability-a) · [C](../definitions/accountability_and_redress.md#contestability-c)
+- [Accessibility](../definitions/community_and_fairness.md#defp-i1-accessibility) · [O](../definitions/community_and_fairness.md#defp-i1-accessibility) · [M](../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../definitions/community_and_fairness.md#accessibility-constitutional-c)
+- [Reversibility](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](../definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
 
 </details>
 
@@ -807,7 +807,7 @@ Due-process requirements
 *In plain terms: for material actions, keep usable notice, explanation, contest routes, and timing records scaled to severity, reversibility, class, dependency, and claimant scale.*
 
 - **What it is**
-  - **In scope:** Apply [Due Process](../subcore_03.070_band_accountability.md#due-process) by ensuring material actions carry clear notice, understandable explanation, a practical contest route, and timing scaled to severity, reversibility, class, dependency, and claimant scale.
+  - **In scope:** Apply [Due Process](../definitions/accountability_and_redress.md#defa-s17-due-process) by ensuring material actions carry clear notice, understandable explanation, a practical contest route, and timing scaled to severity, reversibility, class, dependency, and claimant scale.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in due-process requirements; the constitutional meaning of Due Process itself.
 <a id="due-process-requirements-a"></a>
 - **How to measure and assess**
@@ -958,7 +958,7 @@ Uncertainty safeguards and anti-abuse minimum
   - **Integrative:**
     - **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
 - Constitutional basis:
-  - Constitutional frame: **Accountability** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Accountability** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Cross-leg note: pairs with **CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*) for governance authorization versus technical intervention integrity.
   - Continuity disambiguation: Distinguish constitutional **Continuity** aim from emergency or operational continuity modes.
   - Chapter Two basis: §14.1, §17.1, §17, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -967,13 +967,13 @@ Uncertainty safeguards and anti-abuse minimum
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Stakeholder](../subcore_03.090_band_participation.md#stakeholder) · [O](../subcore_03.090_band_participation.md#stakeholder) · [M](../subcore_03.090_band_participation.md#stakeholder-a) · [A](../subcore_03.090_band_participation.md#stakeholder-a) · [C](../subcore_03.090_band_participation.md#stakeholder-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
-- [Necessity](../subcore_03.070_band_accountability.md#necessity) · [O](../subcore_03.070_band_accountability.md#necessity) · [M](../subcore_03.070_band_accountability.md#necessity-a) · [A](../subcore_03.070_band_accountability.md#necessity-a) · [C](../subcore_03.070_band_accountability.md#necessity-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../definitions/collective_choice_and_association.md#stakeholder-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Governance](../definitions/governance_architecture.md#defa-s43-governance) · [O](../definitions/governance_architecture.md#defa-s43-governance) · [M](../definitions/governance_architecture.md#governance-a) · [A](../definitions/governance_architecture.md#governance-a) · [C](../definitions/governance_architecture.md#governance-c)
+- [Necessity](../definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](../definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](../definitions/harm_and_proportionality.md#necessity-a) · [A](../definitions/harm_and_proportionality.md#necessity-a) · [C](../definitions/harm_and_proportionality.md#necessity-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
 
 </details>
 
@@ -1127,7 +1127,7 @@ Records, transparency, and challenge pathway duties
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R19** (*integrity assurance and resilience operations*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
 - Constitutional basis:
-  - Constitutional frame: **Accountability** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Accountability** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Cross-leg note: pairs with **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) for evolution, revalidation, and non-entrenchment.
   - Continuity disambiguation: Distinguish constitutional **Continuity** aim from operational continuity reporting.
   - Chapter Two basis: §14.1, §14.2, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -1137,13 +1137,13 @@ Records, transparency, and challenge pathway duties
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Stakeholder](../subcore_03.090_band_participation.md#stakeholder) · [O](../subcore_03.090_band_participation.md#stakeholder) · [M](../subcore_03.090_band_participation.md#stakeholder-a) · [A](../subcore_03.090_band_participation.md#stakeholder-a) · [C](../subcore_03.090_band_participation.md#stakeholder-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Reversibility](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](../definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../definitions/collective_choice_and_association.md#stakeholder-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
 
 </details>
 
@@ -1173,10 +1173,10 @@ structural review, correction urgency, and disclosure terms
 <a id="correction-urgency-cu-discipline"></a>
 Correction Urgency (CU) discipline
 
-*In plain terms: every structural issue gets a [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency) category, and the category has to change how fast the issue is contained and fixed.*
+*In plain terms: every structural issue gets a [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency) category, and the category has to change how fast the issue is contained and fixed.*
 
 - **What it is**
-  - **In scope:** Structural issues must receive an auditable [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency) category (**CU-1** to **CU-4**) based on impact, propagation risk, and irreversibility, and containment and correction must meet that category's windows. The categories, their containment and correction windows, and the Emergency setting for **CU-1** are defined in Chapter Three; this entry states how structural review applies them.
+  - **In scope:** Structural issues must receive an auditable [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency) category (**CU-1** to **CU-4**) based on impact, propagation risk, and irreversibility, and containment and correction must meet that category's windows. The categories, their containment and correction windows, and the Emergency setting for **CU-1** are defined in Chapter Three; this entry states how structural review applies them.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in correction urgency (CU) discipline.
 <a id="correction-urgency-cu-discipline-a"></a>
 - **How to measure and assess**
@@ -1212,9 +1212,9 @@ Harm reports and corrective notices
 - **What it is**
   - **In scope:** Reports of harm from a product or service must be taken in without suppression ([Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*)), looked at together with other reports, and acted on. Serious or repeated reports must trigger review under the thresholds in Systemic-pattern detection and escalation.
 
-    When information is found wrong or a product is found unsafe, the notice must reach everyone who relied on it inside the notice window of the matching band (NU-1 to NU-3 of [Notification Urgency](../subcore_03.075_band_continuity.md#notification-urgency)), including those who do not respond, through more than one channel and with follow-up while it goes unacknowledged ([Chapter Two §3.1.5 Present Capability and Proactive Help](../core_02.000_values_principles.md#315-present-capability-and-proactive-help)). The notice must say what is wrong, what to do, and how to get a remedy ([Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*)), and the information must be corrected everywhere it appears, including labels, listings, apps, and reseller channels.
+    When information is found wrong or a product is found unsafe, the notice must reach everyone who relied on it inside the notice window of the matching band (NU-1 to NU-3 of [Notification Urgency](../definitions/timing_and_urgency.md#defc-i29-notification-urgency)), including those who do not respond, through more than one channel and with follow-up while it goes unacknowledged ([Chapter Two §3.1.5 Present Capability and Proactive Help](../core_02.000_values_principles.md#315-present-capability-and-proactive-help)). The notice must say what is wrong, what to do, and how to get a remedy ([Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*)), and the information must be corrected everywhere it appears, including labels, listings, apps, and reseller channels.
 
-    The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).
+    The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in harm reports and corrective notices.
 <a id="harm-reports-and-corrective-notices-a"></a>
 - **How to measure and assess**
@@ -1230,7 +1230,7 @@ Material classification-record honesty (correction, precautionary default, and n
 
 *In plain terms: when a material class, type, or status file is wrong or incomplete, fix it honestly — default protectively under uncertainty, and do not quietly dial protections down without evidence and review. This shared discipline applies across owner-layer classification files; Subcore 4-A (*Data Types*), CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*), and peers keep domain-specific anti-evasion lists and field contents.*
 
-Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive — including the [System Classification Record](../subcore_03.075_band_continuity_2.md#system-classification-record), the [System Data Types Record](../subcore_03.075_band_continuity_2.md#system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D §4 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.
+Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive — including the [System Classification Record](../definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D §4 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.
 
 - **What it is**
   - **In scope:** Operators must keep material classification records honest. When understatement, evasion, or misclassification is found, **correct** the System Classification Record, apply proportional requirements **retroactively** where appropriate, and take corrective action for resulting harm or exposure. Do **not** split, modularize, fragment, re-label, or otherwise restructure just to dodge a stronger applicable classification. Where the System Classification Record is incomplete, ambiguous, or contested, apply the owner-layer **rights-protective / highest-plausible** default, and state any precautionary finding and pending certification conditions **in the System Classification Record**. **Lowering** a protective classification, dropping certification conditions, or claiming lighter duties requires evidence, documentation, and successful review — an internal self-clear alone does **not** defeat a timely contest (**CJS-3.125 §12** (*Accountability: Burden-of-Justification and Constraint Terms*)).

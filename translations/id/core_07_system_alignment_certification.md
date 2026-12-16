@@ -12,7 +12,7 @@
 > | Bagian | Berkas | Mengatur |
 > |------|------|------|
 > | **Bagian A — Evaluasi** | [`core_07_a_system_alignment_certification_evaluation.md`](core_07_a_system_alignment_certification_evaluation.md) | §1–§10: tujuan, kelas sistem, evaluasi seluruh-sistem (termasuk cakupan piagam versus batas fungsional), kait evaluasi ranah, penelusuran kelas yang bersifat ilustratif |
-> | **Bagian B — Catatan dan proses** | [`core_07_b_system_alignment_certification_record_process.md`](core_07_b_system_alignment_certification_record_process.md) | §11–§16: catatan sertifikasi (termasuk medan [Piagam](../../core_05.040_band_continuity.md) yang mengatur), transparansi/dapat-digugat, peran forum, urutan supervisi, jembatan jejak, pembukaan ulang — penomoran bab berlanjut dari Bagian A §10 |
+> | **Bagian B — Catatan dan proses** | [`core_07_b_system_alignment_certification_record_process.md`](core_07_b_system_alignment_certification_record_process.md) | §11–§16: catatan sertifikasi (termasuk medan [Piagam](../../core_03.000_definitions_home.md#continuity-band) yang mengatur), transparansi/dapat-digugat, peran forum, urutan supervisi, jembatan jejak, pembukaan ulang — penomoran bab berlanjut dari Bagian A §10 |
 >
 > Jangkar warisan dari Bab Tujuh bekas berkas-tunggal dipertahankan pada berkas Bagian A dan Bagian B. Tautan generik **Bab Tujuh** di berkas lain diarahkan ke bagian yang sesuai menurut nomor bagian.
 > Pembentukan Piagam kelembagaan, medan minimum, dan kewajiban tinjauan berkala hidup di [`corpus_institutions`](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md) **CI-3.6** — Bab Tujuh memakai medan itu; ia tidak mendefinisikannya ulang.
@@ -30,7 +30,7 @@
 *Dalam bahasa sederhana: Bab Tujuh terbagi dua — Bagian A untuk cara mengevaluasi, Bagian B untuk catatan dan proses. Bacalah keduanya sebagai satu bab.*
 
 Baca **Bagian A** dulu untuk persyaratan evaluasi; **Bagian B** untuk catatan, proses forum, dan jembatan jejak.
-Di bawah kaki Tetrad **pengawasan**, pengawasan menuntut audit; Bab Tujuh adalah satu proses audit yang sangat besar dan bertaruhan tinggi di antara yang lain (tinjauan keselarasan yang disupervisi forum dengan hasil pengakuan). Lantai audit tetap pada **Pasal XVI** dan [Dapat diaudit](core_05_band_oversight.md#auditability) Bab Lima.
+Di bawah kaki Tetrad **pengawasan**, pengawasan menuntut audit; Bab Tujuh adalah satu proses audit yang sangat besar dan bertaruhan tinggi di antara yang lain (tinjauan keselarasan yang disupervisi forum dengan hasil pengakuan). Lantai audit tetap pada **Pasal XVI** dan [Dapat diaudit](definitions/transparency_and_audit.md#auditability) Bab Lima.
 - [Bab Tujuh, Bagian A — Evaluasi](core_07_a_system_alignment_certification_evaluation.md#chapter-seven-part-a-certification-evaluation)
 - [Bab Tujuh, Bagian B — Catatan dan Proses](core_07_b_system_alignment_certification_record_process.md#chapter-seven-part-b-certification-record-and-process)
 ---

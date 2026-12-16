@@ -297,7 +297,7 @@
       "why": "Subcore files have no Core home of their own; the systems corpus sets information-type handling, credentials, and user-facing capability surfaces under the security limits this section allows."
     },
     {
-      "file": "subcore_03.045_apex_continuity_aim.md",
+      "file": "definitions/apex_continuity_aim.md",
       "heading": "Measuring Continuity",
       "owners": [
         "CS-4.335"
@@ -590,8 +590,8 @@
       ]
     },
     {
-      "file": "subcore_03.055_apex_oversight_leg.md",
-      "heading": "Oversight: Head Definition",
+      "file": "definitions/apex_oversight_leg.md",
+      "heading": "Def.O^ Oversight: Head Definition",
       "owners": [
         "CJS-3.110",
         "CJS-3.115"
@@ -599,8 +599,8 @@
       "why": "Subcore files have no Core home of their own; the joint implementation corpus sets the oversight operations and the audit process that put this leg into practice."
     },
     {
-      "file": "subcore_03.060_apex_participation_leg.md",
-      "heading": "Participation: Head Definition",
+      "file": "definitions/apex_participation_leg.md",
+      "heading": "Def.P^ Participation: Head Definition",
       "owners": [
         "CJS-3.120",
         "CI-4.205"
@@ -608,16 +608,16 @@
       "why": "Subcore files have no Core home of their own; the joint implementation corpus sets the participation operations, and the institutions corpus sets the accessible participation and challenge pathways, that put this leg into practice."
     },
     {
-      "file": "subcore_03.065_apex_timeliness_leg.md",
-      "heading": "Timeliness: Head Definition",
+      "file": "definitions/apex_timeliness_leg.md",
+      "heading": "Def.T^ Timeliness: Head Definition",
       "owners": [
         "CF-16.445"
       ],
       "why": "Subcore files have no Core home of their own; the forum corpus sets the performance, backlog, and publication-timeliness requirements that put this leg into practice."
     },
     {
-      "file": "subcore_03.080_band_integrative.md",
-      "heading": "Incentive Alignment",
+      "file": "definitions/markets_incentives_innovation.md",
+      "heading": "Def.I-S1.1 Incentive Alignment",
       "owners": [
         "CS-20.305",
         "CI-4.215"
@@ -625,40 +625,40 @@
       "why": "The systems and institutions corpora set the operational expectations for incentive-scaled governance and institutional incentive integrity that put this definition into practice."
     },
     {
-      "file": "subcore_03.080_band_integrative.md",
-      "heading": "Innovation Reward and Anti-Enclosure",
+      "file": "definitions/markets_incentives_innovation.md",
+      "heading": "Def.I-I9 Innovation Reward and Anti-Enclosure",
       "owners": [
         "CS-8.305"
       ],
       "why": "The systems corpus sets the class-scaled sunset machinery for exclusion of dependency-critical innovations."
     },
     {
-      "file": "subcore_03.080_band_integrative.md",
-      "heading": "Open Systems, Data, and Auditing",
+      "file": "definitions/markets_incentives_innovation.md",
+      "heading": "Def.I-S1.7 Open Systems, Data, and Auditing",
       "owners": [
         "CS-4.305"
       ],
       "why": "The systems corpus carries out information-type handling rules that bound the openness default."
     },
     {
-      "file": "subcore_03.080_band_integrative.md",
-      "heading": "Authority Stack and Internal Hierarchy",
+      "file": "definitions/corpus_and_authority.md",
+      "heading": "Def.I1.1 Authority Stack and Internal Hierarchy",
       "owners": [
         "CJS-0.105"
       ],
       "why": "The joint registry and reading rules route implementation topics across the four implementation corpora once the owner home is identified."
     },
     {
-      "file": "subcore_03.085_band_oversight.md",
-      "heading": "Classification-Scaled Governance",
+      "file": "definitions/materiality_and_scrutiny.md",
+      "heading": "Def.O-I5 Classification-Scaled Governance",
       "owners": [
         "CS-8.305"
       ],
       "why": "The systems corpus sets out the classification machinery that assigns the class which scales oversight intensity under this definition."
     },
     {
-      "file": "subcore_03.085_band_oversight.md",
-      "heading": "Adoption Transition Gate",
+      "file": "definitions/adoption_and_transition.md",
+      "heading": "Def.O-I1 Adoption Transition Gate",
       "owners": [
         "CS-4.350",
         "CI-4.275"
@@ -666,8 +666,8 @@
       "why": "The systems and institutions corpora set the gate criteria, advancement rules, and Adoption Transition governance that put this definition into practice."
     },
     {
-      "file": "subcore_03.085_band_oversight.md",
-      "heading": "Adoption Transition Gate Criteria",
+      "file": "definitions/adoption_and_transition.md",
+      "heading": "Def.O-I2 Adoption Transition Gate Criteria",
       "owners": [
         "CS-4.350",
         "CI-4.275"
@@ -675,8 +675,8 @@
       "why": "The systems and institutions corpora set how a plan's gate criteria are written, verified, and used to advance an Adoption Transition."
     },
     {
-      "file": "subcore_03.085_band_oversight.md",
-      "heading": "Security-Sensitive Disclosure Balance",
+      "file": "definitions/truth_and_publication.md",
+      "heading": "Def.O2.7 Security-Sensitive Disclosure Balance",
       "owners": [
         "CJS-3.135"
       ],

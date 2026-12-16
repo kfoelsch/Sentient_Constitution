@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-M**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-M**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Backup Office*); [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 > **Read with:** [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*), [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
@@ -75,9 +75,9 @@ Every institution could keep its own spare staff, but most would keep too few, a
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): capacity is ready before it is needed;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): capacity is ready before it is needed;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
+    - [Participation](definitions/apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
 - Chapter Two principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

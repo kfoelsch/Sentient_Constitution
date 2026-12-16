@@ -116,9 +116,9 @@
 
 - بالائی ماخذ: [باب اول §16 — ذمہ دارانہ انتظام کی تفصیل](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)؛ [باب دوم تا چہارم](core_02_definition_structure.md)؛ [باب پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions)۔
 - اگلا سلسلہ: [§2](#2-question-1--what-happened) (*سوال 1*)؛ [§4](#4-standing-record-operational-requirements) (*تصدیق اور ریکارڈ کے تقاضے*)؛ [§5](#5-record-custody-and-opening-authority) (*ریکارڈ کی تحویل اور کھولنے کا اختیار*)؛ [§6](#6-handling-a-standing-record) (*کیفیتی ریکارڈ کی دیکھ بھال*)؛ [باب بارہ §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*سوال 2 کی پیمائش*)؛ [باب بارہ §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*پیمائش کے ان پٹ کے پہلو*)؛ [باب بارہ §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*راستے کے وصفی جدول*)؛ [باب بارہ §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*سلاٹ کی ساخت اور مشترک پیمانہ بندی*)؛ [باب بارہ §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*آئینی ماخذ سے محور کی تخصیص*)؛ [باب بارہ §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*دونوں محوروں کے لیے متحدہ متناسب LEQU پیمانہ*)؛ [باب تیرہ](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*سوال 3*)۔
-- [مادیت](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [مادیت](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [نقصان](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -243,7 +243,7 @@ flowchart TB
   - معمول کی تجارت؛ یا
   - متاثرہ فریق کی حیثیت سے شرکت۔
   اعتماد کے لیے حساس مخصوص مشروط راستوں کے لیے شائع شدہ اہلیتی حدیں [باب تیرہ §7.2 اہلیتی حدیں اور اجازت نامے](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances) کے تحت استثنا ہیں، اور ان میں یہ بتانا لازم ہے کہ مشروط راستہ اعتماد کے لیے حساس کیوں ہے۔
-- کسی موضوع کے بارے میں کیفیتی ریکارڈ کھولا جائے تو **سیکشن 4** کے مطابق اسے اطلاع دینی لازم ہے۔ اطلاع صرف تب مؤخر کی جا سکتی ہے جب درج شدہ [ثبوت کا تحفظ](core_05_band_oversight.md#evidence-preservation) یا حفاظتی ضرورت اس کا جواز دے، اور صرف محدود، مقررہ مدت کے لیے۔ اطلاع کیفیتی ریکارڈ کو قابلِ چیلنج بناتی ہے: جس موضوع کو ریکارڈ کے وجود کا علم نہ ہو وہ اسے چیلنج یا درست نہیں کر سکتا۔
+- کسی موضوع کے بارے میں کیفیتی ریکارڈ کھولا جائے تو **سیکشن 4** کے مطابق اسے اطلاع دینی لازم ہے۔ اطلاع صرف تب مؤخر کی جا سکتی ہے جب درج شدہ [ثبوت کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation) یا حفاظتی ضرورت اس کا جواز دے، اور صرف محدود، مقررہ مدت کے لیے۔ اطلاع کیفیتی ریکارڈ کو قابلِ چیلنج بناتی ہے: جس موضوع کو ریکارڈ کے وجود کا علم نہ ہو وہ اسے چیلنج یا درست نہیں کر سکتا۔
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -666,7 +666,7 @@ flowchart TB
   - [§4.4](#44-versioning) (*نسخہ بندی*)؛
   - [§2.7](#27-forum-boundary) (*فورم کھول، تازہ، درست یا کالعدم کر سکتا ہے*)؛
   - [باب دو تا چار](core_02_definition_structure.md) (*ریکارڈ، تصدیق اور سراغ پذیری*)؛
-  - [شواہد کا تحفظ](core_05_band_oversight.md#evidence-preservation) (*شواہد کی تحویل کی زنجیر*)۔
+  - [شواہد کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation) (*شواہد کی تحویل کی زنجیر*)۔
 - چوکڑی کے ستون: **جوابدہی** (ہر اندراج کے لیے نامزد عامل جواب دہ ہے)؛ **نگرانی** (کوئی فریق اپنے دعوے کی خود تصدیق نہیں کرتا)۔ بنیادی مقاصد: **شگفتگی** اور **استمرار**۔
 - ساتھ پڑھیں:
   - [باب پنجم *نظامی چارٹر*](../../core_05.040_band_continuity.md#system-charter) (5.040) اور
@@ -729,7 +729,7 @@ flowchart TB
 
 ہر کیفیتی ریکارڈ کا ایک نامزد [**ریکارڈ متولی**](../../core_05.035_band_accountability.md#record-custodian) ہوتا ہے جو ریکارڈ اپنے پاس رکھتا، **حصہ 4.4** کے تحت نسخہ بندی کنٹرول کرتا، **حصہ 4.1** کے تحت چیلنج کا راستہ شائع کرتا، اور کیفیتی ریکارڈ کے تسلسل کا جواب دیتا ہے۔ یہ ریکارڈ کھولنے کے اختیار سے الگ نشست ہے ([§5.1 فرائض کی علیحدگی](#51-separation-of-duties))۔
 
-- **تحویل میں وقفہ نہیں پڑنا چاہیے:** جب متولی تحلیل ہو، مفادات کے ٹکراؤ میں ہو یا تبدیل کیا جائے تو [شہادت کا تحفظ](core_05_band_oversight.md#evidence-preservation) کے تحت مکمل audit trail سمیت تحویل اس جانشین کو منتقل ہوتی ہے جسے System Charter، Institutional Charter یا متبادل designation نامزد کرے؛ اور اگر کوئی نامزد نہ ہو تو Backup Record Custodian کو منتقل ہوگی (**CF-15.415 §9** (*Backup Record Custodian*))۔
+- **تحویل میں وقفہ نہیں پڑنا چاہیے:** جب متولی تحلیل ہو، مفادات کے ٹکراؤ میں ہو یا تبدیل کیا جائے تو [شہادت کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation) کے تحت مکمل audit trail سمیت تحویل اس جانشین کو منتقل ہوتی ہے جسے System Charter، Institutional Charter یا متبادل designation نامزد کرے؛ اور اگر کوئی نامزد نہ ہو تو Backup Record Custodian کو منتقل ہوگی (**CF-15.415 §9** (*Backup Record Custodian*))۔
 - **اگر Backup Record Custodian عمل نہ کرسکے:** **حصہ 2.7** کے تحت نگران فورم کیفیتی ریکارڈ اپنے پاس رکھتا یا ایسے متولی کو نامزد کرتا ہے جو **CI-8.205 §6** (*System اور Institutional Charter کے مشمولات، جائزہ اور تشکیل کا سانچہ*) کی شق 10 کے معیار پر پورا اترے۔ موضوع، دعوے دار یا چیلنجر فوراً کیفیتی ریکارڈ اس فورم کے سامنے لے جاسکتا ہے، اور جو فورم کیفیتی ریکارڈ اپنے پاس رکھے یا اس کا متولی نامزد کرے وہ اسی کیفیتی ریکارڈ کے چیلنج کی سماعت نہیں کرتا۔
 - **ایک کیفیتی ریکارڈ یا پورا ذخیرہ:** جہاں صرف ایک کیفیتی ریکارڈ مفادات کے ٹکراؤ میں ہو، صرف وہی کیفیتی ریکارڈ منتقل ہوتا ہے (نیچے *ایک کیفیتی ریکارڈ پر متضاد مفادات رکھنے والا متولی* دیکھیں)؛ جہاں متولی خود ختم ہو یا جاری نہ رکھ سکے، اس کے پاس موجود تمام کیفیتی ریکارڈ اپنے trail سمیت منتقل ہوتے ہیں۔
 
@@ -774,7 +774,7 @@ flowchart TB
 
 - **خارج شدہ محافظ:** خارج شدہ محافظ:
   - **لاگ درج کرتا ہے:** درخواست اور مفاد کا ٹکراؤ ذیل کے *منسوب اندراج* کے تحت کیفیتی ریکارڈ میں درج کرتا ہے۔
-  - **محفوظ کرتا ہے:** [شواہد کا تحفظ](core_05_band_oversight.md#evidence-preservation) کے تحت کیفیتی ریکارڈ اور اس کے شواہد کو بدلے بغیر رکھتا ہے۔
+  - **محفوظ کرتا ہے:** [شواہد کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation) کے تحت کیفیتی ریکارڈ اور اس کے شواہد کو بدلے بغیر رکھتا ہے۔
   - **کھلا رکھتا ہے:** شائع شدہ چیلنج راستہ کھلا رکھتا ہے۔
   - **اندراج نہیں کرتا:** مفاد کا ٹکراؤ برقرار رہنے تک کیفیتی ریکارڈ کا کوئی نیا ورژن درج نہیں کرتا۔
 - **تحویل کہاں جاتی ہے:** اس کیفیتی ریکارڈ کی مکمل آڈٹ سراغ کے ساتھ تحویل ان کے پاس جاتی ہے:
@@ -940,12 +940,12 @@ flowchart TB
   - [§2.2](#22-silence-is-the-default) (*تصدیق شدہ محرک؛ موضوع کو اطلاع*)؛
   - [§4.1](#41-minimum-record-contents) (*کم از کم مواد؛ جائزے کی حیثیت*)؛
   - [§4.4](#44-versioning) (*نسخہ بندی*)؛
-  - [شواہد کا تحفظ](core_05_band_oversight.md#evidence-preservation) (*شواہد کی تحویل کی زنجیر*)۔
+  - [شواہد کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation) (*شواہد کی تحویل کی زنجیر*)۔
 - چوکڑی کے ستون: **جوابدہی** (ہر اندراج کے لیے ایک نامزد عامل جواب دہ ہے)؛ **نگرانی** (کوئی فریق اپنے دعوے کی خود تصدیق نہیں کرتا)۔ بنیادی مقاصد: **شگفتگی** اور **استمرار**۔
 - ساتھ پڑھیں:
   - [باب چار §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*وہ معیارِ شواہد جو تصدیق کی نشست ریکارڈ نویس اور فریق کے بیانات پر لاگو کرتی ہے*)؛
-  - [نیک نیتی](../../core_05.035_band_accountability.md#good-faith) (*صاف گوئی کا مفروضہ، درستگی کا نہیں*)؛
-  - [چیلنج پذیری](../../core_05.035_band_accountability.md#contestability) اور
+  - [نیک نیتی](../../definitions/truth_and_publication.md#good-faith) (*صاف گوئی کا مفروضہ، درستگی کا نہیں*)؛
+  - [چیلنج پذیری](../../definitions/accountability_and_redress.md#contestability) اور
   - [آرٹیکل XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*کیفیتی ریکارڈ پر اٹھا چیلنج کسی بھی دائر کرنے سے پہلے لاگ اور راستہ بند ہوتا ہے*)؛
   - [باب پندرہ §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*فورم تک پہنچنے کے بعد کیفیتی ریکارڈوں کے تنازعات*)؛
   - [باب پندرہ §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*وہ درجہ وار مدتیں جنہیں تحویل نہیں بڑھا سکتی*) اور
@@ -968,7 +968,7 @@ flowchart TB
 - **حمایت، تردید، اتفاق:** پہلے ریکارڈ نویس کی حمایت بذاتِ خود تعاون کی تصدیق نہیں کرتی؛ اس کی تردید بذاتِ خود اسے غلط ثابت نہیں کرتی؛ موضوع یا چیلنج کنندہ سے اتفاق اکیلا کچھ طے نہیں کرتا۔
 - **دستیابی:** پہلے ریکارڈ نویس کی دستیابی یا عدم دستیابی نہ ریکارڈ منجمد کرتی ہے، نہ مکمل؛ جہاں اس تک رسائی نہ ہو، ریکارڈ یہ بات بتاتا ہے اور باقی تصدیق شدہ مواد کے ساتھ آگے بڑھتا ہے۔
 - **وزن کون طے کرتا ہے:** ریکارڈ نویس کے بیان کو کتنا وزن ملے، یہ باب دو تا چار کا سوال ہے جس کا جواب تصدیق کی نشست دیتی ہے، تحویل کا نہیں۔
-- **نیک نیتی اور درستگی:** مخالف اشارے کے بغیر تصدیق کرنے والا ادارہ بیان کو [نیک نیتی](../../core_05.035_band_accountability.md#good-faith) کے تحت پیش کردہ سمجھتا ہے، مگر نیک نیتی صاف گوئی سے متعلق ہے، درستگی سے نہیں؛ درستگی [باب چار §5 تعمیل کے شواہد کا معیار](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) کے تحت تائید سے ثابت ہوتی ہے۔
+- **نیک نیتی اور درستگی:** مخالف اشارے کے بغیر تصدیق کرنے والا ادارہ بیان کو [نیک نیتی](../../definitions/truth_and_publication.md#good-faith) کے تحت پیش کردہ سمجھتا ہے، مگر نیک نیتی صاف گوئی سے متعلق ہے، درستگی سے نہیں؛ درستگی [باب چار §5 تعمیل کے شواہد کا معیار](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) کے تحت تائید سے ثابت ہوتی ہے۔
 - **تائید شدہ بیانات:** جو بیان اسی وقت کے لاگ، سابقہ نسخوں، آڈٹ یا آزادانہ توثیق سے متفق ہو، اسے انہی مواد کے برابر وزن ملتا ہے۔
 - **تنہا قائم بیانات:** تنہا بیان گواہی ہے اور خود بار نہیں اٹھاتا۔ اس مقصد کے لیے دعوے دار، موضوع، چیلنج کنندہ یا ان کی کنٹرول لائن کے دفتر کا بیان خود گواہی ہے۔
 - **کوتاہی کی وضاحت کرنے والے بیانات:** اگر بیان واضح کرے کہ کیفیتی ریکارڈ کو اس حالت میں *کیوں* چھوڑا گیا تھا — مثلاً سابقہ ریکارڈ نویس کہے کہ کوئی شے اس لیے شامل نہیں کی گئی کیونکہ اس کی تصدیق نہ ہوئی تھی — تو یہ اس وقت ریکارڈ کی حالت اور اس وقت غیر تصدیق شدہ چیز کا ثبوت ہے؛ یہ طے نہیں کرتا کہ چھوٹی ہوئی حقیقت بعد میں تصدیق شدہ ہوئی یا نہیں، اس کا فیصلہ موجودہ مواد پر تصدیق کی نشست کرتی ہے۔
@@ -995,8 +995,8 @@ flowchart TB
 
 چیلنج پہنچتے ہی درج ذیل شرائط کے تحت سنبھالا جاتا ہے:
 
-- **حیثیت، معطلی نہیں:** [*زیرِ چیلنج*](../../core_05.035_band_accountability.md#under-challenge) معطلی نہیں، ایک حیثیت ہے: کیفیتی ریکارڈ قابلِ معائنہ رہتا ہے، سابقہ نسخے برقرار رہتے ہیں، اور چیلنج شدہ نسخے پر باب تیرہ کے اثر کے لیے انحصار صرف اسی وقت رکتا ہے جب تنازع کی نشست یا فورم ایسا حکم دے۔
-- **لاگ، حیثیت مقرر، اطلاع، راستہ بندی:** [چیلنج پذیری](../../core_05.035_band_accountability.md#contestability) فورم میں شروع نہیں ہوتی۔ جب متاثر فریق کیفیتی ریکارڈ، نسخے یا اس سے اخذ کردہ اثر پر — محافظ، ریکارڈ کھولنے والے مجاز ادارے یا ادارے کے کسی بھی دفتر کے سامنے — اختلاف کرے تو وصول ہوتے ہی محافظ:
+- **حیثیت، معطلی نہیں:** [*زیرِ چیلنج*](../../definitions/accountability_and_redress.md#under-challenge) معطلی نہیں، ایک حیثیت ہے: کیفیتی ریکارڈ قابلِ معائنہ رہتا ہے، سابقہ نسخے برقرار رہتے ہیں، اور چیلنج شدہ نسخے پر باب تیرہ کے اثر کے لیے انحصار صرف اسی وقت رکتا ہے جب تنازع کی نشست یا فورم ایسا حکم دے۔
+- **لاگ، حیثیت مقرر، اطلاع، راستہ بندی:** [چیلنج پذیری](../../definitions/accountability_and_redress.md#contestability) فورم میں شروع نہیں ہوتی۔ جب متاثر فریق کیفیتی ریکارڈ، نسخے یا اس سے اخذ کردہ اثر پر — محافظ، ریکارڈ کھولنے والے مجاز ادارے یا ادارے کے کسی بھی دفتر کے سامنے — اختلاف کرے تو وصول ہوتے ہی محافظ:
   - **لاگ:** اوپر *منسوب اندراج* کے تحت چیلنج کو کیفیتی ریکارڈ پر درج کرے؛
   - **حیثیت مقرر:** **سیکشن 4.1** کے تحت جائزے کی حیثیت *زیرِ چیلنج* رکھے؛
   - **اطلاع:** موضوع اور ہر دعوے دار کو اطلاع دے؛ اور

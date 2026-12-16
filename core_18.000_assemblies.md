@@ -68,9 +68,9 @@ General rules and budgets bind everyone, so they must be made in the open by a b
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): sentients choose their assemblies, can put questions on the ballot, and see every vote;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): members and executives answer for their acts in each Act Record and can be replaced;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): assemblies question and remove the executive, and forums review every assembly act;
+    - [Participation](definitions/apex_participation_leg.md#participation): sentients choose their assemblies, can put questions on the ballot, and see every vote;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): members and executives answer for their acts in each Act Record and can be replaced;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): assemblies question and remove the executive, and forums review every assembly act;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): general rules and budgets are made close to the communities that live under them;
     - [Continuity](core_00.000_preamble.md#continuity): typed emergencies end on time and elections resume, so self-government survives a crisis;
@@ -122,7 +122,7 @@ Matters are divided between tiers by these rules:
 Every assembly decides by these rules:
 
 - **In public:** sessions and their papers are public, except narrow, time-limited operational secrets under section 8.
-- **Recorded votes:** every member's vote on every [materially binding act](subcore_03.070_band_accountability_2.md#materially-binding-act) is recorded in its Act Record.
+- **Recorded votes:** every member's vote on every [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act) is recorded in its Act Record.
 - **Majorities:** a general rule, a budget, and the choice or removal of an executive pass by a majority of members. These need two-thirds of members:
   - any act that limits a right;
   - any assent under [Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption);
@@ -318,7 +318,7 @@ No treaty or binding international agreement binds the polity unless it meets al
 A polity adopter owes covered sentients abroad neutral, non-discriminatory consular protection and travel or identity credentials:
 
 - **Insulated from executive retaliation:** consular protection, travel and identity credentials, assistance to detained or displaced sentients abroad, and external-law conflict documentation are administered by the independent Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) so that no executive may withhold protection or credentials from political opponents, dissenters, or disfavored groups.
-- **External-prohibition safeguards:** where a foreign legal order threatens a covered sentient for a [Protected Characteristic](subcore_03.090_band_participation.md#protected-characteristics) or constitutionally protected conduct, both the diplomatic service and the Public Consular and Treaty Office apply the exposure-risk and non-assistance protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
+- **External-prohibition safeguards:** where a foreign legal order threatens a covered sentient for a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, both the diplomatic service and the Public Consular and Treaty Office apply the exposure-risk and non-assistance protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
 
 ---
 

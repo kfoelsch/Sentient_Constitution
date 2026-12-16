@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-C**.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-C**.
 >
 > **Upstream:** [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its subarticles **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) through **Article XXXIII-H** (*Anti-Constitutional Use of Property and Resources*), plus [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*) and [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 > **Downstream:** [CI-4.275](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); [CS-4.350](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*); [CF-16.450](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*).
@@ -13,14 +13,14 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) · [O](subcore_03.075_band_continuity.md#adoption-transition) · [M](subcore_03.075_band_continuity.md#adoption-transition-a) · [A](subcore_03.075_band_continuity.md#adoption-transition-a) · [C](subcore_03.075_band_continuity.md#adoption-transition-c)
-- [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) · [O](subcore_03.075_band_continuity.md#adoption-transition-record) · [M](subcore_03.075_band_continuity.md#adoption-transition-record-a) · [A](subcore_03.075_band_continuity.md#adoption-transition-record-a) · [C](subcore_03.075_band_continuity.md#adoption-transition-record-c)
-- [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) · [O](subcore_03.075_band_continuity.md#adoption-charter) · [M](subcore_03.075_band_continuity.md#adoption-charter-a) · [A](subcore_03.075_band_continuity.md#adoption-charter-a) · [C](subcore_03.075_band_continuity.md#adoption-charter-c)
-- [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) · [O](subcore_03.075_band_continuity.md#asset-remediation) · [M](subcore_03.075_band_continuity.md#asset-remediation-a) · [A](subcore_03.075_band_continuity.md#asset-remediation-a) · [C](subcore_03.075_band_continuity.md#asset-remediation-c)
-- [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) · [O](subcore_03.070_band_accountability_3.md#competency-bar) · [M](subcore_03.070_band_accountability_3.md#competency-bar-a) · [A](subcore_03.070_band_accountability_3.md#competency-bar-a) · [C](subcore_03.070_band_accountability_3.md#competency-bar-c)
-- [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) · [O](subcore_03.070_band_accountability_3.md#competency-clearance) · [M](subcore_03.070_band_accountability_3.md#competency-clearance-a) · [A](subcore_03.070_band_accountability_3.md#competency-clearance-a) · [C](subcore_03.070_band_accountability_3.md#competency-clearance-c)
-- [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate) · [O](subcore_03.085_band_oversight.md#adoption-transition-gate) · [M](subcore_03.085_band_oversight.md#adoption-transition-gate-a) · [A](subcore_03.085_band_oversight.md#adoption-transition-gate-a) · [C](subcore_03.085_band_oversight.md#adoption-transition-gate-c)
-- [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) · [O](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) · [M](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria-a) · [A](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria-a) · [C](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria-c)
+- [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
+- [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) · [O](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) · [M](definitions/adoption_and_transition.md#adoption-transition-record-a) · [A](definitions/adoption_and_transition.md#adoption-transition-record-a) · [C](definitions/adoption_and_transition.md#adoption-transition-record-c)
+- [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) · [O](definitions/adoption_and_transition.md#defc-i1-adoption-charter) · [M](definitions/adoption_and_transition.md#adoption-charter-a) · [A](definitions/adoption_and_transition.md#adoption-charter-a) · [C](definitions/adoption_and_transition.md#adoption-charter-c)
+- [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/reopening_and_review.md#asset-remediation-a) · [A](definitions/reopening_and_review.md#asset-remediation-a) · [C](definitions/reopening_and_review.md#asset-remediation-c)
+- [Competency Bar](definitions/standing.md#defa32-competency-bar) · [O](definitions/standing.md#defa32-competency-bar) · [M](definitions/standing.md#competency-bar-a) · [A](definitions/standing.md#competency-bar-a) · [C](definitions/standing.md#competency-bar-c)
+- [Competency Clearance](definitions/standing.md#defa33-competency-clearance) · [O](definitions/standing.md#defa33-competency-clearance) · [M](definitions/standing.md#competency-clearance-a) · [A](definitions/standing.md#competency-clearance-a) · [C](definitions/standing.md#competency-clearance-c)
+- [Adoption Transition Gate](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) · [O](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) · [M](definitions/adoption_and_transition.md#adoption-transition-gate-a) · [A](definitions/adoption_and_transition.md#adoption-transition-gate-a) · [C](definitions/adoption_and_transition.md#adoption-transition-gate-c)
+- [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) · [O](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) · [M](definitions/adoption_and_transition.md#adoption-transition-gate-criteria-a) · [A](definitions/adoption_and_transition.md#adoption-transition-gate-criteria-a) · [C](definitions/adoption_and_transition.md#adoption-transition-gate-criteria-c)
 
 </details>
 
@@ -35,7 +35,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
-- Read with: [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition).
+- Read with: [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -50,7 +50,7 @@
 
 *In plain terms: moving a real community — virtual or territorial — onto this Constitution is a multi-track build, not a single switch flip. This file lays out the five parallel pushes that turn the guardrails in **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) into a working handoff: mapping what already exists, mapping and bridging qualifications so roles can be staffed without guild capture, building constitutional public institutions, migrating legacy institutions and systems in priority order, and keeping every new institution and system aligned from day one.*
 
-Subcore 4-C is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition):
+Subcore 4-C is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition):
 
 - **The pushes and how they scale:**
   - **The five parallel pushes:** how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
@@ -58,7 +58,7 @@ Subcore 4-C is the constitutional owner of the **five-push operational architect
 - **What keeps them honest:**
   - **Qualification bridging floors:** the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture.
   - **Cross-cutting civic and capability readiness:** the training, literacy, and practical-usability floor required before delivery duties are declared enforceable.
-  - **Gate convergence and steady-state handoff:** how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter).
+  - **Gate convergence and steady-state handoff:** how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
   - **Rights-Floor attainment ledger:** the rules every attainment ledger follows — what it measures, how it is verified, when a domain fails, and how it is published.
 
 
@@ -69,7 +69,7 @@ Subcore 4-C is the constitutional owner of the **five-push operational architect
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
-- Read with: [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition).
+- Read with: [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -86,7 +86,7 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 **Grounded in:**
 
 - Preamble:
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional) and [Continuity](subcore_03.045_apex_continuity_aim.md#continuity-aim-constitutional);
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [Continuity](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — Participation, Oversight, Accountability, and Timeliness;
 - Chapter Two principles:
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and
@@ -103,7 +103,7 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
-- Read with: [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate).
+- Read with: [Adoption Transition Gate](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 
@@ -161,7 +161,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Rights-Floor Attainment Path, Priorities, and Measurement*) and [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*).
-- Read with: [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record).
+- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -169,7 +169,7 @@ flowchart TB
 
 *In plain terms: before you can fix or replace legacy institutions and systems, you have to see clearly what exists, who holds real power, where the biggest Rights-Floor gaps sit, and where your community touches outside jurisdictions.*
 
-Push 1 builds the shared baseline map published in the [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record):
+Push 1 builds the shared baseline map published in the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record):
 
 - **What exists:**
   - **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
@@ -187,7 +187,7 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
-- Read with: [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) and [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance).
+- Read with: [Competency Bar](definitions/standing.md#defa32-competency-bar) and [Competency Clearance](definitions/standing.md#defa33-competency-clearance).
 
 </details>
 
@@ -195,10 +195,10 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 
 *In plain terms: a society already has doctors, judges, engineers, auditors, mediators, and safety stewards — and it also has capable sentients who never held legacy human diplomas. Push 2 maps existing qualifications onto constitutional roles, fills gaps with short bridging modules and time-bounded provisional clearances, and opens fair equivalency routes so society does not freeze and legacy guilds cannot lock everyone else out.*
 
-Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without lowering [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
+Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without lowering [Competency Bar](definitions/standing.md#defa32-competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
 
 - **Bridging existing qualifications:**
-  - **Role-to-qualification crosswalk:** map existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance). Start with the enabling roles:
+  - **Role-to-qualification crosswalk:** map existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](definitions/standing.md#defa33-competency-clearance). Start with the enabling roles:
     - forum panelists and Chapter Seven office staff;
     - certification assessors and auditors; and
     - operators of survival essentials.
@@ -249,7 +249,7 @@ Push 3 stands up the core constitutional machinery that every later floor depend
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) and [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
-- Read with: [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation).
+- Read with: [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 
@@ -269,7 +269,7 @@ Push 4 executes the prioritized migration of the legacy landscape mapped in Push
     - **systems:** each migrating system enters compliance review and System Alignment Certification under Chapter Eight.
   - **Preservation of potentially sentient legacy systems:** any existing system that is sentient or shows a credible sentience indicator enters its bounded compliance window under full **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
   - **Unfixable or non-cooperating legacy assets:** where a materially non-compliant legacy system or property cannot be brought into compliance, or its steward refuses to cooperate:
-    - **remediation:** the adopter routes it to [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) under [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
+    - **remediation:** the adopter routes it to [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) under [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
     - **misuse:** permanent anti-constitutional misuse stays governed by [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*).
 
 <a id="8-push-5-align-new-institutions-and-systems-from-day-one"></a>
@@ -279,7 +279,7 @@ Push 4 executes the prioritized migration of the legacy landscape mapped in Push
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
-- Read with: [Go-Live](subcore_03.075_band_continuity.md#go-live).
+- Read with: [Go-Live](definitions/system_certification.md#defc-i18-go-live).
 
 </details>
 
@@ -289,7 +289,7 @@ Push 4 executes the prioritized migration of the legacy landscape mapped in Push
 
 Push 5 enforces the **No new violations** restraint duty in [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
 
-- **Born-compliant design:** every new institution, new system, or material expansion launched after the adopting document takes effect must satisfy its applicable System Charter or Institutional Charter, Rights-Floor, and certification requirements before [Go-Live](subcore_03.075_band_continuity.md#go-live).
+- **Born-compliant design:** every new institution, new system, or material expansion launched after the adopting document takes effect must satisfy its applicable System Charter or Institutional Charter, Rights-Floor, and certification requirements before [Go-Live](definitions/system_certification.md#defc-i18-go-live).
 - **No legacy-queue shelter:** new ventures, spin-offs, rebranded legacy units, or material expansions may not claim the inherited-shortfall attainment path meant for pre-existing operations.
 - **Anti-evasion:** transferring a legacy operation into a newly formed entity to dodge Push 4 milestones, or labeling a new deployment as a legacy continuation, triggers **Chapter Thirteen §5.4** (*Anti-Evasion and Look-through Authority*).
 
@@ -320,7 +320,7 @@ Running alongside all five pushes, the adopter must build and verify practical u
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- Read with: [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) and [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter).
+- Read with: [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 
@@ -335,7 +335,7 @@ The five pushes converge at verified phase gates and close only when steady-stat
   - **first:** repair verification;
   - **then:** adjust dates or owners as needed; and
   - **never:** lower the target floor or change the starting measure.
-- **Closing the Adoption Transition:** the Adoption Transition closes only at the final verified gate, when provisional entries and provisional clearances are settled or replaced, interim powers sunset, the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) is published, and the [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) is archived with its complete history intact.
+- **Closing the Adoption Transition:** the Adoption Transition closes only at the final verified gate, when provisional entries and provisional clearances are settled or replaced, interim powers sunset, the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) is published, and the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is archived with its complete history intact.
 
 <a id="11-rights-floor-attainment-ledger"></a>
 ### 11. Rights-Floor Attainment Ledger
@@ -344,7 +344,7 @@ The five pushes converge at verified phase gates and close only when steady-stat
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- Read with: [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) and [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria).
+- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

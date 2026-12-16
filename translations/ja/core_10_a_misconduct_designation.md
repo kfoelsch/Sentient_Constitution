@@ -154,7 +154,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">定義:</span></strong> [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">定義:</span></strong> [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *平たい言葉で言えば：評価者はまず第八章の影響箱を受け入れ、次いで何が起きたかの一つの一貫した絵を組み立てる：一つの挿話、一つの持続する運動、または他の統一事件。意図、記録、巻き戻し、実世界の閉塞、強制的な乗っ取り、および救済の実務上の無効化という六つの点検を用い、反憲法的指定が当たるかを決める。速やかに直された本物の起草の誤りは、一部の変更または記録の事件で指定を退けうるが、本物のクーデターの道を免じない。指定を弄るために一つの企てを分割してはならない。*
 
@@ -249,7 +249,7 @@
 最終指定は次を要する：
 
 - 高められた審査；
-- [証拠保全](core_05_band_oversight.md#evidence-preservation)；
+- [証拠保全](definitions/transparency_and_audit.md#evidence-preservation)；
 - 公表された是正の制御；
 - 確認されたところでの比例的制裁または修復；および
 - 対応する第九章の軌跡帰結。
@@ -302,10 +302,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [救済と是正](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [修復的正義](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [説明責任](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [救済と是正](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [修復的正義](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

@@ -50,7 +50,7 @@
 | **4 — محدودیت‌های امنیتی** | محدودیت‌های امنیتی واقعی مجازند؛ موانع بهانه‌ای مجاز نیستند | [§4 قاعدهٔ مشاهده‌پذیری و راستی‌آزمایی مقید به امنیت](#4-security-constrained-observability-and-verification-rule) |
 | **5 — چه چیزی به حساب می‌آید؟** | شواهد باید واقعی، کامل، مستقل و پایدار باشند | [§5 معیار شواهد انطباق](#5-compliance-evidence-standard) |
 
-**دسترسی زبان ساده.** [فصل یکم §3.4 — دسترس‌پذیری زبان ساده (تکلیف مشارکت و مدیریت مسئولانه)](core_01_a_values_principles.md) بر مواد حکمرانی، رسیدگی، و عملیاتی‌ای اعمال می‌شود که حس‌مندان برای اعمال حقوق، اعتراض به تصمیم‌ها، یا راستی‌آزمایی انطباق به‌کار می‌برند. زبان ساده آنچه فصل‌های دوم تا چهارم می‌خواهند را **عوض نمی‌کند** و کم نمی‌کند. اگر نسخه‌ای به زبان ساده با قواعد تعریف یا راستی‌آزمایی اینجا ناسازگار باشد، آن قواعد حاکم‌اند. به‌کار بردن زبان تخصصی، پیچیدگی انباشته، یا کدورت برای سد کردن دسترسی به [قابلیت اعتراض](../../core_05.035_band_accountability.md#contestability) یا [اصل XVI: حسابرسی، شفافیت و راستی‌آزمایی مستقل](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) غیرمنطبق است زیر این فصل و **فصل یکم §3.4**.
+**دسترسی زبان ساده.** [فصل یکم §3.4 — دسترس‌پذیری زبان ساده (تکلیف مشارکت و مدیریت مسئولانه)](core_01_a_values_principles.md) بر مواد حکمرانی، رسیدگی، و عملیاتی‌ای اعمال می‌شود که حس‌مندان برای اعمال حقوق، اعتراض به تصمیم‌ها، یا راستی‌آزمایی انطباق به‌کار می‌برند. زبان ساده آنچه فصل‌های دوم تا چهارم می‌خواهند را **عوض نمی‌کند** و کم نمی‌کند. اگر نسخه‌ای به زبان ساده با قواعد تعریف یا راستی‌آزمایی اینجا ناسازگار باشد، آن قواعد حاکم‌اند. به‌کار بردن زبان تخصصی، پیچیدگی انباشته، یا کدورت برای سد کردن دسترسی به [قابلیت اعتراض](../../definitions/accountability_and_redress.md#contestability) یا [اصل XVI: حسابرسی، شفافیت و راستی‌آزمایی مستقل](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) غیرمنطبق است زیر این فصل و **فصل یکم §3.4**.
 
 <a id="2-definition-traceability-requirement"></a>
 ### 2. الزام ردگیری‌پذیری تعریف
@@ -90,12 +90,12 @@
 
 - بالادست: اصول: [فصل چهارم، بخش 2 — الزام ردگیری‌پذیری تعریف](#2-الزام-ردگیریپذیری-تعریف).
 - پایین‌دست: [فصل چهارم، بخش 4 — قاعدهٔ مشاهده‌پذیری و راستی‌آزمایی مقید به امنیت](#4-قاعده-مشاهدهپذیری-و-راستیآزمایی-مقید-به-امنیت)؛ [فصل چهارم، بخش 5 — استاندارد شاهد انطباق](#5-استاندارد-شاهد-انطباق).
-- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../core_05.050_band_oversight.md#foreseeability) — قابلیت راستی‌آزمایی نظری‌ای که زیر شرایط به‌طور معقول پیش‌بینی‌پذیر عملاً دست‌یافتنی نیست غیرمنطبق است.
-- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../core_05.050_band_oversight.md#foreseeability) — کدورت ناشی از طراحی باید در برابر شرایط به‌طور معقول پیش‌بینی‌پذیر ارزیابی شود، نه عملیات بهترین‌حالت.
+- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../definitions/truth_and_publication.md#foreseeability) — قابلیت راستی‌آزمایی نظری‌ای که زیر شرایط به‌طور معقول پیش‌بینی‌پذیر عملاً دست‌یافتنی نیست غیرمنطبق است.
+- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../definitions/truth_and_publication.md#foreseeability) — کدورت ناشی از طراحی باید در برابر شرایط به‌طور معقول پیش‌بینی‌پذیر ارزیابی شود، نه عملیات بهترین‌حالت.
 
 </details>
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش‌بینی‌پذیری](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش‌بینی‌پذیری](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *به زبان ساده: بخش 2 نقشهٔ ردگیری می‌خواهد — این بخش می‌خواهد نظام به‌قدر کافی از خودش آشکار کند که طرف‌های مجاز یا اثرپذیر بتوانند نقشه را در عمل بررسی کنند، نه فقط در نظریه. معماری مات، وابستگی‌های بیرونی، و مؤلفه‌های جعبه سیاه معافیت نمی‌گیرند.*
 
@@ -125,11 +125,11 @@
 
 - بالادست: اصول: [فصل چهار، بخش 3 — الزام مشاهده‌پذیری ردیابی‌پذیری](#3-observability-of-traceability-requirement)؛ [فصل یک، بخش 6.2 — محدودیت‌های افشای معرفتی](../../core_01.005_interaction_interpretation.md#132-epistemic-disclosure-constraints) (1.005).
 - پایین‌دست: [فصل چهارم، بخش 5 — استاندارد شاهد انطباق](#5-استاندارد-شاهد-انطباق)؛ [corpus_systems.md](../../corpus_systems.md)، **CS-2 — گونه‌های اطلاعات و رسیدگی**، و **CS-5** — رمزنگاری عملیاتی، اعتبارنامه‌ها، و رسیدگی گونه‌های اطلاعات.
-- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../core_05.050_band_oversight.md#foreseeability) — گزینش‌های طراحی که به‌طور پیش‌بینی‌پذیر راستی‌آزمایی را زیر شرایط به‌طور معقول پیش‌بینی‌پذیر مانع می‌شوند غیرمنطبق‌اند صرف‌نظر از توجیه امنیت اعلام‌شده؛ [فصل پنجم حقیقت (قید قانون اساسی)](../../core_05.050_band_oversight.md#truth-constitutional-constraint) و [فصل پنجم ایمنی (قید)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — رسیدگی رمزنگاری و گونه‌های اطلاعات نباید جای **بخش‌های 2**، **3**، یا **5** را بگیرد؛ **اصول VII-A**، **VII-B**، **XVI-A**، و **XVII-A** جایی که قیدهای جدایی محیط از نظر مادی مربوط‌اند.
+- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../definitions/truth_and_publication.md#foreseeability) — گزینش‌های طراحی که به‌طور پیش‌بینی‌پذیر راستی‌آزمایی را زیر شرایط به‌طور معقول پیش‌بینی‌پذیر مانع می‌شوند غیرمنطبق‌اند صرف‌نظر از توجیه امنیت اعلام‌شده؛ [فصل پنجم حقیقت (قید قانون اساسی)](../../definitions/truth_and_publication.md#truth-constitutional-constraint) و [فصل پنجم ایمنی (قید)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — رسیدگی رمزنگاری و گونه‌های اطلاعات نباید جای **بخش‌های 2**، **3**، یا **5** را بگیرد؛ **اصول VII-A**، **VII-B**، **XVI-A**، و **XVII-A** جایی که قیدهای جدایی محیط از نظر مادی مربوط‌اند.
 
 </details>
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش‌بینی‌پذیری](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش‌بینی‌پذیری](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *به زبان ساده: امنیت می‌تواند چگونه، کی، و برای چه کسی افشا یا حسابرسی رخ می‌دهد را تنگ کند — نمی‌تواند تکلیف ردگیری، راستی‌آزمایی، و اجازهٔ بررسی مستقل را پاک کند.*
 
@@ -150,7 +150,7 @@
 - آن تعیین مستقلاً توجیه و قابل‌حسابرسی باشد
 - روش باقی‌مانده یکپارچگی معرفتی کافی برای تعیین انطباق را حفظ کند
 
-رمزنگاری و رسیدگی گونه‌های اطلاعات باید با قانون اساسی و **[corpus_systems.md](../../corpus_systems.md)، CS-2 — گونه‌های اطلاعات و رسیدگی** هم‌راستا باشند؛ جایی که از نظر مادی مربوط‌اند، همچنان باید راستی‌آزمایی کامل انطباق زیر این فصل را اجازه دهند. رسیدگی رمزنگاری و گونه‌های اطلاعات نباید جای [حقیقت (قید قانون اساسی)](../../core_05.050_band_oversight.md#truth-constitutional-constraint) یا [ایمنی (قید)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)، یا تکالیف **بخش‌های 2**، **3**، یا **5** را بگیرند.
+رمزنگاری و رسیدگی گونه‌های اطلاعات باید با قانون اساسی و **[corpus_systems.md](../../corpus_systems.md)، CS-2 — گونه‌های اطلاعات و رسیدگی** هم‌راستا باشند؛ جایی که از نظر مادی مربوط‌اند، همچنان باید راستی‌آزمایی کامل انطباق زیر این فصل را اجازه دهند. رسیدگی رمزنگاری و گونه‌های اطلاعات نباید جای [حقیقت (قید قانون اساسی)](../../definitions/truth_and_publication.md#truth-constitutional-constraint) یا [ایمنی (قید)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)، یا تکالیف **بخش‌های 2**، **3**، یا **5** را بگیرند.
 
 <a id="5-compliance-evidence-standard"></a>
 ### 5. استاندارد شاهد انطباق
@@ -159,7 +159,7 @@
 
 - بالادست: [فصل چهارم، بخش‌های 1 تا 4](#1-اجرای-انحصاری-و-تخصیص-بار)؛ [فصل دوم، §1 — مقصود و نقش](core_02_definition_structure.md#1-مقصود-و-نقش)؛ [فصل دوم، §2 الزام یکپارچگی تعریف](core_02_definition_structure.md#2-الزام-یکپارچگی-تعریف)؛ [فصل دوم، §3 سازگاری در سراسر پشتهٔ تعریف](core_02_definition_structure.md#3-سازگاری-در-سراسر-پشته-تعریف)؛ [فصل سوم، بخش 1 — یکپارچگی تعریف و قیدهای ضدگریز](core_03_definition_integrity.md#1-یکپارچگی-تعریف-و-قیدهای-ضدگریز)؛ [فصل سوم، بخش 2 — عدم‌انطباق از رفتار مشاهده‌پذیر نظام](core_03_definition_integrity.md#2-عدمانطباق-از-رفتار-مشاهدهپذیر-نظام)؛ [فصل سوم، §2.6 قید یکپارچگی عدم‌قطعیت و منع بهره‌برداری](core_03_definition_integrity.md#26-قید-یکپارچگی-عدمقطعیت-و-منع-بهرهبرداری) — قواعد ماهوی تعریف و عدم‌انطباق؛ **§4** فقط الزامات لایهٔ شاهد را بیان می‌کند و آن قواعد را بازبیان نمی‌کند.
 - پایین‌دست: [فصل یازدهم — سوابق ردپا](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened) (11.000).
-- خوانده شود با: [فصل چهارم، بخش 2 — الزام ردگیری‌پذیری تعریف](#2-الزام-ردگیریپذیری-تعریف) — شکست در فراخواندن یا درست اعمال کردن هر تعریف **فصل پنجم** از نظر مادی الزامی، ارزیابی، شاهد، و تعیین انطباق وابسته را به‌تمامی باطل می‌کند؛ [فصل یکم، §6 — حل تعارض فرایند](core_01_b_interaction_interpretation.md)؛ [دو هدف قانون اساسی](core_00_preamble.md#two-constitutional-aims) جایی که مقیاس‌بندی بر بده‌بستان میان بهزیستی حس‌مند و پایداری افق بلند اثر می‌گذارد؛ [فصل پنجم ایمنی (قید)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)، [فصل پنجم حقیقت (قید قانون اساسی)](../../core_05.050_band_oversight.md#truth-constitutional-constraint)، و [فصل پنجم یکپارچگی معرفتی](../../core_05.050_band_oversight.md#epistemic-integrity) — هم‌راستایی شاهد علم‌آگاه برای ادعاهای تجربی، پیش‌بینانه، یا علّی.
+- خوانده شود با: [فصل چهارم، بخش 2 — الزام ردگیری‌پذیری تعریف](#2-الزام-ردگیریپذیری-تعریف) — شکست در فراخواندن یا درست اعمال کردن هر تعریف **فصل پنجم** از نظر مادی الزامی، ارزیابی، شاهد، و تعیین انطباق وابسته را به‌تمامی باطل می‌کند؛ [فصل یکم، §6 — حل تعارض فرایند](core_01_b_interaction_interpretation.md)؛ [دو هدف قانون اساسی](core_00_preamble.md#two-constitutional-aims) جایی که مقیاس‌بندی بر بده‌بستان میان بهزیستی حس‌مند و پایداری افق بلند اثر می‌گذارد؛ [فصل پنجم ایمنی (قید)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)، [فصل پنجم حقیقت (قید قانون اساسی)](../../definitions/truth_and_publication.md#truth-constitutional-constraint)، و [فصل پنجم یکپارچگی معرفتی](../../definitions/truth_and_publication.md#epistemic-integrity) — هم‌راستایی شاهد علم‌آگاه برای ادعاهای تجربی، پیش‌بینانه، یا علّی.
 
 </details>
 

@@ -17,237 +17,375 @@ from pathlib import Path
 from ch5_paths import CH5_BANDS, CH5_INDEX
 
 
-EXPECTED_TOPIC_GROUPS: dict[str, list[str]] = {
-    "#### Accountability, Contestability, and Redress Pathways": [
-        # Accountability and Timeliness leg heads live in subcore_03.040_apex_accountability_leg.md
-        "Attributable Action",
-        "Attribution Integrity",
-        "Record Integrity",
-        "Publication Integrity",
-        "Contestability",
-        "Adjudication and Dispute Resolution",
-        "Due Process",
-        "Class Repair Window",
-        "Timely Resolution",
-        "Merits Determination",
-        "Freeze",
-        "Under Challenge",
-        "Interim Hold",
-        "Enforcement Record",
-        "Formation Check",
-        "Negligence",
-        "Collective Accountability Failure",
-        "Redress and Remediation",
-        "Remediation Readiness",
-        "Remedy System",
-        "Restorative Justice",
-        "Force Majeure",
-    ],
-    "#### Assembly, Collective Organization, and Institutional Formation": [
-        "Assembly",
-        "Collective Organization",
-        "System Creation",
-        "Business Creation",
-        "Commercial Compliance",
-    ],
-    "#### Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty": [
-        "Shared-System Capacity",
-        "Constitutional Efficiency",
-        "Productive Capacity",
-        "Avoidable Burden",
-        "Burden-Reduction Duty",
-    ],
-    "#### Agency, Consent, and Anti-Coercion": [
-        "Meaningful Agency",
-        "Consent",
-        "Consent, Sexual",
-        "Coercion and Manipulation",
-    ],
-    "#### Emergency and Contingency Cluster": [
-        "Emergency and Contingency",
-        "Constitutional Emergency and Contingency",
-        "Stakeholder Emergency and Contingency",
-        "Emergency Pre-Deliberation Action (Binding Collective Choice)",
-    ],
-    "#### Movement, Refuge, and Non-Statelessness": [
-        "Movement and Relocation",
-        "Refuge from Non-Compliance",
-        "Non-Statelessness",
-        "Recognized Sentient",
-    ],
-    "#### Governance Architecture, Decentralization, and Concentration": [
-        "Governance",
-        "Material Control Line",
-        "Interested Party",
-        "Covered Body",
-        "Integrity Trigger",
-        "Major Influencer",
-        "Public Figure",
-        "Independence",
-        "Initiating Seat",
-        "Verify-or-Authorize Seat",
-        "Record-Opening Authority",
-        "Record Seat",
-        "Record Custodian",
-        "Contest Seat",
-        "Primary Role",
-        "Materially Binding Act",
-        "Materially Binding Act Record",
-        "Decentralization",
-        "Standardization",
-        "Market Structure",
-        "Market Concentration Threshold",
-        "Consolidation Ceiling",
-    ],
-    "#### Systemic Effects and Capture": [
-        "Systemic",
-        "Systemic Materiality",
-        "System Capture",
-        "Anti-Capture",
-    ],
-}
-
-TOPIC_GROUP_HEADINGS: set[str] = set(EXPECTED_TOPIC_GROUPS) | {
-    "#### Protected Reporting and Anti-Retaliation",
-    "#### Fairness, Protected Characteristics, and Nondiscrimination",
-    "#### Family, Care, Reproductive Autonomy, and Instantiation",
-    "#### Ecological Integrity, Footprint, and Sustainability",
-    "#### System Boundaries, Integrity, and Exit",
-    "#### Stakeholder Status and Weight",
-    "#### Survival-floor continuity: bodily maintenance, tenure, and environment",
-    "#### Community-Anchored Continuity: Indigenous, Language, Culture, and Heritage",
-    "#### Materiality, Impact, Risk, and Proxy Integrity",
-    "#### Dependency and Cross-System Support",
-}
-
-
-EXPECTED_CLUSTERS: dict[str, list[str]] = {
-    "#### Def.P1 Animal Life, Sentient Life, and Sentience Status": [
-        "Substrate Class",
-        "Sentience Non-Exclusion",
-        "Animal Life",
-        "Elevated Communicative Life",
-        "Contested-Sentient Life",
-        "Sentience Status Adjudication",
-        "Sentience-Status Adjudication Record",
-        "Sentient",
-        "Sentience Evaluation",
-        "Article VI-B",
-    ],
-    "#### Def.P2 Binding Stakeholder Choice": [
-        "Binding Stakeholder Choice — Decision-Resolution Requirements",
-        "Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)",
-        "Stakeholder Rights-Collision Record (Binding Stakeholder Choice)",
-        "Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice",
-    ],
-    "#### Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying": [
-        "Harm",
-        "Psychological Harm",
-        "Irreversible Harm",
-        "Cruelty",
-        "Animal Cruelty",
-        "Harassment and Bullying",
-        "Collective Harm Boundary",
-    ],
-    "#### Def.I1 Corpus and Authority Stack": [
-        "Corpus",
-        "Authority Stack and Internal Hierarchy",
-    ],
-    "#### Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work": [
-        "Fair Compensation",
-        "Safe Conditions",
-        "Leisure and Rest",
-        "Likeness and Documentary Depiction Interface",
-        "Creative Work Attribution",
-        "Training-Data Use",
-        "Anti-Displacement Floor",
-    ],
-    "#### Def.A2 Forum Families and Dispute Routing": [
-        "Forum Family, Sentient",
-        "Forum Family, Technical",
-        "Forum Family, Institutional",
-        "Forum Family, Environment",
-        "Forum Family, Integrity",
-        "Forum Family, Constitutional",
-        "Jurisdiction",
-        "Primary-Stakes Routing",
-        "Forum Case Record",
-        "Direct Case",
-        "Review Case",
-    ],
-    "#### Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity": [
-        "Self-Determination",
-        "Meaningful Agency",
-        "Expression",
-        "Hard Content",
-        "Educational Agency",
-        "Volitional Integrity",
-        "Freedom (Bounded Agency)",
-    ],
-    "#### Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability": [
-        "Developing Sentient",
-        "Best-Interest Standard",
-        "Graduated Capability",
-        "Article VIII-D",
-    ],
-    "#### Def.A3 Standing State, Contribution, and Violation": [
-        "Participant Standing",
-        "Verified Inputs for Standing",
-        "Contribution Nature",
-        "Violation Nature",
-        "Standing Effect",
-        "Standing Record",
-        "Gated Pathway",
-        "Influence Pathway",
-        "Competency Bar",
-        "Competency Clearance",
-        "Standing Lock",
-        "Anti-Constitutional Misconduct Review",
-        "Unified Incident",
-        "Unified Incident Record",
-        "Single Catastrophic Incident",
-        "Sustained High-Gravity Pattern",
-    ],
-    "#### Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity": [
-        "Stewardship",
-        "Distributed Understanding",
-        "Institutional Development",
-        "Openness Aspiration",
-        "Strategic Stewardship Obligation",
-        "Short-Horizon Governance Failure",
-        "Stewardship Failure",
-        "Review and Correction Duty",
-    ],
-    "#### Def.O1 Transparency, Auditability, and Verification": [
-        "Transparency",
-        "Public Oversight Baseline Disclosure",
-        "Risk Disclosure",
-        "Auditability",
-        "Evidence Preservation",
-        "Evaluation Completeness Constraint",
-        "Verifiability",
-    ],
-    "#### Def.C4 Trust and Trustworthiness": [
-        "Trust",
-        "Trustworthiness",
-        "Trust Degradation and Misleading Reliance",
-    ],
-    "#### Def.O2 Truth and Epistemic Integrity": [
-        "Truth (Constitutional Constraint)",
-        "Epistemic Integrity",
-        "Foreseeability and Reasonably Foreseeable",
-        "Publication and High-Impact Communication",
-    ],
-    "#### Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm": [
-        "Use of Force",
-        "Autonomous Lethal System",
-        "Weapons of Mass Harm",
-        "Combatant / Non-Combatant Distinction",
-        "Irreversible Deprivation Measure",
-        "Autonomous Coercion Tool",
-    ],
-}
-
+# Membership and alphabetical IDs follow the migration map. Cluster rosters retain their own order.
+EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redress Pathways': ['Def.A-S1.1 Adjudication and Dispute '
+                                                                       'Resolution',
+                                                                       'Def.A-S1.2 Attributable Action',
+                                                                       'Def.A-S1.3 Attribution Integrity',
+                                                                       'Def.A-S1.4 Class Repair Window',
+                                                                       'Def.A-S1.5 Collective Accountability '
+                                                                       'Failure',
+                                                                       'Def.A-S1.6 Contestability',
+                                                                       'Def.A-S1.7 Due Process',
+                                                                       'Def.A-S1.8 Enforcement Record',
+                                                                       'Def.A-S1.9 Force Majeure',
+                                                                       'Def.A-S1.10 Formation Check',
+                                                                       'Def.A-S1.11 Freeze',
+                                                                       'Def.A-S1.12 Interim Hold',
+                                                                       'Def.A-S1.13 Merits Determination',
+                                                                       'Def.A-S1.14 Negligence',
+                                                                       'Def.A-S1.15 Publication Integrity',
+                                                                       'Def.A-S1.16 Record Integrity',
+                                                                       'Def.A-S1.17 Redress and Remediation',
+                                                                       'Def.A-S1.18 Remediation Readiness',
+                                                                       'Def.A-S1.19 Remedy System',
+                                                                       'Def.A-S1.20 Restorative Justice',
+                                                                       'Def.A-S1.21 Timely Resolution',
+                                                                       'Def.A-S1.22 Under Challenge'],
+ '### Def.A-S2 Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage': ['Def.A-S2.1 '
+                                                                                                 'Contingent '
+                                                                                                 'Claim',
+                                                                                                 'Def.A-S2.2 '
+                                                                                                 'Event-Contract '
+                                                                                                 'Market',
+                                                                                                 'Def.A-S2.3 '
+                                                                                                 'Game of '
+                                                                                                 'Chance',
+                                                                                                 'Def.A-S2.4 '
+                                                                                                 'Insider '
+                                                                                                 'Advantage',
+                                                                                                 'Def.A-S2.5 '
+                                                                                                 'Outcome-Resolution '
+                                                                                                 'Source'],
+ '### Def.A-S3 Governance Seats, Records, and Binding Acts': ['Def.A-S3.1 Contest Seat',
+                                                              'Def.A-S3.2 Initiating Seat',
+                                                              'Def.A-S3.3 Materially Binding Act',
+                                                              'Def.A-S3.4 Materially Binding Act Record',
+                                                              'Def.A-S3.5 Primary Role',
+                                                              'Def.A-S3.6 Record Custodian',
+                                                              'Def.A-S3.7 Record Seat',
+                                                              'Def.A-S3.8 Record-Opening Authority',
+                                                              'Def.A-S3.9 Verify-or-Authorize Seat'],
+ '### Def.A-S4 Governance, Covered Bodies, and Influence': ['Def.A-S4.1 Covered Body',
+                                                            'Def.A-S4.2 Decentralization',
+                                                            'Def.A-S4.3 Governance',
+                                                            'Def.A-S4.4 Independence',
+                                                            'Def.A-S4.5 Integrity Trigger',
+                                                            'Def.A-S4.6 Interested Party',
+                                                            'Def.A-S4.7 Major Influencer',
+                                                            'Def.A-S4.8 Material Control Line',
+                                                            'Def.A-S4.9 Public Figure',
+                                                            'Def.A-S4.10 Standardization'],
+ '### Def.A-S5 Market Structure and Concentration': ['Def.A-S5.1 Consolidation Ceiling',
+                                                     'Def.A-S5.2 Market Concentration Threshold',
+                                                     'Def.A-S5.3 Market Structure'],
+ '### Def.A-S6 Protected Reporting and Anti-Retaliation': ['Def.A-S6.1 Protected Reporting (Whistleblowing)',
+                                                           'Def.A-S6.2 Protected Reporting Retaliation and '
+                                                           'Access Interference'],
+ '### Def.C-S1 Community-Anchored Continuity: Indigenous, Language, Culture, and Heritage': ['Def.C-S1.1 '
+                                                                                             'Indigenous '
+                                                                                             'Continuity',
+                                                                                             'Def.C-S1.2 '
+                                                                                             'Language, '
+                                                                                             'Culture, and '
+                                                                                             'Heritage'],
+ '### Def.C-S10 Systemic Effects and Capture': ['Def.C-S10.1 Anti-Capture',
+                                                'Def.C-S10.2 System Capture',
+                                                'Def.C-S10.3 Systemic',
+                                                'Def.C-S10.4 Systemic Materiality'],
+ '### Def.C-S2 Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty': ['Def.C-S2.1 '
+                                                                                                              'Avoidable '
+                                                                                                              'Burden',
+                                                                                                              'Def.C-S2.2 '
+                                                                                                              'Burden-Reduction '
+                                                                                                              'Duty',
+                                                                                                              'Def.C-S2.3 '
+                                                                                                              'Constitutional '
+                                                                                                              'Efficiency',
+                                                                                                              'Def.C-S2.4 '
+                                                                                                              'Productive '
+                                                                                                              'Capacity',
+                                                                                                              'Def.C-S2.5 '
+                                                                                                              'Shared-System '
+                                                                                                              'Capacity'],
+ '### Def.C-S3 Dependency and Cross-System Support': ['Def.C-S3.1 Cross-System Extraction',
+                                                      'Def.C-S3.2 Dependency',
+                                                      'Def.C-S3.3 Proportionate Cross-System Support'],
+ '### Def.C-S4 Ecological Integrity, Footprint, and Sustainability': ['Def.C-S4.1 Ecological Footprint',
+                                                                      'Def.C-S4.2 Ecological Integrity',
+                                                                      'Def.C-S4.3 Ecological Recovery '
+                                                                      'Capacity',
+                                                                      'Def.C-S4.4 Intergenerational '
+                                                                      'Responsibility',
+                                                                      'Def.C-S4.5 Sustainability'],
+ '### Def.C-S5 Emergency and Contingency Cluster': ['Def.C-S5.1 Constitutional Emergency and Contingency',
+                                                    'Def.C-S5.2 Emergency and Contingency',
+                                                    'Def.C-S5.3 Emergency Pre-Deliberation Action (Binding '
+                                                    'Collective Choice)',
+                                                    'Def.C-S5.4 Stakeholder Emergency and Contingency'],
+ '### Def.C-S6 Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing': ['Def.C-S6.1 '
+                                                                                                                                                   'Cascading '
+                                                                                                                                                   'Failure',
+                                                                                                                                                   'Def.C-S6.2 '
+                                                                                                                                                   'Environmental '
+                                                                                                                                                   'Preconditions',
+                                                                                                                                                   'Def.C-S6.3 '
+                                                                                                                                                   'Existential '
+                                                                                                                                                   'Risk',
+                                                                                                                                                   'Def.C-S6.4 '
+                                                                                                                                                   'Reversibility',
+                                                                                                                                                   'Def.C-S6.5 '
+                                                                                                                                                   'Risk',
+                                                                                                                                                   'Def.C-S6.6 '
+                                                                                                                                                   'Risk '
+                                                                                                                                                   'Evaluation',
+                                                                                                                                                   'Def.C-S6.7 '
+                                                                                                                                                   'Safety '
+                                                                                                                                                   '(Constitutional '
+                                                                                                                                                   'Constraint)',
+                                                                                                                                                   'Def.C-S6.8 '
+                                                                                                                                                   'Self-Healing',
+                                                                                                                                                   'Def.C-S6.9 '
+                                                                                                                                                   'Wellbeing'],
+ '### Def.C-S7 Survival-Floor Continuity: Bodily Maintenance, Occupancy, and Environment': ['Def.C-S7.1 '
+                                                                                            'Bodily-Maintenance '
+                                                                                            'Access',
+                                                                                            'Def.C-S7.2 '
+                                                                                            'Occupancy '
+                                                                                            'Continuity'],
+ '### Def.C-S8 System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record': ['Def.C-S8.1 '
+                                                                                                                                          'System '
+                                                                                                                                          'Alignment '
+                                                                                                                                          'Certification',
+                                                                                                                                          'Def.C-S8.2 '
+                                                                                                                                          'System '
+                                                                                                                                          'Certification '
+                                                                                                                                          'Record',
+                                                                                                                                          'Def.C-S8.3 '
+                                                                                                                                          'System '
+                                                                                                                                          'Classification '
+                                                                                                                                          'Record',
+                                                                                                                                          'Def.C-S8.4 '
+                                                                                                                                          'System '
+                                                                                                                                          'Data '
+                                                                                                                                          'Types '
+                                                                                                                                          'Record'],
+ '### Def.C-S9 System Boundaries, Integrity, and Exit': ['Def.C-S9.1 Charter Pointer',
+                                                         'Def.C-S9.2 Charter Role Map',
+                                                         'Def.C-S9.3 Chartered Party',
+                                                         'Def.C-S9.4 Constitutional Charter',
+                                                         'Def.C-S9.5 Institution',
+                                                         'Def.C-S9.6 Institutional Charter',
+                                                         'Def.C-S9.7 Process',
+                                                         'Def.C-S9.8 System',
+                                                         'Def.C-S9.9 System Boundaries',
+                                                         'Def.C-S9.10 System Boundary Integrity',
+                                                         'Def.C-S9.11 System Charter',
+                                                         'Def.C-S9.12 Systemic Lock-In'],
+ '### Def.I-S1 Incentive Alignment, Proxy Integrity, and Contingent Settlement': ['Def.I-S1.1 Incentive '
+                                                                                  'Alignment',
+                                                                                  'Def.I-S1.2 Incentive '
+                                                                                  'Alignment — Baseline '
+                                                                                  'Constitutional Alignment',
+                                                                                  'Def.I-S1.3 Incentive '
+                                                                                  'Alignment — Contingent '
+                                                                                  'Claims, Games of Chance, '
+                                                                                  'and Event-Contract '
+                                                                                  'Markets',
+                                                                                  'Def.I-S1.4 Incentive '
+                                                                                  'Alignment — Strategic, '
+                                                                                  'Scaled, and Adversarial '
+                                                                                  'Evaluation',
+                                                                                  'Def.I-S1.5 Misaligned '
+                                                                                  'Reward Correction',
+                                                                                  'Def.I-S1.6 Misalignment '
+                                                                                  'Detection',
+                                                                                  'Def.I-S1.7 Open Systems, '
+                                                                                  'Data, and Auditing'],
+ '### Def.O-S1 Materiality, Impact, Risk, and Proxy Integrity': ['Def.O-S1.1 Domain-Specific Materiality',
+                                                                 'Def.O-S1.2 Material',
+                                                                 'Def.O-S1.3 Material Degradation',
+                                                                 'Def.O-S1.4 Material Impact',
+                                                                 'Def.O-S1.5 Material Risk',
+                                                                 'Def.O-S1.6 Materiality',
+                                                                 'Def.O-S1.7 Materiality Integrity '
+                                                                 'Constraint',
+                                                                 'Def.O-S1.8 Materiality under Uncertainty',
+                                                                 'Def.O-S1.9 Proxy Divergence'],
+ '### Def.P-S1 Agency, Consent, and Anti-Coercion': ['Def.P-S1.1 Coercion and Manipulation',
+                                                     'Def.P-S1.2 Consent',
+                                                     'Def.P-S1.3 Consent, Sexual',
+                                                     'Def.P-S1.4 Meaningful Agency'],
+ '### Def.P-S2 Assembly, Collective Organization, and Institutional Formation': ['Def.P-S2.1 Assembly',
+                                                                                 'Def.P-S2.2 Business '
+                                                                                 'Creation',
+                                                                                 'Def.P-S2.3 Collective '
+                                                                                 'Organization',
+                                                                                 'Def.P-S2.4 Commercial '
+                                                                                 'Compliance',
+                                                                                 'Def.P-S2.5 System '
+                                                                                 'Creation'],
+ '### Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination': ['Def.P-S3.1 Procedural Fairness',
+                                                                             'Def.P-S3.2 Protected '
+                                                                             'Characteristic Proxying and '
+                                                                             'Disparate Impact',
+                                                                             'Def.P-S3.3 Protected '
+                                                                             'Characteristics',
+                                                                             'Def.P-S3.4 Protected '
+                                                                             'Intimate-Signal Gating and '
+                                                                             'Article VII-E (Adult '
+                                                                             'Consensual Commercial Sexual '
+                                                                             'Services and Sexual '
+                                                                             'Exploitation) Status '
+                                                                             'Circumvention',
+                                                                             'Def.P-S3.5 Substantive '
+                                                                             'Fairness'],
+ '### Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation': ['Def.P-S4.1 Derived Sentient',
+                                                                         'Def.P-S4.2 Family and Care '
+                                                                         'Relationships',
+                                                                         'Def.P-S4.3 Instantiation Consent',
+                                                                         'Def.P-S4.4 Non-Separation',
+                                                                         'Def.P-S4.5 Parent-System '
+                                                                         'Relationship',
+                                                                         'Def.P-S4.6 Reproductive Autonomy'],
+ '### Def.P-S5 Movement, Refuge, and Non-Statelessness': ['Def.P-S5.1 Movement and Relocation',
+                                                          'Def.P-S5.2 Non-Statelessness',
+                                                          'Def.P-S5.3 Recognized Sentient',
+                                                          'Def.P-S5.4 Refuge from Non-Compliance'],
+ '### Def.P-S6 Stakeholder Status and Weight': ['Def.P-S6.1 Stakeholder', 'Def.P-S6.2 Stakeholder Weight']}
+TOPIC_GROUP_HEADINGS = set(EXPECTED_TOPIC_GROUPS)
+EXPECTED_CLUSTERS = {'### Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying': ['Harm',
+                                                                            'Psychological Harm',
+                                                                            'Irreversible Harm',
+                                                                            'Cruelty',
+                                                                            'Animal Cruelty',
+                                                                            'Harassment and Bullying',
+                                                                            'Collective Harm Boundary'],
+ '### Def.A2 Forum Families and Dispute Routing': ['Forum Family, Sentient',
+                                                   'Forum Family, Technical',
+                                                   'Forum Family, Institutional',
+                                                   'Forum Family, Environment',
+                                                   'Forum Family, Integrity',
+                                                   'Forum Family, Constitutional',
+                                                   'Jurisdiction',
+                                                   'Primary-Stakes Routing',
+                                                   'Forum Case Record',
+                                                   'Direct Case',
+                                                   'Review Case'],
+ '### Def.A3 Standing State, Contribution, and Violation': ['Participant Standing',
+                                                            'Verified Inputs for Standing',
+                                                            'Contribution Nature',
+                                                            'Violation Nature',
+                                                            'Standing Effect',
+                                                            'Standing Record',
+                                                            'Gated Pathway',
+                                                            'Influence Pathway',
+                                                            'Competency Bar',
+                                                            'Competency Clearance',
+                                                            'Standing Lock',
+                                                            'Anti-Constitutional Misconduct Review',
+                                                            'Unified Incident',
+                                                            'Unified Incident Record',
+                                                            'Single Catastrophic Incident',
+                                                            'Sustained High-Gravity Pattern'],
+ '### Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm': ['Use '
+                                                                                                       'of '
+                                                                                                       'Force',
+                                                                                                       'Autonomous '
+                                                                                                       'Lethal '
+                                                                                                       'System',
+                                                                                                       'Weapons '
+                                                                                                       'of '
+                                                                                                       'Mass '
+                                                                                                       'Harm',
+                                                                                                       'Combatant '
+                                                                                                       '/ '
+                                                                                                       'Non-Combatant '
+                                                                                                       'Distinction',
+                                                                                                       'Irreversible '
+                                                                                                       'Deprivation '
+                                                                                                       'Measure',
+                                                                                                       'Autonomous '
+                                                                                                       'Coercion '
+                                                                                                       'Tool'],
+ '### Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work': ['Fair '
+                                                                                                                  'Compensation',
+                                                                                                                  'Safe '
+                                                                                                                  'Conditions',
+                                                                                                                  'Leisure '
+                                                                                                                  'and '
+                                                                                                                  'Rest',
+                                                                                                                  'Likeness '
+                                                                                                                  'and '
+                                                                                                                  'Documentary '
+                                                                                                                  'Depiction '
+                                                                                                                  'Interface',
+                                                                                                                  'Creative '
+                                                                                                                  'Work '
+                                                                                                                  'Attribution',
+                                                                                                                  'Training-Data '
+                                                                                                                  'Use',
+                                                                                                                  'Anti-Displacement '
+                                                                                                                  'Floor'],
+ '### Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity': ['Stewardship',
+                                                                               'Distributed Understanding',
+                                                                               'Institutional Development',
+                                                                               'Openness Aspiration',
+                                                                               'Strategic Stewardship '
+                                                                               'Obligation',
+                                                                               'Short-Horizon Governance '
+                                                                               'Failure',
+                                                                               'Stewardship Failure',
+                                                                               'Review and Correction Duty'],
+ '### Def.C4 Trust and Trustworthiness': ['Trust',
+                                          'Trustworthiness',
+                                          'Trust Degradation and Misleading Reliance'],
+ '### Def.I1 Corpus and Authority Stack': ['Corpus', 'Authority Stack and Internal Hierarchy'],
+ '### Def.O1 Transparency, Auditability, and Verification': ['Transparency',
+                                                             'Public Oversight Baseline Disclosure',
+                                                             'Risk Disclosure',
+                                                             'Auditability',
+                                                             'Evidence Preservation',
+                                                             'Evaluation Completeness Constraint',
+                                                             'Verifiability'],
+ '### Def.O2 Truth and Epistemic Integrity': ['Truth (Constitutional Constraint)',
+                                              'Epistemic Integrity',
+                                              'Foreseeability and Reasonably Foreseeable',
+                                              'Publication and High-Impact Communication'],
+ '### Def.P1 Animal Life, Sentient Life, and Sentience Status': ['Substrate Class',
+                                                                 'Sentience Non-Exclusion',
+                                                                 'Animal Life',
+                                                                 'Elevated Communicative Life',
+                                                                 'Contested-Sentient Life',
+                                                                 'Sentience Status Adjudication',
+                                                                 'Sentience-Status Adjudication Record',
+                                                                 'Sentient',
+                                                                 'Sentience Evaluation',
+                                                                 'Article VI-B'],
+ '### Def.P2 Binding Stakeholder Choice': ['Binding Stakeholder Choice — Decision-Resolution Requirements',
+                                           'Stakeholder Representation and Weight Limits (Binding '
+                                           'Stakeholder Choice)',
+                                           'Stakeholder Rights-Collision Record (Binding Stakeholder Choice)',
+                                           'Chapter Twenty §6.3 Decision-Resolution Requirements for Binding '
+                                           'Stakeholder Choice'],
+ '### Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability': ['Developing Sentient',
+                                                                                      'Best-Interest '
+                                                                                      'Standard',
+                                                                                      'Graduated Capability',
+                                                                                      'Article VIII-D'],
+ '### Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity': ['Self-Determination',
+                                                                                                                'Meaningful '
+                                                                                                                'Agency',
+                                                                                                                'Expression',
+                                                                                                                'Hard '
+                                                                                                                'Content',
+                                                                                                                'Educational '
+                                                                                                                'Agency',
+                                                                                                                'Volitional '
+                                                                                                                'Integrity',
+                                                                                                                'Freedom '
+                                                                                                                '(Bounded '
+                                                                                                                'Agency)']}
 
 H4_RE = re.compile(r"^####\s+(.+?)\s*$")
 MEMBER_LINK_RE = re.compile(r"^\s*-\s+\[(?P<name>[^\]]+)\]\(")
@@ -262,13 +400,13 @@ def collect_topic_group_entries(lines: list[str], heading: str, group_headings: 
     entries: list[str] = []
     for i in range(start + 1, len(lines)):
         stripped = lines[i].strip()
-        if stripped in group_headings:
+        if stripped in group_headings or stripped.startswith("### "):
             break
-        if re.match(r"^#### Def\.[OPACI]\d+", stripped):
-            break
+        if not re.match(r"^#### Def\.", stripped):
+            continue
         m = H4_RE.match(stripped)
         if m:
-            entries.append(m.group(1))
+            entries.append(m.group(1).replace("*", ""))
     return start + 1, entries
 
 

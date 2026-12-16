@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-R**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-R**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*), [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), and [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
@@ -80,7 +80,7 @@ When each spending body runs its own procurement rules, specifications are easil
 
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): public money must reward honest delivery and never pay for overruns or defects;
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight), because every bid score, change order, and quality outcome stays public;
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because every bid score, change order, and quality outcome stays public;
 - Chapter Two principles:
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

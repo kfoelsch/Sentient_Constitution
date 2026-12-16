@@ -65,7 +65,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- वरून: [अध्याय तेरा](#chapter-thirteen-non-regression-and-substantive-amendment-validity) उघडणी तळ यादी (अध्याय एक ते चार, दहा, अकरा); एकत्रित व्याख्या — [सुरक्षा (बंधन)](../../core_05_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](core_05_band_oversight.md#truth-constitutional-constraint), [ज्ञानविषयक सचोटी](core_05_band_oversight.md#epistemic-integrity) ([सत्य आणि ज्ञानविषयक सचोटी](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster) खाली प्रामाणिक O/M/A/C), [प्रतिष्ठा आणि समान नैतिक सम्मान](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [अर्थपूर्ण कर्तृत्व](../../core_05_band_participation.md#meaningful-agency), आणि संक्रियात्मक पाठात नामित संबंधित तळ ([अध्याय पाच व्याख्या](core_05__definitions_home.md#chapter-five-foundational-definitions)).
+- वरून: [अध्याय तेरा](#chapter-thirteen-non-regression-and-substantive-amendment-validity) उघडणी तळ यादी (अध्याय एक ते चार, दहा, अकरा); एकत्रित व्याख्या — [सुरक्षा (बंधन)](../../core_05_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](definitions/truth_and_publication.md#truth-constitutional-constraint), [ज्ञानविषयक सचोटी](definitions/truth_and_publication.md#epistemic-integrity) ([सत्य आणि ज्ञानविषयक सचोटी](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster) खाली प्रामाणिक O/M/A/C), [प्रतिष्ठा आणि समान नैतिक सम्मान](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [अर्थपूर्ण कर्तृत्व](../../core_05_band_participation.md#meaningful-agency), आणि संक्रियात्मक पाठात नामित संबंधित तळ ([अध्याय पाच व्याख्या](core_05__definitions_home.md#chapter-five-foundational-definitions)).
 - पुढे: [§2](#2-test-1-substantive-non-regression-validity) चाचणी 1 सूची; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) टाळाटाळ-निरोध आणि संदर्भ ट्रिगर.
 - सोबत वाचा: अधिकार-तळ तपशीलासाठी [अध्याय सहा](core_06_rights_part_a.md#chapter-six-foundational-rights); सत्यापन, प्रस्थिति द्वारे, आणि अप्रत्यक्ष आकुंचन सदिश म्हणून प्रेक्षणीयतेसाठी [अध्याय दोन ते चार](core_02_definition_structure.md).
 
@@ -158,7 +158,7 @@
 
 - वरून: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) फक्त-संदर्भ शिस्त; [अध्याय आठ](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) आणि [अध्याय दहा](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) प्रामाणिक मालक.
 - पुढे: [अध्याय पंधरा §12](../../core_17_amendment_ratification.md#12-layer-scope) आरसा प्रक्रिया-स्तर शिस्त; समीक्षा अंमल यांत्रिकीसाठी अंमलबजावणी पाठ.
-- सोबत वाचा: [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](core_05_band_integrative.md#owner-non-relocation) आणि [प्रस्तावना — सकारात्मक मालक नोंदणी](core_00_preamble.md#4-principles-definitions-and-rights); बदल-मार्ग आणि समावेशावर [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); स्लॉट-वर्गीकरण वर्गीकरण न नकलणाऱ्या वैधता चाचण्यांसाठी [अध्याय पंधरा](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
+- सोबत वाचा: [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation) आणि [प्रस्तावना — सकारात्मक मालक नोंदणी](core_00_preamble.md#4-principles-definitions-and-rights); बदल-मार्ग आणि समावेशावर [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); स्लॉट-वर्गीकरण वर्गीकरण न नकलणाऱ्या वैधता चाचण्यांसाठी [अध्याय पंधरा](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
 
 </details>
 
@@ -169,14 +169,14 @@
 हा अध्याय तात्काळ वैधता-संरक्षण नियंत्रणे लादू शकतो. त्या नियंत्रणात हे आहेत:
 - तीव्र समीक्षा;
 - जिथे भौतिक रीतीने आवश्यक तिथे तात्पुरते स्थगन;
-- [पुरावा जतन](core_05_band_oversight.md#evidence-preservation); आणि
+- [पुरावा जतन](definitions/transparency_and_audit.md#evidence-preservation); आणि
 - सुधार प्रकाशन.
 
-[प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](core_05_band_integrative.md#owner-non-relocation) खाली, हा अध्याय दुसऱ्या संवैधानिक मालक स्तराच्या मालकीची कर्तव्ये शोषू नये, पुन्हा सांगू नये, किंवा स्थलांतरित करू नये — अनुक्रमे अध्याय आठ, दहा, अकरा, आणि पंधरा मालकीने धरतात ते अंतिम अपराध वर्गीकरण, शिक्षा वर्गीकरण, प्रस्थिति मापन, न्यायनिर्णयन कार्यप्रवाह, किंवा प्रक्रियात्मक दुरुस्ती वैधता धरून. या अध्यायातील किंवा **अध्याय पंधरा**तील स्लॉट-चवीची किंवा वर्गीकरण-चवीची भाषा प्रामाणिक मालकांकडे मार्गनिर्देशनासाठी फक्त **ट्रिगर किंवा संदर्भ ह्युरिस्टिक** म्हणून चालते आणि अंतिम अपराध वर्गीकरणासाठी **अप्रामाणिक** आहे.
+[प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation) खाली, हा अध्याय दुसऱ्या संवैधानिक मालक स्तराच्या मालकीची कर्तव्ये शोषू नये, पुन्हा सांगू नये, किंवा स्थलांतरित करू नये — अनुक्रमे अध्याय आठ, दहा, अकरा, आणि पंधरा मालकीने धरतात ते अंतिम अपराध वर्गीकरण, शिक्षा वर्गीकरण, प्रस्थिति मापन, न्यायनिर्णयन कार्यप्रवाह, किंवा प्रक्रियात्मक दुरुस्ती वैधता धरून. या अध्यायातील किंवा **अध्याय पंधरा**तील स्लॉट-चवीची किंवा वर्गीकरण-चवीची भाषा प्रामाणिक मालकांकडे मार्गनिर्देशनासाठी फक्त **ट्रिगर किंवा संदर्भ ह्युरिस्टिक** म्हणून चालते आणि अंतिम अपराध वर्गीकरणासाठी **अप्रामाणिक** आहे.
 
 दुसऱ्या मालक स्तरातील न्यायनिर्णयन कार्यप्रवाह, शिक्षा यांत्रिकी, किंवा वर्गीकरण सार **अध्याय तेरा** किंवा **अध्याय पंधरा**त आयात करणारे स्तरांतर विसंरेखन — थेट पाठ म्हणून, संक्रियात्मक परिणाम देऊ केलेले वाचक-मार्गदर्शन गद्य म्हणून, किंवा समीक्षा-ट्रिगर भाषेपासून अनुमान म्हणून — या विभागाखाली **अनुपालन-भंग** आहे.
 
-अपराध-चवीची, शिक्षा-चवीची, किंवा वर्गीकरण-चवीची भाषा स्पर्श करणारी भविष्यातील भर [प्रस्तावना — सकारात्मक मालक नोंदणी](core_00_preamble.md#4-principles-definitions-and-rights) मधील प्रामाणिक मालक घराकडे स्पष्ट न-पुनर्स्थापन निर्देशक धरायला हवी, [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](core_05_band_integrative.md#owner-non-relocation) सोबत वाचून.
+अपराध-चवीची, शिक्षा-चवीची, किंवा वर्गीकरण-चवीची भाषा स्पर्श करणारी भविष्यातील भर [प्रस्तावना — सकारात्मक मालक नोंदणी](core_00_preamble.md#4-principles-definitions-and-rights) मधील प्रामाणिक मालक घराकडे स्पष्ट न-पुनर्स्थापन निर्देशक धरायला हवी, [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation) सोबत वाचून.
 
 <details>
 <summary><strong><span style="color: #2563eb;">वाचक मार्गदर्शन (असंक्रियात्मक): अध्याय तेरा स्तर मार्गनिर्देशन निर्देशिका</span></strong></summary>

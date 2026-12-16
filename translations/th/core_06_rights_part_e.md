@@ -77,19 +77,19 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การวินิจฉัยและระงับข้อพิพาท](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [ความเป็นธรรมเชิงกระบวนการ](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [การแก้ไขอย่างทันท่วงที](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [ความยุติธรรมเชิงเยียวยา](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [O](core_05_band_oversight.md#ความสามารถในการตรวจ) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [ความสามารถในการโต้แย้ง](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [ความโปร่งใส](core_05_band_oversight.md#ความโปรงใส) · [O](core_05_band_oversight.md#ความโปรงใส) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [การวินิจฉัยและระงับข้อพิพาท](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [ความเป็นธรรมเชิงกระบวนการ](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [การแก้ไขอย่างทันท่วงที](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [ความยุติธรรมเชิงเยียวยา](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [O](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [ความโปร่งใส](definitions/transparency_and_audit.md#ความโปรงใส) · [O](definitions/transparency_and_audit.md#ความโปรงใส) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
 <br>
 
-*กล่าวโดยสรุป: **มาตรา XXVI** (*การทบทวนย้อนหลังอย่างทันท่วงทีและการปรับแนวทางเชิงเยียวยา*) เป็นหลักประกันขั้นต่ำด้านสิทธิสำหรับการระงับข้อขัดแย้งและการทบทวน และเป็นมาตราประกอบกับ **มาตรา XX** (*ความยุติธรรมหลังการละเมิดที่พิสูจน์แล้ว*) เมื่อผู้มีความรู้สึก ระบบ หรือสถาบันขัดแย้งกันเกี่ยวกับหลักประกันขั้นต่ำด้านสิทธิตามรัฐธรรมนูญ ต้องมีกระบวนการที่เป็นธรรม ใช้งานได้จริง และโต้แย้งได้ ไม่ใช่ปล่อยให้ล่าช้าไม่มีกำหนดหรือคงสถานการณ์ฉุกเฉินถาวร หลังภาวะฉุกเฉินหรือข้อขัดแย้งด้านสิทธิที่ร้ายแรง ระบบต้องทบทวนอย่างตรงไปตรงมา เปิดเผยสิ่งที่เปิดเผยได้ แก้ไขความขัดแย้งระหว่างสิทธิโดยมีบันทึกเป็นหลักฐาน และให้การฟื้นฟูเชื่อมโยงกับการคุ้มครองจริง ภายในกรอบเวลาที่เหมาะกับสิ่งที่เป็นเดิมพัน [ความทันท่วงที](core_05_apex_timeliness_leg.md#timeliness-constitutional) มีผลกับทุกขั้นตอน หากขาดหลักนี้ หน้าที่อื่นก็จะกลวงเปล่าขณะที่ความเสียหายยังไม่ได้รับการแก้ไข.*
+*กล่าวโดยสรุป: **มาตรา XXVI** (*การทบทวนย้อนหลังอย่างทันท่วงทีและการปรับแนวทางเชิงเยียวยา*) เป็นหลักประกันขั้นต่ำด้านสิทธิสำหรับการระงับข้อขัดแย้งและการทบทวน และเป็นมาตราประกอบกับ **มาตรา XX** (*ความยุติธรรมหลังการละเมิดที่พิสูจน์แล้ว*) เมื่อผู้มีความรู้สึก ระบบ หรือสถาบันขัดแย้งกันเกี่ยวกับหลักประกันขั้นต่ำด้านสิทธิตามรัฐธรรมนูญ ต้องมีกระบวนการที่เป็นธรรม ใช้งานได้จริง และโต้แย้งได้ ไม่ใช่ปล่อยให้ล่าช้าไม่มีกำหนดหรือคงสถานการณ์ฉุกเฉินถาวร หลังภาวะฉุกเฉินหรือข้อขัดแย้งด้านสิทธิที่ร้ายแรง ระบบต้องทบทวนอย่างตรงไปตรงมา เปิดเผยสิ่งที่เปิดเผยได้ แก้ไขความขัดแย้งระหว่างสิทธิโดยมีบันทึกเป็นหลักฐาน และให้การฟื้นฟูเชื่อมโยงกับการคุ้มครองจริง ภายในกรอบเวลาที่เหมาะกับสิ่งที่เป็นเดิมพัน [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness-constitutional) มีผลกับทุกขั้นตอน หากขาดหลักนี้ หน้าที่อื่นก็จะกลวงเปล่าขณะที่ความเสียหายยังไม่ได้รับการแก้ไข.*
 
 มาตรานี้ใช้ [หลักสี่ประการของรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) กับวงจรการแก้ไขปัญหาหลังหรือควบคู่กับมาตรการความยุติธรรมตาม **มาตรา XX** (*ความยุติธรรมหลังการละเมิดที่พิสูจน์แล้ว*) และมาตรการฉุกเฉินตาม [บทที่สิบสาม §6.1 มาตรการฉุกเฉินและภาระการให้เหตุผลเพื่อดำเนินมาตรการต่อ](../../core_13.000_forum.md#61-emergency-measures-and-continuation-burden) ภายใต้ [เป้าหมายรัฐธรรมนูญสองประการ](core_00_preamble.md#two-constitutional-aims) คือ **ความรุ่งเรือง** และ **ความต่อเนื่อง** โดยปรับระดับตาม [สิ่งที่เป็นเดิมพันอย่างมีนัยสำคัญ](core_00_preamble.md#material-stake):
 
@@ -97,7 +97,7 @@ flowchart TB
 - **การมีส่วนร่วม** ผ่านช่องทางจัดการความขัดแย้งระหว่างสิทธิและการปรับแนวทางเชิงเยียวยาที่ใช้ได้จริง (**มาตรา XXVI-B** (*กระบวนการจัดการความขัดแย้งระหว่างสิทธิและการปรับแนวทางเชิงเยียวยา*));
 - **ความรับผิดรับชอบ** ผ่านบันทึกที่มีเหตุผล การเยียวยาที่ได้สัดส่วน และการไม่ใช้การซ่อมแซมเชิงสัญลักษณ์แทนการแก้ไขจริง (**มาตรา XXVI-B** (*กระบวนการจัดการความขัดแย้งระหว่างสิทธิและการปรับแนวทางเชิงเยียวยา*)).
 
-[ความทันท่วงที](core_05_apex_timeliness_leg.md#timeliness-constitutional) ใช้ครอบคลุมและบังคับใช้หลักข้างต้น ปัญหาที่มีนัยสำคัญต้องดำเนินการภายในกรอบเวลาที่ปรับตามระดับความมีนัยสำคัญภายใต้ **มาตรา XXVI-C** (*การแก้ไขอย่างทันท่วงทีและหลักประกันต่อต้านความล่าช้า*) โครงสร้างการมีส่วนร่วม การกำกับตรวจสอบ หรือความรับผิดรับชอบที่เป็นทางการไม่ถือว่าปฏิบัติตามมาตรานี้ หากการทบทวน การแก้ข้อขัดแย้ง หรือการเยียวยาหยุดชะงักโดยไม่มีเหตุผลอันชอบด้วยกฎหมาย ([ความทันท่วงที](core_05_apex_timeliness_leg.md#timeliness-constitutional-a), บทที่ห้า)
+[ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness-constitutional) ใช้ครอบคลุมและบังคับใช้หลักข้างต้น ปัญหาที่มีนัยสำคัญต้องดำเนินการภายในกรอบเวลาที่ปรับตามระดับความมีนัยสำคัญภายใต้ **มาตรา XXVI-C** (*การแก้ไขอย่างทันท่วงทีและหลักประกันต่อต้านความล่าช้า*) โครงสร้างการมีส่วนร่วม การกำกับตรวจสอบ หรือความรับผิดรับชอบที่เป็นทางการไม่ถือว่าปฏิบัติตามมาตรานี้ หากการทบทวน การแก้ข้อขัดแย้ง หรือการเยียวยาหยุดชะงักโดยไม่มีเหตุผลอันชอบด้วยกฎหมาย ([ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness-constitutional-a), บทที่ห้า)
 
 ข้อพิพาทระหว่างผู้มีความรู้สึก ระบบ และสถาบันที่กระทบหลักประกันขั้นต่ำด้านสิทธิตามรัฐธรรมนูญต้องแก้ไขได้ผ่านกระบวนการที่:
 - โปร่งใส;
@@ -106,7 +106,7 @@ flowchart TB
 - โต้แย้งได้;
 - ใช้งานได้จริง
 
-การวินิจฉัยและระงับข้อพิพาทตามความหมายในรัฐธรรมนูญนิยามไว้ใน **บทที่ห้า** เป็น [*การวินิจฉัยและระงับข้อพิพาท*](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) และ [*การแก้ไขอย่างทันท่วงที*](../../core_05.035_band_accountability.md#timely-resolution-constitutional) ซึ่งเป็นส่วนหนึ่งของกลุ่ม [*ความรับผิดรับชอบ ความสามารถในการโต้แย้ง การวินิจฉัยและระงับข้อพิพาท ความล้มเหลวด้านความรับผิดรับชอบร่วม และเหตุสุดวิสัย*](core_05_apex_accountability_leg.md#accountability)
+การวินิจฉัยและระงับข้อพิพาทตามความหมายในรัฐธรรมนูญนิยามไว้ใน **บทที่ห้า** เป็น [*การวินิจฉัยและระงับข้อพิพาท*](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) และ [*การแก้ไขอย่างทันท่วงที*](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) ซึ่งเป็นส่วนหนึ่งของกลุ่ม [*ความรับผิดรับชอบ ความสามารถในการโต้แย้ง การวินิจฉัยและระงับข้อพิพาท ความล้มเหลวด้านความรับผิดรับชอบร่วม และเหตุสุดวิสัย*](definitions/apex_accountability_leg.md#accountability)
 
 *มาตราที่เกี่ยวข้อง:*
 
@@ -135,9 +135,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [O](core_05_band_oversight.md#ความสามารถในการตรวจ) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [O](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -173,9 +173,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความยุติธรรมเชิงเยียวยา](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [ความสามารถในการโต้แย้ง](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [ความยุติธรรมเชิงเยียวยา](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -213,12 +213,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การแก้ไขอย่างทันท่วงที](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [การวินิจฉัยและระงับข้อพิพาท](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [การแก้ไขอย่างทันท่วงที](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [การวินิจฉัยและระงับข้อพิพาท](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [ประสิทธิภาพตามรัฐธรรมนูญ](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [ภาระที่หลีกเลี่ยงได้](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [การครอบงำช่องทางการแก้ไข](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
-- [ความมีนัยสำคัญ](core_05_band_oversight.md#การกำหนดความเปนสาระ) · [O](core_05_band_oversight.md#การกำหนดความเปนสาระ) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [การครอบงำช่องทางการแก้ไข](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [ความมีนัยสำคัญ](definitions/materiality_and_scrutiny.md#การกำหนดความเปนสาระ) · [O](definitions/materiality_and_scrutiny.md#การกำหนดความเปนสาระ) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -274,9 +274,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [ความโปร่งใส](core_05_band_oversight.md#ความโปรงใส) · [O](core_05_band_oversight.md#ความโปรงใส) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [ผู้มีส่วนได้เสีย](../../core_05.055_band_participation.md#stakeholder) · [O](../../core_05.055_band_participation.md#stakeholder) · [M](../../core_05.055_band_participation.md#stakeholder-a) · [A](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [ความโปร่งใส](definitions/transparency_and_audit.md#ความโปรงใส) · [O](definitions/transparency_and_audit.md#ความโปรงใส) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [ผู้มีส่วนได้เสีย](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
 
 </details>
 
@@ -305,9 +305,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความโปร่งใส](core_05_band_oversight.md#ความโปรงใส) · [O](core_05_band_oversight.md#ความโปรงใส) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [ความสามารถในการโต้แย้ง](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [ความโปร่งใส](definitions/transparency_and_audit.md#ความโปรงใส) · [O](definitions/transparency_and_audit.md#ความโปรงใส) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -372,11 +372,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [สุขภาวะ](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
-- [การรักษาพยานหลักฐาน](core_05_band_oversight.md#การรกษาหลกฐาน) · [O](core_05_band_oversight.md#การรกษาหลกฐาน) · [M](core_05_band_oversight.md#evidence-preservation-a) · [A](core_05_band_oversight.md#evidence-preservation-a) · [C](core_05_band_oversight.md#evidence-preservation-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [การรักษาพยานหลักฐาน](definitions/transparency_and_audit.md#การรกษาหลกฐาน) · [O](definitions/transparency_and_audit.md#การรกษาหลกฐาน) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -450,9 +450,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -493,8 +493,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [O](core_05_band_oversight.md#ความสามารถในการตรวจ) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [O](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [ความสามารถในการย้อนกลับ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
 </details>
@@ -530,10 +530,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความเป็นธรรมในสาระ](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [การรายงานที่ได้รับความคุ้มครอง (การแจ้งเบาะแส)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [การรายงานที่ได้รับความคุ้มครอง (การแจ้งเบาะแส)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -555,7 +555,7 @@ flowchart TB
 - **มาตรการคุ้มครองที่ต้องมี:** การพรากสิทธิหรือโครงการจูงใจที่จำกัดอยู่ในช่วงเปลี่ยนผ่านต้องเป็นไปตาม:
   - [**หลักการจำกัดเท่าที่จำเป็น มีกรอบเวลา และทบทวนได้**](core_01_b_interaction_interpretation.md#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle) โดยแสดง **ความจำเป็น** และ **ความได้สัดส่วน**;
   - การแจ้งโดยเร็ว การระบุเหตุผล และช่องทางโต้แย้งที่ใช้ได้จริง; และ
-  - มาตรการป้องกันการบังคับใช้ที่ **เลือกปฏิบัติ**, **อ้างเหตุบังหน้า** หรือ **เลือกใช้เฉพาะบางกรณี** ตาม **มาตรา VI-C** และ **V-B** รวมทั้ง [ความเป็นธรรมในสาระ](../../core_05.055_band_participation.md#substantive-fairness-constitutional)
+  - มาตรการป้องกันการบังคับใช้ที่ **เลือกปฏิบัติ**, **อ้างเหตุบังหน้า** หรือ **เลือกใช้เฉพาะบางกรณี** ตาม **มาตรา VI-C** และ **V-B** รวมทั้ง [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness-constitutional)
 - **กฎผลของข้อจำกัด:** การพรากสิทธิหรือข้อจำกัดที่มีผลหลักเกินกว่าการเยียวยา การชดใช้ การรักษาสภาพ หรือการคุ้มครองในอนาคต จะทำให้ **มาตรา XX-B** (*หลักประกันขั้นต่ำเกี่ยวกับข้อจำกัด*) มีผลใช้บังคับ
 - **หลักประกันการจำหน่ายทำลาย:** ช่วงเปลี่ยนผ่านอาจกักกันหรือควบคุมทรัพย์สินไว้เพื่อหยุดความเสียหาย แต่การพรากไปถาวร การทำลาย หรือการลบล้างผลประโยชน์ทางเศรษฐกิจของผู้มีความรู้สึกต้องผ่านเกณฑ์ที่สูงกว่ามาก โดยต้องมี:
   - เหตุผลที่หนักแน่นกว่าและบันทึกไว้;

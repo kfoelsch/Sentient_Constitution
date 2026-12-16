@@ -43,7 +43,7 @@
 
 <br>
 
-*సరళంగా చెప్పాలంటే: రాజ్యాంగ ప్రక్రియను — లేదా ఇప్పటికే అనుమతించిన వ్యవస్థ, సంస్థ, పరిమిత నిర్ణయ పరిధిలో భాగస్వామి స్థాయి నిర్ణయాన్ని — నమ్మదగినదిగా పరిగణించే ముందు, దానిలోని పనులు వేరుగా ఉండాలి. ఈ కనీస ప్రమాణం [రాజ్యాంగ ఒప్పంద పొరకు](../../core_05_band_integrative.md#constitutional-contract-layer) మరియు [భాగస్వామి వ్యవస్థలో పాల్గొనడానికి](../../core_05_band_participation.md#stakeholder-status-and-weight) రెండింటికీ వర్తిస్తుంది. ఫలితం కోరే సెంటియెంట్, కార్యాలయం, AI వ్యవస్థ, భాగస్వామి సంస్థ లేదా ప్రతినిధి స్వతంత్ర తనిఖీని కూడా తానే చేయలేరు, ఆ తనిఖీకి సంబంధించిన అధికారిక రికార్డును నియంత్రించలేరు, దానిపై వచ్చిన సవాలును కూడా తామే నిర్ణయించలేరు.*
+*సరళంగా చెప్పాలంటే: రాజ్యాంగ ప్రక్రియను — లేదా ఇప్పటికే అనుమతించిన వ్యవస్థ, సంస్థ, పరిమిత నిర్ణయ పరిధిలో భాగస్వామి స్థాయి నిర్ణయాన్ని — నమ్మదగినదిగా పరిగణించే ముందు, దానిలోని పనులు వేరుగా ఉండాలి. ఈ కనీస ప్రమాణం [రాజ్యాంగ ఒప్పంద పొరకు](../../definitions/corpus_and_authority.md#constitutional-contract-layer) మరియు [భాగస్వామి వ్యవస్థలో పాల్గొనడానికి](../../core_05_band_participation.md#stakeholder-status-and-weight) రెండింటికీ వర్తిస్తుంది. ఫలితం కోరే సెంటియెంట్, కార్యాలయం, AI వ్యవస్థ, భాగస్వామి సంస్థ లేదా ప్రతినిధి స్వతంత్ర తనిఖీని కూడా తానే చేయలేరు, ఆ తనిఖీకి సంబంధించిన అధికారిక రికార్డును నియంత్రించలేరు, దానిపై వచ్చిన సవాలును కూడా తామే నిర్ణయించలేరు.*
 
 అధ్యాయం ఐదు నిర్వచించిన [గణనీయంగా బద్ధత కలిగించే ప్రతి చర్యకు](../../core_05_band_accountability.md#materially-binding-act) ఈ అధ్యాయం వర్తిస్తుంది. వాటిలో:
 
@@ -218,7 +218,7 @@ flowchart TB
 
 - పైస్థాయి: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [పారదర్శకత](../../core_05_band_oversight.md#transparency); [ఆడిట్ చేయగలగడం](../../core_05_band_oversight.md#auditability).
 - దిగువస్థాయి: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*కార్యాత్మక విభజన లేన్‌లు*); [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*అనుమతించిన పాత్రలు మరియు జవాబుదారీ శ్రేణులు*); అధ్యాయం ఎనిమిది, అధ్యాయం తొమ్మిది రికార్డులు.
-- వీటితో కలిపి చదవండి: [చార్టర్](../../core_05.040_band_continuity.md) మరియు [అధ్యాయం పదమూడు §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
+- వీటితో కలిపి చదవండి: [చార్టర్](../../core_03.000_definitions_home.md#continuity-band) మరియు [అధ్యాయం పదమూడు §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - పైస్థాయి: [§1](#1-purpose-scope-and-owner-boundary) నుంచి [§8](#8-act-records-and-attributable-handoffs) వరకు.
 - దిగువస్థాయి: [అధ్యాయం ఎనిమిది](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [అధ్యాయం తొమ్మిది](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [అధ్యాయం పన్నెండు](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [అధ్యాయం పదమూడు](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- వీటితో కలిపి చదవండి: [అధికార శ్రేణి మరియు అంతర్గత క్రమం](../../core_05_band_integrative.md#owner-non-relocation) మరియు [ప్రవేశికలోని యజమాని జాబితా](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- వీటితో కలిపి చదవండి: [అధికార శ్రేణి మరియు అంతర్గత క్రమం](../../definitions/corpus_and_authority.md#owner-non-relocation) మరియు [ప్రవేశికలోని యజమాని జాబితా](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

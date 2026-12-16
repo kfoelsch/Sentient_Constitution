@@ -43,7 +43,7 @@
 
 <br>
 
-*بعبارة بسيطة: قبل الوثوق بإجراء دستوري — أو بقرار على مستوى أصحاب المصلحة داخل نظام أو مؤسسة أو مجال قرار محدود ومصرح به مسبقاً — يجب فصل المهام داخله. تنطبق هذه الأرضية على كل من [طبقة العقد الدستوري](../../core_05_band_integrative.md#constitutional-contract-layer) و[مشاركة أصحاب المصلحة في النظام](../../core_05_band_participation.md#stakeholder-status-and-weight). ولا يجوز لكائن واعٍ أو منصب أو نظام ذكاء اصطناعي أو هيئة أصحاب مصلحة أو ممثل يسعى إلى نتيجة أن يجري أيضاً الفحص المفترض استقلاله، أو يتحكم في السجل الرسمي لذلك الفحص، أو يفصل في الاعتراض عليه.*
+*بعبارة بسيطة: قبل الوثوق بإجراء دستوري — أو بقرار على مستوى أصحاب المصلحة داخل نظام أو مؤسسة أو مجال قرار محدود ومصرح به مسبقاً — يجب فصل المهام داخله. تنطبق هذه الأرضية على كل من [طبقة العقد الدستوري](../../definitions/corpus_and_authority.md#constitutional-contract-layer) و[مشاركة أصحاب المصلحة في النظام](../../core_05_band_participation.md#stakeholder-status-and-weight). ولا يجوز لكائن واعٍ أو منصب أو نظام ذكاء اصطناعي أو هيئة أصحاب مصلحة أو ممثل يسعى إلى نتيجة أن يجري أيضاً الفحص المفترض استقلاله، أو يتحكم في السجل الرسمي لذلك الفحص، أو يفصل في الاعتراض عليه.*
 
 ينطبق هذا الفصل على كل [فعل ملزم مادياً](../../core_05_band_accountability.md#materially-binding-act) كما يعرّفه الفصل الخامس، ويشمل:
 
@@ -218,7 +218,7 @@ flowchart TB
 
 - الأساس السابق: [§2](#2-four-seat-constitutional-requirement)؛ [§3](#3-independence-conflict-and-control-lines)؛ [الشفافية](../../core_05_band_oversight.md#transparency)؛ [قابلية التدقيق](../../core_05_band_oversight.md#auditability).
 - اللاحق: [§8](#8-act-records-and-attributable-handoffs)؛ [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*مسارات الفصل الوظيفي*)؛ [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*الأدوار المصرح بها وسلاسل المساءلة*)؛ سجلات الفصلين الثامن والتاسع.
-- يُقرأ مع: [الميثاق](../../core_05.040_band_continuity.md) و[الفصل الثالث عشر §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
+- يُقرأ مع: [الميثاق](../../core_03.000_definitions_home.md#continuity-band) و[الفصل الثالث عشر §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - الأساس السابق: من [§1](#1-purpose-scope-and-owner-boundary) إلى [§8](#8-act-records-and-attributable-handoffs).
 - اللاحق: [الفصل الثامن](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)؛ [الفصل التاسع](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)؛ [الفصل الثاني عشر](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction)؛ [الفصل الثالث عشر](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- يُقرأ مع: [تسلسل الصلاحيات والتراتبية الداخلية](../../core_05_band_integrative.md#owner-non-relocation) و[سجل المالكين في الديباجة](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- يُقرأ مع: [تسلسل الصلاحيات والتراتبية الداخلية](../../definitions/corpus_and_authority.md#owner-non-relocation) و[سجل المالكين في الديباجة](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

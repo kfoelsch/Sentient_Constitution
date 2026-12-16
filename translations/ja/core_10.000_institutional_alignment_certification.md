@@ -44,8 +44,8 @@
   - [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*機関の設立と事業の創出*)。
 - 下流：[§1](#1-purpose-and-role) から[§11](#11-relationship-to-standing)；第十一章（[11.000](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)）；[第十五章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000)。
 - 併読：
-  - [機関整合性認証](../../core_05.040_band_continuity.md#institutional-alignment-certification) および
-  - [機関認証記録](../../core_05.040_band_continuity.md#institutional-certification-record) (*第五章における意味*)；
+  - [機関整合性認証](../../definitions/institutional_certification.md#institutional-alignment-certification) および
+  - [機関認証記録](../../definitions/institutional_certification.md#institutional-certification-record) (*第五章における意味*)；
   - **CI-8.205 §6** (*システム憲章と機関憲章の内容、審査、および設立テンプレート*)；
   - **CF-14.425** (*完全性の保護措置、支配的捕捉防止の運用、および自己審査防止の支援*)。
 
@@ -80,7 +80,7 @@
   - [機関](../../core_05.040_band_continuity.md#institution)；
   - [機関憲章](../../core_05.040_band_continuity.md#institutional-charter)；
   - [システム憲章](../../core_05.040_band_continuity.md#system-charter)；
-  - [事業の創出](../../core_05.055_band_participation.md#business-creation)。
+  - [事業の創出](../../definitions/collective_choice_and_association.md#business-creation)。
 
 </details>
 
@@ -123,7 +123,7 @@ flowchart TB
 
 #### 1.1 誰が認証を受けるか
 
-クラスL以上の機関は本章の対象となり、そのクラスは[§2.1 機関クラス](#21-institution-class) に基づいて決める。システムを一つも運営しない機関も含む。その機関には引用するシステム認証記録がなく、クラスは機関自身の影響によって決まる。機関の**ポートフォリオ**とは、機関が運営、責務管理、または実質的に管理するシステムの集合である（[ポートフォリオ](../../core_05.040_band_continuity.md#portfolio)）。
+クラスL以上の機関は本章の対象となり、そのクラスは[§2.1 機関クラス](#21-institution-class) に基づいて決める。システムを一つも運営しない機関も含む。その機関には引用するシステム認証記録がなく、クラスは機関自身の影響によって決まる。機関の**ポートフォリオ**とは、機関が運営、責務管理、または実質的に管理するシステムの集合である（[ポートフォリオ](../../definitions/efficiency_capacity_dependency.md#portfolio)）。
 
 - **クラスA、B、C、およびL：** [§2.2 クラスに応じた段階化](#22-scaling-by-class) に従い、クラスに応じて段階化してプロセスを適用する。
 - **クラスP：** プロセスの利用を推奨し、任意に利用できる。クラスL以上に再分類された場合、または機関が憲法適合性を自発的に主張する場合は、必須となる。クラスPの機関が新たな実質的権限を引き受けると決めた場合、[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority) に基づく通知を行った時点で、少なくともクラスLに再分類される。その権限は定義上実質的であり（[§9.2.1 新たな実質的権限に該当するもの](#921-what-counts-as-new-material-authority)）、いずれかの領域で実質性をもつ機関は少なくともクラスLだからである（[§2.1 機関クラス](#21-institution-class)、項目2）。この再分類は、通知の撤回がクリアランス前に行われるか、権限がクリアされず、その権限が一度も行使されていないことを条件として、通知からその時点まで続く。その後、機関はクラスPに戻り、限定的な初回認証を終了する。新たな通知によって再び開始され、クリアランスなしに権限を行使した場合は、[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority) (*通知なし、またはクリアランス前の行使*) に基づく認定が維持される。これは[第九章 Part A §1 目的と役割](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role) と対応する。
@@ -147,7 +147,7 @@ flowchart TB
 - **新たな実質的権限を待つこと：** 新たな実質的権限を引き受けると決めた機関は、[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority) の条件に従い、その権限を行使する前に、再認証で当該権限がクリアされるのを待つ。**Article XI-E** (*機関の設立と事業の創出*) はこの待機を定める。これは三つの限定的なゲートの一つではなく、機関の設立・運営に対するゲートでもない。新たな権限だけに付され、それ以外の機関の活動はすべて続く。[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority) の図が手順をまとめている。
 - **裏口を設けない：** フォーラム、採用者、または現職者は、本章のいかなる内容も、創設者を締め出したり現職者を保護したりする認可のしきい値として用いてはならない。それは[Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*機関の設立と事業の創出*) を損なう。
   - プロセスの費用には[回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) が適用される。
-  - プロセスの深さには[クラスに応じた統治](core_05_band_oversight.md#classification-scaled-governance) が適用される。
+  - プロセスの深さには[クラスに応じた統治](definitions/materiality_and_scrutiny.md#classification-scaled-governance) が適用される。
   - 新たな実質的権限を待つ要件は、同じクラスのすべての機関に同じ条件で適用され、すでに他者にとって実質的な権限だけを対象とする。
 
 システムの稼働開始ゲートは機関のものと別個であり、システムに適用される。[第九章 Part B §7.1 稼働開始ゲート](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) に基づき、新規システムまたはその実質的な拡張は、機関の状態にかかわらず、独自の認証を経て初めて稼働する。
@@ -158,7 +158,7 @@ flowchart TB
 
 初回の機関認証記録は、採用文書が機関クラスごとに定める期間内に作成しなければならない。
 
-- **新しい機関：** 期間は、[領域別の実質性](core_05_band_oversight.md#domain-specific-materiality) による判断で、他者に対する実質的な影響が初めて生じた日から始まり、初回認証は暫定認証となる。
+- **新しい機関：** 期間は、[領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) による判断で、他者に対する実質的な影響が初めて生じた日から始まり、初回認証は暫定認証となる。
 - **通知によって再分類されたクラスPの機関：** 新しい機関と同様、期間は[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority) に基づき通知を行った日から始まる。すでに終了した採用移行期間を起点とすることはない。
 - **すでに運営中の機関：** [Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*段階的採用と権利の床の継続*) に基づく採用移行期間を用いる。[第七章 §1.5 システム憲章または機関憲章の提出時期](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due) の既定の定めとも整合する。
 - **期間を過ぎた場合：** 以下に示す免責に該当せず、初回審査を受けないまま期間が満了した機関は、欠陥を記録して是正しなければならず、期間の満了によって初回審査が開始される。すでに運営中のクラスL以上の機関には、以下のマイルストーン不履行も生じる。ゲートはないため、機関の運営を停止したり禁じたりはしない（[§1.2 設立・運営に許可もゲートも要しない](#12-no-permission-and-no-gate-on-forming-or-running)）。
@@ -203,14 +203,14 @@ flowchart TB
      - 他の感知者の生存必需品、教育、安全、生計、権利、または当事者適格へのアクセスについて決めること；および
      - 資金、記録、会員資格、当事者適格記録の保管、またはフォーラム、認証者、記録事務所の機能などを保有すること。
    - **実質性の有無：**
-     - [領域別の実質性](core_05_band_oversight.md#domain-specific-materiality) のいずれかの領域において、機関自身の活動が実質的かどうか。他者が従うか、確定事項として依拠し得る[実質的拘束行為](../../core_05.035_band_accountability.md#materially-binding-act) を行うことも含む；
+     - [領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) のいずれかの領域において、機関自身の活動が実質的かどうか。他者が従うか、確定事項として依拠し得る[実質的拘束行為](../../core_05.035_band_accountability.md#materially-binding-act) を行うことも含む；
      - いずれか一つの領域で実質性をもつ機関は、**CS-9.305** (*システム分類の仕組み*) および **CS-9.310** (*システム影響分類*) に基づき少なくともクラスLとなる；および
      - 他者が自由に受け取るか断るかを決められ、必要なものへのアクセスを誰にも支配しない援助、物品、労働、またはサービスの提供は、誰も拘束しない。これは実質的拘束行為ではなく行為として扱い、他の要因を通じてのみ考慮する。
    - **依存する人の規模：**
      - 何人の感知者が機関に依存するか、および代替可能性；
      - 実質的管理ラインの意味における権限の集中度；および
      - 機関の決定がどの程度可逆的か。
-3. **共通の管理：** [領域別の実質性](core_05_band_oversight.md#domain-specific-materiality) の集約規則に基づき、一つの運用となる運営主体（[実質的管理ライン](../../core_05.035_band_accountability.md#material-control-line) 内で実際に共通管理されるもの。資金提供だけでは該当しない）は、実務上、一つの機関として行動する場合はまとめて分類する。クラスLに達する部分がなくなるよう、運営主体、ポートフォリオ、または権限を分割することは、[第三章 §2.1 一般的な回避パターン](core_03_definition_integrity.md#21-common-evasion-patterns) に基づく範囲・境界の回避となる。
+3. **共通の管理：** [領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) の集約規則に基づき、一つの運用となる運営主体（[実質的管理ライン](../../core_05.035_band_accountability.md#material-control-line) 内で実際に共通管理されるもの。資金提供だけでは該当しない）は、実務上、一つの機関として行動する場合はまとめて分類する。クラスLに達する部分がなくなるよう、運営主体、ポートフォリオ、または権限を分割することは、[第三章 §2.1 一般的な回避パターン](core_03_definition_integrity.md#21-common-evasion-patterns) に基づく範囲・境界の回避となる。
 4. **再分類：** クラスは[§9.2 再開の発動条件](#92-reopening-triggers) に基づく発動条件で再評価する。分類とその理由は機関認証記録に記載する。
 
 <a id="22-scaling-by-class"></a>
@@ -220,7 +220,7 @@ flowchart TB
 機関クラスは、[第九章 Part A §2.2 すべての評価におけるシステムクラスの段階化](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation) と同じ方法で、証拠の深さ、審査の独立性、認証間隔の既定値、および機関認証記録上の開示を段階化する。認証間隔は[第十五章 §6 適時な解決、実質性の段階、および遅延防止の規律](../../core_15.000_forum.md#review-cadence) (*審査間隔*) に定める。採用文書はより短い間隔を設定でき、暫定再認証を問題なく何回行えるかを定める。
 
 - **クラスA、B、およびC：** [§3 機関全体の認証評価](#3-whole-institution-certification-evaluation) にある八つすべての項目を、クラスに比例する証拠と独立性で評価する。
-- **クラスL：** 同じ八項目を簡略化し、[クラスに応じた統治](core_05_band_oversight.md#classification-scaled-governance) が認める場合は、より簡単な記録と、より長い認証間隔の既定値を用いる。クラスLの審査の中心は、機関憲章と実務の照合、役割図、成立審査の記述、引用されたシステム認証の有効性である。項目を省略してはならず、認定事項がない項目も一行で明記する。
+- **クラスL：** 同じ八項目を簡略化し、[クラスに応じた統治](definitions/materiality_and_scrutiny.md#classification-scaled-governance) が認める場合は、より簡単な記録と、より長い認証間隔の既定値を用いる。クラスLの審査の中心は、機関憲章と実務の照合、役割図、成立審査の記述、引用されたシステム認証の有効性である。項目を省略してはならず、認定事項がない項目も一行で明記する。
 - **クラスP：** [§1.1 誰が認証を受けるか](#11-who-is-certified) に定めるとおり任意とする。
 
 **共同専門業務における受入機関。** 機関が受入機関である場合（[**CI-16.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory) (*業務許可、業務クリアランス、共同専門業務*)）、認証では、その受入機関が担う席に照らして構成員の行為を抽出審査し、構成員の採用通知を受入機関の実際の行動と照合する。ある構成員の行為に関する認定はその構成員に関する認定であり、受入機関が担う席に不備がある場合に限り受入機関にも及ぶ。
@@ -285,7 +285,7 @@ flowchart TB
      - 実際に役職者を指揮している者は誰か；
      - 役職者が何に対して報酬を受け、昇進しているか；
      - 役職者がその職務で行ったことを検証可能な形で示せるか；および
-     - [保護される報告](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) を行った者、または違法・違憲の指示を拒否した者（[第一章 §17.5 抵抗する義務](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）を、役職者を含め、誰かが処罰したか。
+     - [保護される報告](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) を行った者、または違法・違憲の指示を拒否した者（[第一章 §17.5 抵抗する義務](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）を、役職者を含め、誰かが処罰したか。
    - 対象となる役職をもたない職員は個別には審査しない。職員の保護措置の確認（[第七章 §5.6 職員保護の確認](core_07_charters.md#56-staff-safeguards-check)）によって対象とし、フォーラムは同じ方法で観察された運用と照合する。次を確認する。
      - 機関の任命、給与、昇進、および解任の規則が、明示された目的に反する業務に報いる仕組みになっていないか；
      - 保護される報告の経路が存在し、それを使った職員や違法・違憲の指示を拒否した職員が処罰されていないか；および
@@ -693,7 +693,7 @@ flowchart TB
 
      停止、管財、構造分離、または解散を決定できるのは、そのフォーラムだけである。本章はこれらを設けない。
    - **指名されたsentientを管轄するフォーラムへ：** 認証判断が真正でない保有者、またはsentientによる違反遂行のための機関利用に基づく場合、主担当フォーラムも事実をそのsentientを管轄するフォーラムに付託する。
-   - **ロックまたは臨時留保へ：** 違反を検証済みとする認定については、[第十三章 §6.5 特別ロック](../../core_13.000_standing_integration.md#65-special-locks) に基づく機関権限の当事者適格ロックに付託する。[臨時留保](../../core_05.035_band_accountability.md#interim-hold) の事由だけが満たされる場合は、[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) に基づき臨時留保に付託する。留保が付されるのはその感知者の権限であり、機関ではない。
+   - **ロックまたは臨時留保へ：** 違反を検証済みとする認定については、[第十三章 §6.5 特別ロック](../../core_13.000_standing_integration.md#65-special-locks) に基づく機関権限の当事者適格ロックに付託する。[臨時留保](../../definitions/accountability_and_redress.md#interim-hold) の事由だけが満たされる場合は、[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) に基づき臨時留保に付託する。留保が付されるのはその感知者の権限であり、機関ではない。
 6. **当事者適格：** [§11 当事者適格との関係](#11-relationship-to-standing) を通じる場合に限る。初回認証の拒否にも同じ規則が適用され、その背景にある認定は、他の結果と同じ条件で[§11.2 あらゆる認証結果](#112-every-certification-outcome) に基づく入力となり得る。
 
 「未認証」の機関は、引き続き存在し、機関憲章を公開し、運営し、第九章 Part B §7.4 (*恒久的な禁止ではない*) の条件に従って再申請できる。新たな実質的権限については、再認証によってクリアされるまで行使してはならない（[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority)）。
@@ -719,7 +719,7 @@ flowchart TB
   - [CS-6.310 Part B §9.3 Type O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)。
 - 下流：[§9](#9-recertification-and-reopening)；[§10](#10-challenging-a-certification)；[§11](#11-relationship-to-standing)。
 - 併読：
-  - [機関認証記録](../../core_05.040_band_continuity.md#institutional-certification-record)；
+  - [機関認証記録](../../definitions/institutional_certification.md#institutional-certification-record)；
   - [憲章役割図](../../core_05.040_band_continuity.md#charter-role-map)。
 
 </details>
@@ -783,9 +783,9 @@ flowchart TB
   - [第一章 §19.6 所有や構造が変わっても責任を保持すること](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6)。
 - 下流：[§10](#10-challenging-a-certification)；[§11](#11-relationship-to-standing)；[第十五章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000)。
 - 併読：
-  - [再認証](../../core_05.040_band_continuity.md#recertification)；
-  - [暫定認証](../../core_05.040_band_continuity.md#provisional-certification)；
-  - [完全認証](../../core_05.040_band_continuity.md#full-certification)；
+  - [再認証](../../definitions/system_certification.md#recertification)；
+  - [暫定認証](../../definitions/system_certification.md#provisional-certification)；
+  - [完全認証](../../definitions/system_certification.md#full-certification)；
   - **CF-14.435 §6** (*自己調査の禁止*)。
 
 </details>
@@ -834,7 +834,7 @@ flowchart TB
 - **ポートフォリオの変化：**
   - システムが機関に追加、退役、統合、分割、または機関との間で移転された場合；または
   - システムの管理者が変わった場合。
-- **新たな実質的権限：** 機関が、[領域別の実質性](core_05_band_oversight.md#domain-specific-materiality) に基づき実質的な他者への権限を引き受け、それが機関憲章と現行機関認証記録で対象となっていない場合（定義は[§9.2.1 新たな実質的権限に該当するもの](#921-what-counts-as-new-material-authority)、必要な再認証は[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority) に定める）；
+- **新たな実質的権限：** 機関が、[領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) に基づき実質的な他者への権限を引き受け、それが機関憲章と現行機関認証記録で対象となっていない場合（定義は[§9.2.1 新たな実質的権限に該当するもの](#921-what-counts-as-new-material-authority)、必要な再認証は[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority) に定める）；
 - **所有、管理、または構造の変更：** 評価済みの指揮系統の外へ権限を移す変更を含む（[第一章 §19.6 所有や構造が変わっても責任を保持すること](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes)）；
 - **報酬とインセンティブの変更：** 機関の給与、昇進、目標、または報酬構造に実質的な変更があった場合；
 - **役割図または保管の欠陥：**
@@ -844,7 +844,7 @@ flowchart TB
 - **役職者に関する事象：**
   - 対象となる役職の担当者交代；
   - 当該役職の管理者の変更；
-  - 保有者に対する検証済みの当事者適格ロックまたは[臨時留保](../../core_05.035_band_accountability.md#interim-hold)；または
+  - 保有者に対する検証済みの当事者適格ロックまたは[臨時留保](../../definitions/accountability_and_redress.md#interim-hold)；または
   - 成立審査の記述が虚偽または不完全であるとの認定。
 - **是正準備に関する事象：** [第九章 Part B §7.3 是正準備：是正する意思と能力](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct) に基づくもの。
   - 証明手順または認証条件の期限不履行；または
@@ -858,7 +858,7 @@ flowchart TB
 
 次の両方を満たす権限は、**新たな実質的権限**である。
 
-- **実質的である：** 他者に関する事項を決定、指示、配分、制限、または管理する権限であり、[領域別の実質性](core_05_band_oversight.md#domain-specific-materiality) に照らして当該他者にとって実質的である。
+- **実質的である：** 他者に関する事項を決定、指示、配分、制限、または管理する権限であり、[領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) に照らして当該他者にとって実質的である。
 - **対象となっていない：** 機関の機関憲章にも現行の機関認証記録にも、その権限が含まれていない。
 
 次を含む。
@@ -866,8 +866,8 @@ flowchart TB
 - 他者に関する新たな機能または種類の決定；
 - 機関が統治または影響する感知者の新たな集団；
 - 機関が管理する新たな領域、資源、または共有システム；
-- 共通管理下の運営主体、または同じ共有システム上の他者と併せて数えた場合に限り実質的となる規模（[実質性の完全性に関する制約](core_05_band_oversight.md#materiality-integrity-constraint)；[システム全体の実質性](../../core_05.040_band_continuity.md#systemic-materiality)）；および
-- 上記のいずれかを試験導入または試行することで、それ自体が実質的なもの。[領域別の実質性](core_05_band_oversight.md#domain-specific-materiality) に従い、実際の範囲、対象集団、および期間に基づいて判断する。このような試行は権限を行使するため、[第九章 Part A §2.3 試験導入の認証](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) がシステムの試験導入を稼働開始として扱うのと同様に、本格的な権限と同じ再認証を待つ。再認証の範囲は、試行の実際の範囲、対象集団、および期間に応じて調整する。これらの条件で実質的でない試行は、新たな実質的権限ではない。
+- 共通管理下の運営主体、または同じ共有システム上の他者と併せて数えた場合に限り実質的となる規模（[実質性の完全性に関する制約](definitions/materiality_and_scrutiny.md#materiality-integrity-constraint)；[システム全体の実質性](../../core_05.040_band_continuity.md#systemic-materiality)）；および
+- 上記のいずれかを試験導入または試行することで、それ自体が実質的なもの。[領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) に従い、実際の範囲、対象集団、および期間に基づいて判断する。このような試行は権限を行使するため、[第九章 Part A §2.3 試験導入の認証](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) がシステムの試験導入を稼働開始として扱うのと同様に、本格的な権限と同じ再認証を待つ。再認証の範囲は、試行の実際の範囲、対象集団、および期間に応じて調整する。これらの条件で実質的でない試行は、新たな実質的権限ではない。
 
 次は含まない。
 
@@ -889,7 +889,7 @@ flowchart TB
   - **クリアランスは行うが、拒否はしない：** 自動スクリーニングは、新たな権限を無条件で、または現行機関認証記録がすでに裏付ける認証条件付きで、クリアできる。ただし、それだけで阻害要因（[§9.2.3 新たな実質的権限のクリアランスを妨げるもの](#923-blockers-to-clearing-new-material-authority) に列挙）を示したり、クリアランスを拒否したりしてはならない。スクリーニングは阻害要因の可能性を示せるが、示された内容を確認した後、主導フォーラムの感知者審査者だけが阻害要因を認定できる。
   - **クラスA、B、およびC：** これらのクラスの機関、および新たな権限によってこれらのクラスに入る機関について、クリアランスを公式回答として扱う前に、主導フォーラムの感知者審査者がすべて確認する。確認にも受付目標を適用する。審査者は、すでに検証・承認の席を担い、機関から独立していなければならない主導フォーラムに属する（[§6.1 機関認証における四つの席](#61-four-seats-in-an-institutional-certification)）。
   - **クラスLおよびP：** 自動クリアランスを確認なしで公式回答として扱う。クラスPの機関は通知時点で少なくともクラスLに再分類されるため（[§1.1 誰が認証を受けるか](#11-who-is-certified)）、その機関にはクラスLの規則を適用する。
-  - **例外的状況：** スクリーニングが阻害要因の可能性を示す場合、権限が対象範囲内か実質的か判定できない場合、または機関か影響を受ける感知者が審査を求める場合は、クラスを問わず感知者審査者が引き継ぐ。審査請求には、請求日から数えて[該当する受付目標](../../core_05.040_band_continuity.md#tier-window)内に回答する。段階別期間は延長されない。
+  - **例外的状況：** スクリーニングが阻害要因の可能性を示す場合、権限が対象範囲内か実質的か判定できない場合、または機関か影響を受ける感知者が審査を求める場合は、クラスを問わず感知者審査者が引き継ぐ。審査請求には、請求日から数えて[該当する受付目標](../../definitions/timing_and_urgency.md#tier-window)内に回答する。段階別期間は延長されない。
   - **同じ機関認証記録、同じ期限：** 実施した確認を機関認証記録に示すため、自動クリアランスにも他の決定と同様に異議を申し立てられる。自動化によって受付目標も段階別期間も延長しない。スクリーニングシステムが停止中、または回答に失敗した場合は、以下の項目に基づく回答期限の不履行となる。フォーラムは、利用する他のシステムと同様に、スクリーニングシステムについても責任を負う（[§6.3 フォーラム、認証者、および記録事務所を機関として扱うこと](#63-forums-certifiers-and-record-offices-as-institutions)）。
 - **待機：** 再認証によって新たな権限がクリアされるまで、機関はその権限を行使しない。
   - **全クラスが待つ：** 適用除外となるクラスはない。緊急性や差し迫った必要も待機を解除しない。
@@ -937,7 +937,7 @@ flowchart TD
 
 主導フォーラムが新たな実質的権限のクリアランスを拒めるのは、次の阻害要因のいずれかがある場合に限る。阻害要因2はおおむね明白な事実に関するもので、憲章役割図と権限の連鎖から読み取れるため、自動スクリーニングで確認できる（[§9.2.2 新たな実質的権限を得た場合の再認証](#922-recertification-for-new-material-authority)）。阻害要因1、3、4、5は判断を要するため、スクリーニングは候補を示せるが、認定できるのは感知者審査者だけである。それぞれについて、新たな権限またはそれを担う機関の準備状況に関する証拠を示し、フォーラムは何を満たせばクリアできるかとともに機関認証記録に明示する。
 
-1. **権限の不整合：** 新たな権限が[憲法上の制約](core_05_band_integrative.md#constitutional-constraint) または権利の床の保護に違反するか、[§3 機関全体の認証評価](#3-whole-institution-certification-evaluation) から[§5 権利の床と領域別評価](#5-rights-floor-and-domain-evaluations) までの評価で認証上の欠陥が見つかり、認証条件によっても問題を封じ込められない場合。
+1. **権限の不整合：** 新たな権限が[憲法上の制約](definitions/corpus_and_authority.md#constitutional-constraint) または権利の床の保護に違反するか、[§3 機関全体の認証評価](#3-whole-institution-certification-evaluation) から[§5 権利の床と領域別評価](#5-rights-floor-and-domain-evaluations) までの評価で認証上の欠陥が見つかり、認証条件によっても問題を封じ込められない場合。
 2. **説明責任の欠如：** 新たな権限の責任を負う役職を特定できない、または独立した経路でその権限に到達できない場合。[§3 機関全体の認証評価](#3-whole-institution-certification-evaluation)（項目3および5）がこれを求める。
 3. **不整合が未解決で、是正準備もない：** 新たな権限に関わる機関の現行の不整合が未解決であり、[§7.3 機関の是正準備](#73-remediation-readiness-for-an-institution) の確認で、機関に段階別期間内に是正する意思がない、または能力がないと認定された場合。
 4. **隠蔽：** 通知または機関の説明が虚偽、捏造、または実質的に隠蔽されたものである場合。
@@ -950,7 +950,7 @@ flowchart TD
 - フォーラムにとって再認証の費用や作業量が大きいこと；または
 - 公開された経路を通じて行われた、認定に対する誠実な異議（[第九章 Part B §7.3.1 是正する意思](core_09.005_system_alignment_certification_record_process.md#731-willingness)）。
 
-**留保とロックは引き続き適用される。** **Article XI-E** (*機関の設立と事業の創出*) に定める三つの限定的なゲートは、それぞれ固有の条件で適用する。指名された感知者に対する[臨時留保](../../core_05.035_band_accountability.md#interim-hold) または当事者適格ロックがある場合、その感知者は、ゲート対象経路の範囲内で新たな権限を引き受けたり行使したりできない。これは機関ではなく感知者を禁じるものであり、機関に対する阻害要因ではないため、別の保有者については権限をクリアできる。
+**留保とロックは引き続き適用される。** **Article XI-E** (*機関の設立と事業の創出*) に定める三つの限定的なゲートは、それぞれ固有の条件で適用する。指名された感知者に対する[臨時留保](../../definitions/accountability_and_redress.md#interim-hold) または当事者適格ロックがある場合、その感知者は、ゲート対象経路の範囲内で新たな権限を引き受けたり行使したりできない。これは機関ではなく感知者を禁じるものであり、機関に対する阻害要因ではないため、別の保有者については権限をクリアできる。
 
 クリアしない決定をする前に、フォーラムは阻害要因と証拠を機関に伝え、段階別期間内に回答する機会を与える。決定の理由は機関認証記録に明記する（[第九章 Part C §8.1 記録に最低限必要な内容](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)）。
 
@@ -1086,11 +1086,11 @@ flowchart TD
   - [第九章 Part C §10 認証への異議申立て](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) (9.010 §10)。[§10.1 経路が開く時期](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) および[§10.2 争訟可能性の経路](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths) を含む；
   - [第九章 Part B §6.3 争訟可能性の連鎖](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*異議申立て経路の順序*)；
   - [Article XXVI-C](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*適時な解決と遅延防止の下限*)；
-  - [領域別の実質性](core_05_band_oversight.md#domain-specific-materiality)。
+  - [領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)。
 - 下流：[§11](#11-relationship-to-standing)。
 - 併読：
-  - [機関認証記録](../../core_05.040_band_continuity.md#institutional-certification-record)；
-  - [争訟可能性](../../core_05.035_band_accountability.md#contestability)。
+  - [機関認証記録](../../definitions/institutional_certification.md#institutional-certification-record)；
+  - [争訟可能性](../../definitions/accountability_and_redress.md#contestability)。
 
 </details>
 
@@ -1114,7 +1114,7 @@ flowchart TD
 
 [第九章 Part C §10.1 経路が開く時期](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) を適用し、「システム」を「機関」と読み替える。経路が開く時期と、開いたままにする期間は次のとおりである。
 
-- **すでに利害関係者がいる機関：** 経路はすでに開いているか、機関認証記録の開設時に開く。[Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*段階的採用と権利の床の継続*) に基づく採用移行期間内の機関、および[後続の認証審査](../../core_05.040_band_continuity.md#certification-pass)を受ける機関にも適用する。
+- **すでに利害関係者がいる機関：** 経路はすでに開いているか、機関認証記録の開設時に開く。[Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*段階的採用と権利の床の継続*) に基づく採用移行期間内の機関、および[後続の認証審査](../../definitions/system_certification.md#certification-pass)を受ける機関にも適用する。
 - **まだ利害関係者がいない機関：** 初回認証の結果が公表される際、結果の種類にかかわらず、公開された機関認証記録への異議申立て経路を開く。これによって当初から異議申立ての提出と依存の停止が可能になる。それまでは、記録に経路を記載しておき（[§6.2 フォーラムの役割と順序](#62-forum-roles-and-sequence)）、審査期間を通じて[§10.2 争訟可能性の経路](#102-contestability-paths) の他の経路も利用できる。
 
 この二項目は、第九章 Part C §10.1 経路が開く時期にある、システムの稼働開始に依存する箇条書きに置き換わる。それ以外は第九章 Part C §10.1 の定めに従う。利害関係者とは、機関が実質的に影響を与える、または機関に実質的に依存する感知者をいう。機関自身による特定ではなく、評価で特定する。機関に利害関係者がいる間、経路を開いたままにする。認証後に利害関係者を得た機関は、[§9 再認証と再開](#9-recertification-and-reopening) に基づき審査を再開する。利害関係者がいるのに機関認証記録への異議申立て経路が開いていない機関は、整合しているとする主張を裏付けられない。
@@ -1137,7 +1137,7 @@ flowchart TD
 機関に固有の点が二つある。
 
 - システム自身の認証に対する異議は、そのシステムの記録について申し立てる。機関の認証審査では扱わない。
-- 機関クラスに対する異議は、[領域別の実質性](core_05_band_oversight.md#domain-specific-materiality) の「異議申立て」経路を通じる。関連する論点への異議は、一つの案件として併合審理する。
+- 機関クラスに対する異議は、[領域別の実質性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) の「異議申立て」経路を通じる。関連する論点への異議は、一つの案件として併合審理する。
 
 <a id="11-relationship-to-standing"></a>
 ### 11. 当事者適格との関係
@@ -1167,7 +1167,7 @@ flowchart TD
 
 #### 11.1 当事者適格に渡せるもの
 
-当事者適格へ事実を渡せるのは[機関認証記録](../../core_05.040_band_continuity.md#institutional-certification-record)だけであり、事実がどちら側に属するかは[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) によって決まる。[第十一章 §2.5 検証済み入力ゲート](core_11_standing_assessment.md#25-verified-input-gate) および[§11.3 検証済み入力ゲート](#113-verified-input-gate) に定めるとおり、検証済み入力ゲートを通過するまでは何も数えない。
+当事者適格へ事実を渡せるのは[機関認証記録](../../definitions/institutional_certification.md#institutional-certification-record)だけであり、事実がどちら側に属するかは[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) によって決まる。[第十一章 §2.5 検証済み入力ゲート](core_11_standing_assessment.md#25-verified-input-gate) および[§11.3 検証済み入力ゲート](#113-verified-input-gate) に定めるとおり、検証済み入力ゲートを通過するまでは何も数えない。
 
 - 機関自身の行為が実際に権利の床と整合していることを示す機関認証記録は、**貢献当事者適格記録**（[§11.4 貢献当事者適格記録](#114-contribution-standing-record)）のために、検証済みの**繁栄**側入力を提供できる。
 - 機関が誤って分類されたこと、欠陥を隠したこと、または権利の床を損なう方法で運営したことを記録する機関認証記録は、**違反当事者適格記録**（[§11.5 違反当事者適格記録](#115-violation-standing-record)）のために、検証済みの**説明責任**側入力を提供できる。

@@ -18,16 +18,16 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 > |------|------|------|
 > | **Parte A — Evaluación** | [`core_09.000_system_alignment_certification_evaluation.md`](core_09.000_system_alignment_certification_evaluation.md) | §1–§5: propósito y descripción general del proceso (con un diagrama de todo el proceso de certificación en sus seis fases), **Fase I Enmarcar** (clase del sistema, cómo la clase del sistema escala cada evaluación y certificación piloto) y **Fase II Evaluar** (evaluación de todo el sistema en tres subfases: **IIa**, siempre, en §3, incluidos el alcance establecido en la carta constitutiva frente a los límites funcionales y los tipos y el tratamiento de datos; **IIb**, cuando haya implicación, en §4; y **IIc**, cuando se active, las evaluaciones del Piso de Derechos y por ámbito, en §5) |
 > | **Parte B — Proceso del foro y resultados** | [`core_09.005_system_alignment_certification_record_process.md`](core_09.005_system_alignment_certification_record_process.md) | §6–§7: **Fase III Revisar** (funciones del foro, secuencia de supervisión y cadena de impugnabilidad) y **Fase IV Decidir** (resultados de la certificación, incluida la condición de autorización para entrar en operación) — numeración continua del capítulo desde la Parte A §5 |
-> | **Parte C — Registro, recertificación y posición** | [`core_09.010_system_alignment_certification_record_recertification.md`](core_09.010_system_alignment_certification_record_recertification.md) | §8–§11: **Fase V Registrar** (el Registro de Certificación del Sistema y su integridad, incluidos los campos rectores de la [Carta Constitutiva del Sistema](core_05_band_continuity.md#system-charter)) y **Fase VI Operar** (recertificación y reapertura; la vía de impugnación; el puente hacia la posición) — numeración continua del capítulo desde la Parte B §7 |
+> | **Parte C — Registro, recertificación y posición** | [`core_09.010_system_alignment_certification_record_recertification.md`](core_09.010_system_alignment_certification_record_recertification.md) | §8–§11: **Fase V Registrar** (el Registro de Certificación del Sistema y su integridad, incluidos los campos rectores de la [Carta Constitutiva del Sistema](definitions/systems_institutions_charters.md#system-charter)) y **Fase VI Operar** (recertificación y reapertura; la vía de impugnación; el puente hacia la posición) — numeración continua del capítulo desde la Parte B §7 |
 >
 > **Relación entre las dos certificaciones.** La Certificación de Alineación del Sistema (este capítulo) es la certificación de un Sistema. La certificación de alineación institucional ([Capítulo Diez](core_10.000_institutional_alignment_certification.md#chapter-ten-institutional-alignment-certification)) es la certificación de una Institución, que puede operar Sistemas o ninguno. El Capítulo Diez cita mediante enlace el Registro de Certificación de cada Sistema y no lo vuelve a realizar; [Capítulo Diez §1](core_10.000_institutional_alignment_certification.md#1-purpose-and-role) establece la relación y [Capítulo Diez §1.2](core_10.000_institutional_alignment_certification.md#12-no-permission-and-no-gate-on-forming-or-running) establece que no es una licencia. Sus secciones tienen los mismos números que las de este capítulo, con títulos paralelos.
 >
 > Los enlaces genéricos al **Capítulo Nueve** en otros archivos dirigen a la parte correspondiente según el número de sección.
 >
-> - **Titular constitucional (conjuntamente con las Partes B y C):** **certificación de alineación del sistema y registros relacionados** supervisados por el foro — ámbitos de evaluación (Parte A); proceso del foro, secuencia de supervisión y resultados de certificación con la condición de autorización de puesta en operación (Parte B); deberes del Registro de Certificación del Sistema, vía de impugnación, recertificación y reapertura, y puente de entradas verificadas al Capítulo Once (todo en la Parte C). Bajo el pilar de **supervisión** de la Tétrada, SAC es uno de varios procesos de auditoría especialmente amplios y de gran importancia; los mínimos de auditoría siguen bajo el **Artículo XVI** (*Auditoría, transparencia y verificación independiente*) y la [Auditabilidad](core_05_band_oversight.md#auditability) del Capítulo Cinco.
+> - **Titular constitucional (conjuntamente con las Partes B y C):** **certificación de alineación del sistema y registros relacionados** supervisados por el foro — ámbitos de evaluación (Parte A); proceso del foro, secuencia de supervisión y resultados de certificación con la condición de autorización de puesta en operación (Parte B); deberes del Registro de Certificación del Sistema, vía de impugnación, recertificación y reapertura, y puente de entradas verificadas al Capítulo Once (todo en la Parte C). Bajo el pilar de **supervisión** de la Tétrada, SAC es uno de varios procesos de auditoría especialmente amplios y de gran importancia; los mínimos de auditoría siguen bajo el **Artículo XVI** (*Auditoría, transparencia y verificación independiente*) y la [Auditabilidad](definitions/transparency_and_audit.md#auditability) del Capítulo Cinco.
 > - **Titular de la base de verificación:** el [Capítulo Cuatro — Carga de la prueba, trazabilidad y verificación](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (dentro de los Capítulos Dos a Cuatro) es titular de la asignación de la carga, las pruebas de cumplimiento, la trazabilidad de las definiciones, la observabilidad y la verificación limitada por la seguridad. El Capítulo Nueve **aplica** esa disciplina a los Registros de Certificación del Sistema; **no** vuelve a enunciar las secciones **1** a **5** del Capítulo Cuatro.
 > - **Sede de auditoría (no se traslada aquí):** el **Artículo XVI** (*Auditoría, transparencia y verificación independiente*), **Def.O1** (*Transparencia, auditabilidad y verificación*) y **CJS-5.110 §3 y CJS-5.115 §3** (*Sede del proceso de auditoría*)–**CJS-5.110 §5** son titulares de los mínimos de auditoría y los términos operativos. El Capítulo Nueve lleva a cabo un proceso de auditoría SAC especialmente amplio que debe satisfacer esos mínimos; no es titular de todas las auditorías.
-> - **Titular de implementación:** el tratamiento por clase del sistema, CS-6.345 (*Ciclo de vida del sistema*) y los detalles del proceso del foro en los archivos de implementación designados deben ser coherentes con el Capítulo Nueve y pueden ser más estrictos cuando el corpus ya incluya una regla de [Máximo efecto protector](../../core_05.045_band_integrative.md#fullest-protective-effect).
+> - **Titular de implementación:** el tratamiento por clase del sistema, CS-6.345 (*Ciclo de vida del sistema*) y los detalles del proceso del foro en los archivos de implementación designados deben ser coherentes con el Capítulo Nueve y pueden ser más estrictos cuando el corpus ya incluya una regla de [Máximo efecto protector](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
 > - **Regla contra el traslado:** la Parte A no vuelve a enunciar las definiciones canónicas del Capítulo Cinco, la disciplina contra la evasión del Capítulo Tres (véase [Parte C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)), la medición de contribución o posición del Capítulo Doce ni los efectos sobre la posición del Capítulo Trece. **[Parte C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** establece el puente hacia la posición.
 >
 > **Fuentes previas:** definiciones del Capítulo Cinco; registro, verificación, carga y trazabilidad de definiciones a resultados de los Capítulos Dos a Cuatro; y el [Capítulo Ocho](core_07_functional_independence_segregation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), cuyo requisito de separación de funciones rige cada acto de certificación materialmente vinculante.
@@ -53,18 +53,18 @@ El **Capítulo Nueve, Parte A**, es el titular constitucional de la **evaluació
 
 - Fuentes previas:
   - [Preámbulo — registro de titulares constitucionales](core_00_preamble.md#4-principles-definitions-and-rights) y
-  - [Jerarquía interna y pila de autoridad](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Jerarquía interna y pila de autoridad](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Tétrada Constitucional](core_00_preamble.md#constitutional-tetrad);
   - [Dos Fines Constitucionales](core_00_preamble.md#two-constitutional-aims);
   - [interés material](core_00_preamble.md#material-stake);
-  - [Proporcionalidad](core_05_band_accountability.md#proportionality) y
-  - [Equidad sustantiva](core_05_band_participation.md#substantive-fairness) (Capítulo Cinco); familia de medición de Participación (*voz, acceso y vías de impugnación*);
+  - [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality) y
+  - [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness) (Capítulo Cinco); familia de medición de Participación (*voz, acceso y vías de impugnación*);
   - [Capítulo Uno §16 Mayordomía en profundidad](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [Capítulo Uno §12 Requisito de evaluación sistémica](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*enfoque de evaluación integral del sistema en la capa de principios, no de un solo aspecto*); Capítulos Dos a Cuatro;
   - [Capítulo Cinco](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*definiciones canónicas*);
   - [Capítulo Ocho §2 Requisito constitucional de cuatro puestos](core_07_functional_independence_segregation_of_duties.md#2-four-seat-constitutional-requirement) (8.000 §2);
-  - [Certificación de Alineación del Sistema](core_05_band_continuity.md#system-alignment-certification) (término canónico del Capítulo Cinco; sigla abreviada no operativa **SAC**);
-  - [Registro de Certificación del Sistema](core_05_band_continuity.md#system-certification-record) (significado del Capítulo Cinco).
+  - [Certificación de Alineación del Sistema](definitions/system_certification.md#system-alignment-certification) (término canónico del Capítulo Cinco; sigla abreviada no operativa **SAC**);
+  - [Registro de Certificación del Sistema](definitions/system_certification.md#system-certification-record) (significado del Capítulo Cinco).
 - Desarrollos posteriores:
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*);
   - [Parte C §10](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) (9.010 §10) (*impugnar una certificación*); y
@@ -94,7 +94,7 @@ El **Capítulo Nueve, Parte A**, es el titular constitucional de la **evaluació
   - **CS-6.345** (*Ciclo de vida del sistema*);
   - **CF-15.415** (*Operaciones de enrutamiento, transferencia, preguntas para resolución y tratamiento de representantes*) y
   - **CF-15.425** (*Salvaguardias de integridad, operaciones contra la captura y apoyo contra la autoevaluación*); **Artículo XVI** (*Auditoría, transparencia y verificación independiente*) y
-  - [Auditabilidad](core_05_band_oversight.md#auditability) (*mínimos de auditoría: SAC es uno de varios procesos de auditoría especialmente amplios bajo la supervisión, no la única sede de auditoría*); **CJS-5.110 §3 (*Supervisión: términos de auditabilidad y reconstruibilidad (anexo)*) y CJS-5.115 §3** (*Sede del proceso de auditoría*)–
+  - [Auditabilidad](definitions/transparency_and_audit.md#auditability) (*mínimos de auditoría: SAC es uno de varios procesos de auditoría especialmente amplios bajo la supervisión, no la única sede de auditoría*); **CJS-5.110 §3 (*Supervisión: términos de auditabilidad y reconstruibilidad (anexo)*) y CJS-5.115 §3** (*Sede del proceso de auditoría*)–
   - **CJS-5.110 §5** (*Supervisión: términos de verificación independiente e integridad de las afirmaciones*).
 
 </details>
@@ -107,12 +107,12 @@ El **Capítulo Nueve, Parte A**, es el titular constitucional de la **evaluació
 
 - Una certificación no es un índice de popularidad, un pase permanente ni una forma de eludir la revisión de derechos.
 - Es una declaración sujeta a plazo e impugnación sobre lo que se sabe ahora acerca de la alineación del sistema.
-- Bajo el pilar de **supervisión** de la Tétrada, la supervisión exige auditorías; la certificación de alineación del sistema es uno de varios procesos de auditoría especialmente amplios y de gran importancia, no la única sede de auditoría (**Artículo XVI** (*Auditoría, transparencia y verificación independiente*), [Auditabilidad](core_05_band_oversight.md#auditability)).
+- Bajo el pilar de **supervisión** de la Tétrada, la supervisión exige auditorías; la certificación de alineación del sistema es uno de varios procesos de auditoría especialmente amplios y de gran importancia, no la única sede de auditoría (**Artículo XVI** (*Auditoría, transparencia y verificación independiente*), [Auditabilidad](definitions/transparency_and_audit.md#auditability)).
 
 La certificación implementa los [Dos Fines Constitucionales](core_00_preamble.md#two-constitutional-aims) mediante la [Tétrada Constitucional](core_00_preamble.md#constitutional-tetrad):
 
 - **[Florecimiento](core_00_preamble.md#flourishing)** — la certificación verifica que certificar o mantener la confianza no anule inadvertidamente los Pisos de Derechos ni impida la participación justa en la vida pertinente para la Constitución;
-- **[Continuidad](core_00_preamble.md#continuity)** — la certificación verifica un suministro duradero y no regresivo que sostenga, en vez de agotar, los sistemas naturales saludables ([Integridad Ecológica](core_05_band_continuity.md#ecological-integrity), incluida la [Capacidad de Recuperación Ecológica](core_05_band_continuity.md#ecological-recovery-capacity)), y una recertificación escalada por clase del sistema cuando sistemas compartidos condicionen o sostengan el suministro;
+- **[Continuidad](core_00_preamble.md#continuity)** — la certificación verifica un suministro duradero y no regresivo que sostenga, en vez de agotar, los sistemas naturales saludables ([Integridad Ecológica](definitions/ecology_and_sustainability.md#ecological-integrity), incluida la [Capacidad de Recuperación Ecológica](definitions/ecology_and_sustainability.md#ecological-recovery-capacity)), y una recertificación escalada por clase del sistema cuando sistemas compartidos condicionen o sostengan el suministro;
 - **Participación** — los seres sintientes y las comunidades afectados pueden entender, impugnar y participar en las vías de revisión que les importan;
 - **Supervisión** — los registros, pruebas y supuestos son suficientemente visibles y auditables para una comprobación independiente; la propia certificación es uno de varios procesos de auditoría especialmente amplios bajo ese deber de supervisión;
 - **Rendición de cuentas** — los defectos, la clasificación errónea y las operaciones que anulan los pisos se remiten a reparación, condiciones de certificación, retirada o aportaciones a la posición cuando los hechos lo justifiquen;
@@ -122,7 +122,7 @@ La certificación implementa los [Dos Fines Constitucionales](core_00_preamble.m
 
 #### 1.1 La certificación como proceso de auditoría, escalado por clase del sistema
 
-Como mecanismo de supervisión, la certificación es uno de varios procesos de auditoría especialmente amplios bajo [Auditabilidad](core_05_band_oversight.md#auditability) y el **Artículo XVI** (*Auditoría, transparencia y verificación independiente*):
+Como mecanismo de supervisión, la certificación es uno de varios procesos de auditoría especialmente amplios bajo [Auditabilidad](definitions/transparency_and_audit.md#auditability) y el **Artículo XVI** (*Auditoría, transparencia y verificación independiente*):
 
 - Está supervisada por un foro, abarca varios ámbitos y concede una condición.
 - Puede integrar los resultados de modos de auditoría relacionados, pero no los absorbe ni los sustituye. Cada uno conserva su titular, identificado en el [mapa de modos de auditoría relacionados](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map) de la sede del proceso de auditoría:
@@ -134,7 +134,7 @@ Como mecanismo de supervisión, la certificación es uno de varios procesos de a
   - verificación de afirmaciones bajo **CJS-5.110 §5** (*Supervisión: términos de verificación independiente e integridad de las afirmaciones*).
 - Cualquiera de estas evaluaciones puede realizarse por separado, sin pasar por la certificación. La certificación no las sustituye.
 
-La profundidad de la certificación, la carga de registro, el intervalo de certificación, la revisión por las partes interesadas y las vías de impugnación deben escalar con el [interés material](core_00_preamble.md#material-stake), conforme a la [Proporcionalidad](core_05_band_accountability.md#proportionality):
+La profundidad de la certificación, la carga de registro, el intervalo de certificación, la revisión por las partes interesadas y las vías de impugnación deben escalar con el [interés material](core_00_preamble.md#material-stake), conforme a la [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality):
 
 - Los sistemas de mayor impacto, dependencia y riesgo requieren pruebas más sólidas, registros más claros y una participación más viable, incluida la accesibilidad sustantiva, aportaciones de las partes interesadas y vías de impugnación acordes con quienes dependen del sistema.
 - Las clases inferiores de sistemas y los alcances acotados siguen requiriendo clasificación honesta y garantías proporcionales; no quedan exentos de obligaciones materiales cuando existen efectos externos.
@@ -262,14 +262,14 @@ flowchart TB
 
 - Fuentes previas:
   - [§1](#1-purpose-and-role) (*propósito y función*); Materialidad integrativa (
-  - [Materialidad](../../core_05.050_band_oversight.md#materiality)) (*Materialidad*);
+  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality)) (*Materialidad*);
   - [Tétrada Constitucional](core_00_preamble.md#constitutional-tetrad);
   - [Dos Fines Constitucionales](core_00_preamble.md#two-constitutional-aims);
-  - [Impacto material](core_05_band_oversight.md#material-impact),
-  - [Dependencia](core_05_band_continuity.md#dependency),
-  - [Riesgo](core_05_band_continuity.md#risk),
-  - [Límites del sistema](core_05_band_continuity.md#system-boundaries), y
-  - [Carta Constitutiva del Sistema](core_05_band_continuity.md#system-charter) (Capítulo Cinco);
+  - [Impacto material](definitions/materiality_and_scrutiny.md#material-impact),
+  - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency),
+  - [Riesgo](definitions/safety_resilience_emergency.md#risk),
+  - [Límites del sistema](definitions/systems_institutions_charters.md#system-boundaries), y
+  - [Carta Constitutiva del Sistema](definitions/systems_institutions_charters.md#system-charter) (Capítulo Cinco);
   - [Capítulo Uno §12 Requisito de evaluación sistémica](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12); **Artículo III-A** (*Supervivencia*) y **Artículo IV-A** (*Suministro del Piso de Derechos cuando la clasificación condiciona el acceso*); **Artículo V-A** (*Transparencia del mapeo de dependencias y de los flujos de recursos*) y **Artículo V-B** (*asignación de recursos y mayordomía de dependencias cuando la certificación condiciona la dependencia de infraestructuras compartidas*).
 - Desarrollos posteriores:
   - [§2.1](#21-certification-recertification-and-defects) (*condición de certificación, recertificación y defectos*);
@@ -291,7 +291,7 @@ flowchart TB
   - [Parte C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*compuerta de entradas verificadas*);
   - [Parte B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*desviación de clasificación y desencadenantes de reclasificación*).
 - Leer junto con:
-  - [Registro de Clasificación del Sistema](core_05_band_continuity.md#system-classification-record);
+  - [Registro de Clasificación del Sistema](definitions/system_certification.md#system-classification-record);
   - **[CS-9.305](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-part-a-system-classification-machinery) (*Mecanismo de clasificación de sistemas*) y [CS-9.310 — Clasificaciones de impacto de sistemas](../../corpus_systems/cs_09.310_system_impact_classifications.md#cs-9310-part-b-system-impact-classifications)**, incluido **
   - [CS-9.305 §3.5 requisito de reclasificación](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)** (*requisito de reclasificación*: desencadenantes, profundidad de evaluación escalada por clase del sistema y puente de verificación SAC) e **
   - [CS-9.305 §7](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-7-classification-governance-disclosure-and-challenge)** (*Gobernanza, divulgación e impugnación de la clasificación*: deberes de gobernanza del Registro de Clasificación del Sistema y el puente SAC);
@@ -326,10 +326,10 @@ Esta sección establece lo que la certificación debe verificar:
   - que la clasificación se determine por el comportamiento e impacto reales del sistema, y no por:
     - la intención declarada;
     - el alcance nominal;
-    - solo el texto de la [Carta Constitutiva del Sistema](core_05_band_continuity.md#system-charter); o
+    - solo el texto de la [Carta Constitutiva del Sistema](definitions/systems_institutions_charters.md#system-charter); o
     - solo la autodescripción;
   - que se haya vuelto a comprobar la clase del sistema conforme al **[requisito de reclasificación de CS-9.305 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)** siempre que un cambio importante lo haya requerido; y
-  - que el [Registro de Clasificación del Sistema](core_05_band_continuity.md#system-classification-record) muestre la **clase más alta aplicable** en las condiciones actuales.
+  - que el [Registro de Clasificación del Sistema](definitions/system_certification.md#system-classification-record) muestre la **clase más alta aplicable** en las condiciones actuales.
 - **Pruebas de garantía y regresión:**
   - que el nivel de garantía escalado por clase del sistema, la robustez de la infraestructura y la cobertura de regresión correspondan a la clase asignada conforme a:
     - CS-9.305 (*Mecanismo de clasificación de sistemas*) y CS-9.310 (*Clasificaciones de impacto de sistemas*); y
@@ -402,11 +402,11 @@ Los requisitos de participación y proporcionalidad se escalan de la misma maner
 
 #### 2.3 Certificación piloto
 
-Un **[piloto](core_05_band_continuity.md#pilot)** es una [entrada en operación](core_05_band_continuity.md#go-live), por lo que requiere su propia certificación antes de empezar, conforme a la regla de entrada en operación de [Parte B §7.1 Condición de entrada en operación](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
+Un **[piloto](definitions/system_certification.md#pilot)** es una [entrada en operación](definitions/system_certification.md#go-live), por lo que requiere su propia certificación antes de empezar, conforme a la regla de entrada en operación de [Parte B §7.1 Condición de entrada en operación](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
 
 - Se espera que un sistema de cualquier clase realice un piloto antes del despliegue completo; si no lo hace, debe dejar constancia de los motivos.
 - El piloto sigue necesitando una clasificación honesta y todas las evaluaciones cuyos desencadenantes se activen; su alcance, población y duración deben indicarse en el registro.
-- Se evalúa en su propio registro, con una profundidad escalada según su clase y su grado de sustituibilidad: si existe una alternativa viable para los seres sintientes a quienes afectaría o que dependerían de él, y a qué costo, demora y pérdida de función (véase [Dependencia](core_05_band_continuity.md#dependency)).
+- Se evalúa en su propio registro, con una profundidad escalada según su clase y su grado de sustituibilidad: si existe una alternativa viable para los seres sintientes a quienes afectaría o que dependerían de él, y a qué costo, demora y pérdida de función (véase [Dependencia](definitions/efficiency_capacity_dependency.md#dependency)).
   - Cuanto más fácil sea sustituir el sistema y menor sea su clase, más ligera podrá ser la evaluación del piloto.
   - Un piloto de un sistema difícil de sustituir se evalúa con la profundidad que su clase exigiría en un despliegue completo.
 
@@ -439,13 +439,13 @@ Un **[piloto](core_05_band_continuity.md#pilot)** es una [entrada en operación]
   - [Capítulo Uno §7.4 Descontinuación voluntaria, aut modificación importante y derechos de salida](core_01_a_values_principles.md#74-voluntary-discontinuation-and-exit-rights) (1.000 §7.4);
   - [Capítulo Uno §7.2 Reunión, organización colectiva y formación institucional](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2); **Artículo XVI** (*Auditoría, transparencia y verificación independiente*) cuando estén materialmente en juego los Pisos de Derechos de auditoría, transparencia o verificación independiente; familia de medición de Continuidad (
   - [§3.2](#32-systemic-scope-and-risk-factors) — resiliencia, reversibilidad y riesgo sistémico);
-  - [Evaluación del riesgo](core_05_band_continuity.md#risk-evaluation);
-  - [Divulgación de riesgos](core_05_band_oversight.md#risk-disclosure);
-  - [Divulgación pública de referencia para la supervisión](core_05_band_oversight.md#public-oversight-baseline-disclosure); familia de medición de Participación (
+  - [Evaluación del riesgo](definitions/safety_resilience_emergency.md#risk-evaluation);
+  - [Divulgación de riesgos](definitions/transparency_and_audit.md#risk-disclosure);
+  - [Divulgación pública de referencia para la supervisión](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); familia de medición de Participación (
   - [§4.1](#41-privacy-informational-joint-invocation) — privacidad y mayordomía de datos); familia de medición de Rendición de cuentas (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — alineación de incentivos e impugnabilidad de mercado);
-  - [Límites del sistema](core_05_band_continuity.md#system-boundaries);
-  - [Carta Constitutiva del Sistema](core_05_band_continuity.md#system-charter).
+  - [Límites del sistema](definitions/systems_institutions_charters.md#system-boundaries);
+  - [Carta Constitutiva del Sistema](definitions/systems_institutions_charters.md#system-charter).
 - Subsecciones:
   - [§3.1](#31-governance-incentive-and-contestability-discipline) hasta
   - [§3.4](#34-data-types-and-handling-evaluation) (*siempre: gobernanza, factores sistémicos, horizonte temporal, y tipos y tratamiento de datos*). La Fase II continúa en
@@ -508,7 +508,7 @@ Para evaluar la gobernanza, los incentivos y la impugnabilidad, la certificació
 - **[Capítulo Quince §5 Funciones autorizadas, desarrollo de competencias y contribución](core_12_governance.md#5-authorized-roles-competency-development-and-contribution)** y **[CS-15.305 — Mayordomía de sistemas críticos](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-critical-system-stewardship)** — requisitos operativos de definición de funciones, competencias y trazabilidad cuando sean materiales;
 - **[Artículo XVI: Auditoría, transparencia y verificación independiente](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)** cuando estén materialmente en juego los Pisos de Derechos de auditoría, transparencia o verificación independiente.
 
-**Hechos institucionales.** Esta sección examina la gobernanza y los incentivos del operador o responsable del sistema. Si ese operador o responsable es una [Institución](core_05_band_continuity.md#institution), esos hechos se registran una sola vez, en su Registro de Certificación Institucional, y no se repiten para cada sistema que opera. Los siguientes hechos sobre la Institución pueden incorporarse mediante un enlace a su registro vigente conforme a [Capítulo Diez §3 Evaluación de certificación de toda la Institución](core_10.000_institutional_alignment_certification.md#3-whole-institution-certification-evaluation):
+**Hechos institucionales.** Esta sección examina la gobernanza y los incentivos del operador o responsable del sistema. Si ese operador o responsable es una [Institución](definitions/systems_institutions_charters.md#institution), esos hechos se registran una sola vez, en su Registro de Certificación Institucional, y no se repiten para cada sistema que opera. Los siguientes hechos sobre la Institución pueden incorporarse mediante un enlace a su registro vigente conforme a [Capítulo Diez §3 Evaluación de certificación de toda la Institución](core_10.000_institutional_alignment_certification.md#3-whole-institution-certification-evaluation):
 
 - su propia gobernanza;
 - sus oficinas sujetas a rendición de cuentas; y
@@ -529,7 +529,7 @@ La gobernanza, los incentivos y la impugnabilidad propios del sistema siguen eva
 - las funciones asignadas de mayordomía, gobernanza y rendición de cuentas, y quién ejerce la autoridad material y responde por qué; y
 - los hechos institucionales utilizados, incluida su gobernanza, oficinas responsables y estructuras de recompensa.
 
-Se publica mediante el [Registro de Certificación del Sistema](core_05_band_continuity.md#system-certification-record), con la fidelidad de referencia pública y conforme a las reglas de sustitución y reserva de **[CS-6.305 §7 Referencia del Tipo O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. Para los sistemas de **Clase A**, **Clase B** y **Clase C**, también forma parte de la [Divulgación pública de referencia para la supervisión](core_05_band_oversight.md#public-oversight-baseline-disclosure), y [§3.4.1 Divulgación de referencia del Tipo O](#341-type-o-baseline-disclosure) verifica que se publique efectivamente.
+Se publica mediante el [Registro de Certificación del Sistema](definitions/system_certification.md#system-certification-record), con la fidelidad de referencia pública y conforme a las reglas de sustitución y reserva de **[CS-6.305 §7 Referencia del Tipo O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. Para los sistemas de **Clase A**, **Clase B** y **Clase C**, también forma parte de la [Divulgación pública de referencia para la supervisión](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure), y [§3.4.1 Divulgación de referencia del Tipo O](#341-type-o-baseline-disclosure) verifica que se publique efectivamente.
 
 Para los sistemas de **Clase L** y **Clase P** no se aplica la Divulgación pública de referencia para la supervisión completa, pero estos datos de certificación siguen siendo **Tipo O**. El nivel de detalle se ajusta al deber de transparencia de la clase del sistema conforme a [CS-9.310 §8.6 Intensidad de deberes escalados](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity). Si un sistema de Clase L o P se reclasifica como Clase C o superior, la referencia completa se aplica desde la reclasificación.
 
@@ -539,7 +539,7 @@ Para los sistemas de **Clase L** y **Clase P** no se aplica la Divulgación púb
 Las evaluaciones de certificación deben considerar:
 
 - **Daños a gran escala:**
-  - **capacidad de recuperación ecológica** — si el sistema podría dañar la [Capacidad de Recuperación Ecológica](core_05_band_continuity.md#ecological-recovery-capacity) de cualquier ecosistema natural, a cualquier escala, hasta impedir que se regenere tras el daño;
+  - **capacidad de recuperación ecológica** — si el sistema podría dañar la [Capacidad de Recuperación Ecológica](definitions/ecology_and_sustainability.md#ecological-recovery-capacity) de cualquier ecosistema natural, a cualquier escala, hasta impedir que se regenere tras el daño;
   - **riesgos existenciales** — resultados que podrían amenazar la supervivencia de los seres sintientes a escala civilizatoria;
 - **Cómo se extienden y acumulan los efectos:**
   - **relaciones de dependencia y efectos en cascada** — qué falla en etapas posteriores cuando se rompe algo anterior;
@@ -547,17 +547,17 @@ Las evaluaciones de certificación deben considerar:
   - **impactos tardíos, acumulativos y probabilísticos** — daños que aparecen más tarde, se acumulan o dependen del azar;
 - **Cómo podría usarse indebidamente o definirse mal el alcance del sistema:**
   - **condiciones adversariales y potencial de uso indebido** — cómo podrían explotar el sistema actores maliciosos o abusos previsibles;
-  - **alcance de la carta constitutiva frente a límites funcionales** — si la [Carta Constitutiva del Sistema](core_05_band_continuity.md#system-charter) rectora, cuando exista o sea obligatoria, coincide con los [Límites del Sistema](core_05_band_continuity.md#system-boundaries) observados, y si el alcance declarado subestima el impacto material o la dependencia.
+  - **alcance de la carta constitutiva frente a límites funcionales** — si la [Carta Constitutiva del Sistema](definitions/systems_institutions_charters.md#system-charter) rectora, cuando exista o sea obligatoria, coincide con los [Límites del Sistema](definitions/systems_institutions_charters.md#system-boundaries) observados, y si el alcance declarado subestima el impacto material o la dependencia.
 
 <a id="321-risk-evaluation-and-disclosure-bridge"></a>
 ##### 3.2.1 Puente de evaluación y divulgación de riesgos
 
-Cuando el [Riesgo](core_05_band_continuity.md#risk) sistémico esté dentro del alcance conforme a los factores anteriores, la certificación debe verificar ambas partes del par del Capítulo Cinco, sin inventar una categoría de registro de divulgación de riesgos con nombre propio:
+Cuando el [Riesgo](definitions/safety_resilience_emergency.md#risk) sistémico esté dentro del alcance conforme a los factores anteriores, la certificación debe verificar ambas partes del par del Capítulo Cinco, sin inventar una categoría de registro de divulgación de riesgos con nombre propio:
 
-- **[Evaluación del riesgo](core_05_band_continuity.md#risk-evaluation)** — si realmente se evaluó el riesgo sistémico:
-  - en las condiciones pertinentes (dependencia, horizontes temporales y [condiciones adversariales, escaladas y explotadas](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)); y
+- **[Evaluación del riesgo](definitions/safety_resilience_emergency.md#risk-evaluation)** — si realmente se evaluó el riesgo sistémico:
+  - en las condiciones pertinentes (dependencia, horizontes temporales y [condiciones adversariales, escaladas y explotadas](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)); y
   - a un nivel adecuado a la clase del sistema y al [interés material](core_00_preamble.md#material-stake).
-- **[Divulgación de riesgos](core_05_band_oversight.md#risk-disclosure)** — si el riesgo evaluado:
+- **[Divulgación de riesgos](definitions/transparency_and_audit.md#risk-disclosure)** — si el riesgo evaluado:
   - llegó a los seres sintientes que lo necesitan; y
   - les llegó a tiempo para entenderlo, impugnarlo y actuar.
 
@@ -573,7 +573,7 @@ Una nota interna, un apéndice escondido, una lista de comprobación o una decla
 
 Cada una de las situaciones siguientes debe tratarse como defecto de certificación:
 
-- no divulgar el riesgo sistémico evaluado a quienes lo necesitan cuando lo exijan la [Transparencia](core_05_band_oversight.md#transparency) o la [Seguridad (restricción constitucional)](../../core_05.040_band_continuity.md#safety-constitutional-constraint); o
+- no divulgar el riesgo sistémico evaluado a quienes lo necesitan cuando lo exijan la [Transparencia](definitions/transparency_and_audit.md#transparency) o la [Seguridad (restricción constitucional)](../../core_05.040_band_continuity.md#safety-constitutional-constraint); o
 - aprobar la confianza continuada en el sistema mientras se dejan sin documentar, divulgar y atender riesgos conocidos.
 
 Sus consecuencias se establecen en [§7 Resultados de certificación](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes).
@@ -619,8 +619,8 @@ No es aceptable perseguir resultados inmediatos si cabe esperar razonablemente q
   - **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*Tipos y tratamiento de información*) y [CS-6.310 — Clasificaciones de datos](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)** (incluidos **
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*Gobernanza de reclasificación y ciclo de vida*) y **
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** (*Gobernanza del Registro de Tipos de Datos del Sistema*));
-  - [Registro de Tipos de Datos del Sistema](core_05_band_continuity.md#system-data-types-record);
-  - [Divulgación pública de referencia para la supervisión](core_05_band_oversight.md#public-oversight-baseline-disclosure);
+  - [Registro de Tipos de Datos del Sistema](definitions/system_certification.md#system-data-types-record);
+  - [Divulgación pública de referencia para la supervisión](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure);
   - **CJS-5.130 §18** (*términos de retención de datos e integridad del ciclo de vida*),
   - **CJS-5.130 §21** (*términos de robustez adversarial y resistencia al abuso*), y
   - **CJS-5.130 §17** (*términos de interoperabilidad, portabilidad e integridad de salida*) cuando sean materialmente aplicables;
@@ -646,7 +646,7 @@ La certificación de alineación del sistema debe evaluar **los tipos y el trata
 - las definiciones canónicas de los tipos de información;
 - las reglas de tratamiento y los requisitos de separación;
 - los detalles del ciclo de vida; y
-- el [Registro de Tipos de Datos del Sistema](core_05_band_continuity.md#system-data-types-record), que es permanente.
+- el [Registro de Tipos de Datos del Sistema](definitions/system_certification.md#system-data-types-record), que es permanente.
 
 **Requisito de evaluación.** El proceso de certificación debe determinar si el sistema:
 
@@ -658,17 +658,17 @@ La evaluación debe reflejar el efecto funcional, no solo la etiqueta, el format
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 Divulgación de referencia del Tipo O
 
-Cuando se aplique la **[referencia del Tipo O de CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**, la certificación también debe verificar que la [Divulgación pública de referencia para la supervisión](core_05_band_oversight.md#public-oversight-baseline-disclosure) (**Tipo O**) publicada cubra el **alcance certificado**, determinado a partir de:
+Cuando se aplique la **[referencia del Tipo O de CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**, la certificación también debe verificar que la [Divulgación pública de referencia para la supervisión](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) (**Tipo O**) publicada cubra el **alcance certificado**, determinado a partir de:
 
-- la [Carta Constitutiva del Sistema](core_05_band_continuity.md#system-charter) rectora;
+- la [Carta Constitutiva del Sistema](definitions/systems_institutions_charters.md#system-charter) rectora;
 - la clase del sistema asignada; y
-- los [Límites del Sistema](core_05_band_continuity.md#system-boundaries) observados.
+- los [Límites del Sistema](definitions/systems_institutions_charters.md#system-boundaries) observados.
 
 Esa cobertura debe incluir los hallazgos sobre gobernanza, incentivos e impugnabilidad, y las funciones asignadas conforme a [§3.1 Disciplina de gobernanza, incentivos e impugnabilidad](#31-governance-incentive-and-contestability-discipline).
 
 Para todas las clases de sistemas, incluidas la Clase L y la Clase P, la certificación también debe verificar que el Registro de Certificación del Sistema se publique como datos de certificación **Tipo O** conforme a [CS-6.310 Parte B §9.3 Tipo O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data). Publicarlo no exige la Divulgación pública de referencia para la supervisión completa fuera de las Clases A, B y C.
 
-La divulgación de los riesgos evaluados también puede contar para esta referencia cuando haya riesgo sistémico. El derecho público de referencia es más amplio que la certificación y no exige un registro separado junto al [Registro de Clasificación del Sistema](core_05_band_continuity.md#system-classification-record) o al [Registro de Tipos de Datos del Sistema](core_05_band_continuity.md#system-data-types-record).
+La divulgación de los riesgos evaluados también puede contar para esta referencia cuando haya riesgo sistémico. El derecho público de referencia es más amplio que la certificación y no exige un registro separado junto al [Registro de Clasificación del Sistema](definitions/system_certification.md#system-classification-record) o al [Registro de Tipos de Datos del Sistema](definitions/system_certification.md#system-data-types-record).
 
 Cada reserva justificada debe ir acompañada de la mejor alternativa pública razonablemente posible ([§3.4.5 Garantía de infraestructura escalada por clase del sistema](#345-system-class-scaled-infrastructure-assurance) ofrece ejemplos). El Capítulo Cinco es titular del término; CS-6.305 (*Tipos y tratamiento de información*) y CS-6.310 (*Clasificaciones de datos*) son titulares del contenido de referencia y de los mecanismos de divulgación.
 
@@ -677,7 +677,7 @@ Cada reserva justificada debe ir acompañada de la mejor alternativa pública ra
 
 La certificación debe someter el tratamiento de datos a la siguiente disciplina de privacidad:
 
-- *Tipos H, I, N, S e Y.* Para los datos **Tipo H**, **Tipo I**, **Tipo N**, **Tipo S** y **Tipo Y**, la certificación debe verificar que el tratamiento satisfaga las [fuentes de privacidad](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) que cada tipo identifica en **CS-6.305 (*Tipos y tratamiento de información*) y CS-6.310** (*Clasificaciones de datos*), incluidas la [Necesidad](core_05_band_accountability.md#necessity), la [Proporcionalidad](core_05_band_accountability.md#proportionality), la minimización y el consentimiento u otra autoridad suficiente.
+- *Tipos H, I, N, S e Y.* Para los datos **Tipo H**, **Tipo I**, **Tipo N**, **Tipo S** y **Tipo Y**, la certificación debe verificar que el tratamiento satisfaga las [fuentes de privacidad](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) que cada tipo identifica en **CS-6.305 (*Tipos y tratamiento de información*) y CS-6.310** (*Clasificaciones de datos*), incluidas la [Necesidad](definitions/harm_and_proportionality.md#necessity), la [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality), la minimización y el consentimiento u otra autoridad suficiente.
 - *Invocación conjunta.* Cuando haya implicación de más de un ámbito de privacidad, también se aplica [§4.1 Invocación conjunta de la privacidad (informacional)](#41-privacy-informational-joint-invocation).
 - *Las etiquetas no bastan.* Una etiqueta correcta del tipo no demuestra por sí sola el cumplimiento de la privacidad.
 - *Tipos W, U y T.* Para las obras **Tipo W**, **Tipo U** y **Tipo T**, la certificación debe verificar que se respete el control de quien las creó, incluida:
@@ -780,7 +780,7 @@ Esta sección es la subfase **IIb** de la Fase II (Evaluar). Agrupa las evaluaci
 <details>
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-- Leer junto con: la [**Def.C3** (*Privacidad (informacional)* — encabezado de grupo entre pares)](core_05_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) del Capítulo Cinco y [Privacidad (informacional)](core_05_band_continuity.md#privacy-informational), la fuente principal del grupo, que son titulares del significado.
+- Leer junto con: la [**Def.C2** (*Privacidad (informacional)* — encabezado de grupo entre pares)](definitions/privacy_and_information.md#defc3-privacy-informational--peer-level-cluster-head) del Capítulo Cinco y [Privacidad (informacional)](definitions/privacy_and_information.md#privacy-informational), la fuente principal del grupo, que son titulares del significado.
 
 </details>
 
@@ -810,12 +810,12 @@ Cuando un asunto de certificación implique materialmente más de un ámbito de 
 
 **Lo que debe demostrar la certificación:**
 
-- *Habilitación de la participación.* La [Privacidad (informacional)](core_05_band_continuity.md#privacy-informational) permite la [Participación](core_05_apex_participation_leg.md#participation-constitutional) sustantiva. La certificación debe confirmar que las protecciones de privacidad que sostienen la voz, la deliberación, la asociación y la impugnación no se anulen mediante segmentación, lectura entre ámbitos o presión para exponer datos.
+- *Habilitación de la participación.* La [Privacidad (informacional)](definitions/privacy_and_information.md#privacy-informational) permite la [Participación](definitions/apex_participation_leg.md#participation-constitutional) sustantiva. La certificación debe confirmar que las protecciones de privacidad que sostienen la voz, la deliberación, la asociación y la impugnación no se anulen mediante segmentación, lectura entre ámbitos o presión para exponer datos.
 - *Tipos abiertos y accesibles a la auditoría.* Los mínimos operan en ambas direcciones:
   - el contenido personal, relacional o de estados internos incluido en material **Tipo E**, **Tipo G** o **Tipo O** conserva el tratamiento **H**, **I** o **N** que le corresponda;
   - un ámbito de privacidad no justifica por sí solo retener datos **Tipo O** o **Tipo E** más allá de las reservas acotadas permitidas por sus propias reglas; y
   - cuando proteger la privacidad de alguien y publicar lo que se debe al público entren realmente en conflicto, ninguna de las partes prevalece automáticamente: el conflicto se resuelve abiertamente y queda registrado conforme a [CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems) (*Referencia del Tipo O para sistemas de Clase A/B/C*).
-- *Pruebas sobre tipos de datos.* La certificación debe utilizar como prueba el [Registro de Tipos de Datos del Sistema](core_05_band_continuity.md#system-data-types-record), verificado conforme a [§3.4 Evaluación de tipos y tratamiento de datos](#34-data-types-and-handling-evaluation), para cada ámbito de privacidad alcanzado: los tipos dentro del alcance, su finalidad, destinatarios, fundamento y datos derivados. No se puede cerrar un ámbito de privacidad con un tratamiento que no conste en ese registro.
+- *Pruebas sobre tipos de datos.* La certificación debe utilizar como prueba el [Registro de Tipos de Datos del Sistema](definitions/system_certification.md#system-data-types-record), verificado conforme a [§3.4 Evaluación de tipos y tratamiento de datos](#34-data-types-and-handling-evaluation), para cada ámbito de privacidad alcanzado: los tipos dentro del alcance, su finalidad, destinatarios, fundamento y datos derivados. No se puede cerrar un ámbito de privacidad con un tratamiento que no conste en ese registro.
 
 <a id="42-voluntary-discontinuation-major-self-modification-and-exit-rights"></a>
 #### 4.2 Descontinuación voluntaria, automodificación importante y derechos de salida
@@ -882,7 +882,7 @@ Cuando un sistema de impacto material cumpla un desencadenante de la tabla sigui
 | **Artículo VI-C** (*No discriminación*) | clasifica, ordena, fija precios, condiciona el acceso, excluye o distribuye cargas y beneficios entre seres sintientes | [§5.4](#54-nondiscrimination-evaluation) |
 | **Artículo VI-D** (*Accesibilidad*) | condiciona la participación sustantiva en ámbitos pertinentes para la Constitución | [§5.5](#55-accessibility-evaluation) |
 | **Artículo XIII** (*Derecho a sistemas fiables y dignos de confianza*) | influye en la confianza de los seres sintientes en el comportamiento representado, los límites, riesgos, vías de impugnación o reparación | [§5.6](#56-trustworthiness-and-system-reliance-integrity-evaluation) |
-| **Artículo XIII-A** (*Nivel de referencia de fiabilidad y confianza*) y [**Condiciones Seguras**](core_05_band_continuity.md#safe-conditions) | suministra o condiciona el acceso a actividades productivas, o suministra, asigna, fija el precio, aloja o termina el acceso a Condiciones Seguras | [§2](#2-system-class-evaluation) y [§3](#3-whole-system-certification-evaluation); [§5.6](#56-trustworthiness-and-system-reliance-integrity-evaluation) cuando se active su desencadenante |
+| **Artículo XIII-A** (*Nivel de referencia de fiabilidad y confianza*) y [**Condiciones Seguras**](definitions/labor_and_economic_floor.md#safe-conditions) | suministra o condiciona el acceso a actividades productivas, o suministra, asigna, fija el precio, aloja o termina el acceso a Condiciones Seguras | [§2](#2-system-class-evaluation) y [§3](#3-whole-system-certification-evaluation); [§5.6](#56-trustworthiness-and-system-reliance-integrity-evaluation) cuando se active su desencadenante |
 
 Cada evaluación por ámbito de [§5.1 Evaluación de huella ecológica](#51-ecological-footprint-evaluation) a [§5.6 Evaluación de confiabilidad e integridad de la confianza en el sistema](#56-trustworthiness-and-system-reliance-integrity-evaluation):
 
@@ -900,7 +900,7 @@ Cada evaluación por ámbito:
 **Principios aplicables.** En cada evaluación por ámbito, quienes revisan deben comprobar que se cumpla lo siguiente, para que no se oculten cargas y defectos importantes:
 
 - [Capítulo Uno §15.1 Principio constitucional contra la elusión](core_01_b_interaction_interpretation.md#151-constitutional-no-bypass-principle) y [§15.1.1 Principio contra la segmentación](core_01_b_interaction_interpretation.md#1511-anti-segmentation-principle): el requisito sigue al acto, no a su etiqueta, titular o encuadre, y se juzga con pruebas comprobables;
-- [Integridad de los límites del sistema](core_05_band_continuity.md#system-boundary-integrity): los límites no se trazan para excluir impactos materiales;
+- [Integridad de los límites del sistema](definitions/systems_institutions_charters.md#system-boundary-integrity): los límites no se trazan para excluir impactos materiales;
 - [Capítulo Uno §5 Verdad](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), incluida la prohibición de informes selectivos; y
 - [Capítulo Uno §6 Confianza y confiabilidad](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity): no se respalda ni mantiene la confianza mientras problemas documentados amenacen la alineación o causen desalineación.
 
@@ -919,13 +919,13 @@ Cada evaluación por ámbito:
 - Fuentes previas:
   - [Parte C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*contenido del registro*);
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*); familia de medición de Continuidad (*la huella ecológica como medición constitucional*); **Artículo I-B** (*Huella ecológica y transparencia*);
-  - [Huella ecológica](core_05_band_continuity.md#ecological-footprint),
-  - [Impacto material](core_05_band_oversight.md#material-impact),
-  - [Dependencia](core_05_band_continuity.md#dependency),
-  - [Transparencia](core_05_band_oversight.md#transparency), y
-  - [Integridad epistémica](core_05_band_oversight.md#epistemic-integrity) (Capítulo Cinco);
-  - [Condiciones previas ambientales](core_05_band_continuity.md#environmental-preconditions) e
-  - [Integridad ecológica](core_05_band_continuity.md#ecological-integrity) cuando estén materialmente implicadas.
+  - [Huella ecológica](definitions/ecology_and_sustainability.md#ecological-footprint),
+  - [Impacto material](definitions/materiality_and_scrutiny.md#material-impact),
+  - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency),
+  - [Transparencia](definitions/transparency_and_audit.md#transparency), y
+  - [Integridad epistémica](definitions/truth_and_publication.md#epistemic-integrity) (Capítulo Cinco);
+  - [Condiciones previas ambientales](definitions/safety_resilience_emergency.md#environmental-preconditions) e
+  - [Integridad ecológica](definitions/ecology_and_sustainability.md#ecological-integrity) cuando estén materialmente implicadas.
 - Fuentes previas: Principios del Capítulo Uno
   - [§5 Verdad](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) (*los recuentos parciales son informes selectivos*),
   - [§9.1.1 Preservar, expandir y qué no cuenta](core_01_a_values_principles.md#911-preserve-expand-and-what-does-not-count), y
@@ -954,16 +954,16 @@ Cada evaluación por ámbito:
 <a id="511-scope-and-governing-rules"></a>
 ##### 5.1.1 Alcance y reglas rectoras
 
-La certificación de alineación del sistema debe evaluar la **huella ecológica** como parte de cada Registro de Certificación del Sistema con impacto material cuando las cargas ambientales atribuibles sean materiales conforme a [Huella ecológica](core_05_band_continuity.md#ecological-footprint) y al **Artículo I-B** (*Huella ecológica y transparencia*).
+La certificación de alineación del sistema debe evaluar la **huella ecológica** como parte de cada Registro de Certificación del Sistema con impacto material cuando las cargas ambientales atribuibles sean materiales conforme a [Huella ecológica](definitions/ecology_and_sustainability.md#ecological-footprint) y al **Artículo I-B** (*Huella ecológica y transparencia*).
 
 <a id="512-evaluation-requirement"></a>
 ##### 5.1.2 Requisito de evaluación
 
 El proceso de certificación debe determinar si los flujos ambientales atribuibles —energía, materiales, emisiones, calidad del aire, calidad del agua, uso del agua, uso del suelo y cargas relacionadas— están:
 
-- identificados a lo largo del ciclo de vida materialmente pertinente del sistema y sus relaciones de [Dependencia](core_05_band_continuity.md#dependency);
-- evaluados conforme al [Impacto material](core_05_band_oversight.md#material-impact); y
-- divulgados o reservados únicamente según permitan la [Transparencia](core_05_band_oversight.md#transparency), la [Integridad epistémica](core_05_band_oversight.md#epistemic-integrity) y las obligaciones de transparencia aplicables.
+- identificados a lo largo del ciclo de vida materialmente pertinente del sistema y sus relaciones de [Dependencia](definitions/efficiency_capacity_dependency.md#dependency);
+- evaluados conforme al [Impacto material](definitions/materiality_and_scrutiny.md#material-impact); y
+- divulgados o reservados únicamente según permitan la [Transparencia](definitions/transparency_and_audit.md#transparency), la [Integridad epistémica](definitions/truth_and_publication.md#epistemic-integrity) y las obligaciones de transparencia aplicables.
 
 Los principios de [§5 Evaluaciones del Piso de Derechos y por ámbito](#5-rights-floor-and-domain-evaluations) se aplican a esta evaluación, como a todas las evaluaciones por ámbito: debe reflejar el efecto funcional y los límites del sistema, no solo el alcance nominal, las etiquetas de mercadotecnia o un encuadre parcial del ciclo de vida. Cuando sea viable, quienes revisan también deben comparar los daños ambientales importantes del sistema con alternativas realistas.
 
@@ -991,15 +991,15 @@ Los principios y defectos de [§5](#5-rights-floor-and-domain-evaluations) (*Eva
 - Fuentes previas:
   - [Parte C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*contenido del registro*);
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*); familia de medición de Participación (*la agencia educativa como medición constitucional*); **Artículo IV** (*Derecho a una educación centrada en los seres sintientes*);
-  - [Agencia educativa](core_05_band_participation.md#educational-agency),
-  - [Agencia significativa](core_05_band_participation.md#meaningful-agency),
-  - [Encierro sistémico](core_05_band_continuity.md#systemic-lock-in),
-  - [Impugnabilidad](core_05_band_accountability.md#contestability),
-  - [Transparencia](core_05_band_oversight.md#transparency),
-  - [Auditabilidad](core_05_band_oversight.md#auditability),
-  - [Coacción y manipulación](core_05_band_participation.md#coercion-and-manipulation),
-  - [Materialidad](../../core_05.050_band_oversight.md#materiality), y
-  - [Dependencia](core_05_band_continuity.md#dependency) (Capítulo Cinco).
+  - [Agencia educativa](definitions/agency_consent_expression.md#educational-agency),
+  - [Agencia significativa](definitions/agency_consent_expression.md#meaningful-agency),
+  - [Encierro sistémico](definitions/systems_institutions_charters.md#systemic-lock-in),
+  - [Impugnabilidad](definitions/accountability_and_redress.md#contestability),
+  - [Transparencia](definitions/transparency_and_audit.md#transparency),
+  - [Auditabilidad](definitions/transparency_and_audit.md#auditability),
+  - [Coacción y manipulación](definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality), y
+  - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency) (Capítulo Cinco).
 - Fuentes previas: Principios del Capítulo Uno
   - [§3.1 Equidad](core_01_a_values_principles.md#31-fairness) (en especial [§3.1.1 Acceso y oportunidad](core_01_a_values_principles.md#311-access-and-opportunity)),
   - [§7 Libertad](core_01_a_values_principles.md#7-freedom-bounded-agency),
@@ -1034,7 +1034,7 @@ Cuando se active el desencadenante de materialidad, la certificación debe evalu
 
 - **Artículo IV** (*Derecho a una educación centrada en los seres sintientes*);
 - **Artículo IV-C** (*Aprendizaje permanente y adaptativo e impugnabilidad*); y
-- [Agencia educativa](core_05_band_participation.md#educational-agency).
+- [Agencia educativa](definitions/agency_consent_expression.md#educational-agency).
 
 Esta sección no establece las reglas del funcionamiento de la educación. Otros documentos que pueden incorporarse rigen las decisiones sobre qué enseñar, qué credenciales existen, cómo se califica el trabajo y cómo se financian las escuelas; la certificación no elige un programa de estudios, un formato de credenciales ni un método de calificación.
 
@@ -1043,7 +1043,7 @@ Esta sección no establece las reglas del funcionamiento de la educación. Otros
 
 La certificación debe comprobar si las vías de aprendizaje y credenciales de las que dependen realmente los seres sintientes les ofrecen una manera efectiva de desarrollar capacidades —no solo un certificado que parezca valioso en el papel— y si conservan medios viables para recapacitarse, seguir aprendiendo y superar transiciones cuando cambien significativamente las capacidades que necesitan.
 
-Quienes revisan también deben comprobar si las decisiones del sistema sobre clasificación, calificación, recomendaciones y asignaciones pueden verse, auditarse e impugnarse, como exige el **Artículo IV-C** (*Aprendizaje permanente y adaptativo e impugnabilidad*). La exigencia de esa comprobación depende de la importancia de lo que está en juego ([Materialidad](../../core_05.050_band_oversight.md#materiality)) y de cuánto dependan los seres sintientes del sistema ([Dependencia](core_05_band_continuity.md#dependency)).
+Quienes revisan también deben comprobar si las decisiones del sistema sobre clasificación, calificación, recomendaciones y asignaciones pueden verse, auditarse e impugnarse, como exige el **Artículo IV-C** (*Aprendizaje permanente y adaptativo e impugnabilidad*). La exigencia de esa comprobación depende de la importancia de lo que está en juego ([Materialidad](../../definitions/materiality_and_scrutiny.md#materiality)) y de cuánto dependan los seres sintientes del sistema ([Dependencia](definitions/efficiency_capacity_dependency.md#dependency)).
 
 Quienes revisan deben prestar atención a:
 
@@ -1085,13 +1085,13 @@ Entre los problemas documentados que cuentan conforme a [Capítulo Uno §6 Confi
 - Fuentes previas:
   - [Parte C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*contenido del registro*);
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*); familia de medición de Continuidad (*el apoyo proporcional entre sistemas como medición constitucional*); **Artículo V-A** (*Mapeo de dependencias y transparencia de flujos de recursos*) y **Artículo V-B** (*Equidad y sostenibilidad entre sistemas*);
-  - [Extracción entre sistemas](core_05_band_continuity.md#cross-system-extraction),
+  - [Extracción entre sistemas](definitions/efficiency_capacity_dependency.md#cross-system-extraction),
   - [Apoyo proporcional entre sistemas](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
-  - [Dependencia](core_05_band_continuity.md#dependency),
-  - [Equidad sustantiva](core_05_band_participation.md#substantive-fairness),
-  - [Proporcionalidad](core_05_band_accountability.md#proportionality),
-  - [Huella ecológica](core_05_band_continuity.md#ecological-footprint), y
-  - [Sostenibilidad](core_05_band_continuity.md#sustainability) (Capítulo Cinco).
+  - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency),
+  - [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness),
+  - [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality),
+  - [Huella ecológica](definitions/ecology_and_sustainability.md#ecological-footprint), y
+  - [Sostenibilidad](definitions/ecology_and_sustainability.md#sustainability) (Capítulo Cinco).
 - Fuentes previas: Principios del Capítulo Uno
   - [§9 Capacidad de los sistemas compartidos](core_01_a_values_principles.md#9-shared-system-capacity),
   - [§11.4 Concentración de recursos y dependencia](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*niveles de concentración establecidos por quien adopta el sistema e intensificación en §5.3.5*),
@@ -1105,7 +1105,7 @@ Entre los problemas documentados que cuentan conforme a [Capítulo Uno §6 Confi
 - Leer junto con:
   - **[CS-6.335](../../corpus_systems/cs_06.335_resource_allocation_funding_stewardship.md#cs-6335-resource-allocation-and-funding-stewardship)** (*Asignación de recursos y mayordomía de la financiación*), y
   - **[CS-6.325](../../corpus_systems/cs_06.325_adaptive_sustainability_ecosystem_resilience.md#cs-6325-adaptive-sustainability-and-ecosystem-resilience)** (*Sostenibilidad adaptativa y resiliencia de ecosistemas*);
-  - [*Arquitectura de gobernanza, supervisión, dependencia, descentralización, concentración, estructura de mercado e integridad de las vías de salida*](core_05_band_accountability.md#governance-architecture-decentralization-and-concentration) cuando la concentración, dependencia o canalización de incentivos se cruce con el **Artículo V-B** (*Equidad y sostenibilidad entre sistemas*).
+  - [*Arquitectura de gobernanza, supervisión, dependencia, descentralización, concentración, estructura de mercado e integridad de las vías de salida*](core_05__definitions_home.md#governance-architecture-decentralization-and-concentration) cuando la concentración, dependencia o canalización de incentivos se cruce con el **Artículo V-B** (*Equidad y sostenibilidad entre sistemas*).
 - Subsecciones:
   - [§5.3.1](#531-meaning-of-extraction) (*significado de extracción*);
   - [§5.3.2](#532-governing-rules) (*reglas rectoras*);
@@ -1133,7 +1133,7 @@ Los flujos habituales incluyen cuotas y financiación pública, suministros y se
 <a id="531-meaning-of-extraction"></a>
 ##### 5.3.1 Significado de extracción
 
-En esta sección, **extracción** tiene el significado asignado en [Extracción entre sistemas](core_05_band_continuity.md#cross-system-extraction), conforme al [Artículo V-B](core_06_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*Equidad y sostenibilidad entre sistemas*).
+En esta sección, **extracción** tiene el significado asignado en [Extracción entre sistemas](definitions/efficiency_capacity_dependency.md#cross-system-extraction), conforme al [Artículo V-B](core_06_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*Equidad y sostenibilidad entre sistemas*).
 
 - La pregunta es **quién se beneficia de las infraestructuras compartidas y quién paga para mantenerlas funcionando**, no qué hace un sistema con los datos de los seres sintientes.
 - La **información** solo cuenta aquí como flujo cuando ella misma constituye un fundamento compartido del que dependen otros, por ejemplo un registro, directorio o conjunto de datos de referencia compartido, y la pregunta es quién lo mantiene y quién paga por él.
@@ -1155,8 +1155,8 @@ Los detalles se encuentran en otros lugares:
 
 - *El Capítulo Cinco* define los términos, los tipos de apoyo que cuentan y la prueba para determinar si el apoyo es suficiente:
   - **Los términos:**
-    - [Extracción entre sistemas](core_05_band_continuity.md#cross-system-extraction): qué se considera tomar de fundamentos compartidos;
-    - [Dependencia](core_05_band_continuity.md#dependency): cuán unilateral es la dependencia; y
+    - [Extracción entre sistemas](definitions/efficiency_capacity_dependency.md#cross-system-extraction): qué se considera tomar de fundamentos compartidos;
+    - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency): cuán unilateral es la dependencia; y
     - [Apoyo proporcional entre sistemas](../../core_05.040_band_continuity.md#proportionate-cross-system-support): qué debe devolverse.
   - **Los tipos de apoyo que cuentan**, todos definidos en [Apoyo proporcional entre sistemas](../../core_05.040_band_continuity.md#proportionate-cross-system-support):
     - continuidad de las operaciones;
@@ -1164,11 +1164,11 @@ Los detalles se encuentran en otros lugares:
     - reinversión en el ecosistema; y
     - compensación o restauración de las cargas ecológicas.
   - **La prueba de suficiencia:** [Apoyo proporcional entre sistemas](../../core_05.040_band_continuity.md#proportionate-cross-system-support) exige suficiencia sustantiva, no etiquetas ni transferencias puntuales. Se juzga conforme a:
-    - [Equidad sustantiva](core_05_band_participation.md#substantive-fairness); y
-    - [Proporcionalidad](core_05_band_accountability.md#proportionality),
+    - [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness); y
+    - [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality),
     y se escala según:
-    - [Huella ecológica](core_05_band_continuity.md#ecological-footprint); y
-    - [Sostenibilidad](core_05_band_continuity.md#sustainability).
+    - [Huella ecológica](definitions/ecology_and_sustainability.md#ecological-footprint); y
+    - [Sostenibilidad](definitions/ecology_and_sustainability.md#sustainability).
 - El **Artículo V-B** (*Equidad y sostenibilidad entre sistemas*) establece los factores de asignación justa y el mínimo obligatorio.
 - Los textos de implementación de sistemas establecen los detalles cuando correspondan:
   - [CS-6.335](../../corpus_systems/cs_06.335_resource_allocation_funding_stewardship.md#cs-6335-resource-allocation-and-funding-stewardship) (*Asignación de recursos y mayordomía de la financiación*) establece:
@@ -1189,13 +1189,13 @@ La certificación debe responder dos preguntas:
 - **¿Qué toma el sistema?** ¿Los mapas documentados de sistemas dependientes y los registros auditables de flujos de recursos que exige el **Artículo V-A** (*Mapeo de dependencias y transparencia de flujos de recursos*) muestran qué recursos, bienes, servicios, trabajo, información o dinero toma el sistema de infraestructuras o fundamentos compartidos de los que depende?
 - **¿Qué devuelve el sistema?** ¿Sus flujos de retorno —de recursos, bienes, servicios, trabajo, información o dinero— equivalen realmente a apoyo suficiente conforme a [Apoyo proporcional entre sistemas](../../core_05.040_band_continuity.md#proportionate-cross-system-support)?
 
-La certificación debe juzgar ambos aspectos en términos de equidad y proporción, conforme a [Equidad sustantiva](core_05_band_participation.md#substantive-fairness) y [Proporcionalidad](core_05_band_accountability.md#proportionality), teniendo en cuenta:
+La certificación debe juzgar ambos aspectos en términos de equidad y proporción, conforme a [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness) y [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality), teniendo en cuenta:
 
 - la importancia crítica de la infraestructura compartida (su clase de sistema conforme a [§2 Evaluación de la clase del sistema](#2-system-class-evaluation), si se ha asignado una);
 - cuán unilateral es la dependencia;
 - la facilidad para sustituir el sistema y la existencia de alternativas;
-- la [Huella ecológica](core_05_band_continuity.md#ecological-footprint) del sistema, cuando sea significativa; y
-- la [Sostenibilidad](core_05_band_continuity.md#sustainability) a largo plazo.
+- la [Huella ecológica](definitions/ecology_and_sustainability.md#ecological-footprint) del sistema, cuando sea significativa; y
+- la [Sostenibilidad](definitions/ecology_and_sustainability.md#sustainability) a largo plazo.
 
 Quienes revisan deben basarse en lo que realmente ocurre y está documentado, no en etiquetas, transferencias puntuales o afirmaciones ausentes de los mapas. Comparan los mapas y registros tal como se encuentran al momento de la evaluación. La falta de una fórmula de asignación u objetivo numérico no justifica aplazar la evaluación.
 
@@ -1259,12 +1259,12 @@ Las deficiencias documentadas de apoyo cuentan conforme a [Capítulo Uno §6 Con
 - Fuentes previas:
   - [Parte C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*contenido del registro*);
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*); familia de medición de Participación (*Equidad sustantiva y uso de características protegidas como indicadores indirectos e impacto dispar como medición constitucional*); **Artículo VI-C** (*No discriminación*);
-  - [Equidad sustantiva](core_05_band_participation.md#substantive-fairness),
-  - [Características protegidas](core_05_band_participation.md#protected-characteristics),
-  - [Uso de características protegidas como indicadores indirectos e impacto dispar](core_05_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Idioma, cultura y patrimonio](core_05_band_continuity.md#language-culture-and-heritage),
-  - [Necesidad](core_05_band_accountability.md#necessity), y
-  - [Proporcionalidad](core_05_band_accountability.md#proportionality) (Capítulo Cinco).
+  - [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness),
+  - [Características protegidas](definitions/community_and_fairness.md#protected-characteristics),
+  - [Uso de características protegidas como indicadores indirectos e impacto dispar](definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Idioma, cultura y patrimonio](definitions/living_conditions_and_belonging.md#language-culture-and-heritage),
+  - [Necesidad](definitions/harm_and_proportionality.md#necessity), y
+  - [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality) (Capítulo Cinco).
 - Fuentes previas: Principios del Capítulo Uno
   - [§3.1 Equidad](core_01_a_values_principles.md#31-fairness) (especialmente [§3.1.2 Beneficios y cargas](core_01_a_values_principles.md#312-benefits-and-burdens)) y
   - [§11.4 Concentración de recursos y dependencia](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*control de acceso; intensificación en §5.4.2*).
@@ -1273,7 +1273,7 @@ Las deficiencias documentadas de apoyo cuentan conforme a [Capítulo Uno §6 Con
   - [Parte C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*integridad del registro*);
   - [Parte C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*compuerta de entradas verificadas*);
   - [Parte B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*desalineación por patrones discriminatorios y evasión mediante indicadores indirectos*).
-- Leer junto con: deber de adjudicación y operaciones del **Artículo VI-C** (*No discriminación*) cuando la certificación condicione el acceso a foros, instancias administrativas o mecanismos de aplicación; [*Estado de la no discriminación, características protegidas, dignidad, condicionamiento por señales íntimas y el **Artículo VII-E** (*Servicios sexuales comerciales consentidos entre adultos y explotación sexual*)*](core_05_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+- Leer junto con: deber de adjudicación y operaciones del **Artículo VI-C** (*No discriminación*) cuando la certificación condicione el acceso a foros, instancias administrativas o mecanismos de aplicación; [*Estado de la no discriminación, características protegidas, dignidad, condicionamiento por señales íntimas y el **Artículo VII-E** (*Servicios sexuales comerciales consentidos entre adultos y explotación sexual*)*](definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - Subsecciones:
   - [§5.4.1](#541-evaluation-requirement) (*requisito de evaluación*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*escalamiento y escalada por clase del sistema*);
@@ -1288,7 +1288,7 @@ Las deficiencias documentadas de apoyo cuentan conforme a [Capítulo Uno §6 Con
 
 Esta sección se aplica cuando un sistema de impacto material clasifica, ordena, fija precios, condiciona el acceso, excluye o distribuye cargas y beneficios entre seres sintientes de manera material, incluso mediante reglas de elegibilidad, características del modelo, lógica de clasificación, políticas de plataforma o vías de decisión comparables.
 
-La certificación de alineación del sistema debe evaluar la **no discriminación** conforme al **Artículo VI-C** (*No discriminación*), la [Equidad sustantiva](core_05_band_participation.md#substantive-fairness) y el [Uso de características protegidas como indicadores indirectos e impacto dispar](core_05_band_participation.md#protected-characteristic-proxying-and-disparate-impact) cuando se active el desencadenante de materialidad.
+La certificación de alineación del sistema debe evaluar la **no discriminación** conforme al **Artículo VI-C** (*No discriminación*), la [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness) y el [Uso de características protegidas como indicadores indirectos e impacto dispar](definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) cuando se active el desencadenante de materialidad.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 Requisito de evaluación
@@ -1297,16 +1297,16 @@ La certificación de alineación del sistema debe evaluar la **no discriminació
 
 El proceso de certificación debe determinar si las vías de decisión del sistema de las que se depende materialmente imponen cargas, exclusiones o daños materiales a los seres sintientes por cualquiera de los siguientes motivos:
 
-- [Características protegidas](core_05_band_participation.md#protected-characteristics);
+- [Características protegidas](definitions/community_and_fairness.md#protected-characteristics);
 - sus indicadores indirectos; o
-- agrupaciones arbitrarias que funcionen como sustitutos, incluidas las especializaciones de idioma, cultura y patrimonio conforme a [Idioma, cultura y patrimonio](core_05_band_continuity.md#language-culture-and-heritage).
+- agrupaciones arbitrarias que funcionen como sustitutos, incluidas las especializaciones de idioma, cultura y patrimonio conforme a [Idioma, cultura y patrimonio](definitions/living_conditions_and_belonging.md#language-culture-and-heritage).
 
 La evaluación debe, en proporción al [interés material](core_00_preamble.md#material-stake):
 
-- examinar patrones de cargas y beneficios conforme a [Equidad sustantiva](core_05_band_participation.md#substantive-fairness); y
-- examinar el riesgo de uso de indicadores indirectos o de impacto dispar conforme a [Uso de características protegidas como indicadores indirectos e impacto dispar](core_05_band_participation.md#protected-characteristic-proxying-and-disparate-impact).
+- examinar patrones de cargas y beneficios conforme a [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness); y
+- examinar el riesgo de uso de indicadores indirectos o de impacto dispar conforme a [Uso de características protegidas como indicadores indirectos e impacto dispar](definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
 
-El trato diferenciado solo es aceptable cuando lo justifiquen una [Necesidad](core_05_band_accountability.md#necessity) documentada, la [Proporcionalidad](core_05_band_accountability.md#proportionality) y la equidad sustantiva. La evaluación debe reflejar el efecto funcional, no solo la neutralidad aparente, la intención declarada o una etiqueta.
+El trato diferenciado solo es aceptable cuando lo justifiquen una [Necesidad](definitions/harm_and_proportionality.md#necessity) documentada, la [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality) y la equidad sustantiva. La evaluación debe reflejar el efecto funcional, no solo la neutralidad aparente, la intención declarada o una etiqueta.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 Escalamiento y escalada por clase del sistema
@@ -1348,15 +1348,15 @@ La discriminación documentada mediante indicadores indirectos o la inequidad su
 - Fuentes previas:
   - [Parte C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*contenido del registro*);
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*); familia de medición de Participación (*la accesibilidad como medición constitucional*); **Artículo VI-D** (*Accesibilidad*);
-  - [Accesibilidad](core_05_band_participation.md#accessibility),
-  - [Materialidad](../../core_05.050_band_oversight.md#materiality),
-  - [Dependencia](core_05_band_continuity.md#dependency),
-  - [Agencia significativa](core_05_band_participation.md#meaningful-agency),
-  - [Características protegidas](core_05_band_participation.md#protected-characteristics),
-  - [Uso de características protegidas como indicadores indirectos e impacto dispar](core_05_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Equidad sustantiva](core_05_band_participation.md#substantive-fairness),
-  - [Necesidad](core_05_band_accountability.md#necessity), y
-  - [Proporcionalidad](core_05_band_accountability.md#proportionality) (Capítulo Cinco).
+  - [Accesibilidad](definitions/community_and_fairness.md#accessibility),
+  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency),
+  - [Agencia significativa](definitions/agency_consent_expression.md#meaningful-agency),
+  - [Características protegidas](definitions/community_and_fairness.md#protected-characteristics),
+  - [Uso de características protegidas como indicadores indirectos e impacto dispar](definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness),
+  - [Necesidad](definitions/harm_and_proportionality.md#necessity), y
+  - [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality) (Capítulo Cinco).
 - Fuentes previas: Principios del Capítulo Uno
   - [§3.1.5 Capacidad actual y ayuda proactiva](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*necesidades cambiantes en §5.5.2; salvaguardias ante falta de respuesta en §5.5.3*),
   - [§7.1 Disciplina de limitación](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1397,7 +1397,7 @@ El control puede ejercerse mediante:
 
 La accesibilidad en la educación sigue bajo el **Artículo IV-A** (*Igualdad de acceso a la educación*); nada de lo dispuesto aquí la restringe.
 
-Cuando corresponda, la certificación debe evaluar la **accesibilidad** conforme al **Artículo VI-D** (*Accesibilidad*) y [Accesibilidad](core_05_band_participation.md#accessibility). Esta sección no establece:
+Cuando corresponda, la certificación debe evaluar la **accesibilidad** conforme al **Artículo VI-D** (*Accesibilidad*) y [Accesibilidad](definitions/community_and_fairness.md#accessibility). Esta sección no establece:
 
 - listas de adaptaciones;
 - normas de interfaz;
@@ -1409,22 +1409,22 @@ Estos temas se encuentran en otros documentos que pueden incorporarse.
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 Requisito de evaluación
 
-La certificación debe comprobar si los seres sintientes pueden participar realmente en los ámbitos que controla el sistema, no solo si existen prestaciones formales, interfaces predeterminadas o adaptaciones en el papel. Debe probar el efecto real en la participación conforme a [Accesibilidad](core_05_band_participation.md#accessibility), escalada según la [Materialidad](../../core_05.050_band_oversight.md#materiality) y la [Dependencia](core_05_band_continuity.md#dependency).
+La certificación debe comprobar si los seres sintientes pueden participar realmente en los ámbitos que controla el sistema, no solo si existen prestaciones formales, interfaces predeterminadas o adaptaciones en el papel. Debe probar el efecto real en la participación conforme a [Accesibilidad](definitions/community_and_fairness.md#accessibility), escalada según la [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality) y la [Dependencia](definitions/efficiency_capacity_dependency.md#dependency).
 
 Quienes revisan deben prestar atención a:
 
 - adaptaciones que solo existen en el papel;
 - afirmaciones de «acceso general» que dependen de prestaciones predeterminadas, pero no permiten que nadie participe realmente;
 - argumentos de que el sistema solo es parcialmente material, utilizados para reducir las adaptaciones que debe proporcionar;
-- exclusión que contraviene la [No exclusión de los seres sintientes](core_05_band_participation.md#sentience-non-exclusion); y
+- exclusión que contraviene la [No exclusión de los seres sintientes](definitions/sentience_and_personhood.md#sentience-non-exclusion); y
 - diseños que excluyen indirectamente a los seres sintientes mediante la programación, elección de espacios, acreditación, acceso al cómputo u otros mecanismos similares (denegación por indicadores indirectos).
 
-La certificación también debe aplicar las [Características protegidas](core_05_band_participation.md#protected-characteristics) y el [Uso de características protegidas como indicadores indirectos e impacto dispar](core_05_band_participation.md#protected-characteristic-proxying-and-disparate-impact) al diseño de las adaptaciones. Toda limitación de adaptaciones debe documentarse y satisfacer la [Necesidad](core_05_band_accountability.md#necessity), la [Proporcionalidad](core_05_band_accountability.md#proportionality) y la [Equidad sustantiva](core_05_band_participation.md#substantive-fairness).
+La certificación también debe aplicar las [Características protegidas](definitions/community_and_fairness.md#protected-characteristics) y el [Uso de características protegidas como indicadores indirectos e impacto dispar](definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) al diseño de las adaptaciones. Toda limitación de adaptaciones debe documentarse y satisfacer la [Necesidad](definitions/harm_and_proportionality.md#necessity), la [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality) y la [Equidad sustantiva](definitions/community_and_fairness.md#substantive-fairness).
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 Perfiles dentro del alcance
 
-La evaluación debe probar la participación real, no el cumplimiento sobre el papel, para cada forma de ser sintiente y perfil de capacidades dentro del alcance conforme a [Accesibilidad](core_05_band_participation.md#accessibility):
+La evaluación debe probar la participación real, no el cumplimiento sobre el papel, para cada forma de ser sintiente y perfil de capacidades dentro del alcance conforme a [Accesibilidad](definitions/community_and_fairness.md#accessibility):
 
 - **Perfiles pertinentes:** perfiles sensoriales, cognitivos, de movilidad y de comunicación; perfiles relativos a la conexión del ser sintiente mediante su sustrato (**interfaz de sustrato**) o mediante computación (**interfaz de cómputo**); y perfiles comparables.
 - **Cómo cambian las necesidades con el tiempo:** los perfiles pueden ser **constantes** (permanecen iguales), **episódicos** (aparecen y desaparecen) o **evolutivos** (cambian a medida que el ser sintiente se desarrolla). Los tres reciben el mismo tratamiento, y cada uno se juzga según lo que el ser sintiente puede hacer ahora, no según lo que podía hacer antes ni según una etiqueta, conforme a [Capítulo Uno §3.1.5 Capacidad actual y ayuda proactiva](core_01_a_values_principles.md#315-present-capability-and-proactive-help).
@@ -1469,16 +1469,16 @@ Las barreras documentadas a la participación cuentan conforme a [Capítulo Uno 
 - Fuentes previas:
   - [Parte C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*contenido del registro*);
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*); familia de medición de Supervisión (*Verdad e integridad epistémica; confiabilidad, degradación de la confianza y confianza engañosa como mediciones constitucionales*); **Artículo XIII** (*Derecho a sistemas fiables y dignos de confianza*);
-  - [Confiabilidad](core_05_band_continuity.md#trustworthiness),
-  - [Confianza](core_05_band_continuity.md#trust),
-  - [Degradación de la confianza y confianza engañosa](core_05_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [Impugnabilidad](core_05_band_accountability.md#contestability),
-  - [Resarcimiento y reparación](core_05_band_accountability.md#redress-and-remediation),
-  - [Alineación de incentivos](core_05_band_integrative.md#incentive-alignment),
-  - [Reversibilidad](core_05_band_continuity.md#reversibility),
-  - [Materialidad](../../core_05.050_band_oversight.md#materiality),
-  - [Dependencia](core_05_band_continuity.md#dependency), y
-  - [Riesgo](core_05_band_continuity.md#risk) (Capítulo Cinco).
+  - [Confiabilidad](definitions/stewardship_and_trust.md#trustworthiness),
+  - [Confianza](definitions/stewardship_and_trust.md#trust),
+  - [Degradación de la confianza y confianza engañosa](definitions/stewardship_and_trust.md#trust-degradation-and-misleading-reliance),
+  - [Impugnabilidad](definitions/accountability_and_redress.md#contestability),
+  - [Resarcimiento y reparación](definitions/accountability_and_redress.md#redress-and-remediation),
+  - [Alineación de incentivos](definitions/markets_incentives_innovation.md#incentive-alignment),
+  - [Reversibilidad](definitions/safety_resilience_emergency.md#reversibility),
+  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency), y
+  - [Riesgo](definitions/safety_resilience_emergency.md#risk) (Capítulo Cinco).
 - Fuentes previas: Principios del Capítulo Uno
   - [§3.1.5 Capacidad actual y ayuda proactiva](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*vías de impugnación y revisión funcionales para los seres sintientes tal como son ahora; confianza engañosa evaluada frente a quienes dependen del sistema; alertas críticas para la supervivencia que lleguen a quienes no responden*),
   - [§4 Seguridad](core_01_a_values_principles.md#4-safety-harm-constraint),
@@ -1516,13 +1516,13 @@ Esta sección se aplica cuando un sistema importante determina aquello en lo que
 Cuando se active el desencadenante de materialidad, la certificación de alineación del sistema debe evaluar la **confiabilidad y la integridad de la confianza en el sistema** conforme a:
 
 - **Artículo XIII** (*Derecho a sistemas fiables y dignos de confianza*);
-- [Confiabilidad](core_05_band_continuity.md#trustworthiness); y
-- [Degradación de la confianza y confianza engañosa](core_05_band_continuity.md#trust-degradation-and-misleading-reliance).
+- [Confiabilidad](definitions/stewardship_and_trust.md#trustworthiness); y
+- [Degradación de la confianza y confianza engañosa](definitions/stewardship_and_trust.md#trust-degradation-and-misleading-reliance).
 
 <a id="561-evaluation-requirement"></a>
 ##### 5.6.1 Requisito de evaluación
 
-El proceso de certificación debe comprobar si los seres sintientes tienen buenas razones para [confiar](core_05_band_continuity.md#trust) en el sistema y pueden depender de él con precisión conforme al **Artículo XIII-A** (*Nivel de referencia de fiabilidad y confianza*).
+El proceso de certificación debe comprobar si los seres sintientes tienen buenas razones para [confiar](definitions/stewardship_and_trust.md#trust) en el sistema y pueden depender de él con precisión conforme al **Artículo XIII-A** (*Nivel de referencia de fiabilidad y confianza*).
 
 La evaluación también debe comprobar si:
 
@@ -1534,7 +1534,7 @@ La evaluación también debe comprobar si:
 - las recompensas incorporadas al sistema favorezcan el engaño o los atajos (**Artículo XIII-D** (*Restricción de alineación de incentivos*)); y
 - el sistema pueda recuperarse de los fallos con honestidad, sin ocultarlos ni retirar silenciosamente derechos a nadie, cuando sea pertinente (**Artículo XIII-F** (*Nivel de referencia de resiliencia y autorreparación*)).
 
-Las pruebas se escalan según la [Materialidad](../../core_05.050_band_oversight.md#materiality), la [Dependencia](core_05_band_continuity.md#dependency) y el [Riesgo](core_05_band_continuity.md#risk).
+Las pruebas se escalan según la [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality), la [Dependencia](definitions/efficiency_capacity_dependency.md#dependency) y el [Riesgo](definitions/safety_resilience_emergency.md#risk).
 
 La evaluación debe reflejar el efecto funcional a lo largo del tiempo, la escala y la dependencia, no:
 
@@ -1564,7 +1564,7 @@ La profundidad de la revisión depende de la clase del sistema. Siempre que se a
 
 Los defectos de [§5](#5-rights-floor-and-domain-evaluations) (*Evaluaciones del Piso de Derechos y por ámbito*) se aplican a esta evaluación, incluidos los límites materiales, riesgos o antecedentes de fallos que deban revisarse conforme al **Artículo XIII** (*Derecho a sistemas fiables y dignos de confianza*). Además, cada una de las siguientes situaciones debe tratarse como defecto de certificación:
 
-- tratar la reputación, el respaldo, la escala o la declaración del operador como suficientes sin un análisis evaluable de [Confiabilidad](core_05_band_continuity.md#trustworthiness);
+- tratar la reputación, el respaldo, la escala o la declaración del operador como suficientes sin un análisis evaluable de [Confiabilidad](definitions/stewardship_and_trust.md#trustworthiness);
 - tratar la ausencia de una advertencia o un campo vacío como prueba de que un producto o servicio es seguro, en vez de indicar claramente que se desconoce o no se ha probado, conforme al **Artículo III-F** (*Productos seguros e información de salud*); y
 - invocar la eficiencia, innovación o seguridad para frustrar la divulgación, impugnabilidad o reparación sin satisfacer la disciplina de fiabilidad del **Artículo XIII** (*Derecho a sistemas fiables y dignos de confianza*) y la disciplina de impugnación del **Artículo XIII-A** (*Nivel de referencia de fiabilidad y confianza*).
 

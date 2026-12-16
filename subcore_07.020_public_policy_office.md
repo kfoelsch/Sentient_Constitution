@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-B**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-B**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
 > **Read with:** [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), which prepares the long-horizon section of an evaluation; [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.7 *Proposed Amendments*).
@@ -86,9 +86,9 @@ Policies are often adopted on predictions that no one checks: who will benefit, 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): a policy's promised effects are written down and checked against what happened;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): evaluation is done outside the body that proposes and decides;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): affected sentients can read the evaluation before the decision;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): a policy's promised effects are written down and checked against what happened;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): evaluation is done outside the body that proposes and decides;
+    - [Participation](definitions/apex_participation_leg.md#participation): affected sentients can read the evaluation before the decision;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): policies are judged by what they do for wellbeing, not by what they claim;
     - [Continuity](core_00.000_preamble.md#continuity): policies that fail are found and corrected;
@@ -302,7 +302,7 @@ Every evaluation follows the published template and states, at a minimum:
   - **The likely effects:**
       - who is likely to gain and who is likely to bear costs, including effects that fall unevenly by place, income, age, substrate, or other group;
       - effects on rights under the Chapter Four Rights Floor and on access to survival-floor goods and services;
-      - effects on [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity) and on [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden); and
+      - effects on [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) and on [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); and
       - the cost to public money, now and over time.
   - **Uncertainty:** how confident the office is in each estimate, using the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), and what evidence would change it. The office rates its own estimates using the published criteria and independent checking those rules require.
 - **What it compares and tracks:**
@@ -335,7 +335,7 @@ A proposal above the threshold comes with its sponsor's own account of what it w
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-- Read with: [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity).
+- Read with: [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity).
 
 </details>
 
@@ -348,7 +348,7 @@ Each evaluation is timed to inform the decision, and the office advises without 
 - **Timing:**
   - **Before the decision:** the evaluation is published before the final decision, within the **evaluation period**, which is 60 days from the request, or 30 days for a short-form evaluation.
       - **No squeezing the time:** the governing authority may not cut that time short by delaying the request.
-      - **Published with the proposal:** the evaluation is part of what is published about the proposal under [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity).
+      - **Published with the proposal:** the evaluation is part of what is published about the proposal under [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity).
   - **Late evaluation:** if the office misses its time limit, the decision waits while the evaluation is escalated under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
       - **If the backup is also late:** the decision may go ahead, the matter escalates again, and the heavier consequences of a second miss apply.
       - **What is recorded:** the record of the decision states that no evaluation was available, and the office publishes its evaluation as soon as it is done.
@@ -371,7 +371,7 @@ Each evaluation is timed to inform the decision, and the office advises without 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
-- Read with: [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty).
+- Read with: [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty).
 
 </details>
 
@@ -384,7 +384,7 @@ Every evaluated policy is checked again after it takes effect:
 - **Review date:** every policy evaluated under §4 (*What Must Be Evaluated*) carries a review date, set at adoption. If none is set, it falls at the end of the **default review interval**, which is five years after adoption.
 - **The review:** compares what happened with what the evaluation and the sponsor predicted, using the indicators named in §5 (*What an Evaluation Contains*), and states whether the evidence supports keeping, changing, or ending the policy.
 - **Response:** the governing authority publishes a reasoned response to the review, as in §6 (*Timing, Response, and No Veto*).
-- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty) under [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
+- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty) under [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
 
 <a id="8-even-handedness-and-no-steering"></a>
 

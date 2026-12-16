@@ -21,7 +21,7 @@ from ch5_single_definition_audit import (  # noqa: E402
     HEADING_RE,
     collect_cluster_members,
     href_for,
-    owns_oec,
+    owns_oec, is_definition,
     previous_entry_anchor,
 )
 
@@ -100,12 +100,10 @@ def collect_entries(root: Path) -> list[RegistryEntry]:
             label = match.group(2).strip()
             if label.startswith("In plain terms:") or is_cluster_heading(label):
                 continue
-            if depth == 5:
-                max_depth = 5
-            elif depth == 4:
-                max_depth = 4
-            else:
+            prefix, _, label = label.partition(" ")
+            if not is_definition(prefix, lines, idx):
                 continue
+            max_depth = depth
             body = body_until_next_heading(lines, idx, max_depth)
             if not owns_oec(body):
                 continue
@@ -114,9 +112,8 @@ def collect_entries(root: Path) -> list[RegistryEntry]:
             member_entries = memberships.get(label, [])
             if len(member_entries) > 1:
                 raise SystemExit(f"Definition {label!r} has multiple cluster memberships")
-            cat = "dependent_cluster" if depth == 5 else (
-                "independent" if ": Independent terms" in "\n".join(lines[max(0, idx - 40):idx]) else "semi_independent"
-            )
+            cat = ("independent" if "-I" in prefix else
+                   "semi_independent" if "-S" in prefix else "dependent_cluster")
             entries.append(
                 RegistryEntry(
                     term=label,

@@ -188,7 +188,16 @@ def translation_pairs(locale: str | None = None) -> tuple[list[Pair], list[str]]
     unmapped: list[str] = []
     for directory in locale_dirs(locale):
         local_map = readme_source_map(directory)
-        for path in sorted(directory.glob("*.md")):
+        for path in sorted(directory.rglob("*.md")):
+            if path.parent != directory:
+                relative = path.relative_to(directory)
+                source_path = ROOT / relative
+                translated = path.relative_to(ROOT).as_posix()
+                if source_path.is_file():
+                    pairs.append(Pair(directory.name, translated, relative.as_posix()))
+                else:
+                    unmapped.append(translated)
+                continue
             if path.name == "README.md":
                 continue
             source = local_map.get(path.name) or global_map.get(path.name)

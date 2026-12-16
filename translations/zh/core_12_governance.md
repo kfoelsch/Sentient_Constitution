@@ -166,7 +166,7 @@
     2. **反对保护** — 持异议的感知者、提案与联盟组织、沟通并质疑现任权威而不受报复的真实、而非仅形式上的自由，与 **Article V-H**（《表达、集会与出版》）、**Article X-A**（《免于操纵》）及 **Article XIV-A**（《受保护活动》）一致。
     3. **和平继任保障** — 按机制自身所陈述条款移交或再授权权威的已定义路径；否认或实质降级该和平继任路径，视为上文**失败与纠正**下的机制失败。
 
-    - 这些核验适用于[**基础宪法选择**](core_05_band_integrative.md#foundational-constitutional-choice)（第五章），以及该机制范围内的任何其他授权行动。
+    - 这些核验适用于[**基础宪法选择**](definitions/corpus_and_authority.md#foundational-constitutional-choice)（第五章），以及该机制范围内的任何其他授权行动。
     - 这些核验是**机制中立的**：它们不强制单一政体类型，并同样适用于代表、抽签、联邦式批准、**条约、协定或宪章**设计，以及混合设计。
     - 名义上保全反对、却通过隐蔽信息圈依赖、**Article XIII-E**（《高自主系统与工具中介过程完整性》）自主尽责管理俘获，或可比结构手段进行功能性排除，在本核验与**多元**条款下均不合规。
 
@@ -267,7 +267,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：原则：[3. 基础宗旨：福祉](core_01_a_values_principles.md)、[4. 不可协商约束：安全与真理](core_01_a_values_principles.md)；[第十二章 §1](#1-authorization-and-legitimacy-of-governing-authority)规则制定权力内尽责管理的授权范围。
-- 下游：分节 [3.1](#31-stewardship-direction) 与 [3.2](#32-ecosystem-value-orientation)；[*策略尽责管理义务*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional)、[*审查与纠正义务*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional)、[*负担减轻义务*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional) 与 [*尽责管理缺陷*](../../core_05_band_continuity.md#stewardship-defect-constitutional) 中尽责管理要求的典范定义，经 [**Def.C2** 尽责管理复合簇](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster)阅读，包括对 [第一章 §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden) 以及（[*可避免负担*](../../core_05_band_continuity.md#avoidable-burden)；[*生产能力*](../../core_05_band_continuity.md#productive-capacity-constitutional)；[*宪法效率*](../../core_05_band_continuity.md#constitutional-efficiency)）在适用处的交叉引用。
+- 下游：分节 [3.1](#31-stewardship-direction) 与 [3.2](#32-ecosystem-value-orientation)；[*策略尽责管理义务*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional)、[*审查与纠正义务*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional)、[*负担减轻义务*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional) 与 [*尽责管理缺陷*](../../core_05_band_continuity.md#stewardship-defect-constitutional) 中尽责管理要求的典范定义，经 [**Def.C3** 尽责管理复合簇](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster)阅读，包括对 [第一章 §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden) 以及（[*可避免负担*](../../core_05_band_continuity.md#avoidable-burden)；[*生产能力*](../../core_05_band_continuity.md#productive-capacity-constitutional)；[*宪法效率*](../../core_05_band_continuity.md#constitutional-efficiency)）在适用处的交叉引用。
 - 一并阅读：[第六章](core_06_rights_part_a.md#chapter-six-foundational-rights)权利底线；[第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)，用于文本中具名的 [*生产能力*](../../core_05_band_continuity.md#productive-capacity-constitutional)、[*宪法效率*](../../core_05_band_continuity.md#constitutional-efficiency)、[*可避免负担*](../../core_05_band_continuity.md#avoidable-burden) 与尽责管理义务定义。
 
 </details>
@@ -350,7 +350,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[§4](#4-voting-and-binding-collective-choice-protocols)集体选择框架；[§1](#1-authorization-and-legitimacy-of-governing-authority)约束性选择程序的正当性机制。
-- 下游：[Article X-C：治理参与与投票权资格](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、[Article XIX：轨迹与参与地位](core_06_rights_part_c.md) 中的治理参与与轨迹；[第五章 — 基础宪法选择](core_05_band_integrative.md#foundational-constitutional-choice) 中的基础宪法选择与受影响方机制，以及操作性文本所路由的相关 [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) 条目；**第十章**（《反宪法不当行为》）对合格**违规轴 s = 7、8 或 9**认定的**最终反宪法不当行为指定**，以及与本分节**反宪法不当行为 — 返还前置条件**条款挂钩的正当程序保障。
+- 下游：[Article X-C：治理参与与投票权资格](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、[Article XIX：轨迹与参与地位](core_06_rights_part_c.md) 中的治理参与与轨迹；[第五章 — 基础宪法选择](definitions/corpus_and_authority.md#foundational-constitutional-choice) 中的基础宪法选择与受影响方机制，以及操作性文本所路由的相关 [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) 条目；**第十章**（《反宪法不当行为》）对合格**违规轴 s = 7、8 或 9**认定的**最终反宪法不当行为指定**，以及与本分节**反宪法不当行为 — 返还前置条件**条款挂钩的正当程序保障。
 - 一并阅读：[§4.2](#42-records-gates-and-method-neutrality)–[§4.3](#43-decision-resolution-requirements-for-binding-collective-choice)；[Article XII-C：正当性门与反象征参与](core_06_rights_part_b.md)，用于高影响正当性门；[第十章](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct)，用于合格**违规轴 s = 7、8 或 9**认定的最终**反宪法不当行为指定**。
 
 </details>
@@ -468,7 +468,7 @@
   - [紧急与应急](../../core_05_band_continuity.md#emergency-and-contingency-constitutional)；以及
   - **Article XXIV-D**（《紧急措施与继续负担》）。
 
-**章程指针规则。** 一份治理 [章程](../../core_05.040_band_continuity.md) 陈述所运营范围，并且凡 Def.P2 准入范围适用之处，必须**指向**满足本节的已公布过程规则。章程不承载决定序列、加权模型或权利碰撞记录。那些材料的机构公布住在 **CI-8.1** / **CI-8.2** 下，章程指针由 **CI-3.6** 字段 10 要求。
+**章程指针规则。** 一份治理 [章程](../../core_03.000_definitions_home.md#continuity-band) 陈述所运营范围，并且凡 Def.P2 准入范围适用之处，必须**指向**满足本节的已公布过程规则。章程不承载决定序列、加权模型或权利碰撞记录。那些材料的机构公布住在 **CI-8.1** / **CI-8.2** 下，章程指针由 **CI-3.6** 字段 10 要求。
 
 **交叉引用（第 4 节）：** 分节 **4.1–4.2** 与**第六章** **Article X-C**（《治理参与与投票权资格》）一并陈述投票要求。已采纳的治理、系统与机构实施文本，在投票的**技术**实施触及分类系统、数据处理、尽责管理者义务或指定机构程序之处，提供适用规则。
 

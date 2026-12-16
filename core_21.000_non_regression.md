@@ -84,8 +84,8 @@ Protections are most often lost not by repeal but by small steps: a narrower def
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): any change that weakens a guarantee is caught and must be justified;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): every change is compared with what the Constitution guarantees;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): any change that weakens a guarantee is caught and must be justified;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): every change is compared with what the Constitution guarantees;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): protections sentients rely on cannot be quietly removed;
     - [Continuity](core_00.000_preamble.md#continuity): guarantees hold across time and changes of power;
@@ -104,12 +104,12 @@ Protections are most often lost not by repeal but by small steps: a narrower def
 
 - Upstream:
   - Floor sources: [Chapter Two](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) constraints, [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), and [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); integrated definitions —
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
-  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
-  - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) (canonical O/M/A/C under
-  - [Truth and Epistemic Integrity](subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)),
-  - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
-  - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and related floors named in operative text (
+  - [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) (canonical O/M/A/C under
+  - [Truth and Epistemic Integrity](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [Dignity and Equal Moral Standing](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency), and related floors named in operative text (
   - [Chapter Three definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - Downstream: [§4](#4-substantive-test-1--substantive-non-regression-validity) Substantive Test 1 inventory; [§5](#5-anti-evasion-clause) anti-evasion.
 - Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) for Rights-Floor specifics; [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) for verification, standing gates, and observability as potential indirect narrowing vectors.
@@ -225,7 +225,7 @@ While it is in doubt whether a change is valid, this chapter may impose immediat
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) and [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)canonical owners.
 - Downstream: implementation text for review execution mechanics.
 - Read with:
-  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation);
+  - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation);
   - the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) on change-path and incorporation;
   - [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000)for procedural tests that do not duplicate slot-classification taxonomy.

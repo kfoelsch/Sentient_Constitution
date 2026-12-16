@@ -44,9 +44,24 @@ class IdResolverTests(unittest.TestCase):
         )
         self.assertEqual(
             ids["Def.P1"]["file"],
-            "subcore_03.090_band_participation_2.md",
+            "definitions/sentience_and_personhood.md",
         )
         self.assertEqual(ids["Def.P1"]["kind"], "cluster")
+
+    def test_definition_ids_resolve_to_source_headings(self) -> None:
+        import re
+        from local_markdown_fragment_audit import github_slug
+        expected = {}
+        for path in (ROOT / "definitions").glob("*.md"):
+            for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                match = re.match(r"^#+ (Def\.\S+) ", line)
+                if match:
+                    ident = match[1]
+                    self.assertNotIn(ident, expected)
+                    expected[ident] = (path.relative_to(ROOT).as_posix(), i, "#" + github_slug(line.split(" ", 1)[1]))
+        actual = {k: (v["file"], v["line"], v["anchor"]) for k, v in self.payload["ids"].items() if k.startswith("Def.")}
+        self.assertTrue({"Def.P2", "Def.A-I4", "Def.A-S1.1", "Def.M^"} <= set(expected))
+        self.assertEqual(actual, expected)
 
     def test_subsection_does_not_inherit_file_gloss(self) -> None:
         family = self.payload["ids"]["CF-16.440"]
@@ -67,7 +82,7 @@ class IdResolverTests(unittest.TestCase):
         proportionality = next(
             item for item in self.payload["definitions"] if item["term"] == "Proportionality"
         )
-        self.assertTrue(proportionality["file"].startswith("subcore_03."))
+        self.assertEqual(proportionality["file"], "definitions/harm_and_proportionality.md")
         self.assertTrue(proportionality["anchor"].startswith("#"))
         self.assertNotIn("must", proportionality)
         self.assertNotIn("components", proportionality)

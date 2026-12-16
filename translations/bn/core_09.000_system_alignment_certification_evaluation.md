@@ -24,10 +24,10 @@
 >
 > অন্য ফাইলের সাধারণ **Chapter Nine** লিংকগুলো বিভাগ-নম্বর অনুযায়ী সঠিক অংশে নিয়ে যায়।
 >
-> - **সাংবিধানিক দায়িত্বপ্রাপ্ত (Parts B ও C-এর সঙ্গে যৌথ):** forum-তত্ত্বাবধানে **system alignment certification এবং সংশ্লিষ্ট System Certification Records**—মূল্যায়নের ক্ষেত্র (Part A); forum প্রক্রিয়া, তত্ত্বাবধানের ক্রম, go-live gate-সহ certification ফলাফল (Part B); System Certification Record-এর দায়িত্ব, challenge পথ, পুনঃcertification ও পুনরায় খোলা, Chapter Eleven-এ যাচাইকৃত-ইনপুট সেতু (সব Part C-তে)। **oversight** Tetrad leg-এর অধীনে SAC অন্য audit প্রক্রিয়াগুলোর মধ্যে একটি বিশেষভাবে বড়, উচ্চ-ঝুঁকির audit প্রক্রিয়া; audit-এর ন্যূনতম ভিত্তি **Article XVI** (*Audit, Transparency, and Independent Verification*) এবং Chapter Five-এর [Auditability](core_05_band_oversight.md#auditability)।
+> - **সাংবিধানিক দায়িত্বপ্রাপ্ত (Parts B ও C-এর সঙ্গে যৌথ):** forum-তত্ত্বাবধানে **system alignment certification এবং সংশ্লিষ্ট System Certification Records**—মূল্যায়নের ক্ষেত্র (Part A); forum প্রক্রিয়া, তত্ত্বাবধানের ক্রম, go-live gate-সহ certification ফলাফল (Part B); System Certification Record-এর দায়িত্ব, challenge পথ, পুনঃcertification ও পুনরায় খোলা, Chapter Eleven-এ যাচাইকৃত-ইনপুট সেতু (সব Part C-তে)। **oversight** Tetrad leg-এর অধীনে SAC অন্য audit প্রক্রিয়াগুলোর মধ্যে একটি বিশেষভাবে বড়, উচ্চ-ঝুঁকির audit প্রক্রিয়া; audit-এর ন্যূনতম ভিত্তি **Article XVI** (*Audit, Transparency, and Independent Verification*) এবং Chapter Five-এর [Auditability](definitions/transparency_and_audit.md#auditability)।
 > - **যাচাইয়ের ভিত্তির দায়িত্ব:** [Chapter Four — Burden of Proof, Traceability, and Verification](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (Chapters Two through Four-এর অংশ) প্রমাণের ভার বণ্টন, নিয়ম-মানার প্রমাণ, সংজ্ঞার অনুসরণযোগ্যতা, পর্যবেক্ষণযোগ্যতা এবং নিরাপত্তা-সীমাবদ্ধ যাচাইয়ের দায়িত্বে রয়েছে। Chapter Nine সেই শৃঙ্খলা System Certification Record-এ **প্রয়োগ** করে; Chapter Four-এর §1–§5 পুনরায় বলে না।
 > - **নিরীক্ষার মূল অবস্থান (এখানে স্থানান্তরিত নয়):** **Article XVI** (*Audit, Transparency, and Independent Verification*), **Def.O1** (*Transparency, Auditability, and Verification*), এবং **CJS-5.110 §3 ও CJS-5.115 §3** (*Audit process home*) থেকে **CJS-5.110 §5** নিরীক্ষার ন্যূনতম মান ও কার্যকরী পরিভাষার দায়িত্বে রয়েছে। Chapter Nine একটি বিশেষভাবে বড় SAC নিরীক্ষা প্রক্রিয়া চালায়, যা ওই মানগুলো পূরণ করবে; সব নিরীক্ষার দায়িত্ব তার নয়।
-> - **বাস্তবায়নের দায়িত্ব:** সিস্টেম-শ্রেণিভিত্তিক ব্যবস্থাপনা, CS-6.345 (*System lifecycle*), এবং নির্ধারিত বাস্তবায়ন ফাইলে ফোরাম-প্রক্রিয়ার বিবরণ Chapter Nine-এর সঙ্গে সামঞ্জস্যপূর্ণ থাকবে এবং কর্পাসে আগে থেকেই থাকা [Fullest Protective Effect](../../core_05.045_band_integrative.md#fullest-protective-effect) নিয়ম অনুযায়ী আরও কঠোর হতে পারে।
+> - **বাস্তবায়নের দায়িত্ব:** সিস্টেম-শ্রেণিভিত্তিক ব্যবস্থাপনা, CS-6.345 (*System lifecycle*), এবং নির্ধারিত বাস্তবায়ন ফাইলে ফোরাম-প্রক্রিয়ার বিবরণ Chapter Nine-এর সঙ্গে সামঞ্জস্যপূর্ণ থাকবে এবং কর্পাসে আগে থেকেই থাকা [Fullest Protective Effect](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) নিয়ম অনুযায়ী আরও কঠোর হতে পারে।
 > - **স্থানান্তর-নিষেধ:** Part A Chapter Five-এর canonical সংজ্ঞা, Chapter Three-এর anti-evasion শৃঙ্খলা (দেখুন [Part C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)), Chapter Twelve-এর contribution বা standing measurement, অথবা Chapter Thirteen-এর standing effects পুনরায় বলে না। standing bridge-টি **[Part C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)**-এ বলা হয়েছে।
 >
 > **পূর্ববর্তী ভিত্তি:** Chapter Five-এর সংজ্ঞা; Chapters Two–Four-এর নথি, যাচাই, প্রমাণের ভার, এবং ফলাফলের সঙ্গে সংজ্ঞার অনুসরণযোগ্যতা; এবং [Chapter Eight](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), যার দায়িত্ব-বিভাজনের শর্ত প্রতিটি বস্তুগতভাবে বাধ্যতামূলক প্রত্যয়ন-কার্যে প্রযোজ্য।
@@ -53,12 +53,12 @@ Chapter Nine-এর **Part A** হলো **সিস্টেমের সাং
 
 - **পূর্ববর্তী ভিত্তি:**
   - [Preamble — constitutional owner register](core_00_preamble.md#4-principles-definitions-and-rights) এবং
-  - [Authority Stack and Internal Hierarchy](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Constitutional Tetrad](core_00_preamble.md#constitutional-tetrad);
   - [Two Constitutional Aims](core_00_preamble.md#two-constitutional-aims);
   - [material stake](core_00_preamble.md#material-stake);
-  - [Proportionality](../../core_05.035_band_accountability.md#proportionality) এবং
-  - [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness) (Chapter Five); Participation measurement family (*voice, access, and contest paths*);
+  - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality) এবং
+  - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness) (Chapter Five); Participation measurement family (*voice, access, and contest paths*);
   - [Chapter One §16 Stewardship In Depth](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [Chapter One §12 Systemic Evaluation Requirement](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*নীতিগত স্তরে সমগ্র-সিস্টেম মূল্যায়নের দৃষ্টিভঙ্গি — কেবল একটি দিক নয়*); Chapters Two–Four;
   - [Chapter Five](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*প্রামাণ্য সংজ্ঞা*);
@@ -94,7 +94,7 @@ Chapter Nine-এর **Part A** হলো **সিস্টেমের সাং
   - **CS-6.345** (*System lifecycle*);
   - **CF-15.415** (*Routing operations, transfer, questions for ruling, and representative treatment*) এবং
   - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*); **Article XVI** (*Audit, Transparency, and Independent Verification*) এবং
-  - [Auditability](core_05_band_oversight.md#auditability) (*নিরীক্ষার ন্যূনতম মান — SAC তত্ত্বাবধানের অধীনে একটি বিশেষভাবে বড় নিরীক্ষা প্রক্রিয়া, একমাত্র নিরীক্ষার স্থান নয়*); **CJS-5.110 §3 (*Oversight: auditability and reconstructability terms (annex)*) এবং CJS-5.115 §3** (*Audit process home*) থেকে
+  - [Auditability](definitions/transparency_and_audit.md#auditability) (*নিরীক্ষার ন্যূনতম মান — SAC তত্ত্বাবধানের অধীনে একটি বিশেষভাবে বড় নিরীক্ষা প্রক্রিয়া, একমাত্র নিরীক্ষার স্থান নয়*); **CJS-5.110 §3 (*Oversight: auditability and reconstructability terms (annex)*) এবং CJS-5.115 §3** (*Audit process home*) থেকে
   - **CJS-5.110 §5** (*Oversight: independent verification and claim-integrity terms*)।
 
 </details>
@@ -107,7 +107,7 @@ Chapter Nine-এর **Part A** হলো **সিস্টেমের সাং
 
 - প্রত্যয়ন জনপ্রিয়তার নম্বর নয়, চিরস্থায়ী অনুমোদন নয়, এবং অধিকার পর্যালোচনা এড়ানোর পথও নয়।
 - এটি বর্তমান সময়ে সিস্টেমের সামঞ্জস্য সম্পর্কে যা জানা আছে তার একটি সময়সীমাবদ্ধ ও চ্যালেঞ্জযোগ্য বিবৃতি।
-- Tetrad-এর **oversight** অঙ্গের অধীনে তত্ত্বাবধানের জন্য নিরীক্ষা আবশ্যক; সিস্টেমের সামঞ্জস্য-প্রত্যয়ন অনেক নিরীক্ষা প্রক্রিয়ার মধ্যে একটি বড় ও উচ্চ-ঝুঁকির প্রক্রিয়া — নিরীক্ষার একমাত্র ক্ষেত্র নয় (**Article XVI** (*Audit, Transparency, and Independent Verification*), [Auditability](core_05_band_oversight.md#auditability))।
+- Tetrad-এর **oversight** অঙ্গের অধীনে তত্ত্বাবধানের জন্য নিরীক্ষা আবশ্যক; সিস্টেমের সামঞ্জস্য-প্রত্যয়ন অনেক নিরীক্ষা প্রক্রিয়ার মধ্যে একটি বড় ও উচ্চ-ঝুঁকির প্রক্রিয়া — নিরীক্ষার একমাত্র ক্ষেত্র নয় (**Article XVI** (*Audit, Transparency, and Independent Verification*), [Auditability](definitions/transparency_and_audit.md#auditability))।
 
 প্রত্যয়ন [Constitutional Tetrad](core_00_preamble.md#constitutional-tetrad)-এর মাধ্যমে [Two Constitutional Aims](core_00_preamble.md#two-constitutional-aims) বাস্তবায়ন করে:
 
@@ -122,7 +122,7 @@ Chapter Nine-এর **Part A** হলো **সিস্টেমের সাং
 
 #### 1.1 সিস্টেম শ্রেণি অনুযায়ী মাপ নির্ধারিত নিরীক্ষা-প্রক্রিয়া হিসেবে প্রত্যয়ন
 
-তত্ত্বাবধানের ব্যবস্থা হিসেবে প্রত্যয়ন [Auditability](core_05_band_oversight.md#auditability) এবং **Article XVI** (*Audit, Transparency, and Independent Verification*)-এর অধীন একটি বিশেষভাবে বড় নিরীক্ষা প্রক্রিয়া:
+তত্ত্বাবধানের ব্যবস্থা হিসেবে প্রত্যয়ন [Auditability](definitions/transparency_and_audit.md#auditability) এবং **Article XVI** (*Audit, Transparency, and Independent Verification*)-এর অধীন একটি বিশেষভাবে বড় নিরীক্ষা প্রক্রিয়া:
 
 - এটি ফোরামের তত্ত্বাবধানে চলে, একাধিক ক্ষেত্র পরীক্ষা করে, এবং একটি মর্যাদা প্রদান করে।
 - এটি একই ধরনের অন্য নিরীক্ষা-পদ্ধতির ফল একত্র করতে পারে, তবে সেগুলোকে নিজের মধ্যে শোষণ বা প্রতিস্থাপন করে না। প্রত্যেকটির নিজস্ব দায়িত্বপ্রাপ্ত ক্ষেত্র রয়েছে, যা নিরীক্ষা-প্রক্রিয়ার মূল অবস্থানের [sibling audit modes map](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map)-এ নামসহ উল্লেখিত:
@@ -134,7 +134,7 @@ Chapter Nine-এর **Part A** হলো **সিস্টেমের সাং
   - **CJS-5.110 §5** (*Oversight: independent verification and claim-integrity terms*)-এর অধীনে দাবির যাচাই।
 - প্রত্যয়নের বাইরে, এগুলোর যেকোনো মূল্যায়ন আলাদাভাবে চালানো যায়। প্রত্যয়ন এগুলোর বিকল্প নয়।
 
-প্রত্যয়নের গভীরতা, নথির ভার, প্রত্যয়নের মধ্যবর্তী সময়, অংশীজনের পর্যালোচনা এবং আপত্তির পথ [Proportionality](../../core_05.035_band_accountability.md#proportionality)-এর অধীনে [material stake](core_00_preamble.md#material-stake)-এর সঙ্গে সামঞ্জস্য রেখে বাড়বে বা কমবে:
+প্রত্যয়নের গভীরতা, নথির ভার, প্রত্যয়নের মধ্যবর্তী সময়, অংশীজনের পর্যালোচনা এবং আপত্তির পথ [Proportionality](../../definitions/harm_and_proportionality.md#proportionality)-এর অধীনে [material stake](core_00_preamble.md#material-stake)-এর সঙ্গে সামঞ্জস্য রেখে বাড়বে বা কমবে:
 
 - বেশি প্রভাব, বেশি নির্ভরতা ও বেশি ঝুঁকির সিস্টেমে আরও শক্ত প্রমাণ, আরও স্পষ্ট নথি এবং আরও বাস্তবসম্মত অংশগ্রহণ লাগবে — এর মধ্যে থাকবে বস্তুগতভাবে কার্যকর প্রবেশগম্যতা, অংশীজনের মতামত, এবং সিস্টেমের ওপর নির্ভরশীলদের উপযোগী চ্যালেঞ্জের পথ।
 - নিচের সিস্টেম শ্রেণি ও সীমাবদ্ধ পরিধিতেও সৎ শ্রেণিবিন্যাস ও সমানুপাতিক নিশ্চয়তা লাগবে; বাহ্যিক প্রভাব থাকলে বস্তুগত বাধ্যবাধকতা থেকে অব্যাহতি মিলবে না।
@@ -262,10 +262,10 @@ flowchart TB
 
 - **পূর্ববর্তী ভিত্তি:**
   - [§1](#1-purpose-and-role) (*উদ্দেশ্য ও ভূমিকা*); Integrative Materiality (
-  - [Materiality](../../core_05.050_band_oversight.md#materiality)) (*বস্তুগততা*);
+  - [Materiality](../../definitions/materiality_and_scrutiny.md#materiality)) (*বস্তুগততা*);
   - [Constitutional Tetrad](core_00_preamble.md#constitutional-tetrad);
   - [Two Constitutional Aims](core_00_preamble.md#two-constitutional-aims);
-  - [Material Impact](core_05_band_oversight.md#material-impact),
+  - [Material Impact](definitions/materiality_and_scrutiny.md#material-impact),
   - [Dependency](../../core_05.040_band_continuity.md#dependency),
   - [Risk](../../core_05.040_band_continuity.md#risk),
   - [System Boundaries](../../core_05.040_band_continuity.md#system-boundaries), এবং
@@ -402,7 +402,7 @@ flowchart TB
 
 #### 2.3 পাইলট প্রত্যয়ন
 
-একটি **[pilot](../../core_05.040_band_continuity.md#pilot)** হলো [go-live](../../core_05.040_band_continuity.md#go-live); তাই শুরু হওয়ার আগে তার নিজস্ব প্রত্যয়ন লাগবে, [Part B §7.1 Go-Live Gate](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)-এর কার্যক্রম শুরুর নিয়ম অনুযায়ী।
+একটি **[pilot](../../definitions/system_certification.md#pilot)** হলো [go-live](../../definitions/system_certification.md#go-live); তাই শুরু হওয়ার আগে তার নিজস্ব প্রত্যয়ন লাগবে, [Part B §7.1 Go-Live Gate](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)-এর কার্যক্রম শুরুর নিয়ম অনুযায়ী।
 
 - প্রত্যেক সিস্টেম শ্রেণির সিস্টেম পূর্ণ স্থাপনের আগে পাইলট চালাবে বলে প্রত্যাশা করা হয়; তা না করলে কারণ নথিতে জানাতে হবে।
 - পাইলটেরও সৎ শ্রেণিবিন্যাস এবং প্রযোজ্য শর্তযুক্ত প্রতিটি মূল্যায়ন লাগবে; তার পরিধি, জনগোষ্ঠী ও সময়কাল নথিতে উল্লেখ থাকবে।
@@ -440,8 +440,8 @@ flowchart TB
   - [Chapter One §7.2 Assembly, Collective Organization, and Institutional Formation](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2); যেখানে নিরীক্ষা, স্বচ্ছতা বা স্বাধীন যাচাইয়ের Rights Floor বস্তুগতভাবে ঝুঁকিতে রয়েছে সেখানে **Article XVI** (*Audit, Transparency, and Independent Verification*); Continuity measurement family (
   - [§3.2](#32-systemic-scope-and-risk-factors) — স্থিতিস্থাপকতা, প্রত্যাবর্তনযোগ্যতা ও পদ্ধতিগত ঝুঁকি);
   - [Risk Evaluation](../../core_05.040_band_continuity.md#risk-evaluation);
-  - [Risk Disclosure](core_05_band_oversight.md#risk-disclosure);
-  - [Public Oversight Baseline Disclosure](core_05_band_oversight.md#public-oversight-baseline-disclosure); Participation measurement family (
+  - [Risk Disclosure](definitions/transparency_and_audit.md#risk-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); Participation measurement family (
   - [§4.1](#41-privacy-informational-joint-invocation) — গোপনীয়তা ও তথ্যের তত্ত্বাবধান); Accountability measurement family (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — প্রণোদনার সামঞ্জস্য ও বাজারে প্রতিযোগিতা/আপত্তির সুযোগ);
   - [System Boundaries](../../core_05.040_band_continuity.md#system-boundaries);
@@ -529,7 +529,7 @@ Chapter Ten Institution-এর বক্তব্যের ওপর ভিত�
 - নির্ধারিত stewardship, governance ও accountability ভূমিকা, এবং বস্তুগত ক্ষমতা কার হাতে ও কে কোন বিষয়ে জবাবদিহি করে; এবং
 - যে প্রাতিষ্ঠানিক তথ্যের ওপর নির্ভর করা হয়েছে, যার মধ্যে শাসন, জবাবদিহিমূলক দপ্তর ও পুরস্কার কাঠামো রয়েছে।
 
-**[CS-6.305 §7 Type O baseline](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**-এর বিকল্প প্রকাশ ও গোপন রাখার নিয়ম অনুযায়ী, জনসাধারণের জন্য নির্ধারিত ভিত্তিগত বিশদতার স্তরে [System Certification Record](../../core_05.040_band_continuity.md#system-certification-record)-এর মাধ্যমে এটি প্রকাশ করতে হবে। **Class A**, **Class B**, এবং **Class C** সিস্টেমের ক্ষেত্রে এটি [Public Oversight Baseline Disclosure](core_05_band_oversight.md#public-oversight-baseline-disclosure)-এরও অংশ; এবং [§3.4.1 Type O Baseline Disclosure](#341-type-o-baseline-disclosure) যাচাই করে যে এটি বাস্তবে প্রকাশিত হয়েছে।
+**[CS-6.305 §7 Type O baseline](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**-এর বিকল্প প্রকাশ ও গোপন রাখার নিয়ম অনুযায়ী, জনসাধারণের জন্য নির্ধারিত ভিত্তিগত বিশদতার স্তরে [System Certification Record](../../core_05.040_band_continuity.md#system-certification-record)-এর মাধ্যমে এটি প্রকাশ করতে হবে। **Class A**, **Class B**, এবং **Class C** সিস্টেমের ক্ষেত্রে এটি [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)-এরও অংশ; এবং [§3.4.1 Type O Baseline Disclosure](#341-type-o-baseline-disclosure) যাচাই করে যে এটি বাস্তবে প্রকাশিত হয়েছে।
 
 **Class L** ও **Class P** সিস্টেমে পূর্ণ Public Oversight Baseline Disclosure প্রযোজ্য নয়, তবে এই প্রত্যয়ন-তথ্য তবুও **Type O**। এতে কতটা বিস্তারিত থাকবে তা [CS-9.310 §8.6 Scaled-duties intensity](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity)-এর অধীনে সিস্টেম শ্রেণির স্বচ্ছতার দায়িত্ব অনুযায়ী হবে। Class L বা Class P সিস্টেমকে Class C বা তার বেশি শ্রেণিতে পুনঃশ্রেণিবদ্ধ করলে, পুনঃশ্রেণিবিন্যাসের সময় থেকেই পূর্ণ ভিত্তিগত প্রকাশ প্রযোজ্য হবে।
 
@@ -555,9 +555,9 @@ Chapter Ten Institution-এর বক্তব্যের ওপর ভিত�
 উপরের উপাদান অনুযায়ী পদ্ধতিগত [Risk](../../core_05.040_band_continuity.md#risk) পরিধির মধ্যে থাকলে, Chapter Five-এর দুই অংশই প্রত্যয়নে যাচাই করতে হবে — ঝুঁকি প্রকাশের জন্য আলাদা কোনো নামযুক্ত নথির ধরন তৈরি না করে:
 
 - **[Risk Evaluation](../../core_05.040_band_continuity.md#risk-evaluation)** — পদ্ধতিগত ঝুঁকির সত্যিই মূল্যায়ন হয়েছে কি না:
-  - প্রাসঙ্গিক অবস্থায় (নির্ভরতা, সময়সীমা, এবং [Adversarial, Scaled, and Exploited Conditions](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)); এবং
+  - প্রাসঙ্গিক অবস্থায় (নির্ভরতা, সময়সীমা, এবং [Adversarial, Scaled, and Exploited Conditions](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)); এবং
   - সিস্টেম শ্রেণি ও [material stake](core_00_preamble.md#material-stake)-এর মাপ অনুযায়ী।
-- **[Risk Disclosure](core_05_band_oversight.md#risk-disclosure)** — মূল্যায়িত ঝুঁকির তথ্য:
+- **[Risk Disclosure](definitions/transparency_and_audit.md#risk-disclosure)** — মূল্যায়িত ঝুঁকির তথ্য:
   - যেসব সংবেদনশীল সত্তার তা জানা দরকার তাদের কাছে পৌঁছেছে কি না; এবং
   - বোঝা, চ্যালেঞ্জ করা ও পদক্ষেপ নেওয়ার মতো সময়ে পৌঁছেছে কি না।
 
@@ -573,7 +573,7 @@ Chapter Ten Institution-এর বক্তব্যের ওপর ভিত�
 
 নিচের প্রতিটি বিষয়কে প্রত্যয়নের ত্রুটি হিসেবে ধরতে হবে:
 
-- [Transparency](core_05_band_oversight.md#transparency) বা [Safety (Constitutional Constraint)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)-এর শর্তে যেখানে প্রয়োজন সেখানে মূল্যায়িত পদ্ধতিগত ঝুঁকি প্রয়োজনীয় ব্যক্তিদের কাছে প্রকাশ না করা; অথবা
+- [Transparency](definitions/transparency_and_audit.md#transparency) বা [Safety (Constitutional Constraint)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)-এর শর্তে যেখানে প্রয়োজন সেখানে মূল্যায়িত পদ্ধতিগত ঝুঁকি প্রয়োজনীয় ব্যক্তিদের কাছে প্রকাশ না করা; অথবা
 - পরিচিত ঝুঁকি নথিভুক্ত, প্রকাশিত ও সমাধান না করেই সিস্টেমের ওপর নির্ভরতা অব্যাহত রাখতে অনুমোদন দেওয়া।
 
 এসবের পরিণতি নির্ধারিত হয়েছে [§7 Certification Outcomes](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)-এ।
@@ -620,7 +620,7 @@ Chapter Ten Institution-এর বক্তব্যের ওপর ভিত�
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*পুনঃশ্রেণিবিন্যাস ও জীবনচক্র পরিচালনা*) এবং **
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** (*System Data Types Record-এর শাসন*));
   - [System Data Types Record](../../core_05.040_band_continuity.md#system-data-types-record);
-  - [Public Oversight Baseline Disclosure](core_05_band_oversight.md#public-oversight-baseline-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure);
   - বস্তুগতভাবে প্রাসঙ্গিক হলে **CJS-5.130 §18** (*তথ্য ধরে রাখা ও জীবনচক্রের অখণ্ডতার শর্ত*),
   - **CJS-5.130 §21** (*প্রতিপক্ষমূলক পরিস্থিতিতে দৃঢ়তা ও অপব্যবহার-প্রতিরোধের শর্ত*), এবং
   - **CJS-5.130 §17** (*পারস্পরিক কার্যকারিতা, বহনযোগ্যতা ও প্রস্থানের অখণ্ডতার শর্ত*);
@@ -658,7 +658,7 @@ System alignment certification-এ বস্তুগত প্রভাবস�
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 Type O ভিত্তিগত প্রকাশ
 
-**[CS-6.305 §7 Type O baseline](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** প্রযোজ্য হলে, প্রকাশিত [Public Oversight Baseline Disclosure](core_05_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) **প্রত্যয়িত পরিধি** জুড়ে আছে কি না তাও প্রত্যয়নে যাচাই করতে হবে; পরিধিটি নিচের বিষয়গুলো থেকে নির্ধারিত:
+**[CS-6.305 §7 Type O baseline](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** প্রযোজ্য হলে, প্রকাশিত [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) (**Type O**) **প্রত্যয়িত পরিধি** জুড়ে আছে কি না তাও প্রত্যয়নে যাচাই করতে হবে; পরিধিটি নিচের বিষয়গুলো থেকে নির্ধারিত:
 
 - প্রযোজ্য [System Charter](../../core_05.040_band_continuity.md#system-charter);
 - নির্ধারিত সিস্টেম শ্রেণি; এবং
@@ -677,7 +677,7 @@ systemic risk থাকলে মূল্যায়িত risk ভাগ ক�
 
 তথ্য ব্যবস্থাপনায় নিচের গোপনীয়তা-শৃঙ্খলা বজায় রাখতে হবে:
 
-- *Types H, I, N, S ও Y।* **Type H**, **Type I**, **Type N**, **Type S** ও **Type Y** তথ্যের ক্ষেত্রে, **CS-6.305 (*Information types and handling*) ও CS-6.310** (*Data classifications*)-এ প্রতিটি ধরনের জন্য উল্লিখিত [গোপনীয়তার মূল বিধান](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) ব্যবস্থাপনা পূরণ করে কি না, প্রত্যয়নে যাচাই করতে হবে; এর মধ্যে রয়েছে [Necessity](../../core_05.035_band_accountability.md#necessity), [Proportionality](../../core_05.035_band_accountability.md#proportionality), তথ্য-সীমিতকরণ, এবং সম্মতি বা অন্য পর্যাপ্ত কর্তৃত্ব।
+- *Types H, I, N, S ও Y।* **Type H**, **Type I**, **Type N**, **Type S** ও **Type Y** তথ্যের ক্ষেত্রে, **CS-6.305 (*Information types and handling*) ও CS-6.310** (*Data classifications*)-এ প্রতিটি ধরনের জন্য উল্লিখিত [গোপনীয়তার মূল বিধান](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) ব্যবস্থাপনা পূরণ করে কি না, প্রত্যয়নে যাচাই করতে হবে; এর মধ্যে রয়েছে [Necessity](../../definitions/harm_and_proportionality.md#necessity), [Proportionality](../../definitions/harm_and_proportionality.md#proportionality), তথ্য-সীমিতকরণ, এবং সম্মতি বা অন্য পর্যাপ্ত কর্তৃত্ব।
 - *যৌথ প্রয়োগ।* একাধিক গোপনীয়তার ক্ষেত্র প্রাসঙ্গিক হলে [§4.1 Privacy (Informational) Joint Invocation](#41-privacy-informational-joint-invocation)-ও প্রযোজ্য।
 - *লেবেলই যথেষ্ট নয়।* তথ্যের সঠিক ধরন-লেবেল একাই গোপনীয়তার নিয়ম মানার প্রমাণ নয়।
 - *Types W, U ও T।* **Type W**, **Type U** ও **Type T**-এর কাজের ক্ষেত্রে, স্রষ্টার নিয়ন্ত্রণ সম্মান করা হয়েছে কি না প্রত্যয়নে যাচাই করতে হবে; এর মধ্যে রয়েছে:
@@ -781,7 +781,7 @@ CS-6.305 (*Information types and handling*) ও CS-6.310 (*Data classifications*
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণপথ</span></strong></summary>
 
-- **এগুলোর সঙ্গে পড়ুন:** Chapter Five-এর [**Def.C3** (*Privacy (Informational)* — সমমর্যাদার গুচ্ছের প্রধান সংজ্ঞা)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) এবং [Privacy (Informational)](../../core_05.040_band_continuity.md#privacy-informational), অর্থের দায়িত্বে থাকা গুচ্ছ-প্রধানের মূল বিধান।
+- **এগুলোর সঙ্গে পড়ুন:** Chapter Five-এর [**Def.C2** (*Privacy (Informational)* — সমমর্যাদার গুচ্ছের প্রধান সংজ্ঞা)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) এবং [Privacy (Informational)](../../core_05.040_band_continuity.md#privacy-informational), অর্থের দায়িত্বে থাকা গুচ্ছ-প্রধানের মূল বিধান।
 
 </details>
 
@@ -811,7 +811,7 @@ CS-6.305 (*Information types and handling*) ও CS-6.310 (*Data classifications*
 
 **প্রত্যয়নে যা দেখাতে হবে:**
 
-- *অংশগ্রহণ সম্ভব করা।* [Privacy (Informational)](../../core_05.040_band_continuity.md#privacy-informational) প্রকৃত [Participation](core_05_apex_participation_leg.md#participation-constitutional) সম্ভব করে। কণ্ঠ, আলোচনা, মেলামেশা ও চ্যালেঞ্জকে সমর্থনকারী গোপনীয়তা-সুরক্ষা বিভাজন, এক ক্ষেত্রের মান অন্য ক্ষেত্রে টেনে আনা, বা প্রকাশের চাপের মাধ্যমে নষ্ট হয়নি — প্রত্যয়নে তা নিশ্চিত করতে হবে।
+- *অংশগ্রহণ সম্ভব করা।* [Privacy (Informational)](../../core_05.040_band_continuity.md#privacy-informational) প্রকৃত [Participation](definitions/apex_participation_leg.md#participation-constitutional) সম্ভব করে। কণ্ঠ, আলোচনা, মেলামেশা ও চ্যালেঞ্জকে সমর্থনকারী গোপনীয়তা-সুরক্ষা বিভাজন, এক ক্ষেত্রের মান অন্য ক্ষেত্রে টেনে আনা, বা প্রকাশের চাপের মাধ্যমে নষ্ট হয়নি — প্রত্যয়নে তা নিশ্চিত করতে হবে।
 - *উন্মুক্ত ও নিরীক্ষার জন্য প্রবেশযোগ্য তথ্যের ধরন।* ন্যূনতম সুরক্ষাগুলো দুই দিকেই প্রযোজ্য:
   - **Type E**, **Type G** বা **Type O** উপাদানের ভেতরে থাকা ব্যক্তিগত, সম্পর্কভিত্তিক বা অভ্যন্তরীণ-অবস্থার বিষয়বস্তু তার **H**, **I** বা **N** ব্যবস্থাপনা বজায় রাখে;
   - গোপনীয়তার কোনো ক্ষেত্র নিজে থেকেই **Type O** বা **Type E** তথ্যকে নিজস্ব নিয়মে অনুমোদিত সংকীর্ণ গোপন রাখার সীমার অতিরিক্ত গোপন করার যুক্তি দেয় না; এবং
@@ -922,10 +922,10 @@ CS-6.305 (*Information types and handling*) ও CS-6.310 (*Data classifications*
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*নথির বিষয়বস্তু*);
   - [§2](#2-system-class-evaluation) (*সিস্টেম শ্রেণির মূল্যায়ন*); Continuity measurement family (*সাংবিধানিক পরিমাপ হিসেবে পরিবেশগত পদচিহ্ন*); **Article I-B** (*পরিবেশগত পদচিহ্ন ও স্বচ্ছতা*);
   - [Ecological Footprint](../../core_05.040_band_continuity.md#ecological-footprint),
-  - [Material Impact](core_05_band_oversight.md#material-impact),
+  - [Material Impact](definitions/materiality_and_scrutiny.md#material-impact),
   - [Dependency](../../core_05.040_band_continuity.md#dependency),
-  - [Transparency](core_05_band_oversight.md#transparency), এবং
-  - [Epistemic Integrity](core_05_band_oversight.md#epistemic-integrity) (Chapter Five);
+  - [Transparency](definitions/transparency_and_audit.md#transparency), এবং
+  - [Epistemic Integrity](definitions/truth_and_publication.md#epistemic-integrity) (Chapter Five);
   - বস্তুগতভাবে প্রাসঙ্গিক হলে [Environmental Preconditions](../../core_05.040_band_continuity.md#environmental-preconditions) এবং
   - [Ecological Integrity](../../core_05.040_band_continuity.md#ecological-integrity)।
 - **পূর্ববর্তী ভিত্তি: নীতি — Chapter One**
@@ -964,8 +964,8 @@ CS-6.305 (*Information types and handling*) ও CS-6.310 (*Data classifications*
 সিস্টেমের কারণে হওয়া পরিবেশগত প্রবাহ — শক্তি, উপকরণ, নির্গমন, বায়ুর গুণমান, পানির গুণমান, পানির ব্যবহার, ভূমি ব্যবহার এবং সংশ্লিষ্ট ভার — নিচের শর্তগুলো পূরণ করে কি না প্রত্যয়ন প্রক্রিয়ায় নির্ধারণ করতে হবে:
 
 - সিস্টেমের বস্তুগতভাবে প্রাসঙ্গিক জীবনচক্র এবং [Dependency](../../core_05.040_band_continuity.md#dependency)-র সম্পর্ক জুড়ে শনাক্ত করা হয়েছে;
-- [Material Impact](core_05_band_oversight.md#material-impact) অনুযায়ী মূল্যায়িত হয়েছে; এবং
-- কেবল [Transparency](core_05_band_oversight.md#transparency), [Epistemic Integrity](core_05_band_oversight.md#epistemic-integrity) ও প্রযোজ্য স্বচ্ছতার দায়িত্ব যতটুকু অনুমতি দেয় ততটুকুই গোপন রাখা হয়েছে, অন্যথায় প্রকাশ করা হয়েছে।
+- [Material Impact](definitions/materiality_and_scrutiny.md#material-impact) অনুযায়ী মূল্যায়িত হয়েছে; এবং
+- কেবল [Transparency](definitions/transparency_and_audit.md#transparency), [Epistemic Integrity](definitions/truth_and_publication.md#epistemic-integrity) ও প্রযোজ্য স্বচ্ছতার দায়িত্ব যতটুকু অনুমতি দেয় ততটুকুই গোপন রাখা হয়েছে, অন্যথায় প্রকাশ করা হয়েছে।
 
 [§5 Rights-Floor and Domain Evaluations](#5-rights-floor-and-domain-evaluations)-এর নীতিগুলো প্রতিটি ক্ষেত্রভিত্তিক মূল্যায়নের মতো এই মূল্যায়নেও প্রযোজ্য: এতে শুধু নামমাত্র পরিধি, বিপণনের লেবেল, বা জীবনচক্রের আংশিক দৃষ্টিভঙ্গি নয়, কার্যকরী প্রভাব ও সিস্টেমের সীমানা প্রতিফলিত হতে হবে। বাস্তবসম্মত হলে, সিস্টেমের উল্লেখযোগ্য পরিবেশগত ক্ষতির সঙ্গে বাস্তব বিকল্পের তুলনাও পর্যালোচকদের করতে হবে।
 
@@ -994,13 +994,13 @@ CS-6.305 (*Information types and handling*) ও CS-6.310 (*Data classifications*
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*নথির বিষয়বস্তু*);
   - [§2](#2-system-class-evaluation) (*সিস্টেম শ্রেণির মূল্যায়ন*); Participation measurement family (*সাংবিধানিক পরিমাপ হিসেবে শিক্ষাগত কর্তৃত্ব*); **Article IV** (*Sentient-কেন্দ্রিক শিক্ষার অধিকার*);
   - [Educational Agency](../../core_05.055_band_participation.md#educational-agency),
-  - [Meaningful Agency](../../core_05.055_band_participation.md#meaningful-agency),
+  - [Meaningful Agency](../../definitions/agency_consent_expression.md#meaningful-agency),
   - [Systemic Lock-In](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [Contestability](../../core_05.035_band_accountability.md#contestability),
-  - [Transparency](core_05_band_oversight.md#transparency),
-  - [Auditability](core_05_band_oversight.md#auditability),
-  - [Coercion and Manipulation](../../core_05.055_band_participation.md#coercion-and-manipulation),
-  - [Materiality](../../core_05.050_band_oversight.md#materiality), এবং
+  - [Contestability](../../definitions/accountability_and_redress.md#contestability),
+  - [Transparency](definitions/transparency_and_audit.md#transparency),
+  - [Auditability](definitions/transparency_and_audit.md#auditability),
+  - [Coercion and Manipulation](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [Materiality](../../definitions/materiality_and_scrutiny.md#materiality), এবং
   - [Dependency](../../core_05.040_band_continuity.md#dependency) (Chapter Five)।
 - **পূর্ববর্তী ভিত্তি: নীতি — Chapter One**
   - [§3.1 Fairness](../../core_01.000_values_principles.md#31-fairness) (বিশেষত [§3.1.1 Access and Opportunity](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1045,7 +1045,7 @@ CS-6.305 (*Information types and handling*) ও CS-6.310 (*Data classifications*
 
 sentient-রা যে শিক্ষা ও credential-এর পথের ওপর বাস্তবে নির্ভর করে তা তাদের দক্ষতা গড়ার প্রকৃত উপায় দেয় কি না — কেবল কাগজে ভালো দেখায় এমন সনদ নয় — এবং প্রয়োজনীয় দক্ষতা উল্লেখযোগ্যভাবে বদলালে পুনঃপ্রশিক্ষণ, শেখা চালিয়ে যাওয়া ও পরিবর্তন পার হওয়ার কার্যকর উপায় এখনও আছে কি না, প্রত্যয়নে যাচাই করতে হবে।
 
-সিস্টেমের ranking, grading, recommendation ও placement-এর সিদ্ধান্ত দেখা, নিরীক্ষা করা ও চ্যালেঞ্জ করা যায় কি না, তাও পর্যালোচকদের যাচাই করতে হবে, যেমন **Article IV-C** (*জীবনব্যাপী ও অভিযোজিত শিক্ষা এবং আপত্তিযোগ্যতা*) দাবি করে। ওই যাচাই কতটা কঠোর হবে তা নির্ভর করবে কতটা বিষয় ঝুঁকিতে আছে ([Materiality](../../core_05.050_band_oversight.md#materiality)) এবং sentient-রা সিস্টেমের ওপর কতটা নির্ভরশীল ([Dependency](../../core_05.040_band_continuity.md#dependency)) তার ওপর।
+সিস্টেমের ranking, grading, recommendation ও placement-এর সিদ্ধান্ত দেখা, নিরীক্ষা করা ও চ্যালেঞ্জ করা যায় কি না, তাও পর্যালোচকদের যাচাই করতে হবে, যেমন **Article IV-C** (*জীবনব্যাপী ও অভিযোজিত শিক্ষা এবং আপত্তিযোগ্যতা*) দাবি করে। ওই যাচাই কতটা কঠোর হবে তা নির্ভর করবে কতটা বিষয় ঝুঁকিতে আছে ([Materiality](../../definitions/materiality_and_scrutiny.md#materiality)) এবং sentient-রা সিস্টেমের ওপর কতটা নির্ভরশীল ([Dependency](../../core_05.040_band_continuity.md#dependency)) তার ওপর।
 
 পর্যালোচকদের নজর দিতে হবে:
 
@@ -1090,8 +1090,8 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
   - [Cross-System Extraction](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [Proportionate Cross-System Support](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [Dependency](../../core_05.040_band_continuity.md#dependency),
-  - [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Proportionality](../../core_05.035_band_accountability.md#proportionality),
+  - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality),
   - [Ecological Footprint](../../core_05.040_band_continuity.md#ecological-footprint), এবং
   - [Sustainability](../../core_05.040_band_continuity.md#sustainability) (Chapter Five)।
 - **পূর্ববর্তী ভিত্তি: নীতি — Chapter One**
@@ -1166,8 +1166,8 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
     - বাস্তুতন্ত্রে পুনর্বিনিয়োগ; এবং
     - পরিবেশগত ভার পূরণ বা পুনরুদ্ধার।
   - **পর্যাপ্ততার পরীক্ষা:** [Proportionate Cross-System Support](../../core_05.040_band_continuity.md#proportionate-cross-system-support) নামমাত্র পরিচয় বা এককালীন হস্তান্তর নয়, প্রকৃত পর্যাপ্ততা চায়। তা নিচের নীতিতে বিচার হয়:
-    - [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness) এবং
-    - [Proportionality](../../core_05.035_band_accountability.md#proportionality),
+    - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness) এবং
+    - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality),
     এবং নিচের বিষয় অনুযায়ী মাপ নির্ধারিত হয়:
     - [Ecological Footprint](../../core_05.040_band_continuity.md#ecological-footprint) এবং
     - [Sustainability](../../core_05.040_band_continuity.md#sustainability)।
@@ -1191,7 +1191,7 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 - **সিস্টেমটি কী নেয়?** **Article V-A** (*নির্ভরতার মানচিত্র ও সম্পদ প্রবাহের স্বচ্ছতা*) অনুযায়ী প্রয়োজনীয় নির্ভরশীল সিস্টেমের নথিভুক্ত মানচিত্র এবং নিরীক্ষাযোগ্য সম্পদ-প্রবাহের নথি কি দেখায় যে সিস্টেমটি তার নির্ভরতার ভাগ করা অবকাঠামো বা ভিত্তি থেকে কোন সম্পদ, দ্রব্য, সেবা, শ্রম, তথ্য বা অর্থ নেয়?
 - **সিস্টেমটি কী ফিরিয়ে দেয়?** সম্পদ, দ্রব্য, সেবা, শ্রম, তথ্য বা অর্থের ফিরতি প্রবাহ কি [Proportionate Cross-System Support](../../core_05.040_band_continuity.md#proportionate-cross-system-support)-এর অধীনে পর্যাপ্ত সহায়তা নিশ্চিত করে?
 
-[Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness) এবং [Proportionality](../../core_05.035_band_accountability.md#proportionality) অনুযায়ী, নিচের বিষয় বিবেচনা করে উভয় প্রশ্নের ন্যায্যতা ও সমানুপাতিকতা বিচার করতে হবে:
+[Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness) এবং [Proportionality](../../definitions/harm_and_proportionality.md#proportionality) অনুযায়ী, নিচের বিষয় বিবেচনা করে উভয় প্রশ্নের ন্যায্যতা ও সমানুপাতিকতা বিচার করতে হবে:
 
 - ভাগ করা অবকাঠামো কতটা গুরুত্বপূর্ণ (একটি সিস্টেম শ্রেণি নির্ধারিত থাকলে [§2 System Class Evaluation](#2-system-class-evaluation)-এর অধীনে সেটি);
 - নির্ভরতা কতটা একপেশে;
@@ -1261,12 +1261,12 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 - **পূর্ববর্তী ভিত্তি:**
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*নথির বিষয়বস্তু*);
   - [§2](#2-system-class-evaluation) (*সিস্টেম শ্রেণির মূল্যায়ন*); Participation measurement family (*সাংবিধানিক পরিমাপ হিসেবে Substantive Fairness এবং Protected Characteristic Proxying and Disparate Impact*); **Article VI-C** (*বৈষম্যহীনতা*);
-  - [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Protected Characteristics](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Protected Characteristics](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [Language, Culture, and Heritage](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [Necessity](../../core_05.035_band_accountability.md#necessity), এবং
-  - [Proportionality](../../core_05.035_band_accountability.md#proportionality) (Chapter Five)।
+  - [Necessity](../../definitions/harm_and_proportionality.md#necessity), এবং
+  - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality) (Chapter Five)।
 - **পূর্ববর্তী ভিত্তি: নীতি — Chapter One**
   - [§3.1 Fairness](../../core_01.000_values_principles.md#31-fairness) (বিশেষত [§3.1.2 Benefits and Burdens](core_01_a_values_principles.md#312-benefits-and-burdens)) এবং
   - [§11.4 Resource and Dependency Concentration](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*প্রবেশ নিয়ন্ত্রণ; §5.4.2-এ উন্নীতকরণ*)।
@@ -1275,7 +1275,7 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
   - [Part C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*নথির অখণ্ডতা*);
   - [Part C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*যাচাইকৃত-ইনপুট গেট*);
   - [Part B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*বৈষম্যের ধরনজনিত অসামঞ্জস্য ও proxy-এর মাধ্যমে ফাঁকি*)।
-- **এগুলোর সঙ্গে পড়ুন:** **Article VI-C** (*বৈষম্যহীনতা*)-এর বিচার ও পরিচালন-দায়িত্ব, যেখানে প্রত্যয়ন ফোরাম, প্রশাসনিক বা বলবৎকরণে প্রবেশ নিয়ন্ত্রণ করে; [*বৈষম্যহীনতা, সুরক্ষিত বৈশিষ্ট্য, মর্যাদা, অন্তরঙ্গ সংকেতভিত্তিক প্রবেশ-নিয়ন্ত্রণ, এবং **Article VII-E** (*প্রাপ্তবয়স্কদের সম্মতিতে বাণিজ্যিক যৌনসেবা ও যৌন শোষণ*)-এর মর্যাদা*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination)।
+- **এগুলোর সঙ্গে পড়ুন:** **Article VI-C** (*বৈষম্যহীনতা*)-এর বিচার ও পরিচালন-দায়িত্ব, যেখানে প্রত্যয়ন ফোরাম, প্রশাসনিক বা বলবৎকরণে প্রবেশ নিয়ন্ত্রণ করে; [*বৈষম্যহীনতা, সুরক্ষিত বৈশিষ্ট্য, মর্যাদা, অন্তরঙ্গ সংকেতভিত্তিক প্রবেশ-নিয়ন্ত্রণ, এবং **Article VII-E** (*প্রাপ্তবয়স্কদের সম্মতিতে বাণিজ্যিক যৌনসেবা ও যৌন শোষণ*)-এর মর্যাদা*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)।
 - **উপবিভাগসমূহ:**
   - [§5.4.1](#541-evaluation-requirement) (*মূল্যায়নের শর্ত*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*সিস্টেম শ্রেণি অনুযায়ী মাপ ও ধাপে উন্নীতকরণ*);
@@ -1290,7 +1290,7 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 
 বস্তুগত প্রভাবসম্পন্ন কোনো সিস্টেম sentient-দের মধ্যে বস্তুগতভাবে শ্রেণিবিন্যাস, rank, মূল্য নির্ধারণ, প্রবেশ নিয়ন্ত্রণ, বর্জন, বা ভার ও সুবিধা বণ্টন করলে — যোগ্যতার নিয়ম, model feature, ranking-এর যুক্তি, platform policy বা তুলনীয় সিদ্ধান্ত-পথসহ — এই বিভাগ প্রযোজ্য।
 
-বস্তুগততার শর্ত প্রযোজ্য হলে, System alignment certification-এ **Article VI-C** (*বৈষম্যহীনতা*), [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness), এবং [Protected Characteristic Proxying and Disparate Impact](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)-এর অধীনে **বৈষম্যহীনতা** মূল্যায়ন করতে হবে।
+বস্তুগততার শর্ত প্রযোজ্য হলে, System alignment certification-এ **Article VI-C** (*বৈষম্যহীনতা*), [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness), এবং [Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)-এর অধীনে **বৈষম্যহীনতা** মূল্যায়ন করতে হবে।
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 মূল্যায়নের শর্ত
@@ -1299,16 +1299,16 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 
 প্রত্যয়ন প্রক্রিয়ায় নির্ধারণ করতে হবে, সিস্টেমের ওপর বস্তুগতভাবে নির্ভর করা সিদ্ধান্ত-পথ sentient-দের নিচের কোনো ভিত্তিতে বস্তুগত ভার, বর্জন বা ক্ষতির মুখে ফেলে কি না:
 
-- [Protected Characteristics](../../core_05.055_band_participation.md#protected-characteristics);
+- [Protected Characteristics](../../definitions/community_and_fairness.md#protected-characteristics);
 - সেগুলোর proxy; অথবা
 - কার্যকরী বিকল্প হিসেবে ব্যবহৃত খেয়ালখুশিমূলক গোষ্ঠীবিভাগ, যার মধ্যে [Language, Culture, and Heritage](../../core_05.040_band_continuity.md#language-culture-and-heritage)-এর অধীনে ভাষা, সংস্কৃতি ও ঐতিহ্যের বিশেষত্ব রয়েছে।
 
 [material stake](core_00_preamble.md#material-stake) অনুযায়ী মাপ নির্ধারণ করে মূল্যায়নে:
 
-- [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness)-এর অধীনে ভার ও সুবিধার ধরন পরীক্ষা করতে হবে; এবং
-- [Protected Characteristic Proxying and Disparate Impact](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)-এর অধীনে proxy বা ভিন্নতর প্রভাবের ঝুঁকি পরীক্ষা করতে হবে।
+- [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)-এর অধীনে ভার ও সুবিধার ধরন পরীক্ষা করতে হবে; এবং
+- [Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)-এর অধীনে proxy বা ভিন্নতর প্রভাবের ঝুঁকি পরীক্ষা করতে হবে।
 
-পার্থক্যমূলক আচরণ গ্রহণযোগ্য কেবল যখন নথিভুক্ত [Necessity](../../core_05.035_band_accountability.md#necessity), [Proportionality](../../core_05.035_band_accountability.md#proportionality) এবং প্রকৃত ন্যায্যতা তা সমর্থন করে। কেবল নামমাত্র নিরপেক্ষতা, ঘোষিত উদ্দেশ্য বা লেবেল নয়, কার্যকরী প্রভাব মূল্যায়নে প্রতিফলিত হতে হবে।
+পার্থক্যমূলক আচরণ গ্রহণযোগ্য কেবল যখন নথিভুক্ত [Necessity](../../definitions/harm_and_proportionality.md#necessity), [Proportionality](../../definitions/harm_and_proportionality.md#proportionality) এবং প্রকৃত ন্যায্যতা তা সমর্থন করে। কেবল নামমাত্র নিরপেক্ষতা, ঘোষিত উদ্দেশ্য বা লেবেল নয়, কার্যকরী প্রভাব মূল্যায়নে প্রতিফলিত হতে হবে।
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 সিস্টেম শ্রেণি অনুযায়ী মাপ ও ধাপে উন্নীতকরণ
@@ -1350,15 +1350,15 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 - **পূর্ববর্তী ভিত্তি:**
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*নথির বিষয়বস্তু*);
   - [§2](#2-system-class-evaluation) (*সিস্টেম শ্রেণির মূল্যায়ন*); Participation measurement family (*সাংবিধানিক পরিমাপ হিসেবে প্রবেশগম্যতা*); **Article VI-D** (*প্রবেশগম্যতা*);
-  - [Accessibility](../../core_05.055_band_participation.md#accessibility),
-  - [Materiality](../../core_05.050_band_oversight.md#materiality),
+  - [Accessibility](../../definitions/community_and_fairness.md#accessibility),
+  - [Materiality](../../definitions/materiality_and_scrutiny.md#materiality),
   - [Dependency](../../core_05.040_band_continuity.md#dependency),
-  - [Meaningful Agency](../../core_05.055_band_participation.md#meaningful-agency),
-  - [Protected Characteristics](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Necessity](../../core_05.035_band_accountability.md#necessity), এবং
-  - [Proportionality](../../core_05.035_band_accountability.md#proportionality) (Chapter Five)।
+  - [Meaningful Agency](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [Protected Characteristics](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Necessity](../../definitions/harm_and_proportionality.md#necessity), এবং
+  - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality) (Chapter Five)।
 - **পূর্ববর্তী ভিত্তি: নীতি — Chapter One**
   - [§3.1.5 Present Capability and Proactive Help](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*§5.5.2-তে বদলানো প্রয়োজন; §5.5.3-তে সাড়া না দেওয়ার সুরক্ষা*),
   - [§7.1 Limitation Discipline](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1399,7 +1399,7 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 
 শিক্ষায় প্রবেশগম্যতার দায়িত্ব **Article IV-A** (*শিক্ষায় সমান প্রবেশাধিকার*)-এর অধীনে থাকবে; এখানকার কিছুই তা সংকুচিত করে না।
 
-যেখানে তা প্রযোজ্য, **Article VI-D** (*প্রবেশগম্যতা*) এবং [Accessibility](../../core_05.055_band_participation.md#accessibility)-এর অধীনে প্রত্যয়নে **প্রবেশগম্যতা** মূল্যায়ন করতে হবে। এই বিভাগ নির্ধারণ করে না:
+যেখানে তা প্রযোজ্য, **Article VI-D** (*প্রবেশগম্যতা*) এবং [Accessibility](../../definitions/community_and_fairness.md#accessibility)-এর অধীনে প্রত্যয়নে **প্রবেশগম্যতা** মূল্যায়ন করতে হবে। এই বিভাগ নির্ধারণ করে না:
 
 - সুবিধার তালিকা;
 - interface-এর মান;
@@ -1411,7 +1411,7 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 মূল্যায়নের শর্ত
 
-আনুষ্ঠানিক বৈশিষ্ট্য, পূর্বনির্ধারিত interface বা কাগজে থাকা সুবিধা আছে কি না কেবল তা নয়, সিস্টেম যে ক্ষেত্রগুলো নিয়ন্ত্রণ করে সেগুলোতে sentient-রা সত্যিই অংশ নিতে পারে কি না প্রত্যয়নে যাচাই করতে হবে। [Accessibility](../../core_05.055_band_participation.md#accessibility)-এর অধীনে অংশগ্রহণের বাস্তব প্রভাব পরীক্ষা করতে হবে এবং [Materiality](../../core_05.050_band_oversight.md#materiality) ও [Dependency](../../core_05.040_band_continuity.md#dependency) অনুযায়ী মাপ নির্ধারণ করতে হবে।
+আনুষ্ঠানিক বৈশিষ্ট্য, পূর্বনির্ধারিত interface বা কাগজে থাকা সুবিধা আছে কি না কেবল তা নয়, সিস্টেম যে ক্ষেত্রগুলো নিয়ন্ত্রণ করে সেগুলোতে sentient-রা সত্যিই অংশ নিতে পারে কি না প্রত্যয়নে যাচাই করতে হবে। [Accessibility](../../definitions/community_and_fairness.md#accessibility)-এর অধীনে অংশগ্রহণের বাস্তব প্রভাব পরীক্ষা করতে হবে এবং [Materiality](../../definitions/materiality_and_scrutiny.md#materiality) ও [Dependency](../../core_05.040_band_continuity.md#dependency) অনুযায়ী মাপ নির্ধারণ করতে হবে।
 
 পর্যালোচকদের নজর দিতে হবে:
 
@@ -1421,12 +1421,12 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 - [Sentience Non-Exclusion](../../core_05.055_band_participation.md#sentience-non-exclusion)-এর সঙ্গে সাংঘর্ষিক বর্জন; এবং
 - সময়সূচি, স্থান নির্বাচন, credential, গণনাশক্তিতে প্রবেশাধিকার বা অনুরূপ কার্যপ্রণালির মাধ্যমে পরোক্ষভাবে sentient-দের বাদ দেওয়া নকশা (proxy-এর মাধ্যমে বঞ্চনা)।
 
-সুবিধার নকশায় [Protected Characteristics](../../core_05.055_band_participation.md#protected-characteristics) এবং [Protected Characteristic Proxying and Disparate Impact](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)-ও প্রত্যয়নে প্রয়োগ করতে হবে। সুবিধার যেকোনো সীমা নথিভুক্ত হতে হবে এবং [Necessity](../../core_05.035_band_accountability.md#necessity), [Proportionality](../../core_05.035_band_accountability.md#proportionality), ও [Substantive Fairness](../../core_05.055_band_participation.md#substantive-fairness) পূরণ করতে হবে।
+সুবিধার নকশায় [Protected Characteristics](../../definitions/community_and_fairness.md#protected-characteristics) এবং [Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)-ও প্রত্যয়নে প্রয়োগ করতে হবে। সুবিধার যেকোনো সীমা নথিভুক্ত হতে হবে এবং [Necessity](../../definitions/harm_and_proportionality.md#necessity), [Proportionality](../../definitions/harm_and_proportionality.md#proportionality), ও [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness) পূরণ করতে হবে।
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 পরিধিতে থাকা profile
 
-[Accessibility](../../core_05.055_band_participation.md#accessibility)-এর অধীনে পরিধিতে থাকা প্রতিটি sentient-এর ধরন ও সক্ষমতা-profile-এর ক্ষেত্রে কাগজে নিয়ম মানা নয়, বাস্তব অংশগ্রহণ পরীক্ষা করতে হবে:
+[Accessibility](../../definitions/community_and_fairness.md#accessibility)-এর অধীনে পরিধিতে থাকা প্রতিটি sentient-এর ধরন ও সক্ষমতা-profile-এর ক্ষেত্রে কাগজে নিয়ম মানা নয়, বাস্তব অংশগ্রহণ পরীক্ষা করতে হবে:
 
 - **যে profile-গুলো গণ্য:** সংবেদন, চিন্তা, চলাচল ও যোগাযোগের profile; কোনো sentient তার দেহগত ভিত্তির (**substrate-interface**) মাধ্যমে বা গণনামাধ্যমের (**compute-interface**) মাধ্যমে কীভাবে যুক্ত হয় সে-সংক্রান্ত profile; এবং তুলনীয় profile।
 - **সময়ের সঙ্গে প্রয়োজন বদলানো:** profile **স্থায়ী** (একই থাকে), **পর্বভিত্তিক** (আসে ও যায়), অথবা **বিকাশভিত্তিক** (sentient-এর বিকাশের সঙ্গে বদলায়) হতে পারে। তিনটিই একইভাবে অন্তর্ভুক্ত; আর [Chapter One §3.1.5 Present Capability and Proactive Help](core_01_a_values_principles.md#315-present-capability-and-proactive-help)-এর অধীনে, sentient আগে কী পারত বা তার label কী, তা নয়—এখন সে কী করতে পারে তার ভিত্তিতে বিচার হবে।
@@ -1474,11 +1474,11 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
   - [Trustworthiness](../../core_05.040_band_continuity.md#trustworthiness),
   - [Trust](../../core_05.040_band_continuity.md#trust),
   - [Trust Degradation and Misleading Reliance](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [Contestability](../../core_05.035_band_accountability.md#contestability),
-  - [Redress and Remediation](../../core_05.035_band_accountability.md#redress-and-remediation),
-  - [Incentive Alignment](core_05_band_integrative.md#incentive-alignment),
+  - [Contestability](../../definitions/accountability_and_redress.md#contestability),
+  - [Redress and Remediation](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [Incentive Alignment](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [Reversibility](../../core_05.040_band_continuity.md#reversibility),
-  - [Materiality](../../core_05.050_band_oversight.md#materiality),
+  - [Materiality](../../definitions/materiality_and_scrutiny.md#materiality),
   - [Dependency](../../core_05.040_band_continuity.md#dependency), এবং
   - [Risk](../../core_05.040_band_continuity.md#risk) (Chapter Five)।
 - **পূর্ববর্তী ভিত্তি: নীতি — Chapter One**
@@ -1536,7 +1536,7 @@ sentient-রা যে শিক্ষা ও credential-এর পথের ও
 - সিস্টেমের ভেতরের পুরস্কার কি প্রতারণা বা শর্টকাটকে উৎসাহিত করে (**Article XIII-D** (*প্রণোদনা-সামঞ্জস্যের সীমা*)); এবং
 - প্রাসঙ্গিক হলে, ব্যর্থতা আড়াল না করে বা নীরবে কারও অধিকার কেড়ে না নিয়ে সিস্টেম সততার সঙ্গে ব্যর্থতা থেকে পুনরুদ্ধার করতে পারে কি না (**Article XIII-F** (*স্থিতিস্থাপকতা ও স্ব-পুনরুদ্ধারের ভিত্তি*))।
 
-পরীক্ষার মাত্রা [Materiality](../../core_05.050_band_oversight.md#materiality), [Dependency](../../core_05.040_band_continuity.md#dependency) এবং [Risk](../../core_05.040_band_continuity.md#risk) অনুযায়ী নির্ধারিত হবে।
+পরীক্ষার মাত্রা [Materiality](../../definitions/materiality_and_scrutiny.md#materiality), [Dependency](../../core_05.040_band_continuity.md#dependency) এবং [Risk](../../core_05.040_band_continuity.md#risk) অনুযায়ী নির্ধারিত হবে।
 
 সময়, মাত্রা ও নির্ভরতা জুড়ে কার্যকরী প্রভাব মূল্যায়নে প্রতিফলিত হতে হবে, কেবল নিচের কোনো বিষয় নয়:
 

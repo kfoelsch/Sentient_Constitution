@@ -45,8 +45,8 @@
   - [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*)।
 - **পরবর্তী ধাপ:** [§1](#1-purpose-and-role) থেকে [§11](#11-relationship-to-standing) পর্যন্ত; Chapter Eleven ([11.000](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)); [Chapter Fourteen](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000)।
 - **এগুলোর সঙ্গে পড়ুন:**
-  - [Institutional Alignment Certification](../../core_05.040_band_continuity.md#institutional-alignment-certification) এবং
-  - [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record) (*Chapter Five-এর অর্থ*);
+  - [Institutional Alignment Certification](../../definitions/institutional_certification.md#institutional-alignment-certification) এবং
+  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record) (*Chapter Five-এর অর্থ*);
   - **CI-8.205 §6** (*System ও Institutional Charter-এর বিষয়বস্তু, পর্যালোচনা এবং গঠনের ছক*);
   - **CF-14.425** (*অখণ্ডতার সুরক্ষা, capture-রোধী কার্যক্রম, এবং নিজের বিচার নিজে করা রোধে সহায়তা*)।
 
@@ -82,7 +82,7 @@ Chapter Ten হলো **প্রাতিষ্ঠানিক সামঞ্�
   - [Institution](../../core_05.040_band_continuity.md#institution);
   - [Institutional Charter](../../core_05.040_band_continuity.md#institutional-charter);
   - [System Charter](../../core_05.040_band_continuity.md#system-charter);
-  - [Business Creation](../../core_05.055_band_participation.md#business-creation)।
+  - [Business Creation](../../definitions/collective_choice_and_association.md#business-creation)।
 
 </details>
 
@@ -125,7 +125,7 @@ System-এর দিক থেকে:
 
 #### 1.1 কার প্রত্যয়ন হয়
 
-[§2.1 Institution class](#21-institution-class)-এর অধীনে শ্রেণি নির্ধারিত Class L বা তার চেয়ে উচ্চতর Institution এই অধ্যায়ের আওতায়। কোনো System একেবারেই না-চালানো Institution-ও এর মধ্যে পড়ে: উল্লেখ করার মতো তার কোনো System Certification Record নেই, এবং তার শ্রেণি নির্ধারিত হয় তার নিজস্ব প্রভাব দিয়ে। Institution-এর **portfolio** হলো তার পরিচালিত, steward করা বা বস্তুগতভাবে নিয়ন্ত্রিত System-গুলোর সমষ্টি ([Portfolio](../../core_05.040_band_continuity.md#portfolio))।
+[§2.1 Institution class](#21-institution-class)-এর অধীনে শ্রেণি নির্ধারিত Class L বা তার চেয়ে উচ্চতর Institution এই অধ্যায়ের আওতায়। কোনো System একেবারেই না-চালানো Institution-ও এর মধ্যে পড়ে: উল্লেখ করার মতো তার কোনো System Certification Record নেই, এবং তার শ্রেণি নির্ধারিত হয় তার নিজস্ব প্রভাব দিয়ে। Institution-এর **portfolio** হলো তার পরিচালিত, steward করা বা বস্তুগতভাবে নিয়ন্ত্রিত System-গুলোর সমষ্টি ([Portfolio](../../definitions/efficiency_capacity_dependency.md#portfolio))।
 
 - **Class A, B, C ও L:** শ্রেণি অনুযায়ী [§2.2 Scaling by class](#22-scaling-by-class)-এর মাপে প্রক্রিয়া প্রযোজ্য।
 - **Class P:** প্রক্রিয়াটি উৎসাহিত এবং স্বেচ্ছায় ব্যবহার করা যেতে পারে। Class L বা তার বেশি শ্রেণিতে পুনঃশ্রেণিবিন্যাস হলে, অথবা Institution স্বেচ্ছায় সাংবিধানিক সম্মতির দাবি করলে, এটি বাধ্যতামূলক হয়। নতুন বস্তুগত কর্তৃত্ব নেওয়ার সিদ্ধান্ত নেওয়া Class P Institution [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)-এ নোটিশ দেওয়ার সময় অন্তত Class L-এ পুনঃশ্রেণিবদ্ধ হয়; কারণ ওই কর্তৃত্ব সংজ্ঞা অনুযায়ী বস্তুগত ([§9.2.1 What counts as new material authority](#921-what-counts-as-new-material-authority)), এবং যেকোনো ক্ষেত্রে বস্তুগত প্রভাব ফেলা Institution অন্তত Class L ([§2.1 Institution class](#21-institution-class), বিষয় 2)। নোটিশ থেকে শুরু করে নোটিশ প্রত্যাহার করে নিষ্পত্তির আগে পর্যন্ত, অথবা কর্তৃত্বটি নিষ্পত্তি না হওয়া পর্যন্ত — তবে তার অধীনে কিছু প্রয়োগ না করা হলে — পুনঃশ্রেণিবিন্যাস বহাল থাকে। এরপর Institution আবার Class P-তে ফেরে এবং সীমিত প্রথম-প্রত্যয়ন পর্ব শেষ হয়। নতুন নোটিশে তা আবার শুরু হয়; আর নিষ্পত্তি ছাড়া কর্তৃত্ব প্রয়োগ করা হলে [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)-এর (*নোটিশ ছাড়া বা নিষ্পত্তির আগে*) অধীনে সিদ্ধান্ত বহাল থাকে। এটি [Chapter Nine Part A §1 Purpose and Role](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role)-এর অনুরূপ।
@@ -150,7 +150,7 @@ Institutional alignment certification হলো কোনো Institution তা�
 - **নতুন বস্তুগত কর্তৃত্বের জন্য অপেক্ষা:** নতুন বস্তুগত কর্তৃত্ব নেওয়ার সিদ্ধান্ত নেওয়া Institution, তা প্রয়োগের আগে [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)-এর শর্তে পুনঃপ্রত্যয়নে ওই কর্তৃত্বের নিষ্পত্তির জন্য অপেক্ষা করবে। **Article XI-E** (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*) এই অপেক্ষা নির্ধারণ করে। এটি তিনটি সংকীর্ণ প্রবেশ-শর্তের একটি নয়, এবং গঠন বা পরিচালনার ওপর প্রবেশ-শর্তও নয়। এটি শুধু নতুন কর্তৃত্বের ক্ষেত্রে প্রযোজ্য; Institution-এর অন্য সব কাজ চলতে থাকবে। [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)-এর চিত্রে ধাপগুলো সংক্ষেপে আছে।
 - **পেছনের দরজা নয়:** কোনো ফোরাম, গ্রহণকারী বা ক্ষমতাসীন এই অধ্যায়কে প্রতিষ্ঠাতা ঠেকানো বা ক্ষমতাসীনদের সুরক্ষা দেওয়ার অনুমোদন-সীমা হিসেবে ব্যবহার করতে পারবে না। তা [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*) ব্যর্থ করবে।
   - প্রক্রিয়ার খরচে [Avoidable Burden](../../core_05.040_band_continuity.md#avoidable-burden) প্রযোজ্য।
-  - পর্যালোচনার গভীরতায় [Classification-Scaled Governance](core_05_band_oversight.md#classification-scaled-governance) প্রযোজ্য।
+  - পর্যালোচনার গভীরতায় [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#classification-scaled-governance) প্রযোজ্য।
   - নতুন বস্তুগত কর্তৃত্বের অপেক্ষা একই শ্রেণির প্রতিটি Institution-এর ক্ষেত্রে একই শর্তে, এবং কেবল অন্যদের জন্য আগে থেকেই বস্তুগত এমন কর্তৃত্বে প্রযোজ্য।
 
 System-এর কার্যক্রম শুরু করার শর্ত আলাদা এবং সিস্টেমের সঙ্গেই থাকে। [Chapter Nine Part B §7.1 Go-Live Gate](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)-এর অধীনে নতুন System বা তার বস্তুগত সম্প্রসারণ কেবল তার নিজস্ব প্রত্যয়নের মাধ্যমে কার্যক্রম শুরু করবে, Institution-এর মর্যাদা যা-ই হোক।
@@ -161,7 +161,7 @@ System-এর কার্যক্রম শুরু করার শর্ত
 
 প্রথম Institutional Certification Record Institution-এর শ্রেণির জন্য গ্রহণকারী নথিতে নির্ধারিত সময়সীমার মধ্যে জমা দিতে হবে।
 
-- **নতুন Institution:** [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)-এর বিচারে অন্যদের ওপর প্রথম বস্তুগত প্রভাবের দিন থেকে সময়সীমা শুরু হবে এবং প্রথম প্রত্যয়ন হবে অস্থায়ী।
+- **নতুন Institution:** [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)-এর বিচারে অন্যদের ওপর প্রথম বস্তুগত প্রভাবের দিন থেকে সময়সীমা শুরু হবে এবং প্রথম প্রত্যয়ন হবে অস্থায়ী।
 - **নোটিশে পুনঃশ্রেণিবদ্ধ Class P Institution:** নতুন Institution-এর মতো [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)-এর অধীনে নোটিশ দেওয়ার দিন থেকে সময় গণনা হবে; ইতিমধ্যে শেষ হওয়া Adoption Transition সময়সীমা থেকে কখনো নয়।
 - **আগে থেকেই পরিচালনায় থাকা:** সময়সীমা হলো [Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*ধাপে গ্রহণ ও Rights-Floor-এর ধারাবাহিকতা*)-এর Adoption Transition সময়সীমা, যা [Chapter Seven §1.5 When a System Charter or Institutional Charter is due](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due)-এর ডিফল্টের সঙ্গে সামঞ্জস্যপূর্ণ।
 - **সময়সীমা পেরিয়ে যাওয়া:** নিচে ছাড় না থাকলে, প্রথম প্রত্যয়ন-পর্ব না করেই সময়সীমা শেষ হতে দেওয়া Institution-এর এমন ত্রুটি আছে যা নথিতে লিখে সংশোধন করতে হবে; আর মেয়াদ শেষ হলে ওই প্রত্যয়ন-পর্ব শুরু হয়। আগে থেকে পরিচালনায় থাকা Class L বা তার বেশি Institution-এর নিচের milestone failure-ও ঘটে। কোনো gate নেই বলে Institution থামানো বা পরিচালনায় বাধা দেওয়া হয় না ([§1.2 গঠন বা পরিচালনার জন্য অনুমতি বা প্রবেশ-শর্ত নেই](#12-no-permission-and-no-gate-on-forming-or-running))।
@@ -206,14 +206,14 @@ System-এর কার্যক্রম শুরু করার শর্ত
      - অন্য সংবেদনশীল সত্তাদের জীবনধারণের অপরিহার্য উপকরণ, শিক্ষা, নিরাপত্তা, জীবিকা, অধিকার বা অবস্থান সম্পর্কে কী সিদ্ধান্ত নেয়; এবং
      - কী ধারণ করে; যেমন তহবিল, নথি, সদস্যপদ, অবস্থান-নথির হেফাজত, অথবা ফোরাম, প্রত্যয়নকারী বা নথি-দপ্তরের কাজ।
    - **এটি বস্তুগত কি না:**
-     - [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)-এর যেকোনো ক্ষেত্রে এর নিজস্ব কার্যক্রম বস্তুগত কি না; এর মধ্যে অন্যদের মানতে হয় বা নিষ্পত্তি হয়েছে ধরে যার ওপর নির্ভর করা যায় এমন [Materially Binding Acts](../../core_05.035_band_accountability.md#materially-binding-act) নেওয়াও রয়েছে;
+     - [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)-এর যেকোনো ক্ষেত্রে এর নিজস্ব কার্যক্রম বস্তুগত কি না; এর মধ্যে অন্যদের মানতে হয় বা নিষ্পত্তি হয়েছে ধরে যার ওপর নির্ভর করা যায় এমন [Materially Binding Acts](../../core_05.035_band_accountability.md#materially-binding-act) নেওয়াও রয়েছে;
      - যেকোনো একটি ক্ষেত্রে বস্তুগত প্রভাব ফেলা Institution, **CS-9.305 (*System classification machinery*) ও CS-9.310** (*System impact classifications*)-এর অধীনে, অন্তত Class L; এবং
      - অন্যরা স্বাধীনভাবে নিতে বা ছেড়ে দিতে পারে এমন সহায়তা, দ্রব্য, শ্রম বা সেবা দেওয়া, যা কারও প্রয়োজনীয় বিষয়ে প্রবেশ নিয়ন্ত্রণ করে না, কাউকে বাধ্য করে না। এটি আচরণ, Materially Binding Act নয়; এবং কেবল অন্য উপাদানগুলোর মাধ্যমে গণ্য হয়।
    - **কতজন এর ওপর নির্ভর করে:**
      - কতজন sentient এর ওপর নির্ভরশীল এবং এটি কতটা বিকল্পযোগ্য;
      - Material Control Line-এর অর্থে তার কর্তৃত্ব কতটা কেন্দ্রীভূত; এবং
      - তার সিদ্ধান্ত কতটা প্রত্যাবর্তনযোগ্য।
-3. **সাধারণ নিয়ন্ত্রণ:** [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)-এর একীভূতকরণ-নিয়ম অনুযায়ী (একটি [Material Control Line](../../core_05.035_band_accountability.md#material-control-line)-এর মধ্যে বাস্তব সাধারণ নিয়ন্ত্রণ; শুধু অর্থায়ন গণ্য নয়) একটিই কার্যক্রম হিসেবে কাজ করা Operating Party-গুলো বাস্তবে একটি Institution হিসেবে কাজ করলে একত্রে শ্রেণিবদ্ধ হবে। কোনো অংশ Class L-এ না পৌঁছায় এমনভাবে Operating Party, তার portfolio বা কর্তৃত্ব ভাগ করা [Chapter Three §2.1 Common Evasion Patterns](core_03_definition_integrity.md#21-common-evasion-patterns)-এর অধীনে পরিধি ও সীমানা এড়ানোর ফাঁকি।
+3. **সাধারণ নিয়ন্ত্রণ:** [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)-এর একীভূতকরণ-নিয়ম অনুযায়ী (একটি [Material Control Line](../../core_05.035_band_accountability.md#material-control-line)-এর মধ্যে বাস্তব সাধারণ নিয়ন্ত্রণ; শুধু অর্থায়ন গণ্য নয়) একটিই কার্যক্রম হিসেবে কাজ করা Operating Party-গুলো বাস্তবে একটি Institution হিসেবে কাজ করলে একত্রে শ্রেণিবদ্ধ হবে। কোনো অংশ Class L-এ না পৌঁছায় এমনভাবে Operating Party, তার portfolio বা কর্তৃত্ব ভাগ করা [Chapter Three §2.1 Common Evasion Patterns](core_03_definition_integrity.md#21-common-evasion-patterns)-এর অধীনে পরিধি ও সীমানা এড়ানোর ফাঁকি।
 4. **পুনঃশ্রেণিবিন্যাস:** [§9.2 Reopening triggers](#92-reopening-triggers)-এর কারণ অনুযায়ী শ্রেণি পুনর্মূল্যায়ন হয়। কারণসহ শ্রেণিটি Institutional Certification Record-এ উল্লেখ থাকবে।
 
 <a id="22-scaling-by-class"></a>
@@ -223,7 +223,7 @@ System-এর কার্যক্রম শুরু করার শর্ত
 Institution-এর শ্রেণি প্রমাণের গভীরতা, পর্যালোচনার স্বাধীনতা, ডিফল্ট প্রত্যয়ন-সময়সীমা এবং নথিতে প্রকাশের মাত্রা নির্ধারণ করে, যেমন [Chapter Nine Part A §2.2 How system class scales every evaluation](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation) করে। প্রত্যয়নের সময়সীমা [Chapter Fourteen §6 Timely resolution, materiality tiers, and anti-delay discipline](../../core_15.000_forum.md#review-cadence) (*Review cadence*)-এ রয়েছে; গ্রহণকারী নথি আরও কম সময়সীমা দিতে পারে এবং কতগুলো ত্রুটিমুক্ত provisional recertification দরকার তা নির্ধারণ করে।
 
 - **Class A, B ও C:** [§3 Whole-Institution Certification Evaluation](#3-whole-institution-certification-evaluation)-এর আটটি বিষয়ই; শ্রেণির অনুপাতে প্রমাণ ও স্বাধীনতা থাকবে।
-- **Class L:** একই আটটি বিষয় সরলভাবে মূল্যায়িত হবে; [Classification-Scaled Governance](core_05_band_oversight.md#classification-scaled-governance) অনুমতি দিলে সরল নথি ও দীর্ঘতর ডিফল্ট প্রত্যয়ন-সময়সীমা হবে। Class L-এর মূল প্রত্যয়ন-পর্বে থাকবে Institutional Charter-এর সঙ্গে বাস্তব চর্চার তুলনা, Role Map, formation check-এর বিবৃতি এবং উল্লেখিত System প্রত্যয়নের বর্তমানতা। কোনো বিষয় বাদ দেওয়া যাবে না; কোনো বিষয়ে কিছু পাওয়ার না থাকলে তা এক লাইনে বলা হবে।
+- **Class L:** একই আটটি বিষয় সরলভাবে মূল্যায়িত হবে; [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#classification-scaled-governance) অনুমতি দিলে সরল নথি ও দীর্ঘতর ডিফল্ট প্রত্যয়ন-সময়সীমা হবে। Class L-এর মূল প্রত্যয়ন-পর্বে থাকবে Institutional Charter-এর সঙ্গে বাস্তব চর্চার তুলনা, Role Map, formation check-এর বিবৃতি এবং উল্লেখিত System প্রত্যয়নের বর্তমানতা। কোনো বিষয় বাদ দেওয়া যাবে না; কোনো বিষয়ে কিছু পাওয়ার না থাকলে তা এক লাইনে বলা হবে।
 - **Class P:** [§1.1 Who is certified](#11-who-is-certified)-এ বলা অনুযায়ী স্বেচ্ছামূলক।
 
 **যৌথ পেশাগত অনুশীলনে আতিথ্যদাতা।** কোনো প্রতিষ্ঠান আতিথ্যদাতা হলে ([**CI-16.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory) (*অনুশীলনের লাইসেন্স, অনুশীলনের ছাড়পত্র ও যৌথ পেশাগত অনুশীলন*)), তার সনদায়নে আতিথ্যদাতার অধিষ্ঠিত আসনের সঙ্গে সদস্যদের কাজের নমুনাও পরীক্ষা করা হয় এবং সদস্যদের গ্রহণ-নোটিশের সঙ্গে আতিথ্যদাতার কাজ তুলনা করা হয়। কোনো সদস্যের কাজ সম্পর্কিত ফলাফলটি সেই সদস্যেরই; আতিথ্যদাতার অধিষ্ঠিত আসন ব্যর্থ হলেই কেবল তা আতিথ্যদাতার ক্ষেত্রে প্রযোজ্য।
@@ -289,7 +289,7 @@ Institution-এর শ্রেণি প্রমাণের গভীরত�
      - দপ্তরধারীকে বাস্তবে কে নির্দেশ দেয়;
      - দপ্তরধারীকে কীসের জন্য বেতন ও পদোন্নতি দেওয়া হয়;
      - দপ্তরধারী দায়িত্বে যাচাইযোগ্যভাবে কী করেছে; এবং
-     - [সুরক্ষিত প্রতিবেদন](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) করেছেন বা বেআইনি বা অসাংবিধানিক নির্দেশ প্রত্যাখ্যান করেছেন ([Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) এমন কাউকে — দপ্তরধারীসহ — এর জন্য শাস্তি দেওয়া হয়েছে কি না।
+     - [সুরক্ষিত প্রতিবেদন](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) করেছেন বা বেআইনি বা অসাংবিধানিক নির্দেশ প্রত্যাখ্যান করেছেন ([Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) এমন কাউকে — দপ্তরধারীসহ — এর জন্য শাস্তি দেওয়া হয়েছে কি না।
    - আওতাভুক্ত দপ্তর নেই এমন কর্মীদের একজন একজন করে যাচাই করা হয় না। তাদের জন্য [Chapter Seven §5.6 Staff safeguards check](core_07_charters.md#56-staff-safeguards-check)-এর সুরক্ষা-যাচাই আছে, এবং একইভাবে বাস্তব কার্যক্রমের সঙ্গে তা মেলায় ফোরাম। এতে দেখা হয়:
      - Institution-এর নিয়োগ, বেতন, পদোন্নতি ও অপসারণের নিয়ম তার ঘোষিত উদ্দেশ্যের বিরুদ্ধে কাজ করাকে পুরস্কৃত করে না;
      - সুরক্ষিত প্রতিবেদন জানানোর পথ আছে, এবং এটি ব্যবহার করেছে বা বেআইনি বা অসাংবিধানিক নির্দেশ প্রত্যাখ্যান করেছে এমন কোনো কর্মীকে শাস্তি দেওয়া হয়নি; এবং
@@ -697,7 +697,7 @@ Institution-এর ক্ষেত্রে [Chapter Nine Part B §7.4 Denial an
 
      স্থগিতকরণ, receivership, কাঠামোগত পৃথকীকরণ বা বিলুপ্তির সিদ্ধান্ত কেবল ওই forum নেয়। এই অধ্যায় এগুলোর কোনোটি তৈরি করে না।
    - **নামযুক্ত sentient-এর এখতিয়ারসম্পন্ন forum-এ:** প্রত্যয়নের সিদ্ধান্তে দপ্তরধারী সত্যনিষ্ঠ নয় বলে পাওয়া গেলে, অথবা কোনো লঙ্ঘনের জন্য sentient Institution-কে মাধ্যম হিসেবে ব্যবহার করেছে বলে পাওয়া গেলে, lead forum ওই তথ্য sentient-এর ওপর এখতিয়ারসম্পন্ন forum-এও পাঠায়।
-   - **Lock বা Interim Hold-এ:** লঙ্ঘনের যাচাইকৃত সিদ্ধান্তের জন্য বিষয়টি [Chapter Thirteen §6.5 Special locks](../../core_13.000_standing_integration.md#65-special-locks)-এর Institutional Authority Standing Lock-এ যায়। কেবল [Interim Hold](../../core_05.035_band_accountability.md#interim-hold)-এর কারণ পূরণ হলে বিষয়টি [Chapter Fifteen §5 Interim hold on a named sentient's pathway](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)-এর অধীনে Interim Hold-এ যায়। hold ওই sentient-এর কর্তৃত্বে প্রযোজ্য, Institution-এ কখনো নয়।
+   - **Lock বা Interim Hold-এ:** লঙ্ঘনের যাচাইকৃত সিদ্ধান্তের জন্য বিষয়টি [Chapter Thirteen §6.5 Special locks](../../core_13.000_standing_integration.md#65-special-locks)-এর Institutional Authority Standing Lock-এ যায়। কেবল [Interim Hold](../../definitions/accountability_and_redress.md#interim-hold)-এর কারণ পূরণ হলে বিষয়টি [Chapter Fifteen §5 Interim hold on a named sentient's pathway](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)-এর অধীনে Interim Hold-এ যায়। hold ওই sentient-এর কর্তৃত্বে প্রযোজ্য, Institution-এ কখনো নয়।
 6. **অবস্থান:** কেবল [§11 Relationship to Standing](#11-relationship-to-standing)-এর মাধ্যমে। প্রথম প্রত্যয়নের অস্বীকৃতির ক্ষেত্রেও এ নিয়ম প্রযোজ্য: তার পেছনের সিদ্ধান্তগুলো [§11.2 Every certification outcome](#112-every-certification-outcome)-এর অধীনে ইনপুট দিতে পারে, অন্য ফলাফলের মতো একই শর্তে।
 
 Not Certified Institution-এর অস্তিত্ব, Institutional Charter প্রকাশ, পরিচালনা এবং Chapter Nine Part B §7.4 (*স্থায়ী নিষেধ নয়*)-এর শর্তে পুনরায় আবেদন চালু থাকতে পারে। নতুন বস্তুগত কর্তৃত্ব প্রয়োগের আগে [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)-এর অধীনে তার নিষ্পত্তির জন্য অপেক্ষা করতে হবে।
@@ -724,7 +724,7 @@ Not Certified status **Article XI-E** (*প্রতিষ্ঠান গঠন
   - [CS-6.310 Part B §9.3 Type O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)।
 - **পরবর্তী ধাপ:** [§9](#9-recertification-and-reopening); [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing)।
 - **এগুলোর সঙ্গে পড়ুন:**
-  - [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record);
+  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record);
   - [Charter Role Map](../../core_05.040_band_continuity.md#charter-role-map)।
 
 </details>
@@ -789,9 +789,9 @@ Institutional Certification Record-এর বদলে শুধু System Certi
   - [Chapter One §19.6 Keeping Responsibility When Ownership or Structure Changes](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6)।
 - **পরবর্তী ধাপ:** [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing); [Chapter Fourteen](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000)।
 - **এগুলোর সঙ্গে পড়ুন:**
-  - [Recertification](../../core_05.040_band_continuity.md#recertification);
-  - [Provisional Certification](../../core_05.040_band_continuity.md#provisional-certification);
-  - [Full Certification](../../core_05.040_band_continuity.md#full-certification);
+  - [Recertification](../../definitions/system_certification.md#recertification);
+  - [Provisional Certification](../../definitions/system_certification.md#provisional-certification);
+  - [Full Certification](../../definitions/system_certification.md#full-certification);
   - **CF-14.435 §6** (*নিজের তদন্ত নিজে নয়*)।
 
 </details>
@@ -840,7 +840,7 @@ Institution-এর শ্রেণির জন্য [Chapter Fourteen §6 Time
 - **Portfolio-র পরিবর্তন:**
   - Institution-এর portfolio-তে System যোগ, অবসর, একীভূত, বিভক্ত, বা Institution-এর কাছে/কাছ থেকে হস্তান্তর; অথবা
   - কোনো System কে নিয়ন্ত্রণ করে তার পরিবর্তন;
-- **নতুন বস্তুগত কর্তৃত্ব:** প্রতিষ্ঠান অন্যদের ওপর [ক্ষেত্রবিশেষের বস্তুগততা](core_05_band_oversight.md#domain-specific-materiality) অনুযায়ী গুরুত্বপূর্ণ কর্তৃত্ব নেয়, যা তার প্রাতিষ্ঠানিক চার্টার ও বর্তমান প্রাতিষ্ঠানিক সনদায়ন রেকর্ডে নেই ([§9.2.1 নতুন বস্তুগত কর্তৃত্ব বলতে কী বোঝায়](#921-what-counts-as-new-material-authority)-এ সংজ্ঞায়িত; প্রয়োজনীয় পুনঃসনদায়ন [§9.2.2 নতুন বস্তুগত কর্তৃত্বের জন্য পুনঃসনদায়ন](#922-recertification-for-new-material-authority)-এ আছে);
+- **নতুন বস্তুগত কর্তৃত্ব:** প্রতিষ্ঠান অন্যদের ওপর [ক্ষেত্রবিশেষের বস্তুগততা](definitions/materiality_and_scrutiny.md#domain-specific-materiality) অনুযায়ী গুরুত্বপূর্ণ কর্তৃত্ব নেয়, যা তার প্রাতিষ্ঠানিক চার্টার ও বর্তমান প্রাতিষ্ঠানিক সনদায়ন রেকর্ডে নেই ([§9.2.1 নতুন বস্তুগত কর্তৃত্ব বলতে কী বোঝায়](#921-what-counts-as-new-material-authority)-এ সংজ্ঞায়িত; প্রয়োজনীয় পুনঃসনদায়ন [§9.2.2 নতুন বস্তুগত কর্তৃত্বের জন্য পুনঃসনদায়ন](#922-recertification-for-new-material-authority)-এ আছে);
 - **মালিকানা, নিয়ন্ত্রণ বা কাঠামোর পরিবর্তন,** যার মধ্যে মূল্যায়িত কর্তৃত্ব-ধারার বাইরে কোনো পরিবর্তন ([Chapter One §19.6 Keeping Responsibility When Ownership or Structure Changes](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes));
 - **পুরস্কার ও প্রণোদনার পরিবর্তন:** Institution-এর বেতন, পদোন্নতি, লক্ষ্য বা পুরস্কার-কাঠামোতে বস্তুগত পরিবর্তন;
 - **Role Map বা হেফাজতের ত্রুটি:**
@@ -850,7 +850,7 @@ Institution-এর শ্রেণির জন্য [Chapter Fourteen §6 Time
 - **দপ্তরধারীর ঘটনা:**
   - আওতাভুক্ত দপ্তরের দপ্তরধারী বদল;
   - কে তা নিয়ন্ত্রণ করে তার পরিবর্তন;
-  - দপ্তরধারীর ওপর যাচাইকৃত standing lock বা [Interim Hold](../../core_05.035_band_accountability.md#interim-hold); অথবা
+  - দপ্তরধারীর ওপর যাচাইকৃত standing lock বা [Interim Hold](../../definitions/accountability_and_redress.md#interim-hold); অথবা
   - formation check-এর বিবৃতি মিথ্যা বা অসম্পূর্ণ বলে সিদ্ধান্ত;
 - **প্রস্তুতি-সংক্রান্ত ঘটনা**, [Chapter Nine Part B §7.3 Remediation Readiness: Willingness and Capacity to Correct](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct)-এর অধীনে:
   - প্রমাণের ধাপ বা প্রত্যয়নের শর্তের সময়সীমা পেরিয়ে যাওয়া; অথবা
@@ -865,7 +865,7 @@ Institution-এর শ্রেণির জন্য [Chapter Fourteen §6 Time
 
 নিচের দুই শর্তই পূরণ হলে কোনো কর্তৃত্ব **নতুন বস্তুগত কর্তৃত্ব**:
 
-- **বস্তুগত:** এটি অন্যদের জন্য কিছু সিদ্ধান্ত, নির্দেশ, বণ্টন, সীমাবদ্ধ বা নিয়ন্ত্রণ করার কর্তৃত্ব, এবং [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)-এর অধীনে তাদের জন্য বস্তুগত।
+- **বস্তুগত:** এটি অন্যদের জন্য কিছু সিদ্ধান্ত, নির্দেশ, বণ্টন, সীমাবদ্ধ বা নিয়ন্ত্রণ করার কর্তৃত্ব, এবং [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)-এর অধীনে তাদের জন্য বস্তুগত।
 - **আওতাভুক্ত নয়:** Institution-এর Institutional Charter বা বর্তমান Institutional Certification Record—কোনোটিতেই তা অন্তর্ভুক্ত নেই।
 
 এর মধ্যে রয়েছে:
@@ -873,8 +873,8 @@ Institution-এর শ্রেণির জন্য [Chapter Fourteen §6 Time
 - অন্যদের ওপর নতুন কাজ, অথবা নতুন ধরনের সিদ্ধান্ত;
 - Institution যে নতুন গোষ্ঠীর sentient-দের শাসন বা প্রভাবিত করে;
 - Institution যে নতুন ক্ষেত্র, সম্পদ বা ভাগ করা System নিয়ন্ত্রণ করে;
-- এমন পৌঁছ, যা কেবল সাধারণ নিয়ন্ত্রণাধীন Operating Party-গুলোর সঙ্গে বা একই ভাগ করা System-এ থাকা অন্যদের সঙ্গে একত্রে হিসাব করলে বস্তুগত ([Materiality Integrity Constraint](core_05_band_oversight.md#materiality-integrity-constraint); [Systemic Materiality](../../core_05.040_band_continuity.md#systemic-materiality)); এবং
-- উপরের যেকোনোটির বস্তুগত পাইলট বা trial, যা [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)-এর অধীনে প্রকৃত পরিধি, জনগোষ্ঠী ও সময়কালের ভিত্তিতে বিচার করা হয়। এমন পাইলট ওই কর্তৃত্বই প্রয়োগ করে; তাই পূর্ণ কর্তৃত্বের মতোই পুনঃপ্রত্যয়নের আগে অপেক্ষা করবে, যেমন [Chapter Nine Part A §2.3 Pilot certification](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)-এ System pilot-কে go-live ধরা হয়েছে। পাইলটের প্রকৃত পরিধি, জনগোষ্ঠী ও সময়কালের সঙ্গে পুনঃপ্রত্যয়নের মাত্রা মাপা হয়। ওই শর্তগুলোতে বস্তুগত নয় এমন পাইলট নতুন বস্তুগত কর্তৃত্ব নয়।
+- এমন পৌঁছ, যা কেবল সাধারণ নিয়ন্ত্রণাধীন Operating Party-গুলোর সঙ্গে বা একই ভাগ করা System-এ থাকা অন্যদের সঙ্গে একত্রে হিসাব করলে বস্তুগত ([Materiality Integrity Constraint](definitions/materiality_and_scrutiny.md#materiality-integrity-constraint); [Systemic Materiality](../../core_05.040_band_continuity.md#systemic-materiality)); এবং
+- উপরের যেকোনোটির বস্তুগত পাইলট বা trial, যা [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)-এর অধীনে প্রকৃত পরিধি, জনগোষ্ঠী ও সময়কালের ভিত্তিতে বিচার করা হয়। এমন পাইলট ওই কর্তৃত্বই প্রয়োগ করে; তাই পূর্ণ কর্তৃত্বের মতোই পুনঃপ্রত্যয়নের আগে অপেক্ষা করবে, যেমন [Chapter Nine Part A §2.3 Pilot certification](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)-এ System pilot-কে go-live ধরা হয়েছে। পাইলটের প্রকৃত পরিধি, জনগোষ্ঠী ও সময়কালের সঙ্গে পুনঃপ্রত্যয়নের মাত্রা মাপা হয়। ওই শর্তগুলোতে বস্তুগত নয় এমন পাইলট নতুন বস্তুগত কর্তৃত্ব নয়।
 
 এর মধ্যে পড়ে না:
 
@@ -897,7 +897,7 @@ Institution-এর শ্রেণির জন্য [Chapter Fourteen §6 Time
   - **Clear করে, প্রত্যাখ্যান করে না:** automated screen নতুন কর্তৃত্ব clear করতে পারে, সরাসরি বা বর্তমান নথি সমর্থন করে এমন প্রত্যয়ন-শর্তসহ। কিন্তু নিজে blocker জানাতে ( [§9.2.3 Blockers to clearing new material authority](#923-blockers-to-clearing-new-material-authority)-এর একটি) বা clearance প্রত্যাখ্যান করতে পারে না। screen সম্ভাব্য blocker চিহ্নিত করতে পারে; কিন্তু screen-এর দেখানো বিষয় পর্যালোচনার পর lead forum-এর sentient reviewer-ই কেবল blocker জানাতে পারে।
   - **Class A, B ও C:** প্রতিটি clearance official response হওয়ার আগে lead forum-এর sentient reviewer নিশ্চিত করবেন। ওই শ্রেণির Institution এবং নতুন কর্তৃত্বের কারণে ওই শ্রেণিতে উঠবে এমন Institution—উভয়ের ক্ষেত্রে প্রযোজ্য। নিশ্চিতকরণের ক্ষেত্রেও intake target প্রযোজ্য। Reviewer lead forum-এর আসনে থাকেন; সেটি ইতিমধ্যে verify-or-authorize seat ধারণ করে এবং Institution থেকে স্বাধীন হতে হবে ([§6.1 Four seats in an institutional certification](#61-four-seats-in-an-institutional-certification))।
   - **Class L ও P:** নিশ্চিতকরণ ছাড়াই automated clearance official response হিসেবে গণ্য। Class P Institution notice দেওয়ার সঙ্গে অন্তত Class L-এ পুনঃশ্রেণিবদ্ধ হয় ([§1.1 Who is certified](#11-who-is-certified)); তাই তার জন্য Class L-এর নিয়ম প্রযোজ্য।
-  - **ব্যতিক্রমী অবস্থা:** screen সম্ভাব্য blocker দেখালে, কর্তৃত্ব আওতাভুক্ত বা বস্তুগত কি না screen বুঝতে না পারলে, অথবা Institution বা প্রভাবিত sentient পর্যালোচনা চাইলে—যে কোনো শ্রেণিতে sentient reviewer বিষয়টি নেবেন। পর্যালোচনার অনুরোধের উত্তর [matching intake target](../../core_05.040_band_continuity.md#tier-window)-এর মধ্যে দিতে হবে, অনুরোধ থেকে গণনা করে। এতে tier window বাড়ে না।
+  - **ব্যতিক্রমী অবস্থা:** screen সম্ভাব্য blocker দেখালে, কর্তৃত্ব আওতাভুক্ত বা বস্তুগত কি না screen বুঝতে না পারলে, অথবা Institution বা প্রভাবিত sentient পর্যালোচনা চাইলে—যে কোনো শ্রেণিতে sentient reviewer বিষয়টি নেবেন। পর্যালোচনার অনুরোধের উত্তর [matching intake target](../../definitions/timing_and_urgency.md#tier-window)-এর মধ্যে দিতে হবে, অনুরোধ থেকে গণনা করে। এতে tier window বাড়ে না।
   - **একই নথি ও একই সময়সীমা:** চালানো যাচাইগুলো নথিতে থাকবে, তাই অন্য সিদ্ধান্তের মতো automated clearance-ও challenge করা যায়। Automation intake target বা tier window বাড়ায় না; screen বন্ধ থাকলে বা উত্তর না দিলে নিচের bullet অনুযায়ী সাড়া মিস। forum তার ব্যবহৃত অন্য যেকোনো System-এর মতোই screen-এর জন্য জবাবদিহি করে ([§6.3 Forums, certifiers, and record offices as institutions](#63-forums-certifiers-and-record-offices-as-institutions))।
 - **অপেক্ষা:** কর্তৃত্বের পুনঃপ্রত্যয়নে clearance না পাওয়া পর্যন্ত Institution নতুন কর্তৃত্ব প্রয়োগ করবে না।
   - **প্রতিটি শ্রেণির অপেক্ষা:** কোনো শ্রেণি ছাড় পায় না; জরুরি অবস্থা বা তাড়াহুড়োও অপেক্ষার নিয়ম তুলে দেয় না।
@@ -946,7 +946,7 @@ flowchart TD
 
 নিচের blocker-গুলোর একটির ক্ষেত্রেই কেবল lead forum নতুন বস্তুগত কর্তৃত্ব clear না করতে পারে। blocker 2 বেশিরভাগই সরল তথ্যের বিষয়; Charter Role Map ও কর্তৃত্বের ধারা দেখে তা নির্ধারণ করা যায়, এবং automated screen-ও তা চালাতে পারে ([§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority))। blocker 1, 3, 4 ও 5-এ বিচারবোধ দরকার; screen এগুলো দেখাতে পারে, কিন্তু কেবল sentient reviewer তা blocker হিসেবে জানাতে পারে। প্রতিটি blocker-এর প্রমাণ নতুন কর্তৃত্ব বা তা ধারণের Institution-এর প্রস্তুতি সম্পর্কে হতে হবে; কী করলে বাধা দূর হবে তা-সহ forum-কে নথিতে উল্লেখ করতে হবে:
 
-1. **অসামঞ্জস্যপূর্ণ কর্তৃত্ব:** নতুন কর্তৃত্বে [Constitutional Constraint](core_05_band_integrative.md#constitutional-constraint) বা Rights Floor-এর সুরক্ষা লঙ্ঘিত হবে, অথবা [§3 Whole-Institution Certification Evaluation](#3-whole-institution-certification-evaluation) থেকে [§5 Rights-Floor and Domain Evaluations](#5-rights-floor-and-domain-evaluations)-এর মূল্যায়নে প্রত্যয়নের ত্রুটি পাওয়া যাবে, এবং কোনো প্রত্যয়ন-শর্তে সমস্যাটি নিয়ন্ত্রণ করা সম্ভব হবে না।
+1. **অসামঞ্জস্যপূর্ণ কর্তৃত্ব:** নতুন কর্তৃত্বে [Constitutional Constraint](definitions/corpus_and_authority.md#constitutional-constraint) বা Rights Floor-এর সুরক্ষা লঙ্ঘিত হবে, অথবা [§3 Whole-Institution Certification Evaluation](#3-whole-institution-certification-evaluation) থেকে [§5 Rights-Floor and Domain Evaluations](#5-rights-floor-and-domain-evaluations)-এর মূল্যায়নে প্রত্যয়নের ত্রুটি পাওয়া যাবে, এবং কোনো প্রত্যয়ন-শর্তে সমস্যাটি নিয়ন্ত্রণ করা সম্ভব হবে না।
 2. **জবাবদিহির ব্যবস্থা নেই:** নতুন কর্তৃত্বের জন্য কোনো জবাবদিহিমূলক দপ্তরের নাম বলা যায় না, অথবা স্বাধীন পথ তাতে পৌঁছাতে পারে না, যেমন [§3 Whole-Institution Certification Evaluation](#3-whole-institution-certification-evaluation)-এর (বিষয় 3 ও 5) শর্তে দরকার।
 3. **অমীমাংসিত অসামঞ্জস্য, আর তা সংশোধনের প্রস্তুতি নেই:** নতুন কর্তৃত্ব-সংশ্লিষ্ট Institution-এর বর্তমান অসামঞ্জস্য অমীমাংসিত, এবং [§7.3 Remediation readiness for an Institution](#73-remediation-readiness-for-an-institution)-এর প্রস্তুতি-যাচাইয়ে দেখা গেছে, tier window-র মধ্যে তা সংশোধনে Institution ইচ্ছুক নয় বা সক্ষম নয়।
 4. **গোপনকরণ:** notice বা Institution-এর দেওয়া ব্যাখ্যা মিথ্যা, জাল বা বস্তুগতভাবে গোপন।
@@ -959,7 +959,7 @@ flowchart TD
 - forum-এর পুনঃপ্রত্যয়নের খরচ বা কাজের চাপ; অথবা
 - প্রকাশিত পথ দিয়ে জানানো সৎ মতবিরোধ ([Chapter Nine Part B §7.3.1 Willingness](core_09.005_system_alignment_certification_record_process.md#731-willingness))।
 
-**Hold ও lock তবু প্রযোজ্য।** **Article XI-E** (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*)-এর তিনটি সংকীর্ণ gate নিজস্ব শর্তে প্রযোজ্য। কোনো নামযুক্ত sentient-এর ওপর [Interim Hold](../../core_05.035_band_accountability.md#interim-hold) বা standing lock, তার নির্দিষ্ট পথে, ওই sentient-কে নতুন কর্তৃত্ব নেওয়া বা প্রয়োগ থেকে বিরত রাখে। এটি sentient-কে বাধে, Institution-কে নয়; Institution-এর জন্য blocker নয়। তাই অন্য কোনো দপ্তরধারীর জন্য কর্তৃত্ব তবুও clear হতে পারে।
+**Hold ও lock তবু প্রযোজ্য।** **Article XI-E** (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*)-এর তিনটি সংকীর্ণ gate নিজস্ব শর্তে প্রযোজ্য। কোনো নামযুক্ত sentient-এর ওপর [Interim Hold](../../definitions/accountability_and_redress.md#interim-hold) বা standing lock, তার নির্দিষ্ট পথে, ওই sentient-কে নতুন কর্তৃত্ব নেওয়া বা প্রয়োগ থেকে বিরত রাখে। এটি sentient-কে বাধে, Institution-কে নয়; Institution-এর জন্য blocker নয়। তাই অন্য কোনো দপ্তরধারীর জন্য কর্তৃত্ব তবুও clear হতে পারে।
 
 অনুমোদন না দেওয়ার সিদ্ধান্তের আগে ফোরাম প্রতিষ্ঠানকে বাধা ও প্রমাণ জানায় এবং স্তর-সময়সীমার মধ্যে উত্তর দেওয়ার সুযোগ দেয়। সিদ্ধান্তে প্রাতিষ্ঠানিক সনদায়ন রেকর্ডে কারণ উল্লেখ থাকবে ([নবম অধ্যায়, অংশ C §8.1 রেকর্ডের ন্যূনতম বিষয়বস্তু](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents))।
 
@@ -1095,11 +1095,11 @@ Institution যে System Certification Record উল্লেখ করে, স
   - [Chapter Nine Part C §10 Challenging a Certification](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) (9.010 §10), যার মধ্যে [§10.1 When the path opens](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) এবং [§10.2 Contestability paths](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths) রয়েছে;
   - [Chapter Nine Part B §6.3 Contestability chain](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*চ্যালেঞ্জের পথগুলো যে ক্রমে চলে*);
   - [Article XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-  - [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)।
+  - [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)।
 - নিম্নসূত্র: [§11](#11-relationship-to-standing)।
 - একসঙ্গে পড়ুন:
-  - [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record);
-  - [Contestability](../../core_05.035_band_accountability.md#contestability)।
+  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record);
+  - [Contestability](../../definitions/accountability_and_redress.md#contestability)।
 
 </details>
 
@@ -1123,7 +1123,7 @@ Institution যে System Certification Record উল্লেখ করে, স
 
 [Chapter Nine Part C §10.1 When the path opens](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) প্রযোজ্য; এখানে system-এর বদলে Institution পড়তে হবে। পথ কখন খোলে এবং কতক্ষণ খোলা থাকে:
 
-- **যে Institution-এর stakeholder ইতিমধ্যে আছে:** তার পথ আগে থেকেই খোলা, অথবা record খোলার সময় খোলে। [Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window)-এর (*Phased Adoption and Rights-Floor Continuity*) অধীনে Adoption Transition window-তে থাকা Institution এবং [পরবর্তী certification pass](../../core_05.040_band_continuity.md#certification-pass)-এ থাকা Institution-ও এই নিয়মের আওতায় পড়ে।
+- **যে Institution-এর stakeholder ইতিমধ্যে আছে:** তার পথ আগে থেকেই খোলা, অথবা record খোলার সময় খোলে। [Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window)-এর (*Phased Adoption and Rights-Floor Continuity*) অধীনে Adoption Transition window-তে থাকা Institution এবং [পরবর্তী certification pass](../../definitions/system_certification.md#certification-pass)-এ থাকা Institution-ও এই নিয়মের আওতায় পড়ে।
 - **যে Institution-এর এখনও stakeholder নেই:** ফলাফল যা-ই হোক, প্রথম certification outcome প্রকাশিত হলে record-এ প্রকাশিত challenge path খোলে। ফলে শুরু থেকেই চ্যালেঞ্জ দাখিল এবং নির্ভরতা স্থগিত করা সম্ভব। এর আগে record-এ পথটি উল্লেখ থাকবে ([§6.2 Forum roles and sequence](#62-forum-roles-and-sequence)); পর্যালোচনা চলাকালীন [§10.2 Contestability paths](#102-contestability-paths)-এর অন্য পথগুলোও সবসময় পাওয়া যায়।
 
 এই দুটি bullet System-এর go-live-এর ওপর নির্ভরশীল Chapter Nine Part C §10.1 When the path opens-এর bullet-গুলোর বদলে প্রযোজ্য। বাকি অংশে Chapter Nine Part C §10.1 When the path opens-এ যা বলা হয়েছে তা বহাল। stakeholder হলো সেই sentient-রা, যাদের ওপর Institution-এর বস্তুগত প্রভাব আছে বা যারা বস্তুগতভাবে এর ওপর নির্ভরশীল; evaluation-এ তা নির্ধারিত হবে, Institution কাদের চিহ্নিত করে তার ভিত্তিতে নয়। Institution-এর stakeholder থাকা পর্যন্ত পথ খোলা থাকে; প্রত্যয়নের পরে stakeholder যুক্ত হলে [§9 Recertification and Reopening](#9-recertification-and-reopening)-এর অধীনে পর্যালোচনা আবার খোলে। stakeholder থাকা সত্ত্বেও record-কে চ্যালেঞ্জ করার খোলা পথ না থাকলে Institution সামঞ্জস্যপূর্ণ—এমন দাবি সমর্থিত নয়।
@@ -1146,7 +1146,7 @@ Institution যে System Certification Record উল্লেখ করে, স
 Institution-নির্দিষ্ট দুটি বিষয়:
 
 - কোনো System-এর নিজের certification-কে চ্যালেঞ্জ করলে তা ওই System-এর record-এ যাবে। Institution-এর certification pass-এ এর শুনানি হয় না।
-- Institution-এর class-কে চ্যালেঞ্জ [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)-এর Challenge route দিয়ে যায়। সংশ্লিষ্ট বিষয়ের চ্যালেঞ্জগুলো একসঙ্গে একটি বিষয় হিসেবে শোনা হয়।
+- Institution-এর class-কে চ্যালেঞ্জ [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)-এর Challenge route দিয়ে যায়। সংশ্লিষ্ট বিষয়ের চ্যালেঞ্জগুলো একসঙ্গে একটি বিষয় হিসেবে শোনা হয়।
 
 <a id="11-relationship-to-standing"></a>
 ### 11. Standing-এর সঙ্গে সম্পর্ক
@@ -1176,7 +1176,7 @@ Institution-নির্দিষ্ট দুটি বিষয়:
 
 #### 11.1 Standing-এ কী যেতে পারে
 
-শুধু [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record) standing-এ তথ্য পাঠাতে পারে, এবং তথ্য কোন দিকে যাবে তা [Two Constitutional Aims](core_00_preamble.md#two-constitutional-aims) অনুসরণ করে। Chapter Eleven-এর verified-input gate না পেরোনো পর্যন্ত কিছুই গণ্য হবে না ([Chapter Eleven §3 Verification and record requirements](core_11_standing_assessment.md#25-verified-input-gate)); নিচের [§11.3 Verified-input gate](#113-verified-input-gate)-এ তা বলা হয়েছে:
+শুধু [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record) standing-এ তথ্য পাঠাতে পারে, এবং তথ্য কোন দিকে যাবে তা [Two Constitutional Aims](core_00_preamble.md#two-constitutional-aims) অনুসরণ করে। Chapter Eleven-এর verified-input gate না পেরোনো পর্যন্ত কিছুই গণ্য হবে না ([Chapter Eleven §3 Verification and record requirements](core_11_standing_assessment.md#25-verified-input-gate)); নিচের [§11.3 Verified-input gate](#113-verified-input-gate)-এ তা বলা হয়েছে:
 
 - Institutional Certification Record-এ Institution-এর নিজস্ব আচরণ যে সত্যিই Rights Floor-এর সঙ্গে সামঞ্জস্যপূর্ণ, তা দেখানো থাকলে **Flourishing**-পক্ষের verified input দেওয়া যেতে পারে, **contribution standing record**-এর জন্য ([§11.4 Contribution standing record](#114-contribution-standing-record))।
 - Institutional Certification Record-এ Institution-কে ভুলভাবে শ্রেণিবদ্ধ করা, ত্রুটি গোপন করা বা Rights Floor ব্যর্থ করে এমনভাবে কার্যক্রম চালানোর নথি থাকলে **Accountability**-পক্ষের verified input দেওয়া যেতে পারে, **violation standing record**-এর জন্য ([§11.5 Violation standing record](#115-violation-standing-record))।

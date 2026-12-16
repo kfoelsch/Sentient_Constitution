@@ -13,7 +13,7 @@
 > این فایل **بخشی از قانون اساسی حساس‌مندان** است و فقط **همراه با** فایل‌های شماره‌دار دیگر `core_*` که به‌صورت یک متن واحد خوانده می‌شوند الزام‌آور است. این فایل **فصل هفتم** را دربرمی‌گیرد: حداقل محتوای اسناد منتشرشده‌ای که دامنهٔ سیستم یا نهاد را تعیین می‌کنند، یعنی منشور سیستم و منشور نهادی. پس از کف حقوق فصل شش می‌آید و پیش از [فصل هشت](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties) قرار می‌گیرد که جایگاه‌ها را در هر عمل الزام‌آور مادی از هم جدا می‌کند.
 >
 > - **مالکیت قانون اساسی:** زمان لزوم انتشار منشور سیستم برای سیستم و منشور نهادی برای نهاد (الزامی از طبقهٔ L به بالا و داوطلبانه در طبقهٔ P)، حداقل محتوای هرکدام، شیوهٔ تغییر و بازبینی آن‌ها و کنترل تشکیل برای احراز صلاحیت و اصالت دارندگان منصب‌های مشمول.
-> - **مرجع تعریف‌ها:** [منشور سیستم](../../core_05.040_band_continuity.md#system-charter)، [منشور نهادی](../../core_05.040_band_continuity.md#institutional-charter)، [نقشهٔ نقش‌های منشور](../../core_05.040_band_continuity.md#charter-role-map)، [طرف منشوردار](../../core_05.040_band_continuity.md#chartered-party) و [طرف عملیاتی](../../core_05.050_band_oversight.md#operating-party) در فصل پنج تعریف شده‌اند. این فصل آن‌ها را به کار می‌گیرد و از نو تعریف نمی‌کند.
+> - **مرجع تعریف‌ها:** [منشور سیستم](../../core_05.040_band_continuity.md#system-charter)، [منشور نهادی](../../core_05.040_band_continuity.md#institutional-charter)، [نقشهٔ نقش‌های منشور](../../core_05.040_band_continuity.md#charter-role-map)، [طرف منشوردار](../../core_05.040_band_continuity.md#chartered-party) و [طرف عملیاتی](../../definitions/materiality_and_scrutiny.md#operating-party) در فصل پنج تعریف شده‌اند. این فصل آن‌ها را به کار می‌گیرد و از نو تعریف نمی‌کند.
 > - **متولی اجرا:** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template) (*محتوا، بازبینی و الگوی تشکیل منشور سیستم و منشور نهادی*) الگوی کامل فیلدها، فهرست بازبینی، فرایند تشکیل و الگوی بیانیهٔ بررسی تشکیل را دربر دارد. می‌تواند سخت‌گیرانه‌تر باشد و فیلدهای بیشتری بیفزاید، اما نمی‌تواند این فصل را محدود کند. متن آن فقط در محدودهٔ پذیرش معتبر، به‌عنوان متن اجراییِ ادغام‌شده الزام‌آور است (../../[فصل بیستم §4 چارچوب پذیرش و محدودهٔ اختیار](../../core_20.000_incorporation.md#4-adoption-framing-and-scope-of-authority))؛ الزامات این فصل به‌عنوان متن اصلی الزام‌آورند.
 > - **استفاده‌کنندگان بعدی:** [فصل هشتم §5 جایگاه‌یابی منتشرشده، خلأ و جانشینی](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution) نقشهٔ نقش منشور را لازم می‌داند. فصل نهم برای یافته‌های دامنه و مرز، منشور سیستم را می‌خواند و فصل دهم بیانیهٔ بررسی تشکیل یک نهاد را می‌آزماید. [فصل یازدهم §5 نگهداری سابقه و اختیار گشودن آن](../../core_11.000_standing_assessment.md#5-record-custody-and-opening-authority) آن را در سوابق ردپا به کار می‌برد. [فصل پانزدهم §4.3 مجامع نهادی](../../core_15.000_forum.md#43-institutional-forums) اختلاف‌های مربوط به منشور نهادی را می‌شنود.
 >
@@ -31,7 +31,7 @@
   - [ماده XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*تشکیل نهادی و ایجاد کسب و کار*).
 - زیربخش‌ها: [§۱](#۱-زمان-لزوم-منشورهای-سیستم-و-نهادی)؛ [§۲](#۲-حق-تشکیل-و-چهار-حد-محدود)؛ [§۳](#۳-محتوای-لازم-منشورهای-سیستم-و-نهادی)؛ [§۴](#۴-نقشه-نقشهای-منشور-و-نگهداری-سوابق-احراز-صلاحیت)؛ [§۵](#۵-کنترل-تشکیل-احراز-صلاحیت-و-اصالت-دارندگان-منصب)؛ [§۶](#۶-وقتی-دارنده-منصب-در-کنترل-تشکیل-مردود-میشود)؛ [§۷](#۷-اصلاح-بازبینی-و-ناهمخوانی-دامنه).
 - پایین‌دست: [فصل هشت](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties) (8.000)؛ [فصل نه](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) (9.000)؛ [فصل ده](../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement) (10.000)؛ [فصل سیزده](../../core_13.000_forum.md#chapter-thirteen-forums-and-jurisdiction) (13.000)؛ [فصل چهارده](../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) (14.000)؛ متن اجراییِ تعیین‌شده در بالا.
-- همراه با: [سلسله‌مراتب داخلی و پشتهٔ اختیار](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy)؛ [مرزهای سیستم](../../core_05.040_band_continuity.md#system-boundaries)؛ [یکپارچگی مرز سیستم](../../core_05.040_band_continuity.md#system-boundary-integrity)؛ [ایجاد سیستم](../../core_05.055_band_participation.md#system-creation)؛ [ایجاد کسب‌وکار](../../core_05.055_band_participation.md#business-creation).
+- همراه با: [سلسله‌مراتب داخلی و پشتهٔ اختیار](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛ [مرزهای سیستم](../../core_05.040_band_continuity.md#system-boundaries)؛ [یکپارچگی مرز سیستم](../../core_05.040_band_continuity.md#system-boundary-integrity)؛ [ایجاد سیستم](../../definitions/collective_choice_and_association.md#system-creation)؛ [ایجاد کسب‌وکار](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -53,7 +53,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [§۲](#۲-حق-تشکیل-و-چهار-حد-محدود)؛ [اهمیت مادی](../../core_00.000_preamble.md#material-stake)؛ [تناسب](../../core_05.035_band_accountability.md#proportionality)، ادعای مالکیت در آغاز فصل؛ [فصل یک §۱۸ حکمرانی تحت انضباط سرپرستی](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) (1.015 §18)؛ [نظارت](../../core_05.020_apex_oversight_leg.md#oversight-constitutional)؛ [پاسخ‌گویی](../../core_05.005_apex_accountability_leg.md#accountability).
+- بالادست: [§۲](#۲-حق-تشکیل-و-چهار-حد-محدود)؛ [اهمیت مادی](../../core_00.000_preamble.md#material-stake)؛ [تناسب](../../definitions/harm_and_proportionality.md#proportionality)، ادعای مالکیت در آغاز فصل؛ [فصل یک §۱۸ حکمرانی تحت انضباط سرپرستی](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) (1.015 §18)؛ [نظارت](../../definitions/apex_oversight_leg.md#oversight-constitutional)؛ [پاسخ‌گویی](../../definitions/apex_accountability_leg.md#accountability).
 - پایین‌دست: [§۳](#۳-محتوای-لازم-منشورهای-سیستم-و-نهادی)؛ [فصل نه، بخش الف §۲ ارزیابی طبقهٔ سیستم](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (9.005 §2)، دربارهٔ طبقه و عمق گواهی؛ [فصل نه، بخش د §۱۲.۱ طبقهٔ نهاد](core_10.000_institutional_alignment_certification.md#21-institution-class) (9.020 §12.1)؛ **CS-9.305** و **CS-9.310** (*سازوکار طبقه‌بندی سیستم*) برای فهرست طبقات.
 - [ماده XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*تشکیل نهادی و ایجاد کسب و کار*).
 
@@ -64,13 +64,13 @@
 
 - [منشور سیستم](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [منشور نهادی](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [حکمرانی متناسب با طبقه‌بندی](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [حکمرانی متناسب با طبقه‌بندی](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*به زبان ساده: پیش از آنکه کسی بتواند بررسی کند سیستم یا نهاد در محدوده‌اش مانده یا نه، آن محدوده باید جایی نوشته شده باشد که همه بتوانند بخوانند. سیستمی که در یکی از نه حوزهٔ [اهمیت مادی حوزه‌محور](../../core_05.050_band_oversight.md#domain-specific-materiality) برای دیگران اهمیت مادی دارد، به منشور سیستم منتشرشده نیاز دارد. نهاد، منشوری را منتشر می‌کند که با سیستم‌های زیر اداره‌اش تناسب دارد. طبقهٔ P داوطلبانه است؛ الگوی آن گروهی خیاطی است که به پناهندگان لحاف می‌دهد.*
+*به زبان ساده: پیش از آنکه کسی بتواند بررسی کند سیستم یا نهاد در محدوده‌اش مانده یا نه، آن محدوده باید جایی نوشته شده باشد که همه بتوانند بخوانند. سیستمی که در یکی از نه حوزهٔ [اهمیت مادی حوزه‌محور](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) برای دیگران اهمیت مادی دارد، به منشور سیستم منتشرشده نیاز دارد. نهاد، منشوری را منتشر می‌کند که با سیستم‌های زیر اداره‌اش تناسب دارد. طبقهٔ P داوطلبانه است؛ الگوی آن گروهی خیاطی است که به پناهندگان لحاف می‌دهد.*
 
 منشور سیستم یا نهادی، دامنهٔ منتشرشدهٔ طرف منشوردار است: اینکه مدعی چه اختیاری برای انجام چه کاری است، چه کاری نمی‌کند و هنگام اقدام چه کسی هر جایگاه را دارد. جایگاه‌های فصل هشت بر اساس این دامنه تعیین می‌شوند و گواهی فصل نه آن را با عملکرد واقعی می‌سنجد. الزام انتشار به طبقه بستگی دارد: **در طبقهٔ L و بالاتر الزامی است و در طبقهٔ P داوطلبانه.** اگر انتشار الزامی باشد، منشور باید دقیق نیز نگه داشته شود.
 
@@ -113,11 +113,11 @@
 <a id="13-what-class-p-is"></a>
 #### ۱.۳ ماهیت طبقهٔ P
 
-طرف عملیاتی فقط تا وقتی در طبقهٔ P می‌ماند که در همهٔ نه حوزهٔ [اهمیت مادی حوزه‌محور](../../core_05.050_band_oversight.md#domain-specific-materiality) پایین‌تر از آستانه بماند؛ در عمل یعنی اعمال و اثراتش در [واحد خصوصی](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit) خودش محصور بماند:
+طرف عملیاتی فقط تا وقتی در طبقهٔ P می‌ماند که در همهٔ نه حوزهٔ [اهمیت مادی حوزه‌محور](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) پایین‌تر از آستانه بماند؛ در عمل یعنی اعمال و اثراتش در [واحد خصوصی](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) خودش محصور بماند:
 
 - **عبور از آستانه:** عبور در هر حوزه، صرف‌نظر از اندازه یا نامی که طرف بر خود می‌گذارد، طبق **CS-9.305** و **CS-9.310** آن را دست‌کم به طبقهٔ L می‌رساند.
 - **ماندن پایین‌تر از همهٔ آستانه‌ها:** با هر تعداد عضو، در طبقهٔ P می‌ماند.
-- **افراد درون آن:** طبقهٔ P به افراد داخل آن نیز بستگی دارد. هرکس درون آن متوجه عبور طرف عملیاتی از آستانه شود وظیفهٔ گزارش دارد و گزارشش حفاظت می‌شود ([اهمیت مادی حوزه‌محور](../../core_05.050_band_oversight.md#domain-specific-materiality)).
+- **افراد درون آن:** طبقهٔ P به افراد داخل آن نیز بستگی دارد. هرکس درون آن متوجه عبور طرف عملیاتی از آستانه شود وظیفهٔ گزارش دارد و گزارشش حفاظت می‌شود ([اهمیت مادی حوزه‌محور](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)).
 
 الزامات چهار صندلی در فصل هشت برای اعمال کلاس P طرف عملیاتی که در داخل واحد خصوصی آن باقی می‌مانند، اعمال نمی‌شود، بنابراین یک فرد دارای یک کامپیوتر نیازی به صندلی دوم ندارد. این الزام از روزی اعمال می‌شود که طرف عملیاتی یک [قانون الزام‌آور مادی](../../core_05.035_band_accountability.md#materially-binding-act) را می‌گیرد که دیگران باید از آن پیروی کنند یا ممکن است به عنوان تسویه‌شده به آن تکیه کنند، که از مرز دامنه اختیارات بر دیگران عبور می‌کند و آن را حداقل در کلاس L قرار می‌دهد.
 
@@ -172,7 +172,7 @@
 
 مهلت‌ها چنین اجرا می‌شوند:
 
-- **مهلت پاسخ:** طرف منشوردار در مهلت پاسخ می‌دهد؛ این مهلت از درخواست محاسبه می‌شود و برابر هدف پذیرش Tier متناظر در **CF-15.445 §3.1** (*هدف‌های مرحله و کران‌های بیرونی*) است. منشور سیستم یا منشور نهادی را منتشر می‌کند، تاریخ انتشار را اعلام می‌کند، به نسخهٔ منتشرشده ارجاع می‌دهد، یا می‌گوید از همهٔ آستانه‌های [مادی‌بودن ویژهٔ حوزه](core_05_band_oversight.md#domain-specific-materiality) پایین‌تر است و مستند کتبیِ لازم برای ثبت را ارائه می‌کند.
+- **مهلت پاسخ:** طرف منشوردار در مهلت پاسخ می‌دهد؛ این مهلت از درخواست محاسبه می‌شود و برابر هدف پذیرش Tier متناظر در **CF-15.445 §3.1** (*هدف‌های مرحله و کران‌های بیرونی*) است. منشور سیستم یا منشور نهادی را منتشر می‌کند، تاریخ انتشار را اعلام می‌کند، به نسخهٔ منتشرشده ارجاع می‌دهد، یا می‌گوید از همهٔ آستانه‌های [مادی‌بودن ویژهٔ حوزه](definitions/materiality_and_scrutiny.md#domain-specific-materiality) پایین‌تر است و مستند کتبیِ لازم برای ثبت را ارائه می‌کند.
 - **مهلت حل‌وفصل:** منشور سیستم یا منشور نهادی باید در مهلت حل‌وفصل ارائه شود؛ این مهلت از درخواست محاسبه می‌شود و برابر کران بیرونی Tier متناظر در **CF-15.445 §3.1** (*هدف‌های مرحله و کران‌های بیرونی*) است؛ بیانیهٔ بررسی تشکیلِ مربوط نیز باید همراه آن باشد ([§5 بررسی تشکیل: ردپا و اصالت دارندگان منصب](#5-formation-check-office-holder-standing-and-authenticity)). طرف منشورداری که هنوز جایگاه مستقلی ندارد، بیانیه را مطابق همان بخش به‌صورت اظهارنامه همراه با شواهد ارائه می‌کند.
 - **طرف عملیاتی‌ای که می‌گوید پایین‌تر از آستانه است:** درخواست همچنین اعتراض به طبقه‌بندی از مسیر *مسیر اعتراض* همان مدخل محسوب می‌شود:
   - **ادامهٔ مهلت:** تا وقتی اعتراض در جریان است مهلت حل‌وفصل ادامه دارد.
@@ -260,7 +260,7 @@ flowchart TB
 
 - بالادست: [§1](#1-when-system-and-institutional-charters-are-required)؛ [ماده XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*تشکیل نهادی و ایجاد کسب و کار*).
 - پایین‌دست: [§۱ زمان لزوم منشورهای سیستم و نهادی](#۱-زمان-لزوم-منشورهای-سیستم-و-نهادی)؛ [§۵ کنترل تشکیل: احراز صلاحیت و اصالت دارندگان منصب](#۵-کنترل-تشکیل-احراز-صلاحیت-و-اصالت-دارندگان-منصب).
-- همراه با: [توقف موقت](../../core_05.035_band_accountability.md#interim-hold)؛ [فصل یازده §۴.۲ پیشگیری ـ قفل‌های عمومی احراز صلاحیت](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) (11.000 §4.2)؛ [فصل یازده §۵.۵ قفل‌های ویژه](../../core_13.000_standing_integration.md#65-special-locks) (11.000 §5.5)؛ [فصل سیزده §۵ توقف موقت در مسیر یک حساس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) (13.000 §5).
+- همراه با: [توقف موقت](../../definitions/accountability_and_redress.md#interim-hold)؛ [فصل یازده §۴.۲ پیشگیری ـ قفل‌های عمومی احراز صلاحیت](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) (11.000 §4.2)؛ [فصل یازده §۵.۵ قفل‌های ویژه](../../core_13.000_standing_integration.md#65-special-locks) (11.000 §5.5)؛ [فصل سیزده §۵ توقف موقت در مسیر یک حساس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) (13.000 §5).
 
 </details>
 
@@ -279,7 +279,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### ۲.۱ حق تشکیل
 
-هر کسی می‌تواند نظام، نهاد یا کسب‌وکاری تازه تشکیل دهد. این حق در [مادهٔ XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*تشکیل نهاد و ایجاد کسب‌وکار*) آمده است. این فصل تکلیف بعدی را اضافه می‌کند. هرگاه اقدامِ یک طرفِ بهره‌بردار در هر یک از نه حوزهٔ [اهمیت حوزه‌ایِ خاص](core_05_band_oversight.md#domain-specific-materiality) برای دیگران مادی باشد، آن طرف باید از پیش و به‌صورت عمومی اعلام کند مدعیِ اختیار انجام چه کاری است ([§1 موارد لزوم منشور نظام و منشور نهادی](#1-when-system-and-institutional-charters-are-required)). تصویب منشور نظام یا منشور نهادی نباید به‌گونه‌ای تفسیر شود که آن حق یا هر حمایتِ کفِ حقوق را محدود کند.
+هر کسی می‌تواند نظام، نهاد یا کسب‌وکاری تازه تشکیل دهد. این حق در [مادهٔ XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*تشکیل نهاد و ایجاد کسب‌وکار*) آمده است. این فصل تکلیف بعدی را اضافه می‌کند. هرگاه اقدامِ یک طرفِ بهره‌بردار در هر یک از نه حوزهٔ [اهمیت حوزه‌ایِ خاص](definitions/materiality_and_scrutiny.md#domain-specific-materiality) برای دیگران مادی باشد، آن طرف باید از پیش و به‌صورت عمومی اعلام کند مدعیِ اختیار انجام چه کاری است ([§1 موارد لزوم منشور نظام و منشور نهادی](#1-when-system-and-institutional-charters-are-required)). تصویب منشور نظام یا منشور نهادی نباید به‌گونه‌ای تفسیر شود که آن حق یا هر حمایتِ کفِ حقوق را محدود کند.
 
 **حق تشکیل شامل چه کسانی نمی‌شود.** جز سه دروازهٔ [§۲.۲ قفل فعال بر یک حساس‌مند](#۲۲-حد-نخست-قفل-فعال-بر-یک-حساسمند)، [§۲.۳ توقف کوتاه بر پایهٔ واقعیت‌های مشخص و تأییدشده](#۲۳-حد-دوم-توقف-کوتاه-بر-پایه-واقعیتهای-مشخص-و-تأییدشده) و [§۲.۴ قفل بر خود طرف عملیاتی](#۲۴-حد-سوم-قفل-بر-خود-طرف-عملیاتی)، **مادهٔ XI-E** (*تشکیل نهادی و ایجاد کسب‌وکار*) از این موارد حمایت نمی‌کند:
 
@@ -300,7 +300,7 @@ flowchart TB
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### ۲.۳ حد دوم: توقف کوتاه بر پایهٔ واقعیت‌های مشخص و تأییدشده
 
-این محدودیت هنگامی اعمال می‌شود که مجمع دارای صلاحیت، بر پایهٔ واقعیت‌های مشخص و تأییدشده‌ای که به‌احتمال بیشتر نشان می‌دهند دارندهٔ منصب با هدف اعلام‌شدهٔ طرف منشوردار همسو نیست، [توقف موقت](../../core_05.035_band_accountability.md#interim-hold) صادر کرده باشد. فقط همان مجمع می‌تواند آن را صادر کند (../../[فصل پانزدهم §5 توقف موقت مسیر یک حس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). طرف منشوردار نمی‌تواند خودسرانه کسی را از منصب منع کند، چون در آن صورت دربارهٔ عضو خود قاضی می‌شود. مبنای کامل در [فصل پانزدهم §5 توقف موقت مسیر یک حس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) آمده است؛ این صورت کوتاه جای آن را نمی‌گیرد.
+این محدودیت هنگامی اعمال می‌شود که مجمع دارای صلاحیت، بر پایهٔ واقعیت‌های مشخص و تأییدشده‌ای که به‌احتمال بیشتر نشان می‌دهند دارندهٔ منصب با هدف اعلام‌شدهٔ طرف منشوردار همسو نیست، [توقف موقت](../../definitions/accountability_and_redress.md#interim-hold) صادر کرده باشد. فقط همان مجمع می‌تواند آن را صادر کند (../../[فصل پانزدهم §5 توقف موقت مسیر یک حس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). طرف منشوردار نمی‌تواند خودسرانه کسی را از منصب منع کند، چون در آن صورت دربارهٔ عضو خود قاضی می‌شود. مبنای کامل در [فصل پانزدهم §5 توقف موقت مسیر یک حس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) آمده است؛ این صورت کوتاه جای آن را نمی‌گیرد.
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### ۲.۴ حد سوم: قفل بر خود طرف عملیاتی
@@ -411,7 +411,7 @@ flowchart TB
 برخی بخش‌های منشور سیستم یا نهادی با طبقه مقیاس می‌شوند و برخی نمی‌شوند:
 
 - **موارد مقیاس‌پذیر:** عمق منشور، تناوب بازبینی و استقلال بازبینی با طبقه و [اهمیت مادی](../../core_00.000_preamble.md#material-stake) متناسب می‌شوند.
-- **طبقهٔ L:** منشور سیستم یا نهادیِ طبقهٔ L می‌تواند کوتاه باشد و، در موارد مجاز طبق [حکمرانی متناسب با طبقه‌بندی](../../core_05.050_band_oversight.md#classification-scaled-governance)، سوابق ساده‌تری نگه دارد؛ بااین‌حال باید همهٔ موارد الزامی را پوشش دهد.
+- **طبقهٔ L:** منشور سیستم یا نهادیِ طبقهٔ L می‌تواند کوتاه باشد و، در موارد مجاز طبق [حکمرانی متناسب با طبقه‌بندی](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance)، سوابق ساده‌تری نگه دارد؛ بااین‌حال باید همهٔ موارد الزامی را پوشش دهد.
 - **تناوب بازبینی:** منشور سیستم یا نهادی تعیین نمی‌کند هر چند وقت یک‌بار بازبینی شود؛ طبقه این تناوب را تعیین می‌کند.
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -612,7 +612,7 @@ flowchart TB
 
 - بالادست: [§۲](#۲-حق-تشکیل-و-چهار-حد-محدود)؛ [§۱.۵](#۱۵-زمان-سررسید-منشور-سیستم-یا-نهادی)؛ [§۳](#۳-محتوای-لازم-منشورهای-سیستم-و-نهادی)؛ [§۴](#۴-نقشه-نقشهای-منشور-و-نگهداری-سوابق-احراز-صلاحیت)؛ [مادهٔ XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*تشکیل نهادی و ایجاد کسب‌وکار*)؛ [پاداش‌دهی سیستم‌ها](../../core_00.000_preamble.md#what-systems-reward) و [دو پرسش بنیادین](../../core_00.000_preamble.md#two-fundamental-questions)؛ [فصل یک §۱۹.۱.۴ مسیرهای عمق نقش و مسئولیت مادی](../../core_01.010_stewardship_capacity_principles.md#1914-role-depth-and-material-responsibility-pathways)؛ [فصل یک §۱۹.۴ اصلاح ناهمسویی و پاسخ به تسخیر](../../core_01.010_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response)؛ [فصل یازده §۴.۲ پیشگیری ـ قفل‌های عمومی احراز صلاحیت](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks)؛ [§۵.۵ قفل‌های ویژه](../../core_13.000_standing_integration.md#65-special-locks) و [§۶.۲ معیارهای صلاحیت و مجوزها](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances).
 - پایین‌دست: [§۶ وقتی دارندهٔ منصب در کنترل تشکیل مردود می‌شود](#۶-وقتی-دارنده-منصب-در-کنترل-تشکیل-مردود-میشود)؛ [فصل نه، بخش د §۱۲.۲ ارزیابی نهادی، همواره](../../core_09.015_institutional_alignment_certification.md#122-institutional-evaluation-always) (مورد ۷: مجامع بیانیه را می‌سنجند)؛ [فصل نه، بخش الف §۳.۳ انضباط حکمرانی، مشوق و امکان اعتراض](core_09.000_system_alignment_certification_evaluation.md#31-governance-incentive-and-contestability-discipline)؛ **CI-8.205 §۶** (*محتوای منشور سیستم و نهادی، بازبینی و الگوی تشکیل*) برای الگوی بیانیه.
-- همراه با: [خط کنترل مادی](../../core_05.035_band_accountability.md#material-control-line)؛ [سابقهٔ احراز صلاحیت](../../core_05.035_band_accountability.md#standing-record)؛ [گزارش‌دهی حفاظت‌شده (افشاگری)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)؛ [فصل یک §۱۷.۵ تکلیف مقاومت](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)؛ **CI-14.205 §۲** (*معیارهای نقش، استانداردهای انتصاب و مسیرهای برکناری*)؛ **CI-8.210** (*یکپارچگی تعارض منافع، مقابله با تسخیر و فساد*).
+- همراه با: [خط کنترل مادی](../../core_05.035_band_accountability.md#material-control-line)؛ [سابقهٔ احراز صلاحیت](../../core_05.035_band_accountability.md#standing-record)؛ [گزارش‌دهی حفاظت‌شده (افشاگری)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)؛ [فصل یک §۱۷.۵ تکلیف مقاومت](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)؛ **CI-14.205 §۲** (*معیارهای نقش، استانداردهای انتصاب و مسیرهای برکناری*)؛ **CI-8.210** (*یکپارچگی تعارض منافع، مقابله با تسخیر و فساد*).
 
 </details>
 
@@ -640,7 +640,7 @@ flowchart TB
 طرف منشوردار پیش از تصدی منصب مشمول بررسی و ثبت می‌کند که:
 
 - هیچ [قفل ردپا](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) یا [قفل ویژه](../../core_13.000_standing_integration.md#65-special-locks)، از جمله [قفل ردپای اختیار نهادی](../../core_13.000_standing_integration.md#65-special-locks)، نباید برقرار باشد که مسیر مجازِ مربوط به منصب را مسدود کند (دروازهٔ قفلِ برقرار در **مادهٔ XI-E** (*تشکیل نهاد و ایجاد کسب‌وکار*));
-- هیچ [توقف موقت](../../core_05.035_band_accountability.md#interim-hold) طبق مادهٔ XI-E برای آن حساس‌مند و آن منصب برقرار نیست؛
+- هیچ [توقف موقت](../../definitions/accountability_and_redress.md#interim-hold) طبق مادهٔ XI-E برای آن حساس‌مند و آن منصب برقرار نیست؛
 - [مانع صلاحیت](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances) منتشرشده برای آن مسیر مجاز باید برآورده شود و هرجا مسیر لازم می‌داند، مجوز صلاحیت اخذ شده باشد؛ و
 - هر تعارض طبق **CI-8.210** افشا و به تأیید جایگاهی مستقل از دارندهٔ منصب رسیده است و هر دورهٔ منع اشتغال طبق **CI-14.205 §۲** رعایت شده است.
 
@@ -658,7 +658,7 @@ flowchart TB
 - **رفتار:** آنچه دارنده در همان کارکرد به‌طور تأییدشده انجام داده، ازجمله سابقهٔ تأییدشدهٔ پنهان‌کاری، تلافی علیه گزارش‌دهندگان یا خنثی‌کردن همان نوع بررسی؛ همچنین گفته‌های تأییدشدهٔ او طبق [§۵.۵ گفته‌های دارندهٔ منصب](#۵۵-گفتههای-دارنده-منصب).
   - نداشتن سابقهٔ ردپا برای دارنده به معنی سابقهٔ بد نیست؛ بنیان‌گذارِ باراول را نمی‌توان به‌خاطر نداشتن پیشینه در بررسی اصالت مردود کرد.
   - دارنده‌ای که سابقهٔ ردپا ندارد، پیشینه‌ای برای بررسی ندارد؛ پس بررسی تشکیل به تعهد و عمل کنونی او می‌نگرد. او کتبی با محدودیت‌هایی که طرف منشوردار دربارهٔ کارهایی که انجام نخواهد داد پذیرفته است موافقت می‌کند، بررسی طرف مستقل را می‌پذیرد و اگر با یافتهٔ بررسی تشکیل دربارهٔ خود مخالف باشد، مسیر اعتراض را به کار می‌گیرد.
-- **صدای محافظت شده:** دارنده یک مسیر کاری برای امتناع از دستورالعمل غیرقانونی یا غیرقانونی دارد ([فصل اول § 17.5 وظیفه مقاومت](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) و ارائه گزارش محافظت شده از ظن منطقی به عدم رعایت قانون اساسی، آسیب مادی، نقص ایمنی، نقص ایمنی، نقص یا حقیقت. بررسی مورد نیاز ([گزارش محافظت شده (افزایش اطلاعات)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)). طرف منشوردار ممکن است دارنده را برای استفاده از هر یک از مسیرها با حسن نیت جریمه نکند.
+- **صدای محافظت شده:** دارنده یک مسیر کاری برای امتناع از دستورالعمل غیرقانونی یا غیرقانونی دارد ([فصل اول § 17.5 وظیفه مقاومت](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) و ارائه گزارش محافظت شده از ظن منطقی به عدم رعایت قانون اساسی، آسیب مادی، نقص ایمنی، نقص ایمنی، نقص یا حقیقت. بررسی مورد نیاز ([گزارش محافظت شده (افزایش اطلاعات)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)). طرف منشوردار ممکن است دارنده را برای استفاده از هر یک از مسیرها با حسن نیت جریمه نکند.
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### ۵.۴ شواهد مجاز برای کنترل تشکیل
@@ -684,7 +684,7 @@ flowchart TB
 - **وزن آن:**
   - مدرکی بر قصد آسیب‌رساندن و ناهمسویی با رفتار منصفانه با کسانی است که طرف منشوردار یا منصب بر آنان اثر می‌گذارد؛
   - اگر منصب یا طرف منشوردار به دارنده قدرتی بر آن دیگران دهد، وزن بیشتری دارد؛
-  - گفته به‌تنهایی هرگز مبنای [توقف موقت](../../core_05.035_band_accountability.md#interim-hold) را برآورده نمی‌کند؛ توقف به واقعیت‌های تأییدشدهٔ مستقل دربارهٔ رفتار، کنترل یا پاداش نیز نیاز دارد؛
+  - گفته به‌تنهایی هرگز مبنای [توقف موقت](../../definitions/accountability_and_redress.md#interim-hold) را برآورده نمی‌کند؛ توقف به واقعیت‌های تأییدشدهٔ مستقل دربارهٔ رفتار، کنترل یا پاداش نیز نیاز دارد؛
   - اگر گفتار بخشی از مبنا باشد، باید با شواهد روشن و تأییدشده نشان داده شود، تردید آشکار علیه توقف محسوب گردد و ثبت شود که بالاترین سطح بررسیِ لازم برای محدودیت مبتنی بر گفته طبق [مادهٔ XI-B بیان](../../core_06.005_rights_part_b.md#article-xi-b-expression) اعمال شده است.
 - **چه چیزهایی محسوب نمی‌شوند:** اینکه گروه، فکر یا نهادی نادرست است؛ انتقاد تند؛ مخالفت قانونی؛ طنز؛ نقل قول؛ گزارش‌دهی؛ و پژوهش، هیچ‌یک محسوب نمی‌شوند، چون آسیب یا رفتار تبعیض‌آمیز علیه دیگری را بیان یا درخواست نمی‌کنند. رنجش یا اختلاف‌نظر به‌تنهایی آسیب نیست ([مادهٔ XI-G مرز آسیب جمعی و رابط اجرا](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
 - **چگونگی احراز:** گفته باید تأیید و در بافت خود خوانده شود. منبع آن باید چیزی باشد که از قبل عمومی است، درون یا دربارهٔ طرف منشوردار یا منصب گفته شده، یا از گزارش حفاظت‌شده آمده است. هیچ طرف منشورداری نمی‌تواند برای یافتن چنین گفته‌ای، گفتار خصوصی یا انجمن‌های بنیان‌گذار یا دارنده را زیر نظر بگیرد.
@@ -774,7 +774,7 @@ flowchart TB
 
 - [ماده XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*تشکیل نهادی و ایجاد کسب و کار*)؛
 - پایین‌دست: [فصل نه، بخش د §۱۳.۵ آمادگی اصلاح، رد و لغو برای یک نهاد](core_10.000_institutional_alignment_certification.md#7-certification-outcomes) (9.020 §13.5)؛ [فصل هشت §۳ استقلال، تعارض و خطوط کنترل](../../core_08.000_functional_independence_separation_of_duties.md#3-independence-conflict-and-control-lines) (8.000 §3)؛ **CI-11.210** (*شکست نهادی و انحلال*)؛ **CI-11.215** (*پاسخ‌گویی و ضمانت‌اجراهای نهادی*)؛ **CJS-5.125 §۱۵** (*پاسخ‌گویی: بازبینی ساختاری، فوریت اصلاح و شرایط افشا*).
-- همراه این موارد خوانده شود: [توقف موقت](../../core_05.035_band_accountability.md#interim-hold)؛ [توقف](../../core_05.035_band_accountability.md#stay)؛ **CI-16.205 §2** (*معیارهای نقش، استانداردهای انتصاب و مسیرهای عزل*).
+- همراه این موارد خوانده شود: [توقف موقت](../../definitions/accountability_and_redress.md#interim-hold)؛ [توقف](../../core_05.035_band_accountability.md#stay)؛ **CI-16.205 §2** (*معیارهای نقش، استانداردهای انتصاب و مسیرهای عزل*).
 
 </details>
 
@@ -810,7 +810,7 @@ flowchart TB
 کنترل تشکیل ممکن است واقعیت‌هایی آشکار کند که توقف موقت را توجیه می‌کنند. رسیدگی چنین است:
 
 - **ارجاع:** اگر واقعیت‌ها مشخص و تأییدشده باشند و نشان دهند به احتمال بیشتر از خلاف، دارندهٔ منصب با هدف اعلام‌شدهٔ طرف منشوردار همسو نیست، طرف منشوردار آن‌ها را به مجمع دارای صلاحیت ارجاع می‌دهد.
-- **چه کسی می‌تواند توقف صادر کند:** فقط همان مجمع می‌تواند [توقف موقت](../../core_05.035_band_accountability.md#interim-hold) را طبق [فصل پانزدهم §5 توقف موقت مسیر یک حس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) صادر کند؛ و می‌تواند این کار را هر زمان دربارهٔ دارندهٔ منصب مشمول انجام دهد، نه فقط هنگام تشکیل.
+- **چه کسی می‌تواند توقف صادر کند:** فقط همان مجمع می‌تواند [توقف موقت](../../definitions/accountability_and_redress.md#interim-hold) را طبق [فصل پانزدهم §5 توقف موقت مسیر یک حس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) صادر کند؛ و می‌تواند این کار را هر زمان دربارهٔ دارندهٔ منصب مشمول انجام دهد، نه فقط هنگام تشکیل.
 - **تصمیم با طرف منشوردار نیست:** طرف منشوردار نمی‌تواند خودش کسی را از منصب کنار بگذارد؛ چنین تصمیمی داوری دربارهٔ عضو خود آن طرف خواهد بود.
 - **مجمع به چه چیزی نیاز دارد:** مجمع فقط هنگامی توقف صادر می‌کند که واقعیت‌ها مشخص و تأییدشده باشند، خطر به‌احتمال بیشتر واقعی باشد، واقعیت‌ها خطر آسیب جدی به دیگران یا خنثی‌کردن نظارت یک نهاد، مجمع یا گواهی را نشان دهند که نمی‌توان منتظرش ماند، و حفاظ محدودتر کافی نباشد. آزمون کامل در [فصل پانزدهم §5 توقف موقت مسیر یک حس‌مند نام‌برده](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) است.
 
@@ -941,7 +941,7 @@ flowchart TB
 
 - **چند وقت یک‌بار:** طبق دوره‌ای که طبقه در [فصل پانزدهم §6 حل‌وفصل به‌موقع، طبقات مادی‌بودن و انضباط ضدتأخیر](../../core_15.000_forum.md#review-cadence) (*دورهٔ بازبینی*) تعیین می‌کند.
 - **محرک‌های بازبینی زودتر:**
-  - رخداد اساسی: رویداد یا زنجیرهٔ مرتبطی از رویدادها که آسیب واقعی یا محتمل آن به‌اندازه‌ای مهم است که تکالیف قابل‌اعمال را تغییر دهد ([اهمیت](../../core_05.050_band_oversight.md#materiality))؛
+  - رخداد اساسی: رویداد یا زنجیرهٔ مرتبطی از رویدادها که آسیب واقعی یا محتمل آن به‌اندازه‌ای مهم است که تکالیف قابل‌اعمال را تغییر دهد ([اهمیت](../../definitions/materiality_and_scrutiny.md#materiality))؛
   - افزایش وابستگی‌ها؛
   - تغییر طبقه؛
   - اعتراض معتبر؛ یا

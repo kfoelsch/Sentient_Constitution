@@ -47,7 +47,7 @@ if str(_TOOLS) not in sys.path:
 
 from corpus_paths import (  # noqa: E402
     ADOPTED_IMPLEMENTATION_WRAPPERS,
-    CORE_FILES,
+    CORE_FILES, subcore_files,
     adopted_implementation_subfiles,
 )
 from generate_pages_corpus_index import first_heading  # noqa: E402
@@ -122,7 +122,7 @@ def publish_list(root: Path) -> list[str]:
             seen.add(rel)
             rels.append(rel)
 
-    for rel in CORE_FILES:
+    for rel in (*CORE_FILES, *subcore_files(root)):
         add(rel)
     for rel in ADOPTED_IMPLEMENTATION_WRAPPERS:
         add(rel)
@@ -191,7 +191,7 @@ def render_corpus_index(root: Path, published: list[str]) -> str:
         "",
     ]
     published_set = set(published)
-    for rel in CORE_FILES:
+    for rel in (*CORE_FILES, *subcore_files(root)):
         if rel not in published_set:
             continue
         title = first_heading(root, rel)

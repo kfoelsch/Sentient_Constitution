@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
 >
 > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 > **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
@@ -21,7 +21,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-- Read with: [Integrity Trigger](subcore_03.070_band_accountability_2.md#integrity-trigger).
+- Read with: [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger).
 
 </details>
 
@@ -48,7 +48,7 @@ Each institution's control map, named owners, and escalation routes stay in the 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture).
+- Read with: [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture).
 
 </details>
 
@@ -62,8 +62,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): offers, conflicts, and funding changes are recorded against named sentients and bodies, and a verified trigger has consequences;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): public registers and logs let anyone see whether influence was bought;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): offers, conflicts, and funding changes are recorded against named sentients and bodies, and a verified trigger has consequences;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): public registers and logs let anyone see whether influence was bought;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): decisions about sentients are made on the merits, not for the giver;
     - [Continuity](core_00.000_preamble.md#continuity): institutions resist slow capture over time;
@@ -88,8 +88,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - [Integrity Trigger](subcore_03.070_band_accountability_2.md#integrity-trigger); and
-  - [Interested Party](subcore_03.070_band_accountability_2.md#interested-party).
+  - [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger); and
+  - [Interested Party](definitions/governance_architecture.md#defa-s46-interested-party).
 - Downstream: [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags).
 
 </details>
@@ -98,7 +98,7 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 
 *In plain terms: institutions use a common set of trigger labels — corruption, fraud, self-dealing, capture, hidden conflicts, offers of benefit, faked voices, and the rest — so training, control maps, and routing stay consistent. Each label says which rule it protects.*
 
-An [integrity trigger](subcore_03.070_band_accountability_2.md#integrity-trigger) is a report or sign, stating its basis, that one of the categories below has occurred in or around a covered body. Every institution uses these categories in its control maps and training under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+An [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger) is a report or sign, stating its basis, that one of the categories below has occurred in or around a covered body. Every institution uses these categories in its control maps and training under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
 
 **Trigger categories, with the floor each carries:**
 
@@ -158,7 +158,7 @@ These floors apply to every integrity trigger, whoever reports it and whichever 
 
 **Investigation:**
 
-- **Independent seat by default:** The covered body's integrity seat investigates. That seat is outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+- **Independent seat by default:** The covered body's integrity seat investigates. That seat is outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
 - **Integrity Forum:** The matter goes to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the body has no seat independent of those the trigger concerns.
 - **Notice to the public:** The investigating seat assigns a **Notification Urgency** (**NU**) category under **CJS-3.110 §6** (*integrity assurance and resilience operations*) and publishes notice through **CI-6.215 §1** (*Controls Declaration*) without waiting for routine attestation.
 

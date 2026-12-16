@@ -67,6 +67,21 @@ def run(root: Path, fail: bool) -> int:
         for row in rows
         if row.get("layer") == "SUBCORE"
     }
+    # A shared topic can carry entries from several historical band numbers.
+    from collections import defaultdict
+    by_band = defaultdict(set)
+    apex_homes = {}
+    for path in sorted((root / "definitions").glob("*.md")):
+        rel = path.relative_to(root).as_posix()
+        content = path.read_text(encoding="utf-8")
+        for ident in re.findall(r"^#+ (Def\.[A-Z]\^) ", content, re.M):
+            if ident in apex_homes:
+                problems.append(f"Duplicate apex ID {ident}")
+            apex_homes[ident] = rel
+        for letter in re.findall(r"^### Def\.([ACIOP])(?:-[SI])?\d+ ", content, re.M):
+            by_band[letter].add(rel)
+    registered = set()
+    subcore_rows = {dest: row for dest, row in subcore_rows.items() if not row.get("definition_band")}
     for row in rows:
         layer = row.get("layer")
         number = row.get("machine_number", "")
@@ -82,7 +97,24 @@ def run(root: Path, fail: bool) -> int:
                 problems.append(f"{number}: subcore machine id should be SUB-{number}")
             if not re.fullmatch(rf"S{int(number[:2])}-[A-Z]", row.get("display_id", "")):
                 problems.append(f"{machine_id}: subcore display id must be S<chapter>-<letter>")
-            if not Path(destination).name.startswith(f"subcore_{number[:2]}.{number[2:]}_"):
+            band = row.get("definition_band")
+            apex = row.get("apex_id")
+            if band:
+                if (row["core_home"] != "03" or destination != "core_03.000_definitions_home.md"
+                        or original != f"core_05_band_{band.lower()}.md"
+                        or not (root / destination).is_file() or not by_band[band[0]]
+                        or row.get("topic_files") != sorted(by_band[band[0]])):
+                    problems.append(f"{machine_id}: incorrect topic map for {band}")
+                for topic in row.get("topic_files", []):
+                    registered.add(topic)
+                    subcore_rows[topic] = row
+                continue
+            if apex:
+                if (row["core_home"] != "03" or apex_homes.get(apex) != destination
+                        or not destination.startswith("definitions/apex_")):
+                    problems.append(f"{machine_id}: invalid apex home for {apex}")
+                registered.add(destination)
+            elif not Path(destination).name.startswith(f"subcore_{number[:2]}.{number[2:]}_"):
                 problems.append(f"{destination}: filename must start with subcore_{number[:2]}.{number[2:]}_")
             if destination in seen_files:
                 problems.append(f"{destination}: duplicate destination file")
@@ -133,7 +165,7 @@ def run(root: Path, fail: bool) -> int:
     # chapter number in the link label or its adjacent dotted citation survived
     # the 2026 consolidation in ordinary prose, outside the original Trace-only
     # check, so inspect all local Markdown links in the binding corpus.
-    candidates = list(root.glob("core_*.md")) + list(root.glob("subcore_*.md"))
+    candidates = list(root.glob("core_*.md")) + list(root.glob("subcore_*.md")) + list(root.glob("definitions/*.md"))
     for folder in PREFIX_DIR.values():
         candidates.extend((root / folder).glob("*.md"))
     for path in candidates:
@@ -184,7 +216,7 @@ def run(root: Path, fail: bool) -> int:
     )
     range_candidates: list[Path] = (
         list(root.glob("core_*.md"))
-        + list(root.glob("subcore_*.md"))
+        + list(root.glob("subcore_*.md")) + list(root.glob("definitions/*.md"))
         + list(root.glob("corpus_*.md"))
     )
     for folder in PREFIX_DIR.values():
@@ -244,6 +276,9 @@ def run(root: Path, fail: bool) -> int:
                 tail = body[link.end():]
                 if not tail.lstrip().startswith(expected):
                     problems.append(f"{source_rel}: Trace link to {rel_target} must carry {expected}")
+    disk = {path.relative_to(root).as_posix() for path in (root / "definitions").glob("*.md")}
+    if disk != registered:
+        problems.append(f"Definition registry paths disagree with disk: {sorted(disk ^ registered)}")
     counts = {layer: sum(1 for row in rows if row.get("layer") == layer) for layer in ("CORE", "SUBCORE")}
     corpus = len(rows) - counts["CORE"] - counts["SUBCORE"]
     expected = (data.get("expected_core_count"), data.get("expected_subcore_count"), 75)

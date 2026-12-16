@@ -306,6 +306,41 @@ class UnintendedIndentedCodeBlockTests(unittest.TestCase):
         ]
         self.assertEqual(check_unintended_indented_code_block(lines, "f.md"), [])
 
+    def test_flags_lazy_continuation_after_list_item(self) -> None:
+        from corpus_markdown_audit import check_list_trailing_prose
+
+        lines = [
+            "- item one;",
+            "- item two.",
+            "Outside that cluster's scope, entries apply on their own.",
+            "",
+            "- item three.",
+            "**Next group:**",
+        ]
+        findings = check_list_trailing_prose(lines, "f.md")
+        self.assertEqual(len(findings), 2)
+        self.assertIn("MD-LIST-TRAILING-PROSE-01", findings[0])
+        self.assertIn("MD-LIST-TRAILING-PROSE-01", findings[1])
+
+    def test_allows_blank_line_or_block_start_after_list_item(self) -> None:
+        from corpus_markdown_audit import check_list_trailing_prose
+
+        lines = [
+            "- item one;",
+            "  indented continuation.",
+            "- item two.",
+            "",
+            "Separate paragraph after blank line.",
+            "",
+            "- item three.",
+            "</details>",
+            "```markdown",
+            "- code bullet",
+            "not prose",
+            "```",
+        ]
+        self.assertEqual(check_list_trailing_prose(lines, "f.md"), [])
+
 
 if __name__ == "__main__":
     unittest.main()

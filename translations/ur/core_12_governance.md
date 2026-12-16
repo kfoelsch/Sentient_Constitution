@@ -132,7 +132,7 @@
   - دائرہ؛
   - تجدید یا دوبارہ اجازت تال؛ اور
   - تفویض شدہ طاقت کی مادی حدیں۔
-  آڈٹ پذیری **[corpus_systems.md](../../corpus_systems.md)**، CS-3 — نظام کی درجہ بندی اور ہینڈلنگ درجہ بندی، اور باب پنجم کے تحت **مادی اثر** ([*مادی*](core_05_band_oversight.md#material)، [*انحصار*](../../core_05_band_continuity.md#dependency)، [*متاثر فریق*](../../core_05_band_participation.md#stakeholder)) کے متناسب ہونی چاہیے۔
+  آڈٹ پذیری **[corpus_systems.md](../../corpus_systems.md)**، CS-3 — نظام کی درجہ بندی اور ہینڈلنگ درجہ بندی، اور باب پنجم کے تحت **مادی اثر** ([*مادی*](definitions/materiality_and_scrutiny.md#material)، [*انحصار*](../../core_05_band_continuity.md#dependency)، [*متاثر فریق*](../../core_05_band_participation.md#stakeholder)) کے متناسب ہونی چاہیے۔
 - **غصب نہیں:** حکمرانی جسم خاموشی، صرف استعمال، یا **بازاری ہم آہنگی** کو بدل اجازت نہیں سمجھ سکتے۔ جان بوجھ کر اختیار **باب شانزدہم** (*توثیق اور اختیار*) کے تحت رہتا ہے۔
 
 **چیلنج، اصلاح، اور کثرت**
@@ -166,7 +166,7 @@
     2. **مخالفت حفاظت** — اختلافی شعوری وجود، تجاویز، اور اتحادوں کے لیے حقیقی، محض رسمی نہیں، آزادی کہ وہ منظم ہوں، بات کریں، اور موجودہ اختیار کو بغیر انتقام چیلنج کریں، **دفعہ V-H** (*اظہار، اجتماع، اور پریس*)، **دفعہ X-A** (*ہیرا پھیری سے آزادی*)، اور **دفعہ XIV-A** (*محفوظ سرگرمی*) سے ہم آہنگ۔
     3. **پرامن جانشینی ضمانت** — طریقہ خود جو شرائط بیان کرے ان پر اختیار کی منتقلی یا دوبارہ اجازت کا بیان کردہ راستہ، پرامن جانشینی راستے کا انکار یا مادی گراوٹ اوپر **ناکامی اور اصلاح** کے تحت طریقے کی ناکامی سمجھی جائے۔
 
-    - یہ جانچ [**بنیادی آئینی پسند**](core_05_band_integrative.md#foundational-constitutional-choice) (باب پنجم) اور طریقے کے دائرے میں کسی بھی دوسری اجازت عمل پر لاگو ہوتی ہے۔
+    - یہ جانچ [**بنیادی آئینی پسند**](definitions/corpus_and_authority.md#foundational-constitutional-choice) (باب پنجم) اور طریقے کے دائرے میں کسی بھی دوسری اجازت عمل پر لاگو ہوتی ہے۔
     - جانچ **طریقہ-غیر جانبدار** ہے: وہ ایک سیاسی قسم نہیں مانگتیں، اور نمائندہ، قرعہ اندازی، وفاقی توثیق، **معاہدہ، میثاق یا چارٹر** ڈیزائن، اور آمیزہ ڈیزائن پر یکساں لاگو ہوتی ہیں۔
     - مخالفت کی رسمی بچت کے ساتھ چھپی info-sphere انحصار، **دفعہ XIII-E** (*اونچی خودمختاری نظام اور آلہ-وسیلہ عمل دیانت*) خودمختاری-ذمہ دارانہ انتظام قبضہ، یا ملتے جلتے ساختی ذرائع سے عملی اخراج اس جانچ اور **کثرت** شق دونوں کے تحت غیر مطابق ہے۔
 
@@ -247,7 +247,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- بالائی: [§1](#1-authorization-and-legitimacy-of-governing-authority) اجازت مقدمہ؛ [باب پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) تعریف عدسے برائے [حقائق کی دیانت](core_05_band_oversight.md#epistemic-integrity)، [مادیت](core_05_band_oversight.md#materiality-determination)، اور وفاقی سیاق میں متعلقہ جھرمٹ تعریفیں۔
+- بالائی: [§1](#1-authorization-and-legitimacy-of-governing-authority) اجازت مقدمہ؛ [باب پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) تعریف عدسے برائے [حقائق کی دیانت](definitions/truth_and_publication.md#epistemic-integrity)، [مادیت](definitions/materiality_and_scrutiny.md#materiality-determination)، اور وفاقی سیاق میں متعلقہ جھرمٹ تعریفیں۔
 - زیریں: جواز کفایت [§3](#3-strategy-stewardship-direction-and-ecosystem-value-non-corporate) سے جڑتی ہے؛ مشاہدہ پذیر دیانت جہاں لاگو ہو [باب ہشتم](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) کے تحت **محور I / II** جائزے کو کھلاتی ہے۔
 - ساتھ پڑھیں: [باب دوم تا چہارم](core_02_definition_structure.md) تعریفوں سے نتائج تک سراغ، مشاہدہ پذیری، اور اوپر اشارہ کردہ تصدیق تقاضے۔
 
@@ -267,7 +267,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی: اصول: [3. بنیادی مقصد: بہبود](core_01_a_values_principles.md)، [4. غیر مذاکرہ پذیر پابندیاں: حفاظت اور سچائی](core_01_a_values_principles.md)؛ [باب دوازدہم §1](#1-authorization-and-legitimacy-of-governing-authority) قاعدہ سازی طاقت کے اندر ذمہ دارانہ انتظام کے لیے اجازت دائرہ۔
-- زیریں: ذیلی حصے [3.1](#31-stewardship-direction) اور [3.2](#32-ecosystem-value-orientation)؛ ذمہ دارانہ انتظام تقاضوں کی مستند تعریفیں [*اسٹریٹیجک ذمہ دارانہ انتظام فرض*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional)، [*جائزہ اور اصلاح فرض*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional)، [*بوجھ کمی فرض*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional)، اور [*ذمہ دارانہ انتظام نقص*](../../core_05_band_continuity.md#stewardship-defect-constitutional) میں، [**Def.C2** ذمہ دارانہ انتظام مرکب جھرمٹ](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster) سے پڑھی گئیں، بشمول [باب یکم §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden) اور ([*قابلِ اجتناب بوجھ*](../../core_05_band_continuity.md#avoidable-burden)؛ [*پیداواری صلاحیت*](../../core_05_band_continuity.md#productive-capacity-constitutional)؛ [*آئینی کارکردگی*](../../core_05_band_continuity.md#constitutional-efficiency)) جہاں لاگو ہوں۔
+- زیریں: ذیلی حصے [3.1](#31-stewardship-direction) اور [3.2](#32-ecosystem-value-orientation)؛ ذمہ دارانہ انتظام تقاضوں کی مستند تعریفیں [*اسٹریٹیجک ذمہ دارانہ انتظام فرض*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional)، [*جائزہ اور اصلاح فرض*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional)، [*بوجھ کمی فرض*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional)، اور [*ذمہ دارانہ انتظام نقص*](../../core_05_band_continuity.md#stewardship-defect-constitutional) میں، [**Def.C3** ذمہ دارانہ انتظام مرکب جھرمٹ](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster) سے پڑھی گئیں، بشمول [باب یکم §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden) اور ([*قابلِ اجتناب بوجھ*](../../core_05_band_continuity.md#avoidable-burden)؛ [*پیداواری صلاحیت*](../../core_05_band_continuity.md#productive-capacity-constitutional)؛ [*آئینی کارکردگی*](../../core_05_band_continuity.md#constitutional-efficiency)) جہاں لاگو ہوں۔
 - ساتھ پڑھیں: [باب ششم](core_06_rights_part_a.md#chapter-six-foundational-rights) حقوق کی تہہ؛ [باب پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) برائے [*پیداواری صلاحیت*](../../core_05_band_continuity.md#productive-capacity-constitutional)، [*آئینی کارکردگی*](../../core_05_band_continuity.md#constitutional-efficiency)، [*قابلِ اجتناب بوجھ*](../../core_05_band_continuity.md#avoidable-burden)، اور متن میں نامزد ذمہ دارانہ انتظام فرض تعریفیں۔
 
 </details>
@@ -323,7 +323,7 @@
 
 **قدر** آئینی نتائج کی پائیدار تخلیق اور رکھائی ہے۔ ان نتائج میں بقا متعلق اور وقار محترم شرائط، قابلِ اعتماد ہم آہنگی، ماحولیاتی اور معلوماتی دیانت، معنی خیز فاعلیت، اور **باب پنجم** (*پیداواری صلاحیت*) اور **باب یکم**، قطعہ 7.1 میں بیان **پیداواری صلاحیت کی حفاظت اور پائیدار توسیع** شامل ہیں۔
 
-پیداواری صلاحیت ماحولیاتی نظام قدر میں اس ذیلی قطعے کے دیگر نتائج سہارا دینے والا **وسیلہ خیر** بن کر داخل ہوتی ہے۔ وہ حفاظت، سچائی، یا **باب ششم** کی حقوق کی تہہ کے ساتھ درجہ نہیں رکھتی، اور خام تھروپٹ، استعمال، سر شمار، آمدنی، یا دیگر بدلاں جو بنیادی نتائج سے ہٹ جائیں اسے پورا نہیں کرتے ([*متبادل اشاروں کا انحراف*](core_05_band_oversight.md#proxy-divergence)؛ [*آئینی کارکردگی*](../../core_05_band_continuity.md#constitutional-efficiency)؛ [*قابلِ اجتناب بوجھ*](../../core_05_band_continuity.md#avoidable-burden))۔
+پیداواری صلاحیت ماحولیاتی نظام قدر میں اس ذیلی قطعے کے دیگر نتائج سہارا دینے والا **وسیلہ خیر** بن کر داخل ہوتی ہے۔ وہ حفاظت، سچائی، یا **باب ششم** کی حقوق کی تہہ کے ساتھ درجہ نہیں رکھتی، اور خام تھروپٹ، استعمال، سر شمار، آمدنی، یا دیگر بدلاں جو بنیادی نتائج سے ہٹ جائیں اسے پورا نہیں کرتے ([*متبادل اشاروں کا انحراف*](definitions/materiality_and_scrutiny.md#proxy-divergence)؛ [*آئینی کارکردگی*](../../core_05_band_continuity.md#constitutional-efficiency)؛ [*قابلِ اجتناب بوجھ*](../../core_05_band_continuity.md#avoidable-burden))۔
 
 بدل اشارے (مالی یا دیگر) فیصلے صرف تب کھلا سکتے ہیں جب وہ ان نتائج تک سراغ پذیر رہیں اور ان کا بدل نہ بنیں۔
 
@@ -350,7 +350,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی: [§4](#4-voting-and-binding-collective-choice-protocols) اجتماعی پسند فریم؛ پابند پسند طریقہ کار کے لیے [§1](#1-authorization-and-legitimacy-of-governing-authority) جواز طریقہ۔
-- زیریں: [دفعہ X-C: حکمرانی میں شرکت اور ووٹ کا حق](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)، [دفعہ XIX: کیفیت اور شرکت حیثیت](core_06_rights_part_c.md) میں حکمرانی شرکت اور کیفیت؛ [باب پنجم — بنیادی آئینی پسند](core_05_band_integrative.md#foundational-constitutional-choice) اور متعلقہ [باب پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) اندراج جیسا عملی متن رخ دے؛ **باب دہم** (*آئین مخالف بدسلوکی*) اہل **خلاف ورزی محور s = 7، 8، یا 9** دریافتوں پر **حتمی آئین مخالف-بدسلوکی نامزدگی** اور اس ذیلی قطعے کی **آئین مخالف بدسلوکی — ازالہ پیش شرط** شق سے جڑی واجب العمل کارروائی ضمانتوں کے لیے۔
+- زیریں: [دفعہ X-C: حکمرانی میں شرکت اور ووٹ کا حق](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)، [دفعہ XIX: کیفیت اور شرکت حیثیت](core_06_rights_part_c.md) میں حکمرانی شرکت اور کیفیت؛ [باب پنجم — بنیادی آئینی پسند](definitions/corpus_and_authority.md#foundational-constitutional-choice) اور متعلقہ [باب پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) اندراج جیسا عملی متن رخ دے؛ **باب دہم** (*آئین مخالف بدسلوکی*) اہل **خلاف ورزی محور s = 7، 8، یا 9** دریافتوں پر **حتمی آئین مخالف-بدسلوکی نامزدگی** اور اس ذیلی قطعے کی **آئین مخالف بدسلوکی — ازالہ پیش شرط** شق سے جڑی واجب العمل کارروائی ضمانتوں کے لیے۔
 - ساتھ پڑھیں: [§4.2](#42-records-gates-and-method-neutrality)–[§4.3](#43-decision-resolution-requirements-for-binding-collective-choice)؛ اونچے اثر جواز دروازوں کے لیے [دفعہ XII-C: جواز دروازہ اور علامتی شرکت مخالف](core_06_rights_part_b.md)؛ اہل **خلاف ورزی محور s = 7، 8، یا 9** دریافتوں پر حتمی **آئین مخالف-بدسلوکی نامزدگی** کے لیے [باب دہم](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct)۔
 
 </details>
@@ -372,7 +372,7 @@
 
 - **بنیادی آئینی پسند کے لیے سیاسی برابری کی تہہ:** **بنیادی آئینی پسند** (باب پنجم) ان فیصلوں کو گھیرتی ہے کہ حکمرانی کا اختیار کس کے پاس ہے، جواز طریقہ کیا ہے، اور اس اختیار کا دائرہ اور پائیدار شرائط کیا ہیں۔ وہ سوال **سیاسی برابری کی تہہ** کے تحت ہیں: شرکت کے حقدار برادری کے اندر، ہر شعوری وجود کا شرکت وزن برابر ہے۔
   - اثر، انحصار، کیفیت، یا ملتے جلتے عوامل سے وزن **§11.3** کے تحت، [متاثر فریق نمائندگی اور وزن کی حدیں (متاثر فریقوں کی پابند پسند)](../../core_05_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) میں بیان، **متعین نظام، ادارہ، یا محدود فیصلہ دائرے** کے لیے پہلے سے مجاز **حکمرانی** کے **ڈھانچوں، قواعد، اختیار کی تقسیم، اور عمل** *کے اندر* حقوق کو مادی طور پر متاثر کرنے والے فیصلوں پر لاگو ہوتا ہے۔ یہ خود جواز طریقے کی بنیادی اجازت پر **لاگو نہیں** ہوتا۔
-  - یہ تہہ مجاز حکمرانی کے اندر پابند پسند کے لیے عام [**مادیت کا تعین**](core_05_band_oversight.md#materiality-determination) اور [متاثر فریق وزن](../../core_05_band_participation.md#stakeholder-weight) میں نہیں گھلتی (باب پنجم؛ [باب دوازدہم §4.3](#43-decision-resolution-requirements-for-binding-collective-choice))۔ بنیادی سوال **دائرے** سے پہچانے جاتے ہیں (کون فیصلہ کرے، کس جواز طریقے کے تحت، کس پائیدار اختیار کے لیے)، فی فیصلہ حاشیہ اثر سے نہیں۔
+  - یہ تہہ مجاز حکمرانی کے اندر پابند پسند کے لیے عام [**مادیت کا تعین**](definitions/materiality_and_scrutiny.md#materiality-determination) اور [متاثر فریق وزن](../../core_05_band_participation.md#stakeholder-weight) میں نہیں گھلتی (باب پنجم؛ [باب دوازدہم §4.3](#43-decision-resolution-requirements-for-binding-collective-choice))۔ بنیادی سوال **دائرے** سے پہچانے جاتے ہیں (کون فیصلہ کرے، کس جواز طریقے کے تحت، کس پائیدار اختیار کے لیے)، فی فیصلہ حاشیہ اثر سے نہیں۔
   - [**شعوریت عدمِ اخراج**](../../core_05_band_participation.md#sentience-non-exclusion) وجودی مادہ سے بے نیاز پہنچ مانگتی ہے۔ بنیادی آئینی پسند میں درج ذیل شرکت-وزن عوامل جائز نہیں:
     - کیلنڈر عمر؛
     - وجودی مادہ طبقہ؛ اور
@@ -468,7 +468,7 @@
   - [ہنگامی اور احتیاط](../../core_05_band_continuity.md#emergency-and-contingency-constitutional)؛ اور
   - **دفعہ XXIV-D** (*ہنگامی تدابیر اور استمرار کا بوجھ*)۔
 
-**منشور اشارہ قاعدہ۔** حاکم [منشور](../../core_05.040_band_continuity.md) چلایا گیا دائرہ بیان کرتا ہے اور، جہاں Def.P2 داخلہ دائرہ لاگو ہو، اس قطعے کو پورا کرنے والے شائع شدہ عمل قواعد کی **طرف اشارہ** کرنا چاہیے۔ منشور فیصلہ ترتیب، وزن ماڈل، یا حقوق تصادم ریکارڈ نہیں اٹھاتا۔ ان مواد کی ادارہ جاتی اشاعت **CI-8.1** / **CI-8.2** کے تحت رہتی ہے، منشور اشارہ **CI-3.6** خانہ 10 کا تقاضا۔
+**منشور اشارہ قاعدہ۔** حاکم [منشور](../../core_03.000_definitions_home.md#continuity-band) چلایا گیا دائرہ بیان کرتا ہے اور، جہاں Def.P2 داخلہ دائرہ لاگو ہو، اس قطعے کو پورا کرنے والے شائع شدہ عمل قواعد کی **طرف اشارہ** کرنا چاہیے۔ منشور فیصلہ ترتیب، وزن ماڈل، یا حقوق تصادم ریکارڈ نہیں اٹھاتا۔ ان مواد کی ادارہ جاتی اشاعت **CI-8.1** / **CI-8.2** کے تحت رہتی ہے، منشور اشارہ **CI-3.6** خانہ 10 کا تقاضا۔
 
 **کراس حوالہ (قطعہ 4):** ذیلی حصے **4.1–4.2** ووٹ تقاضے **باب ششم**، **دفعہ X-C** (*حکمرانی میں شرکت اور ووٹ کا حق*) کے ساتھ بیان کرتے ہیں۔ اختیار شدہ حکمرانی، نظام، اور ادارہ جاتی عمل درآمد متن لاگو قواعد دیتا ہے جہاں ووٹ کی **تکنیکی** عمل درآمد درجہ بند نظاموں، ڈیٹا ہینڈلنگ، ذمہ دار انتظام فرائض، یا نامزد ادارہ جاتی طریقہ کار چھوئے۔
 

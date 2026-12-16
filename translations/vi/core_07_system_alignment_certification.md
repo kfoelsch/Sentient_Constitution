@@ -12,7 +12,7 @@
 > | Phần | Tệp | Nắm |
 > |------|------|------|
 > | **Phần A — Đánh giá** | [`core_07_a_system_alignment_certification_evaluation.md`](core_07_a_system_alignment_certification_evaluation.md) | §1–§10: mục đích, hạng hệ thống, đánh giá toàn hệ thống (gồm phạm vi Điều lệ đối ranh giới chức năng), móc đánh giá lĩnh vực, đi qua minh họa theo hạng |
-> | **Phần B — Hồ sơ và quá trình** | [`core_07_b_system_alignment_certification_record_process.md`](core_07_b_system_alignment_certification_record_process.md) | §11–§16: hồ sơ chứng nhận (gồm các trường [Điều lệ](../../core_05.040_band_continuity.md) đang quản trị), minh bạch/khả năng tranh biện, vai trò diễn đàn, chuỗi giám sát, cầu quỹ đạo, mở lại — đánh số chương liên tục từ Phần A §10 |
+> | **Phần B — Hồ sơ và quá trình** | [`core_07_b_system_alignment_certification_record_process.md`](core_07_b_system_alignment_certification_record_process.md) | §11–§16: hồ sơ chứng nhận (gồm các trường [Điều lệ](../../core_03.000_definitions_home.md#continuity-band) đang quản trị), minh bạch/khả năng tranh biện, vai trò diễn đàn, chuỗi giám sát, cầu quỹ đạo, mở lại — đánh số chương liên tục từ Phần A §10 |
 >
 > Neo kế thừa từ Chương Bảy một tệp cũ được giữ trên các tệp Phần A và Phần B. Liên kết **Chương Bảy** chung trong tệp khác được định tuyến tới phần thích hợp theo số mục.
 > Hình thành Điều lệ thể chế, trường tối thiểu, và nghĩa vụ rà định kỳ sống ở [`corpus_institutions`](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md) **CI-3.6** — Chương Bảy dùng các trường đó; nó không định nghĩa lại chúng.
@@ -30,7 +30,7 @@
 *Nói thẳng: Chương Bảy tách làm hai — Phần A cho cách đánh giá, Phần B cho hồ sơ và quá trình. Đọc chúng như một chương.*
 
 Đọc **Phần A** trước cho yêu cầu đánh giá; **Phần B** cho hồ sơ, quá trình diễn đàn, và cầu quỹ đạo.
-Dưới trụ **giám sát** của Tứ diện, giám sát đòi kiểm toán; Chương Bảy là một quy trình kiểm toán đặc biệt lớn, lợi hại cao trong số các quy trình khác (rà thẳng hàng do diễn đàn giám sát với kết quả công nhận). Sàn kiểm toán vẫn ở **Điều XVI** và [Khả năng kiểm toán](core_05_band_oversight.md#auditability) của Chương Năm.
+Dưới trụ **giám sát** của Tứ diện, giám sát đòi kiểm toán; Chương Bảy là một quy trình kiểm toán đặc biệt lớn, lợi hại cao trong số các quy trình khác (rà thẳng hàng do diễn đàn giám sát với kết quả công nhận). Sàn kiểm toán vẫn ở **Điều XVI** và [Khả năng kiểm toán](definitions/transparency_and_audit.md#auditability) của Chương Năm.
 - [Chương Bảy, Phần A — Đánh giá](core_07_a_system_alignment_certification_evaluation.md#chapter-seven-part-a-certification-evaluation)
 - [Chương Bảy, Phần B — Hồ sơ và quá trình](core_07_b_system_alignment_certification_record_process.md#chapter-seven-part-b-certification-record-and-process)
 ---

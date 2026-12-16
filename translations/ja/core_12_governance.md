@@ -136,7 +136,7 @@
   - 範囲；
   - 更新または再授権の周期；および
   - 委任された権力の実質的限度。
-  監査可能性は **[corpus_systems.md](../../corpus_systems.md)**、CS-3 — システムの分類と取扱い、および第五章のもとでの**実質的影響**（[*実質的*](core_05_band_oversight.md#material)、[*依存*](../../core_05_band_continuity.md#dependency)、[*影響を受ける側*](../../core_05_band_participation.md#stakeholder)）に比例しなければならない。
+  監査可能性は **[corpus_systems.md](../../corpus_systems.md)**、CS-3 — システムの分類と取扱い、および第五章のもとでの**実質的影響**（[*実質的*](definitions/materiality_and_scrutiny.md#material)、[*依存*](../../core_05_band_continuity.md#dependency)、[*影響を受ける側*](../../core_05_band_participation.md#stakeholder)）に比例しなければならない。
 - **簒奪の禁止：** 統治体は、沈黙、利用だけ、または**市場標章の整合**を、授権の代替として扱ってはならない。意図的な採択はなお **第十六章**（《批准と採択》）が統治する。
 
 **争い、訂正、多元主義**
@@ -170,7 +170,7 @@
     2. **反対の保護** — 異議を唱える感知者、提案、および連合が、報復なしに組織し、通じ、現職の権限に異議を申し立てる、形式だけではない本物の自由。**Article V-H**（《表現、集会、報道》）、**Article X-A**（《操作からの自由》）、および **Article XIV-A**（《保護された活動》）と一貫する。
     3. **平和な承継の保障** — 仕組み自身が述べる条件での権限の移転または再授権についての定められた指名された経路。平和な承継の指名された経路の拒否または実質的劣化は、上記の**失敗と訂正**のもとでの仕組みの失敗として扱われる。
 
-    - これらの点検は [**基礎的憲法選択**](core_05_band_integrative.md#foundational-constitutional-choice)（第五章）および仕組みの範囲内の他の授権行為に適用される。
+    - これらの点検は [**基礎的憲法選択**](definitions/corpus_and_authority.md#foundational-constitutional-choice)（第五章）および仕組みの範囲内の他の授権行為に適用される。
     - 点検は**仕組み中立**である：単一の政体型を命じず、代表、抽選、連邦の批准、**条約、協約、または憲章**の設計、および混成の設計を横断して適用される。
     - 名目上の反対の保全が、隠れた情報圏依存、**Article XIII-E**（《高自律システムと道具媒介過程の誠実性》）の自律責務ある管理の捕捉、または比較可能な構造的手段を通じた機能上の排除と対になっていることは、本点検および**多元主義**条項の両方のもとで不遵守である。
 
@@ -217,7 +217,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 上流：[§1](#1-authorization-and-legitimacy-of-governing-authority) の授権の前提；[第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) の [認識的誠実性](core_05_band_oversight.md#epistemic-integrity)、[実質性](core_05_band_oversight.md#materiality-determination)、および連邦の文脈における関連する群の定義についての定義のレンズ。
+- 上流：[§1](#1-authorization-and-legitimacy-of-governing-authority) の授権の前提；[第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) の [認識的誠実性](definitions/truth_and_publication.md#epistemic-integrity)、[実質性](definitions/materiality_and_scrutiny.md#materiality-determination)、および連邦の文脈における関連する群の定義についての定義のレンズ。
 - 下流：正当性の十分さは [§3](#3-strategy-stewardship-direction-and-ecosystem-value-non-corporate) に結ばれる；観察可能な誠実性は、適用されるところで [第八章](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) のもとでの **軸 I / II** の評価に供給する。
 - あわせて読む：[第二章から第四章](core_02_definition_structure.md) 上記で参照される、定義から結果への追跡可能性、観測可能性、検証の要件。
 
@@ -237,7 +237,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流：原則：[3. 基礎的目的：福祉](core_01_a_values_principles.md)、[4. 交渉不能の制約：安全と真理](core_01_a_values_principles.md)；[第十二章 §1](#1-authorization-and-legitimacy-of-governing-authority) 規則づくりの権力の内側での責務ある管理についての授権の範囲。
-- 下流：下位節 [3.1](#31-stewardship-direction) および [3.2](#32-ecosystem-value-orientation)；[*戦略的責務ある管理の義務*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional)、[*審査と訂正の義務*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional)、[*負担軽減の義務*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional)、および [*責務ある管理の欠陥*](../../core_05_band_continuity.md#stewardship-defect-constitutional) における責務ある管理の要件の典範の定義。[**Def.C2** 責務ある管理の複合群](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster) を通じて読む。適用されるところでの [第一章 §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden) および（[*回避可能な負担*](../../core_05_band_continuity.md#avoidable-burden)；[*生産能力*](../../core_05_band_continuity.md#productive-capacity-constitutional)；[*憲法上の効率*](../../core_05_band_continuity.md#constitutional-efficiency)）への相互参照を含む。
+- 下流：下位節 [3.1](#31-stewardship-direction) および [3.2](#32-ecosystem-value-orientation)；[*戦略的責務ある管理の義務*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional)、[*審査と訂正の義務*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional)、[*負担軽減の義務*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional)、および [*責務ある管理の欠陥*](../../core_05_band_continuity.md#stewardship-defect-constitutional) における責務ある管理の要件の典範の定義。[**Def.C3** 責務ある管理の複合群](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster) を通じて読む。適用されるところでの [第一章 §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden) および（[*回避可能な負担*](../../core_05_band_continuity.md#avoidable-burden)；[*生産能力*](../../core_05_band_continuity.md#productive-capacity-constitutional)；[*憲法上の効率*](../../core_05_band_continuity.md#constitutional-efficiency)）への相互参照を含む。
 - あわせて読む：[第六章](core_06_rights_part_a.md#chapter-six-foundational-rights) 権利の床；本文で名指された [*生産能力*](../../core_05_band_continuity.md#productive-capacity-constitutional)、[*憲法上の効率*](../../core_05_band_continuity.md#constitutional-efficiency)、[*回避可能な負担*](../../core_05_band_continuity.md#avoidable-burden)、および責務ある管理の義務の定義についての [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)。
 
 </details>
@@ -293,7 +293,7 @@
 
 **価値**は、憲法上の成果の耐久する創出と維持である。それらの成果には、生存に関わり尊厳を尊重する条件、信頼できる調整、生態および情報の誠実性、意味ある行為主体性、および **第五章**（《生産能力》）および **第一章**第 7.1 節で定義された**生産能力の保全と耐久する拡大**が含まれる。
 
-生産能力は、本下位節で名指された他の成果を支える**手段としての善**として生態系の価値に入る。それは **第六章**における安全、真理、または権利の床と同列ではなく、下にある成果から乖離する生の処理量、利用率、人員数、収入、または他の代替指標によって満たされない（[*代替指標の乖離*](core_05_band_oversight.md#proxy-divergence)；[*憲法上の効率*](../../core_05_band_continuity.md#constitutional-efficiency)；[*回避可能な負担*](../../core_05_band_continuity.md#avoidable-burden)）。
+生産能力は、本下位節で名指された他の成果を支える**手段としての善**として生態系の価値に入る。それは **第六章**における安全、真理、または権利の床と同列ではなく、下にある成果から乖離する生の処理量、利用率、人員数、収入、または他の代替指標によって満たされない（[*代替指標の乖離*](definitions/materiality_and_scrutiny.md#proxy-divergence)；[*憲法上の効率*](../../core_05_band_continuity.md#constitutional-efficiency)；[*回避可能な負担*](../../core_05_band_continuity.md#avoidable-burden)）。
 
 代替指標（財務その他）は、これらの成果へ追跡可能なままであり、それらの代替にならないところでだけ、決定を知らせてよい。
 
@@ -320,7 +320,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流：[§4](#4-voting-and-binding-collective-choice-protocols) 集合的選択の枠；[§1](#1-authorization-and-legitimacy-of-governing-authority) 拘束力ある選択の手続についての正当性の仕組み。
-- 下流：[Article X-C：統治への参加と投票の権利](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、[Article XIX：軌跡と参加の地位](core_06_rights_part_c.md) における統治参加と軌跡；[第五章 — 基礎的憲法選択](core_05_band_integrative.md#foundational-constitutional-choice) および操作性の本文が経路づける関連する [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) の項における基礎的憲法選択と影響を受ける側の仕組み；適格な**違反軸 s = 7、8、または 9** の認定についての**最終の反憲法的不正行為の指定**および本下位節の**反憲法的不正行為 — 原状回復の前提条件**条項に結ばれた適正手続の保障についての **第十章**（《反憲法的不正行為》）。
+- 下流：[Article X-C：統治への参加と投票の権利](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、[Article XIX：軌跡と参加の地位](core_06_rights_part_c.md) における統治参加と軌跡；[第五章 — 基礎的憲法選択](definitions/corpus_and_authority.md#foundational-constitutional-choice) および操作性の本文が経路づける関連する [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) の項における基礎的憲法選択と影響を受ける側の仕組み；適格な**違反軸 s = 7、8、または 9** の認定についての**最終の反憲法的不正行為の指定**および本下位節の**反憲法的不正行為 — 原状回復の前提条件**条項に結ばれた適正手続の保障についての **第十章**（《反憲法的不正行為》）。
 - あわせて読む：[§4.2](#42-records-gates-and-method-neutrality)–[§4.3](#43-decision-resolution-requirements-for-binding-collective-choice)；高影響の正当性の門についての [Article XII-C：正当性の門とトークン参加の防止](core_06_rights_part_b.md)；適格な**違反軸 s = 7、8、または 9** の認定についての最終の**反憲法的不正行為の指定**についての [第十章](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct)。
 
 </details>
@@ -342,7 +342,7 @@
 
 - **基礎的憲法選択についての政治的平等の床：** **基礎的憲法選択**（第五章）は、誰が統治権限を持つか、正当性の仕組みが何か、その権限の範囲と耐久する条件についての決定を覆う。それらの問いは**政治的平等の床**が統治する：参加する権原を持つ共同体の内側で、各感知者は平等な参加の重みを持つ。
   - **§11.3** のもとでの影響、依存、軌跡、または比較可能な要因による重みづけは、[影響を受ける側の代表と重みの限度（拘束力ある影響を受ける側の選択）](../../core_05_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) に特定され、**指定されたシステム、制度、または有界な決定領域**についてすでに授権された**統治**の**構造、規則、権限の割当、過程**の*内側*の、権利に実質的に影響する決定に適用される。正当性の仕組みそのものの基礎的授権には**適用されない**。
-  - この床は、授権された統治の内側での拘束力ある選択についての通常の [**実質性の判定**](core_05_band_oversight.md#materiality-determination) および [影響を受ける側の重み](../../core_05_band_participation.md#stakeholder-weight) に折り畳まれない（第五章；[第十二章 §4.3](#43-decision-resolution-requirements-for-binding-collective-choice)）。基礎的な問いは**範囲**（誰が決めるか、どの正当性の仕組みのもとで、どの耐久する権限についてか）によって識別され、決定ごとの限界的影響によってではない。
+  - この床は、授権された統治の内側での拘束力ある選択についての通常の [**実質性の判定**](definitions/materiality_and_scrutiny.md#materiality-determination) および [影響を受ける側の重み](../../core_05_band_participation.md#stakeholder-weight) に折り畳まれない（第五章；[第十二章 §4.3](#43-decision-resolution-requirements-for-binding-collective-choice)）。基礎的な問いは**範囲**（誰が決めるか、どの正当性の仕組みのもとで、どの耐久する権限についてか）によって識別され、決定ごとの限界的影響によってではない。
   - [**感知性の非排除**](../../core_05_band_participation.md#sentience-non-exclusion) は基体に依存しない到達を求める。次は、基礎的憲法選択における許されない参加の重みの要因である：
     - 暦年齢；
     - 基体クラス；および
@@ -438,7 +438,7 @@
   - [緊急と偶発](../../core_05_band_continuity.md#emergency-and-contingency-constitutional)；および
   - **Article XXIV-D**（《緊急措置と継続の負担》）。
 
-**チャーターの指針規則。** 統治する [チャーター](../../core_05.040_band_continuity.md) は運用される範囲を述べ、Def.P2 の入場範囲が適用されるところでは、本節を満たす公表された過程規則を**指さなければ**ならない。チャーターは決定の順序、重みづけの模型、または権利衝突の記録を運ばない。それらの材料の制度的公表は **CI-8.1** / **CI-8.2** のもとで生き、チャーターの指針は **CI-3.6** の欄 10 が求める。
+**チャーターの指針規則。** 統治する [チャーター](../../core_03.000_definitions_home.md#continuity-band) は運用される範囲を述べ、Def.P2 の入場範囲が適用されるところでは、本節を満たす公表された過程規則を**指さなければ**ならない。チャーターは決定の順序、重みづけの模型、または権利衝突の記録を運ばない。それらの材料の制度的公表は **CI-8.1** / **CI-8.2** のもとで生き、チャーターの指針は **CI-3.6** の欄 10 が求める。
 
 **相互参照（第 4 節）：** 下位節 **4.1–4.2** は、**第六章**、**Article X-C**（《統治への参加と投票の権利》）とともに投票の要件を述べる。採択された統治、システム、制度の実施本文は、投票の**技術**的実施が分類されたシステム、データ取扱い、責務ある管理者の義務、または指名された制度手続に触れるところで、適用される規則を供給する。
 

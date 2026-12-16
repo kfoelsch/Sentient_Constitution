@@ -128,9 +128,9 @@
   - [제12장 §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*헌법 출처에 따른 분류*);
   - [제12장 §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*두 축에 적용되는 통합 비례 LEQU 척도*);
   - [제13장](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*질문 3*).
-- [중대성](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [중대성](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [피해](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [비례성](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -255,7 +255,7 @@ flowchart TB
   - 통상적 상거래; 또는
   - 영향을 받는 당사자로서의 참여.
   신뢰 민감성이 있는 특정 통제 경로에 대해 공표된 역량 기준은 예외이며, [제13장 §7.2 역량 기준과 허가](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances)에 따라 그 통제 경로가 왜 신뢰 민감성이 있는지 밝혀야 한다.
-- 대상에 관한 지위 기록을 열면 **§4**에 따라 그 대상에게 알려야 합니다. 문서화된 [증거 보존](core_05_band_oversight.md#evidence-preservation) 또는 안전상 필요가 정당화하는 경우에만, 그리고 제한된 특정 기간 동안에만 통지를 미룰 수 있습니다. 통지가 있어야 지위 기록에 이의를 제기할 수 있습니다. 기록이 존재한다는 사실을 모르는 대상은 기록에 이의를 제기하거나 수정할 수 없습니다.
+- 대상에 관한 지위 기록을 열면 **§4**에 따라 그 대상에게 알려야 합니다. 문서화된 [증거 보존](definitions/transparency_and_audit.md#evidence-preservation) 또는 안전상 필요가 정당화하는 경우에만, 그리고 제한된 특정 기간 동안에만 통지를 미룰 수 있습니다. 통지가 있어야 지위 기록에 이의를 제기할 수 있습니다. 기록이 존재한다는 사실을 모르는 대상은 기록에 이의를 제기하거나 수정할 수 없습니다.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -673,7 +673,7 @@ flowchart TB
   - [§4.4](#44-versioning) (*버전 관리*);
   - [§2.7](#27-forum-boundary) (*포럼은 개시, 갱신, 정정 또는 무효화할 수 있음*);
   - [제2장부터 제4장까지](core_02_definition_structure.md) (*기록, 검증, 추적 가능성*);
-  - [증거 보존](core_05_band_oversight.md#evidence-preservation) (*증거의 관리 연속성*).
+  - [증거 보존](definitions/transparency_and_audit.md#evidence-preservation) (*증거의 관리 연속성*).
 - 사원(四元)의 축: **책무**(모든 항목에 대해 명명된 행위자가 답함); **감독**(어느 당사자도 자기 주장을 검증하지 않음). 주된 목적: **번영**과 **연속**.
 - 함께 읽기:
   - [제5장 *시스템 헌장*](../../core_05.040_band_continuity.md#system-charter) (5.040) 및
@@ -735,7 +735,7 @@ flowchart TB
 
 모든 궤적 기록에는 이름이 명시된 [**기록 보관자**](../../core_05.035_band_accountability.md#record-custodian)가 있습니다. 기록 보관자는 궤적 기록을 보관하고, **section 4.4**에 따른 버전 관리를 통제하며, **section 4.1**에 따른 이의 제기 경로를 공표하고, 궤적 기록의 연속성에 대해 답합니다. 기록 보관자는 기록 개시 권한자와 별도의 자리를 맡습니다 ([§5.1 직무 분리](#51-separation-of-duties)).
 
-- **보관이 끊겨서는 안 됨:** 보관자가 해산되거나 이해충돌 상태가 되거나 교체되면, [증거 보존](core_05_band_oversight.md#evidence-preservation)에 따라 전체 감사 기록과 함께 보관 업무를 시스템 헌장, 기관 헌장 또는 백업 지정이 명시한 승계자에게 넘깁니다. 아무도 명시되지 않았다면 백업 기록 보관자에게 넘깁니다 (**CF-15.415 §9** (*백업 기록 보관자*)).
+- **보관이 끊겨서는 안 됨:** 보관자가 해산되거나 이해충돌 상태가 되거나 교체되면, [증거 보존](definitions/transparency_and_audit.md#evidence-preservation)에 따라 전체 감사 기록과 함께 보관 업무를 시스템 헌장, 기관 헌장 또는 백업 지정이 명시한 승계자에게 넘깁니다. 아무도 명시되지 않았다면 백업 기록 보관자에게 넘깁니다 (**CF-15.415 §9** (*백업 기록 보관자*)).
 - **백업 기록 보관자가 활동할 수 없는 경우:** **section 2.7**에 따른 감독 포럼이 궤적 기록을 보관하거나, **CI-8.205 §6** (*시스템 헌장 및 기관 헌장의 내용, 검토, 성립 서식*) 필드 10의 검사를 통과하는 보관자를 지정합니다. 대상, 청구인 또는 이의 제기자는 즉시 그 포럼에 궤적 기록을 가져갈 수 있습니다. 궤적 기록을 보관하거나 보관자를 지정한 포럼은 해당 궤적 기록에 대한 이의를 심리하지 않습니다.
 - **한 건의 궤적 기록 또는 전체 저장소:** 궤적 기록 하나만 이해충돌에 걸리면 그 기록만 옮깁니다 (아래 *단일 궤적 기록의 이해충돌 보관자* 참조). 보관자 자체가 업무를 종료하거나 계속할 수 없으면, 보관하던 모든 궤적 기록을 기록 이력과 함께 옮깁니다.
 
@@ -780,7 +780,7 @@ flowchart TB
 
 - **제외된 보관자:** 제외된 보관자는:
   - **기록:** 아래 *귀속된 기재*에 따라 요청과 이해충돌을 궤적 기록에 기록합니다.
-  - **보존:** [증거 보존](core_05_band_oversight.md#evidence-preservation)에 따라 궤적 기록과 증거를 변경 없이 보존합니다.
+  - **보존:** [증거 보존](definitions/transparency_and_audit.md#evidence-preservation)에 따라 궤적 기록과 증거를 변경 없이 보존합니다.
   - **열어 둠:** 공표된 이의 제기 경로를 계속 열어 둡니다.
   - **기재하지 않음:** 이해충돌이 지속되는 동안 궤적 기록의 새 버전을 기재하지 않습니다.
 - **보관의 이전 경로:** 해당 궤적 기록의 보관은 전체 감사 이력과 함께 다음에 이전됩니다.
@@ -946,12 +946,12 @@ flowchart TB
   - [§2.2](#22-silence-is-the-default) (*검증된 촉발 요건, 대상에 대한 통지*);
   - [§4.1](#41-minimum-record-contents) (*최소 내용, 검토 상태*);
   - [§4.4](#44-versioning) (*버전 관리*);
-  - [증거 보존](core_05_band_oversight.md#evidence-preservation) (*증거의 보관 연계*).
+  - [증거 보존](definitions/transparency_and_audit.md#evidence-preservation) (*증거의 보관 연계*).
 - 헌법 사원(四元)의 항목: **책무** (명시된 행위자가 모든 기재에 답함); **감독** (어느 당사자도 자기 주장을 검증하지 않음). 주요 목적: **번영** 및 **연속**.
 - 함께 읽기:
   - [제4장 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*검증 자리가 기록자 및 당사자의 진술에 적용하는 증거 기준*);
-  - [선의](../../core_05.035_band_accountability.md#good-faith) (*정직성 추정이지 정확성 추정이 아님*);
-  - [다툴 수 있음](../../core_05.035_band_accountability.md#contestability) 및
+  - [선의](../../definitions/truth_and_publication.md#good-faith) (*정직성 추정이지 정확성 추정이 아님*);
+  - [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability) 및
   - [제XIII-A조](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*궤적 기록에 제기된 이의는 제소 전에 기록하고 경로를 지정함*);
   - [제15장 §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*포럼에 도달한 궤적 기록에 대한 이의*);
   - [제15장 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*보관자가 연장할 수 없는 등급별 기간*) 및
@@ -974,7 +974,7 @@ flowchart TB
 - **뒷받침, 반박, 동의:** 이전 기록자의 뒷받침만으로 기여가 검증되지는 않습니다. 그 반박만으로 기여가 입증되지 않는 것도 아닙니다. 대상이나 이의 제기자에게 동의한다고 해서 그 자체로 무엇도 확정되지 않습니다.
 - **접근 가능성:** 이전 기록자가 접근 가능하거나 불가능하다는 이유로 궤적 기록이 동결되거나 완결되지는 않습니다. 이전 기록자에게 연락할 수 없으면 궤적 기록에 그 사실을 밝히고 남아 있는 검증 자료를 바탕으로 진행합니다.
 - **무게를 결정하는 주체:** 기록자 진술에 어느 정도 무게를 둘지는 제2장부터 제4장의 질문으로, 검증 자리가 결정합니다. 보관에 관한 질문이 아닙니다.
-- **선의와 정확성:** 반대 표시가 없는 한 검증 권한자는 [선의](../../core_05.035_band_accountability.md#good-faith)를 전제로 제시된 기록자 진술을 읽습니다. 그러나 선의는 정직성에 관한 것이지 정확성에 관한 것이 아닙니다. 정확성은 [제4장 §5 준수 증거 기준](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)에 따라 교차 확인하여 확립합니다.
+- **선의와 정확성:** 반대 표시가 없는 한 검증 권한자는 [선의](../../definitions/truth_and_publication.md#good-faith)를 전제로 제시된 기록자 진술을 읽습니다. 그러나 선의는 정직성에 관한 것이지 정확성에 관한 것이 아닙니다. 정확성은 [제4장 §5 준수 증거 기준](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)에 따라 교차 확인하여 확립합니다.
 - **교차 확인된 진술:** 동시기 로그, 이전 버전, 감사 또는 독립 검증과 부합하는 진술은 해당 자료만큼의 무게를 가집니다.
 - **단독으로 남는 진술:** 다른 뒷받침이 없는 진술은 확인 진술이며, 그것만으로 입증 책임을 충족하지 못합니다. 청구인, 대상, 이의 제기자 또는 그들의 통제선에 있는 사무소의 진술은 이 목적상 자기 확인 진술입니다.
 - **누락 사유를 설명하는 진술:** 진술이 궤적 기록이 그대로 남겨진 *이유*를 설명하는 경우 — 예를 들어 이전 기록자가 검증되지 않아 항목을 누락했다고 말하는 경우 — 해당 시점의 궤적 기록 상태와 그때 무엇이 검증되지 않았는지를 보여 주는 증거입니다. 이후 누락된 사실이 검증되었는지 여부를 결정하지는 않으며, 검증 자리가 현재 자료를 바탕으로 답합니다.
@@ -1001,8 +1001,8 @@ flowchart TB
 
 이의가 도착한 순간부터 다음 조건에 따라 처리합니다.
 
-- **정지 상태가 아닌 상태 표시:** [*이의 제기 중*](../../core_05.035_band_accountability.md#under-challenge)은 정지가 아니라 상태입니다. 궤적 기록은 계속 점검할 수 있고 이전 버전은 그대로 유지됩니다. 제13장 효과에 이의 제기된 버전을 사용하는 일은 이의 심리 자리나 포럼이 그렇게 명령한 경우에만 중단됩니다.
-- **기록, 상태 설정, 통지, 경로 지정:** [다툴 수 있음](../../core_05.035_band_accountability.md#contestability)은 포럼에 제기될 때 시작되는 것이 아닙니다. 영향을 받는 당사자가 보관자, 기록 개시 권한자 또는 기관의 어느 사무소에 궤적 기록, 버전 또는 그로부터 주장된 효과에 이의를 제기하면, 보관자는 접수 즉시 다음을 합니다:
+- **정지 상태가 아닌 상태 표시:** [*이의 제기 중*](../../definitions/accountability_and_redress.md#under-challenge)은 정지가 아니라 상태입니다. 궤적 기록은 계속 점검할 수 있고 이전 버전은 그대로 유지됩니다. 제13장 효과에 이의 제기된 버전을 사용하는 일은 이의 심리 자리나 포럼이 그렇게 명령한 경우에만 중단됩니다.
+- **기록, 상태 설정, 통지, 경로 지정:** [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability)은 포럼에 제기될 때 시작되는 것이 아닙니다. 영향을 받는 당사자가 보관자, 기록 개시 권한자 또는 기관의 어느 사무소에 궤적 기록, 버전 또는 그로부터 주장된 효과에 이의를 제기하면, 보관자는 접수 즉시 다음을 합니다:
   - **기록:** 위의 *귀속된 기재*에 따라 이의를 궤적 기록에 기록합니다;
   - **상태 설정:** **section 4.1**에 따른 검토 상태를 *이의 제기 중*으로 설정합니다;
   - **통지:** 대상과 모든 청구인에게 통지합니다; 그리고

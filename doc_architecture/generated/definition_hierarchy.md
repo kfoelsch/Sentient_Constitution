@@ -32,7 +32,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Autonomous Coercion Tool | `subcore_03.070_band_accountability.md` | cluster_member | Continuity | Accountability | 3.2 Flourishing · 3.3 Continuity | Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm |
 | Autonomous Lethal System | `subcore_03.070_band_accountability.md` | cluster_member | Continuity | Accountability | 3.2 Flourishing · 3.3 Continuity | Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm |
 | Avoidable Burden | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity · 3.8 Constitutional performance | — |
-| Best-Interest Standard | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability |
+| Best-Interest Standard | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability |
 | Binding Stakeholder Choice — Decision-Resolution Requirements | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P2 Binding Stakeholder Choice |
 | Bodily-Maintenance Access | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.2 Flourishing · 3.3 Continuity | — |
 | Burden-Reduction Duty | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity · 3.8 Constitutional performance | — |
@@ -88,10 +88,10 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Dependency | `subcore_03.075_band_continuity.md` | measurement_family_member | Continuity | Continuity | 3.3 Continuity | — |
 | Derived Information | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.4 Participation | — |
 | Derived Sentient | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
-| Developing Sentient | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability |
+| Developing Sentient | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability |
 | Dignity and Equal Moral Standing | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Direct Case | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability · 3.7 Timeliness | Def.A2 Forum Families and Dispute Routing |
-| Distributed Understanding | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Distributed Understanding | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
 | Documented Legitimacy Mechanism | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
 | Domain-Specific Materiality | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
 | Due Process | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
@@ -99,7 +99,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Ecological Footprint | `subcore_03.075_band_continuity.md` | measurement_family_member | Continuity | Continuity | 3.3 Continuity | — |
 | Ecological Integrity | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Ecological Recovery Capacity | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
-| Educational Agency | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
+| Educational Agency | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
 | Elevated Communicative Life | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P1 Animal Life, Sentient Life, and Sentience Status |
 | Emergency and Contingency | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Emergency Pre-Deliberation Action (Binding Collective Choice) | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
@@ -112,7 +112,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Event-Contract Market | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Evidence Preservation | `subcore_03.085_band_oversight.md` | cluster_member | Flourishing | Oversight | 3.5 Oversight | Def.O1 Transparency, Auditability, and Verification |
 | Existential Risk | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
-| Expression | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
+| Expression | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
 | Fair Compensation | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.2 Flourishing · 3.3 Continuity | Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work |
 | Family and Care Relationships | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Feasibility | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
@@ -128,7 +128,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Forum Family, Sentient | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability · 3.7 Timeliness | Def.A2 Forum Families and Dispute Routing |
 | Forum Family, Technical | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability · 3.7 Timeliness | Def.A2 Forum Families and Dispute Routing |
 | Foundational Constitutional Choice | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
-| Freedom (Bounded Agency) | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
+| Freedom (Bounded Agency) | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
 | Freeze | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Fresh Review | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Full Certification | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
@@ -142,14 +142,14 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Good Faith | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Governance | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Governance Violation | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
-| Graduated Capability | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability |
+| Graduated Capability | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability |
 | Harassment and Bullying | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.2 Flourishing · 3.6 Accountability | Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying |
-| Hard Content | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
+| Hard Content | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
 | Harm | `subcore_03.070_band_accountability.md` | measurement_family_member | Flourishing | Accountability | 3.2 Flourishing | Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying |
 | Harm Minimization (Tradeoff Selection) | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Heightened Scrutiny | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
 | High-Impact and Systemic Harm Publication Constraint | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
-| Identity Data Protection | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C3 Privacy (Informational) — Peer-Level Cluster Head |
+| Identity Data Protection | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C2 Privacy (Informational) — Peer-Level Cluster Head |
 | Incentive Alignment | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
 | Incentive Alignment — Baseline Constitutional Alignment | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
 | Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
@@ -170,7 +170,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Institutional Certification Record | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Institutional Charter | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Institutional Data Types and Handling | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
-| Institutional Development | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Institutional Development | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
 | Intake Target | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Integrity Trigger | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Interested Party | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
@@ -199,7 +199,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Materiality under Uncertainty | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Integrative | 3.5 Oversight | — |
 | Materially Binding Act | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Materially Binding Act Record | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
-| Meaningful Agency | `subcore_03.090_band_participation.md` | constituent | Flourishing | Participation | 3.4 Participation · 3.2 Flourishing | Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
+| Meaningful Agency | `subcore_03.090_band_participation.md` | constituent | Flourishing | Participation | 3.4 Participation · 3.2 Flourishing | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
 | Merits Determination | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Minority | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Misaligned Reward Correction | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
@@ -219,7 +219,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | One-System Evaluation | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | One-Way Statistics Rule | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
 | Open Systems, Data, and Auditing | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.5 Oversight | — |
-| Openness Aspiration | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Openness Aspiration | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
 | Operating Party | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
 | Operator | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Ordinary Participation | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
@@ -235,7 +235,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Primary Role | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Primary-Stakes Routing | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability · 3.7 Timeliness | Def.A2 Forum Families and Dispute Routing |
 | Prior Art | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
-| Privacy (Informational) | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C3 Privacy (Informational) — Peer-Level Cluster Head |
+| Privacy (Informational) | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C2 Privacy (Informational) — Peer-Level Cluster Head |
 | Procedural Fairness | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Process | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Productive Capacity | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity · 3.8 Constitutional performance | — |
@@ -244,7 +244,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Protected Characteristic Proxying and Disparate Impact | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Protected Characteristics | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Protected Data and Internal-State Publication Constraint | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
-| Protected Internal-State Boundary | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C3 Privacy (Informational) — Peer-Level Cluster Head |
+| Protected Internal-State Boundary | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C2 Privacy (Informational) — Peer-Level Cluster Head |
 | Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Protected Reporting (Whistleblowing) | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Protected Reporting Retaliation and Access Interference | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
@@ -273,7 +273,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Residual Risk / Misalignment | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Restorative Justice | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Reversibility | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
-| Review and Correction Duty | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Review and Correction Duty | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
 | Review Case | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability · 3.7 Timeliness | Def.A2 Forum Families and Dispute Routing |
 | Risk | `subcore_03.075_band_continuity.md` | measurement_family_member | cross-cutting | Continuity | 3.2 Flourishing · 3.3 Continuity | — |
 | Risk Disclosure | `subcore_03.085_band_oversight.md` | cluster_member | Flourishing | Oversight | 3.5 Oversight | Def.O1 Transparency, Auditability, and Verification |
@@ -281,14 +281,14 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Safe Conditions | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.2 Flourishing · 3.3 Continuity | Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work |
 | Safety (Constitutional Constraint) | `subcore_03.075_band_continuity.md` | constituent | Flourishing | Continuity | 3.2 Flourishing | — |
 | Security-Sensitive Disclosure Balance | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
-| Self-Determination | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
+| Self-Determination | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
 | Self-Healing | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Sentience Non-Exclusion | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P1 Animal Life, Sentient Life, and Sentience Status |
 | Sentience Status Adjudication | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P1 Animal Life, Sentient Life, and Sentience Status |
 | Sentience-Status Adjudication Record | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P1 Animal Life, Sentient Life, and Sentience Status |
 | Sentient | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P1 Animal Life, Sentient Life, and Sentience Status |
 | Shared-System Capacity | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
-| Short-Horizon Governance Failure | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Short-Horizon Governance Failure | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
 | Single Catastrophic Incident | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
 | Stakeholder | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Stakeholder Emergency and Contingency | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
@@ -299,13 +299,13 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Standing Effect | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
 | Standing Lock | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
 | Standing Record | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
-| Stewardship | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
-| Stewardship Failure | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
-| Strategic Stewardship Obligation | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Stewardship | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Stewardship Failure | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
+| Strategic Stewardship Obligation | `subcore_03.075_band_continuity.md` | cluster_member | Continuity | Continuity | 3.3 Continuity · 3.8 Constitutional performance | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity |
 | Substantive Fairness | `subcore_03.090_band_participation.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Substrate Class | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P1 Animal Life, Sentient Life, and Sentience Status |
 | Subversion | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
-| Surveillance Boundary | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C3 Privacy (Informational) — Peer-Level Cluster Head |
+| Surveillance Boundary | `subcore_03.075_band_continuity.md` | cluster_member | Flourishing | Continuity | 3.4 Participation | Def.C2 Privacy (Informational) — Peer-Level Cluster Head |
 | Sustainability | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Sustained High-Gravity Pattern | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
 | System | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
@@ -339,7 +339,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Verified Inputs for Standing | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
 | Verify-or-Authorize Seat | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Violation Nature | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
-| Volitional Integrity | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
+| Volitional Integrity | `subcore_03.090_band_participation.md` | cluster_member | Flourishing | Participation | 3.4 Participation | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity |
 | Voluntary Discontinuation | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Weapons of Mass Harm | `subcore_03.070_band_accountability.md` | cluster_member | Continuity | Accountability | 3.2 Flourishing · 3.3 Continuity | Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm |
 | Wellbeing | `subcore_03.075_band_continuity.md` | outcome_measure | Flourishing | Continuity | 3.2 Flourishing | — |

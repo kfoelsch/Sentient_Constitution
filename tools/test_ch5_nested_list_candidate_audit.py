@@ -181,7 +181,7 @@ class NestedListCandidateTests(unittest.TestCase):
                     "--root",
                     str(_TOOLS.parent),
                     "--file",
-                    "subcore_03.070_band_accountability.md",
+                    "core_03.000_definitions_home.md",
                     "--top",
                     "3",
                 ]

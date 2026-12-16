@@ -43,7 +43,7 @@ Chương Bảy là chủ thể phụ trách theo Hiến pháp về **chuẩn n�
 
 <br>
 
-*Nói đơn giản: trước khi có thể tin cậy một quy trình hiến pháp — hoặc một quyết định ở cấp bên liên quan trong hệ thống, tổ chức hay phạm vi quyết định giới hạn đã được cho phép — các công việc bên trong phải được tách biệt. Chuẩn nền này áp dụng cho cả [Tầng Hợp đồng Hiến pháp](../../core_05_band_integrative.md#constitutional-contract-layer) và [Sự tham gia của Bên liên quan vào Hệ thống](../../core_05_band_participation.md#stakeholder-status-and-weight). Một sentient, chức vụ, hệ thống AI, cơ quan bên liên quan hay đại diện muốn đạt kết quả không thể đồng thời cung cấp khâu kiểm tra được cho là độc lập, kiểm soát hồ sơ chính thức của khâu kiểm tra đó, hoặc quyết định khiếu nại đối với khâu ấy.*
+*Nói đơn giản: trước khi có thể tin cậy một quy trình hiến pháp — hoặc một quyết định ở cấp bên liên quan trong hệ thống, tổ chức hay phạm vi quyết định giới hạn đã được cho phép — các công việc bên trong phải được tách biệt. Chuẩn nền này áp dụng cho cả [Tầng Hợp đồng Hiến pháp](../../definitions/corpus_and_authority.md#constitutional-contract-layer) và [Sự tham gia của Bên liên quan vào Hệ thống](../../core_05_band_participation.md#stakeholder-status-and-weight). Một sentient, chức vụ, hệ thống AI, cơ quan bên liên quan hay đại diện muốn đạt kết quả không thể đồng thời cung cấp khâu kiểm tra được cho là độc lập, kiểm soát hồ sơ chính thức của khâu kiểm tra đó, hoặc quyết định khiếu nại đối với khâu ấy.*
 
 Chương này áp dụng cho mọi [Hành vi Ràng buộc Trọng yếu](../../core_05_band_accountability.md#materially-binding-act) theo định nghĩa của Chương Năm, bao gồm:
 
@@ -218,7 +218,7 @@ Cách ứng xử đó là thực hiện nghĩa vụ, không phải bỏ mặc h�
 
 - Thượng nguồn: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Minh bạch](../../core_05_band_oversight.md#transparency); [Khả năng Kiểm toán](../../core_05_band_oversight.md#auditability).
 - Hạ nguồn: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*Làn phân tách chức năng*); [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*Vai trò được cho phép và chuỗi trách nhiệm giải trình*); hồ sơ Chương Tám và Chương Chín.
-- Đọc cùng: [Hiến chương](../../core_05.040_band_continuity.md) và [Chương Mười Ba §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
+- Đọc cùng: [Hiến chương](../../core_03.000_definitions_home.md#continuity-band) và [Chương Mười Ba §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -352,7 +352,7 @@ Nhật ký cho biết ai đã làm gì, nhưng tự chúng không chứng minh r
 
 - Thượng nguồn: từ [§1](#1-purpose-scope-and-owner-boundary) đến [§8](#8-act-records-and-attributable-handoffs).
 - Hạ nguồn: [Chương Tám](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Chương Chín](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Chương Mười Hai](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Chương Mười Ba](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Đọc cùng: [Ngăn xếp Thẩm quyền và Thứ bậc Nội bộ](../../core_05_band_integrative.md#owner-non-relocation) và [danh mục chủ thể phụ trách trong Lời mở đầu](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- Đọc cùng: [Ngăn xếp Thẩm quyền và Thứ bậc Nội bộ](../../definitions/corpus_and_authority.md#owner-non-relocation) và [danh mục chủ thể phụ trách trong Lời mở đầu](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

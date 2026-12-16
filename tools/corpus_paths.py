@@ -80,7 +80,7 @@ SUBCORE_GLOB = "subcore_*.md"
 
 def subcore_files(root: Path) -> list[str]:
     """Binding subcore files (TIER-PLACE-01): same force as the core, kept at the root."""
-    return [path.name for path in sorted(root.glob(SUBCORE_GLOB)) if path.is_file()]
+    return [path.name for path in sorted(root.glob(SUBCORE_GLOB)) if path.is_file()] + [path.relative_to(root).as_posix() for path in sorted((root / "definitions").glob("*.md")) if path.is_file()]
 
 
 def binding_corpus_scope(root: Path, *, include_support_docs: bool = False) -> list[str]:

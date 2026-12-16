@@ -155,9 +155,9 @@ flowchart TB
 - [بھروسہ](../../core_05.040_band_continuity.md#trust) · [اے](../../core_05.040_band_continuity.md#trust) · [ایم](../../core_05.040_band_continuity.md#trust-a) · [اے](../../core_05.040_band_continuity.md#trust-a) · [سی](../../core_05.040_band_continuity.md#trust-c)
 - [امانت داری](../../core_05.040_band_continuity.md#trustworthiness) · [اے](../../core_05.040_band_continuity.md#trustworthiness) · [ایم](../../core_05.040_band_continuity.md#trustworthiness-a) · [اے](../../core_05.040_band_continuity.md#trustworthiness-a) · [سی](../../core_05.040_band_continuity.md#trustworthiness-c)
 - [خطرہ](../../core_05.040_band_continuity.md#risk) · [اے](../../core_05.040_band_continuity.md#risk) · [ایم](../../core_05.040_band_continuity.md#risk-a) · [اے](../../core_05.040_band_continuity.md#risk-a) · [سی](../../core_05.040_band_continuity.md#risk-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
-- [نیک نیتی](../../core_05.035_band_accountability.md#good-faith) · [اے](../../core_05.035_band_accountability.md#good-faith) · [ایم](../../core_05.035_band_accountability.md#good-faith-a) · [اے](../../core_05.035_band_accountability.md#good-faith-a) · [سی](../../core_05.035_band_accountability.md#good-faith-c)
-- [محفوظ رپورٹنگ (وسل بلونگ)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [اے](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [ایم](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [اے](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [سی](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
+- [نیک نیتی](../../definitions/truth_and_publication.md#good-faith) · [اے](../../definitions/truth_and_publication.md#good-faith) · [ایم](../../definitions/truth_and_publication.md#good-faith-a) · [اے](../../definitions/truth_and_publication.md#good-faith-a) · [سی](../../definitions/truth_and_publication.md#good-faith-c)
+- [محفوظ رپورٹنگ (وسل بلونگ)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [اے](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [ایم](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [اے](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [سی](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -201,9 +201,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [ازالہ اور تدارک](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [اے](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ایم](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [اے](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [سی](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [علاج کا نظام](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [اے](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [ایم](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [اے](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [سی](../../core_05.035_band_accountability.md#remedy-system-constitutional-c)
-- [بروقت حل](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [اے](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [ایم](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [اے](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [سی](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
+- [ازالہ اور تدارک](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [اے](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ایم](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [اے](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [سی](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [علاج کا نظام](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [اے](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [ایم](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [اے](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [سی](../../definitions/accountability_and_redress.md#remedy-system-constitutional-c)
+- [بروقت حل](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [اے](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ایم](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [اے](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [سی](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -219,7 +219,7 @@ flowchart TB
   - متناسب علاج.
 
   مادی اثرات کا ازالہ اور تدارک اس کے زیر انتظام ہے۔ **پانچواں باب** آزاد تعریفیں (*تعاون اور تدارک*)۔
-- **علاج کے نظام کی استحکام:** ازالہ ایک حقیقی کی ضرورت ہے [علاج کا نظام](../../core_05.035_band_accountability.md#remedy-system-constitutional) - پائیدار ادارہ جاتی صلاحیت، کاغذی علاج کا راستہ نہیں - ذمہ داروں کی طرف سے تصحیح کے اخراجات کے ساتھ، جیسا کہ [باب اول §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*تصحیح اور علاج*) کی ضرورت ہے۔
+- **علاج کے نظام کی استحکام:** ازالہ ایک حقیقی کی ضرورت ہے [علاج کا نظام](../../definitions/accountability_and_redress.md#remedy-system-constitutional) - پائیدار ادارہ جاتی صلاحیت، کاغذی علاج کا راستہ نہیں - ذمہ داروں کی طرف سے تصحیح کے اخراجات کے ساتھ، جیسا کہ [باب اول §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*تصحیح اور علاج*) کی ضرورت ہے۔
 - **بروقت ازالہ:** عملی رسائی میں شامل ہیں:
   - وقت کی پابندی؛
   - اعتراف؛ اور
@@ -240,7 +240,7 @@ flowchart TB
 
 - [بھروسہ](../../core_05.040_band_continuity.md#trust) · [اے](../../core_05.040_band_continuity.md#trust) · [ایم](../../core_05.040_band_continuity.md#trust-a) · [اے](../../core_05.040_band_continuity.md#trust-a) · [سی](../../core_05.040_band_continuity.md#trust-c)
 - [امانت داری](../../core_05.040_band_continuity.md#trustworthiness) · [اے](../../core_05.040_band_continuity.md#trustworthiness) · [ایم](../../core_05.040_band_continuity.md#trustworthiness-a) · [اے](../../core_05.040_band_continuity.md#trustworthiness-a) · [سی](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [سچائی (آئینی رکاوٹ)](core_05_band_oversight.md#سچائی-آئینی-پابندی) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ایم](core_05_band_oversight.md#truth-constitutional-constraint-a) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-a) · [سی](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [سچائی (آئینی رکاوٹ)](definitions/truth_and_publication.md#سچائی-آئینی-پابندی) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ایم](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [سی](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -269,9 +269,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [ترغیباتی صف بندی](core_05_band_integrative.md#محرکات-کی-ہم-آہنگی) · [اے](core_05_band_integrative.md#محرکات-کی-ہم-آہنگی) · [ایم](core_05_band_integrative.md#incentive-alignment-a) · [اے](core_05_band_integrative.md#incentive-alignment-a) · [سی](core_05_band_integrative.md#incentive-alignment-c)
+- [ترغیباتی صف بندی](definitions/markets_incentives_innovation.md#محرکات-کی-ہم-آہنگی) · [اے](definitions/markets_incentives_innovation.md#محرکات-کی-ہم-آہنگی) · [ایم](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [اے](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [سی](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [امانت داری](../../core_05.040_band_continuity.md#trustworthiness) · [اے](../../core_05.040_band_continuity.md#trustworthiness) · [ایم](../../core_05.040_band_continuity.md#trustworthiness-a) · [اے](../../core_05.040_band_continuity.md#trustworthiness-a) · [سی](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [بامعنی ایجنسی](../../core_05.055_band_participation.md#meaningful-agency) · [اے](../../core_05.055_band_participation.md#meaningful-agency) · [ایم](../../core_05.055_band_participation.md#meaningful-agency-a) · [اے](../../core_05.055_band_participation.md#meaningful-agency-a) · [سی](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [بامعنی ایجنسی](../../definitions/agency_consent_expression.md#meaningful-agency) · [اے](../../definitions/agency_consent_expression.md#meaningful-agency) · [ایم](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [اے](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [سی](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -318,10 +318,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [سچائی (آئینی رکاوٹ)](core_05_band_oversight.md#سچائی-آئینی-پابندی) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ایم](core_05_band_oversight.md#truth-constitutional-constraint-a) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-a) · [سی](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
-- [ضرورت](../../core_05.035_band_accountability.md#necessity) · [اے](../../core_05.035_band_accountability.md#necessity) · [ایم](../../core_05.035_band_accountability.md#necessity-a) · [اے](../../core_05.035_band_accountability.md#necessity-a) · [سی](../../core_05.035_band_accountability.md#necessity-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [اے](../../core_05.035_band_accountability.md#proportionality) · [ایم](../../core_05.035_band_accountability.md#proportionality-a) · [اے](../../core_05.035_band_accountability.md#proportionality-a) · [سی](../../core_05.035_band_accountability.md#proportionality-c)
+- [سچائی (آئینی رکاوٹ)](definitions/truth_and_publication.md#سچائی-آئینی-پابندی) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ایم](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [سی](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
+- [ضرورت](../../definitions/harm_and_proportionality.md#necessity) · [اے](../../definitions/harm_and_proportionality.md#necessity) · [ایم](../../definitions/harm_and_proportionality.md#necessity-a) · [اے](../../definitions/harm_and_proportionality.md#necessity-a) · [سی](../../definitions/harm_and_proportionality.md#necessity-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [اے](../../definitions/harm_and_proportionality.md#proportionality) · [ایم](../../definitions/harm_and_proportionality.md#proportionality-a) · [اے](../../definitions/harm_and_proportionality.md#proportionality-a) · [سی](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -372,8 +372,8 @@ flowchart TB
 - [خود شفا یابی](../../core_05.040_band_continuity.md#self-healing-constitutional) · [اے](../../core_05.040_band_continuity.md#self-healing-constitutional) · [ایم](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [اے](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [سی](../../core_05.040_band_continuity.md#self-healing-constitutional-c)
 - [Reversibility](../../core_05.040_band_continuity.md#reversibility-constitutional) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ایم](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [سی](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [کاسکیڈنگ ناکامی۔](../../core_05.040_band_continuity.md#cascading-failure) · [اے](../../core_05.040_band_continuity.md#cascading-failure) · [ایم](../../core_05.040_band_continuity.md#cascading-failure-a) · [اے](../../core_05.040_band_continuity.md#cascading-failure-a) · [سی](../../core_05.040_band_continuity.md#cascading-failure-c)
-- [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) · [اے](core_05_band_oversight.md#آڈٹ-پذیری) · [ایم](core_05_band_oversight.md#auditability-a) · [اے](core_05_band_oversight.md#auditability-a) · [سی](core_05_band_oversight.md#auditability-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
+- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [اے](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [ایم](definitions/transparency_and_audit.md#auditability-a) · [اے](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
 - [قابل گریز بوجھ](../../core_05.040_band_continuity.md#avoidable-burden) · [اے](../../core_05.040_band_continuity.md#avoidable-burden) · [ایم](../../core_05.040_band_continuity.md#avoidable-burden-a) · [اے](../../core_05.040_band_continuity.md#avoidable-burden-a) · [سی](../../core_05.040_band_continuity.md#avoidable-burden-c)
 
 </details>
@@ -387,19 +387,19 @@ flowchart TB
 - **اس کی کیا ضرورت ہے:** اس آرٹیکل میں شامل ہر نظام کو ناکامیوں سے بازیافت کرنے کے قابل ہونا چاہئے۔ کسی نظام کا جتنا زیادہ اثر ہوتا ہے، دوسرے اس پر اتنا ہی زیادہ انحصار کرتے ہیں، اور یہ جتنا زیادہ خطرہ ہوتا ہے، اس کی بحالی اتنی ہی مضبوط ہونی چاہیے۔ یہ مندرجہ ذیل ہے [**10 لچک اور خود شفا بخش ڈیزائن**](core_01_a_values_principles.md#10-resilience-and-self-healing-design) میں **پہلا باب** اور [**خود علاج**](../../core_05.040_band_continuity.md#self-healing-constitutional) میں **پانچواں باب**.
   - ریکوری کو کیسے بنایا جانا چاہیے اس کے تفصیلی تکنیکی اصول نفاذ کے متن میں ہیں: [**CS-5**](../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*ڈیزائن، جانچ، تصدیق، اور تعیناتی*) [**CS-8**](../../corpus_systems/cs_06.325_adaptive_sustainability_ecosystem_resilience.md) (*انکولی پائیداری اور ماحولیاتی نظام کی لچک*)، اور [**CS-12**](../../corpus_systems/cs_06.330_decentralized_continuity_partition_resilience.md) (*وکندریقرت تسلسل اور تقسیم کی لچک*)۔
   - وہ نفاذ کا متن تفصیل میں اضافہ کر سکتا ہے، لیکن یہ اس آرٹیکل کو کمزور نہیں کر سکتا۔
-- **بروقت مسائل کا نوٹس لیں:** نظام کو ریکارڈ رکھنے کے معیار کو پورا کرنے کے لیے خرابیوں، سست رویوں، جزوی خرابیوں، اور آئینی حدود کی خلاف ورزیوں کو فوری طور پر، اور بظاہر کافی حد تک تلاش کرنا چاہیے۔ **آرٹیکل XVI-A** (*آڈیٹیبلٹی اور قابل مشاہدہ ثبوت*)[آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری))۔ یہ بحالی کے عمل پر لاگو ہوتا ہے، نہ صرف عام آپریشن پر۔
+- **بروقت مسائل کا نوٹس لیں:** نظام کو ریکارڈ رکھنے کے معیار کو پورا کرنے کے لیے خرابیوں، سست رویوں، جزوی خرابیوں، اور آئینی حدود کی خلاف ورزیوں کو فوری طور پر، اور بظاہر کافی حد تک تلاش کرنا چاہیے۔ **آرٹیکل XVI-A** (*آڈیٹیبلٹی اور قابل مشاہدہ ثبوت*)[آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری))۔ یہ بحالی کے عمل پر لاگو ہوتا ہے، نہ صرف عام آپریشن پر۔
 - **نقصانات کو برقرار رکھیں:** بحالی کو محدود کرنا چاہیے کہ ناکامی کس حد تک پھیلتی ہے۔ بحالی کے دوران، نظام کو یہ نہیں کرنا چاہیے:
   - ناکامی کو دوسرے حصوں یا دوسرے سسٹمز پر منتقل کریں (دیکھیں۔ [کاسکیڈنگ ناکامی۔](../../core_05.040_band_continuity.md#cascading-failure));
   - ذخیرہ شدہ ڈیٹا، اسناد، ذمہ داریاں، یا ترتیبات کو تبدیل کریں جن کا تعلق جذبات، آپریٹرز، یا دوسرے سسٹمز سے ہے **باہر** جس علاقے کو اس نے ٹوٹا ہوا اور مرمت کے تحت قرار دیا ہے۔
-    - صرف ایک استثناء ایک تبدیلی ہے جو ریکارڈ کی جاتی ہے اور اس کا سراغ لگانے کے قابل ہے جس نے اسے بنایا ہے۔ **آرٹیکل XVI-A** (*آڈیٹیبلٹی اور قابل مشاہدہ ثبوت*)[آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری)) اور یہ کہ، جہاں دوسرے مادی طور پر متاثر ہوتے ہیں، متناسب نوٹس، اجازت، یا ایک ہینڈ آف کے ساتھ آتا ہے جس کو وہ چیلنج کر سکتے ہیں۔ **چھٹا باب**;
+    - صرف ایک استثناء ایک تبدیلی ہے جو ریکارڈ کی جاتی ہے اور اس کا سراغ لگانے کے قابل ہے جس نے اسے بنایا ہے۔ **آرٹیکل XVI-A** (*آڈیٹیبلٹی اور قابل مشاہدہ ثبوت*)[آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری)) اور یہ کہ، جہاں دوسرے مادی طور پر متاثر ہوتے ہیں، متناسب نوٹس، اجازت، یا ایک ہینڈ آف کے ساتھ آتا ہے جس کو وہ چیلنج کر سکتے ہیں۔ **چھٹا باب**;
   - اس کے اپنے اختیار کو بڑھانا — اس کی اجازت، رسائی، یا اس کے لیے کیے جانے والے اقدامات کی حد — اس سے آگے جو اس نے ناکامی سے پہلے رکھی تھی۔
 - **جب یقین نہ ہو تو محفوظ طریقے سے ناکام ہو جائیں:** اگر یہ واضح نہیں ہے کہ خود کار طریقے سے مرمت کام کرے گی، تو سسٹم کو چاہیے کہ وہ محفوظ طریقے سے رک جائے، مسئلہ کو الگ تھلگ کرے (قرنطینہ)، یا کسی مرمت کی کوشش کرنے کے بجائے منظم طریقے سے کنٹرول سنبھال لے جو کہ صرف ایک اندازہ ہے۔ جب اختیارات بصورت دیگر برابر ہوں تو، جس کو کالعدم کرنا سب سے آسان ہے، وہ جیت جاتا ہے۔ [Reversibility](../../core_05.040_band_continuity.md#reversibility-constitutional) میں ترجیح **آرٹیکل XXIII-B** (*آڈیٹیبلٹی، چیلنج، اور ریورسبلٹی ترجیح*)۔
 - **کوئی پردہ پوشی نہیں:** خودکار وصولی کے لیے ضروری شواہد کو چھپانا، مٹانا، یا تاخیر نہیں کرنی چاہیے تاکہ یہ معلوم کیا جا سکے کہ ناکامی کیوں ہوئی **آرٹیکل XXIII** (*روٹ کاز اینالیسس اینڈ اڈاپٹیو ریسپانس*)۔
-  - بازیابی کی ہر کارروائی، بازیابی کی ہر کوشش، اور بازیابی کی ہر کوشش جو روک دی گئی تھی یا بلاک کی گئی تھی اس کے تحت خود کو ریکارڈ کیا جانا چاہیے۔ **آرٹیکل XVI-A** (*آڈیٹیبلٹی اور قابل مشاہدہ ثبوت*)، اور ہر ایک کو چیلنج کیا جا سکتا ہے (دیکھیں۔ [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability))۔
+  - بازیابی کی ہر کارروائی، بازیابی کی ہر کوشش، اور بازیابی کی ہر کوشش جو روک دی گئی تھی یا بلاک کی گئی تھی اس کے تحت خود کو ریکارڈ کیا جانا چاہیے۔ **آرٹیکل XVI-A** (*آڈیٹیبلٹی اور قابل مشاہدہ ثبوت*)، اور ہر ایک کو چیلنج کیا جا سکتا ہے (دیکھیں۔ [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability))۔
 - **حقوق ایک کم موڈ میں محفوظ رہتے ہیں:** جب کوئی سسٹم کم یا بیک اپ موڈ میں چل رہا ہو، تب بھی اسے حفاظت کرنا چاہیے۔ **چھٹا باب** حقوق کی منزل۔ اگر یہ نہیں کر سکتا، تو اسے خاموشی سے ان تحفظات کو کم کرنے کے بجائے کھلے عام مسئلہ کو بڑھانا چاہیے۔
   - خاموشی سے "خود شفا یابی" کے نام پر حقوق کی منزل کے تحفظات کو کمزور کرنا اس آئین کی خلاف ورزی ہے۔ اس طرح کے معاملات زیربحث آتے ہیں۔ **آرٹیکل XIII-C** (*جھوٹے اعتماد کی ممانعت اور گمراہ کن اعتبار*) (جھوٹے اعتماد کی ممانعت) اور **آرٹیکل XXVII** (*Transition Governance, Continuity, and Re-baselining*) (ٹرانزیشن گورننس)۔
 - **اپنے طور پر کام کرنے والے سسٹمز کی حدود:** جب اعلی خود مختاری کا نظام خود کو ٹھیک کرتا ہے، **آرٹیکل XIII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) لاگو ہوتا ہے۔
-  - بازیافت کرنے کی طاقت کبھی بھی کسی کے چیلنج کرنے کے حق کو حاصل کرنے کے لئے استعمال نہیں ہوسکتی ہے (دیکھیں۔ [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability)) کے تحت چیلنجز **آرٹیکل XIII-A** (*اعتماد اور قابل اعتمادی کی بنیاد*)، یا اس کے تحت آزادانہ جانچ پڑتال **آرٹیکل XVI** (*آڈٹ، شفافیت، اور آزاد تصدیق*)۔
+  - بازیافت کرنے کی طاقت کبھی بھی کسی کے چیلنج کرنے کے حق کو حاصل کرنے کے لئے استعمال نہیں ہوسکتی ہے (دیکھیں۔ [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability)) کے تحت چیلنجز **آرٹیکل XIII-A** (*اعتماد اور قابل اعتمادی کی بنیاد*)، یا اس کے تحت آزادانہ جانچ پڑتال **آرٹیکل XVI** (*آڈٹ، شفافیت، اور آزاد تصدیق*)۔
 - **ایک حل ایک حل نہیں ہے:** اگر خودکار بحالی سے نظام دوبارہ چلتا ہے لیکن معلوم خرابی اب بھی برقرار ہے، تو نظام کی حیثیت عارضی ہے، حتمی نہیں۔ اسے لے جانا چاہئے:
   - کے تحت بنیادی وجہ تلاش کرنے کے لئے ایک کھلا فرض **آرٹیکل XXIII** (*جڑ کاز کا تجزیہ اور انکولی ردعمل*)؛
   - ایک ظاہر شدہ ٹائم لائن جس کے تحت، عیب کے ٹھیک ہونے کی توقع ہے۔ **آرٹیکل XVI-A** (*آڈیٹیبلٹی اور قابل مشاہدہ ثبوت*)۔
@@ -418,8 +418,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [ضرورت](../../core_05.035_band_accountability.md#necessity) · [اے](../../core_05.035_band_accountability.md#necessity) · [ایم](../../core_05.035_band_accountability.md#necessity-a) · [اے](../../core_05.035_band_accountability.md#necessity-a) · [سی](../../core_05.035_band_accountability.md#necessity-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [اے](../../core_05.035_band_accountability.md#proportionality) · [ایم](../../core_05.035_band_accountability.md#proportionality-a) · [اے](../../core_05.035_band_accountability.md#proportionality-a) · [سی](../../core_05.035_band_accountability.md#proportionality-c)
+- [ضرورت](../../definitions/harm_and_proportionality.md#necessity) · [اے](../../definitions/harm_and_proportionality.md#necessity) · [ایم](../../definitions/harm_and_proportionality.md#necessity-a) · [اے](../../definitions/harm_and_proportionality.md#necessity-a) · [سی](../../definitions/harm_and_proportionality.md#necessity-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [اے](../../definitions/harm_and_proportionality.md#proportionality) · [ایم](../../definitions/harm_and_proportionality.md#proportionality-a) · [اے](../../definitions/harm_and_proportionality.md#proportionality-a) · [سی](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [طاقت کا استعمال](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [اے](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [ایم](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [اے](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [سی](../../core_05.035_band_accountability.md#use-of-force-constitutional-c)
 
 </details>
@@ -469,8 +469,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [ضرورت](../../core_05.035_band_accountability.md#necessity) · [اے](../../core_05.035_band_accountability.md#necessity) · [ایم](../../core_05.035_band_accountability.md#necessity-a) · [اے](../../core_05.035_band_accountability.md#necessity-a) · [سی](../../core_05.035_band_accountability.md#necessity-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [اے](../../core_05.035_band_accountability.md#proportionality) · [ایم](../../core_05.035_band_accountability.md#proportionality-a) · [اے](../../core_05.035_band_accountability.md#proportionality-a) · [سی](../../core_05.035_band_accountability.md#proportionality-c)
+- [ضرورت](../../definitions/harm_and_proportionality.md#necessity) · [اے](../../definitions/harm_and_proportionality.md#necessity) · [ایم](../../definitions/harm_and_proportionality.md#necessity-a) · [اے](../../definitions/harm_and_proportionality.md#necessity-a) · [سی](../../definitions/harm_and_proportionality.md#necessity-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [اے](../../definitions/harm_and_proportionality.md#proportionality) · [ایم](../../definitions/harm_and_proportionality.md#proportionality-a) · [اے](../../definitions/harm_and_proportionality.md#proportionality-a) · [سی](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [محفوظ داخلی ریاستی حدود](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional) · [اے](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional) · [ایم](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [اے](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [سی](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
@@ -515,7 +515,7 @@ flowchart TB
   - مادی طور پر سنگین غیر قانونی طرز عمل کی تحقیقات۔
 - **آزادانہ اجازت:** دخل اندازی کرنے والے خفیہ اقدامات بشمول رازداری کے پابند تفتیشی اقدامات کے لیے قانونی آزادانہ عمل کے ذریعے پیشگی اجازت درکار ہوتی ہے۔
   - استثناء: جہاں آسنن اور مادی نقصان کو روکنے کے لیے فوری کارروائی ضروری ہو اور تاخیر کی اجازت اس مقصد کو ختم کر دے گی۔
-  - ہنگامی استعمال کے لیے فوری پوسٹ ہاک جائزہ، ریکارڈ کے تحفظ کو متحرک کرنا چاہیے۔ [شواہد کا تحفظ](core_05_band_oversight.md#ثبوت-کا-تحفظ)، اور خود کار طریقے سے وقفے سے بروقت دوبارہ اجازت کی عدم موجودگی۔
+  - ہنگامی استعمال کے لیے فوری پوسٹ ہاک جائزہ، ریکارڈ کے تحفظ کو متحرک کرنا چاہیے۔ [شواہد کا تحفظ](definitions/transparency_and_audit.md#ثبوت-کا-تحفظ)، اور خود کار طریقے سے وقفے سے بروقت دوبارہ اجازت کی عدم موجودگی۔
 - **کوئی اینٹی بائی پاس چوری نہیں:** کوئی ادارہ ان آئینی حدود سے بچنے کے لیے درج ذیل میں سے کسی کے ذریعے معلومات حاصل، درخواست، خرید، وصول، لانڈر یا استعمال نہیں کر سکتا جو معلومات کو براہ راست جمع یا اخذ کرنے کی صورت میں لاگو ہوتی:
   - غیر ملکی شراکت دار؛
   - بیچوان
@@ -568,11 +568,11 @@ flowchart TB
 - [بڑے پیمانے پر نقصان پہنچانے والے ہتھیار](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [اے](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [ایم](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [اے](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [سی](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-c)
 - [لڑاکا/غیر جنگی امتیاز](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [اے](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [ایم](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [اے](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [سی](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
 - [احساس غیر خارجی](../../core_05.055_band_participation.md#sentience-non-exclusion) · [اے](../../core_05.055_band_participation.md#sentience-non-exclusion) · [ایم](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [اے](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [سی](../../core_05.055_band_participation.md#sentience-non-exclusion)
-- [ضرورت](../../core_05.035_band_accountability.md#necessity) · [اے](../../core_05.035_band_accountability.md#necessity) · [ایم](../../core_05.035_band_accountability.md#necessity-a) · [اے](../../core_05.035_band_accountability.md#necessity-a) · [سی](../../core_05.035_band_accountability.md#necessity-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [اے](../../core_05.035_band_accountability.md#proportionality) · [ایم](../../core_05.035_band_accountability.md#proportionality-a) · [اے](../../core_05.035_band_accountability.md#proportionality-a) · [سی](../../core_05.035_band_accountability.md#proportionality-c)
-- [محفوظ خصوصیات](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [اے](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [ایم](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [اے](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [سی](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [ضرورت](../../definitions/harm_and_proportionality.md#necessity) · [اے](../../definitions/harm_and_proportionality.md#necessity) · [ایم](../../definitions/harm_and_proportionality.md#necessity-a) · [اے](../../definitions/harm_and_proportionality.md#necessity-a) · [سی](../../definitions/harm_and_proportionality.md#necessity-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [اے](../../definitions/harm_and_proportionality.md#proportionality) · [ایم](../../definitions/harm_and_proportionality.md#proportionality-a) · [اے](../../definitions/harm_and_proportionality.md#proportionality-a) · [سی](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [محفوظ خصوصیات](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [اے](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [ایم](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [اے](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [سی](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [وجودی خطرہ](../../core_05.040_band_continuity.md#existential-risk) · [اے](../../core_05.040_band_continuity.md#existential-risk) · [ایم](../../core_05.040_band_continuity.md#existential-risk-a) · [اے](../../core_05.040_band_continuity.md#existential-risk-a) · [سی](../../core_05.040_band_continuity.md#existential-risk-c)
-- [ازالہ اور تدارک](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [اے](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ایم](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [اے](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [سی](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [ازالہ اور تدارک](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [اے](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ایم](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [اے](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [سی](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -632,9 +632,9 @@ flowchart TB
 
 - [خود مختار مہلک نظام](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [اے](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [ایم](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [اے](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [سی](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-c)
 - [خود مختار جبر کا آلہ](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [اے](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [ایم](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [اے](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [سی](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-c)
-- [زبردستی اور ہیرا پھیری](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [اے](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [ایم](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [اے](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [سی](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [مخالفانہ، اسکیلڈ، اور استحصالی حالات](core_05_band_oversight.md#مخالفانہ-پیمانہ-شدہ-اور-استحصالی-شرائط) · [اے](core_05_band_oversight.md#مخالفانہ-پیمانہ-شدہ-اور-استحصالی-شرائط) · [ایم](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [اے](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [سی](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [سخت جانچ پڑتال](../../core_05.050_band_oversight.md#heightened-scrutiny) · [اے](../../core_05.050_band_oversight.md#heightened-scrutiny) · [ایم](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [اے](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [سی](../../core_05.050_band_oversight.md#heightened-scrutiny-c)
+- [زبردستی اور ہیرا پھیری](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [اے](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [ایم](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [اے](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [سی](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [مخالفانہ، اسکیلڈ، اور استحصالی حالات](definitions/materiality_and_scrutiny.md#مخالفانہ-پیمانہ-شدہ-اور-استحصالی-شرائط) · [اے](definitions/materiality_and_scrutiny.md#مخالفانہ-پیمانہ-شدہ-اور-استحصالی-شرائط) · [ایم](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [اے](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [سی](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
+- [سخت جانچ پڑتال](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [اے](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [ایم](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [اے](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [سی](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
 
 </details>
 
@@ -644,7 +644,7 @@ flowchart TB
 
 یہ آرٹیکل خود مختار مہلک اور زبردستی نظاموں کے لیے اونچی جانچ کی منزل کا تعین کرتا ہے:
 
-- **اونچی جانچ کا فرش:** سسٹم کی دو کلاسیں زیر جائزہ ہیں۔ [سخت جانچ پڑتال](../../core_05.050_band_oversight.md#heightened-scrutiny):
+- **اونچی جانچ کا فرش:** سسٹم کی دو کلاسیں زیر جائزہ ہیں۔ [سخت جانچ پڑتال](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny):
   - **خود مختار مہلک نظام** - ایسے نظام جو ہم عصر، کافی معنی خیز انسانی فیصلے کے بغیر ہدف کو منتخب، مشغول یا مادی طور پر براہ راست نشانہ بناتے ہیں۔
   - **خود مختار جبر کے اوزار** - ایسے نظام جو خود مختار انکولی رویے کے ذریعے جذبات پر زبردستی اثرات کا اطلاق کرتے ہیں، یہاں تک کہ جہاں اثرات غیر مہلک ہوں۔
 
@@ -666,7 +666,7 @@ flowchart TB
 - **جنگی / غیر جنگی نظم و ضبط:** خود مختار مہلک نظام کے ساتھ عمل کرنا ضروری ہے **آرٹیکل XIV-B** (*طاقت کا استعمال، مسلح تصادم، اور فوجی طاقت کی حدود*) *جنگی/غیر جنگی امتیاز*۔
   - ایسے نظام جن کی درجہ بندی کی درستگی، مخالفانہ یا پیمانہ حالات کے تحت مضبوطی، یا ناکامی کے موڈ رویے کو آزادانہ طور پر مطمئن نہیں کرتا **آرٹیکل XIV-B** (*طاقت کا استعمال، مسلح تصادم، اور فوجی طاقت کی حدود*) آپریٹر کے ارادے کی تشکیل سے قطع نظر گولی غیر تعمیل ہے۔
   - **مخالفانہ، اسکیلڈ، اور استحصالی حالات** تشخیص لاگو ہوتا ہے.
-- **وجودی خطرے کا تعامل:** ترازو، صلاحیت کی سطح، یا تعیناتی کے حالات پر خود مختار مہلک نظام مادی طور پر متاثر ہوتے ہیں۔ **آرٹیکل I-D** (*وجود کا خطرہ اور ماحولیاتی بحالی کی صلاحیت*) وجودی خطرے کی جانچ اس پروویژن کے تابع ہے [سب سے زیادہ جانچ پڑتال](../../core_05.050_band_oversight.md#highest-scrutiny).
+- **وجودی خطرے کا تعامل:** ترازو، صلاحیت کی سطح، یا تعیناتی کے حالات پر خود مختار مہلک نظام مادی طور پر متاثر ہوتے ہیں۔ **آرٹیکل I-D** (*وجود کا خطرہ اور ماحولیاتی بحالی کی صلاحیت*) وجودی خطرے کی جانچ اس پروویژن کے تابع ہے [سب سے زیادہ جانچ پڑتال](../../definitions/materiality_and_scrutiny.md#highest-scrutiny).
   - ایسے فریمنگ جو اس طرح کے نظاموں کو عام صلاحیت کی توسیع کے طور پر مانتے ہیں بجائے اس کے کہ **آرٹیکل I-D** (*موجود خطرہ اور ماحولیاتی بحالی کی صلاحیت*) اشیاء غیر موافق ہیں۔
 - **سسٹمز پرت کا تعامل:** آپریشنل درجہ بندی، وشوسنییتا، اور **CS-3 - سسٹم کی درجہ بندی اور ہینڈلنگ** نظام کی پرت تک طبقاتی پیمانے پر گورننس کا راستہ — **آرٹیکل XIII-A** (* وشوسنییتا اور قابل اعتماد بیس لائن*) بیس لائن اور **[corpus_systems.md](../../corpus_systems.md), CS-3 — سسٹم کی درجہ بندی اور ہینڈلنگ**.
   - کے تحت تنازعات حل ہوتے ہیں۔ **باب اول §13.1.5** حقوق کی منزل کو تنگ کیے بغیر (*کم سے کم پابندی والا، وقت کا پابند، اور قابلِ جائزہ پابندی کا اصول*)۔
@@ -686,9 +686,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [Epstemic Integrity](core_05_band_oversight.md#حقائق-کی-دیانت) · [اے](core_05_band_oversight.md#epistemic-integrity-o) · [ایم](core_05_band_oversight.md#epistemic-integrity-a) · [اے](core_05_band_oversight.md#epistemic-integrity-a) · [سی](core_05_band_oversight.md#epistemic-integrity-c)
+- [Epstemic Integrity](definitions/truth_and_publication.md#حقائق-کی-دیانت) · [اے](definitions/truth_and_publication.md#epistemic-integrity-o) · [ایم](definitions/truth_and_publication.md#epistemic-integrity-a) · [اے](definitions/truth_and_publication.md#epistemic-integrity-a) · [سی](definitions/truth_and_publication.md#epistemic-integrity-c)
 - [خود ارادیت](../../core_05.055_band_participation.md#self-determination-constitutional) · [اے](../../core_05.055_band_participation.md#self-determination-constitutional) · [ایم](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [اے](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [سی](../../core_05.055_band_participation.md#self-determination-constitutional-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -696,7 +696,7 @@ flowchart TB
 
 *صاف الفاظ میں: **آرٹیکل XV** (*Info-Sphere Integrity*) معلومات کی سالمیت کے حقوق کی منزل ہے — وہ مشترکہ ماحول جہاں ہم سیکھتے ہیں، ہم آہنگی کرتے ہیں، اور فیصلہ کرتے ہیں کہ ایماندار، جمع، اور چیلنج کے لیے کھلا رہنا چاہیے۔ کوئی بھی حق کی پائپ لائن کا مالک نہیں بنتا۔ درجہ بندی، خلاصے، اور گیٹ کیپرز کو اپنا کام دکھانا ہوتا ہے، اور جب آپ کو معلومات گمراہ کرتی ہیں تو آپ کو دوسرے خیالات کا موازنہ کرنے اور پیچھے دھکیلنے کے قابل ہونا چاہیے۔*
 
-اس آرٹیکل میں کہا گیا ہے۔ **آئینی منزلیں** کے لیے [معلومات کا دائرہ](../../core_05.055_band_participation.md#info-sphere) کے تحت سالمیت [دو آئینی مقاصد](core_00_preamble.md#two-constitutional-aims):
+اس آرٹیکل میں کہا گیا ہے۔ **آئینی منزلیں** کے لیے [معلومات کا دائرہ](../../definitions/privacy_and_information.md#info-sphere) کے تحت سالمیت [دو آئینی مقاصد](core_00_preamble.md#two-constitutional-aims):
 
 - **پھلنا پھولنا:** حساس افراد درست، متعلقہ معلومات تک رسائی حاصل کر سکتے ہیں۔ متبادل تشریحات کا موازنہ کریں؛ اور خود ارادیت کا استعمال کریں بغیر علمی کیپچر کے، تیار کردہ اتفاق رائے، یا اس پر گمراہ کن انحصار کہ جو نظام سچ کے طور پر پیش کرتے ہیں۔
 - **تسلسل:** معلومات کا دائرہ وقت اور پیمانے پر جمع، قابل سماعت، اور لچکدار رہتا ہے — علم کے بنیادی ڈھانچے کو خاموشی سے ثالثی کے واحد نکات پر توجہ مرکوز نہیں کرنی چاہیے، اصلاح کو دبانا نہیں چاہیے، یا مشترکہ ریکارڈ کو انحطاط نہیں کرنا چاہیے جس پر بقا، ہم آہنگی، اور طویل افق کی سرپرستی کا انحصار ہے۔
@@ -710,13 +710,13 @@ flowchart TB
 
 درست، متعلقہ، اور قابل مقابلہ معلومات خود ارادیت، ہم آہنگی، اور حقیقت میں وسائل کی مؤثر تقسیم کی بنیاد ہے۔
 
-[Epstemic Integrity](core_05_band_oversight.md#حقائق-کی-دیانت) ایک حق اور نظام کی وسیع رکاوٹ دونوں کے طور پر کام کرتا ہے۔ جہاں تنازعہ پیدا ہوتا ہے، اس کی مجبوری کا کام ہوتا ہے۔
+[Epstemic Integrity](definitions/truth_and_publication.md#حقائق-کی-دیانت) ایک حق اور نظام کی وسیع رکاوٹ دونوں کے طور پر کام کرتا ہے۔ جہاں تنازعہ پیدا ہوتا ہے، اس کی مجبوری کا کام ہوتا ہے۔
 
 *مضمون پڑوسی:*
 
 - **ایک ساتھ پڑھیں:** **آرٹیکل XIII** (*قابل اعتماد اور قابل اعتماد نظاموں کا حق*) جہاں سسٹم کی پیداوار انحصار کو شکل دیتی ہے۔ **آرٹیکل XVI** (*آڈٹ، شفافیت، اور آزاد تصدیق*) ریکارڈ اور آزاد تصدیق کے لیے؛ **آرٹیکل XV-D** (*سائنسی اشاعت، جائزہ، اور نقل کی سالمیت*) جہاں اشاعت کے دائرہ کار کی سالمیت مادی طور پر منسلک ہے۔
 - **سچائی کی پابندی:** پہلا باب [§5 سچائی](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) اور [علمی انکشاف کی پابندیاں](core_01_b_interaction_interpretation.md#132-علمی-انکشاف-کی-پابندیاں) یہاں ہر ذیلی حصے کو باندھیں۔
-- **درجہ بندی:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — سسٹم کی درجہ بندی اور ہینڈلنگ** کے لیے تفصیلی معلومات کے دائرے کی ذمہ داریوں کو ترازو **کلاس اے**, **کلاس بی**، اور **کلاس سی** نظام [مواد کا اثر](core_05_band_oversight.md#مادی-اثر) درجہ بندی کو متحرک کرتا ہے جہاں کلاس غیر آباد ہے۔
+- **درجہ بندی:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — سسٹم کی درجہ بندی اور ہینڈلنگ** کے لیے تفصیلی معلومات کے دائرے کی ذمہ داریوں کو ترازو **کلاس اے**, **کلاس بی**، اور **کلاس سی** نظام [مواد کا اثر](definitions/materiality_and_scrutiny.md#مادی-اثر) درجہ بندی کو متحرک کرتا ہے جہاں کلاس غیر آباد ہے۔
 
 <a id="article-xv-a-info-sphere-plurality-and-anti-monopoly"></a>
 #### آرٹیکل XV-A: معلوماتی دائرہ کثرتیت اور اجارہ داری مخالف
@@ -730,9 +730,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [سچائی (آئینی رکاوٹ)](core_05_band_oversight.md#سچائی-آئینی-پابندی) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ایم](core_05_band_oversight.md#truth-constitutional-constraint-a) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-a) · [سی](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Epstemic Integrity](core_05_band_oversight.md#حقائق-کی-دیانت) · [اے](core_05_band_oversight.md#epistemic-integrity-o) · [ایم](core_05_band_oversight.md#epistemic-integrity-a) · [اے](core_05_band_oversight.md#epistemic-integrity-a) · [سی](core_05_band_oversight.md#epistemic-integrity-c)
-- [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) · [اے](core_05_band_oversight.md#آڈٹ-پذیری) · [ایم](core_05_band_oversight.md#auditability-a) · [اے](core_05_band_oversight.md#auditability-a) · [سی](core_05_band_oversight.md#auditability-c)
+- [سچائی (آئینی رکاوٹ)](definitions/truth_and_publication.md#سچائی-آئینی-پابندی) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ایم](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [سی](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Epstemic Integrity](definitions/truth_and_publication.md#حقائق-کی-دیانت) · [اے](definitions/truth_and_publication.md#epistemic-integrity-o) · [ایم](definitions/truth_and_publication.md#epistemic-integrity-a) · [اے](definitions/truth_and_publication.md#epistemic-integrity-a) · [سی](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [اے](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [ایم](definitions/transparency_and_audit.md#auditability-a) · [اے](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -752,7 +752,7 @@ flowchart TB
     - مسابقت؛
     - درجہ بندی کے معیار کو نظرانداز کرنے یا ایڈجسٹ کرنے کی متناسب صلاحیت - حفاظت، سلامتی اور نظام کی سالمیت سے مشروط۔
 - **ہنگامی تصفیہ کے اشارے:** قیمتوں، مشکلات، پول کے سائز، یا ہنگامی ادائیگی یا واقعہ کے تصفیہ کے نظام کے تقابلی نتائج کو اپنے طور پر، حق، امکان، یا حقوق، حفاظت، یا حکمرانی کے تعین کی تعمیل کا فیصلہ کرنے کے لیے کافی ثبوت کے طور پر علاج نہیں کیا جانا چاہیے۔
-  - جہاں اس طرح کے اشارے عوامی فیصلوں یا فیصلوں سے آگاہ کرتے ہیں۔ [مواد کا اثر](core_05_band_oversight.md#مادی-اثر)، وہ اس کے تابع رہتے ہیں۔ **باب اول §19.5** (*مستقبل کے دعوے، گیمز آف چانس، اور ایونٹ-کنٹریکٹ مارکیٹس*) **پانچواں باب** (* سچائی (آئینی پابندی)*; *Epstemic Integrity*)، اور اس آرٹیکل میں کہیں اور مسابقت کی ذمہ داریاں۔
+  - جہاں اس طرح کے اشارے عوامی فیصلوں یا فیصلوں سے آگاہ کرتے ہیں۔ [مواد کا اثر](definitions/materiality_and_scrutiny.md#مادی-اثر)، وہ اس کے تابع رہتے ہیں۔ **باب اول §19.5** (*مستقبل کے دعوے، گیمز آف چانس، اور ایونٹ-کنٹریکٹ مارکیٹس*) **پانچواں باب** (* سچائی (آئینی پابندی)*; *Epstemic Integrity*)، اور اس آرٹیکل میں کہیں اور مسابقت کی ذمہ داریاں۔
 <a id="article-xv-b-transparency-auditability-and-contestability"></a>
 #### آرٹیکل XV-B: شفافیت، آڈٹ ایبلٹی، اور مقابلہ کی اہلیت
 <details>
@@ -765,9 +765,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [شفافیت](core_05_band_oversight.md#شفافیت) · [اے](core_05_band_oversight.md#شفافیت) · [ایم](core_05_band_oversight.md#transparency-a) · [اے](core_05_band_oversight.md#transparency-a) · [سی](core_05_band_oversight.md#transparency-c)
-- [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) · [اے](core_05_band_oversight.md#آڈٹ-پذیری) · [ایم](core_05_band_oversight.md#auditability-a) · [اے](core_05_band_oversight.md#auditability-a) · [سی](core_05_band_oversight.md#auditability-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
+- [شفافیت](definitions/transparency_and_audit.md#شفافیت) · [اے](definitions/transparency_and_audit.md#شفافیت) · [ایم](definitions/transparency_and_audit.md#transparency-a) · [اے](definitions/transparency_and_audit.md#transparency-a) · [سی](definitions/transparency_and_audit.md#transparency-c)
+- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [اے](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [ایم](definitions/transparency_and_audit.md#auditability-a) · [اے](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -779,7 +779,7 @@ flowchart TB
 
 - **مستند استفسار اور تشریحی تنوع:** تمام صاحبِ شعور افراد کو مشترکہ معلومات کی متبادل تشریحات کا موازنہ کرنے کا حق حاصل ہے۔
   - تنقیدی علم کے بنیادی ڈھانچے کو تشریحی تنوع کو برقرار رکھنا چاہیے تاکہ متعدد ماڈلز، فریم ورک، اور تجزیاتی طریقے بامعنی طور پر قابل رسائی رہیں۔
-- **شفافیت اور اصل:** تقسیم یا ادارہ جاتی انحصار سے پہلے [مواد کا اثر](core_05_band_oversight.md#مادی-اثر)، مندرجہ ذیل دستاویزی ہونا ضروری ہے:
+- **شفافیت اور اصل:** تقسیم یا ادارہ جاتی انحصار سے پہلے [مواد کا اثر](definitions/materiality_and_scrutiny.md#مادی-اثر)، مندرجہ ذیل دستاویزی ہونا ضروری ہے:
   - مادی ذرائع؛
   - طریقے
   - دائرہ کار
@@ -804,8 +804,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
 - [ایکولوجیکل فوٹ پرنٹ](../../core_05.040_band_continuity.md#ecological-footprint) · [اے](../../core_05.040_band_continuity.md#ecological-footprint) · [ایم](../../core_05.040_band_continuity.md#ecological-footprint-a) · [اے](../../core_05.040_band_continuity.md#ecological-footprint-a) · [سی](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [شفافیت](core_05_band_oversight.md#شفافیت) · [اے](core_05_band_oversight.md#شفافیت) · [ایم](core_05_band_oversight.md#transparency-a) · [اے](core_05_band_oversight.md#transparency-a) · [سی](core_05_band_oversight.md#transparency-c)
-- [سچائی (آئینی رکاوٹ)](core_05_band_oversight.md#سچائی-آئینی-پابندی) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ایم](core_05_band_oversight.md#truth-constitutional-constraint-a) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-a) · [سی](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [شفافیت](definitions/transparency_and_audit.md#شفافیت) · [اے](definitions/transparency_and_audit.md#شفافیت) · [ایم](definitions/transparency_and_audit.md#transparency-a) · [اے](definitions/transparency_and_audit.md#transparency-a) · [سی](definitions/transparency_and_audit.md#transparency-c)
+- [سچائی (آئینی رکاوٹ)](definitions/truth_and_publication.md#سچائی-آئینی-پابندی) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ایم](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [سی](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -839,9 +839,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [سچائی (آئینی رکاوٹ)](core_05_band_oversight.md#سچائی-آئینی-پابندی) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ایم](core_05_band_oversight.md#truth-constitutional-constraint-a) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-a) · [سی](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Epstemic Integrity](core_05_band_oversight.md#حقائق-کی-دیانت) · [اے](core_05_band_oversight.md#epistemic-integrity-o) · [ایم](core_05_band_oversight.md#epistemic-integrity-a) · [اے](core_05_band_oversight.md#epistemic-integrity-a) · [سی](core_05_band_oversight.md#epistemic-integrity-c)
-- [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) · [اے](core_05_band_oversight.md#آڈٹ-پذیری) · [ایم](core_05_band_oversight.md#auditability-a) · [اے](core_05_band_oversight.md#auditability-a) · [سی](core_05_band_oversight.md#auditability-c)
+- [سچائی (آئینی رکاوٹ)](definitions/truth_and_publication.md#سچائی-آئینی-پابندی) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ایم](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [سی](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Epstemic Integrity](definitions/truth_and_publication.md#حقائق-کی-دیانت) · [اے](definitions/truth_and_publication.md#epistemic-integrity-o) · [ایم](definitions/truth_and_publication.md#epistemic-integrity-a) · [اے](definitions/truth_and_publication.md#epistemic-integrity-a) · [سی](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [اے](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [ایم](definitions/transparency_and_audit.md#auditability-a) · [اے](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -869,7 +869,7 @@ flowchart TB
   - طویل مدتی وضاحتی یا پیشین گوئی قابل اعتماد۔
 
   اسے جرنل برانڈ، امپیکٹ فیکٹر پراکسی، یا بند ادارتی حیثیت کو ٹریک نہیں کرنا چاہیے۔
-  - کے ساتھ دعوے کرتا ہے۔ [مواد کا اثر](core_05_band_oversight.md#مادی-اثر) جو پالیسی سے متعلقہ، حفاظت سے متعلقہ، یا انحصار سے متعلق ہیں، انہیں پائیدار ادارہ جاتی احترام حاصل کرنے سے پہلے آزاد نقل، مخالفانہ جائزہ، یا دونوں کے مضبوط قیاس کا سامنا کرنا چاہیے۔
+  - کے ساتھ دعوے کرتا ہے۔ [مواد کا اثر](definitions/materiality_and_scrutiny.md#مادی-اثر) جو پالیسی سے متعلقہ، حفاظت سے متعلقہ، یا انحصار سے متعلق ہیں، انہیں پائیدار ادارہ جاتی احترام حاصل کرنے سے پہلے آزاد نقل، مخالفانہ جائزہ، یا دونوں کے مضبوط قیاس کا سامنا کرنا چاہیے۔
   - نقل، کالعدم نتیجہ، اور تصحیح پر مبنی کام ان شرائط پر قابل اشاعت اور قابل ذکر رہنا چاہیے جو وقار کے اشارے پر منحصر نہ ہوں۔
 - **تصحیح اور مسابقت:** نیک نیتی سے تصحیح، ترمیم اور بالادستی کو چھپانے سے زیادہ آسان رہنا چاہیے۔
   - جائزہ اور ادارتی نظاموں کو قابلِ اعتراض، قابل سماعت، تنازعات سے پاک، اور اہم قبولیت، اصلاح، اور مراجعت کے فیصلوں میں دلیل دینا چاہیے۔
@@ -894,9 +894,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) · [اے](core_05_band_oversight.md#آڈٹ-پذیری) · [ایم](core_05_band_oversight.md#auditability-a) · [اے](core_05_band_oversight.md#auditability-a) · [سی](core_05_band_oversight.md#auditability-c)
-- [شفافیت](core_05_band_oversight.md#شفافیت) · [اے](core_05_band_oversight.md#شفافیت) · [ایم](core_05_band_oversight.md#transparency-a) · [اے](core_05_band_oversight.md#transparency-a) · [سی](core_05_band_oversight.md#transparency-c)
-- [مادیت](core_05_band_oversight.md#مادیت-کا-تعین) · [اے](core_05_band_oversight.md#مادیت-کا-تعین) · [ایم](core_05_band_oversight.md#materiality-determination-a) · [اے](core_05_band_oversight.md#materiality-determination-a) · [سی](core_05_band_oversight.md#materiality-determination-c)
+- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [اے](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [ایم](definitions/transparency_and_audit.md#auditability-a) · [اے](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
+- [شفافیت](definitions/transparency_and_audit.md#شفافیت) · [اے](definitions/transparency_and_audit.md#شفافیت) · [ایم](definitions/transparency_and_audit.md#transparency-a) · [اے](definitions/transparency_and_audit.md#transparency-a) · [سی](definitions/transparency_and_audit.md#transparency-c)
+- [مادیت](definitions/materiality_and_scrutiny.md#مادیت-کا-تعین) · [اے](definitions/materiality_and_scrutiny.md#مادیت-کا-تعین) · [ایم](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [اے](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [سی](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [انحصار](../../core_05.040_band_continuity.md#dependency) · [اے](../../core_05.040_band_continuity.md#dependency) · [ایم](../../core_05.040_band_continuity.md#dependency-a) · [اے](../../core_05.040_band_continuity.md#dependency-a) · [سی](../../core_05.040_band_continuity.md#dependency-c)
 - [خطرہ](../../core_05.040_band_continuity.md#risk) · [اے](../../core_05.040_band_continuity.md#risk) · [ایم](../../core_05.040_band_continuity.md#risk-a) · [اے](../../core_05.040_band_continuity.md#risk-a) · [سی](../../core_05.040_band_continuity.md#risk-c)
 
@@ -918,7 +918,7 @@ flowchart TB
 | پرت | نوکری | مالک | یہ پرت نہیں |
 |---|---|---|---|
 | **1. فرش** | کن کن جذبات پر واجب الادا ہیں: قابل تعمیر آڈٹ، آزاد تصدیق، قابل رسائی چیلنج | یہ آرٹیکل، بشمول XVI-A/XVI-B/XVI-C | عمل نہیں۔ تعریف نہیں۔ ایک اختیار شدہ-عمل درآمد ٹیکسٹ چیک لسٹ نہیں ہے۔ |
-| **2. جائیداد** | تعمیر نو کیا ہے*: باہر کے لوگ دوبارہ تعمیر کر سکتے ہیں اور جانچ سکتے ہیں کہ مادی اوقات، ریاستوں اور سیاق و سباق میں نظام نے کیا کیا۔ [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) (باب پانچ) | حقوق کی منزل نہیں۔ یہ نہیں کہ آڈٹ کیسے/کب چلایا جائے۔ |
+| **2. جائیداد** | تعمیر نو کیا ہے*: باہر کے لوگ دوبارہ تعمیر کر سکتے ہیں اور جانچ سکتے ہیں کہ مادی اوقات، ریاستوں اور سیاق و سباق میں نظام نے کیا کیا۔ [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) (باب پانچ) | حقوق کی منزل نہیں۔ یہ نہیں کہ آڈٹ کیسے/کب چلایا جائے۔ |
 | **3. عمل** | سسٹمز، اداروں اور فورمز کا آڈٹ کیسے اور کب کیا جائے | [CJS-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md) (*آڈٹ عمل گھر*)۔ آپریٹر ملحقہ: [CJS-3.4](../../corpus_joint_structure/cjs_05.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (رسائی کے درجات) [CJS-3.5](../../corpus_joint_structure/cjs_05.110_oversight_operations.md) (دعوی کی جانچ) | سسٹم الائنمنٹ سرٹیفیکیشن نہیں۔ تہوں 1-2 کا متبادل نہیں ہے۔ |
 
 **نویں باب چوتھی تہہ نہیں ہے۔** [سسٹم الائنمنٹ سرٹیفیکیشن](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) ایک بڑا، فورم کے زیر نگرانی عمل ہے۔ **استعمال کرتا ہے** یہ اسٹیک. اسے تہوں 1-2 کو پورا کرنا چاہیے۔ بہن بھائی کے طریقے (درجہ بندی-ریکارڈ آڈٹ، ڈیٹا-قسم-ریکارڈ آڈٹ، دعوی کی تصدیق، مسلسل نگرانی) بھی اسٹیک کا استعمال کرتے ہیں۔ ان میں سے کوئی بھی نیا گھر نہیں ہے۔
@@ -968,7 +968,7 @@ flowchart TB
   - **آرٹیکل XIII-A** (*اعتماد اور اعتماد کی بنیاد*) چیلنج حقوق کے لیے جو آڈٹ سپورٹ کرتا ہے لیکن اس کی جگہ نہیں لیتا؛
   - [باب نو](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) اور [سسٹم الائنمنٹ سرٹیفیکیشن](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) جہاں سیدھ کے ثبوت کو آزادانہ طور پر قابل تصدیق رہنا چاہیے۔
 - **تصدیقی مشینری:** **باب دو سے چار** سپلائی ڈیفینیشن کی سالمیت، بوجھ کی تقسیم، مشاہدے کی اہلیت، اور تصدیقی رسائی جو یہ آرٹیکل رائٹس فلور پرت پر لاگو کرتا ہے۔
-- **درجہ بندی:** کے ساتھ ذمہ داریوں پیمانے [درجہ بندی اسکیلڈ گورننس](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) اور **[corpus_systems.md](../../corpus_systems.md), CS-3 — سسٹم کی درجہ بندی اور ہینڈلنگ**; جہاں کلاس غیر یقینی ہے، حل ہونے تک سب سے زیادہ قابل احترام طبقے پر حکومت کریں۔
+- **درجہ بندی:** کے ساتھ ذمہ داریوں پیمانے [درجہ بندی اسکیلڈ گورننس](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) اور **[corpus_systems.md](../../corpus_systems.md), CS-3 — سسٹم کی درجہ بندی اور ہینڈلنگ**; جہاں کلاس غیر یقینی ہے، حل ہونے تک سب سے زیادہ قابل احترام طبقے پر حکومت کریں۔
 
 <a id="article-xvi-a-auditability-and-observable-evidence"></a>
 #### آرٹیکل XVI-A: قابل سماعت اور قابل مشاہدہ ثبوت
@@ -982,9 +982,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) · [اے](core_05_band_oversight.md#آڈٹ-پذیری) · [ایم](core_05_band_oversight.md#auditability-a) · [اے](core_05_band_oversight.md#auditability-a) · [سی](core_05_band_oversight.md#auditability-c)
-- [احتساب](core_05_apex_accountability_leg.md#accountability) · [اے](core_05_apex_accountability_leg.md#accountability) · [ایم](core_05_apex_accountability_leg.md#accountability-m) · [اے](core_05_apex_accountability_leg.md#accountability-a) · [سی](core_05_apex_accountability_leg.md#accountability-c)
-- [شفافیت](core_05_band_oversight.md#شفافیت) · [اے](core_05_band_oversight.md#شفافیت) · [ایم](core_05_band_oversight.md#transparency-a) · [اے](core_05_band_oversight.md#transparency-a) · [سی](core_05_band_oversight.md#transparency-c)
+- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [اے](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [ایم](definitions/transparency_and_audit.md#auditability-a) · [اے](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
+- [احتساب](definitions/apex_accountability_leg.md#accountability) · [اے](definitions/apex_accountability_leg.md#accountability) · [ایم](definitions/apex_accountability_leg.md#accountability-m) · [اے](definitions/apex_accountability_leg.md#accountability-a) · [سی](definitions/apex_accountability_leg.md#accountability-c)
+- [شفافیت](definitions/transparency_and_audit.md#شفافیت) · [اے](definitions/transparency_and_audit.md#شفافیت) · [ایم](definitions/transparency_and_audit.md#transparency-a) · [اے](definitions/transparency_and_audit.md#transparency-a) · [سی](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -1008,8 +1008,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [نگرانی](core_05_apex_oversight_leg.md#oversight-constitutional) · [اے](core_05_apex_oversight_leg.md#oversight-constitutional) · [ایم](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [اے](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [سی](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
+- [نگرانی](definitions/apex_oversight_leg.md#oversight-constitutional) · [اے](definitions/apex_oversight_leg.md#oversight-constitutional) · [ایم](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [اے](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [سی](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
 - [سسٹم کیپچر](../../core_05.040_band_continuity.md#system-capture) · [اے](../../core_05.040_band_continuity.md#system-capture) · [ایم](../../core_05.040_band_continuity.md#system-capture-a) · [اے](../../core_05.040_band_continuity.md#system-capture-a) · [سی](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>
@@ -1039,9 +1039,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [آڈٹ ایبلٹی](core_05_band_oversight.md#آڈٹ-پذیری) · [اے](core_05_band_oversight.md#آڈٹ-پذیری) · [ایم](core_05_band_oversight.md#auditability-a) · [اے](core_05_band_oversight.md#auditability-a) · [سی](core_05_band_oversight.md#auditability-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [اے](../../core_05.035_band_accountability.md#proportionality) · [ایم](../../core_05.035_band_accountability.md#proportionality-a) · [اے](../../core_05.035_band_accountability.md#proportionality-a) · [سی](../../core_05.035_band_accountability.md#proportionality-c)
+- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [اے](definitions/transparency_and_audit.md#آڈٹ-پذیری) · [ایم](definitions/transparency_and_audit.md#auditability-a) · [اے](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [اے](../../definitions/harm_and_proportionality.md#proportionality) · [ایم](../../definitions/harm_and_proportionality.md#proportionality-a) · [اے](../../definitions/harm_and_proportionality.md#proportionality-a) · [سی](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1078,12 +1078,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
 - [خطرہ](../../core_05.040_band_continuity.md#risk) · [اے](../../core_05.040_band_continuity.md#risk) · [ایم](../../core_05.040_band_continuity.md#risk-a) · [اے](../../core_05.040_band_continuity.md#risk-a) · [سی](../../core_05.040_band_continuity.md#risk-c)
-- [مادیت](core_05_band_oversight.md#مادیت-کا-تعین) · [اے](core_05_band_oversight.md#مادیت-کا-تعین) · [ایم](core_05_band_oversight.md#materiality-determination-a) · [اے](core_05_band_oversight.md#materiality-determination-a) · [سی](core_05_band_oversight.md#materiality-determination-c)
+- [مادیت](definitions/materiality_and_scrutiny.md#مادیت-کا-تعین) · [اے](definitions/materiality_and_scrutiny.md#مادیت-کا-تعین) · [ایم](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [اے](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [سی](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [انحصار](../../core_05.040_band_continuity.md#dependency) · [اے](../../core_05.040_band_continuity.md#dependency) · [ایم](../../core_05.040_band_continuity.md#dependency-a) · [اے](../../core_05.040_band_continuity.md#dependency-a) · [سی](../../core_05.040_band_continuity.md#dependency-c)
 - [Reversibility](../../core_05.040_band_continuity.md#reversibility-constitutional) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ایم](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [سی](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [حفاظت (آئینی پابندی)](../../core_05.040_band_continuity.md#safety-constraint) · [اے](../../core_05.040_band_continuity.md#safety-constraint) · [ایم](../../core_05.040_band_continuity.md#safety-constraint-a) · [اے](../../core_05.040_band_continuity.md#safety-constraint-a) · [سی](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [Epstemic Integrity](core_05_band_oversight.md#حقائق-کی-دیانت) · [اے](core_05_band_oversight.md#epistemic-integrity-o) · [ایم](core_05_band_oversight.md#epistemic-integrity-a) · [اے](core_05_band_oversight.md#epistemic-integrity-a) · [سی](core_05_band_oversight.md#epistemic-integrity-c)
-- [مقابلہ بازی](../../core_05.035_band_accountability.md#contestability) · [اے](../../core_05.035_band_accountability.md#contestability) · [ایم](../../core_05.035_band_accountability.md#contestability-a) · [اے](../../core_05.035_band_accountability.md#contestability-a) · [سی](../../core_05.035_band_accountability.md#contestability-c)
+- [Epstemic Integrity](definitions/truth_and_publication.md#حقائق-کی-دیانت) · [اے](definitions/truth_and_publication.md#epistemic-integrity-o) · [ایم](definitions/truth_and_publication.md#epistemic-integrity-a) · [اے](definitions/truth_and_publication.md#epistemic-integrity-a) · [سی](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [مقابلہ بازی](../../definitions/accountability_and_redress.md#contestability) · [اے](../../definitions/accountability_and_redress.md#contestability) · [ایم](../../definitions/accountability_and_redress.md#contestability-a) · [اے](../../definitions/accountability_and_redress.md#contestability-a) · [سی](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1093,7 +1093,7 @@ flowchart TB
 
 اس آرٹیکل میں کہا گیا ہے۔ **آئینی منزلیں** سسٹم لائف سائیکل، ماحولیات اور اس کے تحت الٹ جانے کے لیے [دو آئینی مقاصد](core_00_preamble.md#two-constitutional-aims):
 
-- **پھلنا پھولنا:** ڈیزائن، جانچ، تعیناتی، اور تبدیلی میں جذبات کی حفاظت کی جاتی ہے — حفاظت کے ساتھ، [Epstemic Integrity](core_05_band_oversight.md#حقائق-کی-دیانت)، اور چیلنج کے حقوق محفوظ ہیں جیسے جیسے اثر اور انحصار بڑھتا ہے، اور رول بیک، کنٹینمنٹ، یا معاوضہ کی بحالی کے ساتھ جہاں نقصان بصورت دیگر قائم رہے گا۔
+- **پھلنا پھولنا:** ڈیزائن، جانچ، تعیناتی، اور تبدیلی میں جذبات کی حفاظت کی جاتی ہے — حفاظت کے ساتھ، [Epstemic Integrity](definitions/truth_and_publication.md#حقائق-کی-دیانت)، اور چیلنج کے حقوق محفوظ ہیں جیسے جیسے اثر اور انحصار بڑھتا ہے، اور رول بیک، کنٹینمنٹ، یا معاوضہ کی بحالی کے ساتھ جہاں نقصان بصورت دیگر قائم رہے گا۔
 - **تسلسل:** لائف سائیکل ڈسپلن وقت اور پیمانے پر ہوتا ہے — ماحول الگ رہتا ہے، اضافہ دستاویزی اور قابل سماعت رہتا ہے، اور الٹ جانے کی صلاحیت خاموشی سے غائب نہیں ہونی چاہیے کیونکہ سسٹمز کو تبدیل کرنا مشکل ہو جاتا ہے یا مشترکہ انفراسٹرکچر میں زیادہ گہرائی سے سرایت ہو جاتی ہے۔
 
 جائز تعاقب کے ذریعے چلتا ہے [آئینی ٹیٹراڈ](core_00_preamble.md#constitutional-tetrad)تک پیمانہ [مادی داؤ](core_00_preamble.md#material-stake):
@@ -1124,9 +1124,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [درجہ بندی اسکیلڈ گورننس](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](core_05_band_oversight.md#classification-scaled-governance-a) · [اے](core_05_band_oversight.md#classification-scaled-governance-a) · [سی](core_05_band_oversight.md#classification-scaled-governance-c)
+- [درجہ بندی اسکیلڈ گورننس](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [اے](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [سی](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [خطرہ](../../core_05.040_band_continuity.md#risk) · [اے](../../core_05.040_band_continuity.md#risk) · [ایم](../../core_05.040_band_continuity.md#risk-a) · [اے](../../core_05.040_band_continuity.md#risk-a) · [سی](../../core_05.040_band_continuity.md#risk-c)
-- [احتساب](core_05_apex_accountability_leg.md#accountability) · [اے](core_05_apex_accountability_leg.md#accountability) · [ایم](core_05_apex_accountability_leg.md#accountability-m) · [اے](core_05_apex_accountability_leg.md#accountability-a) · [سی](core_05_apex_accountability_leg.md#accountability-c)
+- [احتساب](definitions/apex_accountability_leg.md#accountability) · [اے](definitions/apex_accountability_leg.md#accountability) · [ایم](definitions/apex_accountability_leg.md#accountability-m) · [اے](definitions/apex_accountability_leg.md#accountability-a) · [سی](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1164,7 +1164,7 @@ flowchart TB
 
 - [Reversibility](../../core_05.040_band_continuity.md#reversibility-constitutional) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ایم](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [سی](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [خطرہ](../../core_05.040_band_continuity.md#risk) · [اے](../../core_05.040_band_continuity.md#risk) · [ایم](../../core_05.040_band_continuity.md#risk-a) · [اے](../../core_05.040_band_continuity.md#risk-a) · [سی](../../core_05.040_band_continuity.md#risk-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [اے](../../core_05.035_band_accountability.md#proportionality) · [ایم](../../core_05.035_band_accountability.md#proportionality-a) · [اے](../../core_05.035_band_accountability.md#proportionality-a) · [سی](../../core_05.035_band_accountability.md#proportionality-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [اے](../../definitions/harm_and_proportionality.md#proportionality) · [ایم](../../definitions/harm_and_proportionality.md#proportionality-a) · [اے](../../definitions/harm_and_proportionality.md#proportionality-a) · [سی](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1198,9 +1198,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [سچائی (آئینی رکاوٹ)](core_05_band_oversight.md#سچائی-آئینی-پابندی) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ایم](core_05_band_oversight.md#truth-constitutional-constraint-a) · [اے](core_05_band_oversight.md#truth-constitutional-constraint-a) · [سی](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [درجہ بندی اسکیلڈ گورننس](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](core_05_band_oversight.md#classification-scaled-governance-a) · [اے](core_05_band_oversight.md#classification-scaled-governance-a) · [سی](core_05_band_oversight.md#classification-scaled-governance-c)
-- [احتساب](core_05_apex_accountability_leg.md#accountability) · [اے](core_05_apex_accountability_leg.md#accountability) · [ایم](core_05_apex_accountability_leg.md#accountability-m) · [اے](core_05_apex_accountability_leg.md#accountability-a) · [سی](core_05_apex_accountability_leg.md#accountability-c)
+- [سچائی (آئینی رکاوٹ)](definitions/truth_and_publication.md#سچائی-آئینی-پابندی) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ایم](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [اے](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [سی](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [درجہ بندی اسکیلڈ گورننس](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [اے](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [سی](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [احتساب](definitions/apex_accountability_leg.md#accountability) · [اے](definitions/apex_accountability_leg.md#accountability) · [ایم](definitions/apex_accountability_leg.md#accountability-m) · [اے](definitions/apex_accountability_leg.md#accountability-a) · [سی](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1262,9 +1262,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [درجہ بندی اسکیلڈ گورننس](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](core_05_band_oversight.md#classification-scaled-governance-a) · [اے](core_05_band_oversight.md#classification-scaled-governance-a) · [سی](core_05_band_oversight.md#classification-scaled-governance-c)
+- [درجہ بندی اسکیلڈ گورننس](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [اے](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [سی](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [خطرہ](../../core_05.040_band_continuity.md#risk) · [اے](../../core_05.040_band_continuity.md#risk) · [ایم](../../core_05.040_band_continuity.md#risk-a) · [اے](../../core_05.040_band_continuity.md#risk-a) · [سی](../../core_05.040_band_continuity.md#risk-c)
-- [مواد کا اثر](core_05_band_oversight.md#مادی-اثر) · [اے](core_05_band_oversight.md#مادی-اثر) · [ایم](core_05_band_oversight.md#material-impact-a) · [اے](core_05_band_oversight.md#material-impact-a) · [سی](core_05_band_oversight.md#material-impact-c)
+- [مواد کا اثر](definitions/materiality_and_scrutiny.md#مادی-اثر) · [اے](definitions/materiality_and_scrutiny.md#مادی-اثر) · [ایم](definitions/materiality_and_scrutiny.md#material-impact-a) · [اے](definitions/materiality_and_scrutiny.md#material-impact-a) · [سی](definitions/materiality_and_scrutiny.md#material-impact-c)
 
 </details>
 
@@ -1295,7 +1295,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [رضامندی](../../core_05.055_band_participation.md#consent-constitutional) · [اے](../../core_05.055_band_participation.md#consent-constitutional) · [ایم](../../core_05.055_band_participation.md#consent-constitutional-a) · [اے](../../core_05.055_band_participation.md#consent-constitutional-a) · [سی](../../core_05.055_band_participation.md#consent-constitutional-c)
+- [رضامندی](../../definitions/agency_consent_expression.md#consent-constitutional) · [اے](../../definitions/agency_consent_expression.md#consent-constitutional) · [ایم](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [اے](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [سی](../../definitions/agency_consent_expression.md#consent-constitutional-c)
 - [خطرہ](../../core_05.040_band_continuity.md#risk) · [اے](../../core_05.040_band_continuity.md#risk) · [ایم](../../core_05.040_band_continuity.md#risk-a) · [اے](../../core_05.040_band_continuity.md#risk-a) · [سی](../../core_05.040_band_continuity.md#risk-c)
 - [Reversibility](../../core_05.040_band_continuity.md#reversibility-constitutional) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ایم](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [سی](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1329,7 +1329,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [درجہ بندی اسکیلڈ گورننس](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](core_05_band_oversight.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](core_05_band_oversight.md#classification-scaled-governance-a) · [اے](core_05_band_oversight.md#classification-scaled-governance-a) · [سی](core_05_band_oversight.md#classification-scaled-governance-c)
+- [درجہ بندی اسکیلڈ گورننس](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [اے](definitions/materiality_and_scrutiny.md#درجہ-بندی-کے-مطابق-پیمانہ-شدہ-حکمرانی) · [ایم](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [اے](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [سی](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [انحصار](../../core_05.040_band_continuity.md#dependency) · [اے](../../core_05.040_band_continuity.md#dependency) · [ایم](../../core_05.040_band_continuity.md#dependency-a) · [اے](../../core_05.040_band_continuity.md#dependency-a) · [سی](../../core_05.040_band_continuity.md#dependency-c)
 - [Reversibility](../../core_05.040_band_continuity.md#reversibility-constitutional) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ایم](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [اے](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [سی](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1358,9 +1358,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [انوویشن ریوارڈ اور اینٹی انکلوژر](core_05_band_integrative.md#اختراع-انعام-اور-احاطہ-بندی-مخالف) · [اے](core_05_band_integrative.md#اختراع-انعام-اور-احاطہ-بندی-مخالف) · [ایم](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [اے](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [سی](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [انوویشن ریوارڈ اور اینٹی انکلوژر](definitions/markets_incentives_innovation.md#اختراع-انعام-اور-احاطہ-بندی-مخالف) · [اے](definitions/markets_incentives_innovation.md#اختراع-انعام-اور-احاطہ-بندی-مخالف) · [ایم](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [اے](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [سی](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [سسٹمک لاک ان](../../core_05.040_band_continuity.md#systemic-lock-in) · [اے](../../core_05.040_band_continuity.md#systemic-lock-in) · [ایم](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [اے](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [سی](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [اے](../../core_05.035_band_accountability.md#proportionality) · [ایم](../../core_05.035_band_accountability.md#proportionality-a) · [اے](../../core_05.035_band_accountability.md#proportionality-a) · [سی](../../core_05.035_band_accountability.md#proportionality-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [اے](../../definitions/harm_and_proportionality.md#proportionality) · [ایم](../../definitions/harm_and_proportionality.md#proportionality-a) · [اے](../../definitions/harm_and_proportionality.md#proportionality-a) · [سی](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1443,7 +1443,7 @@ flowchart TB
 
 انعام کے لیے ایسا عوامی انکشاف ضروری ہے جس سے آزادانہ سمجھ، آڈٹ اور دوبارہ تیاری ممکن ہو؛ خفیہ ایجاد کو اخراجی حق نہیں۔ دونوں مدتیں انکشاف سے گنی جائیں: زیادہ سے زیادہ 15 سال خصوصی اختیار، پھر زیادہ سے زیادہ 30 سال تک کھلا لائسنس؛ مالک استعمال روک یا مؤخر نہیں کر سکتا اور صرف LEQU فیس لے سکتا ہے۔ مدت کے بعد استعمال آزاد ہے۔
 
-فیس ایجاد کے تصدیق شدہ آئینی فائدے کے تناسب سے ہو، جسے [عمرانی مساوی اکائیوں (LEQU)](../../core_05.055_band_participation.md#lifespan-equivalent-unit-lequ) میں، باب دہم §7 کے شراکت محور پر ناپا جائے۔
+فیس ایجاد کے تصدیق شدہ آئینی فائدے کے تناسب سے ہو، جسے [عمرانی مساوی اکائیوں (LEQU)](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) میں، باب دہم §7 کے شراکت محور پر ناپا جائے۔
 
 - **وقت کی منصفانہ اجرت:** تصدیق شدہ فائدے کو حساس وقت کی صورت میں شمار کر کے [منصفانہ معاوضے](../../core_05.040_band_continuity.md#fair-compensation) کے مطابق اجرت دی جائے۔ پیداواری صلاحیت کے فائدے میں وہ کام کے گھنٹے شمار ہوں جو صارف بچاتے ہیں یا اضافی پیداواری وقت جو انہیں ملتا ہے؛ دیگر فائدوں میں LEQU کے مطابق عمرانی مساوی وقت شمار ہو۔ ایجاد جتنی زیادہ تصدیق شدہ پیداواری صلاحیت یا بہبود بڑھائے، انعام اتنا زیادہ ہو سکتا ہے۔
 - **فائدے میں حصہ:** صارفین کے پاس فائدے کا حقیقی حصہ رہنا چاہیے؛ فیس تصدیق شدہ فائدے کے نصف سے زیادہ نہیں ہو سکتی۔ حصہ ان تمام حساس افراد کی تعداد بڑھنے کے ساتھ کم ہو جنہیں حقیقتاً فائدہ پہنچتا ہے، صرف لائسنس لینے والوں کی تعداد کے ساتھ نہیں۔ کمی اتنی تیز نہ ہو کہ استعمال پھیلنے پر کل انعام گھٹ جائے۔ فیس لی جائے تو حصہ کم از کم 1% رہے گا، مگر انعام، مشترکہ رسائی، عوامی خرید یا کھلی رسائی کی صورت میں یہ کم از کم لازم نہیں۔

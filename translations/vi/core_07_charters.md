@@ -8,7 +8,7 @@
 > Tập tin này là **một phần của Hiến pháp có tri giác** và là **chỉ ràng buộc với nhau** với số khác `core_*` tập tin được đọc dưới dạng một văn bản. Nó chứa **Chương bảy**: sàn cho các tài liệu phạm vi được công bố của một hệ thống và của một tổ chức: Điều lệ hệ thống và Điều lệ tổ chức. Nó tuân theo Tầng Quyền của Chương Sáu và đi trước [Chương Tám](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), phân chia các ghế bên trong bất kỳ hành động ràng buộc vật chất nào.
 >
 > - **Chủ sở hữu hợp pháp:** khi một hệ thống phải công bố Điều lệ hệ thống và khi một tổ chức phải công bố Điều lệ tổ chức (bắt buộc ở Loại L trở lên, tự nguyện ở Loại P), mỗi điều khoản tối thiểu phải nêu rõ, mỗi thay đổi và được xem xét như thế nào cũng như quá trình hình thành kiểm tra vị thế và tính xác thực của những người nắm giữ các văn phòng được bảo đảm.
-> - **Định nghĩa nhà:** [Điều lệ hệ thống](../../core_05.040_band_continuity.md#system-charter), [Điều lệ tổ chức](../../core_05.040_band_continuity.md#institutional-charter), [Bản đồ vai trò điều lệ](../../core_05.040_band_continuity.md#charter-role-map), [Đảng điều lệ](../../core_05.040_band_continuity.md#chartered-party), Và [Bên điều hành](../../core_05.050_band_oversight.md#operating-party) được định nghĩa trong Chương Năm. Chương này áp dụng chúng và không định nghĩa lại chúng.
+> - **Định nghĩa nhà:** [Điều lệ hệ thống](../../core_05.040_band_continuity.md#system-charter), [Điều lệ tổ chức](../../core_05.040_band_continuity.md#institutional-charter), [Bản đồ vai trò điều lệ](../../core_05.040_band_continuity.md#charter-role-map), [Đảng điều lệ](../../core_05.040_band_continuity.md#chartered-party), Và [Bên điều hành](../../definitions/materiality_and_scrutiny.md#operating-party) được định nghĩa trong Chương Năm. Chương này áp dụng chúng và không định nghĩa lại chúng.
 > - **Chủ thực hiện:** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Mẫu nội dung, rà soát và hình thành của Hệ thống và Điều lệ*) chứa mẫu trường đầy đủ, danh sách kiểm tra đánh giá, quy trình hình thành và mẫu tuyên bố kiểm tra sự hình thành. Nó có thể chặt chẽ hơn và có thể thêm các trường. Nó có thể không thu hẹp chương này. Văn bản của nó chỉ liên kết dưới dạng văn bản triển khai được kết hợp trong phạm vi áp dụng hợp lệ ([Chương 18 §4 Khung thông qua và phạm vi thẩm quyền](../../core_18.000_incorporation.md#4-adoption-framing-and-scope-of-authority)); tầng trong chương này được liên kết dưới dạng văn bản cốt lõi.
 > - **Người tiêu dùng hạ nguồn:** [Chương Tám §5 Vị trí được công bố, vị trí tuyển dụng và sự thay thế](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution) yêu cầu Bản đồ vai trò điều lệ. Chương Chín đọc Điều lệ Hệ thống để biết các phát hiện về phạm vi và ranh giới, và Chương Chín Phần D kiểm tra tuyên bố kiểm tra sự hình thành của một Tổ chức. [Chương Mười §3.7 Quyền lưu giữ và mở hồ sơ](../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority) áp dụng nó cho các hồ sơ thường trực. [Chương mười ba §4.3 Diễn đàn thể chế](../../core_13.000_forum.md#43-institutional-forums) xét xử các tranh chấp về Điều lệ tổ chức.
 >
@@ -39,11 +39,11 @@
   - [Chương mười ba](../../core_13.000_forum.md#chapter-thirteen-forums-and-jurisdiction) (13.000);
   - [Chương mười bốn](../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) (14.000); văn bản thực hiện được chỉ định có tên ở trên.
 - Đọc với:
-  - [Ngăn xếp quyền hạn và hệ thống phân cấp nội bộ](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Ngăn xếp quyền hạn và hệ thống phân cấp nội bộ](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Ranh giới hệ thống](../../core_05.040_band_continuity.md#system-boundaries);
   - [Tính toàn vẹn ranh giới hệ thống](../../core_05.040_band_continuity.md#system-boundary-integrity);
-  - [Tạo hệ thống](../../core_05.055_band_participation.md#system-creation);
-  - [Sáng tạo kinh doanh](../../core_05.055_band_participation.md#business-creation).
+  - [Tạo hệ thống](../../definitions/collective_choice_and_association.md#system-creation);
+  - [Sáng tạo kinh doanh](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -69,10 +69,10 @@ Các chương khác sở hữu các định nghĩa, quy tắc chỗ ngồi, khó
 - Thượng nguồn:
   - [§2](#2-quyền-hình-thành-và-bốn-giới-hạn-hẹp);
   - [cổ phần vật chất](../../core_00.000_preamble.md#material-stake);
-  - [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality); yêu cầu chủ sở hữu mở chương;
+  - [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality); yêu cầu chủ sở hữu mở chương;
   - [Chương Một §18 Quản trị theo Kỷ luật Quản lý](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) (1,015 §18);
-  - [Giám sát](../../core_05.020_apex_oversight_leg.md#oversight-constitutional);
-  - [Trách nhiệm](../../core_05.005_apex_accountability_leg.md#accountability).
+  - [Giám sát](../../definitions/apex_oversight_leg.md#oversight-constitutional);
+  - [Trách nhiệm](../../definitions/apex_accountability_leg.md#accountability).
 - Hạ lưu: [§3](#3-điều-lệ-thể-chế-và-hệ-thống-nào-phải-nêu-rõ); [Chương Chín Phần A §2 Đánh giá lớp hệ thống](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (9,005 §2) (*độ sâu lớp học và chứng chỉ*); [Chương Chín Phần D §12.1 Lớp tổ chức](../../core_09.015_institutional_alignment_certification.md#121-institution-class) (9.020 §12.1) (*lớp của một tổ chức*); **CS-9.305 (*Máy phân loại hệ thống*) và CS-9.310** (*Máy phân loại hệ thống*) cho danh mục lớp.
 - Đọc với:
   - **CI-8.205 §6** (*Mẫu nội dung, rà soát và hình thành của Hệ thống và Điều lệ*);
@@ -89,13 +89,13 @@ Các chương khác sở hữu các định nghĩa, quy tắc chỗ ngồi, khó
 
 - [Điều lệ hệ thống](../../core_05.040_band_continuity.md#system-charter) · [ồ](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [MỘT](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [Điều lệ tổ chức](../../core_05.040_band_continuity.md#institutional-charter) · [ồ](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [MỘT](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [Quản trị theo quy mô phân loại](../../core_05.050_band_oversight.md#classification-scaled-governance) · [ồ](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [MỘT](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [Quản trị theo quy mô phân loại](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [ồ](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [MỘT](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*Nói một cách dễ hiểu: trước khi bất kỳ ai có thể đánh giá liệu một hệ thống hoặc tổ chức có nằm trong giới hạn của nó hay không, các giới hạn phải được viết ra để mọi người có thể đọc được. Một hệ thống có ý nghĩa quan trọng đối với người khác trong bất kỳ lĩnh vực nào trong chín lĩnh vực của [Tính trọng yếu của miền cụ thể](../../core_05.050_band_oversight.md#domain-specific-materiality) cần một Điều lệ hệ thống được xuất bản. Một tổ chức xuất bản một cái phù hợp với hệ thống mà nó chạy. Lớp P là tự nguyện: một vòng tròn may chăn bông cho người tị nạn là mẫu.*
+*Nói một cách dễ hiểu: trước khi bất kỳ ai có thể đánh giá liệu một hệ thống hoặc tổ chức có nằm trong giới hạn của nó hay không, các giới hạn phải được viết ra để mọi người có thể đọc được. Một hệ thống có ý nghĩa quan trọng đối với người khác trong bất kỳ lĩnh vực nào trong chín lĩnh vực của [Tính trọng yếu của miền cụ thể](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) cần một Điều lệ hệ thống được xuất bản. Một tổ chức xuất bản một cái phù hợp với hệ thống mà nó chạy. Lớp P là tự nguyện: một vòng tròn may chăn bông cho người tị nạn là mẫu.*
 
 Điều lệ Hệ thống hoặc Điều lệ Thể chế là phạm vi được công bố của một Bên được cấp phép: họ tuyên bố có thẩm quyền làm gì, không làm gì và ai giữ mỗi ghế khi họ hành động. Đó là phạm vi mà các ghế trong Chương Tám được đặt ra và chứng nhận đó trong Chương Chín phản ánh hoạt động thực tế. Việc Bên điều hành có phải xuất bản một tài liệu hay không tùy thuộc vào lớp của nó: **yêu cầu ở hạng L trở lên, tự nguyện ở hạng P.** Nếu nó phải xuất bản một cái, nó cũng phải giữ nó chính xác.
 
@@ -138,11 +138,11 @@ Tầng lớp của Đảng Hiến chương quyết định việc xuất bản l
 <a id="13-what-class-p-is"></a>
 #### 1.3 Lớp P là gì
 
-Một Bên điều hành chỉ được xếp vào Loại P khi hoạt động của nó vẫn ở dưới mức giới hạn ở mọi lĩnh vực trong số chín lĩnh vực của [Tính trọng yếu của miền cụ thể](../../core_05.050_band_oversight.md#domain-specific-materiality), trong thực tế có nghĩa là các hành động và tác động của nó nằm trong phạm vi của nó [đơn vị tư nhân](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit):
+Một Bên điều hành chỉ được xếp vào Loại P khi hoạt động của nó vẫn ở dưới mức giới hạn ở mọi lĩnh vực trong số chín lĩnh vực của [Tính trọng yếu của miền cụ thể](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality), trong thực tế có nghĩa là các hành động và tác động của nó nằm trong phạm vi của nó [đơn vị tư nhân](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit):
 
 - **Vượt qua một dòng:** Vượt qua ranh giới trong bất kỳ một miền nào sẽ khiến miền đó ít nhất thuộc Loại L dưới **CS-9.305 (*Máy phân loại hệ thống*) và CS-9.310** (*Máy phân loại hệ thống*), bất kể kích thước của nó hoặc tên gọi của nó.
 - **Ở bên dưới mỗi dòng:** Nó vẫn là Lớp P dù có bao nhiêu thành viên.
-- **Những người bên trong:** Lớp P cũng phụ thuộc vào những người bên trong nó. Bất kỳ ai bên trong nhận thấy Bên điều hành vượt quá giới hạn đều có nghĩa vụ báo cáo việc đó và báo cáo sẽ được bảo vệ ([Tính trọng yếu của miền cụ thể](../../core_05.050_band_oversight.md#domain-specific-materiality)).
+- **Những người bên trong:** Lớp P cũng phụ thuộc vào những người bên trong nó. Bất kỳ ai bên trong nhận thấy Bên điều hành vượt quá giới hạn đều có nghĩa vụ báo cáo việc đó và báo cáo sẽ được bảo vệ ([Tính trọng yếu của miền cụ thể](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)).
 
 Tầng bốn chỗ ngồi trong Chương 8 không áp dụng cho các hoạt động của Nhóm điều hành Cấp P, vốn ở bên trong đơn vị riêng của họ, vì vậy một người có máy tính không cần người giữ ghế thứ hai. Mức sàn được áp dụng kể từ ngày Bên điều hành thực hiện [Đạo luật ràng buộc vật chất](../../core_05.035_band_accountability.md#materially-binding-act) mà những người khác phải tuân theo hoặc có thể dựa vào khi đã giải quyết, điều này vượt qua ranh giới trong lĩnh vực quyền lực đối với người khác và khiến nó ít nhất là Loại L.
 
@@ -197,7 +197,7 @@ Các số liệu đến từ **CF-13.445 §3.1** (*Mục tiêu giai đoạn và 
 
 Các cửa sổ hoạt động như thế này:
 
-- **Cửa sổ phản hồi:** Bên được cấp phép phản hồi bên trong cửa sổ phản hồi, đây là mục tiêu tiếp nhận của cấp phù hợp trong **CF-13.445 §3.1** (*Mục tiêu giai đoạn và giới hạn bên ngoài*), được tính từ yêu cầu. Nó xuất bản Điều lệ hệ thống hoặc Điều lệ tổ chức hoặc đưa ra ngày mà nó sẽ xuất bản hoặc chỉ ra ngày mà nó đã xuất bản hoặc trả lời rằng nó nằm dưới mỗi dòng của [Tính trọng yếu của miền cụ thể](../../core_05.050_band_oversight.md#domain-specific-materiality) và đưa ra văn bản cho thấy mục đó yêu cầu.
+- **Cửa sổ phản hồi:** Bên được cấp phép phản hồi bên trong cửa sổ phản hồi, đây là mục tiêu tiếp nhận của cấp phù hợp trong **CF-13.445 §3.1** (*Mục tiêu giai đoạn và giới hạn bên ngoài*), được tính từ yêu cầu. Nó xuất bản Điều lệ hệ thống hoặc Điều lệ tổ chức hoặc đưa ra ngày mà nó sẽ xuất bản hoặc chỉ ra ngày mà nó đã xuất bản hoặc trả lời rằng nó nằm dưới mỗi dòng của [Tính trọng yếu của miền cụ thể](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) và đưa ra văn bản cho thấy mục đó yêu cầu.
 - **Cửa sổ độ phân giải:** Điều lệ hệ thống hoặc Điều lệ tổ chức phải nằm trong cửa sổ giải quyết, đây là giới hạn bên ngoài của cấp phù hợp trong **CF-13.445 §3.1** (*Mục tiêu giai đoạn và giới hạn bên ngoài*), được tính từ yêu cầu, với câu lệnh kiểm tra sự hình thành đi kèm với nó ([§5 Kiểm tra đội hình: Vị thế và tính xác thực của người giữ chức vụ](#5-kiểm-tra-đội-hình-vị-thế-và-tính-xác-thực-của-người-giữ-chức-vụ)). Một Bên được điều lệ không có ghế độc lập vẫn nộp tuyên bố như một tuyên bố kèm theo bằng chứng của mình, như phần đó cung cấp.
 - **Bên điều hành cho biết nó nằm dưới dòng:** Yêu cầu sau đó cũng là một thách thức phân loại trên tuyến đường trong mục nhập đó *Lộ trình thử thách*:
   - **Chạy cửa sổ:** Cửa sổ độ phân giải tiếp tục chạy trong khi thử thách đang chờ xử lý.
@@ -286,7 +286,7 @@ flowchart TB
 - Thượng nguồn: [§1](#1-khi-nào-cần-có-điều-lệ-hệ-thống-và-thể-chế); [Điều XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Hình thành thể chế và sáng tạo doanh nghiệp*).
 - Hạ lưu: [§1 Khi cần có Điều lệ Hệ thống và Thể chế](#1-khi-nào-cần-có-điều-lệ-hệ-thống-và-thể-chế); [§5 Kiểm tra đội hình: Vị thế và tính xác thực của người giữ chức vụ](#5-kiểm-tra-đội-hình-vị-thế-và-tính-xác-thực-của-người-giữ-chức-vụ).
 - Đọc với:
-  - [Giữ tạm thời](../../core_05.035_band_accountability.md#interim-hold);
+  - [Giữ tạm thời](../../definitions/accountability_and_redress.md#interim-hold);
   - [Chương Mười một §4.2 Phòng ngừa - ổ khóa đứng chung](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks) (11.000 §4.2);
   - [Chương Mười Một §5.5 Khóa đặc biệt](../../core_11.000_standing_integration.md#55-special-locks) (11.000 §5,5);
   - [Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway) (13.000 §5).
@@ -308,7 +308,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### 2.1 Quyền thành lập
 
-Bất cứ ai cũng có thể thành lập một hệ thống, tổ chức hoặc doanh nghiệp mới. Quyền đó được quy định trong [Điều XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Hình thành thể chế và sáng tạo doanh nghiệp*). Chương này bổ sung thêm nhiệm vụ tiếp theo. Khi những gì một Bên điều hành làm là quan trọng đối với những bên khác ở bất kỳ lĩnh vực nào trong chín lĩnh vực của [Tính trọng yếu của miền cụ thể](../../core_05.050_band_oversight.md#domain-specific-materiality), nó phải nói trước công chúng những gì nó yêu cầu có thẩm quyền làm ([§1 Khi cần có Điều lệ Hệ thống và Thể chế](#1-khi-nào-cần-có-điều-lệ-hệ-thống-và-thể-chế)). Việc thông qua Điều lệ hệ thống hoặc Điều lệ tổ chức không được hiểu là nhằm thu hẹp quyền đó hoặc bất kỳ sự bảo vệ nào của Tầng quyền.
+Bất cứ ai cũng có thể thành lập một hệ thống, tổ chức hoặc doanh nghiệp mới. Quyền đó được quy định trong [Điều XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Hình thành thể chế và sáng tạo doanh nghiệp*). Chương này bổ sung thêm nhiệm vụ tiếp theo. Khi những gì một Bên điều hành làm là quan trọng đối với những bên khác ở bất kỳ lĩnh vực nào trong chín lĩnh vực của [Tính trọng yếu của miền cụ thể](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality), nó phải nói trước công chúng những gì nó yêu cầu có thẩm quyền làm ([§1 Khi cần có Điều lệ Hệ thống và Thể chế](#1-khi-nào-cần-có-điều-lệ-hệ-thống-và-thể-chế)). Việc thông qua Điều lệ hệ thống hoặc Điều lệ tổ chức không được hiểu là nhằm thu hẹp quyền đó hoặc bất kỳ sự bảo vệ nào của Tầng quyền.
 
 **Ai có quyền hình thành không bao gồm.** Ngoài ba cổng vào [§2.2 Giới hạn đầu tiên: khóa chưa thanh toán đối với người có tri giác](#22-giới-hạn-đầu-tiên-khóa-chưa-thanh-toán-đối-với-một-người-có-tri-giác), [§2.3 Giới hạn thứ hai: tạm dừng các sự kiện đã được xác minh cụ thể](#23-giới-hạn-thứ-hai-tạm-dừng-đối-với-các-sự-kiện-đã-được-xác-minh-cụ-thể), Và [§2.4 Giới hạn thứ ba: khóa đối với chính Bên điều hành](#24-giới-hạn-thứ-ba-khóa-chính-bên-điều-hành), **Điều XI-E** (*Hình thành thể chế và sáng tạo doanh nghiệp*) không bảo vệ:
 
@@ -329,7 +329,7 @@ MỘT [khóa đứng](../../core_11.000_standing_integration.md#42-prevention--g
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 Giới hạn thứ hai: tạm dừng đối với các sự kiện đã được xác minh cụ thể
 
-Giới hạn này áp dụng khi một diễn đàn có thẩm quyền đã ra lệnh [Giữ tạm thời](../../core_05.035_band_accountability.md#interim-hold) dựa trên các sự kiện cụ thể đã được xác minh khiến nhiều khả năng chủ sở hữu đã đi sai mục đích đã nêu của Bên được cấp phép. Chỉ có diễn đàn đó mới có thể đặt hàng ([Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Đảng Hiến chương không thể tự mình quyết định cấm ai đó vào chức vụ, bởi vì điều đó sẽ khiến Đảng này trở thành thẩm phán đối với chính thành viên của mình. Mặt bằng đầy đủ là mặt bằng trong [Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway); dạng viết tắt này không thay thế nó.
+Giới hạn này áp dụng khi một diễn đàn có thẩm quyền đã ra lệnh [Giữ tạm thời](../../definitions/accountability_and_redress.md#interim-hold) dựa trên các sự kiện cụ thể đã được xác minh khiến nhiều khả năng chủ sở hữu đã đi sai mục đích đã nêu của Bên được cấp phép. Chỉ có diễn đàn đó mới có thể đặt hàng ([Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Đảng Hiến chương không thể tự mình quyết định cấm ai đó vào chức vụ, bởi vì điều đó sẽ khiến Đảng này trở thành thẩm phán đối với chính thành viên của mình. Mặt bằng đầy đủ là mặt bằng trong [Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway); dạng viết tắt này không thay thế nó.
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 Giới hạn thứ ba: khóa chính Bên điều hành
@@ -448,7 +448,7 @@ Tiểu mục này nêu những điều mà Điều lệ Hệ thống hoặc Đi�
 Một số phần của Điều lệ Hệ thống hoặc Điều lệ Tổ chức có quy mô phù hợp với cấp độ và một số thì không:
 
 - **Cân gì:** Độ sâu của Điều lệ hệ thống hoặc Điều lệ tổ chức, nhịp độ đánh giá và tính độc lập của thang đánh giá với lớp và [cổ phần vật chất](../../core_00.000_preamble.md#material-stake).
-- **Lớp L:** Điều lệ Hệ thống hoặc Điều lệ Tổ chức đối với hệ thống hoặc tổ chức Loại L có thể ngắn gọn và có thể lưu giữ các hồ sơ đơn giản hơn, trong đó [Quản trị theo quy mô phân loại](../../core_05.050_band_oversight.md#classification-scaled-governance) cho phép. Nó vẫn phải bao gồm mọi mục cần thiết.
+- **Lớp L:** Điều lệ Hệ thống hoặc Điều lệ Tổ chức đối với hệ thống hoặc tổ chức Loại L có thể ngắn gọn và có thể lưu giữ các hồ sơ đơn giản hơn, trong đó [Quản trị theo quy mô phân loại](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) cho phép. Nó vẫn phải bao gồm mọi mục cần thiết.
 - **Đánh giá nhịp độ:** Điều lệ hệ thống hoặc Điều lệ tổ chức không quyết định tần suất xem xét nó. Lớp đặt ra điều đó.
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -674,7 +674,7 @@ Nếu điều gì đó mà không ai có thể lường trước được sẽ k
 - Đọc với:
   - [Dây chuyền kiểm soát vật liệu](../../core_05.035_band_accountability.md#material-control-line);
   - [Kỷ lục thường trực](../../core_05.035_band_accountability.md#standing-record);
-  - [Báo cáo được bảo vệ (Tố giác)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing);
+  - [Báo cáo được bảo vệ (Tố giác)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing);
   - [Chương Một §17.5 Nghĩa vụ chống cự](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist) (1.015 §17.5);
   - **CI-14.205 §2** (*Tiêu chí vai trò, tiêu chuẩn bổ nhiệm và lộ trình loại bỏ*);
   - **CI-8.210** (*Liêm chính xung đột, chống nắm bắt và chống tham nhũng*).
@@ -705,7 +705,7 @@ Việc kiểm tra đội hình xác định những văn phòng mà nó phụ tr
 Trước khi một người có tri giác nhận văn phòng được bảo hiểm, Bên được cấp phép sẽ kiểm tra và ghi lại rằng:
 
 - KHÔNG [khóa đứng](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks) hoặc [khóa đặc biệt](../../core_11.000_standing_integration.md#55-special-locks), bao gồm cả [Cơ quan quản lý khóa thường trực](../../core_11.000_standing_integration.md#55-special-locks), có hiệu lực chặn con đường được đặt tên là văn phòng (cổng khóa nổi bật ở **Điều XI-E** (*Hình thành thể chế và sáng tạo doanh nghiệp*));
-- KHÔNG [Giữ tạm thời](../../core_05.035_band_accountability.md#interim-hold) (**Điều XI-E** (*Hình thành thể chế và sáng tạo doanh nghiệp*)) có hiệu lực đối với người có thẩm quyền cho chức vụ đó;
+- KHÔNG [Giữ tạm thời](../../definitions/accountability_and_redress.md#interim-hold) (**Điều XI-E** (*Hình thành thể chế và sáng tạo doanh nghiệp*)) có hiệu lực đối với người có thẩm quyền cho chức vụ đó;
 - công bố [thanh năng lực](../../core_11.000_standing_integration.md#62-competency-bars-and-clearances) để lộ trình được đặt tên đó được đáp ứng, với sự chứng nhận về năng lực khi lộ trình được đặt tên cần đến nó; Và
 - mỗi xung đột được tiết lộ dưới **CI-8.210** (*Liêm chính xung đột, chống nắm bắt và chống tham nhũng*) và được thông qua bởi một ghế độc lập với chủ sở hữu, và bất kỳ khoảng thời gian cân nhắc nào theo **CI-14.205 §2** (*Tiêu chí vai trò, tiêu chuẩn bổ nhiệm và lộ trình loại bỏ*) được quan sát thấy.
 
@@ -723,7 +723,7 @@ Một văn phòng có mái che là **thật** khi chủ sở hữu của nó n�
 - **Chỉ đạo:** những gì người nắm giữ đã thực hiện một cách có thể xác minh được trong cùng một chức năng, bao gồm hồ sơ đã được xác minh về việc che giấu, trả thù các phóng viên hoặc hủy bỏ cùng một loại séc, và bao gồm cả những gì người nắm giữ đã nói có thể xác minh được theo [§5.5 Người nắm giữ đã nói gì](#55-người-nắm-giữ-đã-nói-gì).
   - Người nắm giữ không có hồ sơ sẽ không có hồ sơ xấu và người sáng lập lần đầu không thể vượt qua cuộc kiểm tra tính xác thực vì thiếu lịch sử.
   - Người nắm giữ không có hồ sơ sẽ không có lịch sử để xem xét, vì vậy quá trình kiểm tra đội hình sẽ xem xét những gì họ cam kết và thực hiện hiện tại. Họ đồng ý bằng văn bản về những giới hạn mà Chartered Party đặt ra đối với những gì họ sẽ không làm. Họ chấp nhận kiểm tra bởi một bên độc lập. Và khi họ không đồng ý với một phát hiện nào đó về mình, họ sẽ sử dụng con đường đó để thách thức nó.
-- **Giọng nói được bảo vệ:** chủ sở hữu có một lộ trình làm việc để từ chối một chỉ dẫn trái pháp luật hoặc vi hiến ([Chương Một §17.5 Nghĩa vụ chống cự](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) và lập báo cáo được bảo vệ khi có nghi ngờ hợp lý về việc không tuân thủ hiến pháp, tổn hại vật chất, sai sót về an toàn hoặc sự thật, tham nhũng, bắt giữ, lạm dụng, trả thù hoặc cản trở việc xem xét cần thiết ([Báo cáo được bảo vệ (Tố giác)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)). Bên được cấp phép không được phạt chủ sở hữu vì sử dụng một trong hai tuyến đường một cách thiện chí.
+- **Giọng nói được bảo vệ:** chủ sở hữu có một lộ trình làm việc để từ chối một chỉ dẫn trái pháp luật hoặc vi hiến ([Chương Một §17.5 Nghĩa vụ chống cự](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) và lập báo cáo được bảo vệ khi có nghi ngờ hợp lý về việc không tuân thủ hiến pháp, tổn hại vật chất, sai sót về an toàn hoặc sự thật, tham nhũng, bắt giữ, lạm dụng, trả thù hoặc cản trở việc xem xét cần thiết ([Báo cáo được bảo vệ (Tố giác)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)). Bên được cấp phép không được phạt chủ sở hữu vì sử dụng một trong hai tuyến đường một cách thiện chí.
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 Việc kiểm tra đội hình có thể sử dụng những gì làm bằng chứng
@@ -749,7 +749,7 @@ Một loại tuyên bố là hành vi và có tính chất chống lại ngườ
 - **Cân nặng:**
   - Đó là bằng chứng về ý định gây tổn hại và không phù hợp với cách đối xử công bằng đối với những người mà Đảng đặc quyền hoặc văn phòng ảnh hưởng.
   - Nó nặng hơn khi văn phòng của người nắm giữ hoặc Đảng Hiến chương trao quyền cho những người khác.
-  - Chỉ một tuyên bố thôi thì không bao giờ đủ cơ sở cho một [Giữ tạm thời](../../core_05.035_band_accountability.md#interim-hold): việc giữ lại cũng cần có sự thật được xác minh độc lập về hành vi, kiểm soát hoặc khen thưởng.
+  - Chỉ một tuyên bố thôi thì không bao giờ đủ cơ sở cho một [Giữ tạm thời](../../definitions/accountability_and_redress.md#interim-hold): việc giữ lại cũng cần có sự thật được xác minh độc lập về hành vi, kiểm soát hoặc khen thưởng.
   - Khi lời nói là một phần cơ sở, nó được thể hiện bằng bằng chứng rõ ràng, được xác minh, những nghi ngờ mở được coi là cơ sở và sự xem xét kỹ lưỡng nhất về điều đó. [**Điều XI-B** (*Sự biểu lộ*)](../../core_06.005_rights_part_b.md#article-xi-b-expression) áp dụng cho các giới hạn dựa trên những gì được nói sẽ được ghi lại là áp dụng.
 - **Những gì không được tính:** Quan điểm cho rằng một nhóm, ý tưởng hoặc tổ chức là sai, những lời chỉ trích gay gắt, bất đồng chính kiến ​​​​hợp pháp, châm biếm, trích dẫn, báo cáo và học thuật không được tính, bởi vì không ai trong số họ tuyên bố hoặc kêu gọi làm tổn hại hoặc đối xử phân biệt đối xử với người khác. Chỉ xúc phạm hoặc bất đồng không có hại ([**Điều XI-G** (*Giao diện thực thi và ranh giới tác hại tập thể*)](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
 - **Làm thế nào nó được tìm thấy:** Tuyên bố phải được xác minh và đọc trong ngữ cảnh. Nó xuất phát từ những gì đã được công khai, từ những gì đã được nói trong hoặc về Đảng Hiến chương hoặc văn phòng, hoặc từ một báo cáo được bảo vệ. Không Bên điều lệ nào có thể giám sát bài phát biểu hoặc hiệp hội riêng tư của người sáng lập hoặc chủ sở hữu để tìm kiếm.
@@ -849,7 +849,7 @@ Việc kiểm tra đội hình được giữ tỷ lệ thuận với những g�
   - **CI-11.210** (*Sự thất bại và giải thể thể chế*);
   - **CI-11.215** (*Trách nhiệm thể chế và các biện pháp trừng phạt*);
   - **CJS-5.125 §15** (*Trách nhiệm giải trình: xem xét cơ cấu, mức độ khẩn cấp khắc phục và các điều khoản tiết lộ*).
-- Đọc với: [Giữ tạm thời](../../core_05.035_band_accountability.md#interim-hold); [Ở lại](../../core_05.035_band_accountability.md#stay); **CI-14.205 §2** (*Tiêu chí vai trò, tiêu chuẩn bổ nhiệm và lộ trình loại bỏ*).
+- Đọc với: [Giữ tạm thời](../../definitions/accountability_and_redress.md#interim-hold); [Ở lại](../../core_05.035_band_accountability.md#stay); **CI-14.205 §2** (*Tiêu chí vai trò, tiêu chuẩn bổ nhiệm và lộ trình loại bỏ*).
 
 </details>
 
@@ -885,7 +885,7 @@ Khi một người không đạt được kiểm tra thường trực:
 Việc kiểm tra thông tin có thể đưa ra các thông tin hỗ trợ cho việc Giữ tạm thời. Chúng được xử lý như sau:
 
 - **Giới thiệu:** Trong trường hợp những dữ kiện đó cụ thể và được xác minh, đồng thời có nhiều khả năng khiến chủ sở hữu đi sai mục đích đã nêu của Bên được cấp phép, Bên được cấp phép sẽ chuyển họ đến diễn đàn có thẩm quyền.
-- **Ai có thể đưa ra lệnh tạm giữ:** Chỉ diễn đàn đó mới có thể đưa ra một [Giữ tạm thời](../../core_05.035_band_accountability.md#interim-hold) dưới [Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)và nó có thể làm như vậy đối với người nắm giữ chức vụ được bảo đảm vào bất kỳ lúc nào chứ không chỉ khi thành lập.
+- **Ai có thể đưa ra lệnh tạm giữ:** Chỉ diễn đàn đó mới có thể đưa ra một [Giữ tạm thời](../../definitions/accountability_and_redress.md#interim-hold) dưới [Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)và nó có thể làm như vậy đối với người nắm giữ chức vụ được bảo đảm vào bất kỳ lúc nào chứ không chỉ khi thành lập.
 - **Không phải lời kêu gọi của Chartered Party:** Đảng Hiến chương không thể tự mình quyết định loại ai đó ra khỏi văn phòng vì nó sẽ phán xét chính thành viên của mình.
 - **Diễn đàn cần gì:** Diễn đàn chỉ có thể đưa ra lệnh tạm giữ nếu thông tin thực tế cụ thể và được xác minh, rủi ro có nhiều khả năng là thực tế hơn là không, thông tin thực tế cho thấy nguy cơ gây tổn hại nghiêm trọng cho người khác hoặc đánh bại sự giám sát của một cơ quan, diễn đàn hoặc chứng nhận, điều đó không thể chờ đợi và biện pháp bảo vệ hẹp hơn sẽ không đủ. Bài kiểm tra đầy đủ đang diễn ra [Chương mười ba §5 Tạm thời giữ lại con đường của một sinh vật có tên](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway).
 
@@ -1019,7 +1019,7 @@ Bên đặc quyền xem xét Điều lệ hệ thống hoặc Điều lệ thể
 
 - **Mức độ thường xuyên:** Theo nhịp độ, lớp học của nó bắt đầu [Chương 13 §6 Giải quyết kịp thời, mức độ trọng yếu và kỷ luật chống chậm trễ](../../core_13.000_forum.md#review-cadence) (*Xem lại nhịp*).
 - **Sớm hơn khi:**
-  - một sự cố nghiêm trọng xảy ra, nghĩa là một sự kiện hoặc một chuỗi sự kiện có liên quan đến nhau, mà tác hại (thực tế hoặc có thể xảy ra) đủ lớn để thay đổi các nghĩa vụ được áp dụng ([Tính trọng yếu](../../core_05.050_band_oversight.md#materiality));
+  - một sự cố nghiêm trọng xảy ra, nghĩa là một sự kiện hoặc một chuỗi sự kiện có liên quan đến nhau, mà tác hại (thực tế hoặc có thể xảy ra) đủ lớn để thay đổi các nghĩa vụ được áp dụng ([Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality));
   - sự phụ thuộc tăng lên;
   - lớp học thay đổi;
   - có một thách thức đáng tin cậy; hoặc
@@ -1037,7 +1037,7 @@ Bên đặc quyền xem xét Điều lệ hệ thống hoặc Điều lệ thể
   - mỗi văn phòng được bảo hiểm vẫn do người có tri giác nắm giữ tên tuyên bố;
   - những người có tri giác có thể hướng dẫn, tài trợ, thay thế hoặc khen thưởng cho mỗi người nắm giữ vẫn là những người mà tuyên bố mô tả;
   - mức lương của mỗi chủ sở hữu và các phần thưởng khác vẫn khớp với những gì tuyên bố mô tả; Và
-  - mỗi chủ sở hữu vẫn có cách để từ chối một chỉ dẫn trái pháp luật hoặc vi hiến ([Chương Một §17.5 Nghĩa vụ chống cự](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) và lập báo cáo được bảo vệ khi có nghi ngờ hợp lý về việc không tuân thủ hiến pháp, tổn hại vật chất, sai sót về an toàn hoặc sự thật, tham nhũng, bắt giữ, lạm dụng, trả thù hoặc cản trở việc xem xét cần thiết ([Báo cáo được bảo vệ (Tố giác)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)).
+  - mỗi chủ sở hữu vẫn có cách để từ chối một chỉ dẫn trái pháp luật hoặc vi hiến ([Chương Một §17.5 Nghĩa vụ chống cự](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) và lập báo cáo được bảo vệ khi có nghi ngờ hợp lý về việc không tuân thủ hiến pháp, tổn hại vật chất, sai sót về an toàn hoặc sự thật, tham nhũng, bắt giữ, lạm dụng, trả thù hoặc cản trở việc xem xét cần thiết ([Báo cáo được bảo vệ (Tố giác)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)).
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 Thêm, gỡ bỏ hoặc hợp nhất Hệ thống

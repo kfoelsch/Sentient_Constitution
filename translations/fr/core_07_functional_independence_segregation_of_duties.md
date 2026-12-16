@@ -23,7 +23,7 @@
 - En amont: [Tétrade constitutionnelle](core_00_preamble.md#constitutional-tetrad) - en particulier **surveillance** et **responsabilité**; [enjeu matériel](core_00_preamble.md#material-stake); [Chapitre un §17.1 Norme de gestion partagée](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard); [Chapitre un §18 Gouvernance dans le cadre de la discipline d'intendance](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Article XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Audit, transparence et vérification indépendante*).
 - Sous-sections : [§1](#1-purpose-scope-and-owner-boundary); [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§6](#6-proportional-scaling-and-merged-hosting); [§7](#7-emergency-and-urgent-action); [§8](#8-act-records-and-attributable-handoffs); [§9](#9-relationship-to-later-processes).
 - En aval: [Chapitre huit](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Chapitre neuf](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Chapitre douze](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Chapitre treize](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); texte de mise en œuvre désigné mentionné ci-dessus.
-- Lire avec : [Chapitre un §19.3 Détection de désalignement](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*détection et examen pluriels*); [Action attribuable](../../core_05.035_band_accountability.md#attributable-action); [Intégrité de l'attribution](../../core_05.035_band_accountability.md#attribution-integrity); [Auditabilité](core_05_band_oversight.md#auditability); [Contestabilité](../../core_05.035_band_accountability.md#contestability); [Proportionnalité](../../core_05.035_band_accountability.md#proportionality).
+- Lire avec : [Chapitre un §19.3 Détection de désalignement](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*détection et examen pluriels*); [Action attribuable](../../definitions/accountability_and_redress.md#attributable-action); [Intégrité de l'attribution](../../definitions/accountability_and_redress.md#attribution-integrity); [Auditabilité](definitions/transparency_and_audit.md#auditability); [Contestabilité](../../definitions/accountability_and_redress.md#contestability); [Proportionnalité](../../definitions/harm_and_proportionality.md#proportionality).
 
 </details>
 
@@ -37,7 +37,7 @@ Le chapitre sept est le titulaire constitutionnel du **socle d'indépendance fon
 <details>
 <summary><strong><span style="color: #2563eb;">Tracer</span></strong></summary>
 
-- En amont : réclamation du titulaire désigné au début du chapitre ; [Chapitre un §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Surveillance](core_05_apex_oversight_leg.md#oversight-constitutional); [Responsabilité](core_05_apex_accountability_leg.md#accountability).
+- En amont : réclamation du titulaire désigné au début du chapitre ; [Chapitre un §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Surveillance](definitions/apex_oversight_leg.md#oversight-constitutional); [Responsabilité](definitions/apex_accountability_leg.md#accountability).
 - En aval: [§2](#2-four-seat-constitutional-requirement) à travers [§9](#9-relationship-to-later-processes); tout processus ultérieur qui produit ou modifie un acte matériellement contraignant.
 - Lire avec : [Chapitre quatre](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) pour le substrat de vérification ; [Article XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*Référence de fiabilité et de fiabilité*) et [Article XIII-B](core_06_rights_part_c.md#article-xiii-b-right-to-redress-and-remedy) (*Droit à réparation et recours*) pour contestation et réparation ; [Article XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Audit, transparence et vérification indépendante*) pour les planchers de droits à vérification indépendante.
 
@@ -45,7 +45,7 @@ Le chapitre sept est le titulaire constitutionnel du **socle d'indépendance fon
 
 <br>
 
-*En termes simples : avant de pouvoir faire confiance à un processus constitutionnel – ou à une décision au niveau des parties prenantes au sein d’un système, d’une institution ou d’un domaine de décision limité –, les emplois qui s’y trouvent doivent être séparés. Ce plancher s'applique à la fois au [Couche de contrat constitutionnel](core_05_band_integrative.md#constitutional-contract-layer) et à [Participation au système des parties prenantes](../../core_05.055_band_participation.md#stakeholder-status-and-weight). Un bureau sensible, un système d’IA, un organisme de parties prenantes ou un représentant cherchant un résultat ne peut pas non plus fournir le contrôle prétendument indépendant, contrôler le dossier officiel de ce contrôle ou décider de sa contestation.*
+*En termes simples : avant de pouvoir faire confiance à un processus constitutionnel – ou à une décision au niveau des parties prenantes au sein d’un système, d’une institution ou d’un domaine de décision limité –, les emplois qui s’y trouvent doivent être séparés. Ce plancher s'applique à la fois au [Couche de contrat constitutionnel](definitions/corpus_and_authority.md#constitutional-contract-layer) et à [Participation au système des parties prenantes](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight). Un bureau sensible, un système d’IA, un organisme de parties prenantes ou un représentant cherchant un résultat ne peut pas non plus fournir le contrôle prétendument indépendant, contrôler le dossier officiel de ce contrôle ou décider de sa contestation.*
 
 Ce chapitre s'applique à chaque [Acte matériellement contraignant](../../core_05.035_band_accountability.md#materially-binding-act), tel que le définit le chapitre cinq, notamment :
 
@@ -220,9 +220,9 @@ Cette réponse relève de l’accomplissement du devoir, et non de l’abandon d
 <details>
 <summary><strong><span style="color: #2563eb;">Tracer</span></strong></summary>
 
-- En amont: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Transparence](core_05_band_oversight.md#transparency); [Auditabilité](core_05_band_oversight.md#auditability).
+- En amont: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Transparence](definitions/transparency_and_audit.md#transparency); [Auditabilité](definitions/transparency_and_audit.md#auditability).
 - En aval: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*Voies de séparation fonctionnelle*); [CI-4.5](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-16205-5-authorized-roles-and-accountability-chains) (*Rôles autorisés et chaînes de responsabilité*); Enregistrements des chapitres huit et neuf.
-- Lire avec : [Charte](../../core_05.040_band_continuity.md) et [Chapitre treize §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
+- Lire avec : [Charte](../../core_03.000_definitions_home.md#continuity-band) et [Chapitre treize §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -248,7 +248,7 @@ La délégation préserve les mêmes limites de siège, les mêmes devoirs de pr
 <details>
 <summary><strong><span style="color: #2563eb;">Tracer</span></strong></summary>
 
-- En amont: [§2](#2-four-seat-constitutional-requirement); [enjeu matériel](core_00_preamble.md#material-stake); [Nécessité](../../core_05.035_band_accountability.md#necessity); [Proportionnalité](../../core_05.035_band_accountability.md#proportionality).
+- En amont: [§2](#2-four-seat-constitutional-requirement); [enjeu matériel](core_00_preamble.md#material-stake); [Nécessité](../../definitions/harm_and_proportionality.md#necessity); [Proportionnalité](../../definitions/harm_and_proportionality.md#proportionality).
 - En aval: [Chapitre neuf §3.7](core_11_standing_assessment.md#59-informal-and-small-scope-records); [CJS-2.4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Dotation en personnel des couloirs et redondance des compétences à l'échelle de la classe*); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*Voies de séparation fonctionnelle*).
 - Lire avec : [Fardeau évitable](../../core_05.040_band_continuity.md#avoidable-burden) et chapitre un [§3.3 Processus anti-dégradation](core_01_a_values_principles.md#33-anti-degrading-process).
 
@@ -281,7 +281,7 @@ Le manque de personnel, la rapidité, la commodité ou la concentration de l'exp
 
 - En amont: [§2](#2-four-seat-constitutional-requirement); [§6](#6-proportional-scaling-and-merged-hosting); [Chapitre Douze §6.1 Mesures d'urgence et charge de continuation](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden); [posture intérimaire par défaut](core_01_b_interaction_interpretation.md#default-interim-posture).
 - En aval : processus d'incident, de confinement, de libération, de continuation et d'examen post-événement dans le texte de mise en œuvre désigné.
-- Lire avec : [Opportunité](core_05_apex_timeliness_leg.md#timeliness-constitutional), [Préservation des preuves](core_05_band_oversight.md#evidence-preservation), et [CI-4.6 Catalogue de sièges — archétypes de processus-rôle et limites opérationnelles](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
+- Lire avec : [Opportunité](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Préservation des preuves](definitions/transparency_and_audit.md#evidence-preservation), et [CI-4.6 Catalogue de sièges — archétypes de processus-rôle et limites opérationnelles](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
 
 </details>
 
@@ -318,7 +318,7 @@ Aucun des éléments suivants ne constitue à lui seul une urgence :
 <details>
 <summary><strong><span style="color: #2563eb;">Tracer</span></strong></summary>
 
-- En amont: [§2](#2-four-seat-constitutional-requirement) à travers [§7](#7-emergency-and-urgent-action); [Acte matériellement contraignant](../../core_05.035_band_accountability.md#materially-binding-act-record); [Action attribuable](../../core_05.035_band_accountability.md#attributable-action); [Intégrité de l'attribution](../../core_05.035_band_accountability.md#attribution-integrity).
+- En amont: [§2](#2-four-seat-constitutional-requirement) à travers [§7](#7-emergency-and-urgent-action); [Acte matériellement contraignant](../../core_05.035_band_accountability.md#materially-binding-act-record); [Action attribuable](../../definitions/accountability_and_redress.md#attributable-action); [Intégrité de l'attribution](../../definitions/accountability_and_redress.md#attribution-integrity).
 - En aval: [CS-4 §10 action attribuable inspectable](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action); [Règles de siège partagé CI-4.6](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules); chaque enregistrement de processus régi par le §8 ; [`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json) (*formulaire de base vérifiable par machine ; support de processus, pas une deuxième définition*).
 - Lire avec : [§4 Acheminement au mauvais siège](#4-wrong-seat-routing) et [Chapitre quatre §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 
@@ -356,7 +356,7 @@ Les journaux indiquent qui a fait quoi, mais ne prouvent pas à eux seuls que l�
 
 - En amont: [§1](#1-purpose-scope-and-owner-boundary) à travers [§8](#8-act-records-and-attributable-handoffs).
 - En aval: [Chapitre huit](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Chapitre neuf](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Chapitre douze](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Chapitre treize](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Lire avec : [Pile d'autorité et hiérarchie interne](core_05_band_integrative.md#owner-non-relocation) et le [Registre des titulaires définis dans le préambule](core_00_preamble.md#4-principles-definitions-and-rights).
+- Lire avec : [Pile d'autorité et hiérarchie interne](definitions/corpus_and_authority.md#owner-non-relocation) et le [Registre des titulaires définis dans le préambule](core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

@@ -30,7 +30,7 @@ Chapter Three is the constitutional owner of **foundational definitions**, inclu
   - [Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
   - [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
   - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](#6-compass-and-definition-map). This chapter is the overview.
+- The [compass](#6-compass-and-definition-map) lists the apex files for the aims, legs and Constitutional Performance, and the topic files that hold the other definitions in full.
 - Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
 - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
 
@@ -69,10 +69,10 @@ Three rules keep every defined term in one place:
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): every sentient can read the same meaning in a term;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): a decision can be held to what its terms actually mean;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): one official meaning gives every review the same yardstick;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): disputes over meaning are settled at the term's home, not reopened in each case;
+    - [Participation](definitions/apex_participation_leg.md#participation): every sentient can read the same meaning in a term;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): a decision can be held to what its terms actually mean;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): one official meaning gives every review the same yardstick;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): disputes over meaning are settled at the term's home, not reopened in each case;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): terms that cannot be stretched protect what sentients need to live well;
     - [Continuity](core_00.000_preamble.md#continuity): meanings that stay fixed keep the whole text stable over time;
@@ -217,26 +217,85 @@ Chapter Three definitions are sorted by the [Two Constitutional Aims](core_00.00
 
 | Aim or leg | Kind | Subcore | File |
 |---|---|---|---|
-| **Accountability** | Tetrad leg | [3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) | [subcore_03.040_apex_accountability_leg.md](subcore_03.040_apex_accountability_leg.md) |
-| **Continuity** | Constitutional aim | [3-E](subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) | [subcore_03.045_apex_continuity_aim.md](subcore_03.045_apex_continuity_aim.md) |
-| **Flourishing** | Constitutional aim | [3-F](subcore_03.050_apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim) | [subcore_03.050_apex_flourishing_aim.md](subcore_03.050_apex_flourishing_aim.md) |
-| **Oversight** | Tetrad leg | [3-G](subcore_03.055_apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg) | [subcore_03.055_apex_oversight_leg.md](subcore_03.055_apex_oversight_leg.md) |
-| **Participation** | Tetrad leg | [3-H](subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](subcore_03.060_apex_participation_leg.md) |
-| **Timeliness** | Tetrad leg | [3-I](subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](subcore_03.065_apex_timeliness_leg.md) |
+| **Accountability** | Tetrad leg | [3-D](definitions/apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) | [definitions/apex_accountability_leg.md](definitions/apex_accountability_leg.md) |
+| **Continuity** | Constitutional aim | [3-E](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) | [definitions/apex_continuity_aim.md](definitions/apex_continuity_aim.md) |
+| **Flourishing** | Constitutional aim | [3-F](definitions/apex_flourishing_aim.md#subcore-3-f-flourishing-constitutional-aim) | [definitions/apex_flourishing_aim.md](definitions/apex_flourishing_aim.md) |
+| **Oversight** | Tetrad leg | [3-G](definitions/apex_oversight_leg.md#subcore-3-g-oversight-tetrad-leg) | [definitions/apex_oversight_leg.md](definitions/apex_oversight_leg.md) |
+| **Participation** | Tetrad leg | [3-H](definitions/apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [definitions/apex_participation_leg.md](definitions/apex_participation_leg.md) |
+| **Timeliness** | Tetrad leg | [3-I](definitions/apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [definitions/apex_timeliness_leg.md](definitions/apex_timeliness_leg.md) |
 
-**Measurement-family file.** [Subcore 3-J](subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+**Measurement-family file.** [Subcore 3-J](definitions/apex_constitutional_performance.md#defm-subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
 
-**Band files.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
+**Topic files.** A topic file can hold definitions from several bands. Each topic file is a subcore attached to this chapter and has the same force as this chapter.
 
-| Band | Subcore | File | **Def.** cluster range |
-|---|---|---|---|
-| **Accountability** | [3-K1–3-K3](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) | [3-K1](subcore_03.070_band_accountability.md), [3-K2](subcore_03.070_band_accountability_2.md), [3-K3](subcore_03.070_band_accountability_3.md) | **Def.A1–Def.A4** |
-| **Continuity** | [3-L1–3-L4](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions) | [3-L1](subcore_03.075_band_continuity.md), [3-L2](subcore_03.075_band_continuity_2.md), [3-L3](subcore_03.075_band_continuity_3.md), [3-L4](subcore_03.075_band_continuity_4.md) | **Def.C1–Def.C4** |
-| **Integrative** (cross-leg) | [3-M](subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions) | [subcore_03.080_band_integrative.md](subcore_03.080_band_integrative.md) | **Def.I1** |
-| **Oversight** | [3-N](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions) | [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
-| **Participation** | [3-O1–3-O2](subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) | [3-O1](subcore_03.090_band_participation.md), [3-O2](subcore_03.090_band_participation_2.md) | **Def.P1–Def.P4** |
+The letter after `Def.` identifies the band. An apex ID ends in `^`. Within each band, `-I` identifies an independent definition and `-S` identifies a semi-independent group. A number directly after the band letter identifies a dependent cluster. The number after the final period identifies a member of a group or cluster.
 
-All twelve files are subcore files attached to this chapter, with its force. The two aims and the Timeliness leg have no band file of their own. Their terms sit in the band files above, and each one's apex file maps where.
+#### Accountability band
+
+| Topic | Definition IDs |
+|---|---|
+| [Accountability and redress](definitions/accountability_and_redress.md) | Def.A-S1, Def.A-S6 |
+| [Capture and resistance](definitions/capture_and_resistance.md) | Def.A-I2, Def.A-I8 |
+| [Force and coercion](definitions/force_and_coercion.md) | Def.A4 |
+| [Forums and routing](definitions/forums_and_routing.md) | Def.A2 |
+| [Governance architecture](definitions/governance_architecture.md) | Def.A-S3, Def.A-S4 |
+| [Harm and proportionality](definitions/harm_and_proportionality.md) | Def.A1, Def.A-I3, Def.A-I5, Def.A-I6, Def.A-I7 |
+| [Markets incentives innovation](definitions/markets_incentives_innovation.md) | Def.A-S2, Def.A-S5 |
+| [Standing](definitions/standing.md) | Def.A3 |
+| [Truth and publication](definitions/truth_and_publication.md) | Def.A-I1, Def.A-I4 |
+
+#### Continuity band
+
+| Topic | Definition IDs |
+|---|---|
+| [Adoption and transition](definitions/adoption_and_transition.md) | Def.C-I1, Def.C-I2, Def.C-I3 |
+| [Capture and resistance](definitions/capture_and_resistance.md) | Def.C-S10 |
+| [Ecology and sustainability](definitions/ecology_and_sustainability.md) | Def.C-S4 |
+| [Efficiency capacity dependency](definitions/efficiency_capacity_dependency.md) | Def.C-I17, Def.C-I33, Def.C-S2, Def.C-S3 |
+| [Forums and routing](definitions/forums_and_routing.md) | Def.C-I10, Def.C-I26 |
+| [Institutional certification](definitions/institutional_certification.md) | Def.C-I20, Def.C-I21, Def.C-I22, Def.C-I23 |
+| [Labor and economic floor](definitions/labor_and_economic_floor.md) | Def.C1 |
+| [Living conditions and belonging](definitions/living_conditions_and_belonging.md) | Def.C-I14, Def.C-S1, Def.C-S7 |
+| [Materiality and scrutiny](definitions/materiality_and_scrutiny.md) | Def.C-I27, Def.C-I40 |
+| [Privacy and information](definitions/privacy_and_information.md) | Def.C2 |
+| [Reopening and review](definitions/reopening_and_review.md) | Def.C-I4, Def.C-I5, Def.C-I15, Def.C-I28, Def.C-I37, Def.C-I38, Def.C-I39 |
+| [Safety resilience emergency](definitions/safety_resilience_emergency.md) | Def.C-I25, Def.C-I42, Def.C-S5, Def.C-S6 |
+| [Standing](definitions/standing.md) | Def.C-I19 |
+| [Stewardship and trust](definitions/stewardship_and_trust.md) | Def.C3, Def.C4 |
+| [System certification](definitions/system_certification.md) | Def.C-I6, Def.C-I7, Def.C-I8, Def.C-I9, Def.C-I12, Def.C-I16, Def.C-I18, Def.C-I30, Def.C-I32, Def.C-I35, Def.C-I36, Def.C-I43, Def.C-S8 |
+| [Systems institutions charters](definitions/systems_institutions_charters.md) | Def.C-I11, Def.C-I31, Def.C-S9 |
+| [Timing and urgency](definitions/timing_and_urgency.md) | Def.C-I13, Def.C-I24, Def.C-I29, Def.C-I34, Def.C-I41 |
+
+#### Integrative band
+
+| Topic | Definition IDs |
+|---|---|
+| [Corpus and authority](definitions/corpus_and_authority.md) | Def.I1, Def.I-I4, Def.I-I6, Def.I-I7 |
+| [Interpretation and compliance](definitions/interpretation_and_compliance.md) | Def.I-I1, Def.I-I2, Def.I-I3, Def.I-I8, Def.I-I10, Def.I-I11 |
+| [Markets incentives innovation](definitions/markets_incentives_innovation.md) | Def.I-I9, Def.I-I12, Def.I-S1 |
+| [Privacy and information](definitions/privacy_and_information.md) | Def.I-I5 |
+
+#### Oversight band
+
+| Topic | Definition IDs |
+|---|---|
+| [Adoption and transition](definitions/adoption_and_transition.md) | Def.O-I1, Def.O-I2 |
+| [Materiality and scrutiny](definitions/materiality_and_scrutiny.md) | Def.O-I3, Def.O-I4, Def.O-I5, Def.O-I6, Def.O-I7, Def.O-S1 |
+| [Privacy and information](definitions/privacy_and_information.md) | Def.O-I8 |
+| [Transparency and audit](definitions/transparency_and_audit.md) | Def.O1 |
+| [Truth and publication](definitions/truth_and_publication.md) | Def.O2 |
+
+#### Participation band
+
+| Topic | Definition IDs |
+|---|---|
+| [Agency consent expression](definitions/agency_consent_expression.md) | Def.P4, Def.P-I4, Def.P-I9, Def.P-S1 |
+| [Collective choice and association](definitions/collective_choice_and_association.md) | Def.P2, Def.P-S2, Def.P-S6 |
+| [Community and fairness](definitions/community_and_fairness.md) | Def.P-I1, Def.P-I2, Def.P-I7, Def.P-I10, Def.P-S3 |
+| [Development family care](definitions/development_family_care.md) | Def.P3, Def.P-S4 |
+| [Living conditions and belonging](definitions/living_conditions_and_belonging.md) | Def.P-S5 |
+| [Privacy and information](definitions/privacy_and_information.md) | Def.P-I5 |
+| [Sentience and personhood](definitions/sentience_and_personhood.md) | Def.P1, Def.P-I3, Def.P-I6, Def.P-I8, Def.P-I11 |
 
 ---
 
@@ -258,363 +317,363 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 #### Definitions A-Z
 
-- [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness)
-- [Accessibility](subcore_03.090_band_participation.md#accessibility)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability)
-- [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter)
-- [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition)
-- [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
-- [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record)
-- [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
-- [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty)
-- [Animal Life](subcore_03.090_band_participation_2.md#animal-life)
-- [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture)
-- [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability_3.md#anti-constitutional-misconduct-review)
-- [Anti-Displacement Floor](subcore_03.075_band_continuity_4.md#anti-displacement-floor)
-- [Assembly](subcore_03.090_band_participation.md#assembly)
-- [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation)
-- [Attributable Action](subcore_03.070_band_accountability.md#attributable-action)
-- [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity)
-- [Auditability](subcore_03.085_band_oversight.md#auditability)
-- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
-- [Autonomous Coercion Tool](subcore_03.070_band_accountability_3.md#autonomous-coercion-tool)
-- [Autonomous Lethal System](subcore_03.070_band_accountability_3.md#autonomous-lethal-system)
-- [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden)
-- [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard)
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation_2.md#binding-stakeholder-choice--decision-resolution-requirements)
-- [Bodily-Maintenance Access](subcore_03.075_band_continuity_3.md#bodily-maintenance-access)
-- [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty)
-- [Business Creation](subcore_03.090_band_participation.md#business-creation)
-- [Capability Requirement](subcore_03.085_band_oversight.md#capability-requirement)
-- [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure)
-- [Cause Finding](subcore_03.075_band_continuity.md#cause-finding)
-- [Certification Condition](subcore_03.075_band_continuity.md#certification-condition)
-- [Certification Denial](subcore_03.075_band_continuity.md#certification-denial)
-- [Certification Pass](subcore_03.075_band_continuity.md#certification-pass)
-- [Certification Revocation](subcore_03.075_band_continuity.md#certification-revocation)
-- [Challenge Path](subcore_03.075_band_continuity.md#challenge-path)
-- [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer)
-- [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map)
-- [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party)
-- [Cited System](subcore_03.075_band_continuity.md#cited-system)
-- [Class Repair Window](subcore_03.070_band_accountability.md#class-repair-window)
-- [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
-- [Clean Recertification](subcore_03.075_band_continuity.md#clean-recertification)
-- [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation)
-- [Collective Accountability Failure](subcore_03.070_band_accountability.md#collective-accountability-failure)
-- [Collective Harm Boundary](subcore_03.070_band_accountability_3.md#collective-harm-boundary)
-- [Collective Organization](subcore_03.090_band_participation.md#collective-organization)
-- [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction)
-- [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance)
-- [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony)
-- [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar)
-- [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance)
-- [Consent](subcore_03.090_band_participation.md#consent)
-- [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)
-- [Consolidation Ceiling](subcore_03.070_band_accountability_2.md#consolidation-ceiling)
-- [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive)
-- [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter)
-- [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision)
-- [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record)
-- [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community)
-- [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint)
-- [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer)
-- [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency)
-- [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency)
-- [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library)
-- [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat)
-- [Contestability](subcore_03.070_band_accountability.md#contestability)
-- [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life)
-- [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim)
-- [Continuity (Constitutional Aim)](subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
-- [Contribution Nature](subcore_03.070_band_accountability_3.md#contribution-nature)
-- [Corpus](subcore_03.080_band_integrative.md#corpus)
-- [Correction Urgency](subcore_03.075_band_continuity.md#correction-urgency)
-- [Covered Body](subcore_03.070_band_accountability_2.md#covered-body)
-- [Creative Work Attribution](subcore_03.075_band_continuity_4.md#creative-work-attribution)
-- [Cross-System Extraction](subcore_03.075_band_continuity_3.md#cross-system-extraction)
-- [Cruelty](subcore_03.070_band_accountability_3.md#cruelty)
-- [Decentralization](subcore_03.070_band_accountability_2.md#decentralization)
-- [Dependency](subcore_03.075_band_continuity_3.md#dependency)
-- [Derived Information](subcore_03.080_band_integrative.md#derived-information)
-- [Derived Sentient](subcore_03.090_band_participation.md#derived-sentient)
-- [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient)
-- [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing)
-- [Direct Case](subcore_03.070_band_accountability_3.md#direct-case)
-- [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding)
-- [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)
-- [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
-- [Due Process](subcore_03.070_band_accountability.md#due-process)
-- [Duty to Resist](subcore_03.070_band_accountability.md#duty-to-resist)
-- [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
-- [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
-- [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity)
-- [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency)
-- [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life)
-- [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency)
-- [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice)
-- [Enforcement Record](subcore_03.070_band_accountability.md#enforcement-record)
-- [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
-- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)
-- [Essential Record](subcore_03.070_band_accountability_3.md#essential-record)
-- [Essential-Environment Non-Commodification](subcore_03.075_band_continuity.md#essential-environment-non-commodification)
-- [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint)
-- [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market)
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation)
-- [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk)
-- [Expression](subcore_03.090_band_participation_2.md#expression)
-- [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation)
-- [Family and Care Relationships](subcore_03.090_band_participation.md#family-and-care-relationships)
-- [Feasibility](subcore_03.070_band_accountability.md#feasibility)
-- [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional)
-- [Force Majeure](subcore_03.070_band_accountability.md#force-majeure)
-- [Foreseeability](subcore_03.085_band_oversight.md#foreseeability)
-- [Formation Check](subcore_03.070_band_accountability.md#formation-check)
-- [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional)
-- [Forum Family, Environment](subcore_03.070_band_accountability_3.md#forum-family-environment)
-- [Forum Family, Institutional](subcore_03.070_band_accountability_3.md#forum-family-institutional)
-- [Forum Family, Integrity](subcore_03.070_band_accountability_3.md#forum-family-integrity)
-- [Forum Family, Sentient](subcore_03.070_band_accountability_3.md#forum-family-sentient)
-- [Forum Family, Technical](subcore_03.070_band_accountability_3.md#forum-family-technical)
-- [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)
-- [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency)
-- [Freeze](subcore_03.070_band_accountability.md#freeze)
-- [Fresh Review](subcore_03.075_band_continuity.md#fresh-review)
-- [Full Certification](subcore_03.075_band_continuity.md#full-certification)
-- [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect)
-- [Funding Cycle](subcore_03.075_band_continuity.md#funding-cycle)
-- [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance)
-- [Gated Pathway](subcore_03.070_band_accountability_3.md#gated-pathway)
-- [Go-Live](subcore_03.075_band_continuity.md#go-live)
-- [Good Faith](subcore_03.070_band_accountability.md#good-faith)
-- [Governance](subcore_03.070_band_accountability_2.md#governance)
-- [Governance Violation](subcore_03.075_band_continuity.md#governance-violation)
-- [Graduated Capability](subcore_03.090_band_participation_2.md#graduated-capability)
-- [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying)
-- [Hard Content](subcore_03.090_band_participation_2.md#hard-content)
-- [Harm](subcore_03.070_band_accountability_3.md#harm)
-- [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection)
-- [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny)
-- [High-Impact and Systemic Harm Publication Constraint](subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint)
-- [Identity Data Protection](subcore_03.075_band_continuity_4.md#identity-data-protection)
-- [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment)
-- [Incentive Alignment — Baseline Constitutional Alignment](subcore_03.080_band_integrative.md#incentive-alignment--baseline-constitutional-alignment)
-- [Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets](subcore_03.080_band_integrative.md#incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)
-- [Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation](subcore_03.080_band_integrative.md#incentive-alignment--strategic-scaled-and-adversarial-evaluation)
-- [Incentive Alignment, Proxy Integrity, and Contingent Settlement](subcore_03.080_band_integrative.md#incentive-alignment-proxy-integrity-and-contingent-settlement)
-- [Independence](subcore_03.070_band_accountability_2.md#independence)
-- [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity)
-- [Influence Pathway](subcore_03.070_band_accountability_3.md#influence-pathway)
-- [Info-Sphere](subcore_03.090_band_participation.md#info-sphere)
-- [Initiating Seat](subcore_03.070_band_accountability_2.md#initiating-seat)
-- [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure)
-- [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage)
-- [Instantiation Consent](subcore_03.090_band_participation.md#instantiation-consent)
-- [Institution](subcore_03.075_band_continuity_3.md#institution)
-- [Institution Class](subcore_03.075_band_continuity.md#institution-class)
-- [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification)
-- [Institutional Authority Standing Lock](subcore_03.070_band_accountability_3.md#institutional-authority-standing-lock)
-- [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
-- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter)
-- [Institutional Data Types and Handling](subcore_03.075_band_continuity.md#institutional-data-types-and-handling)
-- [Institutional Development](subcore_03.075_band_continuity_4.md#institutional-development)
-- [Intake Target](subcore_03.075_band_continuity.md#intake-target)
-- [Integrity Trigger](subcore_03.070_band_accountability_2.md#integrity-trigger)
-- [Interested Party](subcore_03.070_band_accountability_2.md#interested-party)
-- [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
-- [Interim Hold](subcore_03.070_band_accountability.md#interim-hold)
-- [Interim Protection](subcore_03.075_band_continuity.md#interim-protection)
-- [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure)
-- [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm)
-- [Jurisdiction](subcore_03.070_band_accountability_3.md#jurisdiction)
-- [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage)
-- [Lead Forum](subcore_03.075_band_continuity.md#lead-forum)
-- [Leisure and Rest](subcore_03.075_band_continuity_4.md#leisure-and-rest)
-- [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ)
-- [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity_4.md#likeness-and-documentary-depiction-interface)
-- [Major Influencer](subcore_03.070_band_accountability_2.md#major-influencer)
-- [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold)
-- [Market Structure](subcore_03.070_band_accountability_2.md#market-structure)
-- [Material](subcore_03.085_band_oversight.md#material)
-- [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line)
-- [Material Degradation](subcore_03.085_band_oversight.md#material-degradation)
-- [Material Impact](subcore_03.085_band_oversight.md#material-impact)
-- [Material Risk](subcore_03.085_band_oversight.md#material-risk)
-- [Materiality](subcore_03.085_band_oversight.md#materiality)
-- [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint)
-- [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier)
-- [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty)
-- [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act)
-- [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record)
-- [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
-- [Merits Determination](subcore_03.070_band_accountability.md#merits-determination)
-- [Minority](subcore_03.090_band_participation.md#minority)
-- [Misaligned Reward Correction](subcore_03.080_band_integrative.md#misaligned-reward-correction)
-- [Misalignment Detection](subcore_03.080_band_integrative.md#misalignment-detection)
-- [Movement and Relocation](subcore_03.090_band_participation.md#movement-and-relocation)
-- [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing)
-- [Necessity](subcore_03.070_band_accountability.md#necessity)
-- [Negligence](subcore_03.070_band_accountability.md#negligence)
-- [New Material Authority](subcore_03.075_band_continuity.md#new-material-authority)
-- [No-Bypass](subcore_03.080_band_integrative.md#no-bypass)
-- [Non-Compliance](subcore_03.080_band_integrative.md#non-compliance)
-- [Non-Compliance Finding Profile](subcore_03.070_band_accountability_3.md#non-compliance-finding-profile)
-- [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction)
-- [Non-Separation](subcore_03.090_band_participation.md#non-separation)
-- [Non-Statelessness](subcore_03.090_band_participation.md#non-statelessness)
-- [Notification Urgency](subcore_03.075_band_continuity.md#notification-urgency)
-- [Occupancy Continuity](subcore_03.075_band_continuity_3.md#occupancy-continuity)
-- [One-System Evaluation](subcore_03.075_band_continuity.md#one-system-evaluation)
-- [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule)
-- [Open Systems, Data, and Auditing](subcore_03.080_band_integrative.md#open-systems-data-and-auditing)
-- [Openness Aspiration](subcore_03.075_band_continuity_4.md#openness-aspiration)
-- [Operating Party](subcore_03.085_band_oversight.md#operating-party)
-- [Operator](subcore_03.075_band_continuity.md#operator)
-- [Ordinary Participation](subcore_03.090_band_participation.md#ordinary-participation)
-- [Outcome-Resolution Source](subcore_03.070_band_accountability.md#outcome-resolution-source)
-- [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional)
-- [Parent-System Relationship](subcore_03.090_band_participation.md#parent-system-relationship)
-- [Participant Standing](subcore_03.070_band_accountability_3.md#participant-standing)
-- [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional)
-- [Personhood](subcore_03.090_band_participation.md#personhood)
-- [Pilot](subcore_03.075_band_continuity.md#pilot)
-- [Portfolio](subcore_03.075_band_continuity.md#portfolio)
-- [Press and Journalistic Activity](subcore_03.085_band_oversight.md#press-and-journalistic-activity)
-- [Primary Role](subcore_03.070_band_accountability_2.md#primary-role)
-- [Primary-Stakes Routing](subcore_03.070_band_accountability_3.md#primary-stakes-routing)
-- [Prior Art](subcore_03.080_band_integrative.md#prior-art)
-- [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness)
-- [Process](subcore_03.075_band_continuity_3.md#process)
-- [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity)
-- [Promptly](subcore_03.075_band_continuity.md#promptly)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality)
-- [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support)
-- [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
-- [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
-- [Protected Data and Internal-State Publication Constraint](subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint)
-- [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary)
-- [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)
-- [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing)
-- [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)
-- [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification)
-- [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)
-- [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm)
-- [Public Figure](subcore_03.070_band_accountability_2.md#public-figure)
-- [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure)
-- [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity)
-- [Publication Truthfulness and Recklessness Floor](subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor)
-- [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable)
-- [Recertification](subcore_03.075_band_continuity.md#recertification)
-- [Recognized Sentient](subcore_03.090_band_participation.md#recognized-sentient)
-- [Record Custodian](subcore_03.070_band_accountability_2.md#record-custodian)
-- [Record Integrity](subcore_03.070_band_accountability.md#record-integrity)
-- [Record Seat](subcore_03.070_band_accountability_2.md#record-seat)
-- [Record-Opening Authority](subcore_03.070_band_accountability_2.md#record-opening-authority)
-- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation)
-- [Refuge from Non-Compliance](subcore_03.090_band_participation.md#refuge-from-non-compliance)
-- [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits)
-- [Remediation Readiness](subcore_03.070_band_accountability.md#remediation-readiness)
-- [Remedy System](subcore_03.070_band_accountability.md#remedy-system)
-- [Reopened Review](subcore_03.075_band_continuity.md#reopened-review)
-- [Reopening Trigger](subcore_03.075_band_continuity.md#reopening-trigger)
-- [Reproductive Autonomy](subcore_03.090_band_participation.md#reproductive-autonomy)
-- [Residual Risk / Misalignment](subcore_03.075_band_continuity.md#residual-risk--misalignment)
-- [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice)
-- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
-- [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty)
-- [Review Case](subcore_03.070_band_accountability_3.md#review-case)
-- [Risk](subcore_03.075_band_continuity_2.md#risk)
-- [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure)
-- [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation)
-- [Safe Conditions](subcore_03.075_band_continuity_4.md#safe-conditions)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)
-- [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance)
-- [Self-Determination](subcore_03.090_band_participation_2.md#self-determination)
-- [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
-- [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication)
-- [Sentience-Status Adjudication Record](subcore_03.090_band_participation_2.md#sentience-status-adjudication-record)
-- [Sentient](subcore_03.090_band_participation_2.md#sentient)
-- [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity)
-- [Short-Horizon Governance Failure](subcore_03.075_band_continuity_4.md#short-horizon-governance-failure)
-- [Single Catastrophic Incident](subcore_03.070_band_accountability_3.md#single-catastrophic-incident)
-- [Stakeholder](subcore_03.090_band_participation.md#stakeholder)
-- [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency)
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-rights-collision-record-binding-stakeholder-choice)
-- [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight)
-- [Standardization](subcore_03.070_band_accountability_2.md#standardization)
-- [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect)
-- [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock)
-- [Standing Record](subcore_03.070_band_accountability_3.md#standing-record)
-- [Stewardship](subcore_03.075_band_continuity_4.md#stewardship)
-- [Stewardship Failure](subcore_03.075_band_continuity_4.md#stewardship-failure)
-- [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation)
-- [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
-- [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class)
-- [Subversion](subcore_03.070_band_accountability.md#subversion)
-- [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary)
-- [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
-- [Sustained High-Gravity Pattern](subcore_03.070_band_accountability_3.md#sustained-high-gravity-pattern)
-- [System](subcore_03.075_band_continuity_3.md#system)
-- [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification)
-- [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries)
-- [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture)
-- [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
-- [System Charter](subcore_03.075_band_continuity_3.md#system-charter)
-- [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record)
-- [System Creation](subcore_03.090_band_participation.md#system-creation)
-- [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record)
-- [Systemic](subcore_03.075_band_continuity_3.md#systemic)
-- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in)
-- [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
-- [Tier Window](subcore_03.075_band_continuity.md#tier-window)
-- [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional)
-- [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
-- [Training-Data Use](subcore_03.075_band_continuity_4.md#training-data-use)
-- [Transparency](subcore_03.085_band_oversight.md#transparency)
-- [Trust](subcore_03.075_band_continuity_4.md#trust)
-- [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity_4.md#trust-degradation-and-misleading-reliance)
-- [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness)
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)
-- [Under Challenge](subcore_03.070_band_accountability.md#under-challenge)
-- [Unified Incident](subcore_03.070_band_accountability_3.md#unified-incident)
-- [Unified Incident Record](subcore_03.070_band_accountability_3.md#unified-incident-record)
-- [Urgent Protection](subcore_03.075_band_continuity.md#urgent-protection)
-- [Use of Force](subcore_03.070_band_accountability_3.md#use-of-force)
-- [Verifiability](subcore_03.085_band_oversight.md#verifiability)
-- [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing)
-- [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat)
-- [Violation Nature](subcore_03.070_band_accountability_3.md#violation-nature)
-- [Volitional Integrity](subcore_03.090_band_participation_2.md#volitional-integrity)
-- [Voluntary Discontinuation](subcore_03.075_band_continuity.md#voluntary-discontinuation)
-- [Weapons of Mass Harm](subcore_03.070_band_accountability_3.md#weapons-of-mass-harm)
-- [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing)
+- [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness)
+- [Accessibility](definitions/community_and_fairness.md#defp-i1-accessibility)
+- [Accountability](definitions/apex_accountability_leg.md#accountability)
+- [Adjudication and Dispute Resolution](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution)
+- [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+- [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition)
+- [Adoption Transition Gate](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
+- [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+- [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)
+- [Adversarial, Scaled, and Exploited Conditions](definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions)
+- [Animal Cruelty](definitions/harm_and_proportionality.md#defa11-animal-cruelty)
+- [Animal Life](definitions/sentience_and_personhood.md#defp11-animal-life)
+- [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture)
+- [Anti-Constitutional Misconduct Review](definitions/standing.md#defa31-anti-constitutional-misconduct-review)
+- [Anti-Displacement Floor](definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor)
+- [Assembly](definitions/collective_choice_and_association.md#defp-s21-assembly)
+- [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation)
+- [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action)
+- [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability)
+- [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)
+- [Autonomous Coercion Tool](definitions/force_and_coercion.md#defa41-autonomous-coercion-tool)
+- [Autonomous Lethal System](definitions/force_and_coercion.md#defa42-autonomous-lethal-system)
+- [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)
+- [Best-Interest Standard](definitions/development_family_care.md#defp31-best-interest-standard)
+- [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#defp21-binding-stakeholder-choice--decision-resolution-requirements)
+- [Bodily-Maintenance Access](definitions/living_conditions_and_belonging.md#defc-s71-bodily-maintenance-access)
+- [Burden-Reduction Duty](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [Business Creation](definitions/collective_choice_and_association.md#defp-s22-business-creation)
+- [Capability Requirement](definitions/materiality_and_scrutiny.md#defo-i4-capability-requirement)
+- [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)
+- [Cause Finding](definitions/reopening_and_review.md#defc-i5-cause-finding)
+- [Certification Condition](definitions/system_certification.md#defc-i6-certification-condition)
+- [Certification Denial](definitions/system_certification.md#defc-i7-certification-denial)
+- [Certification Pass](definitions/system_certification.md#defc-i8-certification-pass)
+- [Certification Revocation](definitions/system_certification.md#defc-i9-certification-revocation)
+- [Challenge Path](definitions/forums_and_routing.md#defc-i10-challenge-path)
+- [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)
+- [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)
+- [Chartered Party](definitions/systems_institutions_charters.md#defc-s93-chartered-party)
+- [Cited System](definitions/systems_institutions_charters.md#defc-i11-cited-system)
+- [Class Repair Window](definitions/accountability_and_redress.md#defa-s14-class-repair-window)
+- [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
+- [Clean Recertification](definitions/system_certification.md#defc-i12-clean-recertification)
+- [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)
+- [Collective Accountability Failure](definitions/accountability_and_redress.md#defa-s15-collective-accountability-failure)
+- [Collective Harm Boundary](definitions/harm_and_proportionality.md#defa12-collective-harm-boundary)
+- [Collective Organization](definitions/collective_choice_and_association.md#defp-s23-collective-organization)
+- [Combatant / Non-Combatant Distinction](definitions/force_and_coercion.md#defa43-combatant--non-combatant-distinction)
+- [Commercial Compliance](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony)
+- [Competency Bar](definitions/standing.md#defa32-competency-bar)
+- [Competency Clearance](definitions/standing.md#defa33-competency-clearance)
+- [Consent](definitions/agency_consent_expression.md#defp-s12-consent)
+- [Consent, Sexual](definitions/agency_consent_expression.md#defp-s13-consent-sexual)
+- [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling)
+- [Constitutional Archive](definitions/forums_and_routing.md#defa21-constitutional-archive)
+- [Constitutional Charter](definitions/systems_institutions_charters.md#defc-s94-constitutional-charter)
+- [Constitutional Collision](definitions/interpretation_and_compliance.md#defi-i2-constitutional-collision)
+- [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record)
+- [Constitutional Community](definitions/community_and_fairness.md#defp-i2-constitutional-community)
+- [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint)
+- [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)
+- [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)
+- [Constitutional Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency)
+- [Constitutional Library](definitions/forums_and_routing.md#defa22-constitutional-library)
+- [Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability)
+- [Contested-Sentient Life](definitions/sentience_and_personhood.md#defp12-contested-sentient-life)
+- [Contingent Claim](definitions/markets_incentives_innovation.md#defa-s21-contingent-claim)
+- [Continuity (Constitutional Aim)](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
+- [Contribution Nature](definitions/standing.md#defa34-contribution-nature)
+- [Corpus](definitions/corpus_and_authority.md#defi13-corpus)
+- [Correction Urgency](definitions/timing_and_urgency.md#defc-i13-correction-urgency)
+- [Covered Body](definitions/governance_architecture.md#defa-s41-covered-body)
+- [Creative Work Attribution](definitions/labor_and_economic_floor.md#defc12-creative-work-attribution)
+- [Cross-System Extraction](definitions/efficiency_capacity_dependency.md#defc-s31-cross-system-extraction)
+- [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty)
+- [Decentralization](definitions/governance_architecture.md#defa-s42-decentralization)
+- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)
+- [Derived Information](definitions/privacy_and_information.md#defi-i5-derived-information)
+- [Derived Sentient](definitions/development_family_care.md#defp-s41-derived-sentient)
+- [Developing Sentient](definitions/development_family_care.md#defp32-developing-sentient)
+- [Dignity and Equal Moral Standing](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
+- [Direct Case](definitions/forums_and_routing.md#defa23-direct-case)
+- [Distributed Understanding](definitions/stewardship_and_trust.md#defc31-distributed-understanding)
+- [Documented Legitimacy Mechanism](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)
+- [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- [Due Process](definitions/accountability_and_redress.md#defa-s17-due-process)
+- [Duty to Resist](definitions/capture_and_resistance.md#defa-i2-duty-to-resist)
+- [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint)
+- [Ecological Integrity](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity)
+- [Ecological Recovery Capacity](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)
+- [Educational Agency](definitions/agency_consent_expression.md#defp41-educational-agency)
+- [Elevated Communicative Life](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life)
+- [Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency)
+- [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)
+- [Enforcement Record](definitions/accountability_and_redress.md#defa-s18-enforcement-record)
+- [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)
+- [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)
+- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record)
+- [Essential-Environment Non-Commodification](definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification)
+- [Evaluation Completeness Constraint](definitions/transparency_and_audit.md#defo12-evaluation-completeness-constraint)
+- [Event-Contract Market](definitions/markets_incentives_innovation.md#defa-s22-event-contract-market)
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)
+- [Expression](definitions/agency_consent_expression.md#defp42-expression)
+- [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation)
+- [Family and Care Relationships](definitions/development_family_care.md#defp-s42-family-and-care-relationships)
+- [Feasibility](definitions/harm_and_proportionality.md#defa-i3-feasibility)
+- [Flourishing](definitions/apex_flourishing_aim.md#flourishing-constitutional)
+- [Force Majeure](definitions/accountability_and_redress.md#defa-s19-force-majeure)
+- [Foreseeability](definitions/truth_and_publication.md#defo22-foreseeability)
+- [Formation Check](definitions/accountability_and_redress.md#defa-s110-formation-check)
+- [Forum Case Record](definitions/forums_and_routing.md#defa25-forum-case-record)
+- [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional)
+- [Forum Family, Environment](definitions/forums_and_routing.md#defa27-forum-family-environment)
+- [Forum Family, Institutional](definitions/forums_and_routing.md#defa28-forum-family-institutional)
+- [Forum Family, Integrity](definitions/forums_and_routing.md#defa29-forum-family-integrity)
+- [Forum Family, Sentient](definitions/forums_and_routing.md#defa210-forum-family-sentient)
+- [Forum Family, Technical](definitions/forums_and_routing.md#defa211-forum-family-technical)
+- [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)
+- [Freedom (Bounded Agency)](definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency)
+- [Freeze](definitions/accountability_and_redress.md#defa-s111-freeze)
+- [Fresh Review](definitions/reopening_and_review.md#defc-i15-fresh-review)
+- [Full Certification](definitions/system_certification.md#defc-i16-full-certification)
+- [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect)
+- [Funding Cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)
+- [Game of Chance](definitions/markets_incentives_innovation.md#defa-s23-game-of-chance)
+- [Gated Pathway](definitions/standing.md#defa35-gated-pathway)
+- [Go-Live](definitions/system_certification.md#defc-i18-go-live)
+- [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)
+- [Governance](definitions/governance_architecture.md#defa-s43-governance)
+- [Governance Violation](definitions/standing.md#defc-i19-governance-violation)
+- [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability)
+- [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying)
+- [Hard Content](definitions/agency_consent_expression.md#defp43-hard-content)
+- [Harm](definitions/harm_and_proportionality.md#defa15-harm)
+- [Harm Minimization (Tradeoff Selection)](definitions/harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection)
+- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)
+- [High-Impact and Systemic Harm Publication Constraint](definitions/truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint)
+- [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection)
+- [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- [Incentive Alignment — Baseline Constitutional Alignment](definitions/markets_incentives_innovation.md#defi-s12-incentive-alignment--baseline-constitutional-alignment)
+- [Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets](definitions/markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)
+- [Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation](definitions/markets_incentives_innovation.md#defi-s14-incentive-alignment--strategic-scaled-and-adversarial-evaluation)
+- [Incentive Alignment, Proxy Integrity, and Contingent Settlement](definitions/markets_incentives_innovation.md#defi-s1-incentive-alignment-proxy-integrity-and-contingent-settlement)
+- [Independence](definitions/governance_architecture.md#defa-s44-independence)
+- [Indigenous Continuity](definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity)
+- [Influence Pathway](definitions/standing.md#defa36-influence-pathway)
+- [Info-Sphere](definitions/privacy_and_information.md#defp-i5-info-sphere)
+- [Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat)
+- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure)
+- [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s24-insider-advantage)
+- [Instantiation Consent](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- [Institution](definitions/systems_institutions_charters.md#defc-s95-institution)
+- [Institution Class](definitions/institutional_certification.md#defc-i20-institution-class)
+- [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification)
+- [Institutional Authority Standing Lock](definitions/standing.md#defa37-institutional-authority-standing-lock)
+- [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record)
+- [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)
+- [Institutional Data Types and Handling](definitions/institutional_certification.md#defc-i23-institutional-data-types-and-handling)
+- [Institutional Development](definitions/stewardship_and_trust.md#defc32-institutional-development)
+- [Intake Target](definitions/timing_and_urgency.md#defc-i24-intake-target)
+- [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger)
+- [Interested Party](definitions/governance_architecture.md#defa-s46-interested-party)
+- [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility)
+- [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold)
+- [Interim Protection](definitions/safety_resilience_emergency.md#defc-i25-interim-protection)
+- [Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)
+- [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm)
+- [Jurisdiction](definitions/forums_and_routing.md#defa212-jurisdiction)
+- [Language, Culture, and Heritage](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage)
+- [Lead Forum](definitions/forums_and_routing.md#defc-i26-lead-forum)
+- [Leisure and Rest](definitions/labor_and_economic_floor.md#defc14-leisure-and-rest)
+- [Lifespan Equivalent Unit (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)
+- [Likeness and Documentary Depiction Interface](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface)
+- [Major Influencer](definitions/governance_architecture.md#defa-s47-major-influencer)
+- [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)
+- [Market Structure](definitions/markets_incentives_innovation.md#defa-s53-market-structure)
+- [Material](definitions/materiality_and_scrutiny.md#defo-s12-material)
+- [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+- [Material Degradation](definitions/materiality_and_scrutiny.md#defo-s13-material-degradation)
+- [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)
+- [Material Risk](definitions/materiality_and_scrutiny.md#defo-s15-material-risk)
+- [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality)
+- [Materiality Integrity Constraint](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint)
+- [Materiality Tier](definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier)
+- [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
+- [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act)
+- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)
+- [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency)
+- [Merits Determination](definitions/accountability_and_redress.md#defa-s113-merits-determination)
+- [Minority](definitions/community_and_fairness.md#defp-i7-minority)
+- [Misaligned Reward Correction](definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction)
+- [Misalignment Detection](definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection)
+- [Movement and Relocation](definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation)
+- [Natural Systems Standing](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity)
+- [Negligence](definitions/accountability_and_redress.md#defa-s114-negligence)
+- [New Material Authority](definitions/reopening_and_review.md#defc-i28-new-material-authority)
+- [No-Bypass](definitions/interpretation_and_compliance.md#defi-i10-no-bypass)
+- [Non-Compliance](definitions/interpretation_and_compliance.md#defi-i11-non-compliance)
+- [Non-Compliance Finding Profile](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile)
+- [Non-Imposition (Cooperative Interaction)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction)
+- [Non-Separation](definitions/development_family_care.md#defp-s44-non-separation)
+- [Non-Statelessness](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness)
+- [Notification Urgency](definitions/timing_and_urgency.md#defc-i29-notification-urgency)
+- [Occupancy Continuity](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity)
+- [One-System Evaluation](definitions/system_certification.md#defc-i30-one-system-evaluation)
+- [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)
+- [Open Systems, Data, and Auditing](definitions/markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing)
+- [Openness Aspiration](definitions/stewardship_and_trust.md#defc33-openness-aspiration)
+- [Operating Party](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- [Operator](definitions/systems_institutions_charters.md#defc-i31-operator)
+- [Ordinary Participation](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
+- [Outcome-Resolution Source](definitions/markets_incentives_innovation.md#defa-s25-outcome-resolution-source)
+- [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional)
+- [Parent-System Relationship](definitions/development_family_care.md#defp-s45-parent-system-relationship)
+- [Participant Standing](definitions/standing.md#defa38-participant-standing)
+- [Participation](definitions/apex_participation_leg.md#participation-constitutional)
+- [Personhood](definitions/sentience_and_personhood.md#defp-i11-personhood)
+- [Pilot](definitions/system_certification.md#defc-i32-pilot)
+- [Portfolio](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)
+- [Press and Journalistic Activity](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity)
+- [Primary Role](definitions/governance_architecture.md#defa-s35-primary-role)
+- [Primary-Stakes Routing](definitions/forums_and_routing.md#defa214-primary-stakes-routing)
+- [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art)
+- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness)
+- [Process](definitions/systems_institutions_charters.md#defc-s97-process)
+- [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)
+- [Promptly](definitions/timing_and_urgency.md#defc-i34-promptly)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality)
+- [Proportionate Cross-System Support](definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support)
+- [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)
+- [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics)
+- [Protected Data and Internal-State Publication Constraint](definitions/truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint)
+- [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary)
+- [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)
+- [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing)
+- [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference)
+- [Provisional Certification](definitions/system_certification.md#defc-i35-provisional-certification)
+- [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)
+- [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm)
+- [Public Figure](definitions/governance_architecture.md#defa-s49-public-figure)
+- [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
+- [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity)
+- [Publication Truthfulness and Recklessness Floor](definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor)
+- [Reasonably Foreseeable](definitions/truth_and_publication.md#defo26-reasonably-foreseeable)
+- [Recertification](definitions/system_certification.md#defc-i36-recertification)
+- [Recognized Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)
+- [Record Custodian](definitions/governance_architecture.md#defa-s36-record-custodian)
+- [Record Integrity](definitions/accountability_and_redress.md#defa-s116-record-integrity)
+- [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat)
+- [Record-Opening Authority](definitions/governance_architecture.md#defa-s38-record-opening-authority)
+- [Redress and Remediation](definitions/accountability_and_redress.md#defa-s117-redress-and-remediation)
+- [Refuge from Non-Compliance](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance)
+- [Reliance Limits](definitions/reopening_and_review.md#defc-i37-reliance-limits)
+- [Remediation Readiness](definitions/accountability_and_redress.md#defa-s118-remediation-readiness)
+- [Remedy System](definitions/accountability_and_redress.md#defa-s119-remedy-system)
+- [Reopened Review](definitions/reopening_and_review.md#defc-i38-reopened-review)
+- [Reopening Trigger](definitions/reopening_and_review.md#defc-i39-reopening-trigger)
+- [Reproductive Autonomy](definitions/development_family_care.md#defp-s46-reproductive-autonomy)
+- [Residual Risk / Misalignment](definitions/materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment)
+- [Restorative Justice](definitions/accountability_and_redress.md#defa-s120-restorative-justice)
+- [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility)
+- [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [Review Case](definitions/forums_and_routing.md#defa215-review-case)
+- [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk)
+- [Risk Disclosure](definitions/transparency_and_audit.md#defo16-risk-disclosure)
+- [Risk Evaluation](definitions/safety_resilience_emergency.md#defc-s66-risk-evaluation)
+- [Safe Conditions](definitions/labor_and_economic_floor.md#defc16-safe-conditions)
+- [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint)
+- [Security-Sensitive Disclosure Balance](definitions/truth_and_publication.md#defo27-security-sensitive-disclosure-balance)
+- [Self-Determination](definitions/agency_consent_expression.md#defp44-self-determination)
+- [Self-Healing](definitions/safety_resilience_emergency.md#defc-s68-self-healing)
+- [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication)
+- [Sentience-Status Adjudication Record](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record)
+- [Sentient](definitions/sentience_and_personhood.md#defp17-sentient)
+- [Shared-System Capacity](definitions/efficiency_capacity_dependency.md#defc-s25-shared-system-capacity)
+- [Short-Horizon Governance Failure](definitions/stewardship_and_trust.md#defc35-short-horizon-governance-failure)
+- [Single Catastrophic Incident](definitions/standing.md#defa39-single-catastrophic-incident)
+- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
+- [Stakeholder Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency)
+- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
+- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice)
+- [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)
+- [Standardization](definitions/governance_architecture.md#defa-s410-standardization)
+- [Standing Effect](definitions/standing.md#defa310-standing-effect)
+- [Standing Lock](definitions/standing.md#defa311-standing-lock)
+- [Standing Record](definitions/standing.md#defa312-standing-record)
+- [Stewardship](definitions/stewardship_and_trust.md#defc36-stewardship)
+- [Stewardship Failure](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [Strategic Stewardship Obligation](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- [Substrate Class](definitions/sentience_and_personhood.md#defp18-substrate-class)
+- [Subversion](definitions/capture_and_resistance.md#defa-i8-subversion)
+- [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary)
+- [Sustainability](definitions/ecology_and_sustainability.md#defc-s45-sustainability)
+- [Sustained High-Gravity Pattern](definitions/standing.md#defa313-sustained-high-gravity-pattern)
+- [System](definitions/systems_institutions_charters.md#defc-s98-system)
+- [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification)
+- [System Boundaries](definitions/systems_institutions_charters.md#defc-s99-system-boundaries)
+- [System Boundary Integrity](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture)
+- [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record)
+- [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter)
+- [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)
+- [System Creation](definitions/collective_choice_and_association.md#defp-s25-system-creation)
+- [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record)
+- [Systemic](definitions/capture_and_resistance.md#defc-s103-systemic)
+- [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in)
+- [Systemic Materiality](definitions/capture_and_resistance.md#defc-s104-systemic-materiality)
+- [Tier Window](definitions/timing_and_urgency.md#defc-i41-tier-window)
+- [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional)
+- [Timely Resolution](definitions/accountability_and_redress.md#defa-s121-timely-resolution)
+- [Training-Data Use](definitions/labor_and_economic_floor.md#defc17-training-data-use)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency)
+- [Trust](definitions/stewardship_and_trust.md#defc41-trust)
+- [Trust Degradation and Misleading Reliance](definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance)
+- [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness)
+- [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)
+- [Under Challenge](definitions/accountability_and_redress.md#defa-s122-under-challenge)
+- [Unified Incident](definitions/standing.md#defa314-unified-incident)
+- [Unified Incident Record](definitions/standing.md#defa315-unified-incident-record)
+- [Urgent Protection](definitions/safety_resilience_emergency.md#defc-i42-urgent-protection)
+- [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force)
+- [Verifiability](definitions/transparency_and_audit.md#defo18-verifiability)
+- [Verified Inputs for Standing](definitions/standing.md#defa316-verified-inputs-for-standing)
+- [Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)
+- [Violation Nature](definitions/standing.md#defa317-violation-nature)
+- [Volitional Integrity](definitions/agency_consent_expression.md#defp45-volitional-integrity)
+- [Voluntary Discontinuation](definitions/system_certification.md#defc-i43-voluntary-discontinuation)
+- [Weapons of Mass Harm](definitions/force_and_coercion.md#defa46-weapons-of-mass-harm)
+- [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing)
 
 <a id="clusters-a-z"></a>
 
 #### Clusters A-Z
 
-- [Def.P1 Animal Life, Sentient Life, and Sentience Status](subcore_03.090_band_participation_2.md#defp1-animal-life-sentient-life-and-sentience-status)
-- [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice)
-- [Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying](subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
-- [Def.I1 Corpus and Authority Stack](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
-- [Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability](subcore_03.090_band_participation_2.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
-- [Def.A2 Forum Families and Dispute Routing](subcore_03.070_band_accountability_3.md#defa2-forum-families-and-dispute-routing)
-- [Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work](subcore_03.075_band_continuity_4.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
-- [Def.C3 Privacy (Informational) — Peer-Level Cluster Head](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](subcore_03.090_band_participation_2.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
-- [Def.A3 Standing State, Contribution, and Violation](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation)
-- [Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
-- [Def.O1 Transparency, Auditability, and Verification](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification)
-- [Def.C4 Trust and Trustworthiness](subcore_03.075_band_continuity_4.md#defc4-trust-and-trustworthiness)
-- [Def.O2 Truth and Epistemic Integrity](subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
-- [Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm](subcore_03.070_band_accountability_3.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
+- [Def.P1 Animal Life, Sentient Life, and Sentience Status](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status)
+- [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)
+- [Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying](definitions/harm_and_proportionality.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
+- [Def.I1 Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)
+- [Def.A2 Forum Families and Dispute Routing](definitions/forums_and_routing.md#defa2-forum-families-and-dispute-routing)
+- [Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work](definitions/labor_and_economic_floor.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
+- [Def.C2 Privacy (Informational) — Peer-Level Cluster Head](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)
+- [Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](definitions/agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- [Def.A3 Standing State, Contribution, and Violation](definitions/standing.md#defa3-standing-state-contribution-and-violation)
+- [Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)
+- [Def.O1 Transparency, Auditability, and Verification](definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.C4 Trust and Trustworthiness](definitions/stewardship_and_trust.md#defc4-trust-and-trustworthiness)
+- [Def.O2 Truth and Epistemic Integrity](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- [Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm](definitions/force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
 
 </details>
 
@@ -644,13 +703,13 @@ A dependent cluster adds a head before its members. The head says when the clust
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 An Independent Definition: No-Bypass
 
-[No-Bypass](subcore_03.080_band_integrative.md#no-bypass) is one of the shortest independent definitions. Its canonical home is [Subcore 3-M](subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions).
+[No-Bypass](definitions/interpretation_and_compliance.md#defi-i10-no-bypass) is one of the shortest independent definitions. Its canonical home is [Subcore 3-M](core_03.000_definitions_home.md#6-compass-and-definition-map).
 
-<!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
+<!-- ch3-example:start definitions/interpretation_and_compliance.md#no-bypass ### Def.I-I10 No-Bypass -->
 
 ---
 
-##### No-Bypass
+##### Def.I-I10 No-Bypass
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -660,10 +719,10 @@ A dependent cluster adds a head before its members. The head says when the clust
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Read with:
-  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](subcore_03.070_band_accountability.md#contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
+  - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Accountability](definitions/apex_accountability_leg.md#accountability),
+  - [Auditability](definitions/transparency_and_audit.md#defo11-auditability), and
+  - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -680,9 +739,9 @@ A dependent cluster adds a head before its members. The head says when the clust
       - **some requirements no framing may bypass:**
         - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
         - **checks:**
-          - [Contestability](subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability)
+          - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability)
+          - [Auditability](definitions/transparency_and_audit.md#defo11-auditability)
+          - [Accountability](definitions/apex_accountability_leg.md#accountability)
         - **independence:** functional independence and separation of duties.
     - **Not a defense:**
       - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
@@ -692,7 +751,7 @@ A dependent cluster adds a head before its members. The head says when the clust
         - **a practical justification:** saying the act is needed to save time or money, to innovate, or to work at scale, or that it is simply easier to administer.
   - **Out of scope:** everyday choices about how, through which channel, or when to do something, as long as every constitutional requirement for the act still applies.
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
+  - **Primary measure:** [Accountability measurement family](definitions/apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
 
     **Primary assessment:** Compare the act as framed with the act as it substantively is. A requirement counts as bypassed if it would have applied under the plain framing and does not apply under the chosen one, with no change in what the act does.
 - **What must hold**
@@ -706,9 +765,9 @@ A dependent cluster adds a head before its members. The head says when the clust
 <a id="72-a-dependent-cluster-binding-stakeholder-choice"></a>
 #### 7.2 A Dependent Cluster: Binding Stakeholder Choice
 
-[Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) is the smallest dependent cluster, with three members. Its canonical home is the [Participation band](subcore_03.090_band_participation.md).
+[Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) is the smallest dependent cluster, with three members. Its canonical home is the [Participation band](core_03.000_definitions_home.md).
 
-<!-- ch3-example:start subcore_03.090_band_participation_2.md#binding-stakeholder-choice-cluster #### Def.P2 Binding Stakeholder Choice -->
+<!-- ch3-example:start definitions/collective_choice_and_association.md#binding-stakeholder-choice-cluster ### Def.P2 Binding Stakeholder Choice -->
 
 ---
 
@@ -720,25 +779,25 @@ A dependent cluster adds a head before its members. The head says when the clust
 - Owner floor: [Chapter Twenty §6.3](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Read with:
   - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
+  - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter),
+  - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [Stakeholder Status and Weight](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight),
+  - [Governance](definitions/governance_architecture.md#defa-s43-governance),
+  - [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer),
+  - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
+  - [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight),
   - [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 - Cross-leg note: integrative with **Accountability** procedural integrity.
 - Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Implementation publication: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or
+  - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -765,19 +824,19 @@ Where admission scope is met, this cluster is the place those rules live togethe
 
 It does not replace:
 
-- [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+- [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
 - equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**; or
-- emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
+- emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
 
 **System Charter and Institutional Charter relationship:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
+- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
   - the decision sequence;
   - the weighting model; or
   - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **Where the pointers lead for institutions:** Those [Charter Pointers](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ordinarily resolve to:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
 - **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
@@ -786,9 +845,9 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 **Cluster members.** This cluster comprises:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process);
+- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice);
 - [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
@@ -801,7 +860,9 @@ See **Anti-Segmentation Principle**.
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
 
-###### Binding Stakeholder Choice — Decision-Resolution Requirements
+---
+
+###### Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements
 
 *In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
 
@@ -824,7 +885,7 @@ See **Anti-Segmentation Principle**.
     - unilateral operator decrees; or
     - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **Primary assessment:**
     - **Structured sequence:** verify the full sequence is:
@@ -837,12 +898,12 @@ See **Anti-Segmentation Principle**.
     - **Plural evaluation where stakes rise:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](subcore_03.075_band_continuity_3.md#dependency); or
+      - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); or
       - uncertainty,
       verify plural and appropriately independent evaluation rather than:
       - sole-authority lock-in; or
       - unchallengeable interpretation lock-in.
-    - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](subcore_03.070_band_accountability.md#contestability) when any of the following arises:
+    - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) when any of the following arises:
       - results turned out meaningfully different from what was expected;
       - important new evidence comes to light; or
       - the process itself is shown to have been defective.
@@ -856,32 +917,32 @@ See **Anti-Segmentation Principle**.
 
 ---
 
-###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
+###### Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
 *In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-      - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-      - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+    - **Covers:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](definitions/governance_architecture.md#defa-s43-governance). How much say a stakeholder gets may track:
+      - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
+      - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
       - **standing**; or
       - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
     - **Rule:** Limit representation and weighting within already-authorized governance according to the factors listed here.
     - **Not a defense:** Stakeholder weight does not create authority outside the authorized domain.
   - **Out of scope:**
     - foundational constitutional choice equal-weight rules; or
     - informal straw polls that do not set binding stakeholder weights.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
 
     **Primary assessment:** Weighting rules must be:
     - published;
     - bounded against single-factor dominance; and
     - subject to contest and periodic revalidation.
     Cross-check against:
-    - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight); and
+    - [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
     where applicable.
 - **What must hold**
@@ -893,7 +954,7 @@ See **Anti-Segmentation Principle**.
 
 ---
 
-###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
+###### Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
 *In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives, least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers.*
 
@@ -908,7 +969,7 @@ See **Anti-Segmentation Principle**.
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Rule:** Require the Stakeholder Rights-Collision Record elements when a binding choice turns on material conflict among rights.
     - **Not a defense:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
     - rights in tension → the operative rule and triggering facts;
     - feasible alternatives → alternatives considered;
     - least-restrictive rationale and accepted trade-offs → the basis for selection;
@@ -918,7 +979,7 @@ See **Anti-Segmentation Principle**.
     - ordinary meeting minutes; or
     - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
 
     **Primary assessment:** The Stakeholder Rights-Collision Record must identify:
     - rights in tension;

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to; [Subcore 3-A](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), whose definition structure this file takes as fixed.
 > **Downstream:** [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
@@ -33,7 +33,7 @@ Subcore 3-B is the constitutional owner of **definition integrity, evasion, and 
 **Role:** Subcore 3-B sits between how definitions are built and how compliance is proved:
 
 - Subcore 3-A says how every definition is built. This Subcore starts from that and does not change it.
-- The definitions it tests against are summarized in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and held in full in Subcores 3-D to 3-O: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) to 3-J), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+- The definitions it tests against are summarized in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and held in full in Subcores 3-D to 3-O: one apex file for each aim and leg ([Subcore 3-D](definitions/apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-K](core_03.000_definitions_home.md#6-compass-and-definition-map) to 3-J), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) picks up from here and says who has to prove compliance, and how.
 - Some verified non-compliance findings also feed standing, the record of a party's verified help and harm kept under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). Only facts that pass the verified-input gate enter. **Section 5.1** to **section 5.3** say how this works for systems that are already certified, for systems at their first certification, and for sentients and institutions.
 
@@ -60,8 +60,8 @@ Systems rarely say they are ignoring a rule. More often they keep the words and 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): a system answers for a definition's full meaning, not for a weakened version of it;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): reviewers can see when a harm is split into pieces too small to count;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): a system answers for a definition's full meaning, not for a weakened version of it;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): reviewers can see when a harm is split into pieces too small to count;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): definitions keep protecting sentients in practice, not only on paper;
     - [Continuity](core_00.000_preamble.md#continuity): closed loopholes stay closed over time;
@@ -156,7 +156,7 @@ This section does not define evaluation standards, evidence sufficiency, or burd
   - [Subcore 3-A, §3 — Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3) for the joint-satisfaction rule under full functional system conditions;
   - [Subcore 3-A, §4.4 Interpretation Rule under Ambiguity](subcore_03.010_definition_structure.md#44-interpretation-rule-under-ambiguity) (S3-A §4.4) — interpretations that weaken safeguards, shrink what must be evaluated, or worsen real-world results are invalid;
   - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence must demonstrate compliance under the rules in this section; proof that would be non-compliant here fails the burden of proof;
-  - [Non-Compliance](subcore_03.080_band_integrative.md#non-compliance).
+  - [Non-Compliance](definitions/interpretation_and_compliance.md#defi-i11-non-compliance).
 
 </details>
 
@@ -296,7 +296,7 @@ Where uncertainty prevents definitive demonstration of compliance for materially
     - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
     - [Subcore 10-D — Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
     - [Subcore 10-F — Standing Effects and Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
-- Read with: [Non-Compliance Finding Profile](subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+- Read with: [Non-Compliance Finding Profile](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
 </details>
 
@@ -393,7 +393,7 @@ A system can also be found non-compliant with the more detailed operating rules 
 
 *In plain terms: a finding profile is an optional label for routing and audit. It never decides whether a definition is met, whether there is a violation, how bad it is, or what follows.*
 
-A material non-compliance finding may carry a [Non-Compliance Finding Profile](subcore_03.070_band_accountability_3.md#non-compliance-finding-profile). The profile is orientation and routing metadata only. It:
+A material non-compliance finding may carry a [Non-Compliance Finding Profile](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile). The profile is orientation and routing metadata only. It:
 
 - may name which [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) leg and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) orientation best describe the failure — for example Oversight, Participation, or Accountability crossed with Flourishing or Continuity;
 - does not change whether the underlying definition is met, and does not create a second verdict label; and

@@ -35,7 +35,7 @@ from section_label_anchor_audit import (  # noqa: E402
 ANCHOR_RE = re.compile(r'<a id="([^"]+)"></a>')
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.+)$")
 SECTION_ID_RE = re.compile(
-    r"^((?:CF|CI|CJS|CS)-\d{1,2}\.\d{3}(?:\s+§\s*\d+(?:\.\d+)*)?|Def\.[OPACI]\d+)\b"
+    r"^((?:CF|CI|CJS|CS)-\d{1,2}\.\d{3}(?:\s+§\s*\d+(?:\.\d+)*)?\b|Def\.(?:[ACFMOPT]\^|[OPACI](?:-I\d+|(?:-S)?\d+(?:\.\d+)?))(?=\s|$))"
 )
 GLOSS_FILES = (
     "tools/glosses_cf.json",
@@ -115,6 +115,9 @@ def gloss_for(
 
 
 def pick_anchor(pending: list[str], heading: str, section_id: str) -> str:
+    if section_id.startswith("Def."):
+        from local_markdown_fragment_audit import github_slug
+        return "#" + github_slug(heading)
     if pending:
         slug = slugify(heading)
         for candidate in pending:
@@ -149,6 +152,13 @@ def scan_section_ids(root: Path) -> dict[str, dict[str, Any]]:
             match = SECTION_ID_RE.match(title)
             if match:
                 section_id = match.group(1)
+                if section_id.startswith("Def."):
+                    # The worked examples repeat headings from their canonical sources.
+                    if not rel.startswith("definitions/"):
+                        pending = []
+                        continue
+                    if section_id in found:
+                        raise ValueError(f"Duplicate definition ID {section_id} in {rel}")
                 if section_id not in found:
                     found[section_id] = {
                         "file": rel,
@@ -161,7 +171,7 @@ def scan_section_ids(root: Path) -> dict[str, dict[str, Any]]:
 
 
 def family_kind(section_id: str) -> str:
-    if section_id.startswith("Def."):
+    if re.fullmatch(r"Def\.[OPACI]\d+", section_id):
         return "cluster"
     if re.match(r"^(?:CF|CI|CJS|CS)-\d{1,2}\.\d{3}$", section_id) or section_id in {
         "CJS-0.105",

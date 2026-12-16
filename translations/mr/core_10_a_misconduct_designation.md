@@ -154,7 +154,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *सोप्या भाषेत: मूल्यमापक आधी अध्याय आठ प्रभाव स्लॉट स्वीकारतात, मग काय घडले याचे एक सुसंगत चित्र बांधतात: एक प्रसंग, एक टिकणारी मोहीम, किंवा दुसरी एकीकृत घटना. ते सहा तपास — हेतू, अभिलेख, मागे-ओढणे, प्रत्यक्ष-जगातील अडथळा, सक्तीने ताबा, आणि उपायांचे व्यावहारिक रद्दीकरण — वापरून ठरवतात की संविधान-विरोधी नामांकन लागू होते का. तातडीने दुरुस्त केलेली खरी मसुदा चूक काही बदल किंवा अभिलेख प्रकरणांत नामांकन हरवू शकते, पण खऱ्या बंडखोरी मार्गाला सूट देत नाही. नामांकन खेळण्यासाठी एक योजना फोडू नये.*
 
@@ -249,7 +249,7 @@
 अंतिम नामांकनाला हवे:
 
 - उंच समीक्षा;
-- [पुरावा संरक्षण](core_05_band_oversight.md#evidence-preservation);
+- [पुरावा संरक्षण](definitions/transparency_and_audit.md#evidence-preservation);
 - प्रकाशित सुधारणा नियंत्रणे;
 - पुष्टी झाल्यास प्रमाणबद्ध निर्बंध किंवा दुरुस्ती; आणि
 - जुळणारे अध्याय नऊ प्रस्थिति परिणाम.
@@ -302,10 +302,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [उपचार आणि दुरुस्ती](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [पुनर्स्थापना न्याय](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [उत्तरदायित्व](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [उपचार आणि दुरुस्ती](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [पुनर्स्थापना न्याय](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

@@ -43,7 +43,7 @@
 
 <br>
 
-*简言之：在能够信任一项宪法程序——或已获授权的系统、机构或有限决策领域内部的利益相关方层级决定——之前，必须将其中的职能分开。本底线同时适用于[宪法契约层](../../core_05_band_integrative.md#constitutional-contract-layer)与[利益相关方参与系统](../../core_05_band_participation.md#stakeholder-status-and-weight)。寻求某种结果的有感知者、公职、AI 系统、利益相关方团体或代表，不得同时提供所谓的独立检查、控制该检查的正式记录，或裁决针对该检查提出的质疑。*
+*简言之：在能够信任一项宪法程序——或已获授权的系统、机构或有限决策领域内部的利益相关方层级决定——之前，必须将其中的职能分开。本底线同时适用于[宪法契约层](../../definitions/corpus_and_authority.md#constitutional-contract-layer)与[利益相关方参与系统](../../core_05_band_participation.md#stakeholder-status-and-weight)。寻求某种结果的有感知者、公职、AI 系统、利益相关方团体或代表，不得同时提供所谓的独立检查、控制该检查的正式记录，或裁决针对该检查提出的质疑。*
 
 本章适用于第五章所定义的每一项[实质性约束行为](../../core_05_band_accountability.md#materially-binding-act)，包括：
 
@@ -218,7 +218,7 @@ flowchart TB
 
 - 上游：[§2](#2-four-seat-constitutional-requirement)；[§3](#3-independence-conflict-and-control-lines)；[透明度](../../core_05_band_oversight.md#transparency)；[可审计性](../../core_05_band_oversight.md#auditability)。
 - 下游：[§8](#8-act-records-and-attributable-handoffs)；[CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes)（*职能分离流程*）；[CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains)（*授权角色与问责链条*）；第八章和第九章的记录。
-- 一并阅读：[章程](../../core_05.040_band_continuity.md)和[第十三章 §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution)。
+- 一并阅读：[章程](../../core_03.000_definitions_home.md#continuity-band)和[第十三章 §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution)。
 
 </details>
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - 上游：从[§1](#1-purpose-scope-and-owner-boundary)至[§8](#8-act-records-and-attributable-handoffs)。
 - 下游：[第八章](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)；[第九章](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)；[第十二章](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction)；[第十三章](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)。
-- 一并阅读：[权限层级与内部层级](../../core_05_band_integrative.md#owner-non-relocation)以及[序言所有者登记表](../../core_00_preamble.md#4-principles-definitions-and-rights)。
+- 一并阅读：[权限层级与内部层级](../../definitions/corpus_and_authority.md#owner-non-relocation)以及[序言所有者登记表](../../core_00_preamble.md#4-principles-definitions-and-rights)。
 
 </details>
 

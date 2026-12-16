@@ -23,10 +23,10 @@
 >
 > 他のファイルにある一般的な**第九章**へのリンクは、節番号に応じた部へ案内する。
 >
-> - **憲法上の所管（Part B、Cと共同）：** フォーラム監督下の**システム整合性認証および関連するシステム認証記録** — 評価領域（Part A）；フォーラム手続、監督順序、稼働開始ゲートを伴う認証結果（Part B）；システム認証記録の義務、異議申立て経路、再認証と再開、および第11章への検証済み入力ブリッジ（すべてPart C）。テトラッドの**監督**の柱では、SACは他の監査の中でも特に大規模で重要度の高い監査プロセスの一つである。監査の基盤は**第XVI条**（*監査、透明性、独立検証*）および第5章の[監査可能性](core_05_band_oversight.md#auditability)に置かれる。
+> - **憲法上の所管（Part B、Cと共同）：** フォーラム監督下の**システム整合性認証および関連するシステム認証記録** — 評価領域（Part A）；フォーラム手続、監督順序、稼働開始ゲートを伴う認証結果（Part B）；システム認証記録の義務、異議申立て経路、再認証と再開、および第11章への検証済み入力ブリッジ（すべてPart C）。テトラッドの**監督**の柱では、SACは他の監査の中でも特に大規模で重要度の高い監査プロセスの一つである。監査の基盤は**第XVI条**（*監査、透明性、独立検証*）および第5章の[監査可能性](definitions/transparency_and_audit.md#auditability)に置かれる。
 > - **検証基盤の所管：**[第四章 — 立証責任、追跡可能性、検証](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification)（第二章から第四章の範囲）が、立証責任の配分、遵守の証拠、定義の追跡可能性、観測可能性、安全性に制約された検証を所管する。第九章はその規律をシステム認証記録に**適用する**ものであり、第四章の**§1から§5**を再掲するものでは**ない**。
 > - **監査の根拠（ここへ移管しない）：****第十六条**（*監査、透明性、独立検証*）、**Def.O1**（*透明性、監査可能性、検証*）、および**CJS-5.110 §3、CJS-5.115 §3**（*監査プロセスの所管*）から**CJS-5.110 §5**が監査の下限と運用条件を所管する。第九章はそれらの下限を満たす特に大規模なSAC監査プロセスを実施するが、監査全般を所管するものではない。
-> - **実装の所管：**システムクラス別の取扱い、CS-6.345（*システムのライフサイクル*）、および指定された実装ファイルにあるフォーラム手続の詳細は、第九章との整合性を保たなければならない。コーパスに[最も保護的な効果](core_05_band_integrative.md#fullest-protective-effect)の規則が既にある場合は、より厳格でもよい。
+> - **実装の所管：**システムクラス別の取扱い、CS-6.345（*システムのライフサイクル*）、および指定された実装ファイルにあるフォーラム手続の詳細は、第九章との整合性を保たなければならない。コーパスに[最も保護的な効果](definitions/interpretation_and_compliance.md#fullest-protective-effect)の規則が既にある場合は、より厳格でもよい。
 > - **移管防止規則：**A部は第五章の正規定義、第三章の反回避規律（[C部§9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)参照）、第十一章の貢献または地位の測定、第十二章の地位の効果を再掲しない。地位への橋渡しは**[C部§11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)**に定める。
 >
 > **上流：**第五章の定義、第二章から第四章に定める記録・検証・立証責任、および定義から結果への追跡可能性。そして、実質的拘束力を持つすべての認証行為を職務分離要件の対象とする[第八章](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties)。
@@ -51,12 +51,12 @@
 
 - 上流：
   - [前文 — 憲法上の所管登録](core_00_preamble.md#4-principles-definitions-and-rights)および
-  - [権限の階層と内部序列](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [権限の階層と内部序列](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [憲法四元](core_00_preamble.md#constitutional-tetrad);
   - [二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims);
   - [実質的利害](core_00_preamble.md#material-stake);
-  - [比例性](../../core_05.035_band_accountability.md#proportionality)および
-  - [実質的公正](../../core_05.055_band_participation.md#substantive-fairness)（第五章）；参加測定群（*発言、アクセス、異議申立て経路*）；
+  - [比例性](../../definitions/harm_and_proportionality.md#proportionality)および
+  - [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness)（第五章）；参加測定群（*発言、アクセス、異議申立て経路*）；
   - [第一章 §16 管理責務の詳説](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)（1.010 §16）；
   - [第一章 §12 システム全体評価要件](core_01_a_values_principles.md#12-systemic-evaluation-requirement)（1.000 §12）（*原則層におけるシステム全体評価の視点 — 一つの側面だけではない*）；第二章から第四章；
   - [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)（5.000）（*正規定義*）；
@@ -92,7 +92,7 @@
   - **CS-6.345**（*システムのライフサイクル*）；
   - **CF-15.415**（*ルーティング運用、移送、裁定を求める質問、および代表者の扱い*）と
   - **CF-15.425**（*完全性保護、反捕獲運用、および自己審理防止の支援*）；**第XVI条**（*監査、透明性、独立検証*）および
-  - [監査可能性](core_05_band_oversight.md#auditability)（*監査の下限 — SACは監督の下にある特に大規模な監査プロセスの一つであり、監査全体の唯一の所管ではない*）；**CJS-5.110 §3（*監督：監査可能性と再構成可能性の条件（付属書）*）およびCJS-5.115 §3**（*監査プロセスの所管*）から
+  - [監査可能性](definitions/transparency_and_audit.md#auditability)（*監査の下限 — SACは監督の下にある特に大規模な監査プロセスの一つであり、監査全体の唯一の所管ではない*）；**CJS-5.110 §3（*監督：監査可能性と再構成可能性の条件（付属書）*）およびCJS-5.115 §3**（*監査プロセスの所管*）から
   - **CJS-5.110 §5**（*監督：独立検証と主張の完全性に関する条件*）。
 
 </details>
@@ -105,7 +105,7 @@
 
 - 認証は人気投票でも、永久通行証でも、権利審査を省く方法でもない。
 - 認証は、現時点でシステムの整合性について判明していることを示す、期限付きで異議申立て可能な声明である。
-- **監督**という四元の柱の下では監査が必要となる。システム整合性認証は、特に大規模で利害の大きい監査プロセスの一つであり、監査全般の唯一の所管ではない（**第十六条**（*監査、透明性、独立検証*）、[監査可能性](core_05_band_oversight.md#auditability)）。
+- **監督**という四元の柱の下では監査が必要となる。システム整合性認証は、特に大規模で利害の大きい監査プロセスの一つであり、監査全般の唯一の所管ではない（**第十六条**（*監査、透明性、独立検証*）、[監査可能性](definitions/transparency_and_audit.md#auditability)）。
 
 認証は、[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)を[憲法四元](core_00_preamble.md#constitutional-tetrad)を通じて実現する。
 
@@ -119,7 +119,7 @@
 <a id="11-certification-as-an-audit-process-scaled-by-system-class"></a>
 #### 1.1 システムクラスに応じて調整される監査プロセスとしての認証
 
-監督の仕組みとして、認証は[監査可能性](core_05_band_oversight.md#auditability)および**第十六条**（*監査、透明性、独立検証*）の下にある特に大規模な監査プロセスの一つである。
+監督の仕組みとして、認証は[監査可能性](definitions/transparency_and_audit.md#auditability)および**第十六条**（*監査、透明性、独立検証*）の下にある特に大規模な監査プロセスの一つである。
 
 - フォーラムの監督を受け、複数領域にまたがり、地位を付与する。
 - 関連する他の監査方式の結果を組み込むことはできるが、それらを吸収または置換しない。監査プロセスの根拠にある[関連監査方式の対応表](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map)で所管を定め、それぞれが独自の所管を保つ。
@@ -131,7 +131,7 @@
   - **CJS-5.110 §5**（*監督：独立検証と主張の完全性に関する条件*）に基づく主張の検証
 - 認証を経ずに、これらの評価を個別に実施することもできる。認証はそれらに取って代わらない。
 
-認証の深さ、記録上の負担、認証間隔、利害関係者による審査、異議申立て経路は、[実質的利害](core_00_preamble.md#material-stake)に基づき[比例性](../../core_05.035_band_accountability.md#proportionality)に応じて調整しなければならない。
+認証の深さ、記録上の負担、認証間隔、利害関係者による審査、異議申立て経路は、[実質的利害](core_00_preamble.md#material-stake)に基づき[比例性](../../definitions/harm_and_proportionality.md#proportionality)に応じて調整しなければならない。
 
 - 影響、依存、リスクがより大きいシステムには、より強い立証、より明確な記録、より実行可能な参加手段が必要である。これには、実質的なアクセシビリティ、利害関係者の意見、システムに依存する者に応じた異議申立て経路が含まれる。
 - クラスが低く範囲が限定されたシステムにも、誠実な分類と比例的な保証が必要である。外部への影響がある場合に、実質的義務を免れることはない。
@@ -257,10 +257,10 @@ flowchart TB
 
 - 上流：
   - [§1](#1-purpose-and-role)（*目的と役割*）；統合的実質性（
-  - [実質性](../../core_05.050_band_oversight.md#materiality)）（*実質性*）；
+  - [実質性](../../definitions/materiality_and_scrutiny.md#materiality)）（*実質性*）；
   - [憲法四元](core_00_preamble.md#constitutional-tetrad);
   - [二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims);
-  - [実質的影響](core_05_band_oversight.md#material-impact)、
+  - [実質的影響](definitions/materiality_and_scrutiny.md#material-impact)、
   - [依存](../../core_05.040_band_continuity.md#dependency)、
   - [リスク](../../core_05.040_band_continuity.md#risk)、
   - [システム境界](../../core_05.040_band_continuity.md#system-boundaries)、および
@@ -395,7 +395,7 @@ flowchart TB
 
 #### 2.3 パイロット認証
 
-**[パイロット](../../core_05.040_band_continuity.md#pilot)**は[稼働開始](../../core_05.040_band_continuity.md#go-live)に当たるため、開始前に独自の認証を要する。[B部 §7.1 稼働開始ゲート](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)の稼働開始規則が適用される。
+**[パイロット](../../definitions/system_certification.md#pilot)**は[稼働開始](../../definitions/system_certification.md#go-live)に当たるため、開始前に独自の認証を要する。[B部 §7.1 稼働開始ゲート](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)の稼働開始規則が適用される。
 
 - どのシステムクラスでも、完全導入の前にパイロットを実施することが期待される。実施しない場合は、その理由を記録する。
 - パイロットでも、正直な分類と、発動条件を満たすすべての評価が必要であり、認証対象範囲、対象人口、期間をシステム認証記録に明記する。
@@ -433,8 +433,8 @@ flowchart TB
   - [第一章 §7.2 集会、集団的組織化、機関の形成](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation)（1.000 §7.2）；監査、透明性、独立検証の権利の床が実質的利害の対象となる場合は**第十六条**（*監査、透明性、独立検証*）；継続性測定群（
   - [§3.2](#32-systemic-scope-and-risk-factors) — 回復力、可逆性、システムリスク）；
   - [リスク評価](../../core_05.040_band_continuity.md#risk-evaluation);
-  - [リスク開示](core_05_band_oversight.md#risk-disclosure);
-  - [公的監督の基準開示](core_05_band_oversight.md#public-oversight-baseline-disclosure)）；参加測定群（
+  - [リスク開示](definitions/transparency_and_audit.md#risk-disclosure);
+  - [公的監督の基準開示](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)）；参加測定群（
   - [§4.1](#41-privacy-informational-joint-invocation) — プライバシーとデータ管理責務）；説明責任測定群（
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — インセンティブ整合と市場での争訟可能性）；
   - [システム境界](../../core_05.040_band_continuity.md#system-boundaries);
@@ -522,7 +522,7 @@ flowchart TB
 - 割り当てられた管理責務、ガバナンス、説明責任上の役割、ならびに誰が実質的権限を持ち何について責任を負うか；および
 - 依拠した機関上の事実。機関のガバナンス、説明責任を負う役職、報酬体系を含む。
 
-情報は[システム認証記録](../../core_05.040_band_continuity.md#system-certification-record)を通じて公的基準の精度で公表し、**[CS-6.305 §7 タイプO基準](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**の代替・非公開留保規則に従う。**クラスA、B、C**のシステムでは、[公的監督基準開示](core_05_band_oversight.md#public-oversight-baseline-disclosure)の一部でもあり、[§3.4.1 タイプO基準開示](#341-type-o-baseline-disclosure)で実際に公表されたことを検証する。
+情報は[システム認証記録](../../core_05.040_band_continuity.md#system-certification-record)を通じて公的基準の精度で公表し、**[CS-6.305 §7 タイプO基準](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**の代替・非公開留保規則に従う。**クラスA、B、C**のシステムでは、[公的監督基準開示](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)の一部でもあり、[§3.4.1 タイプO基準開示](#341-type-o-baseline-disclosure)で実際に公表されたことを検証する。
 
 **クラスL**および**クラスP**のシステムには完全な公的監督基準開示は適用されないが、この認証データは引き続き**タイプO**である。詳細度は[CS-9.310 §8.6 義務の強度の調整](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity)に基づく、システムクラスごとの透明性義務に従う。クラスLまたはPのシステムがクラスC以上に再分類された場合、再分類時から完全な基準が適用される。
 
@@ -548,9 +548,9 @@ flowchart TB
 上記の要因に基づきシステム上の[リスク](../../core_05.040_band_continuity.md#risk)が対象となる場合、認証は第五章の二つ一組の要素をともに検証しなければならない。独自の名称を持つリスク開示記録の種類を新設してはならない。
 
 - **[リスク評価](../../core_05.040_band_continuity.md#risk-evaluation)** — システムリスクが実際に評価されたか。
-  - 重要な条件（依存、時間軸、[敵対的・大規模・悪用下の条件](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)）に基づいているか；および
+  - 重要な条件（依存、時間軸、[敵対的・大規模・悪用下の条件](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)）に基づいているか；および
   - システムクラスと[実質的利害](core_00_preamble.md#material-stake)に応じた水準で評価されているか。
-- **[リスク開示](core_05_band_oversight.md#risk-disclosure)** — 評価されたリスクが：
+- **[リスク開示](definitions/transparency_and_audit.md#risk-disclosure)** — 評価されたリスクが：
   - 必要とする感知者に届いたか；および
   - 理解し、異議を申し立て、行動できる時期に届いたか。
 
@@ -566,7 +566,7 @@ flowchart TB
 
 次の各項目は認証上の欠陥として扱わなければならない。
 
-- [透明性](core_05_band_oversight.md#transparency)または[安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)が求めるのに、評価済みのシステムリスクを必要とする者へ開示しないこと；または
+- [透明性](definitions/transparency_and_audit.md#transparency)または[安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)が求めるのに、評価済みのシステムリスクを必要とする者へ開示しないこと；または
 - 既知のリスクが記録、開示、対処されていないまま、システムへの継続的依存を承認すること。
 
 その結果は[§7 認証結果](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)に定める。
@@ -613,7 +613,7 @@ flowchart TB
   - [CS-6.305 §5.2 再分類とライフサイクルのガバナンス](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)（*再分類とライフサイクルのガバナンス*）および
   - 個人のプライバシー保護と公衆に開示されるべき情報の公開が真に衝突する場合、どちらかが自動的に優先することはない。対立は公開の場で決定し、[CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)（*クラスA/B/CシステムのType O基準*）に基づきシステム認証記録に記載する。
   - [システムデータ種類記録](../../core_05.040_band_continuity.md#system-data-types-record);
-  - [公的監督基準開示](core_05_band_oversight.md#public-oversight-baseline-disclosure);
+  - [公的監督基準開示](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure);
   - **CJS-5.130 §18**（*データ保持とライフサイクルの完全性に関する条件*）、
   - **CJS-5.130 §21**（*敵対的堅牢性と悪用耐性に関する条件*）、および
   - 実質的に適用される場合は**CJS-5.130 §17**（*相互運用性、移植可能性、退出の完全性に関する条件*）；
@@ -651,7 +651,7 @@ flowchart TB
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 タイプO基準開示
 
-**[CS-6.305 §7 タイプO基準](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**が適用される場合、認証では、公開済みの[公的監督基準開示](core_05_band_oversight.md#public-oversight-baseline-disclosure)（**タイプO**）が次から特定した**認証対象範囲**を網羅することも検証しなければならない。
+**[CS-6.305 §7 タイプO基準](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**が適用される場合、認証では、公開済みの[公的監督基準開示](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)（**タイプO**）が次から特定した**認証対象範囲**を網羅することも検証しなければならない。
 
 - 適用される[システム憲章](../../core_05.040_band_continuity.md#system-charter)；
 - 割り当てられたシステムクラス；および
@@ -670,7 +670,7 @@ flowchart TB
 
 認証では、データ取扱いに次のプライバシー規律を適用しなければならない。
 
-- *タイプH、I、N、S、Y。* **タイプH**、**タイプI**、**タイプN**、**タイプS**、**タイプY**のデータについて、認証では各タイプが**CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*）**に定める[プライバシー上の根拠](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)に取扱いが適合することを検証する。これには[必要性](../../core_05.035_band_accountability.md#necessity)、[比例性](../../core_05.035_band_accountability.md#proportionality)、最小化、ならびに同意またはその他の十分な権限を含む。
+- *タイプH、I、N、S、Y。* **タイプH**、**タイプI**、**タイプN**、**タイプS**、**タイプY**のデータについて、認証では各タイプが**CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*）**に定める[プライバシー上の根拠](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)に取扱いが適合することを検証する。これには[必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)、最小化、ならびに同意またはその他の十分な権限を含む。
 - *共同適用。* 複数のプライバシー領域が関係する場合は、[§4.1 プライバシー（情報）共同適用](#41-privacy-informational-joint-invocation)も適用する。
 - *ラベルだけでは不十分。* タイプを正しく表示しても、それだけでプライバシー遵守を示したことにはならない。
 - *タイプW、U、T。* **タイプW**、**タイプU**、**タイプT**の作品について、認証では、以下を含む作成者の管理権が尊重されることを検証する。
@@ -773,7 +773,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 <details>
 <summary><strong><span style="color: #2563eb;">追跡関係</span></strong></summary>
 
-- 併読：意味を所管する第五章の[**Def.C3**（*プライバシー（情報）* — 同階層クラスターの見出し）](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)およびクラスター見出しの根拠である[プライバシー（情報）](../../core_05.040_band_continuity.md#privacy-informational)。
+- 併読：意味を所管する第五章の[**Def.C2**（*プライバシー（情報）* — 同階層クラスターの見出し）](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)およびクラスター見出しの根拠である[プライバシー（情報）](../../core_05.040_band_continuity.md#privacy-informational)。
 
 </details>
 
@@ -803,7 +803,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 
 **認証で示すべき事項：**
 
-- *参加の実効性。* [プライバシー（情報）](../../core_05.040_band_continuity.md#privacy-informational)は実質的な[参加](core_05_apex_participation_leg.md#participation-constitutional)を可能にする。認証では、発言、熟議、結社、異議申立てを支えるプライバシー保護が、分割、横断的読み替え、または情報露出の圧力によって損なわれていないことを確認しなければならない。
+- *参加の実効性。* [プライバシー（情報）](../../core_05.040_band_continuity.md#privacy-informational)は実質的な[参加](definitions/apex_participation_leg.md#participation-constitutional)を可能にする。認証では、発言、熟議、結社、異議申立てを支えるプライバシー保護が、分割、横断的読み替え、または情報露出の圧力によって損なわれていないことを確認しなければならない。
 - *公開され監査可能な種類。* 下限は両方向に適用される。
   - **タイプE**、**タイプG**、**タイプO**の資料に含まれる個人、関係性、内部状態の内容は、その**H**、**I**、**N**の取扱いを維持する；
   - プライバシー領域があるからといって、その領域だけで、**タイプO**または**タイプE**のデータを各規則が認める狭い留保を超えて非公開にできるわけではない；および
@@ -914,10 +914,10 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
   - [C部 §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)（9.010 §8）（*記録の内容*）；
   - [§2](#2-system-class-evaluation)（*システムクラス評価*）；継続性測定群（*憲法上の測定としての生態学的負荷*）；**第一条-B**（*生態学的負荷と透明性*）；
   - [生態学的負荷](../../core_05.040_band_continuity.md#ecological-footprint)、
-  - [実質的影響](core_05_band_oversight.md#material-impact)、
+  - [実質的影響](definitions/materiality_and_scrutiny.md#material-impact)、
   - [依存](../../core_05.040_band_continuity.md#dependency)、
-  - [透明性](core_05_band_oversight.md#transparency)、および
-  - [認識論的完全性](core_05_band_oversight.md#epistemic-integrity)（第五章）；
+  - [透明性](definitions/transparency_and_audit.md#transparency)、および
+  - [認識論的完全性](definitions/truth_and_publication.md#epistemic-integrity)（第五章）；
   - 実質的に関係する場合は[環境上の前提条件](../../core_05.040_band_continuity.md#environmental-preconditions)および
   - [生態系の完全性](../../core_05.040_band_continuity.md#ecological-integrity)。
 - 上流：原則 — 第一章
@@ -956,8 +956,8 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 認証手続では、エネルギー、資材、排出、大気質、水質、水使用、土地利用、関連負荷を含む帰属可能な環境フローについて、次を判断しなければならない。
 
 - システムの実質的に関係するライフサイクルおよび[依存](../../core_05.040_band_continuity.md#dependency)関係全体で特定されている；
-- [実質的影響](core_05_band_oversight.md#material-impact)に基づき評価されている；および
-- [透明性](core_05_band_oversight.md#transparency)、[認識論的完全性](core_05_band_oversight.md#epistemic-integrity)、適用される透明性義務に従って開示されている、または非公開にされている。
+- [実質的影響](definitions/materiality_and_scrutiny.md#material-impact)に基づき評価されている；および
+- [透明性](definitions/transparency_and_audit.md#transparency)、[認識論的完全性](definitions/truth_and_publication.md#epistemic-integrity)、適用される透明性義務に従って開示されている、または非公開にされている。
 
 [§5 権利の床および領域別評価](#5-rights-floor-and-domain-evaluations)の原則は、他のすべての領域評価と同様に本評価にも適用される。名目上の範囲、宣伝上のラベル、またはライフサイクルの一部だけの枠組みではなく、機能上の効果とシステム境界を反映しなければならない。実行可能な場合、審査者はシステムの重大な環境被害を現実的な代替案と比較しなければならない。
 
@@ -986,13 +986,13 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
   - [C部 §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)（9.010 §8）（*記録の内容*）；
   - [§2](#2-system-class-evaluation)（*システムクラス評価*）；参加測定群（*憲法上の測定としての教育上の主体性*）；**第四条**（*感知者中心の教育を受ける権利*）；
   - [教育上の主体性](../../core_05.055_band_participation.md#educational-agency)、
-  - [意味のある主体性](../../core_05.055_band_participation.md#meaningful-agency)、
+  - [意味のある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)、
   - [システム上のロックイン](../../core_05.040_band_continuity.md#systemic-lock-in)、
-  - [争訟可能性](../../core_05.035_band_accountability.md#contestability)、
-  - [透明性](core_05_band_oversight.md#transparency)、
-  - [監査可能性](core_05_band_oversight.md#auditability)、
-  - [強制と操作](../../core_05.055_band_participation.md#coercion-and-manipulation)、
-  - [実質性](../../core_05.050_band_oversight.md#materiality)、および
+  - [争訟可能性](../../definitions/accountability_and_redress.md#contestability)、
+  - [透明性](definitions/transparency_and_audit.md#transparency)、
+  - [監査可能性](definitions/transparency_and_audit.md#auditability)、
+  - [強制と操作](../../definitions/agency_consent_expression.md#coercion-and-manipulation)、
+  - [実質性](../../definitions/materiality_and_scrutiny.md#materiality)、および
   - [依存](../../core_05.040_band_continuity.md#dependency)（第五章）。
 - 上流：原則 — 第一章
   - [§3.1 公正](core_01_a_values_principles.md#31-fairness)（特に[§3.1.1 アクセスと機会](core_01_a_values_principles.md#311-access-and-opportunity)）、
@@ -1037,7 +1037,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 
 認証では、感知者が実際に頼る学習・資格取得経路によって、書類上だけ立派な証明書ではなく、実際に技能を身につける手段が得られるかを確認しなければならない。また、必要とされる技能が大きく変わったときにも、感知者が実行可能な方法で再訓練を受け、学習を続け、移行を乗り越えられるかを確認する。
 
-**第四条-C**（*生涯・適応型学習と争訟可能性*）が求めるように、システムの順位付け、採点、推薦、配置に関する決定を確認、監査、異議申立てできるかも審査しなければならない。審査の厳しさは、利害の大きさ（[実質性](../../core_05.050_band_oversight.md#materiality)）と感知者の依存度（[依存](../../core_05.040_band_continuity.md#dependency)）に応じて決まる。
+**第四条-C**（*生涯・適応型学習と争訟可能性*）が求めるように、システムの順位付け、採点、推薦、配置に関する決定を確認、監査、異議申立てできるかも審査しなければならない。審査の厳しさは、利害の大きさ（[実質性](../../definitions/materiality_and_scrutiny.md#materiality)）と感知者の依存度（[依存](../../core_05.040_band_continuity.md#dependency)）に応じて決まる。
 
 審査者は以下に注意しなければならない。
 
@@ -1082,8 +1082,8 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
   - [システム間抽出](../../core_05.040_band_continuity.md#cross-system-extraction)、
   - [比例的システム間支援](../../core_05.040_band_continuity.md#proportionate-cross-system-support)、
   - [依存](../../core_05.040_band_continuity.md#dependency)、
-  - [実質的公正](../../core_05.055_band_participation.md#substantive-fairness)、
-  - [比例性](../../core_05.035_band_accountability.md#proportionality)、
+  - [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness)、
+  - [比例性](../../definitions/harm_and_proportionality.md#proportionality)、
   - [生態学的負荷](../../core_05.040_band_continuity.md#ecological-footprint)、および
   - [持続可能性](../../core_05.040_band_continuity.md#sustainability)（第五章）。
 - 上流：原則 — 第一章
@@ -1158,8 +1158,8 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
     - 生態系への再投資；および
     - 生態学的負荷の相殺または回復。
   - **十分性の基準：**[比例的システム間支援](../../core_05.040_band_continuity.md#proportionate-cross-system-support)は、ラベルや一度限りの移転ではなく、実質的な十分性を求める。次に従って判断する。
-    - [実質的公正](../../core_05.055_band_participation.md#substantive-fairness)；および
-    - [比例性](../../core_05.035_band_accountability.md#proportionality)。
+    - [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness)；および
+    - [比例性](../../definitions/harm_and_proportionality.md#proportionality)。
     さらに次に応じて調整する。
     - [生態学的負荷](../../core_05.040_band_continuity.md#ecological-footprint)；および
     - [持続可能性](../../core_05.040_band_continuity.md#sustainability)。
@@ -1183,7 +1183,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 - **システムは何を得るか：** **第五条-A**（*依存関係のマッピングと資源フローの透明性*）が求める依存システムの文書化されたマップと監査可能な資源フロー記録は、依存する共有インフラまたは基盤からシステムが得る資源、物品、サービス、労働、情報、資金を示しているか。
 - **システムは何を返すか：** 資源、物品、サービス、労働、情報、資金による返還フローは、[比例的システム間支援](../../core_05.040_band_continuity.md#proportionate-cross-system-support)に基づく十分な支援に実際に相当するか。
 
-認証では、[実質的公正](../../core_05.055_band_participation.md#substantive-fairness)と[比例性](../../core_05.035_band_accountability.md#proportionality)に従い、次を考慮して双方を公正かつ均衡の観点から判断しなければならない。
+認証では、[実質的公正](../../definitions/community_and_fairness.md#substantive-fairness)と[比例性](../../definitions/harm_and_proportionality.md#proportionality)に従い、次を考慮して双方を公正かつ均衡の観点から判断しなければならない。
 
 - 共有インフラがどれほど重要か（クラスが指定されている場合は[§2 システムクラス評価](#2-system-class-evaluation)に基づくシステムクラス）；
 - 依存の一方性の程度；
@@ -1253,12 +1253,12 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 - 上流：
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*記録の内容*)；
   - [§2](#2-system-class-evaluation) (*システムクラス評価*)；参加測定ファミリー (*実質的公正および保護特性の代理指標化と差別的影響を憲法上の測定として扱うこと*)；**Article VI-C** (*差別禁止*)；
-  - [実質的公正](../../core_05.055_band_participation.md#substantive-fairness)、
-  - [保護特性](../../core_05.055_band_participation.md#protected-characteristics)、
-  - [保護特性の代理指標化と差別的影響](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)、
+  - [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness)、
+  - [保護特性](../../definitions/community_and_fairness.md#protected-characteristics)、
+  - [保護特性の代理指標化と差別的影響](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)、
   - [言語、文化、遺産](../../core_05.040_band_continuity.md#language-culture-and-heritage)、
-  - [必要性](../../core_05.035_band_accountability.md#necessity)、および
-  - [比例性](../../core_05.035_band_accountability.md#proportionality)（第五章）。
+  - [必要性](../../definitions/harm_and_proportionality.md#necessity)、および
+  - [比例性](../../definitions/harm_and_proportionality.md#proportionality)（第五章）。
 - 上流：原則：第一章
   - [§3.1 公正](core_01_a_values_principles.md#31-fairness)（特に[§3.1.2 利益と負担](core_01_a_values_principles.md#312-benefits-and-burdens)）および
   - [§11.4 資源と依存関係の集中](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*門番化；§5.4.2 の審査強化*)。
@@ -1267,7 +1267,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
   - [Part C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*記録の完全性*)；
   - [Part C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*検証済み入力のゲート*)；
   - [Part B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*差別パターンによる不整合と代理指標による回避*)。
-- 併読：認証がフォーラム、行政、または執行へのアクセスをゲートする場合の **Article VI-C** (*差別禁止*) の裁定・運用上の義務；[*差別禁止、保護特性、尊厳、親密シグナルのゲーティング、および **Article VII-E** (*成人の合意に基づく商業的性サービスと性的搾取*) の地位*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination)。
+- 併読：認証がフォーラム、行政、または執行へのアクセスをゲートする場合の **Article VI-C** (*差別禁止*) の裁定・運用上の義務；[*差別禁止、保護特性、尊厳、親密シグナルのゲーティング、および **Article VII-E** (*成人の合意に基づく商業的性サービスと性的搾取*) の地位*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)。
 - 小節：
   - [§5.4.1](#541-evaluation-requirement) (*評価要件*)；
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*システムクラスに応じた段階化と審査強化*)；
@@ -1282,7 +1282,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 
 この節は、実質的な影響をもつシステムが、資格規則、モデル特徴、順位付けの論理、プラットフォーム方針、または同等の意思決定経路を通じて、感知者を実質的に分類、順位付け、価格設定、アクセス制限、排除し、または負担と利益を配分する場合に適用される。
 
-実質性の発動条件が適用される場合、システム整合性認証は **Article VI-C** (*差別禁止*)、[実質的公正](../../core_05.055_band_participation.md#substantive-fairness)、および[保護特性の代理指標化と差別的影響](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) に基づいて**差別禁止**を評価しなければならない。
+実質性の発動条件が適用される場合、システム整合性認証は **Article VI-C** (*差別禁止*)、[実質的公正](../../definitions/community_and_fairness.md#substantive-fairness)、および[保護特性の代理指標化と差別的影響](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) に基づいて**差別禁止**を評価しなければならない。
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 評価要件
@@ -1291,16 +1291,16 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 
 認証プロセスは、システムが実質的に依拠する意思決定経路が、次のいずれかに基づいて感知者に実質的な負担、排除、または害をもたらすかを判定しなければならない。
 
-- [保護特性](../../core_05.055_band_participation.md#protected-characteristics)；
+- [保護特性](../../definitions/community_and_fairness.md#protected-characteristics)；
 - その代理指標；または
 - [言語、文化、遺産](../../core_05.040_band_continuity.md#language-culture-and-heritage) の専門性を含め、機能上その代用となる恣意的な集団分け。
 
 評価は、[実質的利害](core_00_preamble.md#material-stake) に応じた規模で、次を行わなければならない。
 
-- [実質的公正](../../core_05.055_band_participation.md#substantive-fairness) に基づき、負担と利益のパターンを検証する。
-- [保護特性の代理指標化と差別的影響](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) に基づき、代理指標または差別的影響のリスクを検証する。
+- [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness) に基づき、負担と利益のパターンを検証する。
+- [保護特性の代理指標化と差別的影響](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) に基づき、代理指標または差別的影響のリスクを検証する。
 
-異なる取扱いが許されるのは、文書化された[必要性](../../core_05.035_band_accountability.md#necessity)、[比例性](../../core_05.035_band_accountability.md#proportionality)、および実質的公正によって正当化される場合に限る。評価は名目上の中立性、表明された意図、またはラベルだけでなく、機能上の効果を反映しなければならない。
+異なる取扱いが許されるのは、文書化された[必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)、および実質的公正によって正当化される場合に限る。評価は名目上の中立性、表明された意図、またはラベルだけでなく、機能上の効果を反映しなければならない。
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 システムクラスに応じた段階化と審査強化
@@ -1341,15 +1341,15 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 - 上流：
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*記録の内容*)；
   - [§2](#2-system-class-evaluation) (*システムクラス評価*)；参加測定ファミリー (*憲法上の測定としてのアクセシビリティ*)；**Article VI-D** (*アクセシビリティ*)；
-  - [アクセシビリティ](../../core_05.055_band_participation.md#accessibility)、
-  - [実質性](../../core_05.050_band_oversight.md#materiality)、
+  - [アクセシビリティ](../../definitions/community_and_fairness.md#accessibility)、
+  - [実質性](../../definitions/materiality_and_scrutiny.md#materiality)、
   - [依存関係](../../core_05.040_band_continuity.md#dependency)、
-  - [意味のある主体性](../../core_05.055_band_participation.md#meaningful-agency)、
-  - [保護特性](../../core_05.055_band_participation.md#protected-characteristics)、
-  - [保護特性の代理指標化と差別的影響](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)、
-  - [実質的公正](../../core_05.055_band_participation.md#substantive-fairness)、
-  - [必要性](../../core_05.035_band_accountability.md#necessity)、および
-  - [比例性](../../core_05.035_band_accountability.md#proportionality)（第五章）。
+  - [意味のある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)、
+  - [保護特性](../../definitions/community_and_fairness.md#protected-characteristics)、
+  - [保護特性の代理指標化と差別的影響](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)、
+  - [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness)、
+  - [必要性](../../definitions/harm_and_proportionality.md#necessity)、および
+  - [比例性](../../definitions/harm_and_proportionality.md#proportionality)（第五章）。
 - 上流：原則：第一章
   - [§3.1.5 現在の能力と先回りした支援](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*§5.5.2 の変化するニーズ；§5.5.3 の無応答時の保護措置*)、
   - [§7.1 制限の規律](core_01_a_values_principles.md#71-limitation-discipline)、
@@ -1390,7 +1390,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 
 教育におけるアクセシビリティは **Article IV-A** (*平等な教育アクセス*) に属し、この節のいかなる内容もそれを狭めない。
 
-該当する場合、認証は **Article VI-D** (*アクセシビリティ*) および[アクセシビリティ](../../core_05.055_band_participation.md#accessibility) に基づいて**アクセシビリティ**を評価しなければならない。この節は次を定めない。
+該当する場合、認証は **Article VI-D** (*アクセシビリティ*) および[アクセシビリティ](../../definitions/community_and_fairness.md#accessibility) に基づいて**アクセシビリティ**を評価しなければならない。この節は次を定めない。
 
 - 配慮の一覧；
 - インターフェース規格；
@@ -1402,7 +1402,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 評価要件
 
-認証は、形式上の機能、標準インターフェース、または書面上の配慮が存在するかだけでなく、システムが管理する領域に感知者が実際に参加できるかを確認しなければならない。[アクセシビリティ](../../core_05.055_band_participation.md#accessibility) に基づく参加への実際の効果を、[実質性](../../core_05.050_band_oversight.md#materiality) と[依存関係](../../core_05.040_band_continuity.md#dependency) に応じた規模で検証する。
+認証は、形式上の機能、標準インターフェース、または書面上の配慮が存在するかだけでなく、システムが管理する領域に感知者が実際に参加できるかを確認しなければならない。[アクセシビリティ](../../definitions/community_and_fairness.md#accessibility) に基づく参加への実際の効果を、[実質性](../../definitions/materiality_and_scrutiny.md#materiality) と[依存関係](../../core_05.040_band_continuity.md#dependency) に応じた規模で検証する。
 
 審査者は、次に注意しなければならない。
 
@@ -1412,12 +1412,12 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 - [感知者の非排除](../../core_05.055_band_participation.md#sentience-non-exclusion) に反する排除；および
 - 日程設定、会場の選択、資格認証、計算資源へのアクセス、または類似の仕組みを通じて、間接的に感知者を締め出す設計（代理手段による拒否）。
 
-認証は、配慮の設計にも[保護特性](../../core_05.055_band_participation.md#protected-characteristics) および[保護特性の代理指標化と差別的影響](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) を適用しなければならない。配慮に対する制限はすべて文書化し、[必要性](../../core_05.035_band_accountability.md#necessity)、[比例性](../../core_05.035_band_accountability.md#proportionality)、および[実質的公正](../../core_05.055_band_participation.md#substantive-fairness) を満たさなければならない。
+認証は、配慮の設計にも[保護特性](../../definitions/community_and_fairness.md#protected-characteristics) および[保護特性の代理指標化と差別的影響](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) を適用しなければならない。配慮に対する制限はすべて文書化し、[必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)、および[実質的公正](../../definitions/community_and_fairness.md#substantive-fairness) を満たさなければならない。
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 対象となるプロファイル
 
-評価は、[アクセシビリティ](../../core_05.055_band_participation.md#accessibility) の対象となる、すべての感知者の形態と能力プロファイルについて、書面上の遵守ではなく実際の参加を検証しなければならない。
+評価は、[アクセシビリティ](../../definitions/community_and_fairness.md#accessibility) の対象となる、すべての感知者の形態と能力プロファイルについて、書面上の遵守ではなく実際の参加を検証しなければならない。
 
 - **対象となるプロファイル：** 感覚、認知、移動、およびコミュニケーションのプロファイル；感知者が基盤を介して接続する方法に関するプロファイル（**基盤インターフェース**）、または計算を介して接続する方法に関するプロファイル（**計算インターフェース**）；ならびに同等のプロファイル。
 - **ニーズの時間的変化：** プロファイルは**恒常的**（変化しない）、**エピソード的**（現れたり消えたりする）、または**発達的**（感知者の発達に伴い変化する）であり得る。三つすべてを同じように対象とし、[第一章 §3.1.5 現在の能力と先回りした支援](core_01_a_values_principles.md#315-present-capability-and-proactive-help) に従い、以前にできたことやラベルではなく、感知者が現在できることによってそれぞれを判断する。
@@ -1464,11 +1464,11 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
   - [信頼性](../../core_05.040_band_continuity.md#trustworthiness)、
   - [信頼](../../core_05.040_band_continuity.md#trust)、
   - [信頼の劣化と誤解を招く依存](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance)、
-  - [争訟可能性](../../core_05.035_band_accountability.md#contestability)、
-  - [救済と是正](../../core_05.035_band_accountability.md#redress-and-remediation)、
-  - [インセンティブの整合](core_05_band_integrative.md#incentive-alignment)、
+  - [争訟可能性](../../definitions/accountability_and_redress.md#contestability)、
+  - [救済と是正](../../definitions/accountability_and_redress.md#redress-and-remediation)、
+  - [インセンティブの整合](definitions/markets_incentives_innovation.md#incentive-alignment)、
   - [可逆性](../../core_05.040_band_continuity.md#reversibility)、
-  - [実質性](../../core_05.050_band_oversight.md#materiality)、
+  - [実質性](../../definitions/materiality_and_scrutiny.md#materiality)、
   - [依存関係](../../core_05.040_band_continuity.md#dependency)、および
   - [リスク](../../core_05.040_band_continuity.md#risk)（第五章）。
 - 上流：原則：第一章
@@ -1526,7 +1526,7 @@ CS-6.305（*情報の種類と取扱い*）およびCS-6.310（*データ分類*
 - システムに組み込まれた報酬が、欺瞞や手抜きを促しているか（**Article XIII-D** (*インセンティブ整合の制約*)）；および
 - 重要性がある場合に、失敗を隠したり、誰かの権利をひそかに奪ったりせず、システムが誠実に失敗から復旧できること（**Article XIII-F** (*レジリエンスと自己修復の基準*)）。
 
-検証の規模は、[実質性](../../core_05.050_band_oversight.md#materiality)、[依存関係](../../core_05.040_band_continuity.md#dependency)、および[リスク](../../core_05.040_band_continuity.md#risk) に応じて調整する。
+検証の規模は、[実質性](../../definitions/materiality_and_scrutiny.md#materiality)、[依存関係](../../core_05.040_band_continuity.md#dependency)、および[リスク](../../core_05.040_band_continuity.md#risk) に応じて調整する。
 
 評価は、期間、規模、依存関係を通じた機能上の効果を反映しなければならず、次に基づいてはならない。
 

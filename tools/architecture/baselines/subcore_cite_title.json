@@ -51,10 +51,6 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | **Institutional guarantees a"
     },
     {
-      "key": "core_04.000_rights_part_a.md::325d30c4f0b8",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - Downstream: **Parts A thro"
-    },
-    {
       "key": "core_04.000_rights_part_a.md::373fee24538b",
       "snippet": "[Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail) | - [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-loc"
     },
@@ -67,16 +63,16 @@
       "snippet": "[Subcore 4-C](subcore_04.090_adoption_transition_architecture.md#subcore-4-c-adoption-transition-architecture-and-operational-pushes) | > - [Subcore 4-C](subcor"
     },
     {
-      "key": "core_04.000_rights_part_a.md::65380c1c75ee",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - Downstream: [System Alignm"
+      "key": "core_04.000_rights_part_a.md::8ab8ab8db508",
+      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **When certification appli"
     },
     {
-      "key": "core_04.000_rights_part_a.md::8293afc560fd",
+      "key": "core_04.000_rights_part_a.md::8f4a725cc781",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **Systems get verified bef"
     },
     {
-      "key": "core_04.000_rights_part_a.md::8ab8ab8db508",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **When certification appli"
+      "key": "core_04.000_rights_part_a.md::a004e5bbcb25",
+      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | This Article sets the floor "
     },
     {
       "key": "core_04.000_rights_part_a.md::b98c7b0aa661",
@@ -87,8 +83,12 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
     },
     {
-      "key": "core_04.000_rights_part_a.md::d77b1945e5f1",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **System alignment certifi"
+      "key": "core_04.000_rights_part_a.md::cc4bd6f9ab42",
+      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - Downstream: [System Alignm"
+    },
+    {
+      "key": "core_04.000_rights_part_a.md::d221bd6ed970",
+      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - Downstream: **Parts A thro"
     },
     {
       "key": "core_04.000_rights_part_a.md::e03170200478",
@@ -99,11 +99,11 @@
       "snippet": "[Subcore 4-B](subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) | > - [Subcore 4-B](subcore_04.080_integrity_trig"
     },
     {
-      "key": "core_04.000_rights_part_a.md::f446caebb978",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | This Article sets the floor "
+      "key": "core_04.000_rights_part_a.md::fe45f46928c5",
+      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **System alignment certifi"
     },
     {
-      "key": "core_04.010_rights_part_b.md::f75c525fdb18",
+      "key": "core_04.010_rights_part_b.md::5b2651fa68c3",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | These principles are require"
     },
     {
@@ -115,7 +115,7 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest) | - count against a system's alignment certification"
     },
     {
-      "key": "core_04.030_rights_part_d.md::335f78cb6e5e",
+      "key": "core_04.030_rights_part_d.md::1714a4dc676e",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **Read together:** [System"
     },
     {
@@ -123,7 +123,7 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | **Certification builds trust"
     },
     {
-      "key": "core_04.030_rights_part_d.md::5c2716e6e487",
+      "key": "core_04.030_rights_part_d.md::5f2c9e90d3bf",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [System Alignment Certific"
     },
     {
@@ -131,19 +131,19 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
     },
     {
-      "key": "core_04.050_rights_part_f.md::3f578a83fabb",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#45-verified-input-gate) | [Violation Nature](subcore_03.070_band_accountability_3.md#violation-nature) may "
-    },
-    {
       "key": "core_04.050_rights_part_f.md::b6cfbc2a14da",
       "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | **Owner layers:** [Subcore 10-B](subcore_10."
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::d4ae476c98fc",
+      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#45-verified-input-gate) | [Violation Nature](definitions/standing.md#defa317-violation-nature) may affect a"
     },
     {
       "key": "core_04.050_rights_part_f.md::f0535c1afeab",
       "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | **Owner layers:** [Subcore 10-B](subcore_10.020_"
     },
     {
-      "key": "core_04.060_rights_part_g.md::5c2716e6e487",
+      "key": "core_04.060_rights_part_g.md::5f2c9e90d3bf",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [System Alignment Certific"
     },
     {
@@ -163,16 +163,16 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **[Subcore 8-B](subcore_08"
     },
     {
+      "key": "core_05.000_charters.md::a75db15e3164",
+      "snippet": "[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) | 13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](de"
+    },
+    {
       "key": "core_05.000_charters.md::b98c7b0aa661",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
     },
     {
       "key": "core_05.000_charters.md::b98c7b0aa661#2",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
-    },
-    {
-      "key": "core_05.000_charters.md::ea27cc1faac6",
-      "snippet": "[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) | 13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](su"
     },
     {
       "key": "core_05.000_charters.md::fcacd9ac9697",
@@ -739,8 +739,120 @@
       "snippet": "[Subcore 10-D](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) | - **Stewardship failure:** Fail"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::537fe35d83bf",
+      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::dc2352f405c9",
       "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - It may feed or link to the applicable [Mate"
+    },
+    {
+      "key": "definitions/accountability_and_redress.md::f7b2e0f1111d",
+      "snippet": "[Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) | - the floors for each step, which [Subcore 19-A](../subcore_19.010_s"
+    },
+    {
+      "key": "definitions/apex_oversight_leg.md::099c137c33a0",
+      "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | Binding reliability, audi"
+    },
+    {
+      "key": "definitions/apex_participation_leg.md::3012e7d67e60",
+      "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | Binding nondiscrimination"
+    },
+    {
+      "key": "definitions/forums_and_routing.md::10400132ad4c",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - **Out of scope:** parallel verdict document"
+    },
+    {
+      "key": "definitions/forums_and_routing.md::48d145f00e18",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - **Secondary failure:** using the profile to"
+    },
+    {
+      "key": "definitions/harm_and_proportionality.md::47b9ec34509f",
+      "snippet": "[Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - **Standing boundary:** When verified as"
+    },
+    {
+      "key": "definitions/institutional_certification.md::b24b1c906ccb",
+      "snippet": "[Subcore 9-B](../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) | - Who must "
+    },
+    {
+      "key": "definitions/interpretation_and_compliance.md::16fd372c05c3",
+      "snippet": "[Subcore 10-D](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) | - how serious a verified violat"
+    },
+    {
+      "key": "definitions/standing.md::12036aed7dd2",
+      "snippet": "[Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - standing-effect / integration mechanics"
+    },
+    {
+      "key": "definitions/standing.md::32d2b6a8d7a9",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md) | - Chapter Three pointer; canonical mechanics: [Subcore 10-B](../subcore_10.020_standing_assessment.md"
+    },
+    {
+      "key": "definitions/standing.md::613abd650e53",
+      "snippet": "[Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - [Subcore 10-F](../subcore_10.060_standi"
+    },
+    {
+      "key": "definitions/standing.md::8535cdc46c3b",
+      "snippet": "[Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - Chapter Three pointer; canonical mechan"
+    },
+    {
+      "key": "definitions/standing.md::8cc32d248ad4",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - Axis mechanics: [Contribution Nature](stand"
+    },
+    {
+      "key": "definitions/standing.md::baf10405bdcf",
+      "snippet": "[Subcore 10-F](../subcore_10.060_standing_integration.md) | - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.m"
+    },
+    {
+      "key": "definitions/standing.md::c74309ab07db",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md) | - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.md"
+    },
+    {
+      "key": "definitions/system_certification.md::14ce1c38a95a",
+      "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - The certification inter"
+    },
+    {
+      "key": "definitions/system_certification.md::423014815559",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) | 5. any feed into [Subcore 10-B](../subcore_10.020_standing_assessment.md#"
+    },
+    {
+      "key": "definitions/system_certification.md::432924ef40e7",
+      "snippet": "[Subcore 8-F](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) | - [Subcore 8-F](../subcore_08.060_sys"
+    },
+    {
+      "key": "definitions/system_certification.md::4549d271863d",
+      "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](../subcor"
+    },
+    {
+      "key": "definitions/system_certification.md::4549d271863d#2",
+      "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](../subcor"
+    },
+    {
+      "key": "definitions/system_certification.md::6a3dc2556c2a",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - [Subcore 10-B](../subcore_10.020_standing_a"
+    },
+    {
+      "key": "definitions/system_certification.md::6a3dc2556c2a#2",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - [Subcore 10-B](../subcore_10.020_standing_a"
+    },
+    {
+      "key": "definitions/system_certification.md::6f4bd8cd677b",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - a permanent permission slip, reputation sco"
+    },
+    {
+      "key": "definitions/system_certification.md::824de83acb92",
+      "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | 1. materially impactful a"
+    },
+    {
+      "key": "definitions/system_certification.md::ebe88a5c80ac",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - a standing effect or violation finding — [S"
+    },
+    {
+      "key": "definitions/system_certification.md::ebe88a5c80ac#2",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - a standing effect or violation finding — [S"
+    },
+    {
+      "key": "definitions/system_certification.md::fb1d4b3b2b6d",
+      "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) | - feeding [Subcore 10-B](../subcore_10.020_standing_assessment.md#4-quest"
+    },
+    {
+      "key": "definitions/systems_institutions_charters.md::4549d271863d",
+      "snippet": "[Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](../subcor"
     },
     {
       "key": "subcore_03.020_definition_integrity.md::00058c3d4613",
@@ -793,122 +905,6 @@
     {
       "key": "subcore_03.030_burden_traceability_verification.md::a7d53b1b4e4b",
       "snippet": "[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recerti"
-    },
-    {
-      "key": "subcore_03.055_apex_oversight_leg.md::60344032fb75",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | Binding reliability, audit, "
-    },
-    {
-      "key": "subcore_03.060_apex_participation_leg.md::fcc2072541fd",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | Binding nondiscrimination, a"
-    },
-    {
-      "key": "subcore_03.070_band_accountability.md::b576c3f72e13",
-      "snippet": "[Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) | - the floors for each step, which [Subcore 19-A](subcore_19.010_special"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::0d8c3cf8a272",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - **Secondary failure:** using the profile to by"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::192dda295cb0",
-      "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - [Subcore 10-F](subcore_10.060_standing_int"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::1fabc33ea471",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md) | - Chapter Three pointer; canonical mechanics: [Subcore 10-B](subcore_10.020_standing_assessment.md) [Sub"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::63247b22b715",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md) | - Keep every **standing effect** traceable to [Subcore 10-B](subcore_10.020_standing_assessment.md) **§2"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::962d2798107b",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - **Out of scope:** parallel verdict documents; "
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::ae6089ee8803",
-      "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md) | - Keep every **standing effect** traceable to [Subcore 10-B](subcore_10.020_standing_assessment.md) **§"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::b9eed2c0347a",
-      "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - **Standing boundary:** When verified as co"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::c626214e6521",
-      "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - Chapter Three pointer; canonical mechanics"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::c9e87870242e",
-      "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - standing-effect / integration mechanics, w"
-    },
-    {
-      "key": "subcore_03.070_band_accountability_3.md::cd72b44b956e",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - Axis mechanics: [Contribution Nature](subcore_"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::2b0b7232e268",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - a permanent permission slip, reputation score,"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::30a6e8ffc3ff",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - The certification interval"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::60d529c5ca8f",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - a standing effect or violation finding — [Subc"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::60d529c5ca8f#2",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - a standing effect or violation finding — [Subc"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::ffa13c7ebdc1",
-      "snippet": "[Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) | - Who must be "
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::085f40300da4",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | 1. materially impactful alig"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::4ca410e73d69",
-      "snippet": "[Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) | - [Subcore 8-F](subcore_08.060_system_al"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::4ec04ae472bc",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) | - feeding [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1-"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::a29f5dccee8b",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - [Subcore 10-B](subcore_10.020_standing_assessm"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::a29f5dccee8b#2",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - [Subcore 10-B](subcore_10.020_standing_assessm"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::b98c7b0aa661",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::b98c7b0aa661#2",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::cf38251e5d7f",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) | 5. any feed into [Subcore 10-B](subcore_10.020_standing_assessment.md#4-ques"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_3.md::b98c7b0aa661",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
-    },
-    {
-      "key": "subcore_03.080_band_integrative.md::ead12024500c",
-      "snippet": "[Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) | - how serious a verified violation"
-    },
-    {
-      "key": "subcore_03.085_band_oversight.md::60a289c5c0f8",
-      "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | **Oversight frame.** Under t"
     },
     {
       "key": "subcore_04.080_integrity_triggers_enforcement.md::1b1203ae52ac",
@@ -1003,7 +999,7 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | > **Upstream:** [Subcore 8-B"
     },
     {
-      "key": "subcore_08.010_system_classification.md::b90f14dd0989",
+      "key": "subcore_08.010_system_classification.md::9778fe8ff8ad",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | > This file is **part of the"
     },
     {
@@ -1063,7 +1059,7 @@
       "snippet": "[Subcore 9-C](subcore_09.030_institutional_certification_seats_sequence_readiness.md#subcore-9-c-institutional-certification-seats-sequence-and-readiness) | > *"
     },
     {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::cf3cae4b5122",
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::b00585c40a8e",
       "snippet": "[Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) | "
     },
     {
@@ -1115,11 +1111,11 @@
       "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - [Subcore 10-B](subcore_10.020_standing_assessm"
     },
     {
-      "key": "subcore_08.050_system_certification_record_contents.md::43079f313b14",
+      "key": "subcore_08.050_system_certification_record_contents.md::29546ddeb40c",
       "snippet": "[Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-chall"
     },
     {
-      "key": "subcore_08.050_system_certification_record_contents.md::75ea9f4def58",
+      "key": "subcore_08.050_system_certification_record_contents.md::43079f313b14",
       "snippet": "[Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-chall"
     },
     {
@@ -1175,12 +1171,12 @@
       "snippet": "[Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) | Subcore 9-A is"
     },
     {
-      "key": "subcore_09.010_institution_class_evaluation_items.md::5a1fa8b9c221",
-      "snippet": "[Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) | > **Upstream:*"
+      "key": "subcore_09.010_institution_class_evaluation_items.md::37dec277e49e",
+      "snippet": "[Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) | > This file is"
     },
     {
-      "key": "subcore_09.010_institution_class_evaluation_items.md::87ab7c830436",
-      "snippet": "[Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) | > This file is"
+      "key": "subcore_09.010_institution_class_evaluation_items.md::5a1fa8b9c221",
+      "snippet": "[Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) | > **Upstream:*"
     },
     {
       "key": "subcore_09.010_institution_class_evaluation_items.md::d12d3528a1f4",
@@ -1247,12 +1243,12 @@
       "snippet": "[Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-an"
     },
     {
-      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::1c7340b86f6f",
-      "snippet": "[Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-an"
-    },
-    {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::245687d99d33",
       "snippet": "[Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) | "
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::50d94d260752",
+      "snippet": "[Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-an"
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::9b2482e104b9",
@@ -1279,7 +1275,7 @@
       "snippet": "[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recerti"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::f2ca9e742bc1",
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::4f3e9d529f89",
       "snippet": "[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recerti"
     },
     {
@@ -1335,16 +1331,16 @@
       "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | > **Downstream:** [Subcore 10-D §3 Question "
     },
     {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::4c172cd92433",
+      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | > This file is **part of the Sentient Constituti"
+    },
+    {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::a13d28ae84ed",
       "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | Standing Records move between adopters, foru"
     },
     {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::ea1d83f01a31",
       "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | Subcore 10-A is the constitutional owner of four"
-    },
-    {
-      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::fa13eb0bf813",
-      "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | > This file is **part of the Sentient Constituti"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::07b251517b4a",
@@ -1415,7 +1411,7 @@
       "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - what follows to [Subcore 10-F](subcore_10."
     },
     {
-      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::cb0b584da63a",
+      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::2b54e231a715",
       "snippet": "[Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) | > This file is **part of the Senti"
     },
     {
@@ -1459,12 +1455,12 @@
       "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | - [Subcore 10-F](subcore_10.060_standing_int"
     },
     {
-      "key": "subcore_10.050_integration_record_processing_order.md::23ab9a46961d",
-      "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | > This file is **part of the Sentient Consti"
-    },
-    {
       "key": "subcore_10.050_integration_record_processing_order.md::592e8591ead8",
       "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | Subcore 10-E is the constitutional owner of "
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::5aedd76ced7b",
+      "snippet": "[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) | > This file is **part of the Sentient Consti"
     },
     {
       "key": "subcore_10.050_integration_record_processing_order.md::fb5a27acf51c",
@@ -1519,8 +1515,8 @@
       "snippet": "[Subcore 19-B](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) | - This file: purpose, role, and scope (§1); why spe"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::2dd436aedd65",
-      "snippet": "[Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) | > This file is **part of the Sentient Constitution**: a [subcore](subco"
+      "key": "subcore_19.020_special_enforcement_procedure.md::21703e2cedaf",
+      "snippet": "[Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) | > This file is **part of the Sentient Constitution**: a [subcore](defin"
     },
     {
       "key": "subcore_19.020_special_enforcement_procedure.md::d0d07dc447b4",

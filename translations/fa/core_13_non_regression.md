@@ -67,7 +67,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
-- بالادست: [فصل سیزدهم](#chapter-thirteen-non-regression-and-substantive-amendment-validity) فهرست کف گشایش (فصل‌های یکم تا چهارم، دهم، یازدهم)؛ تعریف‌های یکپارچه — [ایمنی (قید)](../../core_05_band_continuity.md#safety-constraint)، [حقیقت (قید قانون اساسی)](core_05_band_oversight.md#truth-constitutional-constraint)، [یکپارچگی معرفتی](core_05_band_oversight.md#epistemic-integrity) (O/M/A/C معیار زیر [حقیقت و یکپارچگی معرفتی](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster))، [کرامت و جایگاه اخلاقی برابر](../../core_05_band_participation.md#dignity-and-equal-moral-standing)، [عاملیت معنادار](../../core_05_band_participation.md#meaningful-agency)، و کف‌های مرتبط نام‌گذاری‌شده در متن عملیاتی ([تعریف‌های فصل پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions)).
+- بالادست: [فصل سیزدهم](#chapter-thirteen-non-regression-and-substantive-amendment-validity) فهرست کف گشایش (فصل‌های یکم تا چهارم، دهم، یازدهم)؛ تعریف‌های یکپارچه — [ایمنی (قید)](../../core_05_band_continuity.md#safety-constraint)، [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#truth-constitutional-constraint)، [یکپارچگی معرفتی](definitions/truth_and_publication.md#epistemic-integrity) (O/M/A/C معیار زیر [حقیقت و یکپارچگی معرفتی](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster))، [کرامت و جایگاه اخلاقی برابر](../../core_05_band_participation.md#dignity-and-equal-moral-standing)، [عاملیت معنادار](../../core_05_band_participation.md#meaningful-agency)، و کف‌های مرتبط نام‌گذاری‌شده در متن عملیاتی ([تعریف‌های فصل پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions)).
 - پایین‌دست: [§2](#2-test-1-substantive-non-regression-validity) سیاههٔ آزمون 1؛ [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) ضدگریز و ماشه‌های ارجاع.
 - خوانده شود با: [فصل ششم](core_06_rights_part_a.md#chapter-six-foundational-rights) برای جزئیات کف حقوق؛ [فصل‌های دوم تا چهارم](core_02_definition_structure.md) برای راستی‌آزمایی، دروازه‌های ردپا، و مشاهده‌پذیری به‌عنوان بردارهای بالقوهٔ تنگ‌کردن غیرمستقیم.
 
@@ -160,7 +160,7 @@
 
 - بالادست: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) انضباط فقط‌ارجاع؛ [فصل هشتم](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) و [فصل دهم](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) مالکان معیار.
 - پایین‌دست: [فصل پانزدهم §12](../../core_17_amendment_ratification.md#12-layer-scope) انضباط لایه‌ای رویه‌ای آیینه‌ای؛ متن پیاده‌سازی برای مکانیک اجرای بازبینی.
-- خوانده شود با: [پشتهٔ اختیار و سلسله‌مراتب درونی](core_05_band_integrative.md#owner-non-relocation) و [دیباچه — فهرست مثبت مالکان](core_00_preamble.md#4-principles-definitions-and-rights)؛ [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) دربارهٔ مسیر تغییر و پذیرش؛ [فصل پانزدهم](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) برای آزمون‌های اعتباری که رده‌بندی طبقه‌بندی خانه را تکرار نمی‌کنند.
+- خوانده شود با: [پشتهٔ اختیار و سلسله‌مراتب درونی](definitions/corpus_and_authority.md#owner-non-relocation) و [دیباچه — فهرست مثبت مالکان](core_00_preamble.md#4-principles-definitions-and-rights)؛ [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) دربارهٔ مسیر تغییر و پذیرش؛ [فصل پانزدهم](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) برای آزمون‌های اعتباری که رده‌بندی طبقه‌بندی خانه را تکرار نمی‌کنند.
 
 </details>
 
@@ -171,14 +171,14 @@
 این فصل می‌تواند کنترل‌های فوری پاسداری از اعتبار را اعمال کند. آن کنترل‌ها شامل‌اند:
 - بازبینی تشدیدشده؛
 - تعلیق موقتی جایی که به‌طور مادی لازم است؛
-- [حفظ شاهد](core_05_band_oversight.md#evidence-preservation)؛ و
+- [حفظ شاهد](definitions/transparency_and_audit.md#evidence-preservation)؛ و
 - انتشار ترمیم.
 
-زیر [پشتهٔ اختیار و سلسله‌مراتب درونی](core_05_band_integrative.md#owner-non-relocation)، این فصل نباید تکالیفی را که لایهٔ مالک قانون اساسی دیگری مالک است جذب، بازگو، یا جابه‌جا کند — از جمله طبقه‌بندی نهایی تخلف، رده‌بندی تحریم، اندازه‌گیری ردپا، گردش‌کار رسیدگی، یا اعتبار رویه‌ای اصلاح که به‌ترتیب فصل‌های هشتم، دهم، یازدهم، و پانزدهم مالک‌اند. زبان خانه‌مانند یا طبقه‌بندی‌مانند در این فصل یا در **فصل پانزدهم** فقط به‌عنوان **اکتشاف ماشه یا ارجاع** برای مسیر دادن به مالکان معیار عمل می‌کند و برای طبقه‌بندی نهایی تخلف **غیرمعیار** است.
+زیر [پشتهٔ اختیار و سلسله‌مراتب درونی](definitions/corpus_and_authority.md#owner-non-relocation)، این فصل نباید تکالیفی را که لایهٔ مالک قانون اساسی دیگری مالک است جذب، بازگو، یا جابه‌جا کند — از جمله طبقه‌بندی نهایی تخلف، رده‌بندی تحریم، اندازه‌گیری ردپا، گردش‌کار رسیدگی، یا اعتبار رویه‌ای اصلاح که به‌ترتیب فصل‌های هشتم، دهم، یازدهم، و پانزدهم مالک‌اند. زبان خانه‌مانند یا طبقه‌بندی‌مانند در این فصل یا در **فصل پانزدهم** فقط به‌عنوان **اکتشاف ماشه یا ارجاع** برای مسیر دادن به مالکان معیار عمل می‌کند و برای طبقه‌بندی نهایی تخلف **غیرمعیار** است.
 
 ناهم‌راستایی میان‌لایه که گردش‌کار رسیدگی، مکانیک تحریم، یا جوهر طبقه‌بندی را از لایهٔ مالکی دیگر به **فصل سیزدهم** یا **فصل پانزدهم** وارد کند — خواه به‌صورت متن مستقیم، خواه به‌صورت نثر راهنمای خواننده که به اثر عملیاتی بالا برده شود، خواه به‌صورت استنتاج از زبان ماشهٔ بازبینی — زیر این بخش **غیرمنطبق** است.
 
-افزوده‌های آینده که به زبان تخلف‌مانند، تحریم‌مانند، یا طبقه‌بندی‌مانند دست بزنند باید اشاره‌گر صریح عدم‌جابه‌جایی به خانهٔ مالک معیار در [دیباچه — فهرست مثبت مالکان](core_00_preamble.md#4-principles-definitions-and-rights) داشته باشند، خوانده با [پشتهٔ اختیار و سلسله‌مراتب درونی](core_05_band_integrative.md#owner-non-relocation).
+افزوده‌های آینده که به زبان تخلف‌مانند، تحریم‌مانند، یا طبقه‌بندی‌مانند دست بزنند باید اشاره‌گر صریح عدم‌جابه‌جایی به خانهٔ مالک معیار در [دیباچه — فهرست مثبت مالکان](core_00_preamble.md#4-principles-definitions-and-rights) داشته باشند، خوانده با [پشتهٔ اختیار و سلسله‌مراتب درونی](definitions/corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">راهنمای خواننده (غیرعملیاتی): نمایهٔ مسیرگذاری لایهٔ فصل سیزدهم</span></strong></summary>

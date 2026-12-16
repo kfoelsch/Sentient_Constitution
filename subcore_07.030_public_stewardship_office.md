@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-C**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-C**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*); [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).
@@ -79,7 +79,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*).
-- Read with: [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation).
+- Read with: [Strategic Stewardship Obligation](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation).
 
 </details>
 
@@ -93,14 +93,14 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): the governing authority must answer for how its strategy meets long-term risks;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): long-term risks are assessed outside the body that would rather not see them;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): future generations gain a voice in decisions that affect them;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): the governing authority must answer for how its strategy meets long-term risks;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): long-term risks are assessed outside the body that would rather not see them;
+    - [Participation](definitions/apex_participation_leg.md#participation): future generations gain a voice in decisions that affect them;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): wellbeing is pursued for those who come later as well as those here now;
     - [Continuity](core_00.000_preamble.md#continuity): risks to survival, ecology, and productive capacity are seen early enough to act on;
 - Chapter Twenty:
-  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation);
+  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
 - Chapter Two:
   - [§16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests): representing those a system or institution affects includes planning for their future;
 - Chapter Four Articles:
@@ -183,7 +183,7 @@ It looks beyond the fifth outlook horizon (100 years) where a risk requires it. 
       - cost trends for essentials such as energy, food, housing, key materials, and labor;
       - economic cycles: where the economy stands in the cycle, and the likely risk, depth, and timing of downturns;
       - shifts in work and employment, including work taken over by automation; and
-      - the condition of [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity), including the aging and replacement of infrastructure;
+      - the condition of [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), including the aging and replacement of infrastructure;
 - **Nature and critical systems:**
   - **Ecology:** ecological limits and footprint, as **Article I-B** (*Ecological Footprint and Transparency*) requires to be visible, including climate, biodiversity, soil, and water;
   - **Critical systems:** the resilience of systems whose failure would be catastrophic or hard to recover from;
@@ -356,7 +356,7 @@ The office reviews and publishes what it receives, but the plan stays the body's
         - **Creative work:** a sentient's own unreleased works (Type Y).
 
       Type G source records stay non-public but open to structured audit access;
-    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems);
+    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions);
     - **Holding back:** any withholding is narrow, documented, and challengeable, and the published version notes which type was withheld and why. No withholding may hide a material risk, a failure, or a lack of progress.
 - **Limits:**
     - the office may say that a plan falls short and why;

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-L**. It was added on 2026-12-09.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-L**. It was added on 2026-12-09.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Remedy and Restoration Office*); [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*); [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*); [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment); [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
 > **Read with:** [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions), and [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity) (*Remedy-System Durability and Parity*).
@@ -86,10 +86,10 @@
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): ordered repair and restitution are tracked through to real delivery rather than stopping at a judgment;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): lock-to-remedy parity ratios and restoration backlogs stay continuously visible on the public record;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): both harmed sentients seeking delivery and locked sentients seeking reassessment have an accessible, non-hostile administrative route;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): remedy disbursement and reassessment intake run on published clocks so delay cannot nullify redress;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): ordered repair and restitution are tracked through to real delivery rather than stopping at a judgment;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): lock-to-remedy parity ratios and restoration backlogs stay continuously visible on the public record;
+    - [Participation](definitions/apex_participation_leg.md#participation): both harmed sentients seeking delivery and locked sentients seeking reassessment have an accessible, non-hostile administrative route;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): remedy disbursement and reassessment intake run on published clocks so delay cannot nullify redress;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because real repair heals harm and real restoration keeps accountability revisable across time;
 - Chapter Two principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
@@ -191,7 +191,7 @@ To support [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final
     - supervised financial limits under a Financial Authority Standing Lock; and
     - verified reduced-scale operation under a Risk Authority Standing Lock.
 - **After the decision:**
-  - **Archival and notice takedown:** once a forum enters a final restoration order and the applicable rest-state window in [Chapter Thirteen §4.3 Rest State and Archival](core_13.000_final_effect_restoration_enforcement.md#43-rest-state-and-archival) closes, the office starts the administrative archival of the resolved Standing Record and the removal of any expired public notice. [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) continues.
+  - **Archival and notice takedown:** once a forum enters a final restoration order and the applicable rest-state window in [Chapter Thirteen §4.3 Rest State and Archival](core_13.000_final_effect_restoration_enforcement.md#43-rest-state-and-archival) closes, the office starts the administrative archival of the resolved Standing Record and the removal of any expired public notice. [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) continues.
   - **No forgiveness or offset:** the office verifies factual completion only. It never treats apology, reputation, prior contribution, or passage of time alone as lifting a lock.
     - **The forum decides:** it never substitutes its verification for the independent forum finding required by **Chapter Twelve §4.5** (*Special Locks*) and **Chapter Thirteen §4.1** (*Reassessment and Restoration Outcomes*).
 
@@ -267,7 +267,7 @@ The offices are equals, and none is under another:
 - **Chapter Seventeen forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
 - **The Public Safety Office and Chapter Nineteen enforcement:** [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) and Chapter Nineteen enforcement bodies handle protective and coercive compliance. This office refers verified defaults to them and shares no budget or decision-makers with them.
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) audits this office's escrow accounts, insolvency-bridge reserves, parity calculations, and backlog reports, without directing individual case files.
-- **Reports of evasion, capture, or underfunding:** a report of hidden evasion or capture of a remedy system is an [integrity trigger](subcore_03.070_band_accountability_2.md#integrity-trigger), and goes to the investigating seat under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off). Underfunding goes through the parity alert of §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
+- **Reports of evasion, capture, or underfunding:** a report of hidden evasion or capture of a remedy system is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger), and goes to the investigating seat under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off). Underfunding goes through the parity alert of §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
 
 <a id="9-records-track-record-audit-and-challenge"></a>
 ### 9. Records, Track Record, Audit, and Challenge

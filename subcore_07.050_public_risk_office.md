@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-E**. It was added on 2026-12-04.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-E**. It was added on 2026-12-04.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
 > **Read with:** [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*), and [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
@@ -53,7 +53,7 @@
 **Why apart from the Public Information Office:**
 
 - **Different work:** the Public Information Office measures what has happened and must be trusted by everyone, whatever its numbers show. Risk work looks ahead, names the bodies that carry a risk, and leads to warnings that others may act on. Pressure on a warning would become pressure on the official statistics if one office held both.
-- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule) of [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), data held for statistics is never used against anyone it identifies. An office that watches named bodies for risk must not hold that data. Keeping the two offices apart keeps that line firm.
+- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), data held for statistics is never used against anyone it identifies. An office that watches named bodies for risk must not hold that data. Keeping the two offices apart keeps that line firm.
 - **Each tests the other:** the Public Information Office publishes the outcome data against which this office's past warnings are scored, and this office may question whether a statistic captures a risk. Neither can do that to itself.
 - **No single office of official truth:** one office holding both the official numbers and the official warnings would be the most valuable target for capture in the Constitution.
 
@@ -62,10 +62,10 @@
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): a system fails when surfacing or reducing a risk to others goes unrewarded or is penalized, and when exposing others to risk they did not accept pays;
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): risks are assessed outside the bodies that carry them;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): those named in a warning answer for the risk in public;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): sentients can see the risks they are exposed to and report risks they see;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): risks are seen and brought before those who can act early enough to matter;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): risks are assessed outside the bodies that carry them;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): those named in a warning answer for the risk in public;
+    - [Participation](definitions/apex_participation_leg.md#participation): sentients can see the risks they are exposed to and report risks they see;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): risks are seen and brought before those who can act early enough to matter;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because irreversible and catastrophic harm is seen early, and [Flourishing](core_00.000_preamble.md#flourishing), because a claim of risk is tested in public before it is used to restrict anyone;
 - Chapter Two principles:
   - [§4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk);
@@ -128,7 +128,7 @@ This section has four parts:
 
 The office watches these risks:
 
-- **Material risks to others:** risks that are material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and fall on sentients who did not accept them, in any field.
+- **Material risks to others:** risks that are material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and fall on sentients who did not accept them, in any field.
 - **Risks across bodies:** risks that build across many bodies at once, such as shared dependencies, concentration, and harms that spread from one system to another, which no single body's own assessment would show.
 - **Where it looks first:** public bodies, and systems and Institutions of Class C or higher, are watched as a matter of course. Others are assessed only on a credible signal, such as a protected report, a published incident, or a referral.
   - **Certification plans for risk:** risk planning is already part of certification:
@@ -136,7 +136,7 @@ The office watches these risks:
     - **Institutions:** certification checks that an Institution is ready for the risks of its authority, under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) and [Subcore 9-E §3.4.1 Readiness for the Risks](subcore_09.050_new_material_authority_system_reopening.md#341-readiness-for-the-risks).
   - **The office adds an outside view:** it watches alongside that planning and does not replace it, and sends what it finds to the certifier under §6 (*Referral*).
 - **Not watched:**
-  - risk that a sentient knowingly accepts for themselves alone, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Risk a sentient accepts for themselves*). As that section provides, this does not cover risk accepted by a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) or by a sentient who lacks present capacity to accept it, which the office does watch; and
+  - risk that a sentient knowingly accepts for themselves alone, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Risk a sentient accepts for themselves*). As that section provides, this does not cover risk accepted by a [Developing Sentient](definitions/development_family_care.md#defp32-developing-sentient) or by a sentient who lacks present capacity to accept it, which the office does watch; and
   - risk to an authority's convenience, reputation, or control, which is not a risk to sentients.
 
 <a id="42-how-it-assesses-risk"></a>
@@ -147,7 +147,7 @@ The office watches these risks:
 Each assessment follows these rules:
 
 - **One measure of risk:** the office assesses each risk the same way:
-  - **What counts:** it assesses risk as [Risk](subcore_03.075_band_continuity_2.md#risk) defines it;
+  - **What counts:** it assesses risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it;
   - **Who bears it:** it names who would bear the risk and whether they accepted it; and
   - **How large:** wherever the shared standards allow, it states the size of the risk in Lifespan Equivalent Units, as [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) measures it.
 - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under §6 (*Referral*).
@@ -181,7 +181,7 @@ The office makes the risk finding on which a practice license or practice cleara
 The office's information comes from three sources:
 
 - **Its own access:** it may obtain the information its duties need under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*), from public bodies and from any body whose risk to others it is assessing.
-- **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
+- **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
 - **Public statistics:** it uses the Public Information Office's published statistics and may question in public whether a statistic captures a risk.
 
 <a id="5-the-public-risk-register-and-warnings"></a>
@@ -191,7 +191,7 @@ The office's information comes from three sources:
 
 **The register:** the office keeps a public **Public Risk Register** of the material risks to others it is watching. Each entry states the risk, who would bear it, the body or bodies that carry it, its likelihood, speed, severity, and reversibility, its confidence rung, what has been done about it, and its history. The register is updated as findings change, and an entry is closed with reasons when the risk is answered or found not material.
 
-**Warnings:** the office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) and may arrive before ordinary review could act. Each warning:
+**Warnings:** the office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) and may arrive before ordinary review could act. Each warning:
 
 - **States the finding:** the risk, the evidence, its confidence rung, the risks of restricting as well as of acting, and the lightest measure the office knows of that would answer the risk;
 - **Names what carries it:** the systems, Institutions, Operating Parties, and public bodies that carry the risk:

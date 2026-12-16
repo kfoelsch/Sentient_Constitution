@@ -44,8 +44,8 @@
   - [Pasal XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Pembentukan Institusi dan Penciptaan Usaha*).
 - Hilir: [§1](#1-purpose-and-role) sampai [§11](#11-relationship-to-standing); Bab Sebelas ([11.000](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)); [Bab Empat Belas](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000).
 - Baca bersama:
-  - [Sertifikasi Keselarasan Institusi](../../core_05.040_band_continuity.md#institutional-alignment-certification) dan
-  - [Catatan Sertifikasi Institusi](../../core_05.040_band_continuity.md#institutional-certification-record) (*makna Bab Lima*);
+  - [Sertifikasi Keselarasan Institusi](../../definitions/institutional_certification.md#institutional-alignment-certification) dan
+  - [Catatan Sertifikasi Institusi](../../definitions/institutional_certification.md#institutional-certification-record) (*makna Bab Lima*);
   - **CI-8.205 §6** (*isi Piagam Sistem dan Piagam Institusi, peninjauan, dan templat pembentukan*);
   - **CF-14.425** (*perlindungan integritas, operasi anti-pengambilalihan, dan dukungan anti-penghakiman diri*).
 
@@ -81,7 +81,7 @@ Bab Sepuluh adalah pemilik konstitusional **sertifikasi keselarasan institusi**.
   - [Institusi](../../core_05.040_band_continuity.md#institution);
   - [Piagam Institusi](../../core_05.040_band_continuity.md#institutional-charter);
   - [Piagam Sistem](../../core_05.040_band_continuity.md#system-charter);
-  - [Penciptaan Usaha](../../core_05.055_band_participation.md#business-creation).
+  - [Penciptaan Usaha](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -124,7 +124,7 @@ Pada sisi Sistem:
 
 #### 1.1 Siapa yang disertifikasi
 
-Institusi Kelas L atau lebih tinggi tercakup dalam Bab ini, dengan kelas yang ditentukan berdasarkan [§2.1 Kelas institusi](#21-institution-class). Ini termasuk Institusi yang sama sekali tidak menjalankan Sistem: Institusi itu tidak memiliki Catatan Sertifikasi Sistem untuk dikutip, dan kelasnya ditentukan dari dampaknya sendiri. **Portofolio** suatu Institusi adalah kumpulan Sistem yang dioperasikan, dikelola secara bertanggung jawab, atau dikendalikannya secara material ([Portofolio](../../core_05.040_band_continuity.md#portfolio)).
+Institusi Kelas L atau lebih tinggi tercakup dalam Bab ini, dengan kelas yang ditentukan berdasarkan [§2.1 Kelas institusi](#21-institution-class). Ini termasuk Institusi yang sama sekali tidak menjalankan Sistem: Institusi itu tidak memiliki Catatan Sertifikasi Sistem untuk dikutip, dan kelasnya ditentukan dari dampaknya sendiri. **Portofolio** suatu Institusi adalah kumpulan Sistem yang dioperasikan, dikelola secara bertanggung jawab, atau dikendalikannya secara material ([Portofolio](../../definitions/efficiency_capacity_dependency.md#portfolio)).
 
 - **Kelas A, B, C, dan L:** proses ini berlaku, dengan penyesuaian menurut kelas berdasarkan [§2.2 Penyesuaian menurut kelas](#22-scaling-by-class).
 - **Kelas P:** proses ini dianjurkan dan dapat digunakan secara sukarela. Proses menjadi wajib setelah klasifikasi ulang ke Kelas L atau lebih tinggi, atau saat Institusi secara sukarela menyatakan kepatuhan konstitusional. Institusi Kelas P yang memutuskan untuk mengambil kewenangan material baru diklasifikasikan ulang sekurang-kurangnya ke Kelas L saat menyampaikan pemberitahuan menurut [§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority), karena kewenangan itu secara definisi bersifat material ([§9.2.1 Hal yang dianggap sebagai kewenangan material baru](#921-what-counts-as-new-material-authority)) dan Institusi yang material dalam ranah mana pun sekurang-kurangnya adalah Kelas L ([§2.1 Kelas institusi](#21-institution-class), butir 2). Klasifikasi ulang berlangsung sejak pemberitahuan sampai pemberitahuan ditarik sebelum persetujuan, atau kewenangan tersebut tidak disetujui, dengan syarat belum ada kewenangan yang dijalankan berdasarkan pemberitahuan itu. Institusi kemudian kembali ke Kelas P dan sertifikasi pertama yang terbatas berakhir. Pemberitahuan baru memulainya kembali, dan pelaksanaan kewenangan tanpa persetujuan tetap menjadi temuan berdasarkan [§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority) (*Tanpa pemberitahuan, atau sebelum disetujui*). Hal ini mencerminkan [Bab Sembilan Bagian A §1 Tujuan dan Peran](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role).
@@ -148,7 +148,7 @@ Sertifikasi keselarasan institusi adalah pemeriksaan independen atas cara Instit
 - **Menunggu kewenangan material baru:** Institusi yang memutuskan untuk mengambil kewenangan material baru harus menunggu sampai sertifikasi ulangnya menyetujui kewenangan tersebut sebelum menjalankannya, sesuai ketentuan [§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority). **Pasal XI-E** (*Pembentukan Institusi dan Penciptaan Usaha*) menetapkan masa tunggu ini. Ketentuan ini bukan salah satu dari tiga gerbang terbatas dan bukan gerbang untuk membentuk atau menjalankan Institusi. Ketentuan ini hanya melekat pada kewenangan baru tersebut, sementara semua kegiatan Institusi lainnya berlanjut. Gambar dalam [§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority) merangkum langkah-langkahnya.
 - **Tidak ada jalan belakang:** Forum, pengadopsi, ataupun pejabat yang sedang menjabat tidak boleh menggunakan apa pun dalam Bab ini sebagai ambang otorisasi yang menghalangi pendiri atau melindungi pejabat petahana. Hal itu akan menggagalkan [Pasal XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Pembentukan Institusi dan Penciptaan Usaha*).
   - [Beban yang Dapat Dihindari](../../core_05.040_band_continuity.md#avoidable-burden) berlaku terhadap biaya proses.
-  - [Tata Kelola yang Disesuaikan dengan Kelas](core_05_band_oversight.md#classification-scaled-governance) berlaku terhadap kedalaman proses.
+  - [Tata Kelola yang Disesuaikan dengan Kelas](definitions/materiality_and_scrutiny.md#classification-scaled-governance) berlaku terhadap kedalaman proses.
   - Masa tunggu untuk kewenangan material baru berlaku dengan ketentuan yang sama bagi setiap Institusi dalam kelasnya, dan hanya untuk kewenangan yang sudah material bagi pihak lain.
 
 Gerbang izin mulai beroperasi bagi Sistem terpisah dan tetap berlaku bagi Sistem. Berdasarkan [Bab Sembilan Bagian B §7.1 Gerbang Izin Mulai Beroperasi](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate), Sistem baru atau perluasan material Sistem hanya dapat mulai beroperasi melalui sertifikasinya sendiri, apa pun status Institusinya.
@@ -159,7 +159,7 @@ Gerbang izin mulai beroperasi bagi Sistem terpisah dan tetap berlaku bagi Sistem
 
 Catatan Sertifikasi Institusi pertama harus diselesaikan dalam jangka waktu yang ditetapkan dokumen pengadopsi untuk kelas Institusi tersebut.
 
-- **Institusi baru:** Jangka waktu dimulai pada hari pertama Institusi berdampak material terhadap pihak lain, menurut penilaian [Materialitas Khusus Ranah](core_05_band_oversight.md#domain-specific-materiality), dan sertifikasi pertamanya bersifat sementara.
+- **Institusi baru:** Jangka waktu dimulai pada hari pertama Institusi berdampak material terhadap pihak lain, menurut penilaian [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality), dan sertifikasi pertamanya bersifat sementara.
 - **Institusi Kelas P yang diklasifikasi ulang setelah pemberitahuan:** Jangka waktu dimulai pada hari pemberitahuan disampaikan berdasarkan [§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority), seperti untuk Institusi baru, dan tidak pernah dimulai dari Jendela Transisi Adopsi yang sudah berakhir.
 - **Institusi yang sudah beroperasi:** Jangka waktunya adalah Jendela Transisi Adopsi berdasarkan [Pasal XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Adopsi Bertahap dan Kesinambungan Lantai Hak*), selaras dengan aturan bawaan dalam [Bab Tujuh §1.5 Kapan Piagam Sistem atau Piagam Institusi harus tersedia](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due).
 - **Jangka waktu terlewat:** Institusi yang membiarkan jangka waktu habis tanpa proses sertifikasi pertama, dan tidak dikecualikan di bawah ini, memiliki cacat yang harus dicatat dan diperbaiki; jangka waktu yang terlewat itu membuka proses tersebut. Institusi Kelas L atau lebih tinggi yang sudah beroperasi juga mengalami kegagalan tonggak sebagaimana diuraikan di bawah. Institusi tidak dihentikan atau dilarang beroperasi karena tidak ada gerbang ([§1.2 Tidak ada izin dan tidak ada gerbang untuk membentuk atau menjalankan](#12-no-permission-and-no-gate-on-forming-or-running)).
@@ -204,14 +204,14 @@ Bagian ini adalah **Fase I, Kerangka** bagi suatu Institusi.
      - keputusan yang dibuatnya mengenai akses makhluk sadar lain ke kebutuhan esensial untuk bertahan hidup, pendidikan, keselamatan, mata pencaharian, hak, atau status; dan
      - hal yang dikuasainya, seperti dana, catatan, keanggotaan, penguasaan catatan status, atau fungsi forum, sertifikator, maupun kantor catatan.
    - **Apakah dampaknya material:**
-     - apakah kegiatan Institusi sendiri bersifat material dalam ranah mana pun menurut [Materialitas Khusus Ranah](core_05_band_oversight.md#domain-specific-materiality), termasuk melakukan [Tindakan yang Mengikat Secara Material](../../core_05.035_band_accountability.md#materially-binding-act) yang harus diikuti pihak lain atau dapat mereka andalkan sebagai hal yang sudah ditetapkan;
+     - apakah kegiatan Institusi sendiri bersifat material dalam ranah mana pun menurut [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality), termasuk melakukan [Tindakan yang Mengikat Secara Material](../../core_05.035_band_accountability.md#materially-binding-act) yang harus diikuti pihak lain atau dapat mereka andalkan sebagai hal yang sudah ditetapkan;
      - Institusi yang material dalam satu ranah mana pun sekurang-kurangnya adalah Kelas L menurut **CS-9.305 (*Mekanisme klasifikasi Sistem*) dan CS-9.310** (*Klasifikasi dampak Sistem*); dan
      - pemberian bantuan, barang, tenaga kerja, atau layanan yang bebas diterima atau ditolak pihak lain, serta tidak mengendalikan akses siapa pun terhadap hal yang mereka butuhkan, tidak mengikat siapa pun. Itu merupakan tindakan, bukan Tindakan yang Mengikat Secara Material, dan hanya diperhitungkan melalui faktor-faktor lainnya.
    - **Tingkat ketergantungan terhadapnya:**
      - jumlah makhluk sadar yang bergantung padanya dan tingkat kemudahan untuk menggantinya;
      - tingkat pemusatan kewenangannya, menurut makna Garis Kendali Material; dan
      - tingkat kemungkinan untuk membalikkan keputusannya.
-3. **Kendali bersama:** Pihak Pengoperasi yang merupakan satu operasi menurut aturan agregasi dalam [Materialitas Khusus Ranah](core_05_band_oversight.md#domain-specific-materiality) (kendali praktis bersama dalam suatu [Garis Kendali Material](../../core_05.035_band_accountability.md#material-control-line); pendanaan saja tidak dihitung) diklasifikasikan bersama jika dalam praktik bertindak sebagai satu Institusi. Memecah Pihak Pengoperasi, portofolio, atau kewenangannya agar tidak ada bagian yang mencapai Kelas L merupakan penghindaran lingkup dan batas berdasarkan [Bab Tiga §2.1 Pola Penghindaran Umum](core_03_definition_integrity.md#21-common-evasion-patterns).
+3. **Kendali bersama:** Pihak Pengoperasi yang merupakan satu operasi menurut aturan agregasi dalam [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality) (kendali praktis bersama dalam suatu [Garis Kendali Material](../../core_05.035_band_accountability.md#material-control-line); pendanaan saja tidak dihitung) diklasifikasikan bersama jika dalam praktik bertindak sebagai satu Institusi. Memecah Pihak Pengoperasi, portofolio, atau kewenangannya agar tidak ada bagian yang mencapai Kelas L merupakan penghindaran lingkup dan batas berdasarkan [Bab Tiga §2.1 Pola Penghindaran Umum](core_03_definition_integrity.md#21-common-evasion-patterns).
 4. **Klasifikasi ulang:** Kelas dinilai kembali berdasarkan pemicu dalam [§9.2 Pemicu pembukaan kembali](#92-reopening-triggers). Klasifikasi beserta alasannya dinyatakan dalam Catatan Sertifikasi Institusi.
 
 <a id="22-scaling-by-class"></a>
@@ -221,7 +221,7 @@ Bagian ini adalah **Fase I, Kerangka** bagi suatu Institusi.
 Kelas institusi menentukan kedalaman bukti, independensi peninjauan, interval sertifikasi bawaan, dan pengungkapan dalam Catatan Sertifikasi Institusi, sebagaimana dilakukan [Bab Sembilan Bagian A §2.2 Cara kelas Sistem menskalakan setiap evaluasi](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation). Interval sertifikasi terdapat dalam [Bab Lima Belas §6 Penyelesaian tepat waktu, tingkatan materialitas, dan disiplin anti-penundaan](../../core_15.000_forum.md#review-cadence) (*Jadwal peninjauan*); dokumen adopsi dapat menetapkan interval yang lebih singkat dan menentukan jumlah sertifikasi ulang sementara berturut-turut yang bersih.
 
 - **Kelas A, B, dan C:** seluruh delapan butir dalam [§3 Evaluasi Sertifikasi Institusi Secara Utuh](#3-whole-institution-certification-evaluation), dengan bukti dan kemandirian yang sebanding dengan kelasnya.
-- **Kelas L:** delapan butir yang sama, dengan penyederhanaan, catatan yang lebih sederhana, dan interval sertifikasi bawaan yang lebih panjang jika [Tata Kelola yang Disesuaikan dengan Kelas](core_05_band_oversight.md#classification-scaled-governance) mengizinkannya. Inti proses Kelas L adalah membandingkan Piagam Institusi dengan praktik, Peta Peran, pernyataan pemeriksaan pembentukan, serta kemutakhiran sertifikasi Sistem yang dikutip. Tidak satu pun butir boleh dihilangkan; jika tidak ada temuan untuk suatu butir, hal itu dinyatakan dalam satu baris.
+- **Kelas L:** delapan butir yang sama, dengan penyederhanaan, catatan yang lebih sederhana, dan interval sertifikasi bawaan yang lebih panjang jika [Tata Kelola yang Disesuaikan dengan Kelas](definitions/materiality_and_scrutiny.md#classification-scaled-governance) mengizinkannya. Inti proses Kelas L adalah membandingkan Piagam Institusi dengan praktik, Peta Peran, pernyataan pemeriksaan pembentukan, serta kemutakhiran sertifikasi Sistem yang dikutip. Tidak satu pun butir boleh dihilangkan; jika tidak ada temuan untuk suatu butir, hal itu dinyatakan dalam satu baris.
 - **Kelas P:** sukarela, sebagaimana dinyatakan dalam [§1.1 Siapa yang disertifikasi](#11-who-is-certified).
 
 **Tuan rumah dalam praktik profesional bersama.** Jika Institusi menjadi tuan rumah ([**CI-16.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory) (*Lisensi praktik, izin praktik, dan praktik profesional bersama*)), sertifikasinya juga mengambil sampel tindakan anggota terhadap kursi yang diemban tuan rumah dan membandingkan pemberitahuan adopsi anggota dengan tindakan tuan rumah. Temuan mengenai tindakan seorang anggota adalah temuan mengenai anggota itu, dan hanya mengenai tuan rumah jika kursi yang diembannya gagal.
@@ -286,7 +286,7 @@ Setiap proses sertifikasi mengevaluasi delapan butir berikut, yang merupakan pad
      - siapa yang sebenarnya mengarahkan pemegang jabatan;
      - imbalan dan promosi yang diterima pemegang jabatan;
      - tindakan yang telah dilakukan pemegang jabatan dalam fungsi itu dan dapat diverifikasi; dan
-     - apakah siapa pun, termasuk pemegang jabatan, yang membuat [laporan yang dilindungi](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) atau menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) dikenai sanksi karenanya.
+     - apakah siapa pun, termasuk pemegang jabatan, yang membuat [laporan yang dilindungi](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) atau menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) dikenai sanksi karenanya.
    - Staf yang tidak memegang jabatan tercakup tidak diperiksa satu per satu. Pemeriksaan perlindungan staf ([Bab Tujuh §5.6 Pemeriksaan perlindungan staf](core_07_charters.md#56-staff-safeguards-check)) mencakup mereka, dan forum mengujinya terhadap operasi teramati dengan cara yang sama. Pemeriksaan menanyakan apakah:
      - aturan pengangkatan, gaji, promosi, dan pemberhentian Institusi tidak memberi imbalan untuk tindakan yang bertentangan dengan tujuan yang dinyatakannya;
      - tersedia jalur pelaporan yang dilindungi, dan tidak ada staf yang menggunakannya atau menolak instruksi yang melanggar hukum atau inkonstitusional yang dikenai sanksi; dan
@@ -697,7 +697,7 @@ Ada dua hal khusus bagi Institusi:
 
      Hanya forum tersebut yang memutuskan penangguhan, pengampuan, pemisahan struktural, atau pembubaran. Bab ini tidak menetapkan satu pun tindakan itu.
    - **Ke forum yang berwenang atas sentien bernama:** jika temuan sertifikasi bertumpu pada pemegang yang tidak autentik, atau pada penggunaan Institusi oleh sentien untuk melakukan pelanggaran, forum utama juga merujuk fakta kepada forum yang berwenang atas sentien tersebut.
-   - **Ke penguncian atau Penahanan Sementara:** jika pelanggaran terverifikasi ditemukan, perkara diteruskan ke Penguncian Standing Otoritas Institusi menurut [Bab Tiga Belas §6.5 Penguncian khusus](../../core_13.000_standing_integration.md#65-special-locks). Jika hanya dasar [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold) yang terpenuhi, perkara diteruskan ke Penahanan Sementara menurut [Bab Lima Belas §5 Penahanan sementara atas jalur seorang sentient tertentu](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway). Penahanan itu bersandar pada kewenangan sentient tersebut, bukan Institusi.
+   - **Ke penguncian atau Penahanan Sementara:** jika pelanggaran terverifikasi ditemukan, perkara diteruskan ke Penguncian Standing Otoritas Institusi menurut [Bab Tiga Belas §6.5 Penguncian khusus](../../core_13.000_standing_integration.md#65-special-locks). Jika hanya dasar [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold) yang terpenuhi, perkara diteruskan ke Penahanan Sementara menurut [Bab Lima Belas §5 Penahanan sementara atas jalur seorang sentient tertentu](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway). Penahanan itu bersandar pada kewenangan sentient tersebut, bukan Institusi.
 6. **Status:** Hanya melalui [§11 Hubungan dengan Status](#11-relationship-to-standing). Ketentuan ini juga berlaku bagi penolakan sertifikasi pertama: temuan yang mendasarinya dapat menjadi masukan berdasarkan [§11.2 Setiap hasil sertifikasi](#112-every-certification-outcome), dengan ketentuan yang sama seperti hasil lainnya.
 
 Institusi berstatus Tidak Bersertifikat dapat terus ada, menerbitkan Piagam Institusi, beroperasi, dan mengajukan kembali permohonan sesuai ketentuan Bab Sembilan Bagian B §7.4 (*Bukan larangan permanen*). Institusi tidak boleh menjalankan kewenangan material baru sampai sertifikasi ulang menyetujuinya ([§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority)).
@@ -723,7 +723,7 @@ Forum memutuskan apakah suatu Pihak Pengoperasi berada di luar hak untuk membent
   - [CS-6.310 Bagian B §9.3 Tipe O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data).
 - Hilir: [§9](#9-recertification-and-reopening); [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing).
 - Baca bersama:
-  - [Catatan Sertifikasi Institusi](../../core_05.040_band_continuity.md#institutional-certification-record);
+  - [Catatan Sertifikasi Institusi](../../definitions/institutional_certification.md#institutional-certification-record);
   - [Peta Peran Piagam](../../core_05.040_band_continuity.md#charter-role-map).
 
 </details>
@@ -787,9 +787,9 @@ Aturan integritas dalam [Bab Sembilan Bagian C §8.2 Transparansi dan kemampuan 
   - [Bab Satu §19.6 Mempertahankan Tanggung Jawab saat Kepemilikan atau Struktur Berubah](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6).
 - Tindak lanjut: [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing); [Bab Lima Belas](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000).
 - Baca bersama:
-  - [Sertifikasi Ulang](../../core_05.040_band_continuity.md#recertification);
-  - [Sertifikasi Sementara](../../core_05.040_band_continuity.md#provisional-certification);
-  - [Sertifikasi Penuh](../../core_05.040_band_continuity.md#full-certification);
+  - [Sertifikasi Ulang](../../definitions/system_certification.md#recertification);
+  - [Sertifikasi Sementara](../../definitions/system_certification.md#provisional-certification);
+  - [Sertifikasi Penuh](../../definitions/system_certification.md#full-certification);
   - **CF-14.435 §6** (*larangan penyelidikan diri*).
 
 </details>
@@ -838,7 +838,7 @@ Catatan Sertifikasi Institusi disertifikasi ulang sesuai jadwal yang ditetapkan 
 - **Perubahan portofolio:**
   - Sistem ditambahkan, dihentikan, digabung, dipecah, atau dialihkan ke atau dari Institusi; atau
   - perubahan pihak yang mengendalikan Sistem;
-- **Kewenangan material baru:** Institusi menerima kewenangan atas pihak lain yang material menurut [Materialitas Spesifik Ranah](core_05_band_oversight.md#domain-specific-materiality) dan tidak tercakup dalam Piagam Institusi serta Catatan Sertifikasi Institusi saat ini (didefinisikan dalam [§9.2.1 Apa yang termasuk kewenangan material baru](#921-what-counts-as-new-material-authority); sertifikasi ulang yang diwajibkan ada dalam [§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority));
+- **Kewenangan material baru:** Institusi menerima kewenangan atas pihak lain yang material menurut [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality) dan tidak tercakup dalam Piagam Institusi serta Catatan Sertifikasi Institusi saat ini (didefinisikan dalam [§9.2.1 Apa yang termasuk kewenangan material baru](#921-what-counts-as-new-material-authority); sertifikasi ulang yang diwajibkan ada dalam [§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority));
 - **Perubahan kepemilikan, kendali, atau struktur,** termasuk perubahan yang memindahkan kewenangan ke luar jalur yang telah dievaluasi ([Bab Satu §19.6 Mempertahankan Tanggung Jawab saat Kepemilikan atau Struktur Berubah](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes));
 - **Perubahan imbalan dan insentif:** perubahan material pada struktur gaji, promosi, target, atau imbalan Institusi;
 - **Cacat Peta Peran atau penguasaan:**
@@ -848,7 +848,7 @@ Catatan Sertifikasi Institusi disertifikasi ulang sesuai jadwal yang ditetapkan 
 - **Peristiwa pemegang jabatan:**
   - pergantian pemegang jabatan dalam jabatan tercakup;
   - perubahan pihak yang mengendalikan jabatan tersebut;
-  - kunci status terverifikasi atau [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold) atas pemegang jabatan; atau
+  - kunci status terverifikasi atau [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold) atas pemegang jabatan; atau
   - temuan bahwa pernyataan pemeriksaan pembentukan palsu atau tidak lengkap;
 - **Peristiwa kesiapan,** berdasarkan [Bab Sembilan Bagian B §7.3 Kesiapan Perbaikan: Kesediaan dan Kapasitas untuk Memperbaiki](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct):
   - langkah pembuktian atau tenggat syarat sertifikasi yang terlewat; atau
@@ -862,7 +862,7 @@ Pemicu yang material dan tepat waktu mewajibkan peninjauan forum secara tepat wa
 
 Kewenangan merupakan **kewenangan material baru** jika kedua syarat berikut terpenuhi:
 
-- **Material:** kewenangan tersebut memungkinkan Institusi memutuskan, mengarahkan, mengalokasikan, membatasi, atau mengendalikan sesuatu bagi pihak lain, dan bersifat material bagi mereka menurut [Materialitas Khusus Ranah](core_05_band_oversight.md#domain-specific-materiality).
+- **Material:** kewenangan tersebut memungkinkan Institusi memutuskan, mengarahkan, mengalokasikan, membatasi, atau mengendalikan sesuatu bagi pihak lain, dan bersifat material bagi mereka menurut [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - **Belum tercakup:** kewenangan tersebut belum tercakup dalam Piagam Institusi maupun Catatan Sertifikasi Institusi terkini.
 
 Kewenangan itu mencakup:
@@ -870,8 +870,8 @@ Kewenangan itu mencakup:
 - fungsi baru atau jenis keputusan baru terhadap pihak lain;
 - kelompok makhluk sadar baru yang diatur atau dipengaruhi Institusi;
 - ranah, sumber daya, atau sistem bersama baru yang dikendalikan Institusi;
-- jangkauan yang hanya bersifat material jika dihitung bersama Pihak Pengoperasi di bawah kendali bersama atau pihak lain dalam sistem bersama yang sama ([Kendala Integritas Materialitas](core_05_band_oversight.md#materiality-integrity-constraint); [Materialitas Sistemik](../../core_05.040_band_continuity.md#systemic-materiality)); dan
-- uji coba atau percobaan atas hal-hal di atas yang dengan sendirinya bersifat material, dinilai berdasarkan lingkup, populasi, dan durasi aktualnya menurut [Materialitas Khusus Ranah](core_05_band_oversight.md#domain-specific-materiality). Uji coba semacam itu menjalankan kewenangan tersebut, sehingga harus menunggu sertifikasi ulang seperti kewenangan penuh; [Bab Sembilan Bagian A §2.3 Sertifikasi uji coba](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) memperlakukan uji coba Sistem sebagai izin mulai beroperasi. Sertifikasi ulang disesuaikan dengan lingkup, populasi, dan durasi uji coba yang sebenarnya. Uji coba yang tidak material menurut ketentuan tersebut bukan kewenangan material baru.
+- jangkauan yang hanya bersifat material jika dihitung bersama Pihak Pengoperasi di bawah kendali bersama atau pihak lain dalam sistem bersama yang sama ([Kendala Integritas Materialitas](definitions/materiality_and_scrutiny.md#materiality-integrity-constraint); [Materialitas Sistemik](../../core_05.040_band_continuity.md#systemic-materiality)); dan
+- uji coba atau percobaan atas hal-hal di atas yang dengan sendirinya bersifat material, dinilai berdasarkan lingkup, populasi, dan durasi aktualnya menurut [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality). Uji coba semacam itu menjalankan kewenangan tersebut, sehingga harus menunggu sertifikasi ulang seperti kewenangan penuh; [Bab Sembilan Bagian A §2.3 Sertifikasi uji coba](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) memperlakukan uji coba Sistem sebagai izin mulai beroperasi. Sertifikasi ulang disesuaikan dengan lingkup, populasi, dan durasi uji coba yang sebenarnya. Uji coba yang tidak material menurut ketentuan tersebut bukan kewenangan material baru.
 
 Kewenangan itu tidak mencakup:
 
@@ -893,7 +893,7 @@ Institusi yang memutuskan untuk mengambil kewenangan material baru harus menjala
   - **Memberi izin, bukan menolak:** penyaringan otomatis dapat memberi izin bagi kewenangan baru, baik secara langsung maupun dengan syarat sertifikasi yang telah didukung Catatan Sertifikasi Institusi saat ini. Sistem itu sendiri tidak boleh menyatakan adanya penghalang (salah satu penghalang dalam [§9.2.3 Penghalang pemberian izin bagi kewenangan material baru](#923-blockers-to-clearing-new-material-authority)) atau menolak memberi izin. Penyaringan boleh menandai kemungkinan penghalang, tetapi hanya peninjau sentient dalam forum utama yang dapat menyatakannya setelah memeriksa hal yang ditandai.
   - **Kelas A, B, dan C:** Peninjau makhluk sadar dalam forum utama mengonfirmasi setiap persetujuan sebelum dianggap sebagai tanggapan resmi. Aturan ini berlaku bagi Institusi kelas tersebut dan Institusi yang masuk ke salah satu kelas itu karena kewenangan barunya. Target penerimaan berkas tetap berlaku untuk konfirmasi. Peninjau bertugas di forum utama, yang sudah memegang kursi verifikasi atau otorisasi dan harus independen dari Institusi ([§6.1 Empat kursi dalam sertifikasi institusi](#61-four-seats-in-an-institutional-certification)).
   - **Kelas L dan P:** Persetujuan otomatis dihitung sebagai tanggapan resmi tanpa konfirmasi. Institusi Kelas P diklasifikasi ulang sekurang-kurangnya menjadi Kelas L saat menyampaikan pemberitahuan ([§1.1 Siapa yang disertifikasi](#11-who-is-certified)), sehingga aturan Kelas L berlaku baginya.
-  - **Keadaan khusus:** Peninjau makhluk sadar mengambil alih perkara dalam kelas mana pun jika pemeriksaan menandai kemungkinan penghalang, tidak dapat menentukan apakah kewenangan sudah tercakup atau bersifat material, atau jika Institusi maupun makhluk sadar terdampak meminta peninjauan. Permintaan peninjauan dijawab dalam [target penerimaan berkas yang sesuai](../../core_05.040_band_continuity.md#tier-window), dihitung sejak permintaan. Permintaan tidak memperpanjang jangka waktu tingkat.
+  - **Keadaan khusus:** Peninjau makhluk sadar mengambil alih perkara dalam kelas mana pun jika pemeriksaan menandai kemungkinan penghalang, tidak dapat menentukan apakah kewenangan sudah tercakup atau bersifat material, atau jika Institusi maupun makhluk sadar terdampak meminta peninjauan. Permintaan peninjauan dijawab dalam [target penerimaan berkas yang sesuai](../../definitions/timing_and_urgency.md#tier-window), dihitung sejak permintaan. Permintaan tidak memperpanjang jangka waktu tingkat.
   - **Catatan dan tenggat tetap sama:** Catatan menunjukkan pemeriksaan yang dilakukan sehingga persetujuan otomatis dapat digugat seperti keputusan lainnya. Otomatisasi tidak memperpanjang target penerimaan berkas atau jangka waktu tingkat; pemeriksaan yang tidak berfungsi atau tidak menjawab dianggap sebagai tanggapan yang terlewat berdasarkan butir di bawah. Forum bertanggung jawab atas pemeriksaan sebagaimana atas Sistem apa pun yang digunakannya ([§6.3 Forum, sertifikator, dan kantor catatan sebagai institusi](#63-forums-certifiers-and-record-offices-as-institutions)).
 - **Masa tunggu:** Institusi tidak menjalankan kewenangan baru sampai sertifikasi ulang menyetujuinya.
   - **Semua kelas harus menunggu:** Tidak ada kelas yang dikecualikan; keadaan darurat maupun urgensi tidak menghapus masa tunggu.
@@ -941,7 +941,7 @@ flowchart TD
 
 Forum utama hanya boleh menolak pemberian izin bagi kewenangan material baru atas salah satu penghalang ini. Penghalang 2 sebagian besar merupakan fakta sederhana yang dibaca dari Peta Peran Piagam dan rantai kewenangan; penyaringan otomatis dapat memeriksanya ([§9.2.2 Sertifikasi ulang untuk kewenangan material baru](#922-recertification-for-new-material-authority)). Penghalang 1, 3, 4, dan 5 memerlukan penilaian, sehingga penyaringan boleh menandainya tetapi hanya peninjau sentient yang dapat menyatakannya. Masing-masing harus dibuktikan dengan bukti mengenai kewenangan baru atau kesiapan Institusi untuk memegangnya; forum mencatat pada Catatan Sertifikasi Institusi apa yang dapat mengatasinya:
 
-1. **Kewenangan yang tidak selaras:** Kewenangan baru akan melanggar [Kendala Konstitusional](core_05_band_integrative.md#constitutional-constraint) atau perlindungan Lantai Hak, atau evaluasi dalam [§3 Evaluasi Sertifikasi Institusi Secara Utuh](#3-whole-institution-certification-evaluation) sampai [§5 Evaluasi Lantai Hak dan Ranah](#5-rights-floor-and-domain-evaluations) menemukan cacat sertifikasi di dalamnya, dan tidak ada syarat sertifikasi yang dapat membatasi masalah tersebut.
+1. **Kewenangan yang tidak selaras:** Kewenangan baru akan melanggar [Kendala Konstitusional](definitions/corpus_and_authority.md#constitutional-constraint) atau perlindungan Lantai Hak, atau evaluasi dalam [§3 Evaluasi Sertifikasi Institusi Secara Utuh](#3-whole-institution-certification-evaluation) sampai [§5 Evaluasi Lantai Hak dan Ranah](#5-rights-floor-and-domain-evaluations) menemukan cacat sertifikasi di dalamnya, dan tidak ada syarat sertifikasi yang dapat membatasi masalah tersebut.
 2. **Tidak ada pertanggungjawaban atasnya:** Tidak ada jabatan bertanggung jawab yang dapat disebutkan untuk kewenangan baru, atau tidak ada jalur independen yang dapat menjangkaunya, sebagaimana diwajibkan oleh [§3 Evaluasi Sertifikasi Institusi Secara Utuh](#3-whole-institution-certification-evaluation) (butir 3 dan 5).
 3. **Ketidakselarasan yang belum diselesaikan dan tidak ada kesiapan untuk memperbaikinya:** Ketidakselarasan Institusi yang masih berlaku dan berkaitan dengan kewenangan baru belum diselesaikan, dan pemeriksaan kesiapan dalam [§7.3 Kesiapan perbaikan bagi Institusi](#73-remediation-readiness-for-an-institution) menyimpulkan Institusi tidak bersedia atau tidak mampu memperbaikinya dalam jangka waktu tingkat.
 4. **Penyembunyian:** Pemberitahuan atau keterangan Institusi palsu, direkayasa, atau disembunyikan secara material.
@@ -954,7 +954,7 @@ Hal-hal berikut bukan penghalang:
 - biaya atau beban kerja sertifikasi ulang bagi forum; atau
 - perselisihan dengan itikad baik mengenai suatu temuan, yang diajukan melalui jalur yang diterbitkan ([Bab Sembilan Bagian B §7.3.1 Kesediaan](core_09.005_system_alignment_certification_record_process.md#731-willingness)).
 
-**Penahanan dan kunci tetap berlaku.** Tiga gerbang terbatas dalam **Pasal XI-E** (*Pembentukan Institusi dan Penciptaan Usaha*) berlaku sesuai ketentuannya masing-masing. [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold) atau kunci status atas makhluk sadar tertentu melarang makhluk sadar itu, dalam jalur yang ditetapkan baginya, untuk mengambil atau menjalankan kewenangan baru. Larangan itu berlaku bagi makhluk sadar tersebut, bukan Institusi, dan bukan penghalang bagi Institusi; kewenangan itu masih dapat disetujui untuk pemegang lainnya.
+**Penahanan dan kunci tetap berlaku.** Tiga gerbang terbatas dalam **Pasal XI-E** (*Pembentukan Institusi dan Penciptaan Usaha*) berlaku sesuai ketentuannya masing-masing. [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold) atau kunci status atas makhluk sadar tertentu melarang makhluk sadar itu, dalam jalur yang ditetapkan baginya, untuk mengambil atau menjalankan kewenangan baru. Larangan itu berlaku bagi makhluk sadar tersebut, bukan Institusi, dan bukan penghalang bagi Institusi; kewenangan itu masih dapat disetujui untuk pemegang lainnya.
 
 Sebelum memutuskan untuk tidak memberi izin, forum memberi tahu Institusi tentang penghalang dan buktinya serta memberinya kesempatan menjawab dalam jendela tingkat. Keputusan menyatakan alasannya pada Catatan Sertifikasi Institusi ([Bab Sembilan Bagian C §8.1 Isi minimum catatan](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)).
 
@@ -1090,11 +1090,11 @@ Butir 6 (kemutakhiran setiap sertifikasi Sistem yang dikutip) bukan pelanggaran 
   - [Bab Sembilan Bagian C §10 Menggugat Sertifikasi](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) (9.010 §10), termasuk [§10.1 Kapan jalur gugatan dibuka](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) dan [§10.2 Jalur hak untuk menggugat](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths);
   - [Bab Sembilan Bagian B §6.3 Rantai hak untuk menggugat](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*urutan berjalannya jalur gugatan*);
   - [Pasal XXVI-C](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*Penyelesaian Tepat Waktu dan Batas Minimum Anti-Penundaan*);
-  - [Materialitas Khusus Ranah](core_05_band_oversight.md#domain-specific-materiality).
+  - [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - Hilir: [§11](#11-relationship-to-standing).
 - Baca bersama:
-  - [Catatan Sertifikasi Institusi](../../core_05.040_band_continuity.md#institutional-certification-record);
-  - [Hak untuk Menggugat](../../core_05.035_band_accountability.md#contestability).
+  - [Catatan Sertifikasi Institusi](../../definitions/institutional_certification.md#institutional-certification-record);
+  - [Hak untuk Menggugat](../../definitions/accountability_and_redress.md#contestability).
 
 </details>
 
@@ -1118,7 +1118,7 @@ Singkatnya, sebagaimana dinyatakan dalam Bab Sembilan Bagian C §10 Menggugat Se
 
 [Bab Sembilan Bagian C §10.1 Kapan jalur gugatan dibuka](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) berlaku dengan membaca Institusi sebagai pengganti Sistem. Ketentuan mengenai waktu dibukanya jalur dan lamanya jalur tetap terbuka adalah:
 
-- **Institusi yang sudah memiliki pemangku kepentingan:** jalurnya sudah terbuka atau terbuka ketika Catatan Sertifikasi Institusinya dibuka. Aturan ini mencakup Institusi dalam jendela Transisi Adopsi menurut [Pasal XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Adopsi Bertahap dan Keberlanjutan Lantai Hak*) dan Institusi yang menjalani [proses sertifikasi berikutnya](../../core_05.040_band_continuity.md#certification-pass).
+- **Institusi yang sudah memiliki pemangku kepentingan:** jalurnya sudah terbuka atau terbuka ketika Catatan Sertifikasi Institusinya dibuka. Aturan ini mencakup Institusi dalam jendela Transisi Adopsi menurut [Pasal XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Adopsi Bertahap dan Keberlanjutan Lantai Hak*) dan Institusi yang menjalani [proses sertifikasi berikutnya](../../definitions/system_certification.md#certification-pass).
 - **Institusi yang belum memiliki pemangku kepentingan:** jalur tantangan catatan yang diterbitkan terbuka saat hasil sertifikasi pertamanya diterbitkan, apa pun hasilnya. Dengan begitu tantangan dapat diajukan dan ketergantungan ditangguhkan sejak awal. Sampai saat itu Catatan Sertifikasi Institusi tetap menyebut jalur tersebut ([§6.2 Peran dan urutan forum](#62-forum-roles-and-sequence)); jalur lain dalam [§10.2 Jalur Kontestabilitas](#102-contestability-paths) tersedia sepanjang peninjauan.
 
 Kedua butir ini menggantikan butir Bab Sembilan Bagian C §10.1 Kapan jalur gugatan dibuka yang bergantung pada izin Sistem mulai beroperasi. Ketentuan lainnya mengikuti Bab Sembilan Bagian C §10.1. Pemangku kepentingan adalah makhluk sadar yang terdampak material oleh Institusi atau yang bergantung padanya secara material, sebagaimana ditemukan dalam evaluasi, bukan menurut identifikasi Institusi sendiri. Jalur tetap terbuka selama Institusi memiliki pemangku kepentingan; Institusi yang memperoleh pemangku kepentingan setelah sertifikasi membuka kembali peninjauan berdasarkan [§9 Sertifikasi Ulang dan Pembukaan Kembali](#9-recertification-and-reopening). Klaim bahwa Institusi selaras tidak didukung jika Institusi memiliki pemangku kepentingan tetapi tidak menyediakan jalur terbuka untuk menggugat catatannya.
@@ -1141,7 +1141,7 @@ Akses langsung ke jalur forum tetap tersedia jika penundaan akan secara material
 Ada dua hal khusus bagi Institusi:
 
 - Gugatan terhadap sertifikasi suatu Sistem sendiri diajukan melalui catatan Sistem tersebut. Gugatan itu tidak diperiksa dalam proses sertifikasi Institusi.
-- Gugatan mengenai kelas Institusi mengikuti jalur Gugatan dalam [Materialitas Khusus Ranah](core_05_band_oversight.md#domain-specific-materiality). Gugatan atas persoalan terkait diperiksa bersama sebagai satu perkara.
+- Gugatan mengenai kelas Institusi mengikuti jalur Gugatan dalam [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#domain-specific-materiality). Gugatan atas persoalan terkait diperiksa bersama sebagai satu perkara.
 
 <a id="11-relationship-to-standing"></a>
 ### 11. Hubungan dengan Status
@@ -1171,7 +1171,7 @@ Bagian ini adalah **Fase VI, Operasikan** bagi suatu Institusi. Bagian ini merup
 
 #### 11.1 Hal yang dapat diteruskan kepada status
 
-Hanya [Catatan Sertifikasi Institusi](../../core_05.040_band_continuity.md#institutional-certification-record) yang dapat meneruskan fakta ke standing; sisi tempat fakta itu ditempatkan mengikuti [Dua Tujuan Konstitusional](core_00_preamble.md#two-constitutional-aims). Tidak ada yang dihitung sebelum lolos gerbang masukan terverifikasi Bab Sebelas ([Bab Sebelas §2.5 Gerbang masukan terverifikasi](core_11_standing_assessment.md#25-verified-input-gate)), sebagaimana dijelaskan di bawah dalam [§11.3 Gerbang masukan terverifikasi](#113-verified-input-gate):
+Hanya [Catatan Sertifikasi Institusi](../../definitions/institutional_certification.md#institutional-certification-record) yang dapat meneruskan fakta ke standing; sisi tempat fakta itu ditempatkan mengikuti [Dua Tujuan Konstitusional](core_00_preamble.md#two-constitutional-aims). Tidak ada yang dihitung sebelum lolos gerbang masukan terverifikasi Bab Sebelas ([Bab Sebelas §2.5 Gerbang masukan terverifikasi](core_11_standing_assessment.md#25-verified-input-gate)), sebagaimana dijelaskan di bawah dalam [§11.3 Gerbang masukan terverifikasi](#113-verified-input-gate):
 
 - Catatan Sertifikasi Institusi yang menunjukkan bahwa perilaku Institusi sendiri benar-benar selaras dengan Lantai Hak dapat menjadi masukan terverifikasi sisi **Berkembang**, untuk **catatan status kontribusi** ([§11.4 Catatan status kontribusi](#114-contribution-standing-record)).
 - Catatan Sertifikasi Institusi yang mendokumentasikan bahwa Institusi salah diklasifikasikan, menyembunyikan cacat, atau beroperasi dengan cara yang menggagalkan Lantai Hak dapat menjadi masukan terverifikasi sisi **Pertanggungjawaban**, untuk **catatan status pelanggaran** ([§11.5 Catatan status pelanggaran](#115-violation-standing-record)).

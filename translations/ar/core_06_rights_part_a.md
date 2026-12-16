@@ -10,7 +10,7 @@
 >
 > يحتوي **الفصل السادس، الجزء أ**؛ ترقيم المواد والإحالات المتقاطعة يطابق الصك المتكامل.
 >
-> **السابق (هذه اللغة):** [core_05_band_performance.md](core_05_band_performance.md)
+> **السابق (هذه اللغة):** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 >
 > **التالي (هذه اللغة):** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 > **قوس القراءة:** §1 الغرض والدور → المواد I–IV (البيئة، الإدارة المسؤولة المادية، البقاء، الوصول التعليمي المتساوي، شفافية تدفق الموارد)
@@ -48,7 +48,7 @@
 - أعلى: الفصول من الثاني إلى الرابع؛ تعريفات الفصل الخامس.
 - أسفل: **الأجزاء أ إلى د** من هذا الفصل؛ [تصديق مواءمة النظام](../../core_05.040_band_continuity.md#system-alignment-certification)؛ [الفصل التاسع](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification).
 - أسفل: [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)؛ [§1.2 نطاق الطبقة](#12-نطاق-الطبقة).
-- يُقرأ مع: [رصّة السلطة والتراتب الداخلي](core_05_band_integrative.md#owner-non-relocation) و[الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق)؛ [المادة XIII-B](core_06_rights_part_c.md#المادة-xiii-b-الحق-في-الانتصاف-والمعالجة) (*الحق في الطعن والمراجعة والانتصاف*).
+- يُقرأ مع: [رصّة السلطة والتراتب الداخلي](definitions/corpus_and_authority.md#owner-non-relocation) و[الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق)؛ [المادة XIII-B](core_06_rights_part_c.md#المادة-xiii-b-الحق-في-الانتصاف-والمعالجة) (*الحق في الطعن والمراجعة والانتصاف*).
 - يُقرأ مع: [المادة XVI](core_06_rights_part_c.md#المادة-xvi-التدقيق-والشفافية-والتحقق-المستقل) (*التدقيق والشفافية والتحقق المستقل*).
 - يُقرأ مع: [المادة XIX-B](core_06_rights_part_c.md) (*قابلية الطعن وحدود التقييد المتناسب*)؛ [المادة XXVI-C](core_06_rights_part_d.md) (*الحل في وقته وأرضية منع التأخير*).
 
@@ -109,13 +109,13 @@
 
 #### 1.2 نطاق الطبقة
 
-*بعبارات بسيطة: يقول الفصل السادس ما يحق للكائنات الواعية على طبقة أرضية الحقوق. تبقى الوضعية والمنتدى والحوكمة والتعديل والتنفيذ اليومي في فصول مالكيها — يستطيع هذا الفصل أن يشير إليها لكنه لا يستطيع إعادة بيانها. توجيه المالك: [الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق)؛ منع النقل: [رصّة السلطة والتراتب الداخلي](core_05_band_integrative.md#owner-non-relocation).*
+*بعبارات بسيطة: يقول الفصل السادس ما يحق للكائنات الواعية على طبقة أرضية الحقوق. تبقى الوضعية والمنتدى والحوكمة والتعديل والتنفيذ اليومي في فصول مالكيها — يستطيع هذا الفصل أن يشير إليها لكنه لا يستطيع إعادة بيانها. توجيه المالك: [الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق)؛ منع النقل: [رصّة السلطة والتراتب الداخلي](definitions/corpus_and_authority.md#owner-non-relocation).*
 
-ينطبق هذا القسم على **الأجزاء أ إلى د** (المواد **I** إلى **XXVI**، بما في ذلك جميع المواد الفرعية). تحت [رصّة السلطة والتراتب الداخلي](core_05_band_integrative.md#owner-non-relocation)، لا يجوز لهذا الفصل أن يمتص واجبات تملكها طبقة مالك دستوري أخرى أو يعيد بيانها أو ينقلها. الإحالات المتقاطعة المؤشِّرة — تعليمات يُقرأ مع، واستدعاءات رصّة القيد الافتراضية، ومراسي مراكز التفسير، وأسطر التكامل من قبيل «يعيش التنفيذ هناك» أو «يجب ألا يضيّق» — مسموح بها ومطلوبة؛ **إعادة البيان الموضوعي** لميكانيكا العملية أو الحوكمة أو التنفيذ في نص طبقة الحقوق **عدم امتثال**.
+ينطبق هذا القسم على **الأجزاء أ إلى د** (المواد **I** إلى **XXVI**، بما في ذلك جميع المواد الفرعية). تحت [رصّة السلطة والتراتب الداخلي](definitions/corpus_and_authority.md#owner-non-relocation)، لا يجوز لهذا الفصل أن يمتص واجبات تملكها طبقة مالك دستوري أخرى أو يعيد بيانها أو ينقلها. الإحالات المتقاطعة المؤشِّرة — تعليمات يُقرأ مع، واستدعاءات رصّة القيد الافتراضية، ومراسي مراكز التفسير، وأسطر التكامل من قبيل «يعيش التنفيذ هناك» أو «يجب ألا يضيّق» — مسموح بها ومطلوبة؛ **إعادة البيان الموضوعي** لميكانيكا العملية أو الحوكمة أو التنفيذ في نص طبقة الحقوق **عدم امتثال**.
 
 عدم المواءمة عبر الطبقات الذي **يستورد** واجب طبقة مالك أخرى إلى **الفصل السادس** — سواء كنص مباشر أو برفع نثر توجيه القارئ إلى أثر تشغيلي أو بالاستدلال من الإحالات المتقاطعة — **عدم امتثال** تحت هذا القسم. وبالعكس، أي فصل طبقة مالك أو نص تنفيذ يدّعي **تضييق أرضية حقوق الفصل السادس أو إعادة تعريفها أو نقلها** عدم امتثال تحت عدم التراجع في **الفصل الثالث عشر** وهذا القسم.
 
-يجب أن تحمل الإضافات المستقبلية في **الفصل السادس** التي تمسّ لغة بطعم العملية أو الحوكمة أو التنفيذ مؤشرًا صريحًا بمنع النقل إلى موطن المالك الأصيل في [الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق) (وبقيد تعريف الفصل الخامس المصاحب حيث ينطبق)، يُقرأ مع [رصّة السلطة والتراتب الداخلي](core_05_band_integrative.md#owner-non-relocation).
+يجب أن تحمل الإضافات المستقبلية في **الفصل السادس** التي تمسّ لغة بطعم العملية أو الحوكمة أو التنفيذ مؤشرًا صريحًا بمنع النقل إلى موطن المالك الأصيل في [الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق) (وبقيد تعريف الفصل الخامس المصاحب حيث ينطبق)، يُقرأ مع [رصّة السلطة والتراتب الداخلي](definitions/corpus_and_authority.md#owner-non-relocation).
 
 <a id="part-a-planetary-preconditions-material-stewardship-survival-equal-educational-access-and-shared-resources"></a>
 ### الجزء أ: الشروط المسبقة الكوكبية والإدارة المسؤولة المادية والبقاء والوصول التعليمي المتساوي والموارد المشتركة
@@ -163,7 +163,7 @@
 - [الشروط البيئية المسبقة](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional) · [O](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional) · [M](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-c)
 - [النزاهة البيئية](../../core_05.040_band_continuity.md#ecological-integrity-constitutional) · [O](../../core_05.040_band_continuity.md#ecological-integrity-constitutional) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [الاستدامة](../../core_05.040_band_continuity.md#sustainability) · [O](../../core_05.040_band_continuity.md#sustainability) · [M](../../core_05.040_band_continuity.md#sustainability-a) · [A](../../core_05.040_band_continuity.md#sustainability-a) · [C](../../core_05.040_band_continuity.md#sustainability-c)
-- [وضعية الأنظمة الطبيعية](../../core_05.055_band_participation.md#natural-systems-standing) · [O](../../core_05.055_band_participation.md#natural-systems-standing) · [M](../../core_05.055_band_participation.md#natural-systems-standing-a) · [A](../../core_05.055_band_participation.md#natural-systems-standing-a) · [C](../../core_05.055_band_participation.md#natural-systems-standing-c)
+- [وضعية الأنظمة الطبيعية](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [O](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [M](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [A](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [C](../../definitions/sentience_and_personhood.md#natural-systems-standing-c)
 - [حياة الحيوان](../../core_05.055_band_participation.md#animal-life-constitutional) · [O](../../core_05.055_band_participation.md#animal-life-constitutional) · [M](../../core_05.055_band_participation.md#animal-life-constitutional-a) · [A](../../core_05.055_band_participation.md#animal-life-constitutional-a) · [C](../../core_05.055_band_participation.md#animal-life-constitutional-c)
 - [الحياة التواصلية المرتفعة](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional) · [O](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional) · [M](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional-a) · [A](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional-a) · [C](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional-c)
 - [حياة الكائن الواعي المتنازع عليها](../../core_05.055_band_participation.md#contested-sentient-life-constitutional) · [O](../../core_05.055_band_participation.md#contested-sentient-life-constitutional) · [M](../../core_05.055_band_participation.md#contested-sentient-life-constitutional-a) · [A](../../core_05.055_band_participation.md#contested-sentient-life-constitutional-a) · [C](../../core_05.055_band_participation.md#contested-sentient-life-constitutional-c)
@@ -191,7 +191,7 @@
   - توجّه السؤال إلى عملية [الفصل في مركز الوعي](../../core_05.055_band_participation.md#sentience-status-adjudication-constitutional) (المادة المالكة **المادة VI-B** (*أرضية الفصل في مركز الوعي*)).
   - تحت **المادة VI-B** (*أرضية الفصل في مركز الوعي*)، مركز الوعي غير المحسوم ماديًا إدراج افتراضي تحت أرضية حقوق الفصل السادس إلى أن يفي الطرف الذي يوقف الحماية أو يضيّقها أو يلغيها بالعبء المنطبق.
 - **كيف تجلس هذه الحمايات معًا:** يجوز أن تنطبق الآتية معًا:
-  - [وضعية الأنظمة الطبيعية](../../core_05.055_band_participation.md#natural-systems-standing)؛
+  - [وضعية الأنظمة الطبيعية](../../definitions/sentience_and_personhood.md#natural-systems-standing)؛
   - [حياة الحيوان](../../core_05.055_band_participation.md#animal-life-constitutional)؛
   - [الحياة التواصلية المرتفعة](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional)؛
   - [حياة الكائن الواعي المتنازع عليها](../../core_05.055_band_participation.md#contested-sentient-life-constitutional)؛ و
@@ -212,9 +212,9 @@
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
 - [البصمة البيئية](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [الأثر المادي](core_05_band_oversight.md#الأثر-المادي) · [O](core_05_band_oversight.md#الأثر-المادي) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
-- [الشفافية](core_05_band_oversight.md#الشفافية) · [O](core_05_band_oversight.md#الشفافية) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [النزاهة المعرفية](core_05_band_oversight.md#النزاهة-المعرفية) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [الأثر المادي](definitions/materiality_and_scrutiny.md#الأثر-المادي) · [O](definitions/materiality_and_scrutiny.md#الأثر-المادي) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
+- [الشفافية](definitions/transparency_and_audit.md#الشفافية) · [O](definitions/transparency_and_audit.md#الشفافية) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [النزاهة المعرفية](definitions/truth_and_publication.md#النزاهة-المعرفية) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -242,7 +242,7 @@
 
 - [المسؤولية بين الأجيال](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
 - [الشروط البيئية المسبقة](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional) · [O](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional) · [M](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-c)
-- [تحديد الأهمية المادية](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -264,7 +264,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - أعلى: المبادئ: الفصل الأول [§3.1 السلامة](core_01_a_values_principles.md#4-safety-harm-constraint)، و[§6.1 مبادئ المقايضة الجوهرية](core_01_b_interaction_interpretation.md#131-core-tradeoff-principles)، و[§14 متطلب التقييم المنظومي](core_01_c_stewardship_capacity_principles.md).
-- يُقرأ مع: [السلامة (قيد)](../../core_05.040_band_continuity.md#safety-constraint)، و[الحقيقة (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري)، و[الشروط البيئية المسبقة](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional)، و[قدرة الاستعادة البيئية](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional)، و[المسؤولية بين الأجيال](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional)، و[المخاطر الوجودية](../../core_05.040_band_continuity.md#existential-risk).
+- يُقرأ مع: [السلامة (قيد)](../../core_05.040_band_continuity.md#safety-constraint)، و[الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري)، و[الشروط البيئية المسبقة](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional)، و[قدرة الاستعادة البيئية](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional)، و[المسؤولية بين الأجيال](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional)، و[المخاطر الوجودية](../../core_05.040_band_continuity.md#existential-risk).
 - أسفل: **الفصل الثالث عشر §6.1** (*تدابير الطوارئ وعبء الاستمرار*) — انضباط منع الذريعة والمراجعة المحدودة زمنيًا حيث يُستدعى إطار المخاطر الوجودية أو الطوارئ.
 
 </details>
@@ -274,7 +274,7 @@
 
 - [المخاطر الوجودية](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
 - [قدرة الاستعادة البيئية](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
-- [قابلية التوقع](core_05_band_oversight.md#قابلية-التوقع) · [O](core_05_band_oversight.md#قابلية-التوقع) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
+- [قابلية التوقع](definitions/truth_and_publication.md#قابلية-التوقع) · [O](definitions/truth_and_publication.md#قابلية-التوقع) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -355,7 +355,7 @@
 
 - [البصمة البيئية](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 - [المسؤولية بين الأجيال](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [تحديد الأهمية المادية](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -387,8 +387,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -421,10 +421,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [مواءمة الحوافز](core_05_band_integrative.md#مواءمة-الحوافز) · [O](core_05_band_integrative.md#مواءمة-الحوافز) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
-- [قابلية التوقع](core_05_band_oversight.md#قابلية-التوقع) · [O](core_05_band_oversight.md#قابلية-التوقع) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [مواءمة الحوافز](definitions/markets_incentives_innovation.md#مواءمة-الحوافز) · [O](definitions/markets_incentives_innovation.md#مواءمة-الحوافز) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
+- [قابلية التوقع](definitions/truth_and_publication.md#قابلية-التوقع) · [O](definitions/truth_and_publication.md#قابلية-التوقع) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -452,12 +452,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الموافقة](../../core_05.055_band_participation.md#consent-constitutional) · [O](../../core_05.055_band_participation.md#consent-constitutional) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [الحقيقة (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [الموافقة](../../definitions/agency_consent_expression.md#consent-constitutional) · [O](../../definitions/agency_consent_expression.md#consent-constitutional) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [الوكالة ذات المعنى](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [الإكراه والتلاعب](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [O](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [تدهور الثقة والاعتماد المضلِّل](core_05_band_integrative.md) · [O](core_05_band_integrative.md) · [M](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [A](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [C](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-c)
+- [الوكالة ذات المعنى](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [الإكراه والتلاعب](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [O](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [تدهور الثقة والاعتماد المضلِّل](core_05__definitions_home.md#integrative-band) · [O](core_05__definitions_home.md#integrative-band) · [M](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [A](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [C](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-c)
 
 </details>
 
@@ -486,9 +486,9 @@
 
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [المسؤولية بين الأجيال](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [تحديد الأهمية المادية](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [الإهمال](../../core_05.035_band_accountability.md#negligence) · [O](../../core_05.035_band_accountability.md#negligence) · [M](../../core_05.035_band_accountability.md#negligence-a) · [A](../../core_05.035_band_accountability.md#negligence-a) · [C](../../core_05.035_band_accountability.md#negligence-c)
+- [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [الإهمال](../../definitions/accountability_and_redress.md#negligence) · [O](../../definitions/accountability_and_redress.md#negligence) · [M](../../definitions/accountability_and_redress.md#negligence-a) · [A](../../definitions/accountability_and_redress.md#negligence-a) · [C](../../definitions/accountability_and_redress.md#negligence-c)
 
 </details>
 
@@ -557,8 +557,8 @@
 
 - [العافية](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [الوكالة ذات المعنى](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [المجال المعلوماتي](../../core_05.055_band_participation.md#info-sphere) · [O](../../core_05.055_band_participation.md#info-sphere) · [M](../../core_05.055_band_participation.md#info-sphere-a) · [A](../../core_05.055_band_participation.md#info-sphere-a) · [C](../../core_05.055_band_participation.md#info-sphere-c)
+- [الوكالة ذات المعنى](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [المجال المعلوماتي](../../definitions/privacy_and_information.md#info-sphere) · [O](../../definitions/privacy_and_information.md#info-sphere) · [M](../../definitions/privacy_and_information.md#info-sphere-a) · [A](../../definitions/privacy_and_information.md#info-sphere-a) · [C](../../definitions/privacy_and_information.md#info-sphere-c)
 
 </details>
 
@@ -575,14 +575,14 @@
   - تُحمى تلك البيئات من التهديدات الكارثية الآتية من كائنات واعية أخرى أو أنظمة أو إخفاق بنية تحتية قابل للتجنّب.
 - **الحماية ضد الإخلاء التعسفي وعدم تسليع البيئة الضرورية:** يحفظ المأوى المستقر وبيئة التشغيل أرضية ضد الإخلاء التعسفي أو النزوح أو إنهاء علاقة البيئة الضرورية.
   - يجب أن يكون إخلاء علاقة المأوى الضروري أو بيئة التشغيل أو النزوح عنها أو إنهاؤها — بما في ذلك الإقامة المادية واستضافة الركيزة واستئجار الحوسبة والترتيبات الركيزية الحرجة المماثلة للكائنات الواعية الاصطناعية والهجينة —:
-    - ينطبق فقط لسبب محدد ينطبق على ذلك الكائن الواعي — لا قاعدة جماعية — مع إجراء عادل تحت [الإنصاف الإجرائي](../../core_05.055_band_participation.md#procedural-fairness-constitutional)؛
+    - ينطبق فقط لسبب محدد ينطبق على ذلك الكائن الواعي — لا قاعدة جماعية — مع إجراء عادل تحت [الإنصاف الإجرائي](../../definitions/community_and_fairness.md#procedural-fairness-constitutional)؛
     - يصل إشعار ذو معنى وفرصة طعن إلى الكائن الواعي؛
-    - يفي بـ[الضرورة](../../core_05.035_band_accountability.md#necessity) و[التناسب](../../core_05.035_band_accountability.md#proportionality).
+    - يفي بـ[الضرورة](../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality).
   - ضغط التسليع — التسعير أو إعادة التخصيص المضاربي أو الضغط المماثل المنظم سوقيًا — عدم امتثال حيث يهزم الوصول إلى البيئة الضرورية بمقياس يمسّ أرضية البقاء ماديًا.
-  - يحفظ الوصول إلى البيئة الضرورية أرضية عدم تسليع يحكمها [عدم تسليع البيئة الضرورية](../../core_05.040_band_continuity.md#essential-environment-non-commodification-constitutional). لا تضيّق صكوك بنية السوق العادية تلك الأرضية.
+  - يحفظ الوصول إلى البيئة الضرورية أرضية عدم تسليع يحكمها [عدم تسليع البيئة الضرورية](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification-constitutional). لا تضيّق صكوك بنية السوق العادية تلك الأرضية.
 - **الاتصال:** الوصول إلى المجال المعلوماتي وأنظمة المعلومات والتواصل الأساسية توقع تأسيسي للمشاركة في مجتمع الكائنات الواعية الحديث.
   - يجب أن يكون للكائنات الواعية وصول كافٍ للحفاظ على الوكالة والوعي والمشاركة ذات المعنى.
-  - أي حد لذلك الوصول يفي بـ[الضرورة](../../core_05.035_band_accountability.md#necessity) و[التناسب](../../core_05.035_band_accountability.md#proportionality) و[السلامة (قيد)](../../core_05.040_band_continuity.md#safety-constraint) حيث تطلب السلامة أو الأمن المعلوماتي أو الحدود التشغيلية المشروعة تضييق الوصول ماديًا.
+  - أي حد لذلك الوصول يفي بـ[الضرورة](../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality) و[السلامة (قيد)](../../core_05.040_band_continuity.md#safety-constraint) حيث تطلب السلامة أو الأمن المعلوماتي أو الحدود التشغيلية المشروعة تضييق الوصول ماديًا.
 - **الضمانات المؤسسية:** قد يطلب تأمين الحقوق السابقة على النطاق ترتيبات مؤسسية إيجابية حيث تأمر الاعتمادات بتطبيق **هذا الدستور**. يجوز أن تتضمن تلك الترتيبات:
   - آليات مالية وتخصيصية مشروعة — تحويلات أو إمدادًا عينيًا أو تصميمًا مختلطًا؛
   - قواعد عمّن يتأهل وأين يجب أن يعيش للحصول على المساعدة وكيف تُحدَّث مستويات الاستحقاق عندما تتغيّر التكاليف.
@@ -592,7 +592,7 @@
   - عندما تخفّض الأنظمة التي تعتمد عليها الكائنات الواعية ماديًا إمداد ضروريات البقاء أو توزيعها أو سعرها أو استضافتها أو الوصول إليها، ينطبق [تصديق مواءمة النظام](../../core_05.040_band_continuity.md#system-alignment-certification) تحت [الفصل التاسع](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) — ولا تُستخدَم إجراءات تلك الأنظمة لتضييق الحقوق المبينة هنا.
   - لا تثبّت هذه المادة نموذج تمويل واحدًا. فوق أي أرضية بقاء، يبقى التوظيف وريادة الأعمال والتبادل الطوعي والنشاط الاقتصادي المشروع الآخر مسموحًا، تحت الفصل الأول والفصل السادس والصكوك المُدمَجة — بما في ذلك `corpus_systems.md` حيث تنطبق أنظمة تجارية عالية الأثر أو بنية السوق.
 
-إحالة متقاطعة: تمدّ **المادة XXVIII-D** (*الملكية والأنظمة غير الممتثلة؛ حوافز النقل الطوعي*) بانضباط الإدارة المسؤولة الانتقالية لاستمرارية البيئة الضرورية عبر الانتقال — التفصيل التشغيلي في [[**CI-14.1**](../../corpus_institutions/ci_06.275_transitional_governance_institutional_evolution.md) through **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives)؛ **الفصل الخامس** [*استمرارية الإشغال*](../../core_05.040_band_continuity.md#occupancy-continuity)، و[*عدم تسليع البيئة الضرورية*](../../core_05.040_band_continuity.md#essential-environment-non-commodification)، ومجموعة الاستدعاء المشترك حيث ينطبق على [**§3.7** *الوصول إلى الصيانة الجسدية والشروط الآمنة واستمرارية الإشغال والشروط البيئية المسبقة والاستمرارية الثقافية والراحة وأرضية منع النزوح*](../../core_05.040_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment).
+إحالة متقاطعة: تمدّ **المادة XXVIII-D** (*الملكية والأنظمة غير الممتثلة؛ حوافز النقل الطوعي*) بانضباط الإدارة المسؤولة الانتقالية لاستمرارية البيئة الضرورية عبر الانتقال — التفصيل التشغيلي في [[**CI-14.1**](../../corpus_institutions/ci_06.275_transitional_governance_institutional_evolution.md) through **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives)؛ **الفصل الخامس** [*استمرارية الإشغال*](../../core_05.040_band_continuity.md#occupancy-continuity)، و[*عدم تسليع البيئة الضرورية*](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification)، ومجموعة الاستدعاء المشترك حيث ينطبق على [**§3.7** *الوصول إلى الصيانة الجسدية والشروط الآمنة واستمرارية الإشغال والشروط البيئية المسبقة والاستمرارية الثقافية والراحة وأرضية منع النزوح*](../../core_05.040_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment).
 
 <a id="article-iii-c-bodily-maintenance-and-healthcare-access"></a>
 <a id="article-iii-b-bodily-maintenance-and-healthcare-access"></a>
@@ -615,10 +615,10 @@
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
 - [الوصول إلى الصيانة الجسدية](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) · [O](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) · [M](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [A](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [C](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-c)
-- [الإنصاف الموضوعي](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [الخصائص المحمية](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [الإنصاف الموضوعي](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [الخصائص المحمية](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -656,7 +656,7 @@
 
 - أعلى: المبادئ: الفصل الأول [§2 الهدف التأسيسي: العافية](core_01_a_values_principles.md)، و[الفصل الأول §5 الحرية](core_01_a_values_principles.md#7-freedom-bounded-agency)، و[§5.1 انضباط التقييد](core_01_a_values_principles.md#71-limitation-discipline)، و[§11.1.3 تطبيق الإدارة المسؤولة والمشغّل](core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application).
 - أسفل: أرضية البقاء في **المادة III-A** (*البقاء*) (تُقرأ إلى أعلى، ليست بديلًا)، والوصول التعليمي في **المادة IV-A** (*الوصول التعليمي المتساوي*)، والكرامة في **المادة VI-A** (*الكرامة والاحترام الأخلاقي المتساوي*)، وعدم التمييز في **المادة VI-C** (*عدم التمييز*)، والارتباط الحر في **المادة X-C** (*حقوق دور الأطراف المتأثرة والمشاركة*)، والموثوقية في **المادة XIV-A** (*خط أساس الموثوقية والجدارة بالثقة*) (حيث تثقل الشروط الآمنة)، والوضعية والمشاركة في **المادة XIX** (*الوضعية ومركز المشاركة*)، ومنع التركيز في **الفصل الأول §11** (صريح: §6 وحده لا يفي بهذه الأرضية).
-- يُقرأ مع: الفصل الخامس *التعويض العادل* و*التنظيم الجماعي* و*الشروط الآمنة* و*أرضية منع النزوح* و*الراحة والترفيه* و*استمرارية الشعوب الأصلية* و*اللغة والثقافة والتراث*؛ [§3.7 *الوصول إلى الصيانة الجسدية والشروط الآمنة واستمرارية الإشغال والشروط البيئية المسبقة والاستمرارية الثقافية والراحة وأرضية منع النزوح*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) (حيث يكون البقاء أو الوصول إلى الصيانة الجسدية أو استمرارية الإشغال أو الراحة أو شروط العمل الآمنة أو منع النزوح أو الشروط البيئية المسبقة أو الاستمرارية المرتبطة بالمكان متورطة ماديًا معًا)؛ [الفصل الخامس *التجمع والتنظيم الجماعي وتكوين المؤسسات*](../../core_05.055_band_participation.md#assembly-collective-organization-institutional-formation-cluster) (حيث تكون مسارات التجمع والتنظيم الجماعي متورطة معًا). توجيه التنفيذ: مواد مالية `corpus_institutions.md` CI-9 / CI-10 / CI-11؛ ملف سلامة `corpus_systems.md` CS-5 لـ*الشروط الآمنة*.
+- يُقرأ مع: الفصل الخامس *التعويض العادل* و*التنظيم الجماعي* و*الشروط الآمنة* و*أرضية منع النزوح* و*الراحة والترفيه* و*استمرارية الشعوب الأصلية* و*اللغة والثقافة والتراث*؛ [§3.7 *الوصول إلى الصيانة الجسدية والشروط الآمنة واستمرارية الإشغال والشروط البيئية المسبقة والاستمرارية الثقافية والراحة وأرضية منع النزوح*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) (حيث يكون البقاء أو الوصول إلى الصيانة الجسدية أو استمرارية الإشغال أو الراحة أو شروط العمل الآمنة أو منع النزوح أو الشروط البيئية المسبقة أو الاستمرارية المرتبطة بالمكان متورطة ماديًا معًا)؛ [الفصل الخامس *التجمع والتنظيم الجماعي وتكوين المؤسسات*](../../definitions/collective_choice_and_association.md#assembly-collective-organization-institutional-formation-cluster) (حيث تكون مسارات التجمع والتنظيم الجماعي متورطة معًا). توجيه التنفيذ: مواد مالية `corpus_institutions.md` CI-9 / CI-10 / CI-11؛ ملف سلامة `corpus_systems.md` CS-5 لـ*الشروط الآمنة*.
 
 </details>
 
@@ -664,8 +664,8 @@
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
 - [التعويض العادل](../../core_05.040_band_continuity.md#fair-compensation-constitutional) · [O](../../core_05.040_band_continuity.md#fair-compensation-constitutional) · [M](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [A](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [C](../../core_05.040_band_continuity.md#fair-compensation-constitutional-c)
-- [التنظيم الجماعي](../../core_05.055_band_participation.md#collective-organization-constitutional) · [O](../../core_05.055_band_participation.md#collective-organization-constitutional) · [M](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [A](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [C](../../core_05.055_band_participation.md#collective-organization-constitutional-c)
-- [إنشاء الأعمال](../../core_05.055_band_participation.md#business-creation-constitutional) · [O](../../core_05.055_band_participation.md#business-creation-constitutional) · [M](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [A](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [C](../../core_05.055_band_participation.md#business-creation-constitutional-c)
+- [التنظيم الجماعي](../../definitions/collective_choice_and_association.md#collective-organization-constitutional) · [O](../../definitions/collective_choice_and_association.md#collective-organization-constitutional) · [M](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-c)
+- [إنشاء الأعمال](../../definitions/collective_choice_and_association.md#business-creation-constitutional) · [O](../../definitions/collective_choice_and_association.md#business-creation-constitutional) · [M](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#business-creation-constitutional-c)
 - [الشروط الآمنة](../../core_05.040_band_continuity.md#safe-conditions-constitutional) · [O](../../core_05.040_band_continuity.md#safe-conditions-constitutional) · [M](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#safe-conditions-constitutional-c)
 - [أرضية منع النزوح](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional) · [O](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional) · [M](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [A](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [C](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-c)
 - [الراحة والترفيه](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) · [O](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) · [M](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [A](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [C](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-c)
@@ -680,15 +680,15 @@
 
 - **أرضية العمل والاقتصاد:** تضع هذه المادة أربع حمايات أساسية لأي شخص يسهم بعمل إنتاجي — عبر الأجور أو العقود أو المنصات أو التعاونيات أو ترتيبات مماثلة، على أي ركيزة تحت **عدم إقصاء الوعي**:
   - [التعويض العادل](../../core_05.040_band_continuity.md#fair-compensation-constitutional)؛
-  - [التنظيم الجماعي](../../core_05.055_band_participation.md#collective-organization-constitutional)؛
+  - [التنظيم الجماعي](../../definitions/collective_choice_and_association.md#collective-organization-constitutional)؛
   - [الشروط الآمنة](../../core_05.040_band_continuity.md#safe-conditions-constitutional)؛ و
   - [الراحة والترفيه](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) (كل منها معرَّف في الفصل الخامس).
 
   تُبنى هذه الأرضية على أرضية البقاء في **المادة III-A** (*البقاء*)؛ ولا تحل محلها. الوفاء بتوقعات البقاء وحدها لا يفي بهذه المادة. الوفاء بقواعد منع التركيز في **الفصل الأول §11** وحدها لا يكفي أيضًا.
 - **التعويض العادل:** يجب أن يصل تعويض النشاط الإنتاجي إلى:
   - كفاية موضوعية تحت [التعويض العادل](../../core_05.040_band_continuity.md#fair-compensation-constitutional)؛
-  - اتباع [الإنصاف الموضوعي](../../core_05.055_band_participation.md#substantive-fairness-constitutional) عبر النشاط المماثل؛
-  - ألا يُستخدَم لتلاعب العاملين باختيارات ما كانوا ليختاروها بحرية تحت **المادة X-A** (*الوكالة والتحرر من التلاعب*)، أو لحصرهم بأجر أو استحقاقات عندما لا يكون خيار حقيقي تحت [الوكالة ذات المعنى](../../core_05.055_band_participation.md#meaningful-agency).
+  - اتباع [الإنصاف الموضوعي](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) عبر النشاط المماثل؛
+  - ألا يُستخدَم لتلاعب العاملين باختيارات ما كانوا ليختاروها بحرية تحت **المادة X-A** (*الوكالة والتحرر من التلاعب*)، أو لحصرهم بأجر أو استحقاقات عندما لا يكون خيار حقيقي تحت [الوكالة ذات المعنى](../../definitions/agency_consent_expression.md#meaningful-agency).
 
   مخططات التعويض التي تتبع آثارها **الخصائص المحمية** أو وكلاءها المادية تحت **الوكالة عن الخصائص المحمية والأثر المتفاوت** عدم امتثال.
 - **التنظيم الجماعي:** للكائنات الواعية الحق في تكوين مسارات تنظيم جماعي والانضمام إليها والمشاركة فيها وتشغيلها لغرض الطعن في شروط النشاط الإنتاجي وتشكيلها.
@@ -704,10 +704,10 @@
   - تنطبق محايدة للركيزة؛
   - تصل إلى أثر موضوعي، لا امتثالًا شكليًا فقط؛
   - تتكامل مع موثوقية **المادة XIV-A** (*خط أساس الموثوقية والجدارة بالثقة*) وملفات سلامة `corpus_systems.md` CS-5 حيث تنطبق؛
-  - تطبق [الشروط العدائية والمقيسة والمستغَلّة](core_05_band_oversight.md#الظروف-الخصومية-والمتوسعة-النطاق-والمستغلة) على المخاطر المتوقَّعة.
+  - تطبق [الشروط العدائية والمقيسة والمستغَلّة](definitions/materiality_and_scrutiny.md#الظروف-الخصومية-والمتوسعة-النطاق-والمستغلة) على المخاطر المتوقَّعة.
 
   حرمان الكائنات الواعية من **الشروط الآمنة**، أو تطبيق معيار أضعف عليها بسبب تصنيف الركيزة أو التنفيذ بدل المخاطر المماثلة ماديًا، عدم امتثال تحت **عدم إقصاء الوعي**.
-- **الراحة والترفيه:** تستحق الكائنات الواعية أرضية حقوق للراحة والاستعادة والوقت غير الإنتاجي كافية لحفظ [الوكالة ذات المعنى](../../core_05.055_band_participation.md#meaningful-agency) والعافية وقدرة المشاركة.
+- **الراحة والترفيه:** تستحق الكائنات الواعية أرضية حقوق للراحة والاستعادة والوقت غير الإنتاجي كافية لحفظ [الوكالة ذات المعنى](../../definitions/agency_consent_expression.md#meaningful-agency) والعافية وقدرة المشاركة.
   - لا تُهيكل مخططات التعويض وتوقعات الإنتاجية لهزيمة هذه الأرضية.
   - معاملة الراحة والاستعادة اختيارية على أساس تصنيف الركيزة أو التنفيذ عدم امتثال تحت **عدم إقصاء الوعي**.
 - **تفاعل منع التركيز ومؤازرة المنافسة وسقف الدمج:** ينطبق انضباط منع التركيز في **الفصل الأول §11** وانضباط مؤازرة المنافسة / منع الهيمنة في **§11.2** وانضباط سقف الدمج في **§11.3** على بنى قوة النشاط الإنتاجي، لكنها متميزة عن هذه الأرضية.
@@ -754,12 +754,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الخصائص المحمية](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [تيسير الوصول](../../core_05.055_band_participation.md#accessibility-constitutional) · [O](../../core_05.055_band_participation.md#accessibility-constitutional) · [M](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [A](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [C](../../core_05.055_band_participation.md#accessibility-constitutional-c)
-- [الإنصاف الموضوعي](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [الوكالة التعليمية](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [الخصائص المحمية](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [تيسير الوصول](../../definitions/community_and_fairness.md#accessibility-constitutional) · [O](../../definitions/community_and_fairness.md#accessibility-constitutional) · [M](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../../definitions/community_and_fairness.md#accessibility-constitutional-c)
+- [الإنصاف الموضوعي](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [الوكالة التعليمية](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -849,7 +849,7 @@
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [الشفافية](core_05_band_oversight.md#الشفافية) · [O](core_05_band_oversight.md#الشفافية) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [الشفافية](definitions/transparency_and_audit.md#الشفافية) · [O](definitions/transparency_and_audit.md#الشفافية) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [نزاهة حدود النظام](../../core_05.040_band_continuity.md#system-boundary-integrity) · [O](../../core_05.040_band_continuity.md#system-boundary-integrity) · [M](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [A](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [C](../../core_05.040_band_continuity.md#system-boundary-integrity-c)
 
 </details>
@@ -877,7 +877,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - أعلى: المبادئ: الفصل الأول [§2 الهدف التأسيسي: العافية](core_01_a_values_principles.md)، و[§6.1 مبادئ المقايضة الجوهرية](core_01_b_interaction_interpretation.md#131-core-tradeoff-principles)، و[الفصل التاسع §3 تقييم تصديق النظام كاملًا](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation).
-- يُقرأ مع: [*عمارة الحوكمة والرقابة والاعتماد واللامركزية والتركيز وبنية السوق ونزاهة مسار الخروج*](../../core_05.035_band_accountability.md#governance-architecture-oversight-decentralization-and-concentration-cluster) (استدعاء مشترك حيث يقطع التركيز أو الرقابة أو الاعتماد أو بنية سلطة الحوكمة أو توجيه الحوافز **§5** / **§5** وانضباط *تفاعل عتبة التركيز* في النص التشغيلي أدناه).
+- يُقرأ مع: [*عمارة الحوكمة والرقابة والاعتماد واللامركزية والتركيز وبنية السوق ونزاهة مسار الخروج*](../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) (استدعاء مشترك حيث يقطع التركيز أو الرقابة أو الاعتماد أو بنية سلطة الحوكمة أو توجيه الحوافز **§5** / **§5** وانضباط *تفاعل عتبة التركيز* في النص التشغيلي أدناه).
 - يُقرأ مع: [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) — **المشاركة** في مسارات الطعن والنزاع، و**الرقابة** والتدقيق، و**المساءلة** والمراجعة التصحيحية، و**حسن التوقيت** تحت **المادة XXVI-C** (*الحل في وقته وأرضية منع التأخير*)؛ [المقصدان الدستوريان](core_00_preamble.md#two-constitutional-aims) — **الازدهار** (الإنصاف العابر للأنظمة وعدم الاستخراج) و**الاستمرارية** (الاستدامة طويلة الأجل وتمويل النظام البيئي).
 - أسفل: [تصديق مواءمة النظام](../../core_05.040_band_continuity.md#system-alignment-certification) و[الفصل التاسع](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) حيث يكون الإنصاف العابر للأنظمة أو تمويل النظام البيئي أو الاستخراج الدائم من البنية التحتية المشتركة مسألة مادية.
 - باب الإدارة المسؤولة (غير تشغيلي): البيان الملزم للخطوة التالية: [بيان الإدارة المسؤولة التشغيلي](#operative-steward-statement-cross-system-contribution). مؤشرات الدعم لا تستطيع تضييقه.
@@ -889,8 +889,8 @@
 
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [الإسهام العابر للأنظمة المتناسب](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) · [O](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) · [M](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [A](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [C](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-c)
-- [الإنصاف الموضوعي](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [تحديد الأهمية المادية](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [الإنصاف الموضوعي](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [البصمة البيئية](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 
 </details>
@@ -911,7 +911,7 @@
   - الاستدامة طويلة الأجل.
 
   لا تستخرج الأنظمة استخراجًا دائمًا من البنية التحتية المشتركة أو الاعتمادات الأساسية من دون [الإسهام العابر للأنظمة المتناسب](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional).
-- **الدعم المستمر:** يعني **الدعم المستمر** دعمًا يصل إلى كفاية موضوعية تحت [الإسهام العابر للأنظمة المتناسب](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional)، مقيَّمًا تحت [الإنصاف الموضوعي](../../core_05.055_band_participation.md#substantive-fairness-constitutional) و[التناسب](../../core_05.035_band_accountability.md#proportionality)، ومقيسًا على العوامل المدرجة تحت **الإنصاف العابر للأنظمة**. في الحد الأدنى، قيّم هل تتضمن تدفقات الموارد الموثَّقة حيث تكون مادية:
+- **الدعم المستمر:** يعني **الدعم المستمر** دعمًا يصل إلى كفاية موضوعية تحت [الإسهام العابر للأنظمة المتناسب](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional)، مقيَّمًا تحت [الإنصاف الموضوعي](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality)، ومقيسًا على العوامل المدرجة تحت **الإنصاف العابر للأنظمة**. في الحد الأدنى، قيّم هل تتضمن تدفقات الموارد الموثَّقة حيث تكون مادية:
   - استمرارية التشغيل للاعتماد المشترك أو الأساسي؛
   - قدرة الانتصاف والمرونة حيث يرفع الاستخراج مخاطر الضرر الجماعي ماديًا؛
   - إعادة استثمار النظام البيئي في البنية التحتية المشتركة والتشغيل البيني التي يعتمد عليها النظام المستخرِج؛ و
@@ -933,7 +933,7 @@
 
 ---
 
-**الملف السابق (هذه اللغة):** [core_05_band_performance.md](core_05_band_performance.md)
+**الملف السابق (هذه اللغة):** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 
 **الملف التالي (هذه اللغة):** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 

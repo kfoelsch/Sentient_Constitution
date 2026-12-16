@@ -61,7 +61,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- بالائی: [باب سیزدہم](#chapter-thirteen-non-regression-and-substantive-amendment-validity) آغاز تہہ فہرست (باب یکم تا چہارم، دہم، یازدهم)؛ مربوط تعریفیں — [حفاظت (پابندی)](../../core_05_band_continuity.md#safety-constraint)، [سچائی (آئینی پابندی)](core_05_band_oversight.md#truth-constitutional-constraint)، [حقائق کی دیانت](core_05_band_oversight.md#epistemic-integrity) ([سچائی اور حقائق کی دیانت](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster) کے تحت مستند O/M/A/C)، [وقار اور برابر اخلاقی مقام](../../core_05_band_participation.md#dignity-and-equal-moral-standing)، [بامعنی فاعلیت](../../core_05_band_participation.md#meaningful-agency)، اور عملی متن میں نامزد متعلقہ تہیں ([باب پنجم تعریفیں](core_05__definitions_home.md#chapter-five-foundational-definitions))۔
+- بالائی: [باب سیزدہم](#chapter-thirteen-non-regression-and-substantive-amendment-validity) آغاز تہہ فہرست (باب یکم تا چہارم، دہم، یازدهم)؛ مربوط تعریفیں — [حفاظت (پابندی)](../../core_05_band_continuity.md#safety-constraint)، [سچائی (آئینی پابندی)](definitions/truth_and_publication.md#truth-constitutional-constraint)، [حقائق کی دیانت](definitions/truth_and_publication.md#epistemic-integrity) ([سچائی اور حقائق کی دیانت](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster) کے تحت مستند O/M/A/C)، [وقار اور برابر اخلاقی مقام](../../core_05_band_participation.md#dignity-and-equal-moral-standing)، [بامعنی فاعلیت](../../core_05_band_participation.md#meaningful-agency)، اور عملی متن میں نامزد متعلقہ تہیں ([باب پنجم تعریفیں](core_05__definitions_home.md#chapter-five-foundational-definitions))۔
 - زیریں: [§2](#2-test-1-substantive-non-regression-validity) ٹیسٹ 1 فہرست؛ [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) گریز مخالف اور حوالگی محرکات۔
 - ساتھ پڑھیں: حقوق کی تہہ کی تفصیل کے لیے [باب ششم](core_06_rights_part_a.md#chapter-six-foundational-rights)؛ تصدیق، کیفیت کے دروازے، اور مشاہدہ پذیری بطور ممکن بالواسطہ تنگی راستوں کے لیے [باب دوم تا چہارم](core_02_definition_structure.md)۔
 
@@ -154,7 +154,7 @@
 
 - بالائی: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) صرف-حوالگی ضبط؛ [باب ہشتم](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) اور [باب دہم](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) مستند مالک۔
 - زیریں: [باب پانزدہم §12](../../core_17_amendment_ratification.md#12-layer-scope) عکس شدہ طریقہ کار تہہ ضبط؛ جائزہ اجرا میکانکس کے لیے عمل درآمد متن۔
-- ساتھ پڑھیں: [اختیار کا ڈھیر اور داخلی مراتب](core_05_band_integrative.md#owner-non-relocation) اور [تمہید — مثبت مالک رجسٹر](core_00_preamble.md#4-principles-definitions-and-rights)؛ تبدیلی-راستہ اور شمولیت پر [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md)؛ صحت ٹیسٹوں کے لیے [باب پانزدہم](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) جو خانہ-درجہ بندی کی درجہ بندی نہیں دہراتے۔
+- ساتھ پڑھیں: [اختیار کا ڈھیر اور داخلی مراتب](definitions/corpus_and_authority.md#owner-non-relocation) اور [تمہید — مثبت مالک رجسٹر](core_00_preamble.md#4-principles-definitions-and-rights)؛ تبدیلی-راستہ اور شمولیت پر [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md)؛ صحت ٹیسٹوں کے لیے [باب پانزدہم](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) جو خانہ-درجہ بندی کی درجہ بندی نہیں دہراتے۔
 
 </details>
 
@@ -165,14 +165,14 @@
 یہ باب فوری صحت-حفاظت کنٹرول عائد کر سکتا ہے۔ وہ کنٹرول شامل ہیں:
 - سخت تر جائزہ؛
 - عارضی معطلی جہاں مادی طور پر ضروری ہو؛
-- [ثبوت کا تحفظ](core_05_band_oversight.md#evidence-preservation)؛ اور
+- [ثبوت کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation)؛ اور
 - تدارک اشاعت۔
 
-[اختیار کا ڈھیر اور داخلی مراتب](core_05_band_integrative.md#owner-non-relocation) کے تحت یہ باب کسی اور آئینی مالک تہہ کے فرائض جذب، دوبارہ بیان، یا منتقل نہیں کر سکتا — بشمول حتمی خلاف ورزی درجہ بندی، سزا کی درجہ بندی، کیفیت پیمائش، فیصلہ جاتی کام کا بہاؤ، یا طریقہ کار ترمیم صحت جن کے مالک بالترتیب باب ہشتم، دہم، یازدهم، اور پانزدہم ہیں۔ اس باب یا **باب پانزدہم** میں خانہ-مزہ یا درجہ بندی-مزہ زبان صرف مستند مالکوں کی طرف رخ دینے کے لیے **محرک یا حوالگی ہیورسٹک** کے طور پر چلتی ہے اور حتمی خلاف ورزی درجہ بندی کے لیے **غیر مستند** ہے۔
+[اختیار کا ڈھیر اور داخلی مراتب](definitions/corpus_and_authority.md#owner-non-relocation) کے تحت یہ باب کسی اور آئینی مالک تہہ کے فرائض جذب، دوبارہ بیان، یا منتقل نہیں کر سکتا — بشمول حتمی خلاف ورزی درجہ بندی، سزا کی درجہ بندی، کیفیت پیمائش، فیصلہ جاتی کام کا بہاؤ، یا طریقہ کار ترمیم صحت جن کے مالک بالترتیب باب ہشتم، دہم، یازدهم، اور پانزدہم ہیں۔ اس باب یا **باب پانزدہم** میں خانہ-مزہ یا درجہ بندی-مزہ زبان صرف مستند مالکوں کی طرف رخ دینے کے لیے **محرک یا حوالگی ہیورسٹک** کے طور پر چلتی ہے اور حتمی خلاف ورزی درجہ بندی کے لیے **غیر مستند** ہے۔
 
 تہوں کے درمیان عدمِ ہم آہنگی جو کسی اور مالک تہہ سے فیصلہ جاتی کام کا بہاؤ، سزا میکانکس، یا درجہ بندی مادہ **باب سیزدہم** یا **باب پانزدہم** میں لے آئے — براہِ راست متن کے طور پر، قارئین کی رہنمائی کو عملی اثر تک اٹھا کر، یا جائزہ-محرک زبان سے استنباط کے طور پر — اس قطعے کے تحت **عدمِ اطاعت** ہے۔
 
-مستقبل کی اضافے جو خلاف ورزی-مزہ، سزا-مزہ، یا درجہ بندی-مزہ زبان چھویں، [تمہید — مثبت مالک رجسٹر](core_00_preamble.md#4-principles-definitions-and-rights) میں مستند مالک گھر کی طرف صریح عدمِ منتقلی اشارہ رکھنے چاہئیں، [اختیار کا ڈھیر اور داخلی مراتب](core_05_band_integrative.md#owner-non-relocation) کے ساتھ پڑھا۔
+مستقبل کی اضافے جو خلاف ورزی-مزہ، سزا-مزہ، یا درجہ بندی-مزہ زبان چھویں، [تمہید — مثبت مالک رجسٹر](core_00_preamble.md#4-principles-definitions-and-rights) میں مستند مالک گھر کی طرف صریح عدمِ منتقلی اشارہ رکھنے چاہئیں، [اختیار کا ڈھیر اور داخلی مراتب](definitions/corpus_and_authority.md#owner-non-relocation) کے ساتھ پڑھا۔
 
 <details>
 <summary><strong><span style="color: #2563eb;">قارئین کی رہنمائی (غیرِ عملی): باب سیزدہم تہہ رخ بندی اشاریہ</span></strong></summary>

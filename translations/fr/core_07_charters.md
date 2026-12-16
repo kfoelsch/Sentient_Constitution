@@ -9,7 +9,7 @@
 > Ce fichier fait **partie de la Constitution sentiente** et n’est contraignant **qu’avec** les autres fichiers numérotés `core_*`, lus comme un texte unique. Il contient le **chapitre sept** : le seuil minimal applicable aux documents publiés qui définissent la portée d’un système ou d’une institution, à savoir la Charte de système et la Charte institutionnelle. Il suit le Plancher des droits du chapitre six et précède le [chapitre huit](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), qui sépare les sièges dans chaque acte matériellement contraignant.
 >
 > - **Propriétaire constitutionnel :** le moment où un système doit publier une Charte de système et où une institution doit publier une Charte institutionnelle (obligatoire à partir de la classe L, facultative en classe P), le contenu minimal de chaque charte, leurs modalités de modification et de révision, ainsi que le contrôle de formation portant sur le statut et l’authenticité des titulaires des charges couvertes.
-> - **Lieu des définitions :** la [Charte de système](../../core_05.040_band_continuity.md#system-charter), la [Charte institutionnelle](../../core_05.040_band_continuity.md#institutional-charter), la [Carte des rôles de la Charte](../../core_05.040_band_continuity.md#charter-role-map), la [Partie titulaire d’une charte](../../core_05.040_band_continuity.md#chartered-party) et la [Partie exploitante](../../core_05.050_band_oversight.md#operating-party) sont définies au chapitre cinq. Le présent chapitre les applique sans les redéfinir.
+> - **Lieu des définitions :** la [Charte de système](../../core_05.040_band_continuity.md#system-charter), la [Charte institutionnelle](../../core_05.040_band_continuity.md#institutional-charter), la [Carte des rôles de la Charte](../../core_05.040_band_continuity.md#charter-role-map), la [Partie titulaire d’une charte](../../core_05.040_band_continuity.md#chartered-party) et la [Partie exploitante](../../definitions/materiality_and_scrutiny.md#operating-party) sont définies au chapitre cinq. Le présent chapitre les applique sans les redéfinir.
 > - **Responsable de la mise en œuvre :** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Contenu, examen et modèle de formation des System Charters et Institutional Charters*) contient le modèle complet des champs, la liste d’examen, la procédure de formation et le modèle de déclaration de vérification de formation. Il peut être plus strict et ajouter des champs, mais ne peut pas restreindre ce chapitre. Son texte ne lie en tant que texte de mise en œuvre incorporé que dans le périmètre d’adoption valide (../../[Chapitre vingt §4 Cadre d’adoption et périmètre de l’autorité](../../core_20.000_incorporation.md#4-adoption-framing-and-scope-of-authority)) ; les exigences du présent chapitre lient en tant que texte constitutionnel.
 > - **Utilisateurs en aval :** [Chapitre huit §5 Placement publié, vacance et remplacement](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution) exige le Charter Role Map. Le chapitre neuf consulte le System Charter pour les conclusions relatives au périmètre et aux limites, et le chapitre dix examine la déclaration de vérification de formation d’une Institution. [Chapitre onze §5 Conservation des dossiers et autorité d’ouverture](../../core_11.000_standing_assessment.md#5-record-custody-and-opening-authority) l’applique aux dossiers de standing. [Chapitre quinze §4.3 Forums institutionnels](../../core_15.000_forum.md#43-institutional-forums) entend les différends concernant l’Institutional Charter.
 >
@@ -40,11 +40,11 @@
   - [Chapitre quinze](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000) ;
   - [Chapitre seize](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship) (16.000) ; texte de mise en œuvre désigné ci-dessus.
 - À lire avec :
-  - [Hiérarchie interne et chaîne d’autorité](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy) ;
+  - [Hiérarchie interne et chaîne d’autorité](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy) ;
   - [Limites du système](../../core_05.040_band_continuity.md#system-boundaries) ;
   - [Intégrité des limites du système](../../core_05.040_band_continuity.md#system-boundary-integrity) ;
-  - [Création de système](../../core_05.055_band_participation.md#system-creation) ;
-  - [Création d’entreprise](../../core_05.055_band_participation.md#business-creation).
+  - [Création de système](../../definitions/collective_choice_and_association.md#system-creation) ;
+  - [Création d’entreprise](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -69,10 +69,10 @@ D’autres chapitres définissent les termes, les règles relatives aux sièges,
 - En amont :
   - [§2](#2-le-droit-de-se-constituer-et-quatre-limites-précises) ;
   - l’[enjeu matériel](../../core_00.000_preamble.md#material-stake) ;
-  - la [proportionnalité](../../core_05.035_band_accountability.md#proportionality) et l’affirmation de propriété au début du chapitre ;
+  - la [proportionnalité](../../definitions/harm_and_proportionality.md#proportionality) et l’affirmation de propriété au début du chapitre ;
 - [Chapitre un §18 Gouvernance selon la discipline administration responsable](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) (1.010 §18) ;
-  - la [supervision](../../core_05.020_apex_oversight_leg.md#oversight-constitutional) ;
-  - la [reddition de comptes](../../core_05.005_apex_accountability_leg.md#accountability).
+  - la [supervision](../../definitions/apex_oversight_leg.md#oversight-constitutional) ;
+  - la [reddition de comptes](../../definitions/apex_accountability_leg.md#accountability).
 - En aval : [§3](#3-contenu-requis-des-chartes-de-système-et-institutionnelles) ; [chapitre neuf, partie A §2, Évaluation de la classe du système](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (9.005 §2), sur la classe et la profondeur de certification ; [chapitre neuf, partie D §12.1, Classe d’une institution](core_10.000_institutional_alignment_certification.md#21-institution-class) (9.020 §12.1) ; **CS-9.305 (*Mécanisme de classification des systèmes*) et CS-9.310** (*Classifications de l’impact des systèmes*) pour le catalogue des classes.
 - À lire avec :
   - **CI-8.205 §6** (*Contenu des chartes de système et institutionnelles, révision et modèle de formation*) ;
@@ -89,13 +89,13 @@ D’autres chapitres définissent les termes, les règles relatives aux sièges,
 
 - [Charte de système](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [Charte institutionnelle](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [Gouvernance adaptée à la classe](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [Gouvernance adaptée à la classe](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*En termes simples : avant qu’on puisse juger si un système ou une institution a respecté ses limites, celles-ci doivent être écrites et publiées. Un système qui a un enjeu matériel pour autrui dans l’un des neuf domaines de la [Matérialité propre à chaque domaine](../../core_05.050_band_oversight.md#domain-specific-materiality) doit publier une Charte de système. Une institution publie celle qui correspond aux systèmes qu’elle exploite. En classe P, c’est facultatif : un cercle de couture qui donne des couvertures à des personnes réfugiées en est l’exemple.*
+*En termes simples : avant qu’on puisse juger si un système ou une institution a respecté ses limites, celles-ci doivent être écrites et publiées. Un système qui a un enjeu matériel pour autrui dans l’un des neuf domaines de la [Matérialité propre à chaque domaine](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) doit publier une Charte de système. Une institution publie celle qui correspond aux systèmes qu’elle exploite. En classe P, c’est facultatif : un cercle de couture qui donne des couvertures à des personnes réfugiées en est l’exemple.*
 
 Une Charte de système ou une Charte institutionnelle définit la portée publiée d’une Partie titulaire d’une charte : ce qu’elle prétend être autorisée à faire, ce qu’elle ne peut pas faire et qui occupe chaque siège lorsqu’elle agit. C’est dans ce cadre que les sièges du chapitre huit sont affectés et que la certification du chapitre neuf compare la portée à l’activité réelle. L’obligation de publication d’une Partie exploitante dépend de sa classe : **obligatoire à partir de la classe L, facultative en classe P.** Lorsqu’elle est obligatoire, la charte doit aussi rester exacte.
 
@@ -138,11 +138,11 @@ La classe de la Partie titulaire d’une charte détermine si la publication est
 <a id="13-what-class-p-is"></a>
 #### 1.3 Ce qu’est la classe P
 
-Une Partie exploitante est de classe P uniquement tant que son activité reste sous le seuil dans chacun des neuf domaines de la [Matérialité propre à chaque domaine](../../core_05.050_band_oversight.md#domain-specific-materiality), ce qui signifie en pratique que ses actes et leurs effets restent à l’intérieur de son [unité privée](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit) :
+Une Partie exploitante est de classe P uniquement tant que son activité reste sous le seuil dans chacun des neuf domaines de la [Matérialité propre à chaque domaine](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality), ce qui signifie en pratique que ses actes et leurs effets restent à l’intérieur de son [unité privée](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) :
 
 - **Franchir une ligne :** Franchir la ligne dans n'importe quel domaine le rend au moins de classe L sous **CS-9.305 (*Machines de classification du système*) et CS-9.310** (*Classifications d'impact du système*), quelle que soit sa taille ou comment il s'appelle.
 - **Rester sous tous les seuils :** elle reste en classe P quel que soit le nombre de ses membres.
-- **Les personnes qui en font partie :** la classe P dépend aussi des personnes qui en font partie. Toute personne qui constate que la Partie exploitante franchit un seuil a l’obligation de le signaler ; ce signalement est protégé ([Matérialité propre à chaque domaine](../../core_05.050_band_oversight.md#domain-specific-materiality)).
+- **Les personnes qui en font partie :** la classe P dépend aussi des personnes qui en font partie. Toute personne qui constate que la Partie exploitante franchit un seuil a l’obligation de le signaler ; ce signalement est protégé ([Matérialité propre à chaque domaine](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)).
 
 L'exigence de quatre sièges du chapitre huit ne s'applique pas aux actes d'un Partie exploitante de classe P, qui restent à l'intérieur de son unité privée, donc un seul sensible doté d'un ordinateur n'a pas besoin d'un deuxième titulaire de siège. L'exigence s'applique à partir du jour où le Partie exploitante adopte un [Acte matériellement contraignant](../../core_05.035_band_accountability.md#materially-binding-act) que d'autres doivent suivre ou sur lequel peuvent s'appuyer tel qu'établi, qui franchit la ligne dans le domaine de l'autorité sur les autres et en fait au moins la classe L.
 
@@ -197,7 +197,7 @@ Les chiffres proviennent de **CF-15.445 §3.1** (*Objectifs par étape et limite
 
 Les délais s’appliquent comme suit :
 
-- **Délai de réponse :** le Chartered Party répond dans le délai de réponse, qui correspond à l’objectif d’admission du Tier correspondant dans **CF-15.445 §3.1** (*Objectifs par étape et limites supérieures*), calculé à partir de la demande. Il publie le System Charter ou l’Institutional Charter, indique la date de publication prévue, renvoie vers celui qui est déjà publié, ou déclare être sous tous les seuils de [Matérialité propre au domaine](core_05_band_oversight.md#domain-specific-materiality) et fournit la justification écrite qu’exige l’inscription.
+- **Délai de réponse :** le Chartered Party répond dans le délai de réponse, qui correspond à l’objectif d’admission du Tier correspondant dans **CF-15.445 §3.1** (*Objectifs par étape et limites supérieures*), calculé à partir de la demande. Il publie le System Charter ou l’Institutional Charter, indique la date de publication prévue, renvoie vers celui qui est déjà publié, ou déclare être sous tous les seuils de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#domain-specific-materiality) et fournit la justification écrite qu’exige l’inscription.
 - **Délai de résolution :** le System Charter ou l’Institutional Charter doit être remis dans le délai de résolution, qui correspond à la limite supérieure du Tier correspondant dans **CF-15.445 §3.1** (*Objectifs par étape et limites supérieures*), calculé à partir de la demande, avec la déclaration de vérification de formation correspondante ([§5 Vérification de formation : standing et authenticité des titulaires de fonction](#5-formation-check-office-holder-standing-and-authenticity)). Un Chartered Party qui n’a pas encore de siège indépendant dépose la déclaration sous forme d’attestation accompagnée de ses éléments de preuve, comme le prévoit cette section.
 - **Partie exploitante qui affirme rester sous le seuil :** la demande constitue également une contestation de classification selon la *voie de contestation* indiquée pour cette entrée :
   - **Décompte du délai :** le délai de résolution continue de courir pendant l’examen de la contestation.
@@ -288,7 +288,7 @@ flowchart TB
 - Amont : [§1](#1-when-system-and-institutional-charters-are-required) ; [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Formation institutionnelle et création d'entreprise*).
 - En aval : [§1, Quand les chartes de système et institutionnelles sont requises](#1-quand-les-chartes-de-système-et-institutionnelle-sont-exigées) ; [§5, Contrôle de formation : statut des titulaires de charge et authenticité](#5-contrôle-de-formation--statut-et-authenticité-des-titulaires-de-charge).
 - À lire avec :
-  - [Suspension provisoire](../../core_05.035_band_accountability.md#interim-hold) ;
+  - [Suspension provisoire](../../definitions/accountability_and_redress.md#interim-hold) ;
   - [Chapitre treize §5.2 Prévention — verrous généraux de standing](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) (13.000 §5.2) ;
   - [Chapitre treize §6.5 Verrous spéciaux](../../core_13.000_standing_integration.md#65-special-locks) (13.000 §6.5) ;
   - [Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) (15.000 §5).
@@ -310,7 +310,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### 2.1 Le droit de se constituer
 
-N’importe qui peut créer un nouveau système, une nouvelle institution ou une nouvelle entreprise. Ce droit est énoncé dans [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Formation institutionnelle et création d'entreprise*). Ce chapitre ajoute le devoir qui vient ensuite. Une fois que ce que fait un Partie exploitante est important pour les autres dans l'un des neuf domaines de [Matérialité spécifique au domaine](core_05_band_oversight.md#domain-specific-materiality), il doit dire en public, à l'avance, ce qu'il prétend être autorisé à faire ([§1 Lorsque le système et les Charte institutionnelle sont requis](#1-when-system-and-institutional-charters-are-required)). L'adoption d'un Charte de système ou d'un Charte institutionnelle ne doit pas être interprétée comme limitant ce droit, ni toute protection Plancher des droits.
+N’importe qui peut créer un nouveau système, une nouvelle institution ou une nouvelle entreprise. Ce droit est énoncé dans [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Formation institutionnelle et création d'entreprise*). Ce chapitre ajoute le devoir qui vient ensuite. Une fois que ce que fait un Partie exploitante est important pour les autres dans l'un des neuf domaines de [Matérialité spécifique au domaine](definitions/materiality_and_scrutiny.md#domain-specific-materiality), il doit dire en public, à l'avance, ce qu'il prétend être autorisé à faire ([§1 Lorsque le système et les Charte institutionnelle sont requis](#1-when-system-and-institutional-charters-are-required)). L'adoption d'un Charte de système ou d'un Charte institutionnelle ne doit pas être interprétée comme limitant ce droit, ni toute protection Plancher des droits.
 
 **Ce que le droit de se constituer ne couvre pas.** Sous réserve des trois obstacles prévus aux [§2.2, première limite : verrou toujours en vigueur visant un sentient](#22-première-limite--verrou-toujours-en-vigueur-visant-un-sentient), [§2.3, deuxième limite : suspension brève fondée sur des faits vérifiés précis](#23-deuxième-limite--suspension-brève-fondée-sur-des-faits-vérifiés-précis) et [§2.4, troisième limite : verrou visant la Partie exploitante elle-même](#24-troisième-limite--verrou-visant-la-partie-exploitante-elle-même), **l’Article XI-E** (*Création d’institutions et d’entreprises*) ne protège pas :
 
@@ -331,7 +331,7 @@ Un [verrou de standing](../../core_13.000_standing_integration.md#52-prevention-
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 Deuxième limite : suspension brève fondée sur des faits vérifiés précis
 
-Cette limite s’applique lorsqu’un forum compétent a ordonné une [Suspension provisoire](../../core_05.035_band_accountability.md#interim-hold) sur la base de faits précis et vérifiés rendant plus probable qu’improbable que le titulaire soit désaligné avec l’objectif déclaré du Chartered Party. Seul ce forum peut l’ordonner (../../[Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Le Chartered Party ne peut pas décider seul d’écarter quelqu’un d’une fonction, car il deviendrait alors juge de son propre membre. Le fondement complet figure dans [Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) ; cette forme abrégée ne le remplace pas.
+Cette limite s’applique lorsqu’un forum compétent a ordonné une [Suspension provisoire](../../definitions/accountability_and_redress.md#interim-hold) sur la base de faits précis et vérifiés rendant plus probable qu’improbable que le titulaire soit désaligné avec l’objectif déclaré du Chartered Party. Seul ce forum peut l’ordonner (../../[Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Le Chartered Party ne peut pas décider seul d’écarter quelqu’un d’une fonction, car il deviendrait alors juge de son propre membre. Le fondement complet figure dans [Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) ; cette forme abrégée ne le remplace pas.
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 Troisième limite : verrou visant la Partie exploitante elle-même
@@ -450,7 +450,7 @@ Cette sous-section précise les actes qu’une Charte de système ou une Charte 
 Certains éléments d’une Charte de système ou d’une Charte institutionnelle varient selon la classe, d’autres non :
 
 - **Éléments variables :** le niveau de détail de la Charte de système ou de la Charte institutionnelle, la périodicité de révision et l’indépendance de cette révision varient selon la classe et l’[enjeu matériel](../../core_00.000_preamble.md#material-stake).
-- **Classe L :** la Charte de système ou la Charte institutionnelle d’un système ou d’une institution de classe L peut être brève et s’appuyer sur des dossiers plus simples lorsque la [Gouvernance adaptée à la classe](../../core_05.050_band_oversight.md#classification-scaled-governance) le permet. Elle doit néanmoins couvrir chaque élément obligatoire.
+- **Classe L :** la Charte de système ou la Charte institutionnelle d’un système ou d’une institution de classe L peut être brève et s’appuyer sur des dossiers plus simples lorsque la [Gouvernance adaptée à la classe](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) le permet. Elle doit néanmoins couvrir chaque élément obligatoire.
 - **Périodicité de révision :** une Charte de système ou une Charte institutionnelle ne détermine pas la fréquence de sa propre révision. C’est la classe qui la fixe.
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -675,7 +675,7 @@ Le même calendrier s’applique aux sièges de certification. Si la carte ne d�
 - À lire avec :
   - [Ligne de contrôle matériel](../../core_05.035_band_accountability.md#material-control-line) ;
   - [Dossier de statut](../../core_05.035_band_accountability.md#standing-record) ;
-  - [Signalement protégé](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) ;
+  - [Signalement protégé](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) ;
 - [Chapitre un §17.5 Devoir de résistance](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist) (1.010 §17.5) ;
   - **CI-16.205 §2** (*Critères de fonction, normes de nomination et voies de révocation*) ;
   - **CI-8.210** (*Intégrité des conflits, prévention de la captation et lutte contre la corruption*).
@@ -706,7 +706,7 @@ Le contrôle de formation précise les postes visés, les personnes qui en sont 
 Avant qu’un sentient occupe un poste visé, la Partie titulaire d’une charte vérifie et consigne que :
 
 - aucun [verrou de standing](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) ou [verrou spécial](../../core_13.000_standing_integration.md#65-special-locks), y compris l’[Institutional Authority Standing Lock](../../core_13.000_standing_integration.md#65-special-locks), ne doit être en vigueur s’il bloque la voie habilitée correspondant à la fonction (le contrôle du verrou en suspens prévu par **l’article XI-E** (*Formation d’institutions et création d’entreprises*)) ;
-- aucune [Suspension provisoire](../../core_05.035_band_accountability.md#interim-hold) (**Article XI-E**, *Création d’institutions et d’entreprises*) ne vise le sentient pour ce poste ;
+- aucune [Suspension provisoire](../../definitions/accountability_and_redress.md#interim-hold) (**Article XI-E**, *Création d’institutions et d’entreprises*) ne vise le sentient pour ce poste ;
 - la [barre de compétence](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances) publiée pour cette voie habilitée est satisfaite, avec une habilitation de compétence lorsque la voie l’exige ; et
 - chaque conflit est divulgué selon **CI-8.210** (*Intégrité des conflits, anti-capture et anticorruption*) et résolu par un siège indépendant du titulaire ; toute période de réflexion prévue par **CI-16.205 §2** (*Critères de fonction, normes de nomination et voies de révocation*) est également respectée.
 
@@ -724,7 +724,7 @@ Un poste couvert est **authentique** lorsque son titulaire l’occupe en son nom
 - **Conduite :** ce que le titulaire a fait de manière vérifiable dans la même fonction, y compris tout dossier vérifié de dissimulation, de représailles contre des personnes ayant fait un signalement ou de neutralisation du même type de contrôle, ainsi que les déclarations vérifiées visées à [§5.5, Déclarations du titulaire](#55-déclarations-du-titulaire).
   - L’absence de dossier de standing ne constitue pas un mauvais dossier, et une personne qui fonde pour la première fois ne peut échouer au contrôle d’authenticité par manque d’historique.
   - Un titulaire sans dossier de standing n’a pas d’historique à examiner ; le contrôle de formation porte donc sur ses engagements et ses actes présents. Il accepte par écrit les limites que le Chartered Party s’est imposées quant à ce qu’il ne fera pas, accepte le contrôle par une partie indépendante et, s’il conteste une conclusion du contrôle de formation le concernant, suit la voie de contestation.
-- **Voix protégée :** le titulaire dispose d'une voie de travail pour refuser une instruction illégale ou inconstitutionnelle ([Chapitre un §17.5 Devoir de résister](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) et pour faire un rapport protégé sur un soupçon raisonnable de non-conformité constitutionnelle, de préjudice matériel, d'échec en matière de sécurité ou de vérité, de corruption, de capture, d'abus, de représailles ou d'entrave à l'examen requis ([Rapport protégé (Dénonciation)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)). Le Partie titulaire d’une charte ne peut pénaliser le titulaire qui utilise l'un ou l'autre itinéraire de bonne foi.
+- **Voix protégée :** le titulaire dispose d'une voie de travail pour refuser une instruction illégale ou inconstitutionnelle ([Chapitre un §17.5 Devoir de résister](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) et pour faire un rapport protégé sur un soupçon raisonnable de non-conformité constitutionnelle, de préjudice matériel, d'échec en matière de sécurité ou de vérité, de corruption, de capture, d'abus, de représailles ou d'entrave à l'examen requis ([Rapport protégé (Dénonciation)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)). Le Partie titulaire d’une charte ne peut pénaliser le titulaire qui utilise l'un ou l'autre itinéraire de bonne foi.
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 Éléments de preuve utilisables pour le contrôle de formation
@@ -750,7 +750,7 @@ Un type de déclaration est une conduite et compte contre le titulaire : une d�
 - **Poids de la déclaration :**
   - elle constitue un élément de preuve d’une intention de nuire et d’un désalignement avec le traitement équitable des personnes concernées par la Partie titulaire d’une charte ou le poste ;
   - elle pèse davantage lorsque le poste ou la Partie titulaire d’une charte confère un pouvoir sur ces personnes ;
-  - une déclaration seule ne satisfait jamais au fondement requis pour une [Suspension provisoire](../../core_05.035_band_accountability.md#interim-hold) : celle-ci nécessite aussi des faits vérifiés indépendants concernant la conduite, le contrôle ou la rémunération ;
+  - une déclaration seule ne satisfait jamais au fondement requis pour une [Suspension provisoire](../../definitions/accountability_and_redress.md#interim-hold) : celle-ci nécessite aussi des faits vérifiés indépendants concernant la conduite, le contrôle ou la rémunération ;
   - lorsque des propos sont invoqués, ils doivent être établis par des éléments clairs et vérifiés ; tout doute sérieux joue contre la suspension, et il est consigné que s’applique le degré d’examen le plus rigoureux qu’exige l’[**Article XI-B** (*Expression*)](../../core_06.005_rights_part_b.md#article-xi-b-expression) pour les restrictions fondées sur les propos.
 - **Ce qui n’est pas retenu :** critiquer l’idée qu’un groupe ou une institution est dans l’erreur, formuler une critique sévère, exprimer un désaccord licite, faire de la satire, citer, rendre compte ou mener un travail universitaire ne constitue pas un élément à charge, car rien de cela n’affirme ni ne préconise un préjudice ou un traitement discriminatoire envers autrui. Le fait d’offenser ou d’être en désaccord ne constitue pas à lui seul un préjudice ([**Article XI-G** (*Limite du préjudice collectif et interface d’application*)](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
 - **Établissement des faits :** la déclaration doit être vérifiée et lue dans son contexte. Elle provient d’éléments déjà publics, de propos tenus au sein de la Partie titulaire d’une charte ou à son sujet, ou d’un signalement protégé. Aucune Partie titulaire d’une charte ne peut surveiller les propos ou les associations privés d’un fondateur ou d’un titulaire pour en rechercher.
@@ -840,7 +840,7 @@ Le contrôle de formation reste proportionné à ce qu’il protège :
 
 - En amont : [§5](#5-contrôle-de-formation--statut-et-authenticité-des-titulaires-de-charge) ; [§2](#2-le-droit-de-se-constituer-et-quatre-limites-précises) ; [§1.6](#16-absence-de-charte-de-système-ou-de-charte-institutionnelle) ; [Article XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Création d’institutions et d’entreprises*) ; [chapitre treize §5, Suspension provisoire sur le parcours d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) (13.000 §5).
 - En aval : [chapitre neuf, partie D §13.5, Préparation aux mesures correctives, refus et révocation d’une institution](core_10.000_institutional_alignment_certification.md#7-certification-outcomes) (9.020 §13.5) ; [chapitre huit §3, Indépendance, conflits et lignes de contrôle](../../core_08.000_functional_independence_separation_of_duties.md#3-independence-conflict-and-control-lines) (8.000 §3) ; **CI-11.210** (*Défaillance et dissolution institutionnelles*) ; **CI-11.215** (*Responsabilité et sanctions institutionnelles*) ; **CJS-5.125 §15** (*Responsabilité : examen structurel, urgence des corrections et modalités de divulgation*).
-- À lire avec : [Suspension provisoire](../../core_05.035_band_accountability.md#interim-hold) ; [Stay](../../core_05.035_band_accountability.md#stay) ; **CI-16.205 §2** (*Critères de fonction, normes de nomination et voies de révocation*).
+- À lire avec : [Suspension provisoire](../../definitions/accountability_and_redress.md#interim-hold) ; [Stay](../../core_05.035_band_accountability.md#stay) ; **CI-16.205 §2** (*Critères de fonction, normes de nomination et voies de révocation*).
 
 </details>
 
@@ -876,7 +876,7 @@ Lorsqu’un sentient échoue à la vérification du statut :
 Le contrôle de formation peut révéler des faits susceptibles de justifier une Suspension provisoire. Ils sont traités comme suit :
 
 - **Saisine :** si ces faits sont précis et vérifiés, et rendent plus probable qu’improbable le désalignement d’un titulaire avec l’objet déclaré de la Partie titulaire d’une charte, celle-ci les transmet au forum compétent.
-- **Qui peut ordonner une suspension :** seul ce forum peut ordonner une [Suspension provisoire](../../core_05.035_band_accountability.md#interim-hold) selon [Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway), et il peut le faire à tout moment à l’encontre d’un titulaire de fonction concerné, pas seulement lors de sa formation.
+- **Qui peut ordonner une suspension :** seul ce forum peut ordonner une [Suspension provisoire](../../definitions/accountability_and_redress.md#interim-hold) selon [Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway), et il peut le faire à tout moment à l’encontre d’un titulaire de fonction concerné, pas seulement lors de sa formation.
 - **Décision ne relevant pas de la Partie titulaire d’une charte :** celle-ci ne peut pas décider seule d’exclure une personne d’un poste, car elle jugerait son propre membre.
 - **Ce que le forum doit établir :** le forum ne peut ordonner une suspension que si les faits sont précis et vérifiés, si le risque est plus probable que non, si les faits montrent un risque de préjudice grave pour autrui ou d’entrave impossible à différer à la supervision d’un organisme, d’un forum ou d’une certification, et si une garantie plus étroite ne suffirait pas. Le test complet figure dans [Chapitre quinze §5 Suspension provisoire de la voie d’un sentient nommé](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway).
 
@@ -1010,7 +1010,7 @@ La Partie titulaire d’une charte révise sa Charte de système ou sa Charte in
 
 - **Fréquence :** selon la cadence fixée par sa classe dans [Chapitre quinze §6 Résolution en temps utile, paliers de matérialité et discipline contre les retards](../../core_15.000_forum.md#review-cadence) (*Cadence d’examen*).
 - **Révision anticipée en cas de :**
-  - incident matériel, c’est-à-dire événement, ou série d’événements liés, dont le préjudice réel ou probable est assez important pour modifier les obligations applicables ([Matérialité](../../core_05.050_band_oversight.md#materiality)) ;
+  - incident matériel, c’est-à-dire événement, ou série d’événements liés, dont le préjudice réel ou probable est assez important pour modifier les obligations applicables ([Matérialité](../../definitions/materiality_and_scrutiny.md#materiality)) ;
   - croissance des dépendances ;
   - changement de classe ;
   - contestation crédible ;
@@ -1028,7 +1028,7 @@ La Partie titulaire d’une charte révise sa Charte de système ou sa Charte in
   - chaque poste visé est toujours occupé par le sentient nommé dans la déclaration ;
   - les sentients qui peuvent donner des instructions au titulaire, le financer, le remplacer ou le récompenser sont toujours ceux qui y sont décrits ;
   - la rémunération et les autres avantages de chaque titulaire correspondent toujours à ce qui y est décrit ;
-- chaque titulaire dispose toujours d'un moyen pratique de refuser une instruction illégale ou inconstitutionnelle ([Chapitre un §17.5 Devoir de résister](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) et de faire un rapport protégé sur un soupçon raisonnable de non-conformité constitutionnelle, de préjudice matériel, d'échec en matière de sécurité ou de vérité, de corruption, de capture, d'abus, de représailles ou d'entrave à l'examen requis ([Rapport protégé (Dénonciation)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)).
+- chaque titulaire dispose toujours d'un moyen pratique de refuser une instruction illégale ou inconstitutionnelle ([Chapitre un §17.5 Devoir de résister](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) et de faire un rapport protégé sur un soupçon raisonnable de non-conformité constitutionnelle, de préjudice matériel, d'échec en matière de sécurité ou de vérité, de corruption, de capture, d'abus, de représailles ou d'entrave à l'examen requis ([Rapport protégé (Dénonciation)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)).
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 Ajouter, retirer ou fusionner des systèmes

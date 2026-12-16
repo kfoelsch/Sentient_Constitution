@@ -47,8 +47,8 @@ Source SHA-256: a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221
   - [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Formação Institucional e Criação de Negócios*).
 - A jusante: [§1](#1-purpose-and-role) a [§11](#11-relationship-to-standing); Capítulo Onze ([11.000](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)); [Capítulo Quatorze](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000).
 - Leia junto com:
-  - [Certificação de Alinhamento Institucional](../../core_05.040_band_continuity.md#institutional-alignment-certification) e
-  - [Registro de Certificação Institucional](../../core_05.040_band_continuity.md#institutional-certification-record) (*significados no Capítulo Cinco*);
+  - [Certificação de Alinhamento Institucional](../../definitions/institutional_certification.md#institutional-alignment-certification) e
+  - [Registro de Certificação Institucional](../../definitions/institutional_certification.md#institutional-certification-record) (*significados no Capítulo Cinco*);
   - **CI-8.205 §6** (*Conteúdo das Cartas do Sistema e Institucional, revisão e modelo de formação*);
   - **CF-14.425** (*Salvaguardas de integridade, operações anticaptura e apoio contra autodecisão*).
 
@@ -84,7 +84,7 @@ O Capítulo Dez é titular constitucional da **certificação de alinhamento ins
   - [Instituição](../../core_05.040_band_continuity.md#institution);
   - [Carta Institucional](../../core_05.040_band_continuity.md#institutional-charter);
   - [Carta do Sistema](../../core_05.040_band_continuity.md#system-charter);
-  - [Criação de Negócios](../../core_05.055_band_participation.md#business-creation).
+  - [Criação de Negócios](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -127,7 +127,7 @@ No lado do Sistema:
 
 #### 1.1 Quem é certificado
 
-Uma Instituição de Classe L ou superior está abrangida por este Capítulo, com classe definida nos termos de [§2.1 Classe da instituição](#21-institution-class). Isso inclui uma Instituição que não opere Sistema algum: ela não tem Registro de Certificação do Sistema para citar, e sua classe decorre de seu próprio impacto. O **portfólio** de uma Instituição é o conjunto de Sistemas que ela opera, administra de forma responsável ou controla materialmente ([Portfólio](../../core_05.040_band_continuity.md#portfolio)).
+Uma Instituição de Classe L ou superior está abrangida por este Capítulo, com classe definida nos termos de [§2.1 Classe da instituição](#21-institution-class). Isso inclui uma Instituição que não opere Sistema algum: ela não tem Registro de Certificação do Sistema para citar, e sua classe decorre de seu próprio impacto. O **portfólio** de uma Instituição é o conjunto de Sistemas que ela opera, administra de forma responsável ou controla materialmente ([Portfólio](../../definitions/efficiency_capacity_dependency.md#portfolio)).
 
 - **Classes A, B, C e L:** o processo se aplica, escalonado por classe nos termos de [§2.2 Escalonamento por classe](#22-scaling-by-class).
 - **Classe P:** o processo é incentivado e pode ser usado voluntariamente. Torna-se obrigatório quando houver reclassificação para Classe L ou superior, ou se a Instituição declarar voluntariamente sua conformidade constitucional. Uma Instituição de Classe P que decida assumir novo poder material é reclassificada para pelo menos Classe L quando envia a notificação prevista em [§9.2.2 Recertificação para novo poder material](#922-recertification-for-new-material-authority), porque esse poder é material por definição ([§9.2.1 O que conta como novo poder material](#921-what-counts-as-new-material-authority)) e uma Instituição material em qualquer domínio é no mínimo Classe L ([§2.1 Classe da instituição](#21-institution-class), item 2). A reclassificação dura desde a notificação até que ela seja retirada antes da liberação, ou até que o poder não seja liberado, desde que nada tenha sido exercido sob esse poder. A Instituição então retorna à Classe P e termina a certificação inicial limitada. Uma nova notificação a inicia novamente; exercer o poder sem liberação continua sendo uma constatação nos termos de [§9.2.2 Recertificação para novo poder material](#922-recertification-for-new-material-authority) (*Sem notificação ou antes da liberação*). Isso reflete [Capítulo Nove Parte A §1 Finalidade e Papel](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role).
@@ -151,7 +151,7 @@ A certificação de alinhamento institucional é uma verificação independente 
 - **Espera por novo poder material:** uma Instituição que decida assumir novo poder material espera a recertificação liberá-lo antes de exercê-lo, nos termos de [§9.2.2 Recertificação para Novo Poder Material](#922-recertification-for-new-material-authority). **Article XI-E** (*Formação Institucional e Criação de Negócios*) estabelece essa espera. Ela não é uma das três restrições limitadas nem uma restrição à formação ou operação. Vincula-se apenas ao novo poder; tudo o mais que a Instituição faz continua. A figura em [§9.2.2 Recertificação para Novo Poder Material](#922-recertification-for-new-material-authority) resume as etapas.
 - **Sem via indireta:** nenhum fórum, adotante ou instituição estabelecida pode usar este Capítulo como limiar de autorização que exclua fundadores ou proteja instituições estabelecidas. Isso frustraria [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Formação Institucional e Criação de Negócios*).
   - [Ônus Evitável](../../core_05.040_band_continuity.md#avoidable-burden) aplica-se ao custo do processo.
-  - [Governança Escalonada por Classificação](core_05_band_oversight.md#classification-scaled-governance) aplica-se à sua profundidade.
+  - [Governança Escalonada por Classificação](definitions/materiality_and_scrutiny.md#classification-scaled-governance) aplica-se à sua profundidade.
   - A espera por novo poder material aplica-se nos mesmos termos a toda Instituição de sua classe, e somente a poder que já seja material para outras pessoas.
 
 O controle de entrada em operação dos Sistemas é separado e continua sendo deles. Nos termos de [Capítulo Nove Parte B §7.1 Controle de Entrada em Operação](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate), um Sistema novo ou sua expansão material só entra em operação com sua própria certificação, qualquer que seja o status da Instituição.
@@ -162,7 +162,7 @@ O controle de entrada em operação dos Sistemas é separado e continua sendo de
 
 O primeiro Registro de Certificação Institucional deve ser concluído dentro do prazo definido pelo documento de adoção para a classe da Instituição.
 
-- **Instituição nova:** o prazo começa no dia em que ela passa a ter impacto material sobre outras pessoas, conforme avaliação de [Materialidade Específica de Domínio](core_05_band_oversight.md#domain-specific-materiality), e sua primeira certificação é provisória.
+- **Instituição nova:** o prazo começa no dia em que ela passa a ter impacto material sobre outras pessoas, conforme avaliação de [Materialidade Específica de Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality), e sua primeira certificação é provisória.
 - **Instituição de Classe P reclassificada mediante notificação:** o prazo começa no dia em que ela envia a notificação prevista em [§9.2.2 Recertificação para Novo Poder Material](#922-recertification-for-new-material-authority), como no caso de uma Instituição nova, e nunca a partir de uma janela de Adoption Transition que já terminou.
 - **Instituição já em operação:** o prazo é a janela de Adoption Transition prevista em [Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Adoção Faseada e Continuidade do Piso de Direitos*), coerente com a regra padrão de [Capítulo Sete §1.5 Quando vence a Carta do Sistema ou a Carta Institucional](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due).
 - **Prazo não cumprido:** uma Instituição que deixe o prazo expirar sem uma primeira etapa, e não esteja dispensada abaixo, tem um defeito a registrar e corrigir; o prazo perdido abre essa etapa. Uma Instituição de Classe L ou superior já em operação também incorre na falha de marco abaixo. A Instituição não é parada nem impedida de operar, pois não há restrição ([§1.2 Nenhuma Permissão nem Controle para Formar ou Operar](#12-no-permission-and-no-gate-on-forming-or-running)).
@@ -207,14 +207,14 @@ A **classe da instituição** é definida pelo maior impacto material causado pe
      - o que decide sobre o acesso de outros sencientes a recursos essenciais à sobrevivência, educação, segurança, meios de subsistência, direitos ou posição; e
      - o que controla, como fundos, registros, associações, custódia de registros de posição ou a função de um fórum, certificador ou escritório de registro.
    - **Se é material:**
-     - se sua própria atividade é material em qualquer domínio de [Materialidade Específica de Domínio](core_05_band_oversight.md#domain-specific-materiality), inclusive ao praticar [Atos Materialmente Vinculantes](../../core_05.035_band_accountability.md#materially-binding-act) que outros precisam seguir ou podem considerar resolvidos;
+     - se sua própria atividade é material em qualquer domínio de [Materialidade Específica de Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality), inclusive ao praticar [Atos Materialmente Vinculantes](../../core_05.035_band_accountability.md#materially-binding-act) que outros precisam seguir ou podem considerar resolvidos;
      - uma Instituição material em qualquer domínio é no mínimo Classe L nos termos de **CS-9.305 (*Maquinaria de classificação de sistemas*) e CS-9.310** (*Classificações de impacto do sistema*); e
      - fornecer ajuda, bens, trabalho ou serviços que outras pessoas podem aceitar ou recusar livremente, e que não controlam o acesso de ninguém ao que necessita, não vincula ninguém. É uma conduta, não um Ato Materialmente Vinculante, e só conta por meio dos demais fatores.
    - **Quanto depende dela:**
      - quantos sencientes dependem dela e quão substituível ela é;
      - quão concentrada é sua autoridade, segundo o significado de Linha de Controle Material; e
      - quão reversíveis são suas decisões.
-3. **Controle comum:** Partes Operadoras que sejam uma única operação segundo a regra de agregação de [Materialidade Específica de Domínio](core_05_band_oversight.md#domain-specific-materiality) (controle prático comum dentro de uma [Linha de Controle Material](../../core_05.035_band_accountability.md#material-control-line); financiamento, por si só, não conta) são classificadas em conjunto quando atuarem, na prática, como uma única Instituição. Dividir uma Parte Operadora, seu portfólio ou sua autoridade para que nenhuma parte alcance a Classe L é evasão de escopo e limites nos termos de [Capítulo Três §2.1 Padrões Comuns de Evasão](core_03_definition_integrity.md#21-common-evasion-patterns).
+3. **Controle comum:** Partes Operadoras que sejam uma única operação segundo a regra de agregação de [Materialidade Específica de Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality) (controle prático comum dentro de uma [Linha de Controle Material](../../core_05.035_band_accountability.md#material-control-line); financiamento, por si só, não conta) são classificadas em conjunto quando atuarem, na prática, como uma única Instituição. Dividir uma Parte Operadora, seu portfólio ou sua autoridade para que nenhuma parte alcance a Classe L é evasão de escopo e limites nos termos de [Capítulo Três §2.1 Padrões Comuns de Evasão](core_03_definition_integrity.md#21-common-evasion-patterns).
 4. **Reclassificação:** a classe é reavaliada conforme os gatilhos de [§9.2 Gatilhos de Reabertura](#92-reopening-triggers). A classificação e seus motivos constam do Registro de Certificação Institucional.
 
 <a id="22-scaling-by-class"></a>
@@ -224,7 +224,7 @@ A **classe da instituição** é definida pelo maior impacto material causado pe
 A classe da instituição escalona a profundidade das evidências, a independência da revisão, o intervalo padrão de certificação e as divulgações no registro, da forma como [Capítulo Nove Parte A §2.2 Como a classe do sistema escalona cada avaliação](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation) faz. Os intervalos de certificação constam de [Capítulo Quatorze §6 Resolução em tempo, níveis de materialidade e disciplina contra atrasos](../../core_15.000_forum.md#review-cadence) (*Periodicidade de revisão*); o documento de adoção pode definir intervalos menores e define a quantidade de recertificações provisórias limpas.
 
 - **Classes A, B e C:** os oito itens de [§3 Avaliação Integral da Certificação Institucional](#3-whole-institution-certification-evaluation), com evidências e independência proporcionais à classe.
-- **Classe L:** os mesmos oito itens, simplificados, com registros mais simples e intervalo padrão de certificação mais longo quando permitido por [Governança Escalonada por Classificação](core_05_band_oversight.md#classification-scaled-governance). O núcleo de uma etapa da Classe L é a comparação entre Carta Institucional e prática, o Mapa de Funções, a declaração de verificação de formação e a validade das certificações de Sistemas citadas. Nenhum item pode ser omitido; um item sem constatação é registrado em uma linha.
+- **Classe L:** os mesmos oito itens, simplificados, com registros mais simples e intervalo padrão de certificação mais longo quando permitido por [Governança Escalonada por Classificação](definitions/materiality_and_scrutiny.md#classification-scaled-governance). O núcleo de uma etapa da Classe L é a comparação entre Carta Institucional e prática, o Mapa de Funções, a declaração de verificação de formação e a validade das certificações de Sistemas citadas. Nenhum item pode ser omitido; um item sem constatação é registrado em uma linha.
 - **Classe P:** voluntário, conforme declara [§1.1 Quem é certificado](#11-who-is-certified).
 
 **Uma entidade anfitriã em uma prática profissional conjunta.** Quando uma Instituição for anfitriã ([**CI-15.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory) (*Licença profissional, autorização para exercer e prática profissional conjunta*)), sua certificação também verifica por amostragem os atos dos membros em relação aos assentos que a anfitriã mantém e compara as notificações de adesão dos membros com a prática da anfitriã. Uma constatação sobre o ato de um membro diz respeito a esse membro e só alcança a anfitriã quando falhar um assento que ela mantém.
@@ -289,7 +289,7 @@ Cada etapa de certificação avalia estes oito itens, contraparte institucional 
      - quem realmente dirige o titular;
      - pelo que o titular é remunerado e promovido;
      - o que o titular comprovadamente fez na função; e
-     - se alguém, inclusive o titular, que tenha feito um [relato protegido](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) ou recusado uma instrução ilegal ou inconstitucional ([Capítulo Um §17.5 Dever de Resistir](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) sofreu penalidade por isso.
+     - se alguém, inclusive o titular, que tenha feito um [relato protegido](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) ou recusado uma instrução ilegal ou inconstitucional ([Capítulo Um §17.5 Dever de Resistir](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) sofreu penalidade por isso.
    - Funcionários sem cargo abrangido não são verificados individualmente. A verificação de salvaguardas para funcionários ([Capítulo Sete §5.6 Verificação de Salvaguardas para Funcionários](core_07_charters.md#56-staff-safeguards-check)) abrange essas pessoas, e os fóruns a confrontam com a operação observada da mesma forma. Ela pergunta se:
      - as regras de nomeação, remuneração, promoção e desligamento da Instituição não recompensam trabalho contrário à finalidade declarada;
      - existe um caminho de denúncia protegida, e nenhum funcionário que o utilizou ou recusou instrução ilegal ou inconstitucional foi penalizado; e
@@ -723,7 +723,7 @@ Cabe aos fóruns decidir, nos termos do Artigo, se uma Parte Operadora fica fora
   - [CS-6.310 Parte B §9.3 Tipo O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data).
 - Posteriores: [§9](#9-recertification-and-reopening); [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing).
 - Ler em conjunto com:
-  - [Registro de Certificação Institucional](../../core_05.040_band_continuity.md#institutional-certification-record);
+  - [Registro de Certificação Institucional](../../definitions/institutional_certification.md#institutional-certification-record);
   - [Mapa de Funções da Carta](../../core_05.040_band_continuity.md#charter-role-map).
 
 </details>
@@ -787,9 +787,9 @@ As regras de integridade de [Capítulo Nove, Parte C, §8.2 Transparência e aud
   - [Capítulo Um, §19.6 Manutenção da responsabilidade quando há mudança de propriedade ou estrutura](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6).
 - Posteriores: [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing); [Capítulo Quatorze](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000).
 - Ler em conjunto com:
-  - [Recertificação](../../core_05.040_band_continuity.md#recertification);
-  - [Certificação Provisória](../../core_05.040_band_continuity.md#provisional-certification);
-  - [Certificação Plena](../../core_05.040_band_continuity.md#full-certification);
+  - [Recertificação](../../definitions/system_certification.md#recertification);
+  - [Certificação Provisória](../../definitions/system_certification.md#provisional-certification);
+  - [Certificação Plena](../../definitions/system_certification.md#full-certification);
   - **CF-14.435 §6** (*ausência de auto-investigação*).
 
 </details>
@@ -838,7 +838,7 @@ Um Registro de Certificação Institucional é recertificado conforme a periodic
 - **Mudança no portfólio:**
   - inclusão, aposentadoria, fusão, divisão ou transferência de um Sistema para dentro ou para fora da Instituição; ou
   - mudança de quem controla um deles;
-- **Nova autoridade material:** a Instituição assume autoridade sobre outros que seja material conforme [Materialidade Específica por Domínio](core_05_band_oversight.md#domain-specific-materiality) e não esteja abrangida por sua Carta Institucional e registro vigente (definida em [§9.2.1 O que conta como nova autoridade material](#921-what-counts-as-new-material-authority); a recertificação exigida está em [§9.2.2 Recertificação para nova autoridade material](#922-recertification-for-new-material-authority));
+- **Nova autoridade material:** a Instituição assume autoridade sobre outros que seja material conforme [Materialidade Específica por Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality) e não esteja abrangida por sua Carta Institucional e registro vigente (definida em [§9.2.1 O que conta como nova autoridade material](#921-what-counts-as-new-material-authority); a recertificação exigida está em [§9.2.2 Recertificação para nova autoridade material](#922-recertification-for-new-material-authority));
 - **Mudança de propriedade, controle ou estrutura,** incluindo qualquer mudança que retire autoridade da linha avaliada ([Capítulo Um, §19.6 Manutenção da responsabilidade quando há mudança de propriedade ou estrutura](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes));
 - **Mudança de remuneração e incentivos:** mudança material na remuneração, promoção, metas ou estrutura de recompensas da Instituição;
 - **Defeito no Mapa de Funções ou na custódia:**
@@ -848,7 +848,7 @@ Um Registro de Certificação Institucional é recertificado conforme a periodic
 - **Eventos relativos aos titulares de cargos:**
   - mudança de titular em um cargo abrangido;
   - mudança de quem controla um deles;
-  - trava de posição verificada ou [Suspensão Provisória](../../core_05.035_band_accountability.md#interim-hold) sobre um titular; ou
+  - trava de posição verificada ou [Suspensão Provisória](../../definitions/accountability_and_redress.md#interim-hold) sobre um titular; ou
   - constatação de que a declaração da verificação de formação era falsa ou incompleta;
 - **Eventos de prontidão,** conforme [Capítulo Nove, Parte B, §7.3 Prontidão para remediação: disposição e capacidade de corrigir](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct):
   - etapa probatória ou prazo de condição de certificação não cumprido; ou
@@ -862,7 +862,7 @@ Um gatilho material e tempestivo exige revisão tempestiva pelo fórum e não ag
 
 Uma autoridade é **nova autoridade material** quando ambas as condições a seguir são satisfeitas:
 
-- **Material:** é autoridade para decidir, dirigir, alocar, restringir ou controlar algo para outros, e é material para eles conforme [Materialidade Específica por Domínio](core_05_band_oversight.md#domain-specific-materiality).
+- **Material:** é autoridade para decidir, dirigir, alocar, restringir ou controlar algo para outros, e é material para eles conforme [Materialidade Específica por Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - **Não abrangida:** nem a Carta Institucional da Instituição nem seu Registro de Certificação Institucional vigente a abrangem.
 
 Isso inclui:
@@ -870,8 +870,8 @@ Isso inclui:
 - uma nova função ou um novo tipo de decisão que afete outros;
 - um novo grupo de sencientes governado ou afetado pela Instituição;
 - um novo domínio, recurso ou sistema compartilhado controlado pela Instituição;
-- um alcance que só é material quando contado em conjunto com Partes Operadoras sob controle comum ou com outros no mesmo sistema compartilhado ([Restrição de Integridade da Materialidade](../../core_05.050_band_oversight.md#materiality-integrity-constraint); [Materialidade Sistêmica](../../core_05.040_band_continuity.md#systemic-materiality)); e
-- um piloto ou teste de qualquer dos itens acima que seja material por si só, avaliado conforme [Materialidade Específica por Domínio](core_05_band_oversight.md#domain-specific-materiality) com base em seu escopo, população e duração reais. Esse piloto exerce a autoridade e, portanto, aguarda a recertificação tanto quanto a autoridade plena, conforme [Capítulo Nove, Parte A, §2.3 Certificação de piloto](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) trata um piloto de Sistema como entrada em operação. A recertificação é ajustada ao escopo, à população e à duração reais do piloto. Um piloto que não seja material nesses termos não é nova autoridade material.
+- um alcance que só é material quando contado em conjunto com Partes Operadoras sob controle comum ou com outros no mesmo sistema compartilhado ([Restrição de Integridade da Materialidade](../../definitions/materiality_and_scrutiny.md#materiality-integrity-constraint); [Materialidade Sistêmica](../../core_05.040_band_continuity.md#systemic-materiality)); e
+- um piloto ou teste de qualquer dos itens acima que seja material por si só, avaliado conforme [Materialidade Específica por Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality) com base em seu escopo, população e duração reais. Esse piloto exerce a autoridade e, portanto, aguarda a recertificação tanto quanto a autoridade plena, conforme [Capítulo Nove, Parte A, §2.3 Certificação de piloto](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) trata um piloto de Sistema como entrada em operação. A recertificação é ajustada ao escopo, à população e à duração reais do piloto. Um piloto que não seja material nesses termos não é nova autoridade material.
 
 Isso não inclui:
 
@@ -893,7 +893,7 @@ Uma Instituição que decida assumir nova autoridade material deve ser recertifi
   - **Libera, não recusa:** uma verificação automatizada pode liberar a nova autoridade, de forma incondicional ou com as condições de certificação já respaldadas pelo registro vigente. Por si só, não pode declarar um impedimento (um dos impedimentos listados em [§9.2.3 Impedimentos à liberação de nova autoridade material](#923-blockers-to-clearing-new-material-authority)) nem deixar de liberar. A verificação pode sinalizar um possível impedimento, mas somente um revisor senciente no fórum líder pode declará-lo, depois de examinar o que foi sinalizado.
   - **Classes A, B e C:** um revisor senciente no fórum líder confirma cada liberação antes que ela conte como resposta oficial. Isso se aplica a uma Instituição dessas classes e àquela que a nova autoridade colocaria em uma delas. A meta de recebimento continua valendo para a confirmação. O revisor integra o fórum líder, que já ocupa o assento de verificação ou autorização e deve ser independente da Instituição ([§6.1 Quatro assentos em uma certificação institucional](#61-four-seats-in-an-institutional-certification)).
   - **Classes L e P:** uma liberação automatizada conta como resposta oficial sem confirmação. Uma Instituição de Classe P é reclassificada para pelo menos Classe L ao enviar o aviso ([§1.1 Quem é certificado](#11-who-is-certified)); portanto, para ela vale a regra da Classe L.
-  - **Circunstâncias excepcionais:** em qualquer classe, um revisor senciente assume o caso quando a verificação sinalizar um possível impedimento, não conseguir determinar se a autoridade está abrangida ou é material, ou quando a Instituição ou um senciente afetado solicitar revisão. O pedido de revisão é respondido dentro da [meta de recebimento correspondente](../../core_05.040_band_continuity.md#tier-window), contada a partir do pedido. Isso não estende o prazo por nível.
+  - **Circunstâncias excepcionais:** em qualquer classe, um revisor senciente assume o caso quando a verificação sinalizar um possível impedimento, não conseguir determinar se a autoridade está abrangida ou é material, ou quando a Instituição ou um senciente afetado solicitar revisão. O pedido de revisão é respondido dentro da [meta de recebimento correspondente](../../definitions/timing_and_urgency.md#tier-window), contada a partir do pedido. Isso não estende o prazo por nível.
   - **Mesmo registro e mesmos prazos:** o registro mostra as verificações realizadas, de modo que uma liberação automatizada pode ser contestada como qualquer outra decisão. A automação não estende a meta de recebimento nem o prazo por nível, e uma verificação indisponível ou sem resposta conta como resposta perdida conforme o item abaixo. O fórum responde pela verificação como responde por qualquer Sistema que utilize ([§6.3 Fóruns, certificadores e escritórios de registro como instituições](#63-forums-certifiers-and-record-offices-as-institutions)).
 - **A espera:** a Instituição não exerce a nova autoridade até que a recertificação a libere.
   - **Todas as classes aguardam:** nenhuma classe está isenta, e nem emergência nem urgência suspendem a espera.
@@ -941,7 +941,7 @@ flowchart TD
 
 O fórum líder só pode deixar de liberar nova autoridade material por um destes impedimentos. O Impedimento 2 é, em grande parte, uma questão de fato simples, verificável no Mapa de Funções da Carta e na cadeia de autoridade, e uma verificação automatizada pode executá-la ([§9.2.2 Recertificação para nova autoridade material](#922-recertification-for-new-material-authority)). Os Impedimentos 1, 3, 4 e 5 exigem julgamento; uma verificação pode sinalizá-los, mas somente um revisor senciente pode declará-los. Cada um deve ser demonstrado com provas relativas à nova autoridade ou à prontidão da Instituição para detê-la, e o fórum o declara no registro, junto com o que permitiria a liberação:
 
-1. **Autoridade desalinhada:** a nova autoridade violaria uma [Restrição Constitucional](core_05_band_integrative.md#constitutional-constraint) ou uma proteção do Piso de Direitos, ou as avaliações de [§3 Avaliação de Certificação de Toda a Instituição](#3-whole-institution-certification-evaluation) a [§5 Avaliações do Piso de Direitos e de Domínio](#5-rights-floor-and-domain-evaluations) identificariam nela um defeito de certificação, e nenhuma condição de certificação poderia conter o problema.
+1. **Autoridade desalinhada:** a nova autoridade violaria uma [Restrição Constitucional](definitions/corpus_and_authority.md#constitutional-constraint) ou uma proteção do Piso de Direitos, ou as avaliações de [§3 Avaliação de Certificação de Toda a Instituição](#3-whole-institution-certification-evaluation) a [§5 Avaliações do Piso de Direitos e de Domínio](#5-rights-floor-and-domain-evaluations) identificariam nela um defeito de certificação, e nenhuma condição de certificação poderia conter o problema.
 2. **Ausência de prestação de contas:** não é possível indicar um cargo responsável pela nova autoridade, ou nenhuma via independente pode alcançá-la, conforme exigido por [§3 Avaliação de Certificação de Toda a Instituição](#3-whole-institution-certification-evaluation) (itens 3 e 5).
 3. **Desalinhamento não resolvido e ausência de prontidão para corrigi-lo:** existe um desalinhamento atual da Instituição relevante para a nova autoridade que não foi resolvido, e a verificação de prontidão em [§7.3 Prontidão para remediação para uma Instituição](#73-remediation-readiness-for-an-institution) constata que a Instituição não está disposta ou não é capaz de corrigi-lo dentro dos prazos por nível.
 4. **Ocultação:** o aviso ou a demonstração da Instituição é falso, fabricado ou materialmente ocultado.
@@ -954,7 +954,7 @@ Estes não são impedimentos:
 - o custo ou a carga de trabalho da recertificação para o fórum; ou
 - uma divergência de boa-fé com uma constatação, apresentada pela via publicada ([Capítulo Nove, Parte B, §7.3.1 Disposição](core_09.005_system_alignment_certification_record_process.md#731-willingness)).
 
-**Suspensões e travas continuam aplicáveis.** As três barreiras restritas do **Artigo XI-E** (*Formação Institucional e Criação de Empresas*) aplicam-se segundo seus próprios termos. Uma [Suspensão Provisória](../../core_05.035_band_accountability.md#interim-hold) ou uma trava de posição sobre um senciente identificado impede esse senciente, dentro da via nele indicada, de assumir ou exercer a nova autoridade. A medida restringe o senciente, não a Instituição, e não é um impedimento à Instituição; portanto, a autoridade ainda pode ser liberada para outro titular.
+**Suspensões e travas continuam aplicáveis.** As três barreiras restritas do **Artigo XI-E** (*Formação Institucional e Criação de Empresas*) aplicam-se segundo seus próprios termos. Uma [Suspensão Provisória](../../definitions/accountability_and_redress.md#interim-hold) ou uma trava de posição sobre um senciente identificado impede esse senciente, dentro da via nele indicada, de assumir ou exercer a nova autoridade. A medida restringe o senciente, não a Instituição, e não é um impedimento à Instituição; portanto, a autoridade ainda pode ser liberada para outro titular.
 
 Antes de decidir não liberar, o fórum informa a Instituição sobre o impedimento e as provas, e lhe dá a oportunidade de responder dentro do prazo por nível. A decisão declara seus motivos no registro ([Capítulo Nove, Parte C, §8.1 Conteúdo mínimo do registro](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)).
 
@@ -1090,11 +1090,11 @@ O item 6 (atualidade de cada certificação de Sistema citada) não constitui, p
   - [Capítulo Nove, Parte C, §10 Contestação de uma Certificação](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) (9.010 §10), incluindo [§10.1 Quando a via se abre](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) e [§10.2 Vias de impugnabilidade](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths);
   - [Capítulo Nove, Parte B, §6.3 Cadeia de impugnabilidade](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*a ordem em que as vias de contestação são percorridas*);
   - [Artigo XXVI-C](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*Piso de Resolução em Tempo e Antidemora*);
-  - [Materialidade Específica por Domínio](core_05_band_oversight.md#domain-specific-materiality).
+  - [Materialidade Específica por Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - Posterior: [§11](#11-relationship-to-standing).
 - Ler em conjunto com:
-  - [Registro de Certificação Institucional](../../core_05.040_band_continuity.md#institutional-certification-record);
-  - [Impugnabilidade](../../core_05.035_band_accountability.md#contestability).
+  - [Registro de Certificação Institucional](../../definitions/institutional_certification.md#institutional-certification-record);
+  - [Impugnabilidade](../../definitions/accountability_and_redress.md#contestability).
 
 </details>
 
@@ -1118,7 +1118,7 @@ Em resumo, conforme estabelece Capítulo Nove, Parte C, §10 Contestação de um
 
 [Capítulo Nove, Parte C, §10.1 Quando a via se abre](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) aplica-se, lendo Instituição onde consta Sistema. Quando a via se abre e por quanto tempo permanece aberta:
 
-- **Instituição que já tem partes afetadas:** sua via já está aberta ou se abre quando o registro é aberto. A regra abrange uma Instituição em prazo de Transição de Adoção conforme [Artigo XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Adoção em Etapas e Continuidade do Piso de Direitos*) e uma Instituição em [avaliação de certificação posterior](../../core_05.040_band_continuity.md#certification-pass).
+- **Instituição que já tem partes afetadas:** sua via já está aberta ou se abre quando o registro é aberto. A regra abrange uma Instituição em prazo de Transição de Adoção conforme [Artigo XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Adoção em Etapas e Continuidade do Piso de Direitos*) e uma Instituição em [avaliação de certificação posterior](../../definitions/system_certification.md#certification-pass).
 - **Instituição que ainda não tem partes afetadas:** a via publicada para contestar o registro se abre quando seu primeiro resultado de certificação é publicado, qualquer que seja o resultado. Isso permite protocolar uma contestação e suspender a confiança desde o início. Até então, o registro ainda identifica a via ([§6.2 Funções e sequência dos fóruns](#62-forum-roles-and-sequence)), e as demais vias de [§10.2 Vias de impugnabilidade](#102-contestability-paths) estão disponíveis durante toda a revisão.
 
 Esses dois itens substituem os itens de Capítulo Nove, Parte C, §10.1 Quando a via se abre que dependem da entrada em operação de um Sistema. O restante segue o que estabelece Capítulo Nove, Parte C, §10.1 Quando a via se abre. Partes afetadas são os sencientes que a Instituição afeta materialmente ou que dependem materialmente dela, conforme determinado na avaliação, não conforme a própria Instituição os identifica. A via permanece aberta enquanto a Instituição tiver partes afetadas; se adquirir partes afetadas após a certificação, a revisão é reaberta conforme [§9 Recertificação e Reabertura](#9-recertification-and-reopening). Não se sustenta a alegação de que uma Instituição está alinhada enquanto ela tiver partes afetadas e não houver uma via aberta para contestar o registro.
@@ -1141,7 +1141,7 @@ O acesso direto a uma via de fórum continua disponível quando a demora puder c
 Dois pontos são específicos de uma Instituição:
 
 - Uma contestação da certificação própria de um Sistema é apresentada contra o registro daquele Sistema. Não é decidida na avaliação de certificação da Instituição.
-- Uma contestação da classe da Instituição segue a via de Contestação em [Materialidade Específica por Domínio](core_05_band_oversight.md#domain-specific-materiality). Contestações sobre pontos relacionados são decididas em conjunto, como uma única questão.
+- Uma contestação da classe da Instituição segue a via de Contestação em [Materialidade Específica por Domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality). Contestações sobre pontos relacionados são decididas em conjunto, como uma única questão.
 
 <a id="11-relationship-to-standing"></a>
 ### 11. Relação com a Posição
@@ -1171,7 +1171,7 @@ Esta seção é a **Fase VI, Operação** para uma Instituição. É a ponte par
 
 #### 11.1 O que pode ser encaminhado à posição
 
-Somente o [Registro de Certificação Institucional](../../core_05.040_band_continuity.md#institutional-certification-record) pode encaminhar fatos à posição, e o lado a que pertencem depende dos [Dois Fins Constitucionais](core_00_preamble.md#two-constitutional-aims). Nada conta até satisfazer o requisito de dados verificados do Capítulo Onze ([Capítulo Onze, §3 Requisitos de verificação e de registro](core_11_standing_assessment.md#25-verified-input-gate)), conforme descrito abaixo em [§11.3 Requisito de dados verificados](#113-verified-input-gate):
+Somente o [Registro de Certificação Institucional](../../definitions/institutional_certification.md#institutional-certification-record) pode encaminhar fatos à posição, e o lado a que pertencem depende dos [Dois Fins Constitucionais](core_00_preamble.md#two-constitutional-aims). Nada conta até satisfazer o requisito de dados verificados do Capítulo Onze ([Capítulo Onze, §3 Requisitos de verificação e de registro](core_11_standing_assessment.md#25-verified-input-gate)), conforme descrito abaixo em [§11.3 Requisito de dados verificados](#113-verified-input-gate):
 
 - Um Registro de Certificação Institucional que demonstre que a própria conduta da Instituição está realmente alinhada ao Piso de Direitos pode fornecer dados verificados para o lado do **Florescimento**, destinados a um **registro de posição por contribuição** ([§11.4 Registro de posição por contribuição](#114-contribution-standing-record)).
 - Um Registro de Certificação Institucional que documente classificação incorreta da Instituição, ocultação de defeitos ou operação de maneiras que contrariem o Piso de Direitos pode fornecer dados verificados para o lado da **Prestação de Contas**, destinados a um **registro de posição por violação** ([§11.5 Registro de posição por violação](#115-violation-standing-record)).

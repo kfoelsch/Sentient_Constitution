@@ -20,13 +20,13 @@
   - [Capítulos Dois a Quatro](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (*base de definição, ônus, rastreabilidade e verificação*);
   - [Registro de Certificação do Sistema](../../core_05.040_band_continuity.md#system-certification-record) (*significado no Capítulo Cinco*);
   - [Registro de Atos Materialmente Vinculantes](../../core_05.035_band_accountability.md#materially-binding-act-record);
-  - [Integridade do Registro](../../core_05.035_band_accountability.md#record-integrity) (*regra de confiabilidade aplicada ao Registro de Certificação do Sistema*);
+  - [Integridade do Registro](../../definitions/accountability_and_redress.md#record-integrity) (*regra de confiabilidade aplicada ao Registro de Certificação do Sistema*);
   - [Capítulo Oito §8 Registros de Atos e Transferências Atribuíveis](../../core_08.000_functional_independence_separation_of_duties.md#8-act-records-and-attributable-handoffs) (8.000 §8); família de medição de supervisão: verdade e integridade epistêmica como medição constitucional;
-  - [**Def.O1** *Artigo XVI: Auditoria, Transparência e Verificação Independente*](../../core_05.050_band_oversight.md#defo1-transparency-auditability-and-verification).
+  - [**Def.O1** *Artigo XVI: Auditoria, Transparência e Verificação Independente*](../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - A jusante: [§9](#9-recertificação-e-reabertura) (*recertificação e reabertura*); [§11.3](#113-porta-de-insumo-verificado-um-registro-de-certificação-só-pode-alimentar-a-trajetória-do-capítulo-oito-quando-for-delimitado-rastreável-impugnável-e-verificado-sob) (*controle de entrada verificada*); [Capítulo Quinze §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*registros de casos do fórum e contestações de registros de standing*) (15.000 §2.3).
 - Ler também:
   - [Artigo XVI: Auditoria, Transparência e Verificação Independente](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification);
-  - [Preservação de Evidências](../../core_05.050_band_oversight.md#evidence-preservation);
+  - [Preservação de Evidências](../../definitions/transparency_and_audit.md#evidence-preservation);
   - **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*Tipos de informação e tratamento*) e [CS-6.310 — Classificações de dados](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**;
   - **[CS-9.305](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-part-a-system-classification-machinery) (*Mecanismos de classificação de sistemas*) e [CS-9.310 — Classificações de impacto do sistema](../../corpus_systems/cs_09.310_system_impact_classifications.md#cs-9310-part-b-system-impact-classifications)**;
   - **CS-6.345** (*Ciclo de vida do sistema*);
@@ -116,7 +116,7 @@ O registro é incompleto se omitir conclusões de qualquer avaliação aplicáve
 <a id="82-transparency-and-auditability-of-the-system-certification-record"></a>
 #### 8.2 Transparência e auditabilidade do Registro de Certificação do Sistema
 *Em termos simples: o Registro de Certificação do Sistema só funciona se os sencientes puderem lê-lo e verificá-lo. Esta seção aplica transparência e auditabilidade ao próprio registro como requisitos concretos, não ideais abstratos. No eixo de **supervisão** da Tétrade, supervisão exige auditoria. A certificação de alinhamento do sistema é um processo de auditoria especialmente grande e deve cumprir aqui esses patamares. Ela não assume nem substitui o [Artigo XVI](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Auditoria, Transparência e Verificação Independente*) ou outros modos de auditoria. O terceiro requisito, de que sencientes possam contestar, consta em [§10 Contestação de uma Certificação](#10-contestação-da-certificação).*
-Esta seção aplica [Transparência](../../core_05.050_band_oversight.md#transparency) e [Auditabilidade](../../core_05.050_band_oversight.md#auditability) aos Registros de Certificação do Sistema. São as partes “acessível” e “reconstruível” da [Integridade do Registro](../../core_05.035_band_accountability.md#record-integrity), que abrange todo o Registro de Certificação do Sistema ([§8 Registro de Certificação do Sistema](#8-registro-de-certificação-do-sistema)). Os locais canônicos dos termos e os limites de responsabilidade estão no [Preâmbulo — registro de responsáveis constitucionais](../../core_00.000_preamble.md#4-principles-definitions-and-rights) e na [Hierarquia de Autoridade e Interna](../../core_05.045_band_integrative.md#owner-non-relocation). Conforme a [Tétrade Constitucional](../../core_00.000_preamble.md#constitutional-tetrad):
+Esta seção aplica [Transparência](../../definitions/transparency_and_audit.md#transparency) e [Auditabilidade](../../definitions/transparency_and_audit.md#auditability) aos Registros de Certificação do Sistema. São as partes “acessível” e “reconstruível” da [Integridade do Registro](../../definitions/accountability_and_redress.md#record-integrity), que abrange todo o Registro de Certificação do Sistema ([§8 Registro de Certificação do Sistema](#8-registro-de-certificação-do-sistema)). Os locais canônicos dos termos e os limites de responsabilidade estão no [Preâmbulo — registro de responsáveis constitucionais](../../core_00.000_preamble.md#4-principles-definitions-and-rights) e na [Hierarquia de Autoridade e Interna](../../definitions/corpus_and_authority.md#owner-non-relocation). Conforme a [Tétrade Constitucional](../../core_00.000_preamble.md#constitutional-tetrad):
 **Auditabilidade** — os sencientes devem poder reconstruir e verificar o Registro de Certificação do Sistema:
   - o que mudou entre as Versões do Registro, quem fez cada mudança, com que autoridade e a pedido de quem; e, para um novo registro, o que mudou desde o Registro de Certificação do Sistema concluído que ele sucede;
   - [§8](#8-registro-de-certificação-do-sistema) (*o Registro de Certificação do Sistema concluído que cada recertificação ou revisão reaberta sucede*);
@@ -203,7 +203,7 @@ Um **Registro de certificação do sistema** é **delimitado em alcance** e **de
   - desalinhamento de classe do sistema ou reavaliação vencida sob **[CS-3 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)**;
   - desalinhamento de tipo de dados ou de manejo, reavaliação periódica de tipos de dados vencida ou pulada sob **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)**;
   - desalinhamento de classificação;
-  - emenda de [Carta](../../core_05.040_band_continuity.md), descompasso carta–conduta, operação materialmente fora do alcance da Carta, ou revisão periódica da Carta vencida;
+  - emenda de [Carta](../../core_03.000_definitions_home.md#continuity-band), descompasso carta–conduta, operação materialmente fora do alcance da Carta, ou revisão periódica da Carta vencida;
   - violação de governança de uma Instituição cujo portfólio inclui o Sistema (determinação de falha de governança, negativa ou revogação por fundamento de governança, ou conclusão causal que atribui à Instituição o desalinhamento de outro Sistema); só reabre se material, conforme [Capítulo Dez §9.6](../../core_10.000_institutional_alignment_certification.md#96-reopening-the-institutions-systems);
 - **Desalinhamento de domínio** refletido no registro de certificação, inclusive:
   - defeito ou desalinhamento material de avaliação de risco ou de divulgação de risco sob o [§3.1](core_07_a_system_alignment_certification_evaluation.md#31-escopo-sistêmico-e-fatores-de-risco);
@@ -226,8 +226,8 @@ Um **Registro de certificação do sistema** é **delimitado em alcance** e **de
 
 A certificação tem um de dois status. Cada um possui intervalo próprio, indicado no Registro de Certificação do Sistema segundo [§8.1 Minimum record contents](#81-conteúdo-mínimo-do-registro):
 
-- **[Provisional certification](../../core_05.040_band_continuity.md#provisional-certification)** é o status da primeira certificação do sistema (inclusive sistema recém-implantado) e de sistema certificado após recertificação malsucedida, revisão reaberta ou nova revisão que encontrou desalinhamento. O intervalo provisório é menor que o intervalo pleno para a mesma classe; os limites de confiança constam do registro.
-- **[Full certification](../../core_05.040_band_continuity.md#full-certification)** só é obtida na recertificação de sistema com certificação provisória e quando todos estes requisitos são satisfeitos:
+- **[Provisional certification](../../definitions/system_certification.md#provisional-certification)** é o status da primeira certificação do sistema (inclusive sistema recém-implantado) e de sistema certificado após recertificação malsucedida, revisão reaberta ou nova revisão que encontrou desalinhamento. O intervalo provisório é menor que o intervalo pleno para a mesma classe; os limites de confiança constam do registro.
+- **[Full certification](../../definitions/system_certification.md#full-certification)** só é obtida na recertificação de sistema com certificação provisória e quando todos estes requisitos são satisfeitos:
   1. concluir o número exigido de recertificações provisórias limpas consecutivas: pelo menos uma, e mais para classes superiores, conforme o documento adotado;
   2. não haver desalinhamento atual: sem desalinhamento aberto, defeito não corrigido, verificação vencida ou regressão reprovada; e
   3. nenhum indicador apontar desalinhamento iminente: gatilhos e métricas de tendência do registro não mostram limite ultrapassado nem tendência nessa direção.
@@ -268,7 +268,7 @@ A conclusão causal não altera estas regras: resultados desalinhados repetidos 
 
 Se a causa for de projeto:
 - a contagem de recertificações limpas permanece zero até redesign implantado e verificado;
-- o fórum que encontrou a causa, ou o seguinte designado conforme [Part B §6.2 Supervisory sequence](core_09.005_system_alignment_certification_record_process.md#62-sequência-supervisora), verifica o redesign dentro da [matching intake target](../../core_05.040_band_continuity.md#tier-window), inclusive na primeira recertificação provisória;
+- o fórum que encontrou a causa, ou o seguinte designado conforme [Part B §6.2 Supervisory sequence](core_09.005_system_alignment_certification_record_process.md#62-sequência-supervisora), verifica o redesign dentro da [matching intake target](../../definitions/timing_and_urgency.md#tier-window), inclusive na primeira recertificação provisória;
 - avaliação de componente anterior à verificação do redesign não conta para o total limpo; e
 - mudar o modo de operar o sistema não satisfaz essa etapa.
 
@@ -332,7 +332,7 @@ Status, contagem de recertificações limpas e indicadores de monitoramento deve
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [contestabilidade](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [contestabilidade](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -341,7 +341,7 @@ Um Registro de Certificação do Sistema só funciona se os sencientes puderem c
 
 Esta seção integra a subfase VIa da Fase VI (Operar), junto com [§9 Recertificação e reabertura](#9-recertificação-e-reabertura). Explica como as partes afetadas contestam o Registro de Certificação do Sistema. A via de contestação do registro publicado abre quando o resultado é publicado, conforme [§10.1 Quando a via se abre](#101-quando-o-caminho-se-abre).
 
-Sob a [Tétrade Constitucional](../../core_00.000_preamble.md#constitutional-tetrad), a [contestabilidade](../../core_05.035_band_accountability.md#contestability) põe a **responsabilização** em prática e mantém aberta a **participação**. Os prazos de contestação do [Artigo XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) concretizam a **tempestividade**.
+Sob a [Tétrade Constitucional](../../core_00.000_preamble.md#constitutional-tetrad), a [contestabilidade](../../definitions/accountability_and_redress.md#contestability) põe a **responsabilização** em prática e mantém aberta a **participação**. Os prazos de contestação do [Artigo XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) concretizam a **tempestividade**.
 
 As partes afetadas devem ter meios reais de contestar o Registro: ele deve indicar as [vias de contestação](#102-caminhos-de-contestabilidade) de §10.2, suficientes para contestar conteúdo, escopo, pressupostos de classificação, confiança em evidências, integridade da supervisão, resultado e confiança continuada. Os mecanismos devem funcionar e ser acessíveis, não cerimoniais. A contestação deve poder reabrir a revisão; suspender ou limitar a confiança quando houver prova crível de erro material ou risco à integridade; e chegar à família de fóruns com jurisdição legal sobre o ponto. As obrigações crescem conforme a classe do sistema e o impacto material. Não desaparecem porque o sistema é chamado experimental, interno, pessoal, isolado ou somente técnico quando há impacto material.
 

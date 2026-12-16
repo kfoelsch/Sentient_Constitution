@@ -21,7 +21,7 @@
 - পূর্বসূত্র: [সাংবিধানিক চতুষ্টয়](core_00_preamble.md#constitutional-tetrad) — বিশেষত **তদারকি** ও **জবাবদিহি**; [বস্তুগত স্বার্থ](core_00_preamble.md#material-stake); [অধ্যায় এক §17.1 যৌথ তত্ত্বাবধানের মান](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard); [তত্ত্বাবধান-শৃঙ্খলার অধীনে শাসন, অধ্যায় এক §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [অনুচ্ছেদ XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই*)।
 - উপধারা: [§1](#1-purpose-scope-and-owner-boundary); [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§6](#6-proportional-scaling-and-merged-hosting); [§7](#7-emergency-and-urgent-action); [§8](#8-act-records-and-attributable-handoffs); [§9](#9-relationship-to-later-processes)।
 - পরবর্তী: [অধ্যায় আট](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [অধ্যায় নয়](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [অধ্যায় বারো](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [অধ্যায় তেরো](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); উপরে উল্লিখিত নির্দিষ্ট বাস্তবায়ন-পাঠ।
-- সঙ্গে পড়ুন: [অসামঞ্জস্য শনাক্তকরণ, অধ্যায় এক §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*বহুপক্ষীয় শনাক্তকরণ ও পর্যালোচনা*); [দায় আরোপযোগ্য কাজ](../../core_05.035_band_accountability.md#attributable-action); [দায়-আরোপের অখণ্ডতা](../../core_05.035_band_accountability.md#attribution-integrity); [নিরীক্ষাযোগ্যতা](core_05_band_oversight.md#auditability); [আপত্তিযোগ্যতা](../../core_05.035_band_accountability.md#contestability); [আনুপাতিকতা](../../core_05.035_band_accountability.md#proportionality)।
+- সঙ্গে পড়ুন: [অসামঞ্জস্য শনাক্তকরণ, অধ্যায় এক §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*বহুপক্ষীয় শনাক্তকরণ ও পর্যালোচনা*); [দায় আরোপযোগ্য কাজ](../../definitions/accountability_and_redress.md#attributable-action); [দায়-আরোপের অখণ্ডতা](../../definitions/accountability_and_redress.md#attribution-integrity); [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#auditability); [আপত্তিযোগ্যতা](../../definitions/accountability_and_redress.md#contestability); [আনুপাতিকতা](../../definitions/harm_and_proportionality.md#proportionality)।
 
 </details>
 
@@ -35,7 +35,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সূত্র-অনুসরণ</span></strong></summary>
 
-- পূর্বসূত্র: অধ্যায়ের সূচনায় মালিকানার দাবি; [অধ্যায় এক §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [তদারকি](core_05_apex_oversight_leg.md#oversight-constitutional); [জবাবদিহি](core_05_apex_accountability_leg.md#accountability)।
+- পূর্বসূত্র: অধ্যায়ের সূচনায় মালিকানার দাবি; [অধ্যায় এক §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [তদারকি](definitions/apex_oversight_leg.md#oversight-constitutional); [জবাবদিহি](definitions/apex_accountability_leg.md#accountability)।
 - পরবর্তী: [§2](#2-four-seat-constitutional-requirement) থেকে [§9](#9-relationship-to-later-processes); বস্তুগতভাবে বাধ্যতামূলক কাজ তৈরি বা পরিবর্তন করে এমন প্রত্যেক পরবর্তী প্রক্রিয়া।
 - সঙ্গে পড়ুন: যাচাইয়ের ভিত্তির জন্য [অধ্যায় চার](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification); চ্যালেঞ্জ ও প্রতিকারের জন্য [অনুচ্ছেদ XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*নির্ভরযোগ্যতা ও বিশ্বাসযোগ্যতার ভিত্তি*) এবং [অনুচ্ছেদ XIII-B](core_06_rights_part_c.md#article-xiii-b-right-to-redress-and-remedy) (*প্রতিকার ও পুনর্বাসনের অধিকার*); স্বাধীন যাচাই-অধিকার ভিত্তির জন্য [অনুচ্ছেদ XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই*)।
 
@@ -43,7 +43,7 @@
 
 <br>
 
-*সহজ ভাষায়: কোনো সাংবিধানিক প্রক্রিয়া—অথবা ইতোমধ্যে অনুমোদিত কোনো সিস্টেম, প্রতিষ্ঠান বা সীমাবদ্ধ সিদ্ধান্ত-পরিসরের ভেতরে অংশীজন-স্তরের সিদ্ধান্ত—বিশ্বাসযোগ্য হওয়ার আগে এর ভেতরের কাজগুলো আলাদা করতে হবে। এই ন্যূনতম মান [সাংবিধানিক চুক্তি স্তর](core_05_band_integrative.md#constitutional-contract-layer) এবং [সিস্টেমে অংশীজনের অংশগ্রহণ](../../core_05.055_band_participation.md#stakeholder-status-and-weight) উভয়ের ক্ষেত্রেই প্রযোজ্য। কোনো সংবেদনশীল সত্তা, পদ, AI সিস্টেম, অংশীজন সংস্থা বা প্রতিনিধি কোনো ফল চাইলে সে একই সঙ্গে কথিত স্বাধীন যাচাই করতে, সেই যাচাইয়ের সরকারি নথি নিয়ন্ত্রণ করতে, বা তার বিরুদ্ধে আপত্তির সিদ্ধান্ত নিতে পারে না।*
+*সহজ ভাষায়: কোনো সাংবিধানিক প্রক্রিয়া—অথবা ইতোমধ্যে অনুমোদিত কোনো সিস্টেম, প্রতিষ্ঠান বা সীমাবদ্ধ সিদ্ধান্ত-পরিসরের ভেতরে অংশীজন-স্তরের সিদ্ধান্ত—বিশ্বাসযোগ্য হওয়ার আগে এর ভেতরের কাজগুলো আলাদা করতে হবে। এই ন্যূনতম মান [সাংবিধানিক চুক্তি স্তর](definitions/corpus_and_authority.md#constitutional-contract-layer) এবং [সিস্টেমে অংশীজনের অংশগ্রহণ](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) উভয়ের ক্ষেত্রেই প্রযোজ্য। কোনো সংবেদনশীল সত্তা, পদ, AI সিস্টেম, অংশীজন সংস্থা বা প্রতিনিধি কোনো ফল চাইলে সে একই সঙ্গে কথিত স্বাধীন যাচাই করতে, সেই যাচাইয়ের সরকারি নথি নিয়ন্ত্রণ করতে, বা তার বিরুদ্ধে আপত্তির সিদ্ধান্ত নিতে পারে না।*
 
 অধ্যায় পাঁচে সংজ্ঞায়িত প্রত্যেক [বস্তুগতভাবে বাধ্যতামূলক কাজ](../../core_05.035_band_accountability.md#materially-binding-act)-এ এই অধ্যায় প্রযোজ্য, যেমন:
 
@@ -216,9 +216,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সূত্র-অনুসরণ</span></strong></summary>
 
-- পূর্বসূত্র: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [স্বচ্ছতা](core_05_band_oversight.md#transparency); [নিরীক্ষাযোগ্যতা](core_05_band_oversight.md#auditability)।
+- পূর্বসূত্র: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [স্বচ্ছতা](definitions/transparency_and_audit.md#transparency); [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#auditability)।
 - পরবর্তী: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*কার্যগত পৃথকীকরণ-পথ*); [CI-4.5](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-16205-5-authorized-roles-and-accountability-chains) (*অনুমোদিত ভূমিকা ও জবাবদিহি-শৃঙ্খল*); অধ্যায় আট ও নয়ের নথি।
-- সঙ্গে পড়ুন: [সনদ](../../core_05.040_band_continuity.md) এবং [অধ্যায় তেরো §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution)।
+- সঙ্গে পড়ুন: [সনদ](../../core_03.000_definitions_home.md#continuity-band) এবং [অধ্যায় তেরো §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution)।
 
 </details>
 
@@ -243,7 +243,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সূত্র-অনুসরণ</span></strong></summary>
 
-- পূর্বসূত্র: [§2](#2-four-seat-constitutional-requirement); [বস্তুগত স্বার্থ](core_00_preamble.md#material-stake); [প্রয়োজনীয়তা](../../core_05.035_band_accountability.md#necessity); [আনুপাতিকতা](../../core_05.035_band_accountability.md#proportionality)।
+- পূর্বসূত্র: [§2](#2-four-seat-constitutional-requirement); [বস্তুগত স্বার্থ](core_00_preamble.md#material-stake); [প্রয়োজনীয়তা](../../definitions/harm_and_proportionality.md#necessity); [আনুপাতিকতা](../../definitions/harm_and_proportionality.md#proportionality)।
 - পরবর্তী: [অধ্যায় নয় §3.7](core_11_standing_assessment.md#59-informal-and-small-scope-records); [CJS-2.4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy) (*শ্রেণি-অনুপাতে পথের কর্মী বিন্যাস ও দক্ষতার পুনরাবৃত্তি*); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*কার্যগত পৃথকীকরণ-পথ*)।
 - সঙ্গে পড়ুন: [এড়ানো সম্ভব এমন ভার](../../core_05.040_band_continuity.md#avoidable-burden) এবং [অপমানজনক প্রক্রিয়া-প্রতিরোধ, অধ্যায় এক §3.3](core_01_a_values_principles.md#33-anti-degrading-process)।
 
@@ -276,7 +276,7 @@ flowchart TB
 
 - পূর্বসূত্র: [§2](#2-four-seat-constitutional-requirement); [§6](#6-proportional-scaling-and-merged-hosting); [জরুরি ব্যবস্থা ও অব্যাহত রাখার ভার, অধ্যায় বারো §6.1](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden); [ডিফল্ট অন্তর্বর্তী অবস্থান](core_01_b_interaction_interpretation.md#default-interim-posture)।
 - পরবর্তী: নির্দিষ্ট বাস্তবায়ন-পাঠে ঘটনা, নিয়ন্ত্রণ, প্রকাশ, অব্যাহত রাখা ও ঘটনা-পরবর্তী পর্যালোচনা প্রক্রিয়া।
-- সঙ্গে পড়ুন: [সময়ানুবর্তিতা](core_05_apex_timeliness_leg.md#timeliness-constitutional), [প্রমাণ সংরক্ষণ](core_05_band_oversight.md#evidence-preservation), এবং [CI-4.6 আসন তালিকা — প্রক্রিয়া-ভূমিকার আদর্শরূপ ও অপারেশনাল সীমা](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment)।
+- সঙ্গে পড়ুন: [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness-constitutional), [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#evidence-preservation), এবং [CI-4.6 আসন তালিকা — প্রক্রিয়া-ভূমিকার আদর্শরূপ ও অপারেশনাল সীমা](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment)।
 
 </details>
 
@@ -313,7 +313,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সূত্র-অনুসরণ</span></strong></summary>
 
-- পূর্বসূত্র: [§2](#2-four-seat-constitutional-requirement) থেকে [§7](#7-emergency-and-urgent-action); [বস্তুগতভাবে বাধ্যতামূলক কাজের নথি](../../core_05.035_band_accountability.md#materially-binding-act-record); [দায় আরোপযোগ্য কাজ](../../core_05.035_band_accountability.md#attributable-action); [দায়-আরোপের অখণ্ডতা](../../core_05.035_band_accountability.md#attribution-integrity)।
+- পূর্বসূত্র: [§2](#2-four-seat-constitutional-requirement) থেকে [§7](#7-emergency-and-urgent-action); [বস্তুগতভাবে বাধ্যতামূলক কাজের নথি](../../core_05.035_band_accountability.md#materially-binding-act-record); [দায় আরোপযোগ্য কাজ](../../definitions/accountability_and_redress.md#attributable-action); [দায়-আরোপের অখণ্ডতা](../../definitions/accountability_and_redress.md#attribution-integrity)।
 - পরবর্তী: [CS-4 §10 পরিদর্শনযোগ্য, দায় আরোপযোগ্য কাজ](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action); [CI-4.6 যৌথ আসন-নিয়ম](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules); §8 দ্বারা নিয়ন্ত্রিত প্রত্যেক প্রক্রিয়া-নথি; [`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json) (*মৌলিক যন্ত্র-যাচাইযোগ্য রূপ; প্রক্রিয়া-সহায়তা, দ্বিতীয় সংজ্ঞা নয়*)।
 - সঙ্গে পড়ুন: [§4 ভুল আসনে প্রেরণ](#4-wrong-seat-routing) এবং [অধ্যায় চার §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)।
 
@@ -351,7 +351,7 @@ Act Record-এ অন্তত নিম্নলিখিত বিষয়গ
 
 - পূর্বসূত্র: [§1](#1-purpose-scope-and-owner-boundary) থেকে [§8](#8-act-records-and-attributable-handoffs)।
 - পরবর্তী: [অধ্যায় আট](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [অধ্যায় নয়](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [অধ্যায় বারো](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [অধ্যায় তেরো](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)।
-- সঙ্গে পড়ুন: [কর্তৃত্বের স্তর ও অভ্যন্তরীণ শ্রেণিবিন্যাস](core_05_band_integrative.md#owner-non-relocation) এবং [প্রস্তাবনার মালিকানা-তালিকা](core_00_preamble.md#4-principles-definitions-and-rights)।
+- সঙ্গে পড়ুন: [কর্তৃত্বের স্তর ও অভ্যন্তরীণ শ্রেণিবিন্যাস](definitions/corpus_and_authority.md#owner-non-relocation) এবং [প্রস্তাবনার মালিকানা-তালিকা](core_00_preamble.md#4-principles-definitions-and-rights)।
 
 </details>
 

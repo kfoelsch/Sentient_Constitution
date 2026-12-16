@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 21-A**. It was added on 2026-11-23 and holds detail that was in Chapter Twenty-One §3, §4, §6, and §7 until then.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 21-A**. It was added on 2026-11-23 and holds detail that was in Chapter Twenty-One §3, §4, §6, and §7 until then.
 >
 > **Upstream:** [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), which keeps the non-regression floor, Substantive Test 1, and the anti-evasion clause whole, and one line for each rule in this file.
 > **Downstream:** [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (*Procedural Tests 2 to 4, provisional effect, and invalid-change handling*).
@@ -56,8 +56,8 @@ Protections are lost as easily through who decides as through what is written. I
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): whether a change weakens a protection is decided outside the body that proposes it or would lose by it;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): each determination is published with its reasons and open to review;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): whether a change weakens a protection is decided outside the body that proposes it or would lose by it;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): each determination is published with its reasons and open to review;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): protections sentients rely on are not traded away against the weaker class;
     - [Continuity](core_00.000_preamble.md#continuity): the floor holds across changes of power;
@@ -73,7 +73,7 @@ Protections are lost as easily through who decides as through what is written. I
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor).
-- Read with: [Minority](subcore_03.090_band_participation.md#minority).
+- Read with: [Minority](definitions/community_and_fairness.md#defp-i7-minority).
 
 </details>
 
@@ -85,7 +85,7 @@ A change that strengthens a protection for one covered class while weakening it 
 
 - **Minimums first:** A change may never take any class below the minimum that a protection in [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor) guarantees to every sentient. That is a material weakening for that class, whatever the change does for another class.
 - **Minority favored by default:** Above those minimums, the change fails if it weakens the protection of the minority class in order to strengthen it for another class. It does not fail under this rule if it weakens the protection of a class that is not the minority in order to strengthen it for the minority.
-- **Who the minority is:** [Minority](subcore_03.090_band_participation.md#minority) defines it: the class with less market or institutional power, presumed to include dependency-affected and high-risk groups and groups defined by a Protected Characteristic and exposed to disadvantage in the matter, and otherwise the smaller class, judged by real effects and not by labels.
+- **Who the minority is:** [Minority](definitions/community_and_fairness.md#defp-i7-minority) defines it: the class with less market or institutional power, presumed to include dependency-affected and high-risk groups and groups defined by a Protected Characteristic and exposed to disadvantage in the matter, and otherwise the smaller class, judged by real effects and not by labels.
 - **Overcoming the default:** The default may be set aside only where the published determination shows that the minority class keeps the core of the protection and is not materially worse off. The proposer must name the classes on each side in the justification required by [Chapter Twenty-Two §5](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) (*Burden of Justification and Public Traceability*), and the **Constitutional Forum** decides under §4 (*Who Decides*).
 
 <a id="4-who-decides"></a>
@@ -134,7 +134,7 @@ Replacing a mechanism, office, or body is not a weakening where the protection i
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor).
-- Read with: [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny).
+- Read with: [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
 
 </details>
 
@@ -146,11 +146,11 @@ A change that narrows a Chapter Four protection is not a weakening where the **C
 
 - **Error and review:**
   - **Error shown:** The protection as written defeats its own purpose, either by harming the class it protects or by conflicting with another Rights Floor in the same case. The error is shown by recorded effects and not by argument alone;
-  - **Independent review:** The error was reviewed under [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) by reviewers independent of the proposers;
+  - **Independent review:** The error was reviewed under [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) by reviewers independent of the proposers;
 - **Limits on the change:**
   - **Narrowest change:** No narrower change would remove the error;
   - **Core kept:** The change keeps the core of the protection, takes no class below the minimum, and neither removes the protection nor reverses its direction; and
-  - **Minority not worse off:** The change passes the trade-off rule in §3 (*Trade-Offs Between Classes*), so the [Minority](subcore_03.090_band_participation.md#minority) is not made worse off.
+  - **Minority not worse off:** The change passes the trade-off rule in §3 (*Trade-Offs Between Classes*), so the [Minority](definitions/community_and_fairness.md#defp-i7-minority) is not made worse off.
 
 A change that is not found to be a correction is judged as any other change. A proposer's label of a change as a correction is an input to the determination, not the determination.
 
@@ -173,7 +173,7 @@ While it is in doubt whether a change is valid, [Chapter Twenty-One](core_21.000
 
 - heightened review;
 - provisional suspension where materially necessary;
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation); and
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation); and
 - remediation publication.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>
@@ -182,7 +182,7 @@ While it is in doubt whether a change is valid, [Chapter Twenty-One](core_21.000
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation).
+- Upstream: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation).
 - Read with: [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -191,7 +191,7 @@ While it is in doubt whether a change is valid, [Chapter Twenty-One](core_21.000
 
 *In plain terms: Chapter Twenty-One does not sort offenses, score standing, or set sanctions. Numeric standing measurement belongs to the unified scale in Subcore 10-D §8 Unified Proportional LEQU Scale, and Chapter Fourteen only adds the corresponding anti-constitutional-misconduct designation to qualifying Violation Axis slots 7–9.*
 
-Under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation), Chapter Twenty-One and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, including:
+Under [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation), Chapter Twenty-One and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, including:
 
 - **Classification and sanctions:**
   - **Final offense classification:**
@@ -213,7 +213,7 @@ Cross-layer drift is **non-compliant** under this section:
   - reader-guidance prose elevated to operative effect; or
   - inference from review-trigger language.
 
-Future additions that touch offense-flavored, sanction-flavored, or classification-flavored language must include an explicit non-relocation pointer to the canonical owner home in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation).
+Future additions that touch offense-flavored, sanction-flavored, or classification-flavored language must include an explicit non-relocation pointer to the canonical owner home in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), read with [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Chapter Twenty-One layer routing index</span></strong></summary>

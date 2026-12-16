@@ -54,12 +54,21 @@ def visible_length(text: str) -> int:
 
 
 def find_heavy(text: str, limit: int = 350) -> list[tuple[int, int]]:
-    """Return (line number, visible length) for bullets longer than limit, outside fenced code."""
+    """Return (line number, visible length) for bullets longer than limit, outside fenced code and comments."""
     found: list[tuple[int, int]] = []
     fence_char = ""
     fence_length = 0
+    in_comment = False
     for number, original in enumerate(text.splitlines(), 1):
         line = original.expandtabs(4)
+        stripped = line.strip()
+        if in_comment:
+            if '-->' in line:
+                in_comment = False
+            continue
+        if stripped.startswith('<!--'):
+            in_comment = '-->' not in stripped
+            continue
         fence = FENCE.match(line)
         if fence:
             token = fence.group(1)
@@ -104,12 +113,21 @@ def inline_list_kind(body: str) -> str | None:
 
 
 def find_inline(text: str) -> list[tuple[int, str]]:
-    """Return (line number, kind) for bullets holding inline lists, outside fenced code."""
+    """Return (line number, kind) for bullets holding inline lists, outside fenced code and comments."""
     found: list[tuple[int, str]] = []
     fence_char = ""
     fence_length = 0
+    in_comment = False
     for number, original in enumerate(text.splitlines(), 1):
         line = original.expandtabs(4)
+        stripped = line.strip()
+        if in_comment:
+            if '-->' in line:
+                in_comment = False
+            continue
+        if stripped.startswith('<!--'):
+            in_comment = '-->' not in stripped
+            continue
         fence = FENCE.match(line)
         if fence:
             token = fence.group(1)

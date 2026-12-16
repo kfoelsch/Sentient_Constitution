@@ -26,10 +26,10 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 >
 > دوسری فائلوں میں عمومی **باب نہم** کے روابط دفعہ نمبر کے مطابق مناسب حصے تک پہنچاتے ہیں۔
 >
-> - **آئینی ملکیت (حصہ B اور C کے ساتھ مشترکہ):** فورم کی نگرانی میں نظامی ہم آہنگی کی توثیق اور متعلقہ **System Certification Records** — جائزے کے شعبے (حصہ A)؛ فورم کا عمل، نگرانی کی ترتیب اور go-live گیٹ سمیت توثیق کے نتائج (حصہ B)؛ System Certification Record کے فرائض، اعتراض کا راستہ، دوبارہ توثیق اور دوبارہ کھولنا، نیز باب گیارہ تک تصدیق شدہ ان پٹ کا پل (یہ سب حصہ C میں)۔ Tetrad کی **نگرانی** والی جہت کے تحت SAC دیگر کارروائیوں کے ساتھ ایک خاص طور پر بڑا اور بلند خطرے والا آڈٹ عمل ہے؛ آڈٹ کی کم از کم حدیں **آرٹیکل XVI** (*آڈٹ، شفافیت اور آزادانہ تصدیق*) اور باب پانچ [قابلِ آڈٹ ہونا](core_05_band_oversight.md#auditability) میں برقرار ہیں۔
+> - **آئینی ملکیت (حصہ B اور C کے ساتھ مشترکہ):** فورم کی نگرانی میں نظامی ہم آہنگی کی توثیق اور متعلقہ **System Certification Records** — جائزے کے شعبے (حصہ A)؛ فورم کا عمل، نگرانی کی ترتیب اور go-live گیٹ سمیت توثیق کے نتائج (حصہ B)؛ System Certification Record کے فرائض، اعتراض کا راستہ، دوبارہ توثیق اور دوبارہ کھولنا، نیز باب گیارہ تک تصدیق شدہ ان پٹ کا پل (یہ سب حصہ C میں)۔ Tetrad کی **نگرانی** والی جہت کے تحت SAC دیگر کارروائیوں کے ساتھ ایک خاص طور پر بڑا اور بلند خطرے والا آڈٹ عمل ہے؛ آڈٹ کی کم از کم حدیں **آرٹیکل XVI** (*آڈٹ، شفافیت اور آزادانہ تصدیق*) اور باب پانچ [قابلِ آڈٹ ہونا](definitions/transparency_and_audit.md#auditability) میں برقرار ہیں۔
 > - **تصدیق کے بنیادی ڈھانچے کا مالک:** [باب چہارم — ثبوت کا بوجھ، سراغ پذیری، اور تصدیق](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (ابواب دوم تا چہارم کے اندر) بوجھ کی تقسیم، تعمیل کے شواہد، تعریفوں کی نتیجوں تک سراغ پذیری، مشاہدہ پذیری، اور سلامتی کی پابندی کے ساتھ تصدیق کا مالک ہے۔ باب نہم اس نظم کو نظامی توثیق کے ریکارڈ پر **لاگو** کرتا ہے؛ یہ باب چہارم کے §§1–5 کو **دوبارہ بیان نہیں** کرتا۔
 > - **آڈٹ کا اصل مقام (یہاں منتقل نہیں):** **مادہ XVI** (*آڈٹ، شفافیت، اور آزادانہ تصدیق*)، **Def.O1** (*شفافیت، قابلیتِ آڈٹ، اور تصدیق*)، اور **CJS-5.110 §3 اور CJS-5.115 §3** (*آڈٹ عمل کا اصل مقام*) تا **CJS-5.110 §5** آڈٹ کی کم از کم سطحوں اور عملی اصطلاحات کے مالک ہیں۔ باب نہم ایک بڑا SAC آڈٹ عمل چلاتا ہے جسے ان سطحوں پر پورا اترنا ہے؛ یہ تمام آڈٹ کا مالک نہیں۔
-> - **نفاذ کا مالک:** نظامی جماعت کے مطابق ہینڈلنگ، CS-6.345 (*نظامی دورِ حیات*)، اور مخصوص نفاذی فائلوں میں فورم کے عمل کی تفصیل باب نہم سے ہم آہنگ رہیں، اور جہاں کارپس پہلے سے [مکمل ترین حفاظتی اثر](../../core_05.045_band_integrative.md#fullest-protective-effect) کا قاعدہ دیتا ہو وہاں زیادہ سخت ہو سکتی ہیں۔
+> - **نفاذ کا مالک:** نظامی جماعت کے مطابق ہینڈلنگ، CS-6.345 (*نظامی دورِ حیات*)، اور مخصوص نفاذی فائلوں میں فورم کے عمل کی تفصیل باب نہم سے ہم آہنگ رہیں، اور جہاں کارپس پہلے سے [مکمل ترین حفاظتی اثر](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) کا قاعدہ دیتا ہو وہاں زیادہ سخت ہو سکتی ہیں۔
 > - **منتقلی کے خلاف اصول:** حصہ A باب پانچ کی مستند تعریفوں، باب تین کے بچاؤ مخالف نظم (دیکھیے [حصہ C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion))، باب بارہ کی شراکت یا حیثیت کی پیمائش، یا باب تیرہ کے حیثیت پر اثرات کو دوبارہ بیان نہیں کرتا۔ **[حصہ C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** حیثیت کے پل کو بیان کرتا ہے۔
 >
 > **بالائی ماخذ:** باب پنجم کی تعریفیں؛ ابواب دوم تا چہارم کے ریکارڈ، تصدیق، بوجھ اور تعریفوں سے نتائج تک سراغ پذیری؛ اور [باب ہشتم](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties)، جس کا فرائض کی علیحدگی کا تقاضا ہر مادی طور پر پابند توثیقی فعل پر حاکم ہے۔
@@ -55,11 +55,11 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 - بالائی ماخذ:
   - [تمہید — آئینی مالک رجسٹر](core_00_preamble.md#4-principles-definitions-and-rights) اور
-  - [اختیار کا سلسلہ اور داخلی درجہ بندی](core_05_band_integrative.md#authority-stack-and-internal-hierarchy)؛
+  - [اختیار کا سلسلہ اور داخلی درجہ بندی](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛
   - [آئینی چوکڑی](core_00_preamble.md#constitutional-tetrad)؛
   - [دو آئینی مقاصد](core_00_preamble.md#two-constitutional-aims)؛
   - [مادی داؤ](core_00_preamble.md#material-stake)؛
-  - [تناسب](../../core_05.035_band_accountability.md#proportionality) اور [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness) (باب پنجم)؛ شرکت کی پیمائش کا خاندان (*آواز، رسائی، اور چیلنج کے راستے*)؛
+  - [تناسب](../../definitions/harm_and_proportionality.md#proportionality) اور [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness) (باب پنجم)؛ شرکت کی پیمائش کا خاندان (*آواز، رسائی، اور چیلنج کے راستے*)؛
   - [باب اوّل §16 ذمہ دارانہ انتظام کی گہرائی](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16)؛
   - [باب اوّل §12 نظامی جائزے کا تقاضا](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*اصولی سطح پر پورے نظام کے جائزے کا زاویہ — صرف ایک کونا نہیں*)؛ ابواب دوم تا چہارم؛
   - [باب پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*مستند تعریفیں*)؛
@@ -94,7 +94,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - **CS-6.345** (*نظامی دورِ حیات*)؛
   - **CF-14.415** (*روٹنگ کے عمل، منتقلی، فیصلے کے سوالات، اور نمائندہ سلوک*) اور
   - **CF-14.425** (*دیانت کے تحفظات، قبضہ مخالف عمل، اور خود فیصلہ کرنے کے خلاف اعانت*)؛ **مادہ XVI** (*آڈٹ، شفافیت، اور آزادانہ تصدیق*) اور
-  - [قابلیتِ آڈٹ](core_05_band_oversight.md#auditability) (*آڈٹ کی کم از کم سطحیں — SAC نگرانی کے تحت ایک خاصا بڑا آڈٹ عمل ہے، آڈٹ کا واحد مقام نہیں*)؛ **CJS-5.110 §3 (*نگرانی: قابلیتِ آڈٹ اور بازتعمیر پذیری کی شرائط (ضمیمہ)*) اور CJS-5.115 §3** (*آڈٹ عمل کا اصل مقام*) تا **CJS-5.110 §5** (*نگرانی: آزادانہ تصدیق اور دعوے کی دیانت کی شرائط*)۔
+  - [قابلیتِ آڈٹ](definitions/transparency_and_audit.md#auditability) (*آڈٹ کی کم از کم سطحیں — SAC نگرانی کے تحت ایک خاصا بڑا آڈٹ عمل ہے، آڈٹ کا واحد مقام نہیں*)؛ **CJS-5.110 §3 (*نگرانی: قابلیتِ آڈٹ اور بازتعمیر پذیری کی شرائط (ضمیمہ)*) اور CJS-5.115 §3** (*آڈٹ عمل کا اصل مقام*) تا **CJS-5.110 §5** (*نگرانی: آزادانہ تصدیق اور دعوے کی دیانت کی شرائط*)۔
 
 </details>
 
@@ -106,7 +106,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 - توثیق مقبولیت کا نمبر، دائمی اجازت، یا حقوق کے جائزے سے بچنے کا طریقہ نہیں۔
 - یہ اس وقت نظام کی مواءمت کے بارے میں معلوم حقائق کا مدت بند اور قابلِ چیلنج بیان ہے۔
-- چوکڑی کی **نگرانی** والی ٹانگ کے تحت نگرانی آڈٹ لازم کرتی ہے؛ نظامی مواءمت کی توثیق دوسرے آڈٹ عملوں میں سے ایک خاصا بڑا، بلند داؤ والا عمل ہے — آڈٹ کا واحد مقام نہیں (**مادہ XVI** (*آڈٹ، شفافیت، اور آزادانہ تصدیق*)، [قابلیتِ آڈٹ](core_05_band_oversight.md#auditability))۔
+- چوکڑی کی **نگرانی** والی ٹانگ کے تحت نگرانی آڈٹ لازم کرتی ہے؛ نظامی مواءمت کی توثیق دوسرے آڈٹ عملوں میں سے ایک خاصا بڑا، بلند داؤ والا عمل ہے — آڈٹ کا واحد مقام نہیں (**مادہ XVI** (*آڈٹ، شفافیت، اور آزادانہ تصدیق*)، [قابلیتِ آڈٹ](definitions/transparency_and_audit.md#auditability))۔
 
 توثیق [دو آئینی مقاصد](core_00_preamble.md#two-constitutional-aims) کو [آئینی چوکڑی](core_00_preamble.md#constitutional-tetrad) کے ذریعے نافذ کرتی ہے:
 
@@ -121,7 +121,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 #### 1.1 توثیق بطور آڈٹ عمل، نظامی جماعت کے مطابق
 
-نگرانی کے طریقۂ کار کے طور پر، توثیق [قابلیتِ آڈٹ](core_05_band_oversight.md#auditability) اور **مادہ XVI** (*آڈٹ، شفافیت، اور آزادانہ تصدیق*) کے تحت ایک بڑا آڈٹ عمل ہے:
+نگرانی کے طریقۂ کار کے طور پر، توثیق [قابلیتِ آڈٹ](definitions/transparency_and_audit.md#auditability) اور **مادہ XVI** (*آڈٹ، شفافیت، اور آزادانہ تصدیق*) کے تحت ایک بڑا آڈٹ عمل ہے:
 
 - اس پر فورم نگرانی کرتے ہیں، یہ کئی شعبوں پر محیط ہے، اور توثیقی حیثیت دیتا ہے۔
 - یہ متعلقہ آڈٹ طریقوں کے نتائج یکجا کر سکتا ہے، مگر انہیں اپنے اندر جذب یا ان کی جگہ نہیں لیتا۔ آڈٹ کے اصل مقام کے [متعلقہ آڈٹ طریقوں کے نقشے](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map) میں درج ہر طریقے کا اپنا مالک رہتا ہے:
@@ -133,7 +133,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - دعووں کی تصدیق **CJS-5.110 §5** (*نگرانی: آزادانہ تصدیق اور دعوے کی دیانت کی شرائط*) کے تحت۔
 - ان میں سے ہر جائزہ توثیق کے بغیر بھی الگ چل سکتا ہے۔ توثیق ان کی جگہ نہیں لیتی۔
 
-توثیق کی گہرائی، ریکارڈ کا بوجھ، توثیق کا وقفہ، فریقینِ متاثرہ کا جائزہ، اور چیلنج کے راستے [مادی داؤ](core_00_preamble.md#material-stake) کے مطابق [تناسب](../../core_05.035_band_accountability.md#proportionality) سے ہم آہنگ ہوں گے:
+توثیق کی گہرائی، ریکارڈ کا بوجھ، توثیق کا وقفہ، فریقینِ متاثرہ کا جائزہ، اور چیلنج کے راستے [مادی داؤ](core_00_preamble.md#material-stake) کے مطابق [تناسب](../../definitions/harm_and_proportionality.md#proportionality) سے ہم آہنگ ہوں گے:
 
 - زیادہ اثر، زیادہ انحصار، اور زیادہ خطرے والے نظام مضبوط ثبوت، واضح تر ریکارڈ، اور قابلِ عمل شرکت چاہتے ہیں — بشمول حقیقی رسائی پذیری، متاثر فریقوں کی رائے، اور نظام پر انحصار کرنے والوں کے مطابق چیلنج کے راستے۔
 - کم نظامی جماعتوں اور محدود دائروں میں بھی درست درجہ بندی اور متناسب یقین دہانی لازم ہے؛ بیرونی اثر موجود ہو تو مادی فرائض سے چھوٹ نہیں ملتی۔
@@ -260,10 +260,10 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ:
-  - [§1](#1-purpose-and-role) (*مقصد اور کردار*)؛ مربوط مادیت ([مادیت](../../core_05.050_band_oversight.md#materiality)) (*مادیت*)؛
+  - [§1](#1-purpose-and-role) (*مقصد اور کردار*)؛ مربوط مادیت ([مادیت](../../definitions/materiality_and_scrutiny.md#materiality)) (*مادیت*)؛
   - [آئینی چوکڑی](core_00_preamble.md#constitutional-tetrad)؛
   - [دو آئینی مقاصد](core_00_preamble.md#two-constitutional-aims)؛
-  - [مادی اثر](core_05_band_oversight.md#material-impact)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [خطرہ](../../core_05.040_band_continuity.md#risk)، [نظامی حدود](../../core_05.040_band_continuity.md#system-boundaries)، اور [نظامی منشور](../../core_05.040_band_continuity.md#system-charter) (باب پنجم)؛
+  - [مادی اثر](definitions/materiality_and_scrutiny.md#material-impact)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [خطرہ](../../core_05.040_band_continuity.md#risk)، [نظامی حدود](../../core_05.040_band_continuity.md#system-boundaries)، اور [نظامی منشور](../../core_05.040_band_continuity.md#system-charter) (باب پنجم)؛
   - [باب اوّل §12 نظامی جائزے کا تقاضا](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12)؛ **مادہ III-A** (*بقا*) اور **مادہ IV-A** (*جہاں درجہ بندی رسائی روکے وہاں حقوق کی تہہ کی فراہمی*)؛ **مادہ V-A** (*انحصار کی نقشہ بندی اور وسائل کے بہاؤ کی شفافیت*) اور **مادہ V-B** (*جہاں توثیق مشترکہ بنیادی ڈھانچے پر انحصار کی شرط ہو وہاں وسائل کی تقسیم اور انحصار کا ذمہ دارانہ انتظام*)۔
 - ذیلی ماخذ:
   - [§2.1](#21-certification-recertification-and-defects) (*توثیق کی حالت، دوبارہ توثیق، اور عیوب*)؛
@@ -394,7 +394,7 @@ flowchart TB
 
 #### 2.3 آزمائشی توثیق
 
-**[آزمائشی عمل](../../core_05.040_band_continuity.md#pilot)** ایک [آغازِ کار](../../core_05.040_band_continuity.md#go-live) ہے، لہٰذا [حصہ ب §7.1 آغازِ کار کی شرط](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) کے تحت شروع ہونے سے پہلے اس کی اپنی توثیق لازم ہے۔
+**[آزمائشی عمل](../../definitions/system_certification.md#pilot)** ایک [آغازِ کار](../../definitions/system_certification.md#go-live) ہے، لہٰذا [حصہ ب §7.1 آغازِ کار کی شرط](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) کے تحت شروع ہونے سے پہلے اس کی اپنی توثیق لازم ہے۔
 
 - ہر نظامی جماعت کے نظام سے پوری تعیناتی سے پہلے آزمائشی مرحلہ چلانے کی توقع ہے؛ اگر ایسا نہ ہو تو وجہ درج کرے۔
 - آزمائشی نظام کی درست درجہ بندی اور ہر اس جائزے کی ضرورت برقرار ہے جس کا محرک لاگو ہو، اور اس کا دائرہ، آبادی اور مدت ریکارڈ میں درج ہوں۔
@@ -427,7 +427,7 @@ flowchart TB
   - [باب اوّل §16](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16)، [§18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)، اور [§19](core_01_c_stewardship_capacity_principles.md#19-incentive-alignment-and-system-capture)؛
   - [باب اوّل §7.4 رضاکارانہ اختتام، بڑی خود ترمیم، اور اخراج کے حقوق](core_01_a_values_principles.md#74-voluntary-discontinuation-and-exit-rights) (1.000 §7.4)؛
   - [باب اوّل §7.2 اجتماع، اجتماعی تنظیم، اور ادارہ جاتی تشکیل](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2)؛ **مادہ XVI** (*آڈٹ، شفافیت، اور آزادانہ تصدیق*) جہاں آڈٹ، شفافیت یا آزادانہ تصدیق کے حقوق کی تہہ مادی داؤ پر ہو؛ استمرار کی پیمائش کا خاندان ([§3.2](#32-systemic-scope-and-risk-factors) — لچک، واپسی پذیری اور نظامی خطرہ)؛
-  - [خطرے کا جائزہ](../../core_05.040_band_continuity.md#risk-evaluation)؛ [خطرے کا افشا](core_05_band_oversight.md#risk-disclosure)؛ [عوامی نگرانی کے بنیادی افشے](core_05_band_oversight.md#public-oversight-baseline-disclosure)؛ شرکت کی پیمائش کا خاندان ([§4.1](#41-privacy-informational-joint-invocation) — رازداری اور ڈیٹا کا ذمہ دارانہ انتظام)؛ جوابدہی کی پیمائش کا خاندان ([§3.1](#31-governance-incentive-and-contestability-discipline) — ترغیبات کی ہم آہنگی اور بازار میں چیلنج پذیری)؛
+  - [خطرے کا جائزہ](../../core_05.040_band_continuity.md#risk-evaluation)؛ [خطرے کا افشا](definitions/transparency_and_audit.md#risk-disclosure)؛ [عوامی نگرانی کے بنیادی افشے](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)؛ شرکت کی پیمائش کا خاندان ([§4.1](#41-privacy-informational-joint-invocation) — رازداری اور ڈیٹا کا ذمہ دارانہ انتظام)؛ جوابدہی کی پیمائش کا خاندان ([§3.1](#31-governance-incentive-and-contestability-discipline) — ترغیبات کی ہم آہنگی اور بازار میں چیلنج پذیری)؛
   - [نظامی حدود](../../core_05.040_band_continuity.md#system-boundaries)؛ [نظامی منشور](../../core_05.040_band_continuity.md#system-charter)۔
 - ذیلی دفعات:
   - [§3.1](#31-governance-incentive-and-contestability-discipline) تا [§3.4](#34-data-types-and-handling-evaluation) (*ہمیشہ: حکمرانی، نظامی عوامل، وقت کا افق، اور ڈیٹا کی اقسام و ہینڈلنگ*)۔ مرحلہ II آگے [§4 جہاں متعلق ہو جائزے](#4-evaluations-where-implicated) (*جہاں متعلق ہو: رازداری کے مقامات، اخراج کے حقوق، اور اجتماع و اختلاف*) اور [§5 حقوق کی تہہ اور شعبہ جاتی جائزے](#5-rights-floor-and-domain-evaluations) (*جہاں محرک ہو*) میں جاری رہتا ہے۔
@@ -510,7 +510,7 @@ flowchart TB
 - مقررہ ذمہ دارانہ انتظام، حکمرانی اور جوابدہی کے کردار، اور یہ کہ مادی اختیار کس کے پاس ہے اور جواب دہ کون ہے؛ اور
 - جن ادارہ جاتی حقائق پر انحصار کیا گیا، بشمول حکمرانی، جوابدہ دفاتر، اور انعامی ڈھانچے۔
 
-اسے [نظامی توثیق کے ریکارڈ](../../core_05.040_band_continuity.md#system-certification-record) کے ذریعے عوامی بنیادی معیار کی وفاداری کے ساتھ **[CS-6.305 §7 نوع O کا بنیادی معیار](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** کے متبادل اور روک رکھنے کے قواعد کے تحت شائع کیا جاتا ہے۔ **جماعت A**، **جماعت B** اور **جماعت C** کے لیے یہ [عوامی نگرانی کے بنیادی افشے](core_05_band_oversight.md#public-oversight-baseline-disclosure) کا حصہ بھی ہے، اور [§3.4.1 نوع O کا بنیادی افشا](#341-type-o-baseline-disclosure) تصدیق کرتا ہے کہ یہ حقیقتاً شائع ہوا ہے۔
+اسے [نظامی توثیق کے ریکارڈ](../../core_05.040_band_continuity.md#system-certification-record) کے ذریعے عوامی بنیادی معیار کی وفاداری کے ساتھ **[CS-6.305 §7 نوع O کا بنیادی معیار](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** کے متبادل اور روک رکھنے کے قواعد کے تحت شائع کیا جاتا ہے۔ **جماعت A**، **جماعت B** اور **جماعت C** کے لیے یہ [عوامی نگرانی کے بنیادی افشے](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) کا حصہ بھی ہے، اور [§3.4.1 نوع O کا بنیادی افشا](#341-type-o-baseline-disclosure) تصدیق کرتا ہے کہ یہ حقیقتاً شائع ہوا ہے۔
 
 **جماعت L** اور **جماعت P** کے لیے مکمل عوامی نگرانی کا بنیادی افشا لاگو نہیں، مگر یہ توثیقی ڈیٹا پھر بھی **نوع O** ہے۔ اس کی تفصیل کی مقدار نظامی جماعت کی شفافیت کی ذمہ داری کے مطابق [CS-9.310 §8.6 پیمانے کی ذمہ داریوں کی شدت](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity) کے مطابق ہوگی۔ اگر جماعت L یا P کا نظام جماعت C یا اس سے اوپر دوبارہ درجہ بند ہو تو دوبارہ درجہ بندی ہی سے مکمل بنیادی معیار لاگو ہوگا۔
 
@@ -537,9 +537,9 @@ flowchart TB
 جب اوپر کے عوامل کے تحت نظامی [خطرہ](../../core_05.040_band_continuity.md#risk) دائرۂ کار میں ہو، تو توثیق میں باب پنجم کے جوڑے کے دونوں حصوں کی تصدیق لازم ہے — خطرے کے افشے کے لیے الگ نام والا ریکارڈ وضع نہیں کرنا:
 
 - **[خطرے کا جائزہ](../../core_05.040_band_continuity.md#risk-evaluation)** — کیا نظامی خطرے کا حقیقتاً جائزہ لیا گیا:
-  - متعلقہ حالات میں (انحصار، وقت کے افق، اور [مخالفانہ، بڑے پیمانے کے، اور استحصالی حالات](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions))؛ اور
+  - متعلقہ حالات میں (انحصار، وقت کے افق، اور [مخالفانہ، بڑے پیمانے کے، اور استحصالی حالات](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions))؛ اور
   - نظامی جماعت اور [مادی داؤ](core_00_preamble.md#material-stake) کے مطابق سطح پر۔
-- **[خطرے کا افشا](core_05_band_oversight.md#risk-disclosure)** — کیا جانچا ہوا خطرہ:
+- **[خطرے کا افشا](definitions/transparency_and_audit.md#risk-disclosure)** — کیا جانچا ہوا خطرہ:
   - ان شعوری وجودوں تک پہنچا جنہیں اس کی ضرورت ہے؛ اور
   - ان تک اس وقت پہنچا کہ وہ سمجھ، چیلنج، اور عمل کر سکیں۔
 
@@ -555,7 +555,7 @@ flowchart TB
 
 درج ذیل میں سے ہر ایک کو توثیقی عیب سمجھا جائے گا:
 
-- جہاں [شفافیت](core_05_band_oversight.md#transparency) یا [حفاظت (آئینی پابندی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) تقاضا کرے وہاں جانچے ہوئے نظامی خطرے کا متعلقہ فریقوں پر افشا نہ کرنا؛ یا
+- جہاں [شفافیت](definitions/transparency_and_audit.md#transparency) یا [حفاظت (آئینی پابندی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) تقاضا کرے وہاں جانچے ہوئے نظامی خطرے کا متعلقہ فریقوں پر افشا نہ کرنا؛ یا
 - معلوم خطرات کے غیر دستاویزی، غیر افشا شدہ، اور غیر حل شدہ رہتے ہوئے نظام پر مسلسل انحصار کی توثیق کر دینا۔
 
 ان کے نتائج [§7 توثیقی نتائج](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) میں مقرر ہیں۔
@@ -598,7 +598,7 @@ flowchart TB
   - [حصہ ب §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*دوبارہ درجہ بندی اور ہینڈلنگ کی عدم مواءمت*)۔
 - ساتھ پڑھیں:
   - **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*معلومات کی اقسام اور ہینڈلنگ*) اور [CS-6.310 — ڈیٹا کی درجہ بندیاں](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**، بشمول [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance) (*دوبارہ درجہ بندی اور دورِ حیات کی حکمرانی*) اور [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance) (*نظامی ڈیٹا اقسام کے ریکارڈ کی حکمرانی*)؛
-  - [نظامی ڈیٹا اقسام کا ریکارڈ](../../core_05.040_band_continuity.md#system-data-types-record)؛ [عوامی نگرانی کے بنیادی افشے](core_05_band_oversight.md#public-oversight-baseline-disclosure)؛
+  - [نظامی ڈیٹا اقسام کا ریکارڈ](../../core_05.040_band_continuity.md#system-data-types-record)؛ [عوامی نگرانی کے بنیادی افشے](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)؛
   - **CJS-5.130 §18** (*ڈیٹا کی مدتِ حفظ اور دورِ حیات کی دیانت کی شرائط*)، **CJS-5.130 §21** (*مخالفانہ مضبوطی اور غلط استعمال کے خلاف مزاحمت کی شرائط*)، اور جہاں مادی طور پر متعلق ہو **CJS-5.130 §17** (*باہمی مطابقت، منتقلی پذیری، اور اخراج کی دیانت کی شرائط*)؛
   - جہاں رازداری کا مقام متعلق ہو [§4.1 رازداری (معلوماتی) کی مشترکہ تنفیذ](#41-privacy-informational-joint-invocation)۔
 - ذیلی دفعات:
@@ -628,7 +628,7 @@ flowchart TB
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 نوع O کا بنیادی افشا
 
-جہاں **[CS-6.305 §7 نوع O کا بنیادی معیار](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** لاگو ہو، توثیق میں یہ بھی تصدیق لازم ہے کہ شائع شدہ [عوامی نگرانی کے بنیادی افشے](core_05_band_oversight.md#public-oversight-baseline-disclosure) (**نوع O**) میں **توثیق یافتہ دائرہ** شامل ہے، جس کی نقشہ بندی ان سے کی جائے:
+جہاں **[CS-6.305 §7 نوع O کا بنیادی معیار](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** لاگو ہو، توثیق میں یہ بھی تصدیق لازم ہے کہ شائع شدہ [عوامی نگرانی کے بنیادی افشے](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) (**نوع O**) میں **توثیق یافتہ دائرہ** شامل ہے، جس کی نقشہ بندی ان سے کی جائے:
 
 - حاکم [نظامی منشور](../../core_05.040_band_continuity.md#system-charter)؛
 - مقررہ نظامی جماعت؛ اور
@@ -647,7 +647,7 @@ flowchart TB
 
 توثیق ڈیٹا ہینڈلنگ پر رازداری کا درج ذیل نظم لاگو کرے گی:
 
-- *اقسام H، I، N، S، اور Y۔* **نوع H**، **نوع I**، **نوع N**، **نوع S**، اور **نوع Y** ڈیٹا کے لیے توثیق تصدیق کرے گی کہ ہینڈلنگ ہر نوع کے نام کردہ [رازداری کے اصل مقامات](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) پر پورا اترتی ہے، جو **CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.310** (*ڈیٹا کی درجہ بندیاں*) میں ہیں؛ ان میں [ضرورت](../../core_05.035_band_accountability.md#necessity)، [تناسب](../../core_05.035_band_accountability.md#proportionality)، کم سے کم استعمال، اور رضامندی یا دوسری کافی قانونی بنیاد شامل ہیں۔
+- *اقسام H، I، N، S، اور Y۔* **نوع H**، **نوع I**، **نوع N**، **نوع S**، اور **نوع Y** ڈیٹا کے لیے توثیق تصدیق کرے گی کہ ہینڈلنگ ہر نوع کے نام کردہ [رازداری کے اصل مقامات](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) پر پورا اترتی ہے، جو **CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.310** (*ڈیٹا کی درجہ بندیاں*) میں ہیں؛ ان میں [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../definitions/harm_and_proportionality.md#proportionality)، کم سے کم استعمال، اور رضامندی یا دوسری کافی قانونی بنیاد شامل ہیں۔
 - *مشترکہ تنفیذ۔* جب رازداری کے ایک سے زیادہ مقامات متاثر ہوں تو [§4.1 رازداری (معلوماتی) کی مشترکہ تنفیذ](#41-privacy-informational-joint-invocation) بھی لاگو ہوگی۔
 - *صرف لیبل کافی نہیں۔* درست نوع کا لیبل خود رازداری کی تعمیل ثابت نہیں کرتا۔
 - *اقسام W، U، اور T۔* **نوع W**، **نوع U**، اور **نوع T** کے کاموں کے لیے توثیق تصدیق کرے گی کہ تخلیق کار کا اختیار ملحوظ رکھا گیا ہے، بشمول:
@@ -751,7 +751,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- ساتھ پڑھیں: باب پنجم کی [**Def.C3** (*رازداری (معلوماتی)* — ہم مرتبہ سطح کے جھرمٹ کا سربراہ)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) اور [رازداری (معلوماتی)](../../core_05.040_band_continuity.md#privacy-informational)، یعنی جھرمٹ کے سربراہ کا اصل مقام، جو مفہوم کے مالک ہیں۔
+- ساتھ پڑھیں: باب پنجم کی [**Def.C2** (*رازداری (معلوماتی)* — ہم مرتبہ سطح کے جھرمٹ کا سربراہ)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) اور [رازداری (معلوماتی)](../../core_05.040_band_continuity.md#privacy-informational)، یعنی جھرمٹ کے سربراہ کا اصل مقام، جو مفہوم کے مالک ہیں۔
 
 </details>
 
@@ -781,7 +781,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 
 **توثیق میں کیا دکھانا لازم ہے:**
 
-- *شرکت کی معاونت۔* [رازداری (معلوماتی)](../../core_05.040_band_continuity.md#privacy-informational) بامعنی [شرکت](core_05_apex_participation_leg.md#participation-constitutional) کو ممکن بناتی ہے۔ توثیق تصدیق کرے کہ آواز، غور و فکر، انجمن سازی، اور چیلنج کی حمایت کرنے والے رازداری کے تحفظ تقسیم، باہمی مطالعے، یا افشا کے دباؤ سے شکست نہیں کھاتے۔
+- *شرکت کی معاونت۔* [رازداری (معلوماتی)](../../core_05.040_band_continuity.md#privacy-informational) بامعنی [شرکت](definitions/apex_participation_leg.md#participation-constitutional) کو ممکن بناتی ہے۔ توثیق تصدیق کرے کہ آواز، غور و فکر، انجمن سازی، اور چیلنج کی حمایت کرنے والے رازداری کے تحفظ تقسیم، باہمی مطالعے، یا افشا کے دباؤ سے شکست نہیں کھاتے۔
 - *کھلی اور آڈٹ کے لیے قابلِ رسائی اقسام۔* کم از کم معیار دونوں سمتوں میں لاگو ہوتے ہیں:
   - **نوع E**، **نوع G**، یا **نوع O** کے مواد میں موجود ذاتی، تعلقاتی، یا داخلی حالت کا مواد اپنی **H**، **I**، یا **N** ہینڈلنگ برقرار رکھتا ہے؛
   - رازداری کا مقام خود **نوع O** یا **نوع E** ڈیٹا روکنے کی وجہ نہیں بنتا، سوائے ان محدود روکوں کے جو ان کے اپنے قواعد اجازت دیتے ہیں؛ اور
@@ -891,7 +891,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - بالائی ماخذ:
   - [حصہ ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*ریکارڈ کا مواد*)؛
   - [§2](#2-system-class-evaluation) (*نظامی جماعت کا جائزہ*)؛ استمرار کی پیمائش کا خاندان (*آئینی پیمائش کے طور پر ماحولیاتی اثرات*)؛ **مادہ I-B** (*ماحولیاتی اثرات اور شفافیت*)؛
-  - [ماحولیاتی اثرات](../../core_05.040_band_continuity.md#ecological-footprint)، [مادی اثر](core_05_band_oversight.md#material-impact)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [شفافیت](core_05_band_oversight.md#transparency)، اور [معرفتی دیانت](core_05_band_oversight.md#epistemic-integrity) (باب پنجم)؛
+  - [ماحولیاتی اثرات](../../core_05.040_band_continuity.md#ecological-footprint)، [مادی اثر](definitions/materiality_and_scrutiny.md#material-impact)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [شفافیت](definitions/transparency_and_audit.md#transparency)، اور [معرفتی دیانت](definitions/truth_and_publication.md#epistemic-integrity) (باب پنجم)؛
   - [ماحولیاتی پیشگی شرائط](../../core_05.040_band_continuity.md#environmental-preconditions) اور جہاں مادی طور پر متعلق ہو [ماحولیاتی دیانت](../../core_05.040_band_continuity.md#ecological-integrity)۔
 - بالائی ماخذ: اصول: باب اوّل
   - [§5 سچائی](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) (*جزوی شمار انتخابی رپورٹنگ ہے*)؛
@@ -928,8 +928,8 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 توثیقی عمل میں طے کیا جائے گا کہ قابلِ انتساب ماحولیاتی بہاؤ — توانائی، مواد، اخراج، ہوا کا معیار، پانی کا معیار، پانی کا استعمال، زمین کا استعمال، اور متعلقہ بوجھ — کیا:
 
 - نظام کے مادی طور پر متعلقہ دورِ حیات اور [انحصار](../../core_05.040_band_continuity.md#dependency) کے تعلقات کے تمام حصوں میں شناخت کیے گئے ہیں؛
-- [مادی اثر](core_05_band_oversight.md#material-impact) کے تحت جانچے گئے ہیں؛ اور
-- صرف اسی حد تک افشا یا روکے گئے ہیں جس کی [شفافیت](core_05_band_oversight.md#transparency)، [معرفتی دیانت](core_05_band_oversight.md#epistemic-integrity)، اور لاگو شفافیت کے فرائض اجازت دیں۔
+- [مادی اثر](definitions/materiality_and_scrutiny.md#material-impact) کے تحت جانچے گئے ہیں؛ اور
+- صرف اسی حد تک افشا یا روکے گئے ہیں جس کی [شفافیت](definitions/transparency_and_audit.md#transparency)، [معرفتی دیانت](definitions/truth_and_publication.md#epistemic-integrity)، اور لاگو شفافیت کے فرائض اجازت دیں۔
 
 [§5 حقوق کی تہہ اور شعبہ جاتی جائزوں](#5-rights-floor-and-domain-evaluations) کے اصول ہر شعبہ جاتی جائزے کی طرح یہاں بھی لاگو ہیں: جائزہ فعلی اثر اور نظامی حدود منعکس کرے، صرف برائے نام دائرہ، تشہیری لیبل، یا دورِ حیات کے جزوی زاویے کو نہیں۔ جہاں عملی ہو، جائزہ لینے والوں کو نظام کے اہم ماحولیاتی نقصانات کا حقیقت پسندانہ متبادل سے موازنہ بھی کرنا چاہیے۔
 
@@ -957,7 +957,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - بالائی ماخذ:
   - [حصہ ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*ریکارڈ کا مواد*)؛
   - [§2](#2-system-class-evaluation) (*نظامی جماعت کا جائزہ*)؛ شرکت کی پیمائش کا خاندان (*آئینی پیمائش کے طور پر تعلیمی اختیار*)؛ **مادہ IV** (*شعوری وجود پر مرکوز تعلیم کا حق*)؛
-  - [تعلیمی اختیار](../../core_05.055_band_participation.md#educational-agency)، [بامعنی اختیار](../../core_05.055_band_participation.md#meaningful-agency)، [نظامی جکڑبندی](../../core_05.040_band_continuity.md#systemic-lock-in)، [چیلنج پذیری](../../core_05.035_band_accountability.md#contestability)، [شفافیت](core_05_band_oversight.md#transparency)، [قابلیتِ آڈٹ](core_05_band_oversight.md#auditability)، [جبر اور ہیرا پھیری](../../core_05.055_band_participation.md#coercion-and-manipulation)، [مادیت](../../core_05.050_band_oversight.md#materiality)، اور [انحصار](../../core_05.040_band_continuity.md#dependency) (باب پنجم)۔
+  - [تعلیمی اختیار](../../core_05.055_band_participation.md#educational-agency)، [بامعنی اختیار](../../definitions/agency_consent_expression.md#meaningful-agency)، [نظامی جکڑبندی](../../core_05.040_band_continuity.md#systemic-lock-in)، [چیلنج پذیری](../../definitions/accountability_and_redress.md#contestability)، [شفافیت](definitions/transparency_and_audit.md#transparency)، [قابلیتِ آڈٹ](definitions/transparency_and_audit.md#auditability)، [جبر اور ہیرا پھیری](../../definitions/agency_consent_expression.md#coercion-and-manipulation)، [مادیت](../../definitions/materiality_and_scrutiny.md#materiality)، اور [انحصار](../../core_05.040_band_continuity.md#dependency) (باب پنجم)۔
 - بالائی ماخذ: اصول: باب اوّل
   - [§3.1 انصاف](core_01_a_values_principles.md#31-fairness) (خصوصاً [§3.1.1 رسائی اور مواقع](core_01_a_values_principles.md#311-access-and-opportunity))؛
   - [§7 آزادی](core_01_a_values_principles.md#7-freedom-bounded-agency)؛
@@ -1001,7 +1001,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 
 توثیق میں جانچنا لازم ہے کہ سیکھنے اور سند کے وہ راستے جن پر شعوری وجود حقیقتاً انحصار کرتے ہیں، انہیں مہارتیں بنانے کا حقیقی طریقہ دیتے ہیں یا صرف کاغذ پر اچھی دکھائی دینے والی سند؛ اور کیا ضرورت کی مہارتوں میں نمایاں تبدیلی پر بھی شعوری وجود کے پاس دوبارہ تربیت، سیکھتے رہنے، اور تبدیلیوں سے گزرنے کے قابلِ عمل ذرائع ہیں۔
 
-جائزہ لینے والوں کو یہ بھی جانچنا ہوگا کہ نظام کی درجہ بندی، گریڈنگ، سفارش اور تعیناتی کے فیصلے دیکھے، آڈٹ کیے، اور چیلنج کیے جا سکتے ہیں یا نہیں، جیسا کہ **مادہ IV-C** (*عمر بھر اور موافق تعلیم اور چیلنج پذیری*) لازم کرتا ہے۔ جانچ کی سختی کا انحصار مادی داؤ ([مادیت](../../core_05.050_band_oversight.md#materiality)) اور نظام پر شعوری وجودوں کے انحصار ([انحصار](../../core_05.040_band_continuity.md#dependency)) پر ہے۔
+جائزہ لینے والوں کو یہ بھی جانچنا ہوگا کہ نظام کی درجہ بندی، گریڈنگ، سفارش اور تعیناتی کے فیصلے دیکھے، آڈٹ کیے، اور چیلنج کیے جا سکتے ہیں یا نہیں، جیسا کہ **مادہ IV-C** (*عمر بھر اور موافق تعلیم اور چیلنج پذیری*) لازم کرتا ہے۔ جانچ کی سختی کا انحصار مادی داؤ ([مادیت](../../definitions/materiality_and_scrutiny.md#materiality)) اور نظام پر شعوری وجودوں کے انحصار ([انحصار](../../core_05.040_band_continuity.md#dependency)) پر ہے۔
 
 جائزہ لینے والے ان باتوں پر نظر رکھیں گے:
 
@@ -1043,7 +1043,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - بالائی ماخذ:
   - [حصہ ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*ریکارڈ کا مواد*)؛
   - [§2](#2-system-class-evaluation) (*نظامی جماعت کا جائزہ*)؛ استمرار کی پیمائش کا خاندان (*آئینی پیمائش کے طور پر متناسب بین النظامی اعانت*)؛ **مادہ V-A** (*انحصار کی نقشہ بندی اور وسائل کے بہاؤ کی شفافیت*) اور **مادہ V-B** (*نظاموں کے درمیان انصاف اور پائیداری*)؛
-  - [بین النظامی استخراج](../../core_05.040_band_continuity.md#cross-system-extraction)، [متناسب بین النظامی اعانت](../../core_05.040_band_continuity.md#proportionate-cross-system-support)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness)، [تناسب](../../core_05.035_band_accountability.md#proportionality)، [ماحولیاتی اثرات](../../core_05.040_band_continuity.md#ecological-footprint)، اور [پائیداری](../../core_05.040_band_continuity.md#sustainability) (باب پنجم)۔
+  - [بین النظامی استخراج](../../core_05.040_band_continuity.md#cross-system-extraction)، [متناسب بین النظامی اعانت](../../core_05.040_band_continuity.md#proportionate-cross-system-support)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness)، [تناسب](../../definitions/harm_and_proportionality.md#proportionality)، [ماحولیاتی اثرات](../../core_05.040_band_continuity.md#ecological-footprint)، اور [پائیداری](../../core_05.040_band_continuity.md#sustainability) (باب پنجم)۔
 - بالائی ماخذ: اصول: باب اوّل
   - [§9 مشترکہ نظامی صلاحیت](core_01_a_values_principles.md#9-shared-system-capacity)؛
   - [§11.4 وسائل اور انحصار کا ارتکاز](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*اختیار کنندہ کی مقررہ ارتکازی سطحیں اور §5.3.5 میں درجہ بڑھانا*)؛
@@ -1115,7 +1115,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
     - تدارک اور لچک کی صلاحیت؛
     - ماحولیاتی نظام میں دوبارہ سرمایہ کاری؛ اور
     - ماحولیاتی بوجھ کا تلافی یا بحالی۔
-  - **کفایت کی جانچ:** [متناسب بین النظامی اعانت](../../core_05.040_band_continuity.md#proportionate-cross-system-support) حقیقی کفایت کا تقاضا کرتی ہے، لیبلوں یا ایک بار کی منتقلی کا نہیں۔ اسے [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness) اور [تناسب](../../core_05.035_band_accountability.md#proportionality) کے تحت پرکھا جاتا ہے، اور اس کا پیمانہ [ماحولیاتی اثرات](../../core_05.040_band_continuity.md#ecological-footprint) اور [پائیداری](../../core_05.040_band_continuity.md#sustainability) سے متعین ہوتا ہے۔
+  - **کفایت کی جانچ:** [متناسب بین النظامی اعانت](../../core_05.040_band_continuity.md#proportionate-cross-system-support) حقیقی کفایت کا تقاضا کرتی ہے، لیبلوں یا ایک بار کی منتقلی کا نہیں۔ اسے [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness) اور [تناسب](../../definitions/harm_and_proportionality.md#proportionality) کے تحت پرکھا جاتا ہے، اور اس کا پیمانہ [ماحولیاتی اثرات](../../core_05.040_band_continuity.md#ecological-footprint) اور [پائیداری](../../core_05.040_band_continuity.md#sustainability) سے متعین ہوتا ہے۔
 - **مادہ V-B** (*نظاموں کے درمیان انصاف اور پائیداری*) منصفانہ تقسیم کے عوامل اور خود کم از کم معیار مقرر کرتا ہے۔
 - نظاموں کے نفاذی متن میں، جہاں لاگو ہو، یہ تفصیلات ہیں:
   - [CS-6.335](../../corpus_systems/cs_06.335_resource_allocation_funding_stewardship.md#cs-6335-resource-allocation-and-funding-stewardship) (*وسائل کی تقسیم اور مالی معاونت کا ذمہ دارانہ انتظام*) درج کرتا ہے:
@@ -1136,7 +1136,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - **نظام کیا لیتا ہے؟** کیا انحصار کرنے والے نظاموں کے دستاویزی نقشے اور **مادہ V-A** (*انحصار کی نقشہ بندی اور وسائل کے بہاؤ کی شفافیت*) کے مطلوبہ قابلِ آڈٹ وسائل کے بہاؤ کے ریکارڈ دکھاتے ہیں کہ نظام ان مشترکہ بنیادی ڈھانچوں یا بنیادوں سے کون سے وسائل، اشیا، خدمات، محنت، معلومات، یا رقم لیتا ہے جن پر وہ منحصر ہے؟
 - **نظام کیا واپس کرتا ہے؟** کیا وسائل، اشیا، خدمات، محنت، معلومات یا رقم کی صورت میں واپس آنے والے بہاؤ [متناسب بین النظامی اعانت](../../core_05.040_band_continuity.md#proportionate-cross-system-support) کے تحت حقیقتاً کافی اعانت بنتے ہیں؟
 
-توثیق میں [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness) اور [تناسب](../../core_05.035_band_accountability.md#proportionality) کے تحت انصاف اور تناسب کے لحاظ سے دونوں کو جانچنا ہوگا، اور ان امور کو مدنظر رکھنا ہوگا:
+توثیق میں [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness) اور [تناسب](../../definitions/harm_and_proportionality.md#proportionality) کے تحت انصاف اور تناسب کے لحاظ سے دونوں کو جانچنا ہوگا، اور ان امور کو مدنظر رکھنا ہوگا:
 
 - مشترکہ بنیادی ڈھانچہ کتنا اہم ہے (اگر جماعت مقرر ہو تو [§2 نظامی جماعت کا جائزہ](#2-system-class-evaluation) کے تحت اس کی نظامی جماعت)؛
 - انحصار کتنا یک طرفہ ہے؛
@@ -1206,7 +1206,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - بالائی ماخذ:
   - [حصہ ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*ریکارڈ کا مواد*)؛
   - [§2](#2-system-class-evaluation) (*نظامی جماعت کا جائزہ*)؛ شرکت کی پیمائش کا خاندان (*آئینی پیمائش کے طور پر جوہری انصاف، محفوظ خصوصیات کے متبادل اشارے، اور مختلف اثرات*)؛ **مادہ VI-C** (*عدم امتیاز*)؛
-  - [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness)، [محفوظ خصوصیات](../../core_05.055_band_participation.md#protected-characteristics)، [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)، [زبان، ثقافت، اور ورثہ](../../core_05.040_band_continuity.md#language-culture-and-heritage)، [ضرورت](../../core_05.035_band_accountability.md#necessity)، اور [تناسب](../../core_05.035_band_accountability.md#proportionality) (باب پنجم)۔
+  - [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness)، [محفوظ خصوصیات](../../definitions/community_and_fairness.md#protected-characteristics)، [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)، [زبان، ثقافت، اور ورثہ](../../core_05.040_band_continuity.md#language-culture-and-heritage)، [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، اور [تناسب](../../definitions/harm_and_proportionality.md#proportionality) (باب پنجم)۔
 - بالائی ماخذ: اصول: باب اوّل
   - [§3.1 انصاف](core_01_a_values_principles.md#31-fairness) (خصوصاً [§3.1.2 فوائد اور بوجھ](core_01_a_values_principles.md#312-benefits-and-burdens))؛ اور
   - [§11.4 وسائل اور انحصار کا ارتکاز](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*رسائی پر اجارہ؛ §5.4.2 میں سخت تر سطح*)۔
@@ -1215,7 +1215,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
   - [حصہ ج §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*ریکارڈ کی دیانت*)؛
   - [حصہ ج §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*متحقق مدخلات کی شرط*)؛
   - [حصہ ب §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*امتیازی نمونوں کی عدم مواءمت اور متبادل اشاروں کے ذریعے بچاؤ*)۔
-- ساتھ پڑھیں: جہاں توثیق فورم، انتظامی، یا نفاذی رسائی کی شرط ہو وہاں **مادہ VI-C** (*عدم امتیاز*) کی فیصلے اور عمل کی ذمہ داری؛ [*عدم امتیاز، محفوظ خصوصیات، وقار، قربت کے اشارے سے رسائی پر پابندی، اور **مادہ VII-E** (*بالغوں کی رضامندی سے تجارتی جنسی خدمات اور جنسی استحصال*) کی حیثیت*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination)۔
+- ساتھ پڑھیں: جہاں توثیق فورم، انتظامی، یا نفاذی رسائی کی شرط ہو وہاں **مادہ VI-C** (*عدم امتیاز*) کی فیصلے اور عمل کی ذمہ داری؛ [*عدم امتیاز، محفوظ خصوصیات، وقار، قربت کے اشارے سے رسائی پر پابندی، اور **مادہ VII-E** (*بالغوں کی رضامندی سے تجارتی جنسی خدمات اور جنسی استحصال*) کی حیثیت*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)۔
 - ذیلی دفعات:
   - [§5.4.1](#541-evaluation-requirement) (*جائزے کا تقاضا*)؛
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*نظامی جماعت کا پیمانہ اور درجہ بندی*)؛
@@ -1230,7 +1230,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 
 یہ دفعہ وہاں لاگو ہوتی ہے جہاں مادی اثر رکھنے والا نظام شعوری وجودوں کی مادی درجہ بندی، ترتیب، قیمت بندی، رسائی روکنے، اخراج، یا بوجھ اور فوائد کی تقسیم کرے — بشمول اہلیت کے قواعد، ماڈل کی خصوصیات، درجہ بندی کے منطق، پلیٹ فارم کی پالیسی، یا مماثل فیصلہ جاتی راستوں کے ذریعے۔
 
-جہاں مادیت کا محرک لاگو ہو، نظامی مواءمت کی توثیق میں **مادہ VI-C** (*عدم امتیاز*)، [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness)، اور [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) کے تحت **عدم امتیاز** کا جائزہ لازم ہے۔
+جہاں مادیت کا محرک لاگو ہو، نظامی مواءمت کی توثیق میں **مادہ VI-C** (*عدم امتیاز*)، [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness)، اور [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) کے تحت **عدم امتیاز** کا جائزہ لازم ہے۔
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 جائزے کا تقاضا
@@ -1239,16 +1239,16 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 
 توثیقی عمل میں طے کیا جائے گا کہ نظام کے فیصلہ جاتی راستے، جن پر مادی طور پر انحصار کیا جاتا ہے، شعوری وجودوں پر درج ذیل میں سے کسی بنیاد پر مادی بوجھ، اخراج، یا نقصان ڈالتے ہیں یا نہیں:
 
-- [محفوظ خصوصیات](../../core_05.055_band_participation.md#protected-characteristics)؛
+- [محفوظ خصوصیات](../../definitions/community_and_fairness.md#protected-characteristics)؛
 - ان کے متبادل اشارے؛ یا
 - بطور فعلی متبادل استعمال ہونے والے من مانے گروپ، بشمول [زبان، ثقافت، اور ورثہ](../../core_05.040_band_continuity.md#language-culture-and-heritage) کے خصوصی رجحانات۔
 
 جائزے میں [مادی داؤ](core_00_preamble.md#material-stake) کے مطابق:
 
-- [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness) کے تحت بوجھ اور فوائد کے نمونوں کو جانچا جائے؛ اور
-- [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) کے تحت متبادل اشاروں یا مختلف اثرات کا خطرہ جانچا جائے۔
+- [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness) کے تحت بوجھ اور فوائد کے نمونوں کو جانچا جائے؛ اور
+- [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) کے تحت متبادل اشاروں یا مختلف اثرات کا خطرہ جانچا جائے۔
 
-امتیازی سلوک تبھی قابلِ قبول ہے جب دستاویزی [ضرورت](../../core_05.035_band_accountability.md#necessity)، [تناسب](../../core_05.035_band_accountability.md#proportionality)، اور جوہری انصاف اسے جائز قرار دیں۔ جائزہ فعلی اثر منعکس کرے، رسمی غیر جانب داری، بیان کردہ نیت، یا صرف لیبل نہیں۔
+امتیازی سلوک تبھی قابلِ قبول ہے جب دستاویزی [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../definitions/harm_and_proportionality.md#proportionality)، اور جوہری انصاف اسے جائز قرار دیں۔ جائزہ فعلی اثر منعکس کرے، رسمی غیر جانب داری، بیان کردہ نیت، یا صرف لیبل نہیں۔
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 نظامی جماعت کا پیمانہ اور درجہ بندی
@@ -1289,7 +1289,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - بالائی ماخذ:
   - [حصہ ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*ریکارڈ کا مواد*)؛
   - [§2](#2-system-class-evaluation) (*نظامی جماعت کا جائزہ*)؛ شرکت کی پیمائش کا خاندان (*آئینی پیمائش کے طور پر رسائی پذیری*)؛ **مادہ VI-D** (*رسائی پذیری*)؛
-  - [رسائی پذیری](../../core_05.055_band_participation.md#accessibility)، [مادیت](../../core_05.050_band_oversight.md#materiality)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [بامعنی اختیار](../../core_05.055_band_participation.md#meaningful-agency)، [محفوظ خصوصیات](../../core_05.055_band_participation.md#protected-characteristics)، [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)، [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness)، [ضرورت](../../core_05.035_band_accountability.md#necessity)، اور [تناسب](../../core_05.035_band_accountability.md#proportionality) (باب پنجم)۔
+  - [رسائی پذیری](../../definitions/community_and_fairness.md#accessibility)، [مادیت](../../definitions/materiality_and_scrutiny.md#materiality)، [انحصار](../../core_05.040_band_continuity.md#dependency)، [بامعنی اختیار](../../definitions/agency_consent_expression.md#meaningful-agency)، [محفوظ خصوصیات](../../definitions/community_and_fairness.md#protected-characteristics)، [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)، [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness)، [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، اور [تناسب](../../definitions/harm_and_proportionality.md#proportionality) (باب پنجم)۔
 - بالائی ماخذ: اصول: باب اوّل
   - [§3.1.5 موجودہ صلاحیت اور فعال مدد](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*§5.5.2 میں بدلتی ضرورتیں؛ §5.5.3 میں جواب نہ ملنے کے تحفظات*)؛
   - [§7.1 حدود کا نظم](core_01_a_values_principles.md#71-limitation-discipline)؛
@@ -1330,7 +1330,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 
 تعلیم کی رسائی پذیری **مادہ IV-A** (*تعلیم تک مساوی رسائی*) کے تحت رہتی ہے؛ یہاں اسے محدود نہیں کیا گیا۔
 
-جہاں یہ لاگو ہو، توثیق میں **مادہ VI-D** (*رسائی پذیری*) اور [رسائی پذیری](../../core_05.055_band_participation.md#accessibility) کے تحت **رسائی پذیری** کا جائزہ لازم ہے۔ یہ دفعہ متعین نہیں کرتی:
+جہاں یہ لاگو ہو، توثیق میں **مادہ VI-D** (*رسائی پذیری*) اور [رسائی پذیری](../../definitions/community_and_fairness.md#accessibility) کے تحت **رسائی پذیری** کا جائزہ لازم ہے۔ یہ دفعہ متعین نہیں کرتی:
 
 - سہولتوں کی فہرستیں؛
 - واسطوں کے معیارات؛
@@ -1342,7 +1342,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 جائزے کا تقاضا
 
-توثیق میں جانچنا ہوگا کہ شعوری وجود نظام کے زیرِ اختیار شعبوں میں حقیقتاً حصہ لے سکتے ہیں یا نہیں، نہ کہ صرف رسمی سہولتیں، طے شدہ واسطے، یا کاغذی انتظام موجود ہیں۔ جانچ میں [رسائی پذیری](../../core_05.055_band_participation.md#accessibility) کے تحت شرکت کے حقیقی اثر کو [مادیت](../../core_05.050_band_oversight.md#materiality) اور [انحصار](../../core_05.040_band_continuity.md#dependency) کے مطابق دیکھنا لازم ہے۔
+توثیق میں جانچنا ہوگا کہ شعوری وجود نظام کے زیرِ اختیار شعبوں میں حقیقتاً حصہ لے سکتے ہیں یا نہیں، نہ کہ صرف رسمی سہولتیں، طے شدہ واسطے، یا کاغذی انتظام موجود ہیں۔ جانچ میں [رسائی پذیری](../../definitions/community_and_fairness.md#accessibility) کے تحت شرکت کے حقیقی اثر کو [مادیت](../../definitions/materiality_and_scrutiny.md#materiality) اور [انحصار](../../core_05.040_band_continuity.md#dependency) کے مطابق دیکھنا لازم ہے۔
 
 جائزہ لینے والے ان باتوں پر نظر رکھیں گے:
 
@@ -1352,12 +1352,12 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - ایسا اخراج جو [شعوری وجود کے عدم اخراج](../../core_05.055_band_participation.md#sentience-non-exclusion) سے متصادم ہو؛ اور
 - ایسا ڈیزائن جو اوقات، مقام، سند، کمپیوٹنگ تک رسائی، یا مماثل طریقۂ کار سے شعوری وجودوں کو بالواسطہ باہر رکھے (متبادل اشارے سے انکار)۔
 
-توثیق میں سہولتوں کے ڈیزائن پر [محفوظ خصوصیات](../../core_05.055_band_participation.md#protected-characteristics) اور [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) بھی لاگو ہوں گے۔ سہولت پر کوئی بھی حد دستاویزی ہوگی اور اسے [ضرورت](../../core_05.035_band_accountability.md#necessity)، [تناسب](../../core_05.035_band_accountability.md#proportionality)، اور [جوہری انصاف](../../core_05.055_band_participation.md#substantive-fairness) پورا کرنا ہوگا۔
+توثیق میں سہولتوں کے ڈیزائن پر [محفوظ خصوصیات](../../definitions/community_and_fairness.md#protected-characteristics) اور [محفوظ خصوصیات کے متبادل اشارے اور مختلف اثرات](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) بھی لاگو ہوں گے۔ سہولت پر کوئی بھی حد دستاویزی ہوگی اور اسے [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../definitions/harm_and_proportionality.md#proportionality)، اور [جوہری انصاف](../../definitions/community_and_fairness.md#substantive-fairness) پورا کرنا ہوگا۔
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 دائرۂ جائزہ میں پروفائل
 
-جائزے میں [رسائی پذیری](../../core_05.055_band_participation.md#accessibility) کے تحت دائرۂ کار کے ہر شعوری وجود کی صورت اور صلاحیتی پروفائل کے لیے حقیقی شرکت جانچی جائے گی، کاغذی تعمیل نہیں:
+جائزے میں [رسائی پذیری](../../definitions/community_and_fairness.md#accessibility) کے تحت دائرۂ کار کے ہر شعوری وجود کی صورت اور صلاحیتی پروفائل کے لیے حقیقی شرکت جانچی جائے گی، کاغذی تعمیل نہیں:
 
 - **شامل پروفائل:** حسی، ادراکی، نقل و حرکت، اور ابلاغ کے پروفائل؛ جسمانی بنیاد (**substrate-interface**) یا کمپیوٹنگ (**compute-interface**) کے ذریعے شعوری وجود کے رابطے کے پروفائل؛ اور مماثل پروفائل۔
 - **وقت کے ساتھ ضرورتیں کیسے بدلتی ہیں:** پروفائل **مستقل** (یکساں رہتے ہیں)، **وقفے وقفے سے** (آتے جاتے ہیں)، یا **ترقیاتی** (شعوری وجود کی نشوونما کے ساتھ بدلتے ہیں) ہو سکتے ہیں۔ تینوں یکساں طور پر شامل ہیں، اور ہر ایک میں [باب اوّل §3.1.5 موجودہ صلاحیت اور فعال مدد](core_01_a_values_principles.md#315-present-capability-and-proactive-help) کے تحت فیصلہ اس بات پر ہوگا کہ شعوری وجود اب کیا کر سکتا ہے، نہ کہ پہلے کیا کر سکتا تھا یا اس کا لیبل کیا ہے۔
@@ -1401,7 +1401,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - بالائی ماخذ:
   - [حصہ ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*ریکارڈ کا مواد*)؛
   - [§2](#2-system-class-evaluation) (*نظامی جماعت کا جائزہ*)؛ نگرانی کی پیمائش کا خاندان (*آئینی پیمائش کے طور پر سچائی اور معرفتی دیانت؛ قابلیتِ اعتماد، اعتماد میں کمی، اور گمراہ کن انحصار*)؛ **مادہ XIII** (*قابلِ اعتماد نظاموں کا حق*)؛
-  - [قابلیتِ اعتماد](../../core_05.040_band_continuity.md#trustworthiness)، [اعتماد](../../core_05.040_band_continuity.md#trust)، [اعتماد میں کمی اور گمراہ کن انحصار](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance)، [چیلنج پذیری](../../core_05.035_band_accountability.md#contestability)، [تلافی اور تدارک](../../core_05.035_band_accountability.md#redress-and-remediation)، [ترغیب کی ہم آہنگی](core_05_band_integrative.md#incentive-alignment)، [واپسی پذیری](../../core_05.040_band_continuity.md#reversibility)، [مادیت](../../core_05.050_band_oversight.md#materiality)، [انحصار](../../core_05.040_band_continuity.md#dependency)، اور [خطرہ](../../core_05.040_band_continuity.md#risk) (باب پنجم)۔
+  - [قابلیتِ اعتماد](../../core_05.040_band_continuity.md#trustworthiness)، [اعتماد](../../core_05.040_band_continuity.md#trust)، [اعتماد میں کمی اور گمراہ کن انحصار](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance)، [چیلنج پذیری](../../definitions/accountability_and_redress.md#contestability)، [تلافی اور تدارک](../../definitions/accountability_and_redress.md#redress-and-remediation)، [ترغیب کی ہم آہنگی](definitions/markets_incentives_innovation.md#incentive-alignment)، [واپسی پذیری](../../core_05.040_band_continuity.md#reversibility)، [مادیت](../../definitions/materiality_and_scrutiny.md#materiality)، [انحصار](../../core_05.040_band_continuity.md#dependency)، اور [خطرہ](../../core_05.040_band_continuity.md#risk) (باب پنجم)۔
 - بالائی ماخذ: اصول: باب اوّل
   - [§3.1.5 موجودہ صلاحیت اور فعال مدد](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*شعوری وجودوں کے موجودہ حال کے مطابق فعال چیلنج اور نظرثانی راستے؛ انحصار کرنے والے شعوری وجودوں کے لحاظ سے گمراہ کن انحصار؛ جواب نہ دینے والوں تک پہنچنے والے بقا کے اہم انتباہ*)؛
   - [§4 حفاظت](core_01_a_values_principles.md#4-safety-harm-constraint)؛
@@ -1457,7 +1457,7 @@ CS-6.305 (*معلومات کی اقسام اور ہینڈلنگ*) اور CS-6.31
 - کیا نظام میں شامل انعامات دھوکے یا شارٹ کٹ کو فائدہ دیتے ہیں (**مادہ XIII-D** (*ترغیب کی ہم آہنگی کی پابندی*)); اور
 - جہاں اہم ہو، کیا نظام ناکامیوں سے دیانت دارانہ طور پر بحال ہو سکتا ہے، انہیں چھپائے یا کسی کا حق خاموشی سے چھینے بغیر (**مادہ XIII-F** (*لچک اور خود اصلاحی بنیادی معیار*))۔
 
-جانچ کا پیمانہ [مادیت](../../core_05.050_band_oversight.md#materiality)، [انحصار](../../core_05.040_band_continuity.md#dependency)، اور [خطرے](../../core_05.040_band_continuity.md#risk) کے مطابق ہوگا۔
+جانچ کا پیمانہ [مادیت](../../definitions/materiality_and_scrutiny.md#materiality)، [انحصار](../../core_05.040_band_continuity.md#dependency)، اور [خطرے](../../core_05.040_band_continuity.md#risk) کے مطابق ہوگا۔
 
 جائزہ وقت، پیمانے، اور انحصار میں فعلی اثر منعکس کرے گا، نہ کہ:
 

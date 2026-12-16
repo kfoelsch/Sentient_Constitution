@@ -20,7 +20,7 @@
 > - **제2장 (이 파일)** — O/M/A/C 정의 구조와 구성 정합: 모든 정의는 **존재론 (O)** (그것이 무엇인가), **평가 (A)** 의무와 엮인 **측정 (M)** 등록 (어떻게 측정되고 평가되어야 하는가), 그리고 **준수 (C)** (무엇이 버티어야 하는가)를 잇는다 ([§1 목적과 역할](core_02_definition_structure.md#1-목적과-역할); [§2 정의 완전성 요건](core_02_definition_structure.md#2-정의-완전성-요건)).
 > - **제3장** — 정의 완전성, 회피, 비준수 ([제3장](core_03_definition_integrity.md#제3장-정의-완전성-회피-비준수)).
 > - **제4장** — 증명 부담, 정의 추적 가능성, 관찰 가능성, 보안 한도 아래의 확인, 확인의 접근성 ([제4장 — 증명 부담, 추적 가능성, 확인](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification)).
-> - **제5장** — 측정, 평가, 준수를 위한 공유 어휘 (사원(四元)의 다섯 띠 파일과 헌법 목적 파일에 걸친 1–3절의 독립, 무리, 묶음 정의: [번영 목적](core_05_apex_flourishing_aim.md), [감독](../../core_05.050_band_oversight.md), [참여](../../core_05.055_band_participation.md), [책무](../../core_05.035_band_accountability.md), [연속](../../core_05.040_band_continuity.md), [통합](../../core_05.045_band_integrative.md)); 읽기 순서와 지도는 [A부분](core_05__definitions_home.md#제5장-나침반과-정의-지도).
+> - **제5장** — 측정, 평가, 준수를 위한 공유 어휘 (사원(四元)의 다섯 띠 파일과 헌법 목적 파일에 걸친 1–3절의 독립, 무리, 묶음 정의: [번영 목적](definitions/apex_flourishing_aim.md), [감독](../../core_03.000_definitions_home.md#oversight-band), [참여](../../core_03.000_definitions_home.md#participation-band), [책무](../../core_03.000_definitions_home.md#accountability-band), [연속](../../core_03.000_definitions_home.md#continuity-band), [통합](../../core_03.000_definitions_home.md#integrative-band)); 읽기 순서와 지도는 [A부분](core_05__definitions_home.md#제5장-나침반과-정의-지도).
 > - **CJS** — 교차 시행 용어의 운영 정의 ([CJS-5.105](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) 운영 무리 도서관); 제5장 정전 거처를 적용하라 — 재정의하지 말라. **CS**, **CI**, **CF**의 영역 분류와 규약도 같은 규칙을 따른다.
 >
 > 추가 안내:
@@ -46,7 +46,7 @@
 - 상류: [제2장 열림](#제2장-정의-구조와-구성-요건) — O/M/A/C 분해와 내부 정합 요건.
 - 사원(四元) 다리: **감독**, **책무** (정의는 관찰 가능한 행위에 대해 평가 가능하고 집행 가능해야 한다). 일차 목적: **번영**과 **연속**. [실질 이해관계](core_00_preamble.md#material-stake) 세기 조절은 장 전체에 적용된다.
 - 하류: [§1.2 측정 구성](#12-measurement-components)과 [§1.3 평가 구성](#13-assessment-components) (*평가 의무와 엮인 측정 (M) 등록; 이 장에서의 O/M/A/C 입구 형태*); [§2 정의 완전성 요건](#2-정의-완전성-요건); [제3장, 1절 — 정의 완전성과 회피 금지 제약](core_03_definition_integrity.md#1-정의-완전성과-회피-금지-제약); [제4장, 1절 — 전속 집행과 부담 배분](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation); [제5장 나침반과 정의 지도](core_05__definitions_home.md#제5장-나침반과-정의-지도).
-- 함께 읽기: [전문 — 양의 주관자 등록](core_00_preamble.md#4-원칙-정의-권리)과 [권위 스택과 내부 위계](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy); [헌법 제약](../../core_05.045_band_integrative.md#constitutional-constraint) — 이후의 집행, 거버넌스, 시행, 측정, 감사, 분류 기계는 준수해야 한다; [CJS-5.105 §1 헌법 나침반과 무리 지도](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — 운영 정의는 제5장 정전 거처를 적용하며, 재정의해서는 안 된다.
+- 함께 읽기: [전문 — 양의 주관자 등록](core_00_preamble.md#4-원칙-정의-권리)과 [권위 스택과 내부 위계](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy); [헌법 제약](../../definitions/corpus_and_authority.md#constitutional-constraint) — 이후의 집행, 거버넌스, 시행, 측정, 감사, 분류 기계는 준수해야 한다; [CJS-5.105 §1 헌법 나침반과 무리 지도](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — 운영 정의는 제5장 정전 거처를 적용하며, 재정의해서는 안 된다.
 
 </details>
 
@@ -60,7 +60,7 @@
 - **평가 (A)** — 그 용어가 어떻게 평가되어야 하는가. 제5장 잎 정의에서는 **측정 (M)** 등록이 **평가 (A)** 구성에 엮인다. [§1.3 평가 구성](#13-assessment-components)을 보라.
 - **준수 (C)** — 실무에서 무엇이 참이어야 하는가.
 
-그 부분들은 각 정의 안에서 일관되어야 한다. 집행, 거버넌스, 시행, 측정 운영, 감사, 정의 범위를 넘는 분류 기계는 이후 장에 속한다; 그것들은 여기서 세운 [헌법 제약](../../core_05.045_band_integrative.md#constitutional-constraint)을 준수해야 한다.
+그 부분들은 각 정의 안에서 일관되어야 한다. 집행, 거버넌스, 시행, 측정 운영, 감사, 정의 범위를 넘는 분류 기계는 이후 장에 속한다; 그것들은 여기서 세운 [헌법 제약](../../definitions/corpus_and_authority.md#constitutional-constraint)을 준수해야 한다.
 
 각 정의는 센티언트, 기계, 장소에 걸쳐 있는 시스템을 포함하여 실제로 운영되는 시스템 전체에 충족되어야 한다. O, M, A, C 항목은 동일한 평가 범위와 동일한 시험 조건에서 모두 함께 통과해야 한다. 시스템 일부를 제외하거나, 무엇을 포함하는지 범위를 좁히거나, 다른 항목을 약화해 한 항목만 통과하는 것은 인정되지 않는다.
 
@@ -190,7 +190,7 @@
 
 - 상류: [§1 목적과 역할](#1-목적과-역할) — O/M/A/C 구성 구조와 전체 체계 공동 충족 규칙.
 - 하류: [§2.4 모호성 아래의 해석 규칙](#24-모호성-아래의-해석-규칙); [§3 정의 스택에 걸친 일관성](#3-정의-스택에-걸친-일관성); [제3장, 1절 — 정의 완전성과 회피 금지 제약](core_03_definition_integrity.md#1-정의-완전성과-회피-금지-제약); [제4장, 1절 — 전속 집행과 부담 배분](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation); [제4장, 5절 — 준수 증거 표준](../../core_04.000_burden_traceability_verification.md#5-compliance-evidence-standard).
-- 함께 읽기: [제5장 무리 정의 (예견 가능성 주의)](../../core_05.050_band_oversight.md#foreseeability) — 제2장부터 제4장의 모든 「합리적으로 예견 가능한」에 대한 운영 의미.
+- 함께 읽기: [제5장 무리 정의 (예견 가능성 주의)](../../definitions/truth_and_publication.md#foreseeability) — 제2장부터 제4장의 모든 「합리적으로 예견 가능한」에 대한 운영 의미.
 
 </details>
 
@@ -219,7 +219,7 @@
 정의는 다음이 되도록 쓰여야 한다:
 - 모든 부분(O, M, A, C)은 시스템이 실제로 어떻게 작동하고 무엇을 만들어 내는지를 반영하는 조건에서만 함께 충족될 수 있습니다.
 - 일반화하거나, 쪼개거나, 범위를 좁히거나, 실제로 중요한 시스템 요소·상호작용·영향을 누락하는 방식으로 설명하여 어떤 부분을 충족해서는 안 됩니다.
-- 어떤 측정도 포착하려는 결과를 대신할 수 없습니다. 대표하는 현실의 결과에서 벗어난 측정(../../[대리 지표 편차](core_05_band_oversight.md#proxy-divergence) 참조)은 정의를 충족할 수 없으며, 측정 선택으로 평가해야 할 사항이나 실제로 충족해야 할 사항의 범위를 줄여서는 안 됩니다.
+- 어떤 측정도 포착하려는 결과를 대신할 수 없습니다. 대표하는 현실의 결과에서 벗어난 측정(../../[대리 지표 편차](definitions/materiality_and_scrutiny.md#proxy-divergence) 참조)은 정의를 충족할 수 없으며, 측정 선택으로 평가해야 할 사항이나 실제로 충족해야 할 사항의 범위를 줄여서는 안 됩니다.
 - 명시되지 않은 가정, 숨겨진 의존성 또는 누락된 조건이 무엇을 평가해야 하는지, 실무에서 무엇이 충족되어야 하는지를 변경하거나 약화해서는 안 됩니다.
 
 <a id="24-interpretation-rule-under-ambiguity"></a>
@@ -239,11 +239,11 @@
 
 - 상류: 원칙: [§2 정의 완전성 요건](#2-정의-완전성-요건); [§1 목적과 역할](#1-목적과-역할).
 - 하류: [제3장, 2절 — 관찰 가능한 체계 행위에서 오는 비준수](core_03_definition_integrity.md#2-관찰-가능한-체계-행위에서-오는-비준수); [제4장, 2절 — 정의 추적 가능성 요건](../../core_04.000_burden_traceability_verification.md#2-definition-traceability-requirement); 「합리적으로 예견 가능한」이 제5장으로의 줄 안 포인터 없이 나타나는 제4장 절 **4.1**, **3**, **5**, **6**.
-- 함께 읽기: [제5장 무리 정의 (예견 가능성 주의)](../../core_05.050_band_oversight.md#foreseeability) — 제2장부터 제4장의 모든 「합리적으로 예견 가능한」을 다스리는 규칙; 운영 의미는 [합리적으로 예견 가능한](../../core_05.050_band_oversight.md#reasonably-foreseeable) (제5장, 3절 — 의존 무리 (진실과 인식 완전성 무리; 예견 가능성 주의)).
+- 함께 읽기: [제5장 무리 정의 (예견 가능성 주의)](../../definitions/truth_and_publication.md#foreseeability) — 제2장부터 제4장의 모든 「합리적으로 예견 가능한」을 다스리는 규칙; 운영 의미는 [합리적으로 예견 가능한](../../definitions/truth_and_publication.md#reasonably-foreseeable) (제5장, 3절 — 의존 무리 (진실과 인식 완전성 무리; 예견 가능성 주의)).
 
 </details>
 
-<strong><span style="color: #2563eb;">정의:</span></strong> [예견 가능성](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">정의:</span></strong> [예견 가능성](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *쉬운 말로: 정의는 종이 위에서만 함께 버티면 안 됩니다 — 실세계의 정의 스택에 걸쳐 함께 버텨야 합니다. 그 부분들은 보통, 저하, 적대 운영에 걸쳐, 시간에 걸쳐, 연결된 체계에 걸쳐, 합리적으로 내다볼 수 있는 모든 상황에서, 그 말의 모든 공정한 읽기 아래에서, 같은 방식으로 맞춰져야 합니다.*
 

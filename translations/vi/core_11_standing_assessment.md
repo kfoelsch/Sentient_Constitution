@@ -127,9 +127,9 @@ Việc đo lường theo Chương Mười Hai tự nó **không** cho phép dùn
   - [Chương Mười Hai §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*định tuyến theo nguồn Hiến pháp*);
   - [Chương Mười Hai §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*thang LEQU tương xứng thống nhất cho cả hai trục*);
   - [Chương Mười Ba](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Câu hỏi 3*).
-- [Tính trọng yếu](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Tổn hại](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -254,7 +254,7 @@ Không có hồ sơ vị thế là trạng thái thông thường của một h�
   - hoạt động thương mại thông thường; hoặc
   - sự tham gia với tư cách bên bị ảnh hưởng.
   Các ngưỡng năng lực đã công bố cho những lộ trình có điều kiện cụ thể nhạy cảm về độ tin cậy là ngoại lệ theo [Chương Mười Ba §7.2 Ngưỡng năng lực và thông quan](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances); chúng phải nêu rõ vì sao lộ trình có điều kiện đó nhạy cảm về độ tin cậy.
-- Khi mở hồ sơ vị thế về một đối tượng, phải thông báo cho đối tượng đó theo yêu cầu tại **mục 4**. Chỉ được hoãn thông báo nếu nhu cầu được ghi nhận về [Bảo toàn chứng cứ](core_05_band_oversight.md#evidence-preservation) hoặc an toàn biện minh cho việc hoãn, và chỉ trong khoảng thời gian giới hạn, xác định trước. Thông báo là điều khiến hồ sơ vị thế có thể bị tranh nghị: đối tượng không biết hồ sơ tồn tại thì không thể khiếu nại hoặc sửa hồ sơ.
+- Khi mở hồ sơ vị thế về một đối tượng, phải thông báo cho đối tượng đó theo yêu cầu tại **mục 4**. Chỉ được hoãn thông báo nếu nhu cầu được ghi nhận về [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#evidence-preservation) hoặc an toàn biện minh cho việc hoãn, và chỉ trong khoảng thời gian giới hạn, xác định trước. Thông báo là điều khiến hồ sơ vị thế có thể bị tranh nghị: đối tượng không biết hồ sơ tồn tại thì không thể khiếu nại hoặc sửa hồ sơ.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -675,7 +675,7 @@ Các công cụ đó phải giữ cho những trường bắt buộc theo **§4.
   - [§4.4](#44-versioning) (*quản lý phiên bản*);
   - [§2.7](#27-forum-boundary) (*diễn đàn có thể mở, cập nhật, sửa chữa hoặc hủy bỏ hồ sơ*);
   - [Các Chương Hai đến Bốn](core_02_definition_structure.md) (*hồ sơ, xác minh và khả năng truy nguyên*);
-  - [Bảo toàn bằng chứng](core_05_band_oversight.md#evidence-preservation) (*chuỗi lưu giữ bằng chứng*).
+  - [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#evidence-preservation) (*chuỗi lưu giữ bằng chứng*).
 - Trụ cột của Tứ trụ: **trách nhiệm giải trình** (một tác nhân được nêu tên chịu trách nhiệm về mọi mục ghi); **giám sát** (không bên nào tự xác minh tuyên bố của mình). Mục tiêu chính: **Hưng thịnh** và **Liên tục**.
 - Đọc cùng:
   - [Chương Năm *Điều lệ Hệ thống*](../../core_05.040_band_continuity.md#system-charter) (5.040) và
@@ -738,7 +738,7 @@ Mọi việc mở, sửa, cho hết hạn hoặc thay thế một hồ sơ đị
 
 Mọi hồ sơ địa vị đều có một [**đơn vị lưu giữ hồ sơ**](../../core_05.035_band_accountability.md#record-custodian) được nêu tên, có trách nhiệm lưu giữ hồ sơ địa vị, kiểm soát việc lập phiên bản theo **§4.4**, công bố lộ trình phản biện theo **§4.1** và chịu trách nhiệm về tính liên tục của hồ sơ địa vị. Đây là một chỗ riêng biệt với thẩm quyền mở hồ sơ ([§5.1 Phân chia nhiệm vụ](#51-separation-of-duties)).
 
-- **Không được để gián đoạn việc lưu giữ:** Khi đơn vị lưu giữ bị giải thể, có xung đột lợi ích hoặc bị thay thế, quyền lưu giữ cùng toàn bộ dấu vết kiểm toán được chuyển theo [Bảo toàn bằng chứng](core_05_band_oversight.md#evidence-preservation) cho bên kế nhiệm được Điều lệ Hệ thống, Điều lệ Thể chế hoặc chỉ định dự phòng nêu tên; nếu không có bên nào được nêu tên, chuyển cho Đơn vị lưu giữ hồ sơ dự phòng (**CF-15.415 §9** (*Đơn vị lưu giữ hồ sơ dự phòng*)).
+- **Không được để gián đoạn việc lưu giữ:** Khi đơn vị lưu giữ bị giải thể, có xung đột lợi ích hoặc bị thay thế, quyền lưu giữ cùng toàn bộ dấu vết kiểm toán được chuyển theo [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#evidence-preservation) cho bên kế nhiệm được Điều lệ Hệ thống, Điều lệ Thể chế hoặc chỉ định dự phòng nêu tên; nếu không có bên nào được nêu tên, chuyển cho Đơn vị lưu giữ hồ sơ dự phòng (**CF-15.415 §9** (*Đơn vị lưu giữ hồ sơ dự phòng*)).
 - **Nếu Đơn vị lưu giữ hồ sơ dự phòng không thể hành động:** Diễn đàn giám sát theo **§2.7** lưu giữ hồ sơ địa vị hoặc chỉ định một đơn vị lưu giữ đáp ứng các phép thử tại trường 10 của **CI-8.205 §6** (*Nội dung, rà soát và mẫu thành lập Điều lệ Hệ thống và Điều lệ Thể chế*). Đối tượng, người khiếu nại hoặc người phản biện có thể ngay lập tức đưa hồ sơ địa vị đến diễn đàn đó; diễn đàn lưu giữ hồ sơ địa vị hoặc chỉ định đơn vị lưu giữ hồ sơ không xét phản biện hồ sơ ấy.
 - **Một hồ sơ hay toàn bộ kho hồ sơ:** Khi chỉ một hồ sơ địa vị có xung đột, chỉ chuyển hồ sơ địa vị đó (xem *Đơn vị lưu giữ có xung đột đối với một hồ sơ địa vị duy nhất* bên dưới); khi chính đơn vị lưu giữ chấm dứt hoạt động hoặc không thể tiếp tục, toàn bộ hồ sơ địa vị mà đơn vị đó lưu giữ được chuyển cùng dấu vết của chúng.
 
@@ -783,7 +783,7 @@ Xung đột lợi ích khác nhau tùy theo đối tượng, vì vậy quy tắc
 
 - **Đơn vị lưu giữ bị loại trừ:** Đơn vị lưu giữ bị loại trừ:
   - **Ghi nhật ký:** yêu cầu và xung đột trên hồ sơ địa vị theo mục *Ghi nhận có quy thuộc* bên dưới.
-  - **Bảo toàn:** hồ sơ địa vị và bằng chứng của hồ sơ ở trạng thái không thay đổi theo [Bảo toàn bằng chứng](core_05_band_oversight.md#evidence-preservation).
+  - **Bảo toàn:** hồ sơ địa vị và bằng chứng của hồ sơ ở trạng thái không thay đổi theo [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#evidence-preservation).
   - **Duy trì:** lộ trình phản biện đã công bố.
   - **Không ghi nhận:** bất kỳ phiên bản mới nào của hồ sơ địa vị trong thời gian còn xung đột.
 - **Chuyển quyền lưu giữ đến đâu:** Quyền lưu giữ hồ sơ địa vị đó, cùng toàn bộ dấu vết kiểm toán, được chuyển cho:
@@ -950,12 +950,12 @@ Không nội dung nào trong số này bắt buộc phải có hồ sơ địa v
   - [§2.2](#22-silence-is-the-default) (*tác nhân đã xác minh; thông báo cho đối tượng*);
   - [§4.1](#41-minimum-record-contents) (*nội dung tối thiểu; trạng thái rà soát*);
   - [§4.4](#44-versioning) (*quản lý phiên bản*);
-  - [Bảo toàn bằng chứng](core_05_band_oversight.md#evidence-preservation) (*chuỗi lưu giữ bằng chứng*).
+  - [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#evidence-preservation) (*chuỗi lưu giữ bằng chứng*).
 - Trụ cột của Tứ trụ: **trách nhiệm giải trình** (một tác nhân được nêu tên chịu trách nhiệm về mọi mục ghi); **giám sát** (không bên nào tự xác minh tuyên bố của mình). Mục tiêu chính: **Hưng thịnh** và **Liên tục**.
 - Đọc cùng:
   - [Chương Bốn §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*tiêu chuẩn bằng chứng mà chỗ xác minh áp dụng cho tường trình của người ghi và của các bên*);
-  - [Thiện chí](../../core_05.035_band_accountability.md#good-faith) (*giả định về sự thẳng thắn, không phải độ chính xác*);
-  - [Khả năng phản biện](../../core_05.035_band_accountability.md#contestability) và
+  - [Thiện chí](../../definitions/truth_and_publication.md#good-faith) (*giả định về sự thẳng thắn, không phải độ chính xác*);
+  - [Khả năng phản biện](../../definitions/accountability_and_redress.md#contestability) và
   - [Điều XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*mọi phản biện được nêu trên hồ sơ địa vị đều được ghi nhật ký và chuyển tuyến trước khi nộp bất kỳ tài liệu nào*);
   - [Chương Mười Lăm §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*phản biện hồ sơ địa vị khi được đưa ra diễn đàn*);
   - [Chương Mười Lăm §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*các thời hạn theo cấp mà quyền lưu giữ không thể kéo dài*) và
@@ -978,7 +978,7 @@ Tường trình hồi tố của người ghi trước đây được cân nhắ
 - **Ủng hộ, bác bỏ, đồng ý:** Sự ủng hộ của người ghi trước đây tự nó không xác minh đóng góp; việc họ bác bỏ tự nó không phủ nhận đóng góp; họ đồng ý với đối tượng hoặc người phản biện cũng không tự quyết định điều gì.
 - **Khả năng liên lạc:** Việc có thể hoặc không thể liên lạc với người ghi trước đây không đóng băng cũng không hoàn tất hồ sơ địa vị: nếu không thể liên lạc với người đó, hồ sơ địa vị ghi nhận điều này rồi tiếp tục dựa trên tài liệu còn lại đã xác minh.
 - **Ai quyết định trọng lượng:** Việc tường trình của người ghi có trọng lượng ra sao là vấn đề theo các Chương Hai đến Bốn dành cho chỗ xác minh, không phải vấn đề lưu giữ.
-- **Thiện chí và độ chính xác:** Thẩm quyền xác minh xem xét tường trình của người ghi theo [Thiện chí](../../core_05.035_band_accountability.md#good-faith) nếu không có dấu hiệu ngược lại; nhưng thiện chí liên quan đến sự thẳng thắn, không phải độ chính xác. Độ chính xác được xác lập bằng đối chiếu theo [Chương Bốn §5 Tiêu chuẩn Bằng chứng Tuân thủ](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **Thiện chí và độ chính xác:** Thẩm quyền xác minh xem xét tường trình của người ghi theo [Thiện chí](../../definitions/truth_and_publication.md#good-faith) nếu không có dấu hiệu ngược lại; nhưng thiện chí liên quan đến sự thẳng thắn, không phải độ chính xác. Độ chính xác được xác lập bằng đối chiếu theo [Chương Bốn §5 Tiêu chuẩn Bằng chứng Tuân thủ](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **Tường trình được đối chiếu:** Tường trình phù hợp với nhật ký lập cùng thời điểm, phiên bản trước, kiểm toán hoặc xác nhận độc lập có trọng lượng theo các tài liệu đó.
 - **Tường trình đứng một mình:** Tường trình đứng một mình là lời xác nhận và tự nó không đáp ứng gánh nặng chứng minh. Vì mục đích này, tường trình từ người khiếu nại, đối tượng, người phản biện hoặc cơ quan trong tuyến kiểm soát của họ là lời tự xác nhận.
 - **Tường trình giải thích thiếu sót:** Khi tường trình giải thích *vì sao* hồ sơ địa vị được giữ nguyên — ví dụ người ghi trước đây cho biết một mục bị bỏ qua vì chưa được xác minh — thì đó là bằng chứng về trạng thái của hồ sơ vào thời điểm ấy và về điều gì khi đó chưa được xác minh; tường trình không quyết định sự kiện bị bỏ qua đã được xác minh kể từ đó hay chưa; chỗ xác minh quyết định việc đó dựa trên tài liệu hiện có.
@@ -1005,8 +1005,8 @@ Mọi thay đổi trên hồ sơ địa vị đều để lại dấu vết theo
 
 Phản biện được xử lý theo các điều khoản sau kể từ thời điểm nhận được:
 
-- **Trạng thái, không phải tạm đình chỉ:** [*Đang bị phản biện*](../../core_05.035_band_accountability.md#under-challenge) là một trạng thái, không phải lệnh tạm đình chỉ: hồ sơ địa vị vẫn có thể được kiểm tra, các phiên bản trước vẫn được giữ nguyên; việc dựa vào phiên bản bị phản biện để tạo hiệu ứng theo Chương Mười Ba chỉ tạm dừng khi chỗ phản biện hoặc diễn đàn ra lệnh.
-- **Ghi nhật ký, đặt trạng thái, thông báo, chuyển tuyến:** [Khả năng phản biện](../../core_05.035_band_accountability.md#contestability) không chỉ bắt đầu khi vụ việc đến diễn đàn. Khi một bên bị ảnh hưởng tranh chấp hồ sơ địa vị, một phiên bản hoặc hiệu ứng được tuyên bố từ hồ sơ — với đơn vị lưu giữ, thẩm quyền mở hồ sơ hoặc bất kỳ cơ quan nào của thể chế — đơn vị lưu giữ phải thực hiện ngay khi nhận:
+- **Trạng thái, không phải tạm đình chỉ:** [*Đang bị phản biện*](../../definitions/accountability_and_redress.md#under-challenge) là một trạng thái, không phải lệnh tạm đình chỉ: hồ sơ địa vị vẫn có thể được kiểm tra, các phiên bản trước vẫn được giữ nguyên; việc dựa vào phiên bản bị phản biện để tạo hiệu ứng theo Chương Mười Ba chỉ tạm dừng khi chỗ phản biện hoặc diễn đàn ra lệnh.
+- **Ghi nhật ký, đặt trạng thái, thông báo, chuyển tuyến:** [Khả năng phản biện](../../definitions/accountability_and_redress.md#contestability) không chỉ bắt đầu khi vụ việc đến diễn đàn. Khi một bên bị ảnh hưởng tranh chấp hồ sơ địa vị, một phiên bản hoặc hiệu ứng được tuyên bố từ hồ sơ — với đơn vị lưu giữ, thẩm quyền mở hồ sơ hoặc bất kỳ cơ quan nào của thể chế — đơn vị lưu giữ phải thực hiện ngay khi nhận:
   - **Ghi nhật ký:** ghi phản biện trên hồ sơ địa vị theo mục *Mục ghi có quy thuộc* ở trên;
   - **Đặt trạng thái:** đặt trạng thái rà soát theo **§4.1** là *đang bị phản biện*;
   - **Thông báo:** báo cho đối tượng và mọi người khiếu nại; và

@@ -29,7 +29,7 @@ from ch5_paths import CH5_ALL, CH5_INDEX as CH5_PART_A, CH5_BANDS, CH5_APEX
 
 from heading_anchor_href import normalize_href
 
-HEADING_RE = re.compile(r"^(#{4,5})\s+(.+)$")
+HEADING_RE = re.compile(r"^(#{3,5})\s+(.+)$")
 ANCHOR_RE = re.compile(r'<a id="([^"]+)"></a>')
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 DIR_ROW_RE = re.compile(r"^-\s+\[([^\]]+)\]\(([^)]+)\)\s*$")
@@ -156,6 +156,13 @@ def href_for(file_name: str, anchor: str | None, label: str) -> str:
     return f"{file_name}#{fragment}"
 
 
+def is_definition(prefix: str, lines: list[str], idx: int) -> bool:
+    """Member and independent IDs identify entries. Some group titles are also indexed."""
+    return bool(re.fullmatch(r"Def\.[OPACI](?:-I\d+|(?:-S)?\d+\.\d+)", prefix)
+                or (re.fullmatch(r"Def\.[OPACI]-S\d+", prefix)
+                    and "<!-- directory entry -->" in lines[idx+1:idx+3]))
+
+
 def collect_entries_and_clusters(root: Path) -> tuple[list[Entry], list[ClusterHead]]:
     entries: list[Entry] = []
     clusters: list[ClusterHead] = []
@@ -174,27 +181,16 @@ def collect_entries_and_clusters(root: Path) -> tuple[list[Entry], list[ClusterH
             if label.startswith("In plain terms:"):
                 continue
 
-            if depth == 4:
-                numbered = re.match(r"(Def\.[OPACI]\d+)\s+(.+)", label)
-                if numbered:
-                    display = f"{numbered.group(1)} {numbered.group(2).strip()}"
-                    clusters.append(
-                        ClusterHead(
-                            label=display,
-                            href=href_for(
-                                file_name, previous_entry_anchor(lines, idx), display
-                            ),
-                            file=file_name,
-                            line=idx + 1,
-                        )
-                    )
-                    continue
-                body = body_until_next_heading(lines, idx, 4)
-            elif depth == 5:
-                body = body_until_next_heading(lines, idx, 5)
-            else:
+            prefix, _, name = label.partition(" ")
+            if re.fullmatch(r"Def\.[OPACI]\d+", prefix):
+                clusters.append(ClusterHead(label=label, href=href_for(
+                    file_name, previous_entry_anchor(lines, idx), label),
+                    file=file_name, line=idx+1))
                 continue
-
+            if not is_definition(prefix, lines, idx):
+                continue
+            label = name
+            body = body_until_next_heading(lines, idx, depth)
             if owns_oec(body):
                 entries.append(
                     Entry(
@@ -304,7 +300,7 @@ def collect_cluster_members(root: Path) -> list[ClusterMember]:
         in_roster = False
         for idx, raw in enumerate(lines):
             stripped = raw.strip()
-            heading = re.match(r"^####\s+(Def\.[OPACI]\d+\s+.+)$", stripped)
+            heading = re.match(r"^###\s+(Def\.[OPACI]\d+\s+.+)$", stripped)
             if heading:
                 owner = heading.group(1)
                 in_roster = False
@@ -325,7 +321,9 @@ def collect_cluster_members(root: Path) -> list[ClusterMember]:
                 continue
             if in_roster and stripped.startswith("- "):
                 for label, href in LINK_RE.findall(stripped):
-                    target = chapter_five_member_target(href)
+                    from posixpath import dirname, join, normpath
+                    full = file_name + href if href.startswith("#") else normpath(join(dirname(file_name), href))
+                    target = chapter_five_member_target(full)
                     if target:
                         members.append(
                             ClusterMember(

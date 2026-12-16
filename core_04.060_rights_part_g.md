@@ -94,22 +94,22 @@ flowchart TB
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity**;
   - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*) for preserving challenge rights and justice constraints;
-  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional),
-  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
-  - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture) in
+  - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional),
+  - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) in
   - **Chapter Three**.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture) · [O](subcore_03.075_band_continuity_3.md#anti-capture) · [M](subcore_03.075_band_continuity_3.md#anti-capture-a) · [A](subcore_03.075_band_continuity_3.md#anti-capture-a) · [C](subcore_03.075_band_continuity_3.md#anti-capture-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
+- [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [O](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [O](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [M](definitions/capture_and_resistance.md#anti-capture-a) · [A](definitions/capture_and_resistance.md#anti-capture-a) · [C](definitions/capture_and_resistance.md#anti-capture-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -155,10 +155,10 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
-- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+- [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [O](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -204,9 +204,9 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
 
 </details>
 
@@ -237,10 +237,10 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -278,9 +278,9 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -298,7 +298,7 @@ This Article sets out the grounds for removing panelists, their periodic revalid
 
 ### Article XXXII: Constitutional Evolution and Non-Entrenchment
 
-<strong><span style="color: #2563eb;">Definition:</span></strong> [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
+<strong><span style="color: #2563eb;">Definition:</span></strong> [Governance](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
 
 *In plain terms: **Article XXXII** (*Constitutional Evolution and Non-Entrenchment*) is the no-permanent-lock-in floor for how we govern ourselves. Rules for who decides, how sentients participate, how votes are weighted, and how money flows must keep proving they still serve the Constitution — they cannot freeze in place just because they are old, familiar, or convenient for those already in power. When the Constitution itself evolves, that change must happen in the open, with stated reasons — not through emergency shortcuts or hidden implementation tricks. Review must speed up when capture, exclusion, or failure signals show up.*
 
@@ -334,9 +334,9 @@ Governance rules, participation mechanisms, weighting models, and funding struct
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
-- [Stakeholder](subcore_03.090_band_participation.md#stakeholder) · [O](subcore_03.090_band_participation.md#stakeholder) · [M](subcore_03.090_band_participation.md#stakeholder-a) · [A](subcore_03.090_band_participation.md#stakeholder-a) · [C](subcore_03.090_band_participation.md#stakeholder-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
 
 </details>
 
@@ -375,9 +375,9 @@ Material governance and allocation mechanisms must be revalidated on published s
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -401,7 +401,7 @@ Evolution of constitutional systems must remain observable, auditable, and conte
 
 ### Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining
 
-<strong><span style="color: #2563eb;">Definition:</span></strong> [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) · [O](subcore_03.075_band_continuity.md#adoption-transition) · [M](subcore_03.075_band_continuity.md#adoption-transition-a) · [A](subcore_03.075_band_continuity.md#adoption-transition-a) · [C](subcore_03.075_band_continuity.md#adoption-transition-c)
+<strong><span style="color: #2563eb;">Definition:</span></strong> [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
 
 *In plain terms: **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) is the moving-day floor. Nobody can run a full set of Rights Floors on day one, because a right is only as real as the forums, oversight, trained staff, and public habits that enforce it, and those have to be built. So when a community shifts from legacy systems to constitutional operation, this Article asks for two different things. What the adopter must **not do** — make things worse, start new violations, destroy possible minds, hide the gap — binds from the start. What it must **deliver** — access, review, remedy — becomes enforceable step by step, scope by scope, as the institutions and culture that enforce it are verified ready. The Rights Floors are the fixed target the whole way, and the gap to them is measured, published, and shrinking on a dated path. Temporary Adoption Transition powers must stay temporary and shrink as constitutional institutions mature; if an Adoption Transition stalls, there must be a lawful off-ramp and traceable reset rather than indefinite limbo.*
 
@@ -412,7 +412,7 @@ This Article states **constitutional floors** for Adoption Transition governance
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake) — the greater the impact, dependence, and risk, the stronger each duty must be:
 
-- **Participation:** affected stakeholders get a real voice at each Adoption Transition phase — including the chance to see and comment on the [Adoption Transition gate criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) (the published tests a phase must pass before the plan moves on) before they are adopted, to see the evidence that they were met, and to challenge an Adoption Transition gate decision; the chance to contest seizures or restrictions made during the Adoption Transition; and input when interim powers that touch rights or standing are renewed.
+- **Participation:** affected stakeholders get a real voice at each Adoption Transition phase — including the chance to see and comment on the [Adoption Transition gate criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) (the published tests a phase must pass before the plan moves on) before they are adopted, to see the evidence that they were met, and to challenge an Adoption Transition gate decision; the chance to contest seizures or restrictions made during the Adoption Transition; and input when interim powers that touch rights or standing are renewed.
 - **Oversight:** Adoption Transition must stay watchable and checkable — gates met and documented, interim authority independently reviewed, progress measured by shrinking interim scope, maturing constitutional operation, and verified Rights-Floor attainment, records auditable, and reasons published for delays, rollbacks, or baseline resets.
 - **Accountability:** those running the Adoption Transition must answer for using it as cover — self-created delay, convenience shortcuts, pretextual enforcement, governance vacuum, lock-in after failed milestones, or quietly lowering constitutional floors through implementation misalignment.
 - **Timeliness:** interim powers carry real expiry dates; the longer they run and the more rights they touch, the harder reauthorization must be; and stalled Adoption Transitions need lawful off-ramps before temporary limbo hardens into the new normal.
@@ -497,11 +497,11 @@ These Articles state the operative floors:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-- [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) · [O](subcore_03.075_band_continuity_2.md#wellbeing) · [M](subcore_03.075_band_continuity_2.md#wellbeing-a) · [A](subcore_03.075_band_continuity_2.md#wellbeing-a) · [C](subcore_03.075_band_continuity_2.md#wellbeing-c)
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) · [O](subcore_03.085_band_oversight.md#evidence-preservation) · [M](subcore_03.085_band_oversight.md#evidence-preservation-a) · [A](subcore_03.085_band_oversight.md#evidence-preservation-a) · [C](subcore_03.085_band_oversight.md#evidence-preservation-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/safety_resilience_emergency.md#wellbeing-a) · [A](definitions/safety_resilience_emergency.md#wellbeing-a) · [C](definitions/safety_resilience_emergency.md#wellbeing-c)
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -516,7 +516,7 @@ These Articles state the operative floors:
 
 *In plain terms: Adoption Transitions move forward by meeting published, verified gates — never by clocks or political pressure — and one live public Adoption Transition Record tracks the whole handoff until the Adoption Charter settles the steady state.*
 
-Adoption Transition plans must be phased and reviewable. An [**Adoption Transition gate**](subcore_03.085_band_oversight.md#adoption-transition-gate) is the checkpoint between two phases, or before the plan widens the scope of adoption, and [**Adoption Transition gate criteria**](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) are the specific, measurable conditions the plan publishes in advance that must be shown met, on verified evidence, before the Adoption Transition gate opens.
+Adoption Transition plans must be phased and reviewable. An [**Adoption Transition gate**](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) is the checkpoint between two phases, or before the plan widens the scope of adoption, and [**Adoption Transition gate criteria**](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) are the specific, measurable conditions the plan publishes in advance that must be shown met, on verified evidence, before the Adoption Transition gate opens.
 
 **The plan and the Adoption Transition Record:**
 
@@ -524,7 +524,7 @@ Adoption Transition plans must be phased and reviewable. An [**Adoption Transiti
   - It must not rest on elapsed time, convenience, or political pressure alone.
   - The criteria, the evidence that they were met, and the gate decision are published. Affected stakeholders may comment on the criteria before adoption and challenge the decision.
   - Criteria content, owner assignment, and verification artifacts are governed by [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*) and [**CS-4.350 §3**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-3-gate-criteria-and-advancement-rules) (*Gate Criteria and Advancement Rules*).
-- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) from the day its adopting document takes effect, publishes it, and keeps it current. It holds the plan, each gate's criteria, result, and evidence, the Rights-Floor attainment ledger, the accountable owners, interim authority, and any off-ramps this Article requires, so that one published document shows the whole transition. It also carries, marked provisional, the entries the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) will settle ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)): the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
+- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) from the day its adopting document takes effect, publishes it, and keeps it current. It holds the plan, each gate's criteria, result, and evidence, the Rights-Floor attainment ledger, the accountable owners, interim authority, and any off-ramps this Article requires, so that one published document shows the whole transition. It also carries, marked provisional, the entries the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) will settle ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)): the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
   - **Final gate:** The adopter does not pass the gate into the steady-state phase, and that phase does not begin, until the Adoption Charter is published with the provisional entries confirmed or replaced.
   - **Closing:** When the steady-state phase begins, the Adoption Transition Record is closed and archived with its full history. Closing it does not erase or hide any entry.
   - **Provisional means provisional:** a provisional entry is never presented as settled.
@@ -542,8 +542,8 @@ Adoption Transition plans must be phased and reviewable. An [**Adoption Transiti
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) · [O](subcore_03.075_band_continuity.md#adoption-transition) · [M](subcore_03.075_band_continuity.md#adoption-transition-a) · [A](subcore_03.075_band_continuity.md#adoption-transition-a) · [C](subcore_03.075_band_continuity.md#adoption-transition-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -577,7 +577,7 @@ The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Right
 
 **Staffing during the transition:**
 
-- **Provisional competency clearances:** Until an adopter can test a role's full [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar), it may issue a provisional [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) for that role on verified legacy credentials or demonstrated competence, so that essential roles are not left empty. Every provisional clearance:
+- **Provisional competency clearances:** Until an adopter can test a role's full [Competency Bar](definitions/standing.md#defa32-competency-bar), it may issue a provisional [Competency Clearance](definitions/standing.md#defa33-competency-clearance) for that role on verified legacy credentials or demonstrated competence, so that essential roles are not left empty. Every provisional clearance:
   - **ends on a date:** it carries a published expiry date tied to the Adoption Transition plan and the reauthorization discipline of **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*);
   - **says what it is:** it is marked provisional on the official record and is never presented as a full clearance;
   - **converts only after a bridging check:** it becomes a full clearance only when the holder passes a bridging check on the constitutional duties the legacy training did not test; and
@@ -598,8 +598,8 @@ The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Right
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -642,8 +642,8 @@ Each Adoption Transition plan must carry a dated, independently measured **Right
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+- [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -680,9 +680,9 @@ If an existing system or derived entity that was already running when adoption t
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -722,9 +722,9 @@ This Article sets out the limits on Adoption Transition authority and its reauth
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
 
 </details>
 
@@ -748,7 +748,7 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
   Failed or degraded Adoption Transition states must not become a new baseline by persistence alone. Predefined failure conditions, fallback Adoption Transition pathways, partial rollback criteria, and re-baselining procedures are governed by [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*) and **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
 - **Material baseline reset:** A material baseline reset updates Adoption Transition milestones, risk assumptions, ownership, and operating plans when gates fail or the Adoption Transition stalls. It requires constitutionally valid authority and documented public reasons. It must preserve **Rights-Floor minimums** and must not substitute for the rules for lawfully changing the Constitution. It may move dates, owners, and resources. It may not lower the target floor, replace the starting measure with a more favorable one, or erase recorded gaps; a starting measure may be corrected only for documented measurement error, with the original retained and the correction published.
 - **Verification-health precondition:** Resetting or continuing on a revised Adoption Transition baseline is non-compliant where either of these is structurally unreliable:
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); or
+  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); or
   - the standing pipeline under [Chapters Fourteen through Twenty-One](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
 
   The indicators are listed in the implementation text for this subarticle (the Rights-Floor attainment ledger, and failure handling, off-ramps, and re-baselining). Where either is unreliable, repair of verification and measurement machinery takes priority over cosmetic replanning.
@@ -777,11 +777,11 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) · [O](subcore_03.075_band_continuity.md#asset-remediation) · [M](subcore_03.075_band_continuity.md#asset-remediation-a) · [A](subcore_03.075_band_continuity.md#asset-remediation-a) · [C](subcore_03.075_band_continuity.md#asset-remediation-c)
-- [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) · [O](subcore_03.090_band_participation.md#substantive-fairness) · [M](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#substantive-fairness-constitutional-c)
-- [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/reopening_and_review.md#asset-remediation-a) · [A](definitions/reopening_and_review.md#asset-remediation-a) · [C](definitions/reopening_and_review.md#asset-remediation-c)
+- [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -797,7 +797,7 @@ This Article sets out the floors for remediating non-compliant property and syst
 
 **Asset Remediation and its safeguards:**
 
-- **Adoption Transition-scoped Asset Remediation:** A **documented Adoption Transition plan** under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) may authorize accelerated [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) of **materially non-compliant** systems or property during the Adoption Transition only, under the safeguards below.
+- **Adoption Transition-scoped Asset Remediation:** A **documented Adoption Transition plan** under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) may authorize accelerated [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) of **materially non-compliant** systems or property during the Adoption Transition only, under the safeguards below.
 
   Scope, allowed measures, and procedure are set out in the implementation text listed for this subarticle.
 - **Required safeguards:** Any Adoption Transition-scoped deprivation or incentive program must satisfy:
@@ -806,7 +806,7 @@ This Article sets out the floors for remediating non-compliant property and syst
   - safeguards against **discriminatory**, **pretextual**, or **selective** enforcement under:
     - **Article V-B** (*Cross-System Fairness and Sustainability*);
     - **Article VI-C** (*Nondiscrimination*); and
-    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
+    - [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 - **Restrictive-effect rule:** A deprivation or restriction whose primary effect exceeds Asset Remediation, restitution, preservation, or forward protection triggers **Article XXIX-B** (*Restriction Floors*).
 - **Destructive disposition floor:** Adoption Transition may quarantine or hold property to stop harm — but taking something away for good, destroying it, or wiping out a sentient's economic stake is a much higher bar. It requires:
   - stronger documented reasons;
@@ -837,10 +837,10 @@ This Article sets out the floors for remediating non-compliant property and syst
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-- [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) · [O](subcore_03.075_band_continuity.md#asset-remediation) · [M](subcore_03.075_band_continuity.md#asset-remediation-a) · [A](subcore_03.075_band_continuity.md#asset-remediation-a) · [C](subcore_03.075_band_continuity.md#asset-remediation-c)
-- [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) · [O](subcore_03.090_band_participation.md#substantive-fairness) · [M](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#substantive-fairness-constitutional-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/reopening_and_review.md#asset-remediation-a) · [A](definitions/reopening_and_review.md#asset-remediation-a) · [C](definitions/reopening_and_review.md#asset-remediation-c)
+- [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
 
 </details>
 

@@ -23,20 +23,20 @@
 
 - [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुपात में **भागीदारी**, **निगरानी**, **जवाबदेही** और **समयबद्धता**
 - [दो संवैधानिक उद्देश्य](core_00_preamble.md#two-constitutional-aims) — [उत्कर्ष](core_00_preamble.md#flourishing) और [निरंतरता](core_00_preamble.md#continuity) (संवैधानिक **निरंतरता उद्देश्य**, जो कॉर्पस में अन्यत्र प्रयुक्त प्रचालनात्मक या प्रोटोकॉल निरंतरता से अलग है)
-- [भौतिक दाँव](core_00_preamble.md#material-stake) — चतुष्टय के दायित्वों के लिए प्रभाव, निर्भरता और जोखिम के अनुपात का निर्धारण; इसे एकीकृत भौतिकता ([भौतिकता](../../core_05.050_band_oversight.md#materiality)) और नीचे दी गई अध्याय पाँच की प्रविष्टियों के साथ पढ़ें
+- [भौतिक दाँव](core_00_preamble.md#material-stake) — चतुष्टय के दायित्वों के लिए प्रभाव, निर्भरता और जोखिम के अनुपात का निर्धारण; इसे एकीकृत भौतिकता ([भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality)) और नीचे दी गई अध्याय पाँच की प्रविष्टियों के साथ पढ़ें
 
 **अध्याय पाँच की प्रतिनिधि परिभाषाएँ** (O/M/A/C की संतुष्टि — जहाँ सार्थक रूप से प्रासंगिक हो, अध्याय दो से चार के अंतर्गत अनुरेखण करें):
 
 - [कल्याण](../../core_05.040_band_continuity.md#wellbeing) (उत्कर्ष उद्देश्य)
-- [निगरानी](../../core_05.020_apex_oversight_leg.md#oversight), [जवाबदेही](core_05_apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../core_05.035_band_accountability.md#contestability), [शासन](../../core_05.035_band_accountability.md#governance), [वर्गीकरण-अनुपाती शासन](core_05_band_oversight.md#वरगकरण-सकल-शसन)
-- [भौतिक](core_05_band_oversight.md#ततवक), [भौतिक प्रभाव](core_05_band_oversight.md#ततवक-परभव), [भौतिक जोखिम](core_05_band_oversight.md#ततवक-जखम), [भौतिकता](../../core_05.050_band_oversight.md#materiality) (विजेट इसे **भौतिकता** नाम देते हैं), [प्रणालीगत भौतिकता](../../core_05.040_band_continuity.md#systemic-materiality) — समूह: [भौतिकता, प्रभाव, जोखिम और प्रतिनिधि-माप की अखंडता](core_05_band_oversight.md#ततवकत-परभव-जखम-और-सथनपनन-अखडत)
+- [निगरानी](../../definitions/apex_oversight_leg.md#oversight), [जवाबदेही](definitions/apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability), [शासन](../../core_05.035_band_accountability.md#governance), [वर्गीकरण-अनुपाती शासन](definitions/materiality_and_scrutiny.md#वरगकरण-सकल-शसन)
+- [भौतिक](definitions/materiality_and_scrutiny.md#ततवक), [भौतिक प्रभाव](definitions/materiality_and_scrutiny.md#ततवक-परभव), [भौतिक जोखिम](definitions/materiality_and_scrutiny.md#ततवक-जखम), [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality) (विजेट इसे **भौतिकता** नाम देते हैं), [प्रणालीगत भौतिकता](../../core_05.040_band_continuity.md#systemic-materiality) — समूह: [भौतिकता, प्रभाव, जोखिम और प्रतिनिधि-माप की अखंडता](definitions/materiality_and_scrutiny.md#ततवकत-परभव-जखम-और-सथनपनन-अखडत)
 
 **अध्याय पाँच §3 के प्रमुख आश्रित समूह** (संयुक्त-आह्वान समूह — जहाँ सार्थक रूप से प्रासंगिक हो, अध्याय दो से चार के साथ पढ़ें):
 
-- [हितधारक की स्थिति और भार](../../core_05.055_band_participation.md#stakeholder-status-and-weight) (हितधारक-प्रणाली भागीदारी स्तर)
-- [संवैधानिक अनुबंध स्तर](core_05_band_integrative.md#सवधनक-अनबध-परत) और [शासन संरचना, निगरानी, निर्भरता, विकेंद्रीकरण, संकेंद्रण, बाज़ार संरचना और निर्गमन-पथ की अखंडता](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
-- [कॉर्पस और प्राधिकार-क्रम](core_05_band_integrative.md#defi1-सगरह-और-परधकर-ढर)
-- [जवाबदेही, चुनौती-योग्यता और सामूहिक जवाबदेही की विफलता](core_05_apex_accountability_leg.md#accountability)
+- [हितधारक की स्थिति और भार](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) (हितधारक-प्रणाली भागीदारी स्तर)
+- [संवैधानिक अनुबंध स्तर](definitions/corpus_and_authority.md#सवधनक-अनबध-परत) और [शासन संरचना, निगरानी, निर्भरता, विकेंद्रीकरण, संकेंद्रण, बाज़ार संरचना और निर्गमन-पथ की अखंडता](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
+- [कॉर्पस और प्राधिकार-क्रम](definitions/corpus_and_authority.md#defi1-सगरह-और-परधकर-ढर)
+- [जवाबदेही, चुनौती-योग्यता और सामूहिक जवाबदेही की विफलता](definitions/apex_accountability_leg.md#accountability)
 
 **CJS-3** (*प्रचालनात्मक समूह-पुस्तकालय (oDef)*) — अलग-अलग कार्यान्वयनों में संयुक्त प्रचालनात्मक पदों के लिए समूह-दिशासूचक; इसे इस अध्याय के चतुष्टय, उद्देश्यों और भौतिक-दाँव के अनुपात के साथ पढ़ें:
 
@@ -53,7 +53,7 @@
 
 - **जब सिद्धांत टकराते हैं** ([§13 संवैधानिक टकराव समाधान प्रक्रिया](#13-सवधनक-टकरव-समधन-परकरय)): सुरक्षा और सत्य पहले आते हैं, और हर अन्य समझौते में चतुष्टय को आसान समाधान पाने के लिए कमज़ोर करने के बजाय सुरक्षित रखना होगा।
 - **जब किसी मूल्य को उसकी सीमा से आगे धकेला जाता है** ([§14 पूर्ण अधिभावी शक्ति पर निषेध](#14-prohibition-on-absolute-override)): किसी मूल्य, और न ही किसी उद्देश्य, का उपयोग किसी पक्ष को भौतिक दाँव की अपेक्षा से नीचे खोखला करने के लिए किया जा सकता है।
-- **जब संविधान पढ़ा या लागू किया जाता है** ([§15 संवैधानिक व्याख्या](#15-constitutional-interpretation)): उसी कृत्य का नया नाम देना, उसे बाँटना या दूसरे मार्ग से भेजना किसी आवश्यकता से बचने का उपाय नहीं हो सकता; अस्पष्टता की व्याख्या [पूर्णतम संरक्षणकारी प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) के पक्ष में की जाएगी।
+- **जब संविधान पढ़ा या लागू किया जाता है** ([§15 संवैधानिक व्याख्या](#15-constitutional-interpretation)): उसी कृत्य का नया नाम देना, उसे बाँटना या दूसरे मार्ग से भेजना किसी आवश्यकता से बचने का उपाय नहीं हो सकता; अस्पष्टता की व्याख्या [पूर्णतम संरक्षणकारी प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) के पक्ष में की जाएगी।
 
 **भाग B में प्रत्येक पक्ष का स्थान।** हर अनुभाग का Trace उन सभी पक्षों को सूचीबद्ध करता है जिनसे वह जुड़ता है। यह तालिका मुख्य स्थान बताती है।
 
@@ -81,7 +81,7 @@
 
 - इसके साथ पढ़ें: [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — प्रक्रिया, प्रकटीकरण, संवैधानिक टकराव के निपटारे और उपचार में भागीदारी, निगरानी, जवाबदेही और समयबद्धता; [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुपात में निर्धारण।
 - पूर्ववर्ती सिद्धांत: [3. आधारभूत उद्देश्य: कल्याण](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [4. सुरक्षा](core_01_a_values_principles.md#4-safety-harm-constraint), [5. सत्य](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), [6. विश्वास](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [7. स्वतंत्रता (सीमित अभिकरण)](core_01_a_values_principles.md#7-freedom-bounded-agency), और [§16. संरक्षकत्व विस्तार से](core_01_c_stewardship_capacity_principles.md#16-उततरदयतव-क-वसतर)।
-- अनुवर्ती: [13.2.1 ज्ञान-संबंधी अखंडता का संरक्षण](#1321-जञन-सबध-अखडत-क-सरकषण), [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record), [अंतरिम डिफ़ॉल्ट स्थिति](#default-interim-posture), और [14. पूर्ण अधिभावी शक्ति पर निषेध](#14-prohibition-on-absolute-override)।
+- अनुवर्ती: [13.2.1 ज्ञान-संबंधी अखंडता का संरक्षण](#1321-जञन-सबध-अखडत-क-सरकषण), [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record), [अंतरिम डिफ़ॉल्ट स्थिति](#default-interim-posture), और [14. पूर्ण अधिभावी शक्ति पर निषेध](#14-prohibition-on-absolute-override)।
 - [अध्याय छह: आधारभूत अधिकार](core_06_rights_part_a.md#अधयय-छह-आधरभत-अधकर) में अनुच्छेदों के पार होने वाले टकरावों को नियंत्रित करता है।
   - इसे [अनुच्छेद XXIV: संवैधानिक व्याख्या, समीक्षा और नियंत्रण-कब्ज़ा-विरोधी सुरक्षा उपाय](core_06_rights_part_d.md#अनचछद-xxv-सवधनक-वयखय-समकष-और-कबज-वरध-सरकष) और [अनुच्छेद XX: सत्यापित उल्लंघन के बाद न्याय](core_06_rights_part_d.md#article-xx-justice-after-verified-violation) के साथ पढ़ें।
   - समीक्षा, आपातस्थिति या संवैधानिक टकराव से जुड़े प्रश्न उठने पर इसे लागू करें।
@@ -91,11 +91,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [संवैधानिक टकराव](../../core_05.045_band_integrative.md#constitutional-collision) · [O](../../core_05.045_band_integrative.md#constitutional-collision) · [M](../../core_05.045_band_integrative.md#constitutional-collision-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-c)
-- [भागीदारी](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [निगरानी](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [समयबद्धता](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [O](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [M](core_05_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](core_05_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](core_05_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [संवैधानिक टकराव](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-c)
+- [भागीदारी](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [निगरानी](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [O](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [M](definitions/apex_timeliness_leg.md#timeliness-constitutional-m) · [A](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) · [C](definitions/apex_timeliness_leg.md#timeliness-constitutional-c)
 
 </details>
 
@@ -104,9 +104,9 @@
 *सरल शब्दों में: संवैधानिक टकराव होंगे—**सुरक्षा** और **सत्य** पहले आते हैं। उसके बाद सीमाएँ अनुपातिक, आवश्यक, हानि-न्यूनकारी और यथासंभव हल्की होनी चाहिए। सुविधा के लिए सत्य छिपाया नहीं जा सकता; सहूलियत के लिए निजता छीनी नहीं जा सकती; स्वतंत्रता पर सीमाएँ [§7.1 सीमा-अनुशासन](../../core_01.000_values_principles.md#71-limitation-discipline) के अनुसार होंगी। अधिकारों से जुड़े संवैधानिक टकरावों के लिए दस्तावेज़ित निर्णय-परीक्षण चाहिए; अनुपालन के बारे में झूठ बोलने वाले मेट्रिक्स मान्य नहीं। अल्पकालिक अनुकूलन [अध्याय नौ §3.3 समय-संगति बाधा](../../core_09.000_system_alignment_certification_evaluation.md#33-time-consistency-constraint) के तहत मूल्यांकन में सफल नहीं हो सकता। **§13.1** (*मुख्य संतुलन सिद्धांत*) से **§13.3** (*टालने योग्य बोझ का न्यूनीकरण*) तक संतुलन नियम, प्रकटीकरण और निजता की सीमाएँ तथा संवैधानिक टकराव प्रक्रिया दी गई है।*
 
 भाग B तीन स्थितियों में चतुष्टय को अक्षुण्ण रखता है:
-- **[संवैधानिक टकराव](../../core_05.045_band_integrative.md#constitutional-collision) (यह अनुभाग):** किसी भी पक्ष को कमज़ोर किए बिना उनका समाधान करता है।
+- **[संवैधानिक टकराव](../../definitions/interpretation_and_compliance.md#constitutional-collision) (यह अनुभाग):** किसी भी पक्ष को कमज़ोर किए बिना उनका समाधान करता है।
 - **अतिक्रमण ([§14 पूर्ण अधिभावी शक्ति पर निषेध](#14-prohibition-on-absolute-override)):** किसी एक मूल्य—किसी भी उद्देश्य सहित—को दूसरों पर हावी होने या किसी पक्ष को भौतिक दाँव की अपेक्षा से नीचे खोखला करने से रोकता है।
-- **पठन और अनुप्रयोग ([§15 संवैधानिक व्याख्या](#15-constitutional-interpretation)):** किसी आवश्यकता से बचने के लिए उसी कृत्य का नाम बदलने, उसे बाँटने या दूसरे मार्ग से भेजने पर रोक लगाता है और अस्पष्टता की व्याख्या [पूर्णतम संरक्षणकारी प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) के पक्ष में करता है।
+- **पठन और अनुप्रयोग ([§15 संवैधानिक व्याख्या](#15-constitutional-interpretation)):** किसी आवश्यकता से बचने के लिए उसी कृत्य का नाम बदलने, उसे बाँटने या दूसरे मार्ग से भेजने पर रोक लगाता है और अस्पष्टता की व्याख्या [पूर्णतम संरक्षणकारी प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) के पक्ष में करता है।
 
 जब मूल्य या प्रतिबंध परस्पर टकराते हैं:
 - **प्राथमिकता:** जहाँ टकराव का समाधान उन्हें उल्लंघित किए बिना संभव न हो, वहाँ **सुरक्षा** और **सत्य** को प्राथमिकता मिलती है।
@@ -167,8 +167,8 @@ flowchart TB
 
 *दायरा।* [§13.1 मूल समझौता सिद्धांत](#131-मल-समझत-सदधत) — समझौते के क्रम में आवश्यकता, हानि-न्यूनीकरण और हानि की परिभाषाएँ।
 
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [हानि का न्यूनीकरण (समझौते का चयन)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [हानि का न्यूनीकरण (समझौते का चयन)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [हानि](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 
 </details>
@@ -228,10 +228,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [व्यवहार्यता](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [स्वतंत्रता (सीमाबद्ध अभिकरण)](../../core_05.055_band_participation.md#freedom-bounded-agency) · [O](../../core_05.055_band_participation.md#freedom-bounded-agency) · [M](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [A](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [C](../../core_05.055_band_participation.md#freedom-bounded-agency-c)
-- [सार्थक अभिकरण](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [व्यवहार्यता](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [स्वतंत्रता (सीमाबद्ध अभिकरण)](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../definitions/agency_consent_expression.md#freedom-bounded-agency-c)
+- [सार्थक अभिकरण](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -254,7 +254,7 @@ flowchart TB
 - जहाँ अधिकारों पर भौतिक प्रभाव पड़ता हो वहाँ केवल लागत-बचत;
 - यह तथ्य कि प्रतिबंध पहले से लागू है।
 
-**दायरा।** यह उपखंड किसी भी संवैधानिक प्रतिबंध पर लागू होता है — केवल [§13.1.5 अधिकार-संघर्ष प्रक्रिया](#1315-rights-collision-decision-test) के अंतर्गत आने वाले संवैधानिक टकरावों पर नहीं। जहाँ किसी प्रतिबंध से [स्वतंत्रता (सीमाबद्ध अभिकरण)](../../core_05.055_band_participation.md#freedom-bounded-agency), [सार्थक अभिकरण](../../core_05.055_band_participation.md#meaningful-agency) या [सहमति](../../core_05.055_band_participation.md#consent) पर भौतिक भार पड़ता है, वहाँ आवश्यकता का प्रदर्शन उसी अनुपात में कठोर होना चाहिए।
+**दायरा।** यह उपखंड किसी भी संवैधानिक प्रतिबंध पर लागू होता है — केवल [§13.1.5 अधिकार-संघर्ष प्रक्रिया](#1315-rights-collision-decision-test) के अंतर्गत आने वाले संवैधानिक टकरावों पर नहीं। जहाँ किसी प्रतिबंध से [स्वतंत्रता (सीमाबद्ध अभिकरण)](../../definitions/agency_consent_expression.md#freedom-bounded-agency), [सार्थक अभिकरण](../../definitions/agency_consent_expression.md#meaningful-agency) या [सहमति](../../definitions/agency_consent_expression.md#consent) पर भौतिक भार पड़ता है, वहाँ आवश्यकता का प्रदर्शन उसी अनुपात में कठोर होना चाहिए।
 <a id="1312-harm-minimization"></a>
 ##### 13.1.2 हानि को न्यूनतम करना
 <details>
@@ -267,7 +267,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [हानि को न्यूनतम करना (समझौता चयन)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [हानि को न्यूनतम करना (समझौता चयन)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [हानि](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [पारिस्थितिक अखंडता](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [पारिस्थितिक पुनर्प्राप्ति क्षमता](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
@@ -320,7 +320,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [जोखिम](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [अपरिवर्तनीय हानि](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [अस्तित्वगत जोखिम](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
@@ -328,8 +328,8 @@ flowchart TB
 - [प्रणालीगत जड़बंदी](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [प्रतिवर्तनीयता](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [निर्भरता](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [निगरानी](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [निगरानी](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -337,13 +337,13 @@ flowchart TB
 
 *सरल शब्दों में: अनुपातिकता जाँचती है कि किसी प्रतिबंध का पैमाना उस हानि के पैमाने के अनुकूल है जिसे वह संबोधित करता है। आवश्यक और हानि-न्यूनकारी विकल्प भी विफल है यदि उसका दायरा, अवधि या तीव्रता वास्तविक दाँव के अनुपात में न हो। जोखिम जितना अधिक अपरिवर्तनीय, प्रणालीगत या निर्भरता-सृजक हो, औचित्य और जाँच उतनी ही मजबूत होनी चाहिए। शक्ति पर भी वही अपर्याप्त-शासन नियम लागू होता है: अधिकृत शक्ति या अधिक परिणामकारी भूमिका बढ़ने पर जवाबदेही और निगरानी बढ़नी चाहिए, घटनी नहीं।*
 
-संवैधानिक **मूल्यों** पर सीमाएँ — जिनमें **अध्याय छह** के अधिकार-न्यूनतम स्तर की सुरक्षा तथा [§13 संवैधानिक टकराव समाधान प्रक्रिया](#13-सवधनक-टकरव-समधन-परकरय) के तहत समझौते के अधीन अन्य सिद्धांत और सुरक्षा शामिल हैं — वैध रूप से संबोधित की जा रही **हानि** या **प्रणालीगत प्रभाव** की गंभीरता और संभावना के अनुपात में होनी चाहिए, और **अध्याय पाँच** में [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) के अनुरूप होनी चाहिए।
+संवैधानिक **मूल्यों** पर सीमाएँ — जिनमें **अध्याय छह** के अधिकार-न्यूनतम स्तर की सुरक्षा तथा [§13 संवैधानिक टकराव समाधान प्रक्रिया](#13-सवधनक-टकरव-समधन-परकरय) के तहत समझौते के अधीन अन्य सिद्धांत और सुरक्षा शामिल हैं — वैध रूप से संबोधित की जा रही **हानि** या **प्रणालीगत प्रभाव** की गंभीरता और संभावना के अनुपात में होनी चाहिए, और **अध्याय पाँच** में [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) के अनुरूप होनी चाहिए।
 
 **वर्गीकरण की न्यूनतम सीमा।** किसी भी प्रणाली का शासन उसके उच्चतम लागू वर्गीकरण द्वारा अपेक्षित स्तर से नीचे नहीं किया जा सकता। कोई निम्नतर प्रशासनिक लेबल उच्चतम लागू जोखिम, निर्भरता, अधिकार या प्रणालीगत-प्रभाव वर्गीकरण द्वारा अपेक्षित जाँच को कम नहीं कर सकता।
 
-**प्राधिकार के अनुपात में जवाबदेही।** आनुपातिकता उन लोगों के अपर्याप्त शासन को भी निषिद्ध करती है जिनके पास अधिकृत शक्ति, परिणामकारी भूमिका या संस्थागत प्रभाव अधिक है: उस प्राधिकार के साथ [जवाबदेही](core_05_apex_accountability_leg.md#accountability) और [निगरानी](core_05_apex_oversight_leg.md#oversight-constitutional) की तीव्रता बढ़नी चाहिए, घटनी नहीं।
+**प्राधिकार के अनुपात में जवाबदेही।** आनुपातिकता उन लोगों के अपर्याप्त शासन को भी निषिद्ध करती है जिनके पास अधिकृत शक्ति, परिणामकारी भूमिका या संस्थागत प्रभाव अधिक है: उस प्राधिकार के साथ [जवाबदेही](definitions/apex_accountability_leg.md#accountability) और [निगरानी](definitions/apex_oversight_leg.md#oversight-constitutional) की तीव्रता बढ़नी चाहिए, घटनी नहीं।
 
-**बढ़े हुए मानदंड।** जहाँ कार्रवाइयों से अपरिवर्तनीय हानि, प्रणालीगत जड़बंदी, अस्तित्वगत जोखिम या पारिस्थितिक पुनर्बहाली क्षमता के अपरिवर्तनीय ह्रास का जोखिम पैदा हो, वहाँ प्रणालियों को [बढ़ी हुई जाँच](../../core_05.050_band_oversight.md#heightened-scrutiny) तथा जहाँ संभव हो, औचित्य और प्रतिवर्तनीयता के बढ़े हुए मानदंड लागू करने चाहिए।
+**बढ़े हुए मानदंड।** जहाँ कार्रवाइयों से अपरिवर्तनीय हानि, प्रणालीगत जड़बंदी, अस्तित्वगत जोखिम या पारिस्थितिक पुनर्बहाली क्षमता के अपरिवर्तनीय ह्रास का जोखिम पैदा हो, वहाँ प्रणालियों को [बढ़ी हुई जाँच](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) तथा जहाँ संभव हो, औचित्य और प्रतिवर्तनीयता के बढ़े हुए मानदंड लागू करने चाहिए।
 
 **आगे की वृद्धि।** जहाँ वस्तुतः प्रासंगिक संकेतक लागू हों, वहाँ इन मानदंडों को और बढ़ाना होगा, जिनमें शामिल हैं:
 - अपरिवर्तनीयता का जोखिम
@@ -365,12 +365,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
 - [सुरक्षा (संवैधानिक बाध्यता)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [गरिमा और समान नैतिक हैसियत](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [O](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [M](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [A](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
+- [गरिमा और समान नैतिक हैसियत](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
 - [क्रूरता](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [हानि](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [अपरिवर्तनीय हानि](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -386,7 +386,7 @@ flowchart TB
 
 ###### गरिमा के सिद्धांत
 
-**गरिमा सिद्धांत** आगे आने वाले दो सिद्धांत हैं: [अधिकार-तल न्यूनतम सिद्धांत](#rights-floor-minimums-principle) और [अपमानजनक-प्रक्रिया-विरोधी सिद्धांत](#anti-degrading-process-principle)। दोनों मिलकर [गरिमा और समान नैतिक स्थिति](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) को पूर्ण न्यूनतम के रूप में लागू करते हैं: किसी sentient से स्थायी रूप से क्या नहीं छीना जा सकता और किसी प्रक्रिया में किसी sentient के साथ कैसा व्यवहार नहीं किया जा सकता। न्यूनतम जीवन-निर्वाह पहुँच तथा मूल चुनौती, समीक्षा और अपील अधिकार गरिमा सिद्धांतों में आते हैं, क्योंकि ये किसी को ऐसा व्यक्ति मानने की न्यूनतम शर्तें हैं जिसकी स्थिति मायने रखती है। समान स्थिति स्वयं और वे संरक्षित आधार जिन पर उसे नकारा नहीं जा सकता, [अनुच्छेद VI-A](../../core_06.005_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*गरिमा और समान नैतिक स्थिति*) में बताए गए हैं।
+**गरिमा सिद्धांत** आगे आने वाले दो सिद्धांत हैं: [अधिकार-तल न्यूनतम सिद्धांत](#rights-floor-minimums-principle) और [अपमानजनक-प्रक्रिया-विरोधी सिद्धांत](#anti-degrading-process-principle)। दोनों मिलकर [गरिमा और समान नैतिक स्थिति](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) को पूर्ण न्यूनतम के रूप में लागू करते हैं: किसी sentient से स्थायी रूप से क्या नहीं छीना जा सकता और किसी प्रक्रिया में किसी sentient के साथ कैसा व्यवहार नहीं किया जा सकता। न्यूनतम जीवन-निर्वाह पहुँच तथा मूल चुनौती, समीक्षा और अपील अधिकार गरिमा सिद्धांतों में आते हैं, क्योंकि ये किसी को ऐसा व्यक्ति मानने की न्यूनतम शर्तें हैं जिसकी स्थिति मायने रखती है। समान स्थिति स्वयं और वे संरक्षित आधार जिन पर उसे नकारा नहीं जा सकता, [अनुच्छेद VI-A](../../core_06.005_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*गरिमा और समान नैतिक स्थिति*) में बताए गए हैं।
 
 <a id="rights-floor-minimums-principle"></a>
 
@@ -421,7 +421,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) · [O](../../core_05.045_band_integrative.md#constitutional-collision-record) · [M](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-record-c)
+- [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-c)
 
 </details>
 
@@ -438,7 +438,7 @@ flowchart TB
 - **स्पष्ट अनुमति न हो तो अस्थायी:** प्रतिबंध अस्थायी होना चाहिए, जब तक कि कोई अधिक मजबूत अधिकार-आधार नियम टिकाऊ प्रतिबंध की स्पष्ट अनुमति न दे।
 - **बहाली का मार्ग:** जहाँ संभव हो, प्रतिबंध में बताई गई अवधि या समीक्षा की आवृत्ति के साथ साक्ष्य, बदली हुई परिस्थितियों या अपेक्षित परिणामों से देखे गए विचलन से जुड़ी बहाली, वापसी या पुनर्मूल्यांकन की शर्तें शामिल होनी चाहिए।
 <a id="1315-rights-collision-decision-test"></a>
-**संवैधानिक टकराव अभिलेख और पुनर्निर्माण-योग्यता।** जब संतुलन-क्रम (§13.1.1 (*आवश्यकता*) से §13.1.5 (*न्यूनतम-प्रतिबंधकारी, समय-सीमित और समीक्षा योग्य बाधा सिद्धांत*)) किसी महत्वपूर्ण प्रतिबंध या संवैधानिक टकराव पर लागू हो, तो समाधान में दस्तावेज़ित और लेखापरीक्षा योग्य [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) (संक्षिप्त **टकराव अभिलेख**) होना चाहिए, जो प्रभावित पक्षों और समीक्षकों को निर्णय समझने, चुनौती देने और स्वतंत्र रूप से पुनर्निर्मित करने के लिए पर्याप्त स्पष्ट हो। कम-से-कम, संवैधानिक टकराव अभिलेख में शामिल हों:
+**संवैधानिक टकराव अभिलेख और पुनर्निर्माण-योग्यता।** जब संतुलन-क्रम (§13.1.1 (*आवश्यकता*) से §13.1.5 (*न्यूनतम-प्रतिबंधकारी, समय-सीमित और समीक्षा योग्य बाधा सिद्धांत*)) किसी महत्वपूर्ण प्रतिबंध या संवैधानिक टकराव पर लागू हो, तो समाधान में दस्तावेज़ित और लेखापरीक्षा योग्य [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) (संक्षिप्त **टकराव अभिलेख**) होना चाहिए, जो प्रभावित पक्षों और समीक्षकों को निर्णय समझने, चुनौती देने और स्वतंत्र रूप से पुनर्निर्मित करने के लिए पर्याप्त स्पष्ट हो। कम-से-कम, संवैधानिक टकराव अभिलेख में शामिल हों:
 - **प्रवर्तक नियम और शर्तें:** जिस संवैधानिक प्रावधान पर भरोसा किया गया और वे महत्वपूर्ण तथ्य जिन्होंने उसे लागू किया।
 - **विचारित विकल्प:** भौतिक रूप से व्यवहार्य विकल्प, जिसमें कोई कार्रवाई न करना भी शामिल है, तथा अस्वीकार करने के स्पष्ट कारण — [§13.1.1 आवश्यकता](#1311-आवशयकत) की विकल्प-विश्लेषण अपेक्षा को पूरा करते हुए।
 - **साक्ष्य और अनिश्चितता का उपचार:** चुने गए विकल्प की आवश्यकता, हानि-प्रोफ़ाइल और आनुपातिकता का समर्थन करने वाला साक्ष्य, जिसमें यह भी शामिल हो कि अनिश्चितता से कैसे निपटा गया।
@@ -452,7 +452,7 @@ flowchart TB
 टकराव अभिलेख पर गोपनीयता की सीमाएँ [§13.2 ज्ञान-संबंधी प्रकटीकरण बाधाएँ](#132-जञन-सबध-परकटकरण-पर-समए) के अनुरूप होंगी। जहाँ पूर्ण सार्वजनिक प्रकटीकरण संभव न हो, वहाँ अधिकतम संभव आंशिक प्रकटीकरण और स्वतंत्र समीक्षक की पहुँच बनाए रखी जाएगी।
 
 <a id="default-interim-posture"></a>
-**संवैधानिक टकराव लंबित रहने के दौरान सामान्य अंतरिम स्थिति।** जब तक [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) की प्रक्रिया और [अनुच्छेद XXIV](core_06_rights_part_d.md#अनचछद-xxv-सवधनक-वयखय-समकष-और-कबज-वरध-सरकष) (*संवैधानिक व्याख्या, समीक्षा और कब्ज़ा-विरोधी सुरक्षा उपाय*) संवैधानिक टकराव का समाधान नहीं कर देते, तब तक अंतरिम स्थिति निश्चित रहेगी, ताकि कोई प्रबंधक मनमाना कदम उठाकर विजेता न गढ़ सके:
+**संवैधानिक टकराव लंबित रहने के दौरान सामान्य अंतरिम स्थिति।** जब तक [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) की प्रक्रिया और [अनुच्छेद XXIV](core_06_rights_part_d.md#अनचछद-xxv-सवधनक-वयखय-समकष-और-कबज-वरध-सरकष) (*संवैधानिक व्याख्या, समीक्षा और कब्ज़ा-विरोधी सुरक्षा उपाय*) संवैधानिक टकराव का समाधान नहीं कर देते, तब तक अंतरिम स्थिति निश्चित रहेगी, ताकि कोई प्रबंधक मनमाना कदम उठाकर विजेता न गढ़ सके:
 
 - **साक्ष्य सुरक्षित रखें:** मिटाकर, लीक करके या अपरिवर्तनीय रूप से प्रकाशित करके संवैधानिक टकराव को निष्प्रभावी न करें।
 - **अपरिवर्तनीय कदम रोकें** जो टकराती हुई व्याख्याओं में से किसी एक को अनुपलब्ध कर दें — यदि कोई कदम पूर्ववत नहीं किया जा सकता और उसे उठाने से संवैधानिक टकराव समाप्त, किसी एक पक्ष का तर्क निष्प्रभावी या व्याख्या पूरी होने से पहले विजेता निर्मित होता हो, तो वह कदम न उठाएँ।
@@ -477,14 +477,14 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [ज्ञान-संबंधी अखंडता](core_05_band_oversight.md#जञनममसय-अखडत) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [सत्य (संवैधानिक बाध्यता)](core_05_band_oversight.md#सतय-सवधनक-बधन) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [ज्ञान-संबंधी अखंडता](definitions/truth_and_publication.md#जञनममसय-अखडत) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#सतय-सवधनक-बधन) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [विश्वास](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [निजता (सूचनात्मक)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
-- [भौतिकता](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [पूर्वानुमेयता](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [पूर्वानुमेयता](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -505,14 +505,14 @@ flowchart TB
   - संस्थागत लाभ।
 - **विलंबित प्रकटीकरण** और **सीमित प्रकटीकरण** — केवल तभी अनुमत हैं जब:
   - [§13.2.1 ज्ञान-संबंधी अखंडता का संरक्षण](#1321-जञन-सबध-अखडत-क-सरकषण) की शर्तें पूरी हों;
-  - [आवश्यकता](../../core_05.035_band_accountability.md#necessity) और [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) पूरी हों; और
-  - अधिकतम संभव [ज्ञान-संबंधी अखंडता](core_05_band_oversight.md#जञनममसय-अखडत) बनाए रखी जाए।
+  - [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) पूरी हों; और
+  - अधिकतम संभव [ज्ञान-संबंधी अखंडता](definitions/truth_and_publication.md#जञनममसय-अखडत) बनाए रखी जाए।
 - [§13.2.3 निजता और सूचनात्मक आत्मनिर्णय](#1323-नजत-और-सचन-सबध-आतमनरणय) के अंतर्गत **निजता-संरक्षक प्रकटीकरण-सीमा**:
   - केवल [न्यूनतम-प्रतिबंधक, समय-सीमित और समीक्षा-योग्य बाध्यता सिद्धांत](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle) के अंतर्गत अनुमत है;
-  - जहाँ निजता का पारदर्शिता, लेखा-परीक्षा, सुरक्षा या जवाबदेही से टकराव हो, वहाँ संवैधानिक टकराव को [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) की आवश्यकताओं के अनुसार सुलझाएँ;
+  - जहाँ निजता का पारदर्शिता, लेखा-परीक्षा, सुरक्षा या जवाबदेही से टकराव हो, वहाँ संवैधानिक टकराव को [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) की आवश्यकताओं के अनुसार सुलझाएँ;
   - निजता स्वतः अधीनस्थ नहीं होती।
 
-किसी भी उचित सीमा को [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) के **निगरानी** पक्ष को संरक्षित अभिलेखों (जिसमें स्वयं उस सीमा के लिए [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) शामिल है), स्वतंत्र समीक्षा, सुरक्षित पहुँच, संपादन, विलंबित जारीकरण या तुलनीय सुरक्षा-उपायों के माध्यम से बनाए रखना होगा। यह सूचित [चुनौती-क्षमता](../../core_05.035_band_accountability.md#contestability) या लागू **अध्याय छह** के पारदर्शिता, लेखा-परीक्षा अथवा समीक्षा कर्तव्यों को विफल **नहीं** कर सकती, सिवाय वहाँ तक जहाँ [§13.2.1 ज्ञान-संबंधी अखंडता का संरक्षण](#1321-जञन-सबध-अखडत-क-सरकषण) स्पष्ट रूप से अनुमति देता है।
+किसी भी उचित सीमा को [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) के **निगरानी** पक्ष को संरक्षित अभिलेखों (जिसमें स्वयं उस सीमा के लिए [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) शामिल है), स्वतंत्र समीक्षा, सुरक्षित पहुँच, संपादन, विलंबित जारीकरण या तुलनीय सुरक्षा-उपायों के माध्यम से बनाए रखना होगा। यह सूचित [चुनौती-क्षमता](../../definitions/accountability_and_redress.md#contestability) या लागू **अध्याय छह** के पारदर्शिता, लेखा-परीक्षा अथवा समीक्षा कर्तव्यों को विफल **नहीं** कर सकती, सिवाय वहाँ तक जहाँ [§13.2.1 ज्ञान-संबंधी अखंडता का संरक्षण](#1321-जञन-सबध-अखडत-क-सरकषण) स्पष्ट रूप से अनुमति देता है।
 
 प्रकाशन, डेटा-पहुँच, विधि-प्रकटीकरण या प्रतिकृति-सामग्री पर सुरक्षा-संवेदनशील सीमाएँ यहाँ और [§5.1 विज्ञान-सूचित जाँच और निर्णय सहायता](../../core_01.000_values_principles.md#51-science-informed-inquiry-and-decision-support) के अधीन नियंत्रित हैं। ऐसी सीमाएँ प्रतिकूल साक्ष्य दबाने, सुरक्षा दोष छिपाने या दिखावटी सहमति गढ़ने का साधन **नहीं** बननी चाहिए।
 
@@ -532,12 +532,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [ज्ञान-संबंधी अखंडता](core_05_band_oversight.md#जञनममसय-अखडत) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [सत्य (संवैधानिक बाध्यता)](core_05_band_oversight.md#सतय-सवधनक-बधन) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [भौतिकता](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [पूर्वानुमेयता](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ज्ञान-संबंधी अखंडता](definitions/truth_and_publication.md#जञनममसय-अखडत) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#सतय-सवधनक-बधन) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [पूर्वानुमेयता](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -569,8 +569,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
 - [विश्वास](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
-- [सत्य (संवैधानिक बाध्यता)](core_05_band_oversight.md#सतय-सवधनक-बधन) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [ज्ञान-संबंधी अखंडता](core_05_band_oversight.md#जञनममसय-अखडत) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#सतय-सवधनक-बधन) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ज्ञान-संबंधी अखंडता](definitions/truth_and_publication.md#जञनममसय-अखडत) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -586,9 +586,9 @@ flowchart TB
 
 - साथ में पढ़ें: [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — **भागीदारी** पक्ष (निजता अभिव्यक्ति और संगठन की स्वतंत्रता का आधार है); **निरीक्षण** पक्ष (निजता में दखल स्वयं लेखापरीक्षण योग्य होना चाहिए); **जवाबदेही** पक्ष (जहाँ निजता पारदर्शिता, लेखापरीक्षण, सुरक्षा या जवाबदेही से टकराती है, वहाँ संवैधानिक टकराव का निपटारा दस्तावेज़ित संवैधानिक टकराव अभिलेख पर किया जाता है, निजता को अधीन मानकर नहीं); [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुसार माप।
 - पूर्ववर्ती: सिद्धांत: [7. स्वतंत्रता (सीमाबद्ध कर्तृत्व)](core_01_a_values_principles.md#7-freedom-bounded-agency), [4 सुरक्षा](core_01_a_values_principles.md#4-safety-harm-constraint), [5 सत्य](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), और [§13.2 ज्ञानमीमांसात्मक प्रकटीकरण सीमाएँ](#132-जञन-सबध-परकटकरण-पर-समए)।
-- अनुवर्ती: [**Def.C3** निजता (सूचनात्मक) — समकक्ष-स्तरीय समूह-शीर्ष](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head), जिसमें [निजता (सूचनात्मक)](../../core_05.040_band_continuity.md#privacy-informational), [संरक्षित आंतरिक-अवस्था सीमा](../../core_05.040_band_continuity.md#protected-internal-state-boundary), और [निगरानी सीमा](../../core_05.040_band_continuity.md#surveillance-boundary) शामिल हैं।
+- अनुवर्ती: [**Def.C2** निजता (सूचनात्मक) — समकक्ष-स्तरीय समूह-शीर्ष](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head), जिसमें [निजता (सूचनात्मक)](../../core_05.040_band_continuity.md#privacy-informational), [संरक्षित आंतरिक-अवस्था सीमा](../../core_05.040_band_continuity.md#protected-internal-state-boundary), और [निगरानी सीमा](../../core_05.040_band_continuity.md#surveillance-boundary) शामिल हैं।
 - अनुवर्ती: [अनुच्छेद VII-A](core_06_rights_part_b.md#अनचछद-vii-a-शरर-क-आतम-सवमतव) (*शरीर पर स्वामित्व*); [अनुच्छेद VII-B](core_06_rights_part_b.md#अनचछद-vii-b-मन-क-आतम-सवमतव) (*मन पर स्वामित्व*); [अनुच्छेद IX](core_06_rights_part_b.md#अनचछद-ix-छव-अनभवजनय-डट-और-परकशन-अधकर) (*रूप-साम्य, अनुभवात्मक डेटा और प्रकाशन अधिकार*); [अनुच्छेद X-A](core_06_rights_part_b.md#अनचछद-x-a-करततव-और-हरफर-स-सवततरत) (*कर्तृत्व और हेरफेर से स्वतंत्रता*); [अनुच्छेद XIV-A](core_06_rights_part_c.md#अनचछद-xiv-a-सरकष-खफय-और-गपत-शकत-क-समए) (*सुरक्षा, गुप्तचर और गुप्त शक्ति पर सीमाएँ*)।
-- साथ में पढ़ें: [§13.1.5 न्यूनतम-प्रतिबंधक, समय-सीमित और समीक्षायोग्य बाधा सिद्धांत](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle); जहाँ निजता पारदर्शिता, लेखापरीक्षण, सुरक्षा या अन्य संवैधानिक हितों से टकराती है, वहाँ [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record)।
+- साथ में पढ़ें: [§13.1.5 न्यूनतम-प्रतिबंधक, समय-सीमित और समीक्षायोग्य बाधा सिद्धांत](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle); जहाँ निजता पारदर्शिता, लेखापरीक्षण, सुरक्षा या अन्य संवैधानिक हितों से टकराती है, वहाँ [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)।
 
 </details>
 
@@ -598,15 +598,15 @@ flowchart TB
 - [निजता (सूचनात्मक)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [संरक्षित आंतरिक-अवस्था सीमा](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [निगरानी सीमा](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
-- [सहमति](../../core_05.055_band_participation.md#consent) · [O](../../core_05.055_band_participation.md#consent) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [सहमति](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
 <br>
 
-*सरल शब्दों में: निजता संवैधानिक रूप से भारित हित है — केवल प्रकटीकरण का अभाव नहीं। प्रणालियाँ आवश्यकता और आनुपातिकता से उचित ठहराई गई सीमा से अधिक व्यक्तिगत और संबंधपरक जानकारी एकत्र, अनुमानित, समेकित, सुरक्षित या उपयोग नहीं कर सकतीं। जहाँ निजता पारदर्शिता, लेखापरीक्षण, सुरक्षा या जवाबदेही के दायित्वों से टकराती है, वहाँ संवैधानिक टकराव का निपटारा [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) की अपेक्षाओं के तहत होता है, निजता को स्वतः अधीन मानकर नहीं। ऐसी निगरानी जो कर्तृत्व, संगठन या अभिव्यक्ति को दबाती है, उसे किसी भी अन्य अधिकार-प्रतिबंध की तरह आवश्यकता और न्यूनतम-प्रतिबंधक अनुशासन पूरा करना होगा।*
+*सरल शब्दों में: निजता संवैधानिक रूप से भारित हित है — केवल प्रकटीकरण का अभाव नहीं। प्रणालियाँ आवश्यकता और आनुपातिकता से उचित ठहराई गई सीमा से अधिक व्यक्तिगत और संबंधपरक जानकारी एकत्र, अनुमानित, समेकित, सुरक्षित या उपयोग नहीं कर सकतीं। जहाँ निजता पारदर्शिता, लेखापरीक्षण, सुरक्षा या जवाबदेही के दायित्वों से टकराती है, वहाँ संवैधानिक टकराव का निपटारा [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) की अपेक्षाओं के तहत होता है, निजता को स्वतः अधीन मानकर नहीं। ऐसी निगरानी जो कर्तृत्व, संगठन या अभिव्यक्ति को दबाती है, उसे किसी भी अन्य अधिकार-प्रतिबंध की तरह आवश्यकता और न्यूनतम-प्रतिबंधक अनुशासन पूरा करना होगा।*
 
 **निजता एक संवैधानिक हित के रूप में।** निजता — जिसमें सूचनात्मक निजता, स्थानिक और संबंधपरक निजता, तथा अनुचित निगरानी से स्वतंत्रता शामिल है — संवैधानिक रूप से भारित हित है, जो **स्वतंत्रता** ([§7 स्वतंत्रता (सीमाबद्ध कर्तृत्व)](core_01_a_values_principles.md#7-freedom-bounded-agency)), **गरिमा** ([अनुच्छेद VI-A](core_06_rights_part_b.md#अनचछद-vi-a-गरम-और-समन-नतक-दरज) (*गरिमा और समान नैतिक प्रतिष्ठा*)), और सार्थक कर्तृत्व तथा दबाव-मुक्त भागीदारी की स्थितियों को सहारा देता है। इस खंड की संतुलन और संवैधानिक टकराव व्यवस्था में इसका स्वतंत्र संवैधानिक महत्व है।
 
@@ -623,7 +623,7 @@ flowchart TB
 **निगरानी और पर्यवेक्षण।** ऐसी निगरानी, अवलोकन, लॉगिंग और अनुमान प्रणालियाँ जो संवेदनक्षम प्राणियों के कर्तृत्व, संगठन या अभिव्यक्ति को भौतिक रूप से प्रभावित करती हैं, उन्हें [**न्यूनतम-प्रतिबंधक, समय-सीमित और समीक्षायोग्य बाधा सिद्धांत**](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle) पूरा करना होगा। निगरानी अंधाधुंध, गुप्त, अनिश्चित अवधि वाली, या ऐसी प्रणाली के उपयोग की शर्त नहीं हो सकती जिस पर संवेदनक्षम प्राणी निर्भर हों, यदि कोई हल्का तरीका काम कर सकता हो। यदि यह संवेदनक्षम प्राणियों को बोलने, एकत्र होने या इस संविधान द्वारा संरक्षित स्वतंत्रताओं का अन्यथा उपयोग करने से हतोत्साहित करती है, तो इसकी अनुमति नहीं है।
 
 **अन्य हितों के साथ संवैधानिक टकराव में निजता।** जहाँ निजता **सुरक्षा**, **सत्य**, पारदर्शिता और लेखापरीक्षण के कर्तव्यों, जवाबदेही के दायित्वों, या समान अथवा अधिक भार वाले किसी अन्य संवैधानिक हित से भौतिक रूप से टकराती है, वहाँ इसे सीमित किया जा सकता है।
-- ऐसे प्रतिबंधों को [संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) की अपेक्षाएँ पूरी करनी होंगी, जिनमें शामिल हैं:
+- ऐसे प्रतिबंधों को [संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) की अपेक्षाएँ पूरी करनी होंगी, जिनमें शामिल हैं:
   - दर्ज किए गए विकल्प;
   - न्यूनतम-प्रतिबंधक विकल्प का चयन;
   - समय-सीमित दायरा; और
@@ -642,15 +642,15 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- साथ में पढ़ें: [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — **निरीक्षण** पक्ष ([प्रॉक्सी विचलन](core_05_band_oversight.md#सथनपनन-सकत-वचलन) निरीक्षण-बैंड का पद है; जो माप अब अपने संवैधानिक उद्देश्य को नहीं दर्शाता, वह अनुपालन-दावे का आधार नहीं बन सकता); **जवाबदेही** पक्ष (सुधार के लिए दस्तावेज़ित उन्नयन और समीक्षा आवश्यक हैं); जहाँ भौतिक रूप से प्रासंगिक हो, [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुसार माप।
+- साथ में पढ़ें: [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — **निरीक्षण** पक्ष ([प्रॉक्सी विचलन](definitions/materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) निरीक्षण-बैंड का पद है; जो माप अब अपने संवैधानिक उद्देश्य को नहीं दर्शाता, वह अनुपालन-दावे का आधार नहीं बन सकता); **जवाबदेही** पक्ष (सुधार के लिए दस्तावेज़ित उन्नयन और समीक्षा आवश्यक हैं); जहाँ भौतिक रूप से प्रासंगिक हो, [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुसार माप।
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [प्रॉक्सी विचलन](core_05_band_oversight.md#सथनपनन-सकत-वचलन) · [O](core_05_band_oversight.md#सथनपनन-सकत-वचलन) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
-- [भौतिकता](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [प्रॉक्सी विचलन](definitions/materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) · [O](definitions/materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
+- [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -658,7 +658,7 @@ flowchart TB
 
 *सरल शब्दों में: जब कोई माप उस चीज़ से भटकता है जिसे मापने के लिए बनाया गया था, तो उस पर निर्भर रहना अनुपालन नहीं रहता। दस्तावेज़ित उन्नयन और समीक्षा के साथ आधिकारिक अभिलेख में विचलन सुधारा जाना चाहिए।*
 
-माप, स्कोर या चेकबॉक्स किसी वास्तविक चीज़ का केवल प्रतिनिधि होता है। यदि भौतिक रूप से प्रासंगिक साक्ष्य दिखाते हैं कि प्रतिनिधि अब उस चीज़ को नहीं माप रहा जिसे मापने के लिए बनाया गया था (जिसकी संविधान को वास्तव में परवाह है), तो उस पर आधारित अनुपालन-दावा मान्य नहीं होता। इस अंतर को [प्रॉक्सी विचलन](core_05_band_oversight.md#सथनपनन-सकत-वचलन) कहते हैं। समस्या ठीक होने तक दावा अमान्य रहता है।
+माप, स्कोर या चेकबॉक्स किसी वास्तविक चीज़ का केवल प्रतिनिधि होता है। यदि भौतिक रूप से प्रासंगिक साक्ष्य दिखाते हैं कि प्रतिनिधि अब उस चीज़ को नहीं माप रहा जिसे मापने के लिए बनाया गया था (जिसकी संविधान को वास्तव में परवाह है), तो उस पर आधारित अनुपालन-दावा मान्य नहीं होता। इस अंतर को [प्रॉक्सी विचलन](definitions/materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) कहते हैं। समस्या ठीक होने तक दावा अमान्य रहता है।
 
 सुधार तभी मान्य होगा जब वह अभिलेख में दर्ज हो:
 - **अनुसरणीय:** यह [अध्याय चार](core_04_burden_traceability_verification.md) के अनुसरणीयता नियमों और अध्याय पाँच की प्रॉक्सी परिभाषाओं का पालन करता है, ताकि कोई भी देख सके कि क्या गलत था और क्या बदला।
@@ -671,7 +671,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - पूर्ववर्ती: [§13.1 मूल व्यापार-विनिमय सिद्धांत](#131-मल-समझत-सदधत) (व्यापार-विनिमय क्रम पूरा होने के बाद लागू होता है); [§17 परिणामपरक संरक्षकता](core_01_c_stewardship_capacity_principles.md#17-परणमकर-उततरदयतव-उततरदय-क-भमक); [§9.2 संवैधानिक दक्षता](core_01_a_values_principles.md#92-सवधनक-दकषत)।
-- इसके साथ पढ़ें: संवैधानिक प्रदर्शन मापन परिवार (*संवैधानिक मापन के रूप में टाला जा सकने वाला भार*); [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — **भागीदारी** पक्ष (जो भार संवैधानिक रूप से आवश्यक नहीं है, वह [अर्थपूर्ण कर्तृत्व](../../core_05.055_band_participation.md#meaningful-agency) को सीमित करता है); **समयबद्धता** पक्ष (टाली जा सकने वाली देरी टाला जा सकने वाला भार है); **निरीक्षण** और **जवाबदेही** पक्ष (संवैधानिक रूप से आवश्यक बताया गया भार अध्याय चार के साक्ष्य और अनुरेखणीयता मानकों पर खरा उतरना चाहिए, ताकि उसकी जाँच और चुनौती दी जा सके); [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुसार मापन।
+- इसके साथ पढ़ें: संवैधानिक प्रदर्शन मापन परिवार (*संवैधानिक मापन के रूप में टाला जा सकने वाला भार*); [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — **भागीदारी** पक्ष (जो भार संवैधानिक रूप से आवश्यक नहीं है, वह [अर्थपूर्ण कर्तृत्व](../../definitions/agency_consent_expression.md#meaningful-agency) को सीमित करता है); **समयबद्धता** पक्ष (टाली जा सकने वाली देरी टाला जा सकने वाला भार है); **निरीक्षण** और **जवाबदेही** पक्ष (संवैधानिक रूप से आवश्यक बताया गया भार अध्याय चार के साक्ष्य और अनुरेखणीयता मानकों पर खरा उतरना चाहिए, ताकि उसकी जाँच और चुनौती दी जा सके); [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुसार मापन।
 - अनुवर्ती: [§19.1.3 संरक्षकता और संचालक अनुप्रयोग](core_01_c_stewardship_capacity_principles.md#1913-सरकषकतव-और-सचलक-पर-अनपरयग) (प्रोत्साहन अनावश्यक भार पैदा करने को पुरस्कृत नहीं करने चाहिए); [अनुच्छेद XXII: बोधगम्यता और जटिलता संरक्षकता](core_06_rights_part_d.md#article-xxii-comprehensibility-and-complexity-stewardship)।
 
 </details>
@@ -680,10 +680,10 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
 - [टाला जा सकने वाला भार](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 - [सुरक्षा (संवैधानिक बाध्यता)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [सत्य (संवैधानिक बाध्यता)](core_05_band_oversight.md#सतय-सवधनक-बधन) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#सतय-सवधनक-बधन) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -691,7 +691,7 @@ flowchart TB
 
 *सरल शब्दों में: जब कोई विकल्प सुरक्षा, सत्य, अधिकारों और §13.1 (*मूल व्यापार-विनिमय सिद्धांत*) के व्यापार-विनिमय नियमों को पूरा करता हो, तो वह विकल्प चुनें जो संवेदनशील प्राणियों का समय, ध्यान और प्रयास सबसे कम व्यर्थ करे। उन चरणों को सरल या हटाएँ जो संवैधानिक उद्देश्य पूरा नहीं करते। अधिकारों की रक्षा करने वाली प्रक्रिया व्यर्थ नहीं है — पर अनुचित लालफीताशाही है, और सुविधा या जड़ता उसे बनाए रखने का पर्याप्त आधार नहीं हो सकती।*
 
-जहाँ कई विकल्प सुरक्षा, सत्य, **अध्याय छह** के अधिकार-न्यूनतम स्तर, [§13.1 मूल व्यापार-विनिमय सिद्धांत](#131-मल-समझत-सदधत), [§13.2 ज्ञान-संबंधी प्रकटीकरण बाध्यताएँ](#132-जञन-सबध-परकटकरण-पर-समए), [§13.1.5 अधिकार-संघर्ष प्रक्रिया](#1315-rights-collision-decision-test), **और अन्य लागू** [संवैधानिक बाध्यताएँ](core_05_band_integrative.md#सवधनक-बधन) पूरी करते हों, वहाँ प्रणालियों को वह विकल्प प्राथमिकता देनी चाहिए जो संवेदनशील प्राणियों के समय, ध्यान, प्रयास, सामग्री, अवसंरचना और ऊर्जा पर **सबसे कम टाला जा सकने वाला भार** डालता हो।
+जहाँ कई विकल्प सुरक्षा, सत्य, **अध्याय छह** के अधिकार-न्यूनतम स्तर, [§13.1 मूल व्यापार-विनिमय सिद्धांत](#131-मल-समझत-सदधत), [§13.2 ज्ञान-संबंधी प्रकटीकरण बाध्यताएँ](#132-जञन-सबध-परकटकरण-पर-समए), [§13.1.5 अधिकार-संघर्ष प्रक्रिया](#1315-rights-collision-decision-test), **और अन्य लागू** [संवैधानिक बाध्यताएँ](definitions/corpus_and_authority.md#सवधनक-बधन) पूरी करते हों, वहाँ प्रणालियों को वह विकल्प प्राथमिकता देनी चाहिए जो संवेदनशील प्राणियों के समय, ध्यान, प्रयास, सामग्री, अवसंरचना और ऊर्जा पर **सबसे कम टाला जा सकने वाला भार** डालता हो।
 
 जहाँ टाले जा सकने वाले भार को चरणों को सरल, समेकित, स्वचालित या स्पष्ट करके, अथवा अनावश्यक चरण हटाकर सुधारा जा सकता हो, वहाँ वही सुधार पसंदीदा उपाय होगा, जब तक कि उससे सुरक्षा, सत्य, अधिकार-न्यूनतम स्तर की रक्षा, लेखापरीक्षण-योग्यता, चुनौती-क्षमता, सम्यक् प्रक्रिया या पूर्वव्यापी समीक्षा भौतिक रूप से कमजोर न हो।
 
@@ -701,10 +701,10 @@ flowchart TB
 
 यह अनुभाग:
 - **केवल उन्हीं** विकल्पों के समूह के भीतर काम करता है जो पहले से सुरक्षा, सत्य, अधिकार-न्यूनतम स्तर और §13.1 (*मूल व्यापार-विनिमय सिद्धांत*) के व्यापार-विनिमय सिद्धांतों को पूरा करते हैं। यह उन सुरक्षाओं को कमजोर करके भार घटाने की अनुमति **नहीं** देता।
-- [संवैधानिक संघर्ष अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) की आवश्यकताओं में **सबसे कम प्रतिबंधकारी प्रभावी चयन** के साथ जुड़ता है। जहाँ यह अनुभाग लागू होता है, चुनी गई कार्रवाई सबसे कम प्रतिबंधकारी और सबसे कम भार डालने वाला प्रभावी विकल्प, दोनों होनी चाहिए।
+- [संवैधानिक संघर्ष अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) की आवश्यकताओं में **सबसे कम प्रतिबंधकारी प्रभावी चयन** के साथ जुड़ता है। जहाँ यह अनुभाग लागू होता है, चुनी गई कार्रवाई सबसे कम प्रतिबंधकारी और सबसे कम भार डालने वाला प्रभावी विकल्प, दोनों होनी चाहिए।
 - संवैधानिक लाभ से जाँच योग्य संबंध के बिना अति-प्रक्रिया, अति-प्रतिबंध और अति-भार को संवैधानिक दोष मानता है। **अध्याय ग्यारह** के तहत ऐसे दोषों की समीक्षा की जा सकती है और परिणामों तक परिभाषाओं की अनुरेखण-योग्यता पर **अध्याय चार** के नियमों से उन्हें सुधारा जा सकता है।
 
-यह दावा कि कोई दिया गया भार संवैधानिक रूप से आवश्यक है, उसे **अध्याय चार** की साक्ष्य और अनुरेखणीयता आवश्यकताएँ पूरी करनी होंगी। सुविधा, संस्थागत जड़ता, परंपरा या पसंद अकेले ऐसे भार को बनाए रखने के लिए पर्याप्त नहीं हैं जिसका किसी संवैधानिक परिणाम से जाँचने योग्य संबंध न हो; यह [संवैधानिक संघर्ष अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record) की आवश्यकताओं के अनुरूप है।
+यह दावा कि कोई दिया गया भार संवैधानिक रूप से आवश्यक है, उसे **अध्याय चार** की साक्ष्य और अनुरेखणीयता आवश्यकताएँ पूरी करनी होंगी। सुविधा, संस्थागत जड़ता, परंपरा या पसंद अकेले ऐसे भार को बनाए रखने के लिए पर्याप्त नहीं हैं जिसका किसी संवैधानिक परिणाम से जाँचने योग्य संबंध न हो; यह [संवैधानिक संघर्ष अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) की आवश्यकताओं के अनुरूप है।
 
 जहाँ प्रोत्साहन संरचनाएँ संरक्षकों या संचालकों को प्रभावित करती हैं, यह अनुभाग [§19.1.3 संरक्षकता और संचालक अनुप्रयोग](core_01_c_stewardship_capacity_principles.md#1913-सरकषकतव-और-सचलक-पर-अनपरयग) को सुदृढ़ करता है। संरक्षकता संबंधी प्रोत्साहनों को अनावश्यक भार पैदा करने के लिए पुरस्कृत नहीं करना चाहिए, ठीक वैसे ही जैसे उन्हें केवल कच्चे उत्पादन के लिए पुरस्कृत नहीं करना चाहिए।
 <a id="14-prohibition-on-absolute-override"></a>
@@ -725,11 +725,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [भौतिकता](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [हानि न्यूनीकरण (समझौते का चयन)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
-- [प्रॉक्सी विचलन](core_05_band_oversight.md#सथनपनन-सकत-वचलन) · [O](core_05_band_oversight.md#सथनपनन-सकत-वचलन) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [हानि न्यूनीकरण (समझौते का चयन)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [प्रॉक्सी विचलन](definitions/materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) · [O](definitions/materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 
 </details>
 
@@ -752,7 +752,7 @@ flowchart TB
 - अनुवर्ती: [§15.1 संवैधानिक अपवंचन-निषेध सिद्धांत](#151-constitutional-no-bypass-principle) ([§15.1.1](#1511-वभजन-वरध-सदधत)), [§15.2 परिभाषात्मक स्तर और अपेक्षित अनुशासन](#152-परभषतमक-सतर-और-आवशयक-अनशसन), [§15.3 अस्पष्टता का समाधान](#153-असपषटत-क-समधन), [§15.4 संवैधानिक अर्थ-संघर्ष समाधान](#154-सवधनक-अरथ-सघरष-क-समधन) ([§15.4.1](#1541-एककत-पठन) · [§15.4.2](#1542-अतम-उपय-क-आतरक-पदनकरम) · [§15.4.3](#1543-समवशन-परत) · [§15.4.4](#1544-सयकत-रप-स-लग-समवषट-दयतव-क-सयकत-परत)); [3. आधारभूत उद्देश्य: कल्याण](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) से [20. एकीकृत अनुप्रयोग](core_01_c_stewardship_capacity_principles.md#20-एककत-अनपरयग) तक; संवैधानिक टकराव प्रक्रिया के लिए [13. संवैधानिक टकराव समाधान प्रक्रिया](#13-सवधनक-टकरव-समधन-परकरय); अधिकारों के संकुचन-विरुद्ध डिफ़ॉल्ट के लिए [अध्याय छह: आधारभूत अधिकार](core_06_rights_part_a.md#अधयय-छह-आधरभत-अधकर)।
 - साथ पढ़ें: [अध्याय दो से चार](core_02_definition_structure.md) और [अध्याय पाँच](core_05__definitions_home.md#अधयय-पच-आधरभत-परभषए) — इस अध्याय के हर पद के लिए व्याख्यात्मक और साक्ष्य संबंधी स्तर।
 - साथ पढ़ें: [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) और [दो संवैधानिक लक्ष्य](core_00_preamble.md#two-constitutional-aims) — एकीकृत-मूल्य ढाँचे की व्याख्यात्मक पृष्ठभूमि; जहाँ भौतिक रूप से प्रासंगिक हो, वहाँ [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुसार अनुपात निर्धारण।
-- साथ पढ़ें: [प्राधिकार-क्रम और आंतरिक पदानुक्रम](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) (*स्रोत-स्तर की स्थिति*); [अध्याय सत्रह](../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*अभिरक्षा, संस्करण, अंगीकरण-प्रारूप — संघर्ष-क्रम का दूसरा स्थान नहीं*); [अध्याय पंद्रह](core_13_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity) और [अध्याय पंद्रह](../../core_16.000_expansion_supremacy.md#chapter-sixteen-expansion-supremacy-and-external-legal-orders) (*[§15.4 संवैधानिक अर्थ-संघर्ष समाधान](#154-सवधनक-अरथ-सघरष-क-समधन) के अंतर्गत गैर-पश्चगमन और अंगीकारकर्ता-पदानुक्रम की कसौटियाँ*)।
+- साथ पढ़ें: [प्राधिकार-क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) (*स्रोत-स्तर की स्थिति*); [अध्याय सत्रह](../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*अभिरक्षा, संस्करण, अंगीकरण-प्रारूप — संघर्ष-क्रम का दूसरा स्थान नहीं*); [अध्याय पंद्रह](core_13_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity) और [अध्याय पंद्रह](../../core_16.000_expansion_supremacy.md#chapter-sixteen-expansion-supremacy-and-external-legal-orders) (*[§15.4 संवैधानिक अर्थ-संघर्ष समाधान](#154-सवधनक-अरथ-सघरष-क-समधन) के अंतर्गत गैर-पश्चगमन और अंगीकारकर्ता-पदानुक्रम की कसौटियाँ*)।
 - साथ पढ़ें: [अनुच्छेद XXIV: संवैधानिक व्याख्या, समीक्षा और अधिग्रहण-विरोधी सुरक्षा उपाय](core_06_rights_part_d.md#अनचछद-xxv-सवधनक-वयखय-समकष-और-कबज-वरध-सरकष) — संस्थागत व्याख्या-सुरक्षा के लिए (इस अनुभाग का विकल्प नहीं)।
 - साथ पढ़ें: [अध्याय आठ: कार्यात्मक स्वतंत्रता और कर्तव्यों का पृथक्करण](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties) — आसन-वास्तु का न्यूनतम मानक, जिसकी रक्षा [§15.1 संवैधानिक अपवंचन-निषेध सिद्धांत](#151-constitutional-no-bypass-principle) की अपवंचन-सूची करती है (यहाँ दोहराया नहीं गया)।
 
@@ -761,16 +761,16 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [कॉर्पस](core_05_band_integrative.md#सगरह) · [O](core_05_band_integrative.md#सगरह) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [प्राधिकार-क्रम और आंतरिक पदानुक्रम](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) · [O](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [कॉर्पस](definitions/corpus_and_authority.md#सगरह) · [O](definitions/corpus_and_authority.md#सगरह) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [प्राधिकार-क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) · [O](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
 <br>
 
-*सरल शब्दों में: इस संविधान को एक समग्र इकाई की तरह पढ़ें। अध्याय एक मूल्य और सीमाएँ बताता है, लेकिन इन शब्दों का अर्थ तभी है जब इन्हें अध्याय दो से पाँच के परिभाषा और साक्ष्य संबंधी नियमों के साथ पढ़ा जाए। यदि किसी अंश की एक से अधिक व्याख्याएँ संभव हों, तो वह व्याख्या चुनें जो संवेदनशील प्राणियों और संविधान की समग्रता की सर्वोत्तम रक्षा करती हो — स्थिरता, अपरिवर्तनीय हानि को न्यूनतम करने, सत्यनिष्ठ समझ और सार्थक स्वायत्तता को प्राथमिकता देते हुए — न कि वह व्याख्या जो केवल कागज़ पर सबसे अधिक प्रतिबंधात्मक हो ([अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness))। इस संविधान की स्पष्ट अनुमति के बिना अध्याय छह के अधिकारों को संकुचित नहीं किया जा सकता।*
+*सरल शब्दों में: इस संविधान को एक समग्र इकाई की तरह पढ़ें। अध्याय एक मूल्य और सीमाएँ बताता है, लेकिन इन शब्दों का अर्थ तभी है जब इन्हें अध्याय दो से पाँच के परिभाषा और साक्ष्य संबंधी नियमों के साथ पढ़ा जाए। यदि किसी अंश की एक से अधिक व्याख्याएँ संभव हों, तो वह व्याख्या चुनें जो संवेदनशील प्राणियों और संविधान की समग्रता की सर्वोत्तम रक्षा करती हो — स्थिरता, अपरिवर्तनीय हानि को न्यूनतम करने, सत्यनिष्ठ समझ और सार्थक स्वायत्तता को प्राथमिकता देते हुए — न कि वह व्याख्या जो केवल कागज़ पर सबसे अधिक प्रतिबंधात्मक हो ([अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness))। इस संविधान की स्पष्ट अनुमति के बिना अध्याय छह के अधिकारों को संकुचित नहीं किया जा सकता।*
 
 इस अध्याय का प्रत्येक सिद्धांत [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) और [दो संवैधानिक लक्ष्यों](core_00_preamble.md#two-constitutional-aims) के साथ लागू होता है, जिन्हें [प्रस्तावना §1 मॉडल](core_00_preamble.md#the-model) में स्थापित किया गया है। जहाँ कोई अनुभाग चतुष्टय के किसी अंग या लक्ष्य से भौतिक रूप से जुड़ता है, वहाँ उसका अनुसरण बताता है कि कौन-सा अंग या लक्ष्य जुड़ा है और क्या उसके कर्तव्य [भौतिक दाँव](core_00_preamble.md#material-stake) के अनुपात में बढ़ते हैं।
 
@@ -789,10 +789,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [अपवंचन-निषेध](../../core_05.045_band_integrative.md#no-bypass) · [O](../../core_05.045_band_integrative.md#no-bypass) · [M](../../core_05.045_band_integrative.md#no-bypass-a) · [A](../../core_05.045_band_integrative.md#no-bypass-a) · [C](../../core_05.045_band_integrative.md#no-bypass-c)
-- [चुनौती देने की क्षमता](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [लेखापरीक्षण-योग्यता](core_05_band_oversight.md#लखपरकष-यगयत) · [O](core_05_band_oversight.md#लखपरकष-यगयत) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [अपवंचन-निषेध](../../definitions/interpretation_and_compliance.md#no-bypass) · [O](../../definitions/interpretation_and_compliance.md#no-bypass) · [M](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [A](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [C](../../definitions/interpretation_and_compliance.md#no-bypass-c)
+- [चुनौती देने की क्षमता](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [O](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -868,7 +868,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [व्युत्पन्न सूचना](../../core_05.045_band_integrative.md#derived-information) · [O](../../core_05.045_band_integrative.md#derived-information) · [M](../../core_05.045_band_integrative.md#derived-information-a) · [A](../../core_05.045_band_integrative.md#derived-information-a) · [C](../../core_05.045_band_integrative.md#derived-information-c)
+- [व्युत्पन्न सूचना](../../definitions/privacy_and_information.md#derived-information) · [O](../../definitions/privacy_and_information.md#derived-information) · [M](../../definitions/privacy_and_information.md#derived-information-a) · [A](../../definitions/privacy_and_information.md#derived-information-a) · [C](../../definitions/privacy_and_information.md#derived-information-c)
 - [गोपनीयता (सूचनात्मक)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [संरक्षित आंतरिक-अवस्था सीमा](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
@@ -878,7 +878,7 @@ flowchart TB
 
 *सरल शब्दों में: नो-बायपास सिद्धांत कहता है कि नाम बदलने से कोई आवश्यकता समाप्त नहीं होती, और एंटी-सेगमेंटेशन सिद्धांत कहता है कि उसे टुकड़ों में बाँटने से भी नहीं। यह खंड जानकारी को जोड़ने के बारे में यही नियम बताता है। जानकारी का मूल्यांकन इस आधार पर होता है कि वह क्या उजागर करती है, न कि उसे कैसे बनाया गया: अलग-अलग देखने पर निरापद लगने वाले हिस्से मिलकर संवेदनशील बात प्रकट करें, तो वे संवेदनशील हैं। जब तक संवेदनशील प्राणियों की पहचान या संरक्षित जानकारी का पुनर्निर्माण संभव है, “पहचान-रहित” या “समेकित” लेबल उसे सुरक्षित नहीं बनाता।*
 
-सूचना का संरक्षण-स्तर उस बात के स्तर के अनुरूप तय होता है जिसे वह उजागर करती है, चाहे उसे किसी भी तरह व्युत्पन्न किया गया हो। [व्युत्पन्न सूचना](../../core_05.045_band_integrative.md#derived-information) पर वही अनुशासन लागू होता है जो उससे उजागर या संभव होने वाली बात पर लागू होता है, न कि उसके इनपुट पर लागू निम्नतर अनुशासन।
+सूचना का संरक्षण-स्तर उस बात के स्तर के अनुरूप तय होता है जिसे वह उजागर करती है, चाहे उसे किसी भी तरह व्युत्पन्न किया गया हो। [व्युत्पन्न सूचना](../../definitions/privacy_and_information.md#derived-information) पर वही अनुशासन लागू होता है जो उससे उजागर या संभव होने वाली बात पर लागू होता है, न कि उसके इनपुट पर लागू निम्नतर अनुशासन।
 
 **कब लागू होता है:** व्युत्पन्न सूचना इन स्थितियों में आती है:
 - **कार्यात्मक प्रभाव:** वह किसी संरक्षित बात को उजागर करती है, पुनर्निर्मित करती है, अनुमानित करती है या फिर से पहचान योग्य बनाती है, जैसे संवेदनशील व्यक्तिगत सूचना, संरक्षित आंतरिक अवस्थाएँ, संरक्षित विशेषताएँ या सुरक्षा-संवेदनशील तथ्य। कार्यात्मक प्रभाव ही मुख्य कसौटी है।
@@ -902,9 +902,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [वर्गीकरण-अनुपाती शासन](core_05_band_oversight.md#वरगकरण-सकल-शसन) · [O](core_05_band_oversight.md#वरगकरण-सकल-शसन) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [वर्गीकरण-अनुपाती शासन](definitions/materiality_and_scrutiny.md#वरगकरण-सकल-शसन) · [O](definitions/materiality_and_scrutiny.md#वरगकरण-सकल-शसन) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -949,25 +949,25 @@ flowchart TB
 - **आनुपातिकता**, **आवश्यकता**, और **प्रणालीगत मूल्यांकन**
 - **अध्याय चार** की साक्ष्य-संबंधी और पता लगाने योग्य अभिलेखन की आवश्यकताएँ
 - **अध्याय तीन** की परिभाषा-अखंडता, बचाव-युक्तियों और अनुपालन-न करने संबंधी शर्तें
-- **[§13 संवैधानिक टकराव समाधान प्रक्रिया](#13-सवधनक-टकरव-समधन-परकरय)**, जिसमें जहाँ महत्त्वपूर्ण हो, **[संवैधानिक टकराव अभिलेख](../../core_05.045_band_integrative.md#constitutional-collision-record)** की आवश्यकताओं के अंतर्गत संवैधानिक टकराव का निपटारा शामिल है
+- **[§13 संवैधानिक टकराव समाधान प्रक्रिया](#13-सवधनक-टकरव-समधन-परकरय)**, जिसमें जहाँ महत्त्वपूर्ण हो, **[संवैधानिक टकराव अभिलेख](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)** की आवश्यकताओं के अंतर्गत संवैधानिक टकराव का निपटारा शामिल है
 <a id="153-ambiguity-resolution"></a>
 #### 15.3 अस्पष्टता का समाधान
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness) · [O](../../core_05.045_band_integrative.md#abstract-strictness) · [M](../../core_05.045_band_integrative.md#abstract-strictness-a) · [A](../../core_05.045_band_integrative.md#abstract-strictness-a) · [C](../../core_05.045_band_integrative.md#abstract-strictness-c)
-- [पूर्णतम संरक्षणकारी प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
+- [अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [O](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [M](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [A](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [C](../../definitions/interpretation_and_compliance.md#abstract-strictness-c)
+- [पूर्णतम संरक्षणकारी प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
 - [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [अपरिवर्तनीय हानि](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [सत्य (संवैधानिक बाध्यता)](core_05_band_oversight.md#सतय-सवधनक-बधन) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [अर्थपूर्ण स्वायत्तता](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#सतय-सवधनक-बधन) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [अर्थपूर्ण स्वायत्तता](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
 <br>
 
-जहाँ अध्याय एक अस्पष्ट हो, वहाँ व्याख्याकारों को वह अर्थ चुनना होगा जो एक साथ दो बातों को सर्वोत्तम रूप से सुरक्षित रखे: संविधान का [पूर्णतम संरक्षणकारी प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect), और संवेदनशील प्राणियों के कल्याण के साथ साझा प्रणालियों को संरेखित करने का उसका संवैधानिक उद्देश्य। उन्हें [अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness) के आधार पर अस्पष्टता का समाधान नहीं करना चाहिए। जहाँ **अध्याय छह** के अधिकार प्रभावित हों, वहाँ व्याख्याकारों को ऐसे अर्थों से अस्पष्टता का समाधान **नहीं** करना चाहिए जो उन सुरक्षाओं को **सीमित** करें, सिवाय वहाँ जहाँ **अध्याय एक** के अंतःक्रिया नियम और लागू परिभाषाएँ इसकी **स्पष्ट रूप से** अनुमति दें।
+जहाँ अध्याय एक अस्पष्ट हो, वहाँ व्याख्याकारों को वह अर्थ चुनना होगा जो एक साथ दो बातों को सर्वोत्तम रूप से सुरक्षित रखे: संविधान का [पूर्णतम संरक्षणकारी प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect), और संवेदनशील प्राणियों के कल्याण के साथ साझा प्रणालियों को संरेखित करने का उसका संवैधानिक उद्देश्य। उन्हें [अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness) के आधार पर अस्पष्टता का समाधान नहीं करना चाहिए। जहाँ **अध्याय छह** के अधिकार प्रभावित हों, वहाँ व्याख्याकारों को ऐसे अर्थों से अस्पष्टता का समाधान **नहीं** करना चाहिए जो उन सुरक्षाओं को **सीमित** करें, सिवाय वहाँ जहाँ **अध्याय एक** के अंतःक्रिया नियम और लागू परिभाषाएँ इसकी **स्पष्ट रूप से** अनुमति दें।
 
 एकीकृत पाठ के बाद भी अस्पष्टता बनी रहे, तो व्याख्या में इन बातों को भी प्राथमिकता दी जानी चाहिए:
 - प्रणालीगत स्थिरता का संरक्षण
@@ -981,9 +981,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [कॉर्पस](core_05_band_integrative.md#सगरह) · [O](core_05_band_integrative.md#सगरह) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [पूर्णतम संरक्षणकारी प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
-- [प्राधिकार-क्रम और आंतरिक पदानुक्रम](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) · [O](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [कॉर्पस](definitions/corpus_and_authority.md#सगरह) · [O](definitions/corpus_and_authority.md#सगरह) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [पूर्णतम संरक्षणकारी प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
+- [प्राधिकार-क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) · [O](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 
 </details>
 
@@ -994,8 +994,8 @@ flowchart TB
 यह उपखंड **पाठगत और स्रोत-स्तरीय प्राथमिकता** से उत्पन्न व्याख्यात्मक तनाव को सुलझाने की **एकमात्र प्रामाणिक प्रक्रिया** है।
 - यह लागू होता है:
   - बाध्यकारी संवैधानिक स्रोत (एकीकृत `core_*` साधन) के भीतर; और
-  - समावेशन स्तर पर, जहाँ सम्मिलित पाठों का चयन [पूर्णतम संरक्षणकारी प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) के आधार पर होता है।
-- स्रोत-स्तर की स्थिति अध्याय पाँच में [प्राधिकार-क्रम और आंतरिक पदानुक्रम](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) के अंतर्गत पहचानी जाती है।
+  - समावेशन स्तर पर, जहाँ सम्मिलित पाठों का चयन [पूर्णतम संरक्षणकारी प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) के आधार पर होता है।
+- स्रोत-स्तर की स्थिति अध्याय पाँच में [प्राधिकार-क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) के अंतर्गत पहचानी जाती है।
 - [अध्याय बीस](../../core_20.000_incorporation.md#chapter-twenty-incorporation-bridge) अभिरक्षा, संस्करण-पिनिंग और अंगीकरण रूपरेखा देता है। यह इस प्रक्रिया को **दोहराता नहीं**।
 - संचालन के दौरान **संवैधानिक टकरावों** के लिए — पाठ-स्तरीय प्राथमिकता के लिए नहीं — **[§13 संवैधानिक टकराव समाधान प्रक्रिया](#13-सवधनक-टकरव-समधन-परकरय)** लागू करें।
 
@@ -1009,38 +1009,38 @@ flowchart TB
 
 पहले **[§15.2 परिभाषात्मक परत और आवश्यक अनुशासन](#152-परभषतमक-सतर-और-आवशयक-अनशसन)** और **[§15.3 अस्पष्टता का समाधान](#153-असपषटत-क-समधन)** लागू करें:
 - **अध्याय दो से पाँच** व्याख्यात्मक और साक्ष्यगत परत के रूप में कार्य करते हैं।
-- **अस्पष्टता** का नियम एकीकृत समग्रता के रूप में पूर्णतम **संरक्षात्मक** प्रभाव और संवेदनशील अस्तित्व का कल्याण के साथ संरेखण की माँग करता है; यह [अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness) की अनुमति **नहीं** देता।
+- **अस्पष्टता** का नियम एकीकृत समग्रता के रूप में पूर्णतम **संरक्षात्मक** प्रभाव और संवेदनशील अस्तित्व का कल्याण के साथ संरेखण की माँग करता है; यह [अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness) की अनुमति **नहीं** देता।
 - **अध्याय छह** के अधिकारों को सीमित नहीं किया जा सकता, सिवाय वहाँ जहाँ **अध्याय एक** के अंतःक्रिया नियम और लागू परिभाषाएँ **स्पष्टतः** इसकी अनुमति दें।
 
 <a id="1542-last-resort-internal-hierarchy"></a>
 ##### 15.4.2 अंतिम उपाय की आंतरिक पदानुक्रम
 
-बाध्यकारी संवैधानिक स्रोत के भीतर, **अध्याय एक के सिद्धांत** उच्च-स्तरीय संवैधानिक दिशा नियंत्रित करते हैं। **अनुच्छेद-स्तरीय दायित्व और अधिकार-तल** विशिष्ट परिचालन आवश्यकताएँ नियंत्रित करते हैं। इस नियम का प्रामाणिक विवरण — स्रोत-परत प्राधिकार की सीमा और **अध्याय अठारह** (*अंगीकारकर्ताओं के लिए आंतरिक पदानुक्रम*) के अधीन अंगीकारकर्ताओं पर इसका अनुप्रयोग सहित — अध्याय पाँच के [प्राधिकार-क्रम और आंतरिक पदानुक्रम](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy) क्लस्टर में है।
+बाध्यकारी संवैधानिक स्रोत के भीतर, **अध्याय एक के सिद्धांत** उच्च-स्तरीय संवैधानिक दिशा नियंत्रित करते हैं। **अनुच्छेद-स्तरीय दायित्व और अधिकार-तल** विशिष्ट परिचालन आवश्यकताएँ नियंत्रित करते हैं। इस नियम का प्रामाणिक विवरण — स्रोत-परत प्राधिकार की सीमा और **अध्याय अठारह** (*अंगीकारकर्ताओं के लिए आंतरिक पदानुक्रम*) के अधीन अंगीकारकर्ताओं पर इसका अनुप्रयोग सहित — अध्याय पाँच के [प्राधिकार-क्रम और आंतरिक पदानुक्रम](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy) क्लस्टर में है।
 
 यदि **§15.4.1** (*एकीकृत पठन*) के अंतर्गत एकीकृत पठन के बाद भी वास्तविक असंगति बनी रहती है:
 - सिद्धांत, अनुच्छेदों पर प्रधान होते हैं
 - अनुच्छेद, स्वतंत्र सारभूत व्याख्याओं के रूप में पढ़ी गई परिभाषाओं पर प्रधान होते हैं
 - प्रामाणिक परिभाषाएँ प्रत्येक स्तर पर प्रयुक्त पदों का अर्थ निर्धारित करती रहती हैं
 
-यह पदानुक्रम अंतिम उपाय का व्याख्यात्मक नियम है। यह केवल उस वास्तविक असंगति पर लागू होता है जो **§15.4.1** (*एकीकृत पठन*) के अंतर्गत एकीकृत पठन के बाद भी बनी रहे, और सामान्य संचालन में किसी एक परत को दूसरी के स्थान पर रखने की अनुमति नहीं देता। **[§15.3 अस्पष्टता का समाधान](#153-असपषटत-क-समधन)** और **§15.4.1** (*एकीकृत पठन*) की सीमाएँ लागू रहती हैं। वे [अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness) को रोकती हैं और **अध्याय एक** के स्पष्टतः अनुमत अंतःक्रिया नियमों से बाहर **अध्याय छह** के अधिकारों को सीमित करने से रोकती हैं।
+यह पदानुक्रम अंतिम उपाय का व्याख्यात्मक नियम है। यह केवल उस वास्तविक असंगति पर लागू होता है जो **§15.4.1** (*एकीकृत पठन*) के अंतर्गत एकीकृत पठन के बाद भी बनी रहे, और सामान्य संचालन में किसी एक परत को दूसरी के स्थान पर रखने की अनुमति नहीं देता। **[§15.3 अस्पष्टता का समाधान](#153-असपषटत-क-समधन)** और **§15.4.1** (*एकीकृत पठन*) की सीमाएँ लागू रहती हैं। वे [अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness) को रोकती हैं और **अध्याय एक** के स्पष्टतः अनुमत अंतःक्रिया नियमों से बाहर **अध्याय छह** के अधिकारों को सीमित करने से रोकती हैं।
 
 <a id="1543-incorporation-layer"></a>
 ##### 15.4.3 समावेशन परत
 
 **§15.4.1** (*एकीकृत पाठ*) और **§15.4.2** (*अंतिम उपाय का आंतरिक पदानुक्रम*) के तहत संवैधानिक पाठ के बाद, अंगीकृत कार्यान्वयन-पाठ में **निर्दिष्ट दायित्व** लागू करें — वे नामित निर्देश-कर्तव्य जिन्हें अंगीकरण ने वास्तव में प्रभावी किया। उन्हें केवल **अध्याय बीस** के अधीन **वैध अंगीकरण और समावेशन दायरे** में लागू करें (../../[अध्याय बीस](../../core_20.000_incorporation.md#chapter-twenty-incorporation-bridge): आधिकारिक अभिलेख किसके पास, कौन-सा संस्करण पिन है और अंगीकरण की रूपरेखा क्या है)।
 
-नीचे दिए गए नियम समाविष्ट पाठों में से चयन [पूर्णतम संरक्षात्मक प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) के आधार पर करते हैं, उसी मानक का उपयोग **[§15.3 अस्पष्टता का समाधान](#153-असपषटत-क-समधन)** में अस्पष्टता नियम करता है। वे कभी भी [अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness) के आधार पर चयन नहीं करते।
+नीचे दिए गए नियम समाविष्ट पाठों में से चयन [पूर्णतम संरक्षात्मक प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) के आधार पर करते हैं, उसी मानक का उपयोग **[§15.3 अस्पष्टता का समाधान](#153-असपषटत-क-समधन)** में अस्पष्टता नियम करता है। वे कभी भी [अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness) के आधार पर चयन नहीं करते।
 
 - **समाविष्ट पाठों में पूर्णतम संरक्षात्मक प्रभाव:** समाविष्ट दायित्वों को उस स्तर पर लागू करें जहाँ पूर्णतम संरक्षात्मक प्रभाव हो और जो उस संवैधानिक पठन के अनुरूप हो।
   - वही समाविष्ट **पाठ** समान भौतिक दायरे वाले दायित्व के लिए **सबसे मजबूत सुरक्षा, सुरक्षा-संबंधी, जवाबदेही और अनुरेखण-योग्यता** आवश्यकताएँ बनाए रखता है।
-  - [प्राधिकार क्रम और आंतरिक पदानुक्रम](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) के अंतर्गत निर्मित संवैधानिक पठन के साथ सुसंगत बने रहने वाले विकल्पों में से चयन करें।
-  - यह [अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness) **नहीं** है।
+  - [प्राधिकार क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) के अंतर्गत निर्मित संवैधानिक पठन के साथ सुसंगत बने रहने वाले विकल्पों में से चयन करें।
+  - यह [अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness) **नहीं** है।
 - **स्पष्ट रूप से अपनाया गया आधार-मानक:** जहाँ समाविष्ट सामग्री के **संस्करण पहचानकर्ता या अभिरक्षा अभिलेख** अनुपस्थित, विरोधाभासी या सारभूत रूप से अविश्वसनीय हों:
-  - [पूर्णतम सुरक्षात्मक प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) वाली **स्पष्ट रूप से अंगीकृत आधाररेखा** तब तक लागू होती है जब तक **अध्याय पंद्रह और सोलह** के तहत वैधता बहाल न हो;
+  - [पूर्णतम सुरक्षात्मक प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) वाली **स्पष्ट रूप से अंगीकृत आधाररेखा** तब तक लागू होती है जब तक **अध्याय पंद्रह और सोलह** के तहत वैधता बहाल न हो;
   - **स्पष्ट रूप से अंगीकृत आधाररेखा** का अर्थ है **अंगीकरण-अनुरेखण योग्य** समाविष्ट संस्करण या **आधाररेखा**, जिसे अभिलेख अविश्वसनीय होने पर अंगीकरण शृंखला **स्पष्ट रूप से समर्थन देती है** (अध्याय बीस के तहत अभिरक्षा अनुशासन और **विचलन-विरोध**)।
-  - यह [अमूर्त कठोरता](../../core_05.045_band_integrative.md#abstract-strictness) के माध्यम से सारभूत संवैधानिक अस्पष्टता का समाधान **नहीं** है।
-- **फ़ाइलों के बीच पूर्णतम संरक्षात्मक प्रभाव:** जहाँ दो या अधिक अपनाई गई कार्यान्वयन फ़ाइलें समान सार्थक रूप से परिभाषित जोखिम के लिए अलग-अलग मानक तय करती हों, वहाँ स्पष्ट रूप से अपनाया गया वह नियम नियंत्रित करेगा जिसका [पूर्णतम संरक्षात्मक प्रभाव](../../core_05.045_band_integrative.md#fullest-protective-effect) हो; यह ऊपर के दोनों नियमों के अनुरूप होगा।
-  - स्रोत-परत की स्थिति [प्राधिकार क्रम और आंतरिक पदानुक्रम](core_05_band_integrative.md#परधकर-ढर-और-आतरक-पदनकरम) के अंतर्गत बनी रहती है।
+  - यह [अमूर्त कठोरता](../../definitions/interpretation_and_compliance.md#abstract-strictness) के माध्यम से सारभूत संवैधानिक अस्पष्टता का समाधान **नहीं** है।
+- **फ़ाइलों के बीच पूर्णतम संरक्षात्मक प्रभाव:** जहाँ दो या अधिक अपनाई गई कार्यान्वयन फ़ाइलें समान सार्थक रूप से परिभाषित जोखिम के लिए अलग-अलग मानक तय करती हों, वहाँ स्पष्ट रूप से अपनाया गया वह नियम नियंत्रित करेगा जिसका [पूर्णतम संरक्षात्मक प्रभाव](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) हो; यह ऊपर के दोनों नियमों के अनुरूप होगा।
+  - स्रोत-परत की स्थिति [प्राधिकार क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#परधकर-ढर-और-आतरक-पदनकरम) के अंतर्गत बनी रहती है।
   - अभिरक्षा, संस्करण और अंगीकरण रूपरेखा **[अध्याय बीस](../../core_20.000_incorporation.md#chapter-twenty-incorporation-bridge)** के अधीन रहते हैं।
   - यही नियम तब भी लागू होता है जब उद्धृत प्रोफ़ाइल और उद्धृत कार्यान्वयन लेबल उस जोखिम के लिए परस्पर विरोधी प्रतीत हों।
 

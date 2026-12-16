@@ -44,11 +44,11 @@ Hệ thống chỉ đạt nếu câu trả lời cho câu thứ nhất là có v
 
 **Câu hỏi thứ nhất:** hệ thống thất bại nếu bất kỳ điều nào sau đây không được tưởng thưởng hoặc bị trừng phạt, công khai hay âm thầm:
 
-- báo cáo vấn đề với thiện chí ([Báo cáo được bảo vệ (Tố giác)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing))
+- báo cáo vấn đề với thiện chí ([Báo cáo được bảo vệ (Tố giác)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - phản biện một quyết định
 - từ chối tham gia việc sai trái ([Chương Một §17.5 Nghĩa vụ chống lại](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-Hình phạt có thể là gạt ra ngoài, trả đũa ([Trả đũa người báo cáo được bảo vệ và can thiệp quyền tiếp cận](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)), hoặc bào mòn sức lực.
+Hình phạt có thể là gạt ra ngoài, trả đũa ([Trả đũa người báo cáo được bảo vệ và can thiệp quyền tiếp cận](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)), hoặc bào mòn sức lực.
 
 **Câu hỏi thứ hai:** hệ thống thất bại nếu bất kỳ điều nào sau đây được tưởng thưởng, công khai hay âm thầm:
 
@@ -65,7 +65,7 @@ Hai câu hỏi này không đòi hỏi phải dễ chịu với mọi người. 
 
 Các câu hỏi ràng buộc mọi người quyết định hệ thống tưởng thưởng hay trừng phạt điều gì. Bao gồm người vận hành, tổ chức và quản thủ đặt tiền công, thăng tiến, quyền tiếp cận, chỉ tiêu và xếp hạng. Cũng bao gồm người thiết kế hệ thống huấn luyện hoặc tối ưu AI; mục tiêu và tín hiệu phản hồi của họ chính là phần thưởng theo nghĩa này. Quản thủ con người và AI cùng chịu một chuẩn mực ([Chương Một §17.1 Chuẩn mực Quản thủ Chung](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)).
 
-Chương Một biến các câu hỏi thành quy tắc khuyến khích: [§19.1.1 Khuyến khích phải làm gì](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) làm nền cho câu thứ nhất, [§19.1.2 Khuyến khích không được làm gì](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) cho câu thứ hai. Hãy trả lời bằng cách kiểm tra điều thực sự xảy ra, không phải tin lời ai. [Căn chỉnh Khuyến khích](core_05_band_integrative.md#incentive-alignment) và [Sai lệch Chỉ số Đại diện](core_05_band_oversight.md#proxy-divergence) nói cách làm; [**lợi ích trọng yếu**](#material-stake) quyết định cần nhìn sâu đến đâu. Bốn nghĩa vụ ở mục 1 giữ cho câu trả lời trung thực.
+Chương Một biến các câu hỏi thành quy tắc khuyến khích: [§19.1.1 Khuyến khích phải làm gì](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) làm nền cho câu thứ nhất, [§19.1.2 Khuyến khích không được làm gì](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) cho câu thứ hai. Hãy trả lời bằng cách kiểm tra điều thực sự xảy ra, không phải tin lời ai. [Căn chỉnh Khuyến khích](definitions/markets_incentives_innovation.md#incentive-alignment) và [Sai lệch Chỉ số Đại diện](definitions/materiality_and_scrutiny.md#proxy-divergence) nói cách làm; [**lợi ích trọng yếu**](#material-stake) quyết định cần nhìn sâu đến đâu. Bốn nghĩa vụ ở mục 1 giữ cho câu trả lời trung thực.
 
 ### 1. Mô hình
 
@@ -83,7 +83,7 @@ Chương Một biến các câu hỏi thành quy tắc khuyến khích: [§19.1.
 - <a id="flourishing"></a>**Hưng thịnh** — phúc lợi hữu tri được duy trì qua sự thật, an toàn, đáng tin cậy, và quyền năng có ý nghĩa
 - <a id="continuity"></a>**Liên tục** — ổn định tầm dài, bền vững, khả năng phục hồi, và phúc lợi sinh thái
 
-Những mục tiêu đó phải được theo đuổi cùng nhau, luôn trong các ràng buộc nguyên tắc không thương lượng và các bảo vệ quyền đã lập trong Hiến pháp này. [**Tứ diện Hiến pháp**](#constitutional-tetrad) quản trị cách cuộc theo đuổi đó vẫn chính danh: **tham gia**, **giám sát**, **trách nhiệm giải trình**, và **kịp thời** được chia tỷ lệ theo [**lợi hại vật chất**](#material-stake). Các định nghĩa ràng buộc cho các trụ của Tứ diện và các mục tiêu hiến pháp sống ở Chương Năm: [Tham gia](core_05_apex_participation_leg.md#participation-constitutional), [Giám sát](core_05_apex_oversight_leg.md#oversight-constitutional), [Trách nhiệm giải trình](core_05_apex_accountability_leg.md#accountability), [Kịp thời](core_05_apex_timeliness_leg.md#timeliness-constitutional), [Hưng thịnh](core_05_apex_flourishing_aim.md#flourishing-constitutional), và [Liên tục](core_05_apex_continuity_aim.md#continuity-aim-constitutional).
+Những mục tiêu đó phải được theo đuổi cùng nhau, luôn trong các ràng buộc nguyên tắc không thương lượng và các bảo vệ quyền đã lập trong Hiến pháp này. [**Tứ diện Hiến pháp**](#constitutional-tetrad) quản trị cách cuộc theo đuổi đó vẫn chính danh: **tham gia**, **giám sát**, **trách nhiệm giải trình**, và **kịp thời** được chia tỷ lệ theo [**lợi hại vật chất**](#material-stake). Các định nghĩa ràng buộc cho các trụ của Tứ diện và các mục tiêu hiến pháp sống ở Chương Năm: [Tham gia](definitions/apex_participation_leg.md#participation-constitutional), [Giám sát](definitions/apex_oversight_leg.md#oversight-constitutional), [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability), [Kịp thời](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Hưng thịnh](definitions/apex_flourishing_aim.md#flourishing-constitutional), và [Liên tục](definitions/apex_continuity_aim.md#continuity-aim-constitutional).
 
 <a id="2-measurements-overview"></a>
 
@@ -98,19 +98,19 @@ Ta cần đo lường liên tục, tập trung vào điều quan trọng nhất 
 
 Đo lường theo Hiến pháp này đặt [**Hai Câu hỏi Nền tảng**](#two-fundamental-questions) vào việc các hệ thống thực sự làm gì, chứ không phải điều chúng tuyên bố. Đo lường không phải điểm số vì chính nó — đó là công cụ bảo đảm kết quả bền vững, có sức chống chịu và giàu lòng trắc ẩn, phù hợp với phúc lợi hữu tri và sức khỏe sinh thái của Trái Đất. Nghĩa vụ ấy có hình thức ràng buộc thông qua [Hai Mục tiêu Hiến pháp](#two-constitutional-aims): **Hưng thịnh** và **Liên tục**.
 
-Đo lường phải vẫn truy được về những mục tiêu đó và về các bảo vệ quyền đã lập trong Hiến pháp này. Lưu lượng thô, mức sử dụng, số đầu người, doanh thu, độ trễ, hay các chỉ số thay thế tiện khác không thể thay thế hiệu năng hiến pháp ở nơi [Lệch chỉ số thay thế](core_05_band_oversight.md#proxy-divergence) có thể thấy trước.
+Đo lường phải vẫn truy được về những mục tiêu đó và về các bảo vệ quyền đã lập trong Hiến pháp này. Lưu lượng thô, mức sử dụng, số đầu người, doanh thu, độ trễ, hay các chỉ số thay thế tiện khác không thể thay thế hiệu năng hiến pháp ở nơi [Lệch chỉ số thay thế](definitions/materiality_and_scrutiny.md#proxy-divergence) có thể thấy trước.
 
 Tổng quan dưới đây liệt kê các **nhóm** đo lường được ánh xạ tới [Hai Mục tiêu Hiến pháp](#two-constitutional-aims) và [Tứ diện Hiến pháp](#constitutional-tetrad). Mỗi nhóm có một câu hỏi ngôn ngữ thường và các **nhóm con** được đặt tên. Mỗi nhóm liên kết tới **nhà gia đình đo lường Chương Năm** của nó — nơi bảng gia đình, cách dùng hiến pháp, và định tuyến định nghĩa sống — và mỗi nhóm con liên kết tới định nghĩa chuẩn Chương Năm của nó. **Tính trọng yếu** không phải một nhóm đo lường riêng. Nó đặt mức mạnh mà mỗi nhóm dưới đây áp dụng, dựa trên [**lợi hại vật chất**](#material-stake) — mức tác động, phụ thuộc, và rủi ro liên quan. **Hiệu năng hiến pháp** xuyên suốt — công cụ cho cả hai mục tiêu. Dùng [bảng đối chiếu đo lường Chương Năm](core_05__definitions_home.md#chapter-five-measurement-crosswalk) để truy các nhà chuẩn từ mỗi nhóm dưới đây.
 
 | Nhóm | Câu hỏi thường | Nhóm con |
 |---|---|---|
-| **[Hưng thịnh](core_05_apex_flourishing_aim.md#flourishing-measurement-family)** | Các hữu tri có thực sự được nâng đỡ về sự sống, an toàn, và lối vào những thứ thiết yếu không? | [Phúc lợi](../../core_05.040_band_continuity.md#wellbeing) · [An toàn, hại, và rủi ro](../../core_05.040_band_continuity.md#safety-constraint) · [Lối vào sàn sống còn](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
-| **[Liên tục](core_05_apex_continuity_aim.md#continuity-measurement-family)** | Các hữu tri và hệ thống có bền được không — về sinh thái, đáng tin, và qua sự cố? | [Dấu chân sinh thái và tiền điều kiện môi trường](../../core_05.040_band_continuity.md#ecological-footprint) · [Khả năng phục hồi, khả năng đảo ngược, và rủi ro hệ thống](../../core_05.040_band_continuity.md#reversibility-constitutional) · [Phụ thuộc và dòng tài nguyên](../../core_05.040_band_continuity.md#dependency) · [Hỗ trợ xuyên hệ thống](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[Tham gia](core_05_apex_participation_leg.md#participation-measurement-family)** | Các hữu tri bị ảnh hưởng có thể tham gia công bằng không — tiếng nói, lối vào, học, và quyền riêng tư? | [Công bằng, lối vào, và quyền năng](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [Quyền riêng tư và quản trị có trách nhiệm đối với dữ liệu](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
-| **[Giám sát](core_05_apex_oversight_leg.md#oversight-measurement-family)** | Các hữu tri có thể thấy, xác minh, và dựa vào điều các hệ thống trình bày không? | [Sự thật và tính toàn vẹn nhận thức](core_05_band_oversight.md#truth-constitutional-constraint) · [Đáng tin cậy](../../core_05.040_band_continuity.md#trustworthiness) |
-| **[Trách nhiệm giải trình](core_05_apex_accountability_leg.md#accountability-measurement-family)** | Cấu trúc thưởng, quyền lực thị trường, và khả năng phải trả lời có giữ nghĩa vụ thành thực không? | [Thẳng hàng khuyến khích và tính toàn vẹn chỉ số thay thế](core_05_band_integrative.md#incentive-alignment) · [Cấu trúc thị trường và khả năng tranh biện](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[Tính kịp thời](core_05_apex_timeliness_leg.md#measuring-timeliness)** | Tranh chấp, sửa sai và khắc phục có được giải quyết khi biện pháp khắc phục vẫn còn ý nghĩa không? | [Giải quyết kịp thời](../../core_05.035_band_accountability.md#timely-resolution) · [Kỷ luật chống trì hoãn và về lộ trình giải quyết](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
-| **[Hiệu năng hiến pháp](core_05_band_performance.md#performance-measurement-family)** | Kết quả hiến pháp có được giao hiệu quả mà không lãng phí vô ích không? | [Hiệu quả hiến pháp](../../core_05.040_band_continuity.md#constitutional-efficiency) · [Gánh nặng có thể tránh](../../core_05.040_band_continuity.md#avoidable-burden) · [Năng lực sản xuất](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
+| **[Hưng thịnh](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | Các hữu tri có thực sự được nâng đỡ về sự sống, an toàn, và lối vào những thứ thiết yếu không? | [Phúc lợi](../../core_05.040_band_continuity.md#wellbeing) · [An toàn, hại, và rủi ro](../../core_05.040_band_continuity.md#safety-constraint) · [Lối vào sàn sống còn](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
+| **[Liên tục](definitions/apex_continuity_aim.md#continuity-measurement-family)** | Các hữu tri và hệ thống có bền được không — về sinh thái, đáng tin, và qua sự cố? | [Dấu chân sinh thái và tiền điều kiện môi trường](../../core_05.040_band_continuity.md#ecological-footprint) · [Khả năng phục hồi, khả năng đảo ngược, và rủi ro hệ thống](../../core_05.040_band_continuity.md#reversibility-constitutional) · [Phụ thuộc và dòng tài nguyên](../../core_05.040_band_continuity.md#dependency) · [Hỗ trợ xuyên hệ thống](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
+| **[Tham gia](definitions/apex_participation_leg.md#participation-measurement-family)** | Các hữu tri bị ảnh hưởng có thể tham gia công bằng không — tiếng nói, lối vào, học, và quyền riêng tư? | [Công bằng, lối vào, và quyền năng](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [Quyền riêng tư và quản trị có trách nhiệm đối với dữ liệu](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[Giám sát](definitions/apex_oversight_leg.md#oversight-measurement-family)** | Các hữu tri có thể thấy, xác minh, và dựa vào điều các hệ thống trình bày không? | [Sự thật và tính toàn vẹn nhận thức](definitions/truth_and_publication.md#truth-constitutional-constraint) · [Đáng tin cậy](../../core_05.040_band_continuity.md#trustworthiness) |
+| **[Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability-measurement-family)** | Cấu trúc thưởng, quyền lực thị trường, và khả năng phải trả lời có giữ nghĩa vụ thành thực không? | [Thẳng hàng khuyến khích và tính toàn vẹn chỉ số thay thế](definitions/markets_incentives_innovation.md#incentive-alignment) · [Cấu trúc thị trường và khả năng tranh biện](../../core_05.035_band_accountability.md#market-structure-constitutional) |
+| **[Tính kịp thời](definitions/apex_timeliness_leg.md#measuring-timeliness)** | Tranh chấp, sửa sai và khắc phục có được giải quyết khi biện pháp khắc phục vẫn còn ý nghĩa không? | [Giải quyết kịp thời](../../definitions/accountability_and_redress.md#timely-resolution) · [Kỷ luật chống trì hoãn và về lộ trình giải quyết](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[Hiệu năng hiến pháp](definitions/apex_constitutional_performance.md#performance-measurement-family)** | Kết quả hiến pháp có được giao hiệu quả mà không lãng phí vô ích không? | [Hiệu quả hiến pháp](../../core_05.040_band_continuity.md#constitutional-efficiency) · [Gánh nặng có thể tránh](../../core_05.040_band_continuity.md#avoidable-burden) · [Năng lực sản xuất](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 Các nhóm đo lường này cho thấy điều gì quan trọng — nhưng chúng không, tự chúng, đặt mọi con số, công thức tài trợ, quy tắc giao diện, danh sách điều chỉnh, chỉ số kỹ thuật, hay thiết kế đánh giá. Chúng chỉ trở nên ràng buộc khi một chương cụ thể hoặc một văn kiện đã tiếp nhận đòi chúng một cách rõ.
 
@@ -141,7 +141,7 @@ Nơi Chương Sáu, [Chương Chín](../../core_09.000_system_alignment_certific
 - **Hồ sơ trạng thái** ([Chương Mười Một](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — khi hành vi hoặc tổn hại có ý nghĩa hiến định, ghi sự kiện đã xác minh vào hồ sơ vụ việc chính thức về đóng góp hoặc vi phạm; tin đồn và danh tiếng không đủ.
 - **Sửa chữa và khắc phục** ([Chương Mười Ba §5.1 (*Khắc phục và sửa chữa*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — sửa lỗi gốc và cung cấp sự thừa nhận, sửa chữa, phục hồi hoặc bồi thường tương xứng cho người bị hại.
 - **Xem xét của diễn đàn** ([Chương Mười Lăm](core_11_forum.md#1-purpose-and-role--participation-architecture))
-  - Tranh chấp thường bên trong hệ thống đã được ủy quyền dùng đường dẫn tranh biện đã công bố của [Tham gia hệ thống của bên bị ảnh hưởng](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) trước
+  - Tranh chấp thường bên trong hệ thống đã được ủy quyền dùng đường dẫn tranh biện đã công bố của [Tham gia hệ thống của bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) trước
   - Nếu đường dẫn đó vẫn bị tranh, thiếu, bị chiếm, hoặc không thể cấp cứu trợ, định tuyến theo lợi hại chính qua các diễn đàn được giám sát
   - Những diễn đàn đó nâng đỡ bằng chứng, chuyển hợp pháp, và đồng hồ kịp thời dưới **Điều XXV-C** (*Sàn Giải quyết kịp thời và Chống trì hoãn*)
 <a id="33-governance-layers"></a>
@@ -151,20 +151,20 @@ Nơi Chương Sáu, [Chương Chín](../../core_09.000_system_alignment_certific
 
 Quản trị để làm tròn [**Tứ diện Hiến pháp**](#constitutional-tetrad) dưới Hiến pháp của ta có hai tầng liên quan nhưng riêng:
 
-- [**Tầng Hợp đồng Hiến pháp**](core_05_band_integrative.md#constitutional-contract-layer) quản trị chính việc ủy quyền quyền quản trị — ai được quản trị, bằng cơ chế chính danh nào, và dưới phạm vi cùng các điều khoản bền nào.
-- [**Tham gia hệ thống của bên bị ảnh hưởng**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) quản trị sự tham gia, đại diện, khả năng tranh biện, và [thủ tục đúng đắn](../../core_05.035_band_accountability.md#due-process-constitutional) nợ các hữu tri bị hệ thống, thể chế, và lĩnh vực quyết định có giới hạn đã được ủy quyền tác động vật chất.
+- [**Tầng Hợp đồng Hiến pháp**](definitions/corpus_and_authority.md#constitutional-contract-layer) quản trị chính việc ủy quyền quyền quản trị — ai được quản trị, bằng cơ chế chính danh nào, và dưới phạm vi cùng các điều khoản bền nào.
+- [**Tham gia hệ thống của bên bị ảnh hưởng**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) quản trị sự tham gia, đại diện, khả năng tranh biện, và [thủ tục đúng đắn](../../definitions/accountability_and_redress.md#due-process-constitutional) nợ các hữu tri bị hệ thống, thể chế, và lĩnh vực quyết định có giới hạn đã được ủy quyền tác động vật chất.
 
 Các tầng này có thể chồng trong thực tế. Sự chồng đó không gộp chúng thành một. Tham gia cấp bên bị ảnh hưởng trong hệ thống đã được ủy quyền không thay cho ủy quyền hiến pháp. Một đường dẫn tranh biện đã công bố, một phiếu tham gia, hay một điểm tin cậy không tự quyết ai được quản trị.
 
 Khả năng phản đối ở tầng tham gia là bước đầu thông thường đối với tranh chấp trong các hệ thống đã được cho phép: sentients bị ảnh hưởng trước hết dùng lộ trình phản đối đã công bố. [Xem xét độc lập của diễn đàn](core_11_forum.md#1-purpose-and-role--participation-architecture) không thay thế lộ trình ấy; lộ trình cũng không thay thế xem xét của diễn đàn khi tranh chấp vẫn tiếp diễn, lộ trình bị thiếu hoặc bị chiếm dụng, hay không thể cấp biện pháp cần thiết. [Trình tự tranh chấp](core_11_forum.md#dispute-sequencing) theo Chương Mười Lăm quy định khi nào chuyển sang diễn đàn.
 
-Ủy quyền hiến pháp cũng không xóa các nghĩa vụ dưới tầng [Tham gia hệ thống của bên bị ảnh hưởng](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster). Những nghĩa vụ đó vẫn gồm tham gia, đại diện, [khả năng tranh biện](../../core_05.035_band_accountability.md#contestability), và [thủ tục đúng đắn](../../core_05.035_band_accountability.md#due-process-constitutional) cho các hữu tri bị hệ thống, thể chế, và lĩnh vực quyết định có giới hạn đã được ủy quyền tác động vật chất.
+Ủy quyền hiến pháp cũng không xóa các nghĩa vụ dưới tầng [Tham gia hệ thống của bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). Những nghĩa vụ đó vẫn gồm tham gia, đại diện, [khả năng tranh biện](../../definitions/accountability_and_redress.md#contestability), và [thủ tục đúng đắn](../../definitions/accountability_and_redress.md#due-process-constitutional) cho các hữu tri bị hệ thống, thể chế, và lĩnh vực quyết định có giới hạn đã được ủy quyền tác động vật chất.
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. Nguyên tắc, định nghĩa, và quyền
 
 *Nói thẳng: Chương Một đến Sáu nắm giá trị, cách từ được xây và kiểm, từ điển, và Sàn Quyền; các chương sau phải tôn những nhà đó, không lặng lẽ dời chúng.*
 
-Các mục **4 đến 9** là **sổ đăng ký chủ quyền hiến định** của Hiến pháp này. Mỗi khối nêu rõ lĩnh vực thực chất thuộc trách nhiệm của chương (hoặc bộ văn bản được thông qua) và sản phẩm mà nó tạo ra. Các tuyên bố trách nhiệm ràng buộc một dòng cũng xuất hiện ở đầu mỗi chương được đánh số. Các tầng khác có thể dẫn chiếu đến nơi chịu trách nhiệm, nhưng không được âm thầm viết lại hoặc chuyển dời; kỷ luật không di dời được quy định tại [Thứ bậc thẩm quyền và trật tự nội bộ](core_05_band_integrative.md#authority-stack-and-internal-hierarchy).
+Các mục **4 đến 9** là **sổ đăng ký chủ quyền hiến định** của Hiến pháp này. Mỗi khối nêu rõ lĩnh vực thực chất thuộc trách nhiệm của chương (hoặc bộ văn bản được thông qua) và sản phẩm mà nó tạo ra. Các tuyên bố trách nhiệm ràng buộc một dòng cũng xuất hiện ở đầu mỗi chương được đánh số. Các tầng khác có thể dẫn chiếu đến nơi chịu trách nhiệm, nhưng không được âm thầm viết lại hoặc chuyển dời; kỷ luật không di dời được quy định tại [Thứ bậc thẩm quyền và trật tự nội bộ](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy).
 
 Chương **Một đến Sáu** cung cấp các giá trị, từ vựng, máy xác minh, và Sàn Quyền mà mọi thứ sau phải tôn — kể cả [Các chuỗi quy trình thực tiễn then chốt](#6-key-practical-process-pipelines) ở mục 5, các chương quản trị và đường dẫn thay đổi ở mục 6, và [kho triển khai kèm](#7-companion-implementation-corpus) ở mục 7.
 
@@ -205,8 +205,8 @@ Mỗi tóm tắt nêu chương nắm gì và tạo ra gì.
 
 - **Phạm vi phụ trách:** Cung cấp:
   - cấu trúc định nghĩa chuẩn tắc: các tầng Giám sát, Tham gia, Trách nhiệm giải trình, Tính liên tục và Tích hợp;
-  - [Thứ bậc thẩm quyền và thứ bậc nội bộ](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Bộ văn bản](core_05_band_integrative.md#corpus); và
+  - [Thứ bậc thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
+  - [Bộ văn bản](definitions/corpus_and_authority.md#corpus); và
   - các quy tắc ranh giới liên quan.
 - **Kết quả tạo ra:** Từ vựng hiến định chính xác phục vụ diễn giải, kiểm toán và phân xử. Đây là **cấu trúc định nghĩa**, không phải Sàn Quyền; các Sàn Quyền có tính ràng buộc nằm ở Chương Sáu. Việc định tuyến đến các lĩnh vực phụ trách của toàn bộ Hiến pháp nằm trong danh mục của Lời mở đầu này (các mục 4–9).
 
@@ -372,8 +372,8 @@ Mỗi tóm tắt nêu chương nắm gì và tạo ra gì.
 
 **Chương Hai Mươi — Khế ước hiến định, tính chính đáng và quản thủ** ([core_16.000_governance.md](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
-- **Nội dung nắm giữ:** Nắm [**Tầng Hợp đồng Hiến pháp**](core_05_band_integrative.md#constitutional-contract-layer) — ai được quản trị, bằng cơ chế chính danh nào, dưới phạm vi và điều khoản bền nào, và với tính cách quản trị có trách nhiệm nào phải được duy trì.
-- **Nội dung tạo ra:** Yêu cầu ủy quyền và chính danh riêng với [**Tham gia hệ thống của bên bị ảnh hưởng**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) trong hệ thống đã được ủy quyền — các quy tắc của chính quyền quản trị, không chỉ tham gia bên trong nó.
+- **Nội dung nắm giữ:** Nắm [**Tầng Hợp đồng Hiến pháp**](definitions/corpus_and_authority.md#constitutional-contract-layer) — ai được quản trị, bằng cơ chế chính danh nào, dưới phạm vi và điều khoản bền nào, và với tính cách quản trị có trách nhiệm nào phải được duy trì.
+- **Nội dung tạo ra:** Yêu cầu ủy quyền và chính danh riêng với [**Tham gia hệ thống của bên bị ảnh hưởng**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) trong hệ thống đã được ủy quyền — các quy tắc của chính quyền quản trị, không chỉ tham gia bên trong nó.
 
 **Chương Mười Bảy — Không thụt lùi** ([core_17.000_non_regression.md](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -404,7 +404,7 @@ Ngoài các chương `core_*` đánh số, bốn kho kèm hoàn tất [sổ đă
 - **[corpus_institutions](../../corpus_institutions.md)** — hình thành thể chế, quản trị, giám sát, tính tương xứng, và kỷ luật giải thể.
 - **[corpus_forum](../../corpus_forum.md)** — vận hành diễn đàn: lập ban, xin rút, làn rà soát, chi tiết định tuyến, và hỗ trợ pháp y.
 
-Khi bên tiếp nhận đưa các tệp này vào hợp lệ theo [Chương Hai Mươi](../../core_20.000_incorporation.md), chúng ràng buộc như văn bản triển khai trong phạm vi tiếp nhận. Ý nghĩa của Sentient Constitution vẫn chi phối — chúng **triển khai, không thu hẹp** các chương trên. Ghim phiên bản, chuỗi lưu giữ và quy tắc không trôi lệch âm thầm giúp truy nguyên văn bản được tiếp nhận về đúng nội dung đã phê chuẩn. Danh mục chuẩn và quy tắc ranh giới nằm trong [Chương Năm — Kho văn bản](../../core_05.045_band_integrative.md#corpus).
+Khi bên tiếp nhận đưa các tệp này vào hợp lệ theo [Chương Hai Mươi](../../core_20.000_incorporation.md), chúng ràng buộc như văn bản triển khai trong phạm vi tiếp nhận. Ý nghĩa của Sentient Constitution vẫn chi phối — chúng **triển khai, không thu hẹp** các chương trên. Ghim phiên bản, chuỗi lưu giữ và quy tắc không trôi lệch âm thầm giúp truy nguyên văn bản được tiếp nhận về đúng nội dung đã phê chuẩn. Danh mục chuẩn và quy tắc ranh giới nằm trong [Chương Năm — Kho văn bản](../../definitions/corpus_and_authority.md#corpus).
 
 Nguyên tắc, định nghĩa, quyền, chuỗi quy trình, quản trị, quy tắc tu chính, và triển khai đã hợp nhất phải được đọc cùng để giữ mục đích bảo vệ của Hiến pháp.
 ---

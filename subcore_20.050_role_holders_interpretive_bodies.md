@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-E**. Until 2026-11-21 its text was implementation text in the institutions corpus: §3 was **CI-20.205 §2** (*Role Criteria, Appointment Standards, and Removal Pathways*) and §4 was **CI-20.205 §4** (*Interpretive-Body Composition Controls*).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-E**. Until 2026-11-21 its text was implementation text in the institutions corpus: §3 was **CI-20.205 §2** (*Role Criteria, Appointment Standards, and Removal Pathways*) and §4 was **CI-20.205 §4** (*Interpretive-Body Composition Controls*).
 >
 > **Upstream:** [Chapter Twenty §3.2.5 Forum Appointment Independence Requirement](core_20.000_governance.md#325-forum-appointment-independence-requirement) and [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 > **Downstream:** [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), which keeps the staffing minimum, periodic review, role maps, seat catalog, and practice license rules.
@@ -48,9 +48,9 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): role holders can be removed through a published removal pathway with due process;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): no single appointing bloc controls an interpretive body across cycles;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): anyone can see what a role requires and whether they qualify;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): role holders can be removed through a published removal pathway with due process;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): no single appointing bloc controls an interpretive body across cycles;
+    - [Participation](definitions/apex_participation_leg.md#participation): anyone can see what a role requires and whether they qualify;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): roles are filled on published merit, not patronage;
     - [Continuity](core_00.000_preamble.md#continuity): succession coverage and rotation keep institutions working and uncaptured;
@@ -79,9 +79,9 @@ This section states institutional owner duties: each institution must publish ro
 
 **Oath of office.** For each public office, the role criteria include the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No one holds the office before the oath, so nothing done before it is done in the office, as that Article states. A sentient who declines the oath is not appointed, with no other penalty. Enforcement roles, including roles held under delegated authority, take it before first using enforcement power, with the added promises that Article requires of enforcers. For each steward role that sub-Article names, the role criteria include the stewardship oath in the same way.
 
-**Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The institution's own governing authority, appointing authority, or control line may not hold its own role holder out on its own view; it refers the facts to the forum. The first rung is step-aside from one matter. The hold ends on its own bound, creates no standing effect, and may not be used to retaliate against a reporter or a refuser of an unlawful or unconstitutional instruction.
+**Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The institution's own governing authority, appointing authority, or control line may not hold its own role holder out on its own view; it refers the facts to the forum. The first rung is step-aside from one matter. The hold ends on its own bound, creates no standing effect, and may not be used to retaliate against a reporter or a refuser of an unlawful or unconstitutional instruction.
 
-**Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](subcore_03.070_band_accountability_2.md#interested-party) has a material stake, the institution must publish:
+**Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](definitions/governance_architecture.md#defa-s46-interested-party) has a material stake, the institution must publish:
 
 - a duty to disclose, as a conflict under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open, with recusal until an independent seat clears it;
 - a cooling-off period before the role holder may accept a role or benefit from that party in connection with the matter they handled, which is five years by default from the end of the role holder's last involvement in the matter, may be longer, and may be shorter only where material stake is low and the institution publishes its reasons;
@@ -124,7 +124,7 @@ These composition controls apply to bodies that interpret the Constitution under
 - Upstream:
   - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- Read with: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Primary Role](subcore_03.070_band_accountability_2.md#primary-role); [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
+- Read with: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Primary Role](definitions/governance_architecture.md#defa-s35-primary-role); [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

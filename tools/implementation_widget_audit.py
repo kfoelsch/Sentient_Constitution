@@ -133,6 +133,7 @@ def corpus_files(root: Path) -> list[Path]:
     return sorted(
         list(root.glob("core_*.md"))
         + list(root.glob("subcore_*.md"))
+        + list(root.glob("definitions/*.md"))
         + list(root.glob("corpus_*.md"))
         + list(root.glob("corpus_*/*.md"))
     )
@@ -233,7 +234,8 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
             if info["home"] != home_of.get(name) and not unit.get("why"):
                 findings.append(f"{name}: {heading}: owner {ident} has Core home {info['home']}, the unit is in chapter {home_of.get(name)}; give a 'why' or remove it")
             covered.add(info["path"])
-            infos.append(info)
+            import os
+            infos.append(dict(info, path=os.path.relpath(info["path"], path.parent.relative_to(root))))
         if len(infos) != len(owners):
             continue
         lines = path.read_text(encoding="utf-8").split("\n")

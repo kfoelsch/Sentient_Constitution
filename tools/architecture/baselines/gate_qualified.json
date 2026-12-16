@@ -59,12 +59,12 @@
       "snippet": "- **Touch protected things:** a gate may not bar:"
     },
     {
-      "key": "core_04.060_rights_part_g.md::2e434900b88d",
-      "snippet": "- the highest-exposure groups receive the strictest gate criteria, verification, and rollback readiness;"
+      "key": "core_04.060_rights_part_g.md::022a736b0107",
+      "snippet": "- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) "
     },
     {
-      "key": "core_04.060_rights_part_g.md::33387b21b482",
-      "snippet": "- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) from the day "
+      "key": "core_04.060_rights_part_g.md::2e434900b88d",
+      "snippet": "- the highest-exposure groups receive the strictest gate criteria, verification, and rollback readiness;"
     },
     {
       "key": "core_04.060_rights_part_g.md::8ecbe11bde7d",
@@ -151,8 +151,8 @@
       "snippet": "When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-One §4](co"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::ce83a7544a73",
-      "snippet": "- **The final gate:** When the adopter passes the final gate into the steady-state phase, it publishes an [Adoption Charter](subcore_03.075_band_continuity.md#a"
+      "key": "core_22.000_amendment_ratification.md::c15558fd5c4f",
+      "snippet": "- **The final gate:** When the adopter passes the final gate into the steady-state phase, it publishes an [Adoption Charter](definitions/adoption_and_transition"
     },
     {
       "key": "core_22.000_amendment_ratification.md::cefa927518f6",
@@ -219,72 +219,72 @@
       "snippet": "- Make succession mandatory for roles that gate intervention or audit."
     },
     {
-      "key": "subcore_03.070_band_accountability_3.md::28c67084875c",
-      "snippet": "- What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one gate through which a forum decision "
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::00dc90a6c005",
+      "key": "definitions/adoption_and_transition.md::00dc90a6c005",
       "snippet": "1. an Adoption Charter is published and findable as Public Oversight Baseline Disclosure once the adopter's final gate is passed, and names offices and roles on"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::034cf4c86d55",
+      "key": "definitions/adoption_and_transition.md::034cf4c86d55",
       "snippet": "1. the Adoption Transition runs on a published, phased plan whose gates open on published gate criteria met on verified evidence, and not on elapsed time, conve"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::2d806e7dd194",
-      "snippet": "- releasing a system in increments, each below the point of material effect or reliance, so that the whole escapes the gate; or"
+      "key": "definitions/adoption_and_transition.md::384a803f4120",
+      "snippet": "*In plain terms: the **Adoption Transition Record** is the published, running record of an adopter's [Adoption Transition](adoption_and_transition.md#defc-i2-ad"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::473ab9668afb",
-      "snippet": "- going live, as a pilot or in full deployment, before the gate in [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_o"
+      "key": "definitions/adoption_and_transition.md::5c2ac61d37eb",
+      "snippet": "- the phased plan and its [Adoption Transition gate criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), with each gate's result and"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::71a5cd8b4117",
+      "key": "definitions/adoption_and_transition.md::71a5cd8b4117",
       "snippet": "1. the Adoption Transition Record is published and kept current from the day the adopting document took effect, with each gate's result and evidence recorded;"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::73eea0fea56e",
+      "key": "definitions/adoption_and_transition.md::73eea0fea56e",
       "snippet": "- presenting provisional entries as settled, or letting them run on after the final gate without a published Adoption Charter;"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::8c5c75f194ff",
+      "key": "definitions/adoption_and_transition.md::8c5c75f194ff",
       "snippet": "- A gate passes with no evidence recorded."
     },
     {
-      "key": "subcore_03.075_band_continuity.md::b75ad7d657b7",
-      "snippet": "*In plain terms: the **Adoption Transition Record** is the published, running record of an adopter's [Adoption Transition](subcore_03.075_band_continuity.md#ado"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::bb5e0e458267",
-      "snippet": "- the phased plan and its [Adoption Transition gate criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria), with each gate's result and t"
-    },
-    {
-      "key": "subcore_03.075_band_continuity.md::f53944c41b30",
+      "key": "definitions/adoption_and_transition.md::f53944c41b30",
       "snippet": "- **Covers:** The published document of an adopter whose Adoption Transition has ended and whose final gate has been passed. It states:"
     },
     {
-      "key": "subcore_03.075_band_continuity.md::fe3b4e5e26e8",
+      "key": "definitions/adoption_and_transition.md::fe3b4e5e26e8",
       "snippet": "- **Rule:** Publish the adopter’s post-transition document after the final gate has passed."
     },
     {
-      "key": "subcore_03.075_band_continuity_2.md::1240b80fdb0a",
-      "snippet": "- **Scope:** where joint invocation is met, this is the Continuity home for the Chapter Eight gate that checks whether a [System](subcore_03.075_band_continuity"
+      "key": "definitions/community_and_fairness.md::48683507e7d9",
+      "snippet": "- **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a gate."
     },
     {
-      "key": "subcore_03.075_band_continuity_3.md::37bbf6da5f49",
-      "snippet": "- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the Syste"
+      "key": "definitions/forums_and_routing.md::61423b57e88c",
+      "snippet": "- What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one gate through which a forum decision "
     },
     {
-      "key": "subcore_03.075_band_continuity_4.md::24f09ff2fde0",
+      "key": "definitions/materiality_and_scrutiny.md::f7004b255506",
+      "snippet": "- **where the rules live:** the test, the rule for counting related parties together, and the challenge route live in [Domain-Specific Materiality](materiality_"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::24f09ff2fde0",
       "snippet": "- gated pathways that gate access, privilege, or eligibility;"
     },
     {
-      "key": "subcore_03.085_band_oversight.md::8e7ba1026ad9",
-      "snippet": "- **where the rules live:** the test, the rule for counting related parties together, and the challenge route live in [Domain-Specific Materiality](subcore_03.0"
+      "key": "definitions/system_certification.md::2d806e7dd194",
+      "snippet": "- releasing a system in increments, each below the point of material effect or reliance, so that the whole escapes the gate; or"
     },
     {
-      "key": "subcore_03.090_band_participation.md::48683507e7d9",
-      "snippet": "- **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a gate."
+      "key": "definitions/system_certification.md::353b34c15dd2",
+      "snippet": "- **Scope:** where joint invocation is met, this is the Continuity home for the Chapter Eight gate that checks whether a [System](systems_institutions_charters."
+    },
+    {
+      "key": "definitions/system_certification.md::44d4f0958ed3",
+      "snippet": "- going live, as a pilot or in full deployment, before the gate in [Subcore 8-D §4.1 Go-Live Gate](../subcore_08.040_system_alignment_certification_forum_proces"
+    },
+    {
+      "key": "definitions/systems_institutions_charters.md::6c49d47e8076",
+      "snippet": "- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the Syste"
     },
     {
       "key": "subcore_04.090_adoption_transition_architecture.md::46bb273a913a",
@@ -435,16 +435,16 @@
       "snippet": "- For the earlier act (the certification, the opening of the Standing Record, or the gate decision or declaration on the Adoption Transition Record), the forum "
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::aa8b2675cd96",
-      "snippet": "| **Adoption Transition Record contest** (a [Review Case](subcore_03.070_band_accountability_3.md#review-case)) | A challenge to an adopter's [Adoption Transiti"
-    },
-    {
       "key": "subcore_16.020_forum_case_seats_contest_routing.md::c773a8f6c673",
       "snippet": "- order a gate reopened or a declaration issued;"
     },
     {
       "key": "subcore_16.020_forum_case_seats_contest_routing.md::e3010aa23a02",
       "snippet": "- a gate decision, its criteria, or the evidence it rested on;"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::e7c0da287de5",
+      "snippet": "| **Adoption Transition Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to an adopter's [Adoption Transi"
     },
     {
       "key": "subcore_20.050_role_holders_interpretive_bodies.md::dea205a3a263",

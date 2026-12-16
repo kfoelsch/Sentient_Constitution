@@ -113,7 +113,8 @@ def static_check() -> int:
     mechanics = {"subcore_03.010_definition_structure.md", "subcore_03.020_definition_integrity.md",
                  "subcore_03.030_burden_traceability_verification.md"}
     ch5_glob = sorted([p.name for p in ROOT.glob("core_03.*.md")]
-                      + [p.name for p in ROOT.glob("subcore_03.*.md") if p.name not in mechanics])
+                      + [p.name for p in ROOT.glob("subcore_03.*.md") if p.name not in mechanics]
+                      + [p.relative_to(ROOT).as_posix() for p in (ROOT / "definitions").glob("*.md")])
     if ch5_glob != sorted(ch5_paths.CH5_ALL):
         problems.append(f"ch5_paths.CH5_ALL differs from the Chapter Three definition files on disk: {sorted(set(ch5_glob) ^ set(ch5_paths.CH5_ALL))}")
 

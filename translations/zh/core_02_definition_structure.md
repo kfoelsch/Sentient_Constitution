@@ -20,7 +20,7 @@
 > - **第二章（本文件）** — O/M/A/C 定义结构与组件对齐：每一项定义链接**本体（O）**（它是什么）、与**评估（A）**义务交织的**测量（M）**登记（必须如何测量与评估），以及**合规（C）**（必须成立什么）（[§1 宗旨与角色](core_02_definition_structure.md#1-宗旨与角色)；[§2 定义完整性要求](core_02_definition_structure.md#2-定义完整性要求)）。
 > - **第三章** — 定义完整性、规避与不合规（[第三章](core_03_definition_integrity.md#第三章定义完整性规避与不合规)）。
 > - **第四章** — 举证责任、定义可追溯性、可观察性、安全限度下的核验，以及核验可及性（[第四章 — 举证责任、可追溯性与核验](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification)）。
-> - **第五章**——用于衡量、评估和合规的共同词汇（五个四元组分带文件和宪制目标文件第1至3节中的独立、分组及成套定义：[繁荣目标](core_05_apex_flourishing_aim.md)、[监督](core_05_band_oversight.md)、[参与](../../core_05.055_band_participation.md)、[问责](../../core_05.035_band_accountability.md)、[连续性](../../core_05.040_band_continuity.md)、[整合性](core_05_band_integrative.md)）；阅读顺序和图示见[第五章A部分](core_05__definitions_home.md#chapter-five-compass-and-definition-map)。
+> - **第五章**——用于衡量、评估和合规的共同词汇（五个四元组分带文件和宪制目标文件第1至3节中的独立、分组及成套定义：[繁荣目标](definitions/apex_flourishing_aim.md)、[监督](core_05__definitions_home.md#oversight-band)、[参与](../../core_03.000_definitions_home.md#participation-band)、[问责](../../core_03.000_definitions_home.md#accountability-band)、[连续性](../../core_03.000_definitions_home.md#continuity-band)、[整合性](core_05__definitions_home.md#integrative-band)）；阅读顺序和图示见[第五章A部分](core_05__definitions_home.md#chapter-five-compass-and-definition-map)。
 > - **CJS** — 跨实施用语的操作性定义（[CJS-5.105](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) 操作性聚类库）；适用第五章典范家园 — 不得重新定义它们。**CS**、**CI** 与 **CF** 中的领域分类与协议遵循同一规则。
 >
 > 额外导航：
@@ -46,7 +46,7 @@
 - 上游：[第二章开篇](#第二章定义结构与组件要求) — O/M/A/C 分解与内部对齐要求。
 - 四元腿：**监督**、**问责**（定义必须可评估，并在可观察行为上可执行）。首要宗旨：**繁盛**与**延续**。[实质利害](core_00_preamble.md#material-stake)缩放适用于全章。
 - 下游：[§1.2 测量组件](#12-measurement-components)与 [§1.3 评估组件](#13-assessment-components)（*与评估义务交织的测量（M）登记；本章中的 O/M/A/C 入口形态*）；[§2 定义完整性要求](#2-定义完整性要求)；[第三章，第 1 节 — 定义完整性与反规避约束](core_03_definition_integrity.md#1-定义完整性与反规避约束)；[第四章，第 1 节 — 排他执行与负担分配](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation)；[第五章指南针与定义地图](core_05__definitions_home.md#第五章指南针与定义地图)。
-- 一并阅读：[序言 — 宪法主责登记](core_00_preamble.md#4-原则定义与权利)与[权威栈与内部层级](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy)；[宪法约束](../../core_05.045_band_integrative.md#constitutional-constraint) — 其后的执行、治理、实施、测量、审计与分类机制必须遵从；[CJS-5.105 §1 宪法指南针与聚类地图](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — 操作性定义适用、且不得重新定义第五章典范家园。
+- 一并阅读：[序言 — 宪法主责登记](core_00_preamble.md#4-原则定义与权利)与[权威栈与内部层级](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)；[宪法约束](../../definitions/corpus_and_authority.md#constitutional-constraint) — 其后的执行、治理、实施、测量、审计与分类机制必须遵从；[CJS-5.105 §1 宪法指南针与聚类地图](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — 操作性定义适用、且不得重新定义第五章典范家园。
 
 </details>
 
@@ -60,7 +60,7 @@
 - **评估（A）** — 该用语必须如何被评估。在第五章叶定义上，**测量（M）**登记被织入**评估（A）**组件。见 [§1.3 评估组件](#13-assessment-components)。
 - **合规（C）** — 实践中必须为真者。
 
-那些部分必须在每一项定义内部保持一致。执行、治理、实施、测量运营、审计，以及超出定义范围的分类机制，属于其后各章；它们必须遵从此处确立的[宪法约束](../../core_05.045_band_integrative.md#constitutional-constraint)。
+那些部分必须在每一项定义内部保持一致。执行、治理、实施、测量运营、审计，以及超出定义范围的分类机制，属于其后各章；它们必须遵从此处确立的[宪法约束](../../definitions/corpus_and_authority.md#constitutional-constraint)。
 
 每个定义都**必须**适用于系统实际运行时的整个系统——包括分布于感知主体、机器和不同地点的系统。O、M、A和C各部分**必须**在相同评估范围、相同测试条件下同时通过。通过剔除系统部分、缩小计入范围或削弱其他部分来让某一部分通过，不算通过。
 
@@ -190,7 +190,7 @@
 
 - 上游：[§1 宗旨与角色](#1-宗旨与角色) — O/M/A/C 组件结构与整系统联合满足规则。
 - 下游：[§2.4 歧义下的解释规则](#24-歧义下的解释规则)；[§3 跨定义栈的一致性](#3-跨定义栈的一致性)；[第三章，第 1 节 — 定义完整性与反规避约束](core_03_definition_integrity.md#1-定义完整性与反规避约束)；[第四章，第 1 节 — 排他执行与负担分配](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation)；[第四章，第 5 节 — 合规证据标准](../../core_04.000_burden_traceability_verification.md#5-compliance-evidence-standard)。
-- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 第二至四章中每一处「合理可预见」的操作性含义。
+- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 第二至四章中每一处「合理可预见」的操作性含义。
 
 </details>
 
@@ -219,7 +219,7 @@
 定义必须写成：
 - 所有部分 (O, M, A, C) 只能在反映系统真实行为及其真实产出的条件下一并被满足
 - 任何部分都不得通过概括、拆分、缩小评估范围或遗漏系统中实际重要的要素、交互或影响的描述来视为满足
-- 任何测量都不得顶替它本应捕捉的结果；偏离其所代表真实世界结果的测量（见[替代指标偏离](../../core_05.050_band_oversight.md#proxy-divergence)）不能满足该定义，并且测量的选择不得收缩必须被评估者，或实践中必须成立者
+- 任何测量都不得顶替它本应捕捉的结果；偏离其所代表真实世界结果的测量（见[替代指标偏离](../../definitions/materiality_and_scrutiny.md#proxy-divergence)）不能满足该定义，并且测量的选择不得收缩必须被评估者，或实践中必须成立者
 - 任何未陈述的假设、隐藏依赖或被省略的条件，都不得改变或削弱必须被评估者，或实践中必须成立者
 
 <a id="24-interpretation-rule-under-ambiguity"></a>
@@ -239,11 +239,11 @@
 
 - 上游：原则：[§2 定义完整性要求](#2-定义完整性要求)；[§1 宗旨与角色](#1-宗旨与角色)。
 - 下游：[第三章，第 2 节 — 来自可观察系统行为的不合规](core_03_definition_integrity.md#2-来自可观察系统行为的不合规)；[第四章，第 2 节 — 定义可追溯性要求](../../core_04.000_burden_traceability_verification.md#2-definition-traceability-requirement)；第四章第 **4.1**、**3**、**5** 与 **6** 节中，「合理可预见」出现且没有指向第五章的行内指针之处。
-- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 统管第二至四章中每一处「合理可预见」的规则；操作性含义在[合理可预见](../../core_05.050_band_oversight.md#reasonably-foreseeable)（第五章，第 3 节 — 依赖聚类（真理与认识完整性聚类；可预见性勤勉））。
+- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 统管第二至四章中每一处「合理可预见」的规则；操作性含义在[合理可预见](../../definitions/truth_and_publication.md#reasonably-foreseeable)（第五章，第 3 节 — 依赖聚类（真理与认识完整性聚类；可预见性勤勉））。
 
 </details>
 
-<strong><span style="color: #2563eb;">定义：</span></strong> [可预见性](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定义：</span></strong> [可预见性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *用直白的话说：一项定义不只是必须在纸上保持整体成立 — 它必须在真实世界中跨定义栈保持整体成立。其各部分必须在正常、降级与对抗性运行中以同一方式对齐，随时间、跨相连系统、在你能够合理预见的每一种情形中，以及在对其语词的每一种公正读法下。*
 

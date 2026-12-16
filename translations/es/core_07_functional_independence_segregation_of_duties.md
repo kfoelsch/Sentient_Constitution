@@ -21,7 +21,7 @@
 - Antecedentes: [Tétrada Constitucional](core_00_preamble.md#constitutional-tetrad) — en especial **supervisión** y **rendición de cuentas**; [interés material](core_00_preamble.md#material-stake); [Estándar de Custodia Compartida del Capítulo Uno §17.1](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard); [Gobernanza bajo Disciplina de Custodia del Capítulo Uno §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Artículo XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Auditoría, transparencia y verificación independiente*).
 - Subsecciones: [§1](#1-purpose-scope-and-owner-boundary); [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§6](#6-proportional-scaling-and-merged-hosting); [§7](#7-emergency-and-urgent-action); [§8](#8-act-records-and-attributable-handoffs); [§9](#9-relationship-to-later-processes).
 - Consecuencias: [Capítulo Ocho](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Capítulo Nueve](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Capítulo Doce](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Capítulo Trece](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); texto de implementación designado arriba.
-- Leer con: [Detección de Desalineación del Capítulo Uno §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*detección plural y revisión*); [Acción Atribuible](core_05_band_accountability.md#attributable-action); [Integridad de Atribución](core_05_band_accountability.md#attribution-integrity); [Auditabilidad](core_05_band_oversight.md#auditability); [Impugnabilidad](core_05_band_accountability.md#contestability); [Proporcionalidad](core_05_band_accountability.md#proportionality).
+- Leer con: [Detección de Desalineación del Capítulo Uno §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*detección plural y revisión*); [Acción Atribuible](definitions/accountability_and_redress.md#attributable-action); [Integridad de Atribución](definitions/accountability_and_redress.md#attribution-integrity); [Auditabilidad](definitions/transparency_and_audit.md#auditability); [Impugnabilidad](definitions/accountability_and_redress.md#contestability); [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality).
 
 </details>
 
@@ -35,7 +35,7 @@ El Capítulo Ocho es el titular constitucional del **piso de independencia funci
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Antecedentes: afirmación de titularidad al inicio del capítulo; [Capítulo Uno §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Supervisión](core_05_apex_oversight_leg.md#oversight-constitutional); [Rendición de cuentas](core_05_apex_accountability_leg.md#accountability).
+- Antecedentes: afirmación de titularidad al inicio del capítulo; [Capítulo Uno §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Supervisión](definitions/apex_oversight_leg.md#oversight-constitutional); [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability).
 - Consecuencias: desde [§2](#2-four-seat-constitutional-requirement) hasta [§9](#9-relationship-to-later-processes); todo proceso posterior que produzca o modifique un acto materialmente vinculante.
 - Leer con: [Capítulo Cuatro](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) para la base de verificación; [Artículo XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*Piso de Fiabilidad y Confiabilidad*) y [Artículo XIII-B](core_06_rights_part_c.md#article-xiii-b-right-to-redress-and-remedy) (*Derecho a Reparación y Remedio*) para impugnación y reparación; [Artículo XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Auditoría, transparencia y verificación independiente*) para los Pisos de Derechos de verificación independiente.
 
@@ -43,7 +43,7 @@ El Capítulo Ocho es el titular constitucional del **piso de independencia funci
 
 <br>
 
-*En términos sencillos: antes de confiar en un proceso constitucional —o en una decisión de nivel de las partes interesadas dentro de un sistema, institución o ámbito de decisión acotado y ya autorizado— hay que separar las funciones que lo componen. Este piso se aplica tanto a la [Capa de Contrato Constitucional](core_05_band_integrative.md#constitutional-contract-layer) como a la [Participación de las Partes Interesadas en el Sistema](core_05_band_participation.md#stakeholder-status-and-weight). Un senciente, cargo, sistema de IA, órgano de partes interesadas o representante que busca un resultado no puede también aportar la supuesta comprobación independiente, controlar el registro oficial de esa comprobación ni decidir la impugnación de esta.*
+*En términos sencillos: antes de confiar en un proceso constitucional —o en una decisión de nivel de las partes interesadas dentro de un sistema, institución o ámbito de decisión acotado y ya autorizado— hay que separar las funciones que lo componen. Este piso se aplica tanto a la [Capa de Contrato Constitucional](definitions/corpus_and_authority.md#constitutional-contract-layer) como a la [Participación de las Partes Interesadas en el Sistema](definitions/collective_choice_and_association.md#stakeholder-status-and-weight). Un senciente, cargo, sistema de IA, órgano de partes interesadas o representante que busca un resultado no puede también aportar la supuesta comprobación independiente, controlar el registro oficial de esa comprobación ni decidir la impugnación de esta.*
 
 Este capítulo se aplica a todo [Acto Materialmente Vinculante](../../core_05.035_band_accountability.md#materially-binding-act), según lo define el Capítulo Cinco, incluidos:
 
@@ -245,9 +245,9 @@ Esa respuesta es el cumplimiento del deber, no el abandono del acto. El acto pro
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Antecedentes: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Transparencia](core_05_band_oversight.md#transparency); [Auditabilidad](core_05_band_oversight.md#auditability).
+- Antecedentes: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Transparencia](definitions/transparency_and_audit.md#transparency); [Auditabilidad](definitions/transparency_and_audit.md#auditability).
 - Consecuencias: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*Carriles de separación funcional*); [CI-4.5](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-16205-5-authorized-roles-and-accountability-chains) (*Funciones autorizadas y cadenas de rendición de cuentas*); registros de los Capítulos Ocho y Nueve.
-- Leer con: [Carta](core_05_band_continuity.md) y [Capítulo Trece §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
+- Leer con: [Carta](core_05__definitions_home.md#continuity-band) y [Capítulo Trece §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -300,9 +300,9 @@ El titular puede utilizar personal o herramientas para ayudar en el trabajo del 
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Antecedentes: [§2](#2-four-seat-constitutional-requirement); [interés material](core_00_preamble.md#material-stake); [Necesidad](core_05_band_accountability.md#necessity); [Proporcionalidad](core_05_band_accountability.md#proportionality).
+- Antecedentes: [§2](#2-four-seat-constitutional-requirement); [interés material](core_00_preamble.md#material-stake); [Necesidad](definitions/harm_and_proportionality.md#necessity); [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality).
 - Consecuencias: [Capítulo Nueve §3.7](core_11_standing_assessment.md#59-informal-and-small-scope-records); [CJS-2.4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Dotación de personal por carriles y redundancia de competencias graduadas por clase*); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*Carriles de separación funcional*).
-- Leer con: [Carga Evitable](core_05_band_continuity.md#avoidable-burden) y [Proceso Antidegradante del Capítulo Uno §3.3](core_01_a_values_principles.md#33-anti-degrading-process).
+- Leer con: [Carga Evitable](definitions/efficiency_capacity_dependency.md#avoidable-burden) y [Proceso Antidegradante del Capítulo Uno §3.3](core_01_a_values_principles.md#33-anti-degrading-process).
 
 </details>
 
@@ -401,7 +401,7 @@ Cuanto mayor sea el daño posible y mayor la dependencia de otras personas respe
 
 - Antecedentes: [§2](#2-four-seat-constitutional-requirement); [§6](#6-proportional-scaling-and-merged-hosting); [medidas de emergencia y carga de continuación del Capítulo Doce §6.1](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden); [postura provisional predeterminada](core_01_b_interaction_interpretation.md#default-interim-posture).
 - Consecuencias: procesos de incidentes, contención, liberación, continuación y revisión posterior al evento en el texto de implementación designado.
-- Leer con: [Puntualidad](core_05_apex_timeliness_leg.md#timeliness-constitutional), [Preservación de Pruebas](core_05_band_oversight.md#evidence-preservation) y [catálogo de puestos CI-4.6 — arquetipos de funciones de proceso y límites operativos](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
+- Leer con: [Puntualidad](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Preservación de Pruebas](definitions/transparency_and_audit.md#evidence-preservation) y [catálogo de puestos CI-4.6 — arquetipos de funciones de proceso y límites operativos](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
 
 </details>
 
@@ -438,7 +438,7 @@ Ninguno de los siguientes constituye por sí solo una emergencia:
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Antecedentes: desde [§2](#2-four-seat-constitutional-requirement) hasta [§7](#7-emergency-and-urgent-action); [Registro de Acto Materialmente Vinculante](../../core_05.035_band_accountability.md#materially-binding-act-record); [Acción Atribuible](core_05_band_accountability.md#attributable-action); [Integridad de Atribución](core_05_band_accountability.md#attribution-integrity).
+- Antecedentes: desde [§2](#2-four-seat-constitutional-requirement) hasta [§7](#7-emergency-and-urgent-action); [Registro de Acto Materialmente Vinculante](../../core_05.035_band_accountability.md#materially-binding-act-record); [Acción Atribuible](definitions/accountability_and_redress.md#attributable-action); [Integridad de Atribución](definitions/accountability_and_redress.md#attribution-integrity).
 - Consecuencias: [acción atribuible inspeccionable CS-4 §10](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action); [reglas compartidas de puestos CI-4.6](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules); todo registro de proceso regido por el §8; [`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json) (*formato base verificable por máquina; apoyo al proceso, no una segunda definición*).
 - Leer con: [§4 Enrutamiento al Puesto Incorrecto](#4-wrong-seat-routing) y [Capítulo Cuatro §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 
@@ -476,7 +476,7 @@ Los registros de actividad muestran quién hizo qué, pero por sí solos no demu
 
 - Antecedentes: desde [§1](#1-purpose-scope-and-owner-boundary) hasta [§8](#8-act-records-and-attributable-handoffs).
 - Consecuencias: [Capítulo Ocho](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Capítulo Nueve](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Capítulo Doce](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Capítulo Trece](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Leer con: [Pila de Autoridad y Jerarquía Interna](core_05_band_integrative.md#owner-non-relocation) y el [registro de titulares del Preámbulo](core_00_preamble.md#4-principles-definitions-and-rights).
+- Leer con: [Pila de Autoridad y Jerarquía Interna](definitions/corpus_and_authority.md#owner-non-relocation) y el [registro de titulares del Preámbulo](core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 
@@ -502,6 +502,6 @@ Un capítulo posterior puede imponer requisitos más estrictos de independencia,
 
 ---
 
-**Archivo anterior:** [core_05_band_performance.md](core_05_band_performance.md)
+**Archivo anterior:** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 
 **Archivo siguiente:** [core_08_a_system_alignment_certification_evaluation.md](core_09.000_system_alignment_certification_evaluation.md#chapter-nine-part-a-certification-evaluation)

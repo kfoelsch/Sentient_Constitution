@@ -65,7 +65,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
-- மேல்வழி: [அத்தியாயம் பதின்மூன்று](#chapter-thirteen-non-regression-and-substantive-amendment-validity) தொடக்கத் தளப் பட்டியல் (அத்தியாயங்கள் ஒன்று முதல் நான்கு, பத்து, பதினொன்று); ஒருங்கிணைந்த வரையறைகள் — [பாதுகாப்பு (கட்டுப்பாடு)](../../core_05_band_continuity.md#safety-constraint), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](core_05_band_oversight.md#truth-constitutional-constraint), [அறிவார்ந்த முழுமை](core_05_band_oversight.md#epistemic-integrity) ([உண்மையும் அறிவார்ந்த முழுமையும்](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster) கீழ் நியம O/M/A/C), [கண்ணியமும் சம ஒழுக்க நிலையும்](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [பொருளுள்ள செயல்திறன்](../../core_05_band_participation.md#meaningful-agency), இயக்க உரையில் பெயரிடப்பட்ட தொடர்புடைய தளங்கள் ([அத்தியாயம் ஐந்து வரையறைகள்](core_05__definitions_home.md#chapter-five-foundational-definitions)).
+- மேல்வழி: [அத்தியாயம் பதின்மூன்று](#chapter-thirteen-non-regression-and-substantive-amendment-validity) தொடக்கத் தளப் பட்டியல் (அத்தியாயங்கள் ஒன்று முதல் நான்கு, பத்து, பதினொன்று); ஒருங்கிணைந்த வரையறைகள் — [பாதுகாப்பு (கட்டுப்பாடு)](../../core_05_band_continuity.md#safety-constraint), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#truth-constitutional-constraint), [அறிவார்ந்த முழுமை](definitions/truth_and_publication.md#epistemic-integrity) ([உண்மையும் அறிவார்ந்த முழுமையும்](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster) கீழ் நியம O/M/A/C), [கண்ணியமும் சம ஒழுக்க நிலையும்](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [பொருளுள்ள செயல்திறன்](../../core_05_band_participation.md#meaningful-agency), இயக்க உரையில் பெயரிடப்பட்ட தொடர்புடைய தளங்கள் ([அத்தியாயம் ஐந்து வரையறைகள்](core_05__definitions_home.md#chapter-five-foundational-definitions)).
 - கீழ்வழி: [§2](#2-test-1-substantive-non-regression-validity) சோதனை 1 பட்டியல்; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) தவிர்ப்பு-எதிர்ப்பும் பரிந்துரைத் தூண்டல்களும்.
 - இதனுடன் படிக்க: உரிமைத் தள நுணுக்கங்களுக்கு [அத்தியாயம் ஆறு](core_06_rights_part_a.md#chapter-six-foundational-rights); சரிபார்ப்பு, நிலைத்தட வாயில்கள், கவனிக்கக்கூடிய தன்மை ஆகியவற்றைச் சாத்தியமான மறைமுகச் சுருக்க வெக்டர்களாக [அத்தியாயங்கள் இரண்டு முதல் நான்கு](core_02_definition_structure.md).
 
@@ -158,7 +158,7 @@
 
 - மேல்வழி: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) பரிந்துரை-மட்டும் ஒழுக்கம்; [அத்தியாயம் எட்டு](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) மற்றும் [அத்தியாயம் பத்து](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) நியம உரிமையாளர்கள்.
 - கீழ்வழி: [அத்தியாயம் பதினைந்து §12](../../core_17_amendment_ratification.md#12-layer-scope) கண்ணாடி நடைமுறை-அடுக்கு ஒழுக்கம்; மதிப்பாய்வு நிறைவேற்ற இயங்கமைப்புக்கான செயல்படுத்தல் உரை.
-- இதனுடன் படிக்க: [அதிகார அடுக்கும் உள் படிநிலையும்](core_05_band_integrative.md#owner-non-relocation) மற்றும் [முகவுரை — நேர்மறை உரிமையாளர் பதிவேடு](core_00_preamble.md#4-principles-definitions-and-rights); மாற்றப் பாதை மற்றும் இணைப்பு குறித்து [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); இட-வகைப்பாட்டு வகைப்பாட்டை நகலாக்காத செல்லுபடிச் சோதனைகளுக்கு [அத்தியாயம் பதினைந்து](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
+- இதனுடன் படிக்க: [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#owner-non-relocation) மற்றும் [முகவுரை — நேர்மறை உரிமையாளர் பதிவேடு](core_00_preamble.md#4-principles-definitions-and-rights); மாற்றப் பாதை மற்றும் இணைப்பு குறித்து [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); இட-வகைப்பாட்டு வகைப்பாட்டை நகலாக்காத செல்லுபடிச் சோதனைகளுக்கு [அத்தியாயம் பதினைந்து](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
 
 </details>
 
@@ -169,14 +169,14 @@
 இந்த அத்தியாயம் உடனடி செல்லுபடி-காப்புக் கட்டுப்பாடுகளை விதிக்கலாம். அந்தக் கட்டுப்பாடுகள் இவற்றை உள்ளடக்குகின்றன:
 - உயர்த்தப்பட்ட மதிப்பாய்வு;
 - பொருள்ரீதியாகத் தேவைப்படும் இடத்தில் தற்காலிக இடைநிறுத்தம்;
-- [சான்று பாதுகாப்பு](core_05_band_oversight.md#evidence-preservation); மற்றும்
+- [சான்று பாதுகாப்பு](definitions/transparency_and_audit.md#evidence-preservation); மற்றும்
 - திருத்த வெளியீடு.
 
-[அதிகார அடுக்கும் உள் படிநிலையும்](core_05_band_integrative.md#owner-non-relocation) கீழ், இந்த அத்தியாயம் பிற அரசியலமைப்பு உரிமையாளர் அடுக்கு ஏற்ற கடமைகளை உள்வாங்கவோ, மீண்டும் கூறவோ, இடம்மாற்றவோ கூடாது — இறுதிக் குற்ற வகைப்பாடு, தடை வகைப்பாடு, நிலைத்தட அளவீடு, தீர்ப்புப் பணிப்பாய்வு, அல்லது அத்தியாயங்கள் எட்டு, பத்து, பதினொன்று, பதினைந்து முறையே உரிமைகொள்ளும் நடைமுறைத் திருத்தச் செல்லுபடி உட்பட. இந்த அத்தியாயத்திலோ **அத்தியாயம் பதினைந்திலோ** இட-சுவை அல்லது வகைப்பாட்டு-சுவை மொழி நியம உரிமையாளர்களுக்கு வழிமாற்ற **தூண்டல் அல்லது பரிந்துரை அனுமானமாக** மட்டுமே இயங்குகிறது, இறுதிக் குற்ற வகைப்பாட்டுக்கு **நியமமற்றது**.
+[அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#owner-non-relocation) கீழ், இந்த அத்தியாயம் பிற அரசியலமைப்பு உரிமையாளர் அடுக்கு ஏற்ற கடமைகளை உள்வாங்கவோ, மீண்டும் கூறவோ, இடம்மாற்றவோ கூடாது — இறுதிக் குற்ற வகைப்பாடு, தடை வகைப்பாடு, நிலைத்தட அளவீடு, தீர்ப்புப் பணிப்பாய்வு, அல்லது அத்தியாயங்கள் எட்டு, பத்து, பதினொன்று, பதினைந்து முறையே உரிமைகொள்ளும் நடைமுறைத் திருத்தச் செல்லுபடி உட்பட. இந்த அத்தியாயத்திலோ **அத்தியாயம் பதினைந்திலோ** இட-சுவை அல்லது வகைப்பாட்டு-சுவை மொழி நியம உரிமையாளர்களுக்கு வழிமாற்ற **தூண்டல் அல்லது பரிந்துரை அனுமானமாக** மட்டுமே இயங்குகிறது, இறுதிக் குற்ற வகைப்பாட்டுக்கு **நியமமற்றது**.
 
 பிற உரிமையாளர் அடுக்கிலிருந்து தீர்ப்புப் பணிப்பாய்வு, தடை இயங்கமைப்பு, அல்லது வகைப்பாட்டுப் பொருளை **அத்தியாயம் பதின்மூன்று** அல்லது **அத்தியாயம் பதினைந்துக்கு** கொண்டு வரும் அடுக்குகளுக்கிடையிலான முரண் — நேரடி உரையாலோ, வாசிப்பவருக்கான வழிகாட்டல் உரையை இயக்க விளைவாக உயர்த்துவதாலோ, மதிப்பாய்வு-தூண்டல் மொழியிலிருந்து ஊகிப்பதாலோ — இந்தப் பிரிவு கீழ் **இணக்கமின்மை**.
 
-குற்ற-சுவை, தடை-சுவை, அல்லது வகைப்பாட்டு-சுவை மொழியைத் தொடும் எதிர்காலச் சேர்க்கைகள் [முகவுரை — நேர்மறை உரிமையாளர் பதிவேட்டில்](core_00_preamble.md#4-principles-definitions-and-rights) நியம உரிமையாளர் இல்லத்துக்கு வெளிப்படையான இடம்மாற்றா சுட்டியை உள்ளடக்க வேண்டும், [அதிகார அடுக்கும் உள் படிநிலையும்](core_05_band_integrative.md#owner-non-relocation) உடன் படிக்க.
+குற்ற-சுவை, தடை-சுவை, அல்லது வகைப்பாட்டு-சுவை மொழியைத் தொடும் எதிர்காலச் சேர்க்கைகள் [முகவுரை — நேர்மறை உரிமையாளர் பதிவேட்டில்](core_00_preamble.md#4-principles-definitions-and-rights) நியம உரிமையாளர் இல்லத்துக்கு வெளிப்படையான இடம்மாற்றா சுட்டியை உள்ளடக்க வேண்டும், [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#owner-non-relocation) உடன் படிக்க.
 
 <details>
 <summary><strong><span style="color: #2563eb;">வாசிப்பவருக்கான வழிகாட்டல் (செயல்படாதது): அத்தியாயம் பதின்மூன்று அடுக்கு வழிமாற்ற அட்டவணை</span></strong></summary>

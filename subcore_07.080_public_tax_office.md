@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-H**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-H**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Tax Office*); [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
 > **Read with:** [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
@@ -87,9 +87,9 @@ An assembly decides taxes and spending, and that does not change. Without an ind
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): an assembly that lets debt pass the ceiling sees taxes it chose in advance switch on, in public;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): an assembly that lets debt pass the ceiling sees taxes it chose in advance switch on, in public;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the polity keeps room to borrow in a crisis, and [Flourishing](core_00.000_preamble.md#flourishing), because protected commitments are paid and no one below the survival floor pays more;
 - Chapter Two principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

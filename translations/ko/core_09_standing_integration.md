@@ -204,7 +204,7 @@
 **경로 구별 — governance-voting 대 stakeholder-participation:**
 
 - **governance-voting**은 [제12장 §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) 아래 거버넌스 투표와 견줄 만한 정당성 메커니즘의 구속력 있는 집단 선택 참여를 덮으며, **기초 헌법 선택**을 포함한다. 이미 수권된 체계, 제도, 또는 한정된 결정 영역 안의 이해관계에 맞춰 무게를 둔 목소리는 **포함하지 않는다**.
-- **stakeholder-participation**은 [영향받는 쪽 무게](../../core_05.055_band_participation.md#stakeholder-weight)와 [구속력 있는 영향받는 쪽 선택](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 아래 이해관계에 맞춰 무게를 둔 영향, 구속력 있는 영향받는 쪽 선택, 견줄 만한 영향받는 쪽의 체계 참여 경로를 덮는다. [영향받는 쪽](../../core_05.055_band_participation.md#stakeholder) 지위 자체를 **지우지 않으며**, **governance-voting** 잠금을 **대신하지 않는다**.
+- **stakeholder-participation**은 [영향받는 쪽 무게](../../definitions/collective_choice_and_association.md#stakeholder-weight)와 [구속력 있는 영향받는 쪽 선택](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 아래 이해관계에 맞춰 무게를 둔 영향, 구속력 있는 영향받는 쪽 선택, 견줄 만한 영향받는 쪽의 체계 참여 경로를 덮는다. [영향받는 쪽](../../definitions/collective_choice_and_association.md#stakeholder) 지위 자체를 **지우지 않으며**, **governance-voting** 잠금을 **대신하지 않는다**.
 
 확인된 영향받는 쪽 경로 부패, 포획, 거짓 이해관계 남용, 또는 강제적 참여 무게 게임이 방아쇠인 곳, [§5.5](#55-special-locks) 아래 [영향받는 쪽 참여 궤적 잠금](#55-special-locks)을 적용하라.
 
@@ -257,7 +257,7 @@
 
 **면제.** 방아쇠는 [§5.5](#55-special-locks) 특별 잠금, 위반 축 슬롯 **7**, **8**, 또는 **9** 소견에 붙은 잠금, 또는 [§5.4](#54-special-violation-rules) 아래 강제적 또는 자유를 제한하는 안전장치를 느슨하게 하지 않는다. [§10.10](#1010-contest-pathway-or-info-sphere-flooding) 아래 다툼 경로 쇄도로 확인된 제출은 이 규칙을 건드리는 적체에 세지 않는다.
 
-**측정.** 발급한 잠금 대 시작한 구제와 결정된 복원의 비는 [헌법 성과 측정 가족](core_05_band_performance.md#performance-measurement-family) 아래 헌법 성과 지표다. 이어진 기간에 걸쳐 그 비가 벌어지는 것은 위반 쪽 [피할 수 있는 부담](../../core_05.040_band_continuity.md#avoidable-burden)의 증거이며, 구제 쪽 [§9](#9-enforcement-realism) 종이 경로 실패의 증거다; 중립 운영 지표가 아니다.
+**측정.** 발급한 잠금 대 시작한 구제와 결정된 복원의 비는 [헌법 성과 측정 가족](definitions/apex_constitutional_performance.md#performance-measurement-family) 아래 헌법 성과 지표다. 이어진 기간에 걸쳐 그 비가 벌어지는 것은 위반 쪽 [피할 수 있는 부담](../../core_05.040_band_continuity.md#avoidable-burden)의 증거이며, 구제 쪽 [§9](#9-enforcement-realism) 종이 경로 실패의 증거다; 중립 운영 지표가 아니다.
 
 <a id="5-lock-design-and-enforcement"></a>
 ### 5. 잠금 설계와 집행
@@ -467,9 +467,9 @@
   - 이해관계에 맞춰 무게를 둔 영향;
   - 구속력 있는 영향받는 쪽 선택 참여;
   - 영향받는 쪽 대표 권한; 그리고
-  - [영향받는 쪽 무게](../../core_05.055_band_participation.md#stakeholder-weight)와 [구속력 있는 영향받는 쪽 선택](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 아래 영향받는 체계, 제도, 또는 한정된 결정 영역 안의 견줄 만한 영향받는 쪽의 체계 참여 경로.
+  - [영향받는 쪽 무게](../../definitions/collective_choice_and_association.md#stakeholder-weight)와 [구속력 있는 영향받는 쪽 선택](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 아래 영향받는 체계, 제도, 또는 한정된 결정 영역 안의 견줄 만한 영향받는 쪽의 체계 참여 경로.
 - **그 자체로 제한하지 않는 것:**
-  - [영향받는 쪽](../../core_05.055_band_participation.md#stakeholder) 지위 또는 감지자가 실질로 영향받는다는 인정;
+  - [영향받는 쪽](../../definitions/collective_choice_and_association.md#stakeholder) 지위 또는 감지자가 실질로 영향받는다는 인정;
   - [제12장 §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) 아래 **governance-voting** 경로, **기초 헌법 선택**, 또는 견줄 만한 정당성 메커니즘의 구속력 있는 집단 선택;
   - 권리 바닥 최소, 생존 필수 접근, 또는 헌법상 요구되는 감사, 다툼, 구제 경로.
 - **위험:** 영향받는 쪽 목소리의 계속된 포획이나 왜곡, 거짓 이해관계 지배, 강제된 참여 무게, 같은 또는 관련 영역에서의 영향받는 쪽 경로 남용 재발.
@@ -707,7 +707,7 @@
   - 기대 기간 또는 검토 리듬; 그리고
   - **제 XIII-B조** (*다툼, 검토, 구제에 대한 권리*) 아래 다툼 경로.
 - **정직한 비용:** 궤적 잠금은 실제 문을 닫고, 점검 가능 행위 의무는 그것을 지는 책임 있는 관리자에게 실제 부담이다. 채택하는 이는 영향받는 감지자에게 궤적을 설명하는 자료에서, 궤적이 아닌 것과 나란히, 그 비용을 훤히 말해야 한다. 궤적의 한도만 말하고 그 무게를 빼는 것은 [진실](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) 결함이다.
-- **느껴진 부담 측정:** 채택하는 이는 [참여 측정 가족](core_05_apex_participation_leg.md#participation-measurement-family) 아래, 영향받는 감지자가 궤적 효과를 한정된 명명된 경로 조건이 아니라 일반 가치 순위, 평판 점수, 또는 영구 지위로 경험하는지를 측정해야 한다. 법적 범주와 살아지는 범주 사이의 실질 어긋남은 [제1장 §6.2.4](core_01_b_interaction_interpretation.md#1324-proxy-divergence-invalidation) 아래 [대리지표 이탈](core_05_band_oversight.md#proxy-divergence)이다: 설계, 공개, 또는 [§7.1](#71-anti-aggregation-of-named-pathway-effects) 집행을 통해 기록되고, 격상되고, 교정되어야 한다 — 설명으로 넘기지 말라.
+- **느껴진 부담 측정:** 채택하는 이는 [참여 측정 가족](definitions/apex_participation_leg.md#participation-measurement-family) 아래, 영향받는 감지자가 궤적 효과를 한정된 명명된 경로 조건이 아니라 일반 가치 순위, 평판 점수, 또는 영구 지위로 경험하는지를 측정해야 한다. 법적 범주와 살아지는 범주 사이의 실질 어긋남은 [제1장 §6.2.4](core_01_b_interaction_interpretation.md#1324-proxy-divergence-invalidation) 아래 [대리지표 이탈](definitions/materiality_and_scrutiny.md#proxy-divergence)이다: 설계, 공개, 또는 [§7.1](#71-anti-aggregation-of-named-pathway-effects) 집행을 통해 기록되고, 격상되고, 교정되어야 한다 — 설명으로 넘기지 말라.
 
 <a id="8-restoration-and-reassessment"></a>
 ### 8. 복원과 재평가
@@ -734,7 +734,7 @@
 - 슬롯 **4**, **5**, 또는 **6** 소견은 [§6.1](#61-recency-and-currentness) 기여 반감기를 넘지 못할 공표된 기간 뒤에 보관된다;
 - 슬롯 **7**, **8**, 또는 **9** 소견은 [§5.5](#55-special-locks) 복원 규칙과 제10장에 따라, 무기한 활성으로 남는다.
 
-보관은 삭제가 아니다. [증거 보존](core_05_band_oversight.md#evidence-preservation)은 계속된다; 보관된 기록은, 살아 있는 사항에서 재발 위험에 관련됨을 문서화된 보여 주기로 보이는 포럼에 닿을 수 있게 남으며; 보관은 [제8장 §3.4](core_08_standing_assessment.md#34-versioning) 아래 판 이력에 기록된다. 보관된 기록은 명명된 경로 효과를 내지 않고, 명명된 경로 문지기에게 공개되지 않으며, 특정 고민감 명명된 경로의 공표된 문턱이 더 긴 회고를 말하고 그 진술 자체가 [필요성](../../core_05.035_band_accountability.md#necessity)과 [비례](../../core_05.035_band_accountability.md#proportionality)를 충족하는 곳을 빼면 역량 문턱의 입력이 아니다.
+보관은 삭제가 아니다. [증거 보존](definitions/transparency_and_audit.md#evidence-preservation)은 계속된다; 보관된 기록은, 살아 있는 사항에서 재발 위험에 관련됨을 문서화된 보여 주기로 보이는 포럼에 닿을 수 있게 남으며; 보관은 [제8장 §3.4](core_08_standing_assessment.md#34-versioning) 아래 판 이력에 기록된다. 보관된 기록은 명명된 경로 효과를 내지 않고, 명명된 경로 문지기에게 공개되지 않으며, 특정 고민감 명명된 경로의 공표된 문턱이 더 긴 회고를 말하고 그 진술 자체가 [필요성](../../definitions/harm_and_proportionality.md#necessity)과 [비례](../../definitions/harm_and_proportionality.md#proportionality)를 충족하는 곳을 빼면 역량 문턱의 입력이 아니다.
 
 <a id="9-enforcement-realism"></a>
 <a id="9-enforcement-realism-and-remedy-systems"></a>
@@ -742,7 +742,7 @@
 
 *쉬운 말로: 궤적 결과와 시정은 실제 제도가 그것들을 전달할 수 있을 때만 셉니다. 이 절은 그 기계의 헌법 바닥입니다. 일상 인력, 자금, 적체, 승계 규칙은 제도 층에 삽니다.*
 
-제9장은 질문 3 결과와 관련 시정이 제도적으로 실제여야 한다는 헌법 바닥을 주관한다. [구제 체계](../../core_05.035_band_accountability.md#remedy-system-constitutional)는 다툼, 접수, 보존, 검토, 수리, 감시, 안전장치 집행, 잠금 검토를 전달하는 오래가는 능력이다 — 종이 경로가 아니다. 시행 세부는 [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md) (*구제 체계와 제도 시정 능력*)이 주관한다. **제 XIII-B조** (*다툼, 검토, 구제에 대한 권리*)와 포럼 감독을 위한 [제11장](core_11_forum.md#chapter-eleven-forums-and-jurisdiction)과 함께 읽으라.
+제9장은 질문 3 결과와 관련 시정이 제도적으로 실제여야 한다는 헌법 바닥을 주관한다. [구제 체계](../../definitions/accountability_and_redress.md#remedy-system-constitutional)는 다툼, 접수, 보존, 검토, 수리, 감시, 안전장치 집행, 잠금 검토를 전달하는 오래가는 능력이다 — 종이 경로가 아니다. 시행 세부는 [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md) (*구제 체계와 제도 시정 능력*)이 주관한다. **제 XIII-B조** (*다툼, 검토, 구제에 대한 권리*)와 포럼 감독을 위한 [제11장](core_11_forum.md#chapter-eleven-forums-and-jurisdiction)과 함께 읽으라.
 
 궤적 통합은 결과가 종이에만 있으면 실패한다. 채택하는 이는 교정을 시행하고, 구제에 자금을 대고, 제한을 검토하고, 기록을 지키고, 안전장치를 집행하고, 비용, 지연, 국경, 구조조정, 또는 형식 정체 변경을 통한 탈출을 막을 실무적이고 제때인 능력을 유지해야 한다.
 
@@ -821,7 +821,7 @@
 <a id="95-timely-implementation"></a>
 #### 9.5 제때 시행
 
-구제 시작, 교정 이정표, 잠금 검토, 재평가는 [적시성](core_05_apex_timeliness_leg.md#timeliness-constitutional), [제11장 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline), **제 XXV-C조** (*제때 해결과 지연 금지 바닥*)를 충족해야 한다. 해를 키우거나, 비수행을 숨기거나, 검토를 꺾는 지연은 질문 3의 새 확인된 사실이며, 원래 제8장 슬롯을 바꾸지 않고 격상된 안전장치를 정당화할 수 있다.
+구제 시작, 교정 이정표, 잠금 검토, 재평가는 [적시성](definitions/apex_timeliness_leg.md#timeliness-constitutional), [제11장 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline), **제 XXV-C조** (*제때 해결과 지연 금지 바닥*)를 충족해야 한다. 해를 키우거나, 비수행을 숨기거나, 검토를 꺾는 지연은 질문 3의 새 확인된 사실이며, 원래 제8장 슬롯을 바꾸지 않고 격상된 안전장치를 정당화할 수 있다.
 
 권리와 궤적 결과는, 감지자가 그것들을 호출하고, 확인하고, 실무 수리에 자금을 대고, 제때 검토를 얻고, 기능상 책임 있는 행위자에게 의무를 집행할 수 있을 때만 실제다.
 
@@ -968,7 +968,7 @@
   - [§4](#4-violation-correction-and-prevention) (*구제, 교정, 예방*);
   - [§4.2](#42-general-standing-locks) (*경로 구별 — governance-voting 대 stakeholder-participation*); 그리고
   - [§5.5](#55-special-locks) (*영향받는 쪽 참여 궤적 잠금*).
-- **타협 불가:** 영향받는 쪽 참여 궤적 잠금은 확인된 방아쇠가 충족될 때 붙는다. 영향받는 영역에서 이해관계에 맞춰 무게를 둔 영향과 구속력 있는 영향받는 쪽 선택을 한정한다. 그 자체로 **governance-voting**, **기초 헌법 선택**, 또는 [영향받는 쪽](../../core_05.055_band_participation.md#stakeholder) 지위를 벗기지 않는다. **governance-voting** 잠금은 이 잠금의 대체가 아니다.
+- **타협 불가:** 영향받는 쪽 참여 궤적 잠금은 확인된 방아쇠가 충족될 때 붙는다. 영향받는 영역에서 이해관계에 맞춰 무게를 둔 영향과 구속력 있는 영향받는 쪽 선택을 한정한다. 그 자체로 **governance-voting**, **기초 헌법 선택**, 또는 [영향받는 쪽](../../definitions/collective_choice_and_association.md#stakeholder) 지위를 벗기지 않는다. **governance-voting** 잠금은 이 잠금의 대체가 아니다.
 
 <a id="1013-obstruction-of-accountability"></a>
 #### 10.13 책무 방해
@@ -980,7 +980,7 @@
   - [§5.4](#54-special-violation-rules) (*은폐, 회피, 기만, 의무 관련 빚음*);
   - [§5.5](#55-special-locks) (*[§10.3](#103-forum-integrity-deception-or-recusal-failure) 아래 포럼 완전성 / 요구-제척 방아쇠가 충족될 때만의 포럼 직무 궤적 잠금*); 그리고
   - [§10.8](#108-anti-constitutional-misconduct-allegation) (`s` = 7–9이고 반헌법 부당행위가 실질로 주장될 때의 제10장 관문).
-- **타협 불가:** 이 단서는 방해 잠금이나 다른 [§5.5](#55-special-locks) 유형을 만들지 않는다. 방해 성격은 위반 축 슬롯을 옮기지 않는다. 보통 명명된 경로 잠금은 어떤 슬롯에서든 고정된 기록에서 진행한다. 지정 쪽 기준 라우팅은 [제10장 §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction)에 남는다; 최종 지정만이 [§10.8](#108-anti-constitutional-misconduct-allegation) 아래 반헌법 신뢰 잠금을 방아쇠 한다. 확인된 방해 *행위*를 구조 조건으로서의 [해결 경로의 포획](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)과 구별하라.
+- **타협 불가:** 이 단서는 방해 잠금이나 다른 [§5.5](#55-special-locks) 유형을 만들지 않는다. 방해 성격은 위반 축 슬롯을 옮기지 않는다. 보통 명명된 경로 잠금은 어떤 슬롯에서든 고정된 기록에서 진행한다. 지정 쪽 기준 라우팅은 [제10장 §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction)에 남는다; 최종 지정만이 [§10.8](#108-anti-constitutional-misconduct-allegation) 아래 반헌법 신뢰 잠금을 방아쇠 한다. 확인된 방해 *행위*를 구조 조건으로서의 [해결 경로의 포획](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)과 구별하라.
 
 <a id="1014-verified-cruelty-character"></a>
 #### 10.14 확인된 잔인 성격

@@ -118,9 +118,9 @@
 
 - 上流：[第1章§16 — 責務ある管理の詳細](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)；[第2章から第4章](core_02_definition_structure.md)；[第5章](core_05__definitions_home.md#chapter-five-foundational-definitions)。
 - 下流：[§2](#2-question-1--what-happened)（*問い1*）；[§4](#4-standing-record-operational-requirements)（*確認と記録の要件*）；[§5](#5-record-custody-and-opening-authority)（*記録の保管と開設権限*）；[§6](#6-handling-a-standing-record)（*軌跡記録の取扱い*）；[第十二章§1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it)（*問い2の測定*）；[第十二章§2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions)（*測定入力の次元*）；[第十二章§3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles)（*経路記述子カタログ*）；[第十二章§4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling)（*スロット文法と共通尺度*）；[第十二章§5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment)（*憲法上の入力に基づく軸の割当て*）；[第十二章§6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes)（*両軸の統一比例LEQU尺度*）；[第十三章](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration)（*問い3*）。
-- [重要性](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -246,7 +246,7 @@ flowchart TB
   - 通常の商取引。または
   - 影響を受ける当事者としての参加。
   例外は、[第十三章 §7.2 能力基準と許可](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances)に基づく、信頼に敏感な特定のゲート付き経路について公表された能力基準である。そのゲート付き経路がなぜ信頼に敏感なのかを、その基準に明記しなければならない。
-- 対象について軌跡記録を開設したときは、**第4節**に従って対象に通知しなければならない。文書化された[証拠保全](core_05_band_oversight.md#evidence-preservation)または安全上の必要が正当化する場合に限り、かつ定められた限られた期間に限り、通知を遅らせてよい。通知によって軌跡記録は異議申立て可能になる。軌跡記録の存在を知らない対象は、それに異議を申し立てたり訂正したりできない。
+- 対象について軌跡記録を開設したときは、**第4節**に従って対象に通知しなければならない。文書化された[証拠保全](definitions/transparency_and_audit.md#evidence-preservation)または安全上の必要が正当化する場合に限り、かつ定められた限られた期間に限り、通知を遅らせてよい。通知によって軌跡記録は異議申立て可能になる。軌跡記録の存在を知らない対象は、それに異議を申し立てたり訂正したりできない。
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -665,7 +665,7 @@ flowchart TB
   - [§4.4](#44-versioning)（*版管理*）;
   - [§2.7](#27-forum-boundary)（*フォーラムは開始、更新、訂正、または無効化を行える*）;
   - [第二章から第四章](core_02_definition_structure.md)（*記録、検証、追跡可能性*）;
-  - [証拠保全](core_05_band_oversight.md#evidence-preservation)（*証拠の保管連鎖*）。
+  - [証拠保全](definitions/transparency_and_audit.md#evidence-preservation)（*証拠の保管連鎖*）。
 - 憲法四元の柱: **説明責任**（各記入について指名された行為者が説明する）; **監督**（いかなる当事者も自らの主張を検証しない）。主たる目的: **繁栄**および**継続**。
 - あわせて読む:
   - [第五章 *システム憲章*](../../core_05.040_band_continuity.md#system-charter)（5.040）および
@@ -728,7 +728,7 @@ flowchart TB
 
 すべての軌跡記録には、指名された[**記録保管者**](../../core_05.035_band_accountability.md#record-custodian)がいる。この者は軌跡記録を保管し、**section 4.4**に基づく版管理を担い、**section 4.1**に基づく異議申立て経路を公表し、軌跡記録の継続性について説明する。これは記録開始権限機関とは別の席である（[§5.1 職務の分離](#51-separation-of-duties)）。
 
-- **保管を途切れさせない:** 保管者が解散し、利益相反となり、または交代するとき、完全な監査証跡とともに[証拠保全](core_05_band_oversight.md#evidence-preservation)に従って保管を移す。移管先はシステム憲章、機関憲章、またはバックアップ指定が指名する後継者とし、誰も指名されていなければバックアップ記録保管者（**CF-15.415 §9**（*バックアップ記録保管者*））とする。
+- **保管を途切れさせない:** 保管者が解散し、利益相反となり、または交代するとき、完全な監査証跡とともに[証拠保全](definitions/transparency_and_audit.md#evidence-preservation)に従って保管を移す。移管先はシステム憲章、機関憲章、またはバックアップ指定が指名する後継者とし、誰も指名されていなければバックアップ記録保管者（**CF-15.415 §9**（*バックアップ記録保管者*））とする。
 - **バックアップ記録保管者が行為できない場合:** **section 2.7**に基づく監督フォーラムが軌跡記録を保管するか、**CI-8.205 §6**（*システム憲章および機関憲章の内容、審査、形成テンプレート*）のフィールド10の基準に合う保管者を指名する。対象、請求者、異議申立人は直ちに軌跡記録をフォーラムへ持ち込める。軌跡記録を保管するフォーラムも、保管者を指名するフォーラムも、その軌跡記録への異議を審理しない。
 - **一つの軌跡記録か、全記録庫か:** 利益相反が一つの軌跡記録だけに関わるなら、その記録だけを移す（下記の*一つの軌跡記録における利益相反のある保管者*を参照）。保管者自体が終了する、または継続できない場合は、その者が保管するすべての軌跡記録を証跡とともに移す。
 
@@ -773,7 +773,7 @@ flowchart TB
 
 - **除外された保管者:** 除外された保管者は:
   - **ログに記録する:** 下記の*帰属付き記入*に基づき、要求と利益相反を軌跡記録に記録する。
-  - **保存する:** [証拠保全](core_05_band_oversight.md#evidence-preservation)に従い、軌跡記録とその証拠を変更せず保存する。
+  - **保存する:** [証拠保全](definitions/transparency_and_audit.md#evidence-preservation)に従い、軌跡記録とその証拠を変更せず保存する。
   - **開いたままにする:** 公表された異議申立て経路を維持する。
   - **記入しない:** 利益相反が続く間、軌跡記録の新しい版を記入しない。
 - **保管先:** 当該軌跡記録の保管は、完全な監査証跡とともに次へ移る:
@@ -939,12 +939,12 @@ flowchart TB
   - [§2.2](#22-silence-is-the-default)（*検証済みの発動条件; 対象への通知*）;
   - [§4.1](#41-minimum-record-contents)（*最小限の内容; 審査状況*）;
   - [§4.4](#44-versioning)（*版管理*）;
-  - [証拠保全](core_05_band_oversight.md#evidence-preservation)（*証拠の保管連鎖*）。
+  - [証拠保全](definitions/transparency_and_audit.md#evidence-preservation)（*証拠の保管連鎖*）。
 - 憲法四元の柱: **説明責任**（各記入について指名された行為者が説明する）; **監督**（いかなる当事者も自らの主張を検証しない）。主たる目的: **繁栄**および**継続**。
 - あわせて読む:
   - [第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)（4.000 §5）（*検証席が記録者および当事者の陳述に適用する証拠基準*）;
-  - [誠実](../../core_05.035_band_accountability.md#good-faith)（*率直さの推定であって、正確さの推定ではない*）;
-  - [争訟可能性](../../core_05.035_band_accountability.md#contestability)および
+  - [誠実](../../definitions/truth_and_publication.md#good-faith)（*率直さの推定であって、正確さの推定ではない*）;
+  - [争訟可能性](../../definitions/accountability_and_redress.md#contestability)および
   - [第XIII-A条](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline)（*軌跡記録に提起された異議は、申立て前にログに記録され経路付けされる*）;
   - [第十五章 §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests)（15.000 §2.3）（*フォーラムに達した後の軌跡記録への異議*）;
   - [第十五章 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline)（15.000 §6）（*保管によって延長できない段階別期限*）および
@@ -967,7 +967,7 @@ flowchart TB
 - **支持、反駁、同意:** 以前の記録者による支持だけでは貢献を検証しない。その反駁だけでは貢献を否定しない。対象または異議申立人への同意だけでは何も決着しない。
 - **連絡可能性:** 以前の記録者に連絡できるかどうかで、軌跡記録は凍結も完了もしない。連絡できない場合、記録はその旨を述べ、残る検証資料に基づいて進む。
 - **重みを決める者:** 記録者の陳述をどれだけ重視するかは、検証席が判断する第二章から第四章の問題であり、保管の問題ではない。
-- **誠実さと正確さ:** 反対の示唆がない限り、検証権限機関は記録者の陳述を[誠実](../../core_05.035_band_accountability.md#good-faith)に提出されたものとして読む。ただし誠実さは率直さに関するもので、正確さではない。正確さは[第四章 §5 適合証拠基準](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)に基づく裏付けによって確立する。
+- **誠実さと正確さ:** 反対の示唆がない限り、検証権限機関は記録者の陳述を[誠実](../../definitions/truth_and_publication.md#good-faith)に提出されたものとして読む。ただし誠実さは率直さに関するもので、正確さではない。正確さは[第四章 §5 適合証拠基準](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)に基づく裏付けによって確立する。
 - **裏付けのある陳述:** 同時期のログ、以前の版、監査、または独立検証と一致する陳述には、それらの資料と同等の重みがある。
 - **単独で立つ陳述:** 単独で立つ陳述は証言であり、それ自体で立証責任を満たさない。請求者、対象、異議申立人、またはその支配線上の部署からの陳述は、この目的では自己証言である。
 - **欠落を説明する陳述:** 以前の記録者が未検証だったため項目を省いたと述べる場合のように、軌跡記録がその状態に置かれた*理由*を説明する陳述は、その当時の記録の状態と当時何が未検証だったかの証拠である。省かれた事実が後に検証されたかどうかは決めず、現在の資料に基づいて検証席が答える。
@@ -994,8 +994,8 @@ flowchart TB
 
 異議は到着した時点から次の条件で扱う:
 
-- **停止ではなく状態:** [*異議申立て中*](../../core_05.035_band_accountability.md#under-challenge)は停止ではなく状態である。軌跡記録は引き続き閲覧でき、以前の版も維持される。異議対象版を第十三章の効果に用いることへの依拠は、争訟席またはフォーラムが命じた場合に限り停止する。
-- **ログ記録、状態設定、通知、経路付け:** [争訟可能性](../../core_05.035_band_accountability.md#contestability)はフォーラムで始まるのではない。影響を受ける当事者が軌跡記録、版、または記録から主張される効果に、保管者、記録開始権限機関、または機関内の部署を通じて異議を唱えた場合、受領した時点で保管者は:
+- **停止ではなく状態:** [*異議申立て中*](../../definitions/accountability_and_redress.md#under-challenge)は停止ではなく状態である。軌跡記録は引き続き閲覧でき、以前の版も維持される。異議対象版を第十三章の効果に用いることへの依拠は、争訟席またはフォーラムが命じた場合に限り停止する。
+- **ログ記録、状態設定、通知、経路付け:** [争訟可能性](../../definitions/accountability_and_redress.md#contestability)はフォーラムで始まるのではない。影響を受ける当事者が軌跡記録、版、または記録から主張される効果に、保管者、記録開始権限機関、または機関内の部署を通じて異議を唱えた場合、受領した時点で保管者は:
   - **ログ記録:** 上記の*帰属付き記入*に基づき、軌跡記録上に異議を記録する;
   - **状態設定:** **section 4.1**に基づく審査状態を*異議申立て中*にする;
   - **通知:** 対象およびすべての請求者に通知する; および

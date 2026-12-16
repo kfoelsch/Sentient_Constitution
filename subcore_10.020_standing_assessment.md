@@ -46,7 +46,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*justice constraints*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*timely resolution*).
 - **Reading aids:**
-  - Read with: [*Standing State, Contribution, and Violation*](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
+  - Read with: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
   - Read with: [README.md](README.md) (*reading order*); [doc_architecture.md](doc_architecture.md) (*non-binding editorial maps unless adopted*).
   - Worked examples (they add no rule): every full vignette in the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) opens at Question 1, for example:
     - [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);
@@ -125,8 +125,8 @@ A society that credits help and answers harm needs a fair way to establish what 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): standing rests on settled facts, so credit and blame land on the right party;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): the facts are verified and written down before anyone relies on them;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): standing rests on settled facts, so credit and blame land on the right party;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): the facts are verified and written down before anyone relies on them;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): no sentient is judged by rumour or popularity;
     - [Continuity](core_00.000_preamble.md#continuity): reliable records keep the standing system trustworthy over time;
@@ -202,9 +202,9 @@ Subcore 10-D measurement does **not**, by itself, authorize force, detention, or
   - Upstream: [Chapter Two §15 — Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md); [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
   - Downstream: [§4](#4-question-1--what-happened) (*Question 1*); [§6](#6-verification-and-record-requirements) (*verification and record requirements*); [§7](#7-record-custody-and-opening-authority) (*record custody and opening authority*); [§8](#8-handling-a-standing-record) (*handling a Standing Record*); [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (*Question 2 measurement*); [Subcore 10-D §4](subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (*measurement input dimensions*); [Subcore 10-D §5](subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (*route descriptor catalogs*); [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (*slot grammar and shared scaling*); [Subcore 10-D §7](subcore_10.040_standing_measurement.md#7-constitutional-inputs-to-axis-assignment) (*constitutional-source routing*); [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*unified proportional LEQU scale for both axes*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Question 3*).
 - **Definitions:**
-  - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-  - [Harm](subcore_03.070_band_accountability_3.md#harm) · [O](subcore_03.070_band_accountability_3.md#harm) · [M](subcore_03.070_band_accountability_3.md#harm-a) · [A](subcore_03.070_band_accountability_3.md#harm-a) · [C](subcore_03.070_band_accountability_3.md#harm-c)
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+  - [Harm](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
+  - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -325,13 +325,13 @@ Having no Standing Record is the ordinary state of a sentient, institution, or s
     - The gatekeeper of a gated pathway may instead ask the record custodian whether an effect applies to that gated pathway. It gets an answer about that gated pathway alone and may not pass it on.
     - Hiring or appointing into a role that is not a gated pathway gives no right to an answer.
 - **Notice:**
-  - When a Standing Record about a subject is opened, the subject must be told, as **section 6** requires. Notice may be delayed only if a documented [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) or Safety need justifies it, and only for a limited, set period. Notice is what makes a Standing Record contestable: a subject who does not know a Standing Record exists cannot challenge or correct it.
+  - When a Standing Record about a subject is opened, the subject must be told, as **section 6** requires. Notice may be delayed only if a documented [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) or Safety need justifies it, and only for a limited, set period. Notice is what makes a Standing Record contestable: a subject who does not know a Standing Record exists cannot challenge or correct it.
 
 <a id="43-protected-dissent-is-not-a-trigger"></a>
 
 #### 4.3 Protected Dissent Is Not a Trigger
 
-Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
+Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
 - It does not open, extend, or aggravate a violation Standing Record, it is not a severity input under [Subcore 10-D §4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions), and repeating it does not make it a pattern.
 - Separable conduct that independently violates a constitutional floor is recorded on its own terms, without aggravation for the viewpoint, cause, or target of the protest, reporting, or disclosure.
 
@@ -430,7 +430,7 @@ When those forum findings satisfy the verified-input gate under Subcores 3-A to 
 
 ##### 4.7.1 Forum Case Record
 
-The forum's own file on an open dispute is the [**forum case record**](subcore_03.070_band_accountability_3.md#forum-case-record), defined in [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). It is **not** a Standing Record.
+The forum's own file on an open dispute is the [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), defined in [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). It is **not** a Standing Record.
 
 <a id="472-forum-findings-and-the-question-2-measurement"></a>
 
@@ -709,12 +709,12 @@ Those tools must keep the fields required by **section 6.1** separately visible 
     - [§4.7](#47-forum-boundary) (*forums may open, update, correct, or set aside*);
   - **Definitions and evidence:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*record, verification, and traceability*);
-    - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) (*chain of custody for evidence*).
+    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chain of custody for evidence*).
 - Tetrad leg(s): **accountability** (a named actor answers for every entry); **oversight** (no party verifies its own claim). Primary aim(s): **Flourishing** and **Continuity**.
 - Read with:
   - **System and Institutional Charters:**
-    - [*System Charter*](subcore_03.075_band_continuity_3.md#system-charter) (S3-L3) and
-    - [*Institutional Charter*](subcore_03.075_band_continuity_3.md#institutional-charter) (*published scope documents whose Charter Role Map names the record-opening authority and custodian for a chartered scope*);
+    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) (S3-L3) and
+    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*published scope documents whose Charter Role Map names the record-opening authority and custodian for a chartered scope*);
     - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) — the Standing-Record custody field;
   - **Lanes and seats:**
@@ -764,9 +764,9 @@ Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling 
 
 #### 7.2 Named Record-Opening Authority
 
-Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](subcore_03.070_band_accountability_2.md#record-opening-authority): a role, office, forum, or body whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
+Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](definitions/governance_architecture.md#defa-s38-record-opening-authority): a role, office, forum, or body whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
 
-- **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a system, institution, or business that holds a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), that System Charter or Institutional Charter names the record-opening authority and record custodian for Standing Records concerning its chartered scope, or points to the published document that names them ([Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody); **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*)).
+- **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a system, institution, or business that holds a [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), that System Charter or Institutional Charter names the record-opening authority and record custodian for Standing Records concerning its chartered scope, or points to the published document that names them ([Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody); **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*)).
 - **Forums:** Forums act as record-opening authorities on the terms in **section 4.7**; a forum that verified a Standing Record does not hear the contest of that Standing Record, which goes to secondary review under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and **CF-16.420** (*Appeal, secondary review, and exhaustion pathways*).
 - **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) applies. Where neither a System Charter, an Institutional Charter, nor a forum designation reaches the Standing Record, [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) applies, and the adopting document under [Chapter Twenty-Two](core_22.000_amendment_ratification.md) or the published rules of the body that operates the standing pipeline must then name one.
 - **Provisional entries:** An entry made without a named authority is marked **provisional**: it preserves evidence and notice under **section 4.2**, but it supplies no verified input under **section 4.5** and no Subcore 10-F effect until a named authority confirms it, corrects it, or sets it aside.
@@ -775,9 +775,9 @@ Every opening, correction, expiry, or supersession of a Standing Record is autho
 
 #### 7.3 Record Custodian
 
-Every Standing Record has a named [**record custodian**](subcore_03.070_band_accountability_2.md#record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
+Every Standing Record has a named [**record custodian**](definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
 
-- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
+- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
 - **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat). The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
 - **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
 
@@ -789,7 +789,7 @@ The following may not act as record-opening authority or record custodian for a 
 
 - the Standing Record's subject;
 - a party claiming the contribution or alleging the violation the Standing Record concerns; and
-- any office in the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) that materially controls, or is materially controlled by, those parties.
+- any office in the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) that materially controls, or is materially controlled by, those parties.
 
 Beyond that exclusion:
 
@@ -805,7 +805,7 @@ Beyond that exclusion:
 
 The conflicts of interest differ with the subject, so the custody rules differ. A Standing Record whose subject is a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**. A Standing Record whose subject is a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**. A Standing Record with neither subject follows *Separation of duties* and *No self-custody* above without further rule. Both kinds follow those two rules, and the narrower answer controls. Where a Standing Record's subject includes both a Chartered Party's side and a stakeholder, the operator Standing Record rules govern it.
 
-- **Operator Standing Record:** The conflict is standing, because the Chartered Party would be judging itself. Every office in its [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) is therefore excluded from every such Standing Record, as a rule for the whole chartered scope and not record by record.
+- **Operator Standing Record:** The conflict is standing, because the Chartered Party would be judging itself. Every office in its [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) is therefore excluded from every such Standing Record, as a rule for the whole chartered scope and not record by record.
   - The Charter Role Map names the record-opening authority, the record custodian, the contest seat, and an independent route, and all of them sit outside that line ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
   - The Chartered Party cannot choose, appoint, fund through a channel it controls, or remove them, and it cannot change those entries on its own.
   - No office inside the line may hold any of these seats, whether alone or under a merged-hosting safeguard.
@@ -823,7 +823,7 @@ Sometimes the named custodian is excluded under *No self-custody* from one Stand
 - **The excluded custodian and custody:**
   - **Excluded custodian:** The excluded custodian:
     - **Logs:** the request and the conflict on the Standing Record under *Attributed entry* below.
-    - **Preserves:** the Standing Record and its evidence unchanged under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation).
+    - **Preserves:** the Standing Record and its evidence unchanged under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
     - **Keeps open:** the published challenge path.
     - **Does not enter:** any new version of the Standing Record while the conflict lasts.
   - **Where custody goes:** Custody of that Standing Record passes, with its full audit trail, to:
@@ -927,7 +927,7 @@ The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Smal
   - **No group needed:** a sentient acting alone may seek a record of their own contribution, and a group without a System Charter or Institutional Charter, or one that is not an Institution, does not block its members.
 - **Inputs and seats:**
   - **Own materials are inputs:** a claimant's own account, logs, and photos, and a member's statement about another member's share, are inputs and never verification.
-  - **Seats stay separate:** no one both verifies and holds the same Standing Record, and neither seat may be a claimant or inside a claimant's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); the same holds for a violation Standing Record in an informal setting.
+  - **Seats stay separate:** no one both verifies and holds the same Standing Record, and neither seat may be a claimant or inside a claimant's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); the same holds for a violation Standing Record in an informal setting.
 - **Limits:**
   - **No formal-institution bar:** requiring verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the arbitrary-gatekeeping pattern of [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
   - **Silence is still the default:** none of this requires a Standing Record to exist. Under [§4.2 Silence Is the Default](#42-silence-is-the-default), informal work is not recorded because it could be, and separation of duties binds only once a Standing Record is sought.
@@ -949,10 +949,10 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
 
   The list is not closed. A body of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of body that this list does not, that is an amendment under the System Charter's or Institutional Charter's amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further body of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
 - **The tests for each seat holder:** These apply to the record custodian and its substitute holder, and to the record-opening authority and the contest seat, except the tests that speak only of custody.
-  - **Outside the line:** It sits outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of the subject, each claimant, and each challenger. Appointment, funding, discipline, a shared governing body, and common control count where they give one of those parties practical power over the body for that Standing Record; membership alone does not. A body that can admit, discipline, or expel the subject or a claimant over the conduct the Standing Record concerns, or is funded by one, fails. A professional association therefore cannot hold a Standing Record about its own member's conduct where it holds that power. This narrows only these Standing-Record seats: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Joint Professional Practice*) still governs the seats for the acts themselves.
+  - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the subject, each claimant, and each challenger. Appointment, funding, discipline, a shared governing body, and common control count where they give one of those parties practical power over the body for that Standing Record; membership alone does not. A body that can admit, discipline, or expel the subject or a claimant over the conduct the Standing Record concerns, or is funded by one, fails. A professional association therefore cannot hold a Standing Record about its own member's conduct where it holds that power. This narrows only these Standing-Record seats: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Joint Professional Practice*) still governs the seats for the acts themselves.
   - **Separate seats:** No body holds two of the three seats for the same Standing Record. No body both verifies and enters.
   - **No reciprocal or circular hosting:** Two adopters may not hold each other's records, as a closed pair at once or in turn within the same scheduled review of the System Charter or Institutional Charter, and a ring of three or more that returns control to the subject fails for the same reason.
-  - **Continuity:** It publishes how long it keeps records, preserves the audit trail under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and transfers custody with the full trail if it ends, leaves, or is replaced.
+  - **Continuity:** It publishes how long it keeps records, preserves the audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and transfers custody with the full trail if it ends, leaves, or is replaced.
   - **Challenge path:** It publishes the challenge path and routes a challenge to the contest seat on the day it is received.
   - **No fee:** It charges the subject and any claimant nothing for a Standing Record.
   - **Disclosure:** Before it acts, it publishes who funds it, who governs it, and any dealing it has with the Chartered Party, a claimant, or a challenger, so that outsiders can test the other tests.
@@ -974,14 +974,14 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
     - [§6.1](#61-minimum-record-contents) (*minimum contents; review status*);
     - [§6.4](#64-versioning) (*versioning*);
   - **Evidence:**
-    - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) (*chain of custody for evidence*).
+    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chain of custody for evidence*).
 - Tetrad leg(s): **accountability** (a named actor answers for every entry); **oversight** (no party verifies its own claim). Primary aim(s): **Flourishing** and **Continuity**.
 - Read with:
   - **Evidence and good faith:**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*evidence standard the verify seat applies to recorder and party statements*);
-    - [Good Faith](subcore_03.070_band_accountability.md#good-faith) (*candour presumption, not accuracy*);
+    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*candour presumption, not accuracy*);
   - **Challenge:**
-    - [Contestability](subcore_03.070_band_accountability.md#contestability) and
+    - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) and
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
     - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*contests of Standing Records once they reach a forum*);
   - **Timing and copies:**
@@ -1012,7 +1012,7 @@ What a prior recorder says after the fact is weighed on these terms:
 
 **How a statement is weighed:**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](subcore_03.070_band_accountability.md#good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
+- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 - **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
 - **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
 - **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
@@ -1040,8 +1040,8 @@ Every change to a Standing Record leaves a trail on these terms:
 A challenge is handled on these terms from the moment it arrives:
 
 - **Status and routing:**
-  - **Status, not suspension:** [*Under challenge*](subcore_03.070_band_accountability.md#under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
-  - **Log, set status, notify, route:** [Contestability](subcore_03.070_band_accountability.md#contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
+  - **Status, not suspension:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s122-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
+  - **Log, set status, notify, route:** [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
     - **Log:** logs the challenge on the Standing Record under *Attributed entry* above;
     - **Set status:** sets the review status under **section 6.1** to *under challenge*;
     - **Notify:** notifies the subject and any claimant; and
@@ -1082,9 +1082,9 @@ Who holds a Standing Record, and any dispute over it, is handled on these terms:
 
 A Standing Record outlasts the system that first held it, and the sentient it is about has a stake in being able to hold it.
 
-- **High-slot Standing Records are Essential Records:** A Standing Record at slot 5 or above on the Contribution Axis or the Violation Axis ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) is an [Essential Record](subcore_03.070_band_accountability_3.md#essential-record).
+- **High-slot Standing Records are Essential Records:** A Standing Record at slot 5 or above on the Contribution Axis or the Violation Axis ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record).
   - **When:** Its record custodian arranges a physical backup of each version in which the Standing Record sits at slot 5 or above, starting with the version that first assigns the slot ([§6.4 Versioning](#64-versioning)). The system does this by rule and no one makes a separate request.
-  - **Where:** The physical backups are held as Essential Record backups under [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): at least three separate places in different regions, with different custodians. The record custodian does not hold them, and neither does anyone in the subject's or the record custodian's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) ([§7.4 No Self-Custody](#74-no-self-custody)).
+  - **Where:** The physical backups are held as Essential Record backups under [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): at least three separate places in different regions, with different custodians. The record custodian does not hold them, and neither does anyone in the subject's or the record custodian's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ([§7.4 No Self-Custody](#74-no-self-custody)).
   - **What stays the same:** The record custodian still holds the working Standing Record under [§7.3 Record Custodian](#73-record-custodian). Only the backup is held elsewhere.
 - **Certified copy on request:** Any sentient may ask the record custodian for a certified physical copy of each Standing Record about them, at any slot.
   - **The copy and its cost:**
@@ -1122,10 +1122,10 @@ A filing lodged at the wrong registrar is forwarded and keeps its lodging date. 
 
 **What a registrar does:**
 - It receives a System Charter or Institutional Charter with its Charter Role Map and formation check statement, and records the version and the date of lodging. Anyone may lodge, including a Class P Operating Party that chooses to publish.
-- It checks completeness only, against the minimum in [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): each required item is present, each [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) resolves, and the one lodging is the governing authority or acts for it.
+- It checks completeness only, against the minimum in [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): each required item is present, each [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) resolves, and the one lodging is the governing authority or acts for it.
 - It gives a dated receipt that says the lodging is complete or lists what is missing.
 - It keeps a public register of lodged filings, their versions, amendments, and review dates, and the two kinds of registrar share one register format.
-- It receives a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) and an insider's report of a crossing under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and passes either to the intake triage body for routing under **CF-16.415 §4** (*Intake Triage Body*) without judging it.
+- It receives a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) and an insider's report of a crossing under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and passes either to the intake triage body for routing under **CF-16.415 §4** (*Intake Triage Body*) without judging it.
 
 **What a registrar does not do:**
 - It does not grant or withhold permission to form or operate.
@@ -1163,7 +1163,7 @@ This subsection implements, and must not narrow, [Chapter Seventeen §3.5 Integr
 - It checks completeness only: each of those items is present, and the one lodging is the auditor, the audited party, or a forum or certifier that holds the result.
 - It gives a dated receipt that says the lodging is complete or lists what is missing.
 - It tags each official record by access class under [Subcore 17-D §3 Access Classes](subcore_17.040_forum_record_retention_custody.md#3-access-classes) and keeps a register. A result is public by default. A restriction is justified under that section and leaves a path to later review.
-- It passes any finding that shows a possible crossing of a line in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), diverted or hidden funds or resources, an undisclosed conflict, or a misaligned reward to the intake triage body for routing under **CF-16.415 §4** (*Intake Triage Body*), without judging it.
+- It passes any finding that shows a possible crossing of a line in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), diverted or hidden funds or resources, an undisclosed conflict, or a misaligned reward to the intake triage body for routing under **CF-16.415 §4** (*Intake Triage Body*), without judging it.
 - It tells the **Integrity** forums handling a certification, validation, or recertification of the audited party that a result has been lodged, so the System or Institutional Certification Record can cite it.
 
 **What the Integrity registrar does not do:**
@@ -1179,7 +1179,7 @@ This subsection implements, and must not narrow, [Chapter Seventeen §3.5 Integr
 
 **Safeguards:**
 - **A receipt is not an endorsement:** The registrar's check is administrative. A forum is not bound by it.
-- **No shelving:** The registrar enters a received result in the register within seven days of receipt. It may not hold back, delay, or bury a result. An auditor's report that access was refused or the audit was obstructed is [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
+- **No shelving:** The registrar enters a received result in the register within seven days of receipt. It may not hold back, delay, or bury a result. An auditor's report that access was refused or the audit was obstructed is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing).
 - **No gate:** A registrar's delay, error, or refusal never stops the audited party from operating, and a missing or late audit is a defect to log and correct. The audited party or the auditor may contest it on the route in **CF-16.415 §4** (*Intake Triage Body*).
 - **No steering:** The registrar may not use funding, fees, or sorting to push audited parties toward a favored auditor or forum.
 - **No self-judging:** Staff of the registrar who received a result do not sit on a merits panel hearing a dispute about the audited party's finances or resources (**CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*)).
@@ -1243,7 +1243,7 @@ This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custod
 
 **When it acts, and what it takes:**
 - **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, it enters and holds each version that a record-opening authority authorizes for a Standing Record it holds. Each Standing Record stays whole with one custodian.
-  - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) moves to it with its full audit trail, because those offices are already excluded from every operator Standing Record.
+  - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) moves to it with its full audit trail, because those offices are already excluded from every operator Standing Record.
   - Until the move, that office holds the Standing Record read-only: it enters no version and gives this body a complete copy with its full audit trail at once.
   - A custodian outside the line keeps the Standing Record and, during the gap, enters each version that the Backup Record Authority or a forum authorizes.
   - If a forum finds that the custodian is inside the line, the Standing Record moves to this body with its full audit trail, as for an office inside the line.
@@ -1254,7 +1254,7 @@ This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custod
 
 **What it does:**
 - It logs the request and routes it the day it arrives.
-- It enters each authorized version, holds it with the full audit trail under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and publishes the challenge path.
+- It enters each authorized version, holds it with the full audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and publishes the challenge path.
 - It names itself on the Standing Record as custodian, with the reason it acts and the version of the System Charter or Institutional Charter in force.
 - It logs a challenge when received, sets the status to *under challenge*, notifies the subject and any claimant, and routes the challenge to the contest seat, or to the supervising forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) where no contest seat is named or that seat is the one in gap.
 - It returns custody by a logged transfer when the conflict or the gap ends.

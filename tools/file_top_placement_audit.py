@@ -212,7 +212,7 @@ def main() -> int:
     root = args.root.resolve()
     all_findings: list[str] = []
 
-    for path in sorted(root.glob(CORE_GLOB)):
+    for path in sorted(p for pat in (CORE_GLOB, "subcore_*.md", "definitions/*.md") for p in root.glob(pat)):
         if path.is_file():
             all_findings.extend(audit_core(path, root))
 

@@ -57,7 +57,7 @@
   - [Capítulo Quince](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000) (*supervisión y derivación por foros*);
   - [Artículo XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*resolución oportuna*);
   - [Artículo XX](core_06_rights_part_d.md#article-xx-a-justice-objective-and-scope) (*límites de justicia*).
-- Léase junto con: [Capítulo Cinco *Estado, contribución y violación en materia de posición*](core_05_band_accountability.md#defa3-standing-state-contribution-and-violation) (5.035) (*derivación canónica de definiciones*).
+- Léase junto con: [Capítulo Cinco *Estado, contribución y violación en materia de posición*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (5.035) (*derivación canónica de definiciones*).
 - Léase junto con: [README.md](README.md) (*orden de lectura*); [doc_architecture.md](../../doc_architecture.md) (*mapas editoriales no vinculantes, salvo adopción*).
 
 </details>
@@ -127,9 +127,9 @@ La medición del Capítulo Doce **no** autoriza por sí misma el uso de la fuerz
   - [Capítulo Doce §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*asignación según fuentes constitucionales*);
   - [Capítulo Doce §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*escala LEQU proporcional unificada para ambos ejes*);
   - [Capítulo Trece](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Pregunta 3*).
-- [Materialidad](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [Daño](core_05_band_accountability.md#harm) · [O](core_05_band_accountability.md#harm) · [M](core_05_band_accountability.md#harm-a) · [A](core_05_band_accountability.md#harm-a) · [C](core_05_band_accountability.md#harm-c)
-- [Proporcionalidad](core_05_band_accountability.md#proportionality) · [O](core_05_band_accountability.md#proportionality) · [M](core_05_band_accountability.md#proportionality-a) · [A](core_05_band_accountability.md#proportionality-a) · [C](core_05_band_accountability.md#proportionality-c)
+- [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [Daño](definitions/harm_and_proportionality.md#harm) · [O](definitions/harm_and_proportionality.md#harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
+- [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality) · [O](definitions/harm_and_proportionality.md#proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -254,7 +254,7 @@ No tener un registro de posición es el estado habitual de un senciente, una ins
   - el comercio ordinario; o
   - participar como parte afectada.
   La excepción son los umbrales de competencia publicados para vías con acceso condicionado, específicas y sensibles a la confianza, conforme al [Capítulo Trece §7.2 Umbrales de competencia y autorizaciones](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances); esos umbrales deben explicar por qué la vía con acceso condicionado es sensible a la confianza.
-- Cuando se abre un registro de posición sobre un sujeto, se debe informar a ese sujeto, como exige la **sección 4**. La notificación solo puede aplazarse si una necesidad documentada de [Preservación de pruebas](core_05_band_oversight.md#evidence-preservation) o de seguridad lo justifica, y únicamente por un período limitado y establecido. La notificación es lo que hace impugnable un registro de posición: un sujeto que desconoce su existencia no puede impugnarlo ni corregirlo.
+- Cuando se abre un registro de posición sobre un sujeto, se debe informar a ese sujeto, como exige la **sección 4**. La notificación solo puede aplazarse si una necesidad documentada de [Preservación de pruebas](definitions/transparency_and_audit.md#evidence-preservation) o de seguridad lo justifica, y únicamente por un período limitado y establecido. La notificación es lo que hace impugnable un registro de posición: un sujeto que desconoce su existencia no puede impugnarlo ni corregirlo.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -358,7 +358,7 @@ Cuando esos hallazgos del foro cumplen el filtro de insumos verificados conforme
 
 ##### 2.7.1 Registro del caso del foro
 
-El expediente propio del foro sobre una disputa abierta es el [**registro del caso del foro**](core_05_band_accountability.md#forum-case-record), definido en [Capítulo Quince §2.3 Registros de casos de foros, registros de posición e impugnaciones](core_11_forum.md#23-forum-case-records-standing-records-and-contests). **No** es un registro de posición.
+El expediente propio del foro sobre una disputa abierta es el [**registro del caso del foro**](definitions/forums_and_routing.md#forum-case-record), definido en [Capítulo Quince §2.3 Registros de casos de foros, registros de posición e impugnaciones](core_11_forum.md#23-forum-case-records-standing-records-and-contests). **No** es un registro de posición.
 
 <a id="272-forum-findings-and-the-question-2-measurement"></a>
 
@@ -674,11 +674,11 @@ Esas herramientas deben mantener separados, visibles e impugnables los campos ex
   - [§4.4](#44-versioning) (*versionado*);
   - [§2.7](#27-forum-boundary) (*los foros pueden abrir, actualizar, corregir o dejar sin efecto un registro*);
   - [Capítulos Dos a Cuatro](core_02_definition_structure.md) (*registro, verificación y trazabilidad*);
-  - [Preservación de pruebas](core_05_band_oversight.md#evidence-preservation) (*cadena de custodia de las pruebas*).
+  - [Preservación de pruebas](definitions/transparency_and_audit.md#evidence-preservation) (*cadena de custodia de las pruebas*).
 - Ejes de la Tétrada: **rendición de cuentas** (un actor designado responde por cada anotación); **supervisión** (ninguna parte verifica su propia alegación). Objetivos principales: **Florecimiento** y **Continuidad**.
 - Léase junto con:
-  - [Capítulo Cinco *Carta del Sistema*](core_05_band_continuity.md#system-charter) (5.040) y
-  - [*Carta Institucional*](core_05_band_continuity.md#institutional-charter) (*documentos de alcance publicados cuyo Mapa de Funciones de la Carta designa la autoridad para abrir registros y el custodio del ámbito charterizado*);
+  - [Capítulo Cinco *Carta del Sistema*](definitions/systems_institutions_charters.md#system-charter) (5.040) y
+  - [*Carta Institucional*](definitions/systems_institutions_charters.md#institutional-charter) (*documentos de alcance publicados cuyo Mapa de Funciones de la Carta designa la autoridad para abrir registros y el custodio del ámbito charterizado*);
   - [Capítulo Siete §4 *Mapa de Funciones de la Carta y custodia de registros de posición*](core_07_charters.md#4-the-charter-role-map-and-standing-record-custody) (7.000 §4);
   - **CI-8.205 §6** (*Contenido, revisión y plantilla de formación de la Carta del Sistema y la Carta Institucional*): el campo de custodia de registros de posición;
   - [**CJS-5.125 §11** *Carril constitucional y separación funcional*](../../corpus_joint_structure/cjs_05.125_accountability_operations.md#constitutional-lane-and-functional-separation) (*los cinco carriles a los que se asignan los deberes del registro; separación de funciones*);
@@ -725,7 +725,7 @@ La acumulación de funciones está limitada de la siguiente manera (véase [Cap�
 
 Toda apertura, corrección, vencimiento o sustitución de un registro de posición debe ser autorizada por una [**autoridad para abrir el registro**](../../core_05.035_band_accountability.md#record-opening-authority): una función, oficina, foro u órgano cuya autoridad para verificar el fundamento fáctico conforme a los Capítulos Dos a Cuatro y autorizar el cambio se haya publicado antes de que actúe.
 
-- **Designación en la Carta del Sistema o Carta Institucional:** Cuando el registro de posición se refiera a un sistema, institución o empresa que tenga una [Carta del Sistema](core_05_band_continuity.md#system-charter) o una [Carta Institucional](core_05_band_continuity.md#institutional-charter), esa Carta del Sistema o Carta Institucional designa a la autoridad para abrir el registro y al custodio de registros de posición relativos a su ámbito charterizado, o remite al documento publicado que los designa ([Capítulo Siete §4.6 Custodia de registros de posición](core_07_charters.md#46-standing-record-custody); **CI-8.205 §6** (*Contenido, revisión y plantilla de formación de la Carta del Sistema y la Carta Institucional*)).
+- **Designación en la Carta del Sistema o Carta Institucional:** Cuando el registro de posición se refiera a un sistema, institución o empresa que tenga una [Carta del Sistema](definitions/systems_institutions_charters.md#system-charter) o una [Carta Institucional](definitions/systems_institutions_charters.md#institutional-charter), esa Carta del Sistema o Carta Institucional designa a la autoridad para abrir el registro y al custodio de registros de posición relativos a su ámbito charterizado, o remite al documento publicado que los designa ([Capítulo Siete §4.6 Custodia de registros de posición](core_07_charters.md#46-standing-record-custody); **CI-8.205 §6** (*Contenido, revisión y plantilla de formación de la Carta del Sistema y la Carta Institucional*)).
 - **Foros:** Los foros actúan como autoridades para abrir registros conforme a los términos de la **sección 2.7**. Un foro que haya verificado un registro de posición no resuelve su impugnación; esta pasa a revisión secundaria conforme al [Capítulo Quince](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) y a **CF-15.420** (*Apelación, revisión secundaria y vías de agotamiento*).
 - **No se designó autoridad:** Cuando una Carta del Sistema o Carta Institucional comprende el registro de posición, pero deja sin designar un puesto obligatorio, se aplica [§5.7 Cuando una Carta del Sistema o Carta Institucional deja un puesto sin designar](#57-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed). Cuando ninguna Carta del Sistema, Carta Institucional ni designación de foro comprende el registro de posición, se aplica [§5.8 Alternativa cuando ninguna Carta del Sistema o Carta Institucional comprende el registro de posición](#58-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record), y el documento de adopción conforme al [Capítulo Diecinueve](../../core_19.000_amendment_ratification.md) o las reglas publicadas del órgano que opera el proceso de posición deben designar entonces una autoridad.
 - **Anotaciones provisionales:** Una anotación realizada sin una autoridad designada se marca como **provisional**: conserva las pruebas y la notificación conforme a la **sección 2.2**, pero no aporta insumos verificados conforme a la **sección 4.1** ni produce un efecto conforme al Capítulo Trece hasta que una autoridad designada la confirme, corrija o deje sin efecto.
@@ -736,7 +736,7 @@ Toda apertura, corrección, vencimiento o sustitución de un registro de posici�
 
 Todo registro de posición tiene un [**custodio del registro**](../../core_05.035_band_accountability.md#record-custodian) designado, que conserva el registro de posición, controla su versionado conforme a la **sección 4.4**, publica la vía de impugnación conforme a la **sección 4.1** y responde por la continuidad del registro. Es un puesto separado de la autoridad para abrir el registro ([§5.1 Separación de funciones](#51-separation-of-duties)).
 
-- **La custodia no debe interrumpirse:** Cuando un custodio se disuelve, tiene un conflicto o es sustituido, la custodia se transfiere con toda la pista de auditoría, conforme a [Preservación de pruebas](core_05_band_oversight.md#evidence-preservation), al sucesor designado en la Carta del Sistema, la Carta Institucional o la designación alternativa; si no se designó ninguno, se transfiere al Custodio Suplente de Registros (**CF-15.415 §9** (*Custodio Suplente de Registros*)).
+- **La custodia no debe interrumpirse:** Cuando un custodio se disuelve, tiene un conflicto o es sustituido, la custodia se transfiere con toda la pista de auditoría, conforme a [Preservación de pruebas](definitions/transparency_and_audit.md#evidence-preservation), al sucesor designado en la Carta del Sistema, la Carta Institucional o la designación alternativa; si no se designó ninguno, se transfiere al Custodio Suplente de Registros (**CF-15.415 §9** (*Custodio Suplente de Registros*)).
 - **Si el Custodio Suplente de Registros no puede actuar:** El foro supervisor conforme a la **sección 2.7** conserva el registro de posición o designa a un custodio que cumpla los criterios del campo 10 de **CI-8.205 §6** (*Contenido, revisión y plantilla de formación de la Carta del Sistema y la Carta Institucional*). El sujeto, un reclamante o una persona impugnante puede llevar inmediatamente un registro de posición ante ese foro; un foro que conserva un registro de posición o designa a su custodio no resuelve la impugnación de ese registro.
 - **Un registro o el conjunto completo:** Cuando solo un registro de posición está en conflicto, únicamente se transfiere ese registro (véase *Custodio en conflicto respecto de un solo registro de posición*, más abajo); cuando el propio custodio cesa o no puede continuar, se transfieren todos los registros que conservaba, junto con su historial.
 
@@ -781,7 +781,7 @@ A veces, la *Prohibición de la autocustodia* excluye al custodio designado de u
 
 - **Custodio excluido:** El custodio excluido:
   - **Registra:** la solicitud y el conflicto en el registro de posición conforme a *Anotación atribuida*, más abajo.
-  - **Preserva:** sin cambios el registro de posición y sus pruebas conforme a [Preservación de pruebas](core_05_band_oversight.md#evidence-preservation).
+  - **Preserva:** sin cambios el registro de posición y sus pruebas conforme a [Preservación de pruebas](definitions/transparency_and_audit.md#evidence-preservation).
   - **Mantiene abierta:** la vía de impugnación publicada.
   - **No anota:** ninguna versión nueva del registro de posición mientras dure el conflicto.
 - **Destino de la custodia:** La custodia de ese registro de posición se transfiere, junto con toda su pista de auditoría, a:
@@ -897,7 +897,7 @@ La separación de funciones se escala según la importancia material, no según 
 
 En un registro de posición de este tipo:
 
-- un senciente que actúe en solitario no necesita un grupo, institución, [Carta del Sistema](core_05_band_continuity.md#system-charter) ni [Carta Institucional](core_05_band_continuity.md#institutional-charter) para solicitar un registro de su propia contribución. En ese caso:
+- un senciente que actúe en solitario no necesita un grupo, institución, [Carta del Sistema](definitions/systems_institutions_charters.md#system-charter) ni [Carta Institucional](definitions/systems_institutions_charters.md#institutional-charter) para solicitar un registro de su propia contribución. En ese caso:
   - **Quién solicita:** El propio senciente ocupa el puesto de iniciación en su solicitud, como sujeto y reclamante.
   - **Sus propios materiales:** Su relato, registros y fotografías son insumos, nunca verificación.
   - **Puesto de verificación:** Un órgano independiente con autoridad publicada para basarse en el registro (la autoridad verificadora).
@@ -920,7 +920,7 @@ En un registro de posición de este tipo:
   - **Un órgano, dos puestos:** El mismo órgano que se basa en el registro puede ocupar ambos puestos conforme a un mapa de carriles publicado con salvaguardas de independencia auditables e impugnables.
   - **Nunca la misma persona:** Ninguna autoridad, custodio ni senciente puede desempeñar ambos deberes en un mismo registro de posición.
 - el estado de un grupo no condiciona la reclamación de uno de sus integrantes:
-  - **Grupos informales:** Que un grupo no tenga [Carta del Sistema](core_05_band_continuity.md#system-charter) ni [Carta Institucional](core_05_band_continuity.md#institutional-charter), o que ni siquiera sea una institución, no impide actuar a sus integrantes.
+  - **Grupos informales:** Que un grupo no tenga [Carta del Sistema](definitions/systems_institutions_charters.md#system-charter) ni [Carta Institucional](definitions/systems_institutions_charters.md#institutional-charter), o que ni siquiera sea una institución, no impide actuar a sus integrantes.
   - **Cada participante:** Puede solicitar reconocimiento como reclamante individual por el trabajo realizado dentro o fuera del grupo.
   - **Objeto del registro de posición:** Se refiere a la contribución del participante, no a la posición del grupo.
   - **Ejemplo, un círculo de costura:** Un círculo de costura que dona mantas a personas refugiadas recién llegadas ilustra este patrón: cada integrante puede solicitar un registro de posición verificado por un órgano independiente que se base en él, como la entidad que recibe las mantas; el círculo no necesita una Carta del Sistema ni una Carta Institucional.
@@ -947,12 +947,12 @@ Nada de esto exige que exista un registro de posición. Rige la **sección 2.2**
   - [§2.2](#22-silence-is-the-default) (*desencadenante verificado; notificación al sujeto*);
   - [§4.1](#41-minimum-record-contents) (*contenido mínimo; estado de revisión*);
   - [§4.4](#44-versioning) (*versionado*);
-  - [Preservación de pruebas](core_05_band_oversight.md#evidence-preservation) (*cadena de custodia de las pruebas*).
+  - [Preservación de pruebas](definitions/transparency_and_audit.md#evidence-preservation) (*cadena de custodia de las pruebas*).
 - Ejes de la Tétrada: **rendición de cuentas** (un actor designado responde por cada anotación); **supervisión** (ninguna parte verifica su propia reclamación). Objetivos principales: **Florecimiento** y **Continuidad**.
 - Léase junto con:
   - [Capítulo Cuatro §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*norma probatoria que aplica el puesto de verificación a declaraciones del registrador y de las partes*);
-  - [Buena fe](core_05_band_accountability.md#good-faith) (*presunción de franqueza, no de exactitud*);
-  - [Impugnabilidad](core_05_band_accountability.md#contestability) y
+  - [Buena fe](definitions/truth_and_publication.md#good-faith) (*presunción de franqueza, no de exactitud*);
+  - [Impugnabilidad](definitions/accountability_and_redress.md#contestability) y
   - [Artículo XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*toda impugnación planteada en el registro de posición se anota y se deriva antes de presentar una solicitud*);
   - [Capítulo Quince §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*impugnaciones de registros de posición cuando llegan a un foro*);
   - [Capítulo Quince §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*plazos por nivel que la custodia no puede ampliar*) y
@@ -975,7 +975,7 @@ Las declaraciones posteriores de un registrador anterior se valoran conforme a e
 - **Apoyo, refutación, acuerdo:** El apoyo del registrador anterior no verifica por sí solo una contribución; su refutación no la desmiente por sí sola; su acuerdo con el sujeto o con quien impugna no resuelve nada por sí mismo.
 - **Disponibilidad:** Que un registrador anterior esté disponible o no lo esté no congela ni completa el registro de posición. Si no se puede contactar al registrador anterior, el registro lo indica y continúa con los materiales verificados restantes.
 - **Quién determina el peso:** El peso que se atribuye a la declaración del registrador es una cuestión de los Capítulos Dos a Cuatro para el puesto de verificación, no una cuestión de custodia.
-- **Buena fe y exactitud:** A falta de indicios en contrario, la autoridad verificadora considera que la declaración se ofrece de [buena fe](core_05_band_accountability.md#good-faith), pero la buena fe atañe a la franqueza, no a la exactitud; esta se determina mediante corroboración conforme a [Capítulo Cuatro §5 Norma de pruebas de cumplimiento](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **Buena fe y exactitud:** A falta de indicios en contrario, la autoridad verificadora considera que la declaración se ofrece de [buena fe](definitions/truth_and_publication.md#good-faith), pero la buena fe atañe a la franqueza, no a la exactitud; esta se determina mediante corroboración conforme a [Capítulo Cuatro §5 Norma de pruebas de cumplimiento](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **Declaraciones corroboradas:** Una declaración concordante con registros contemporáneos, versiones anteriores, auditorías o validaciones independientes tiene el peso de esos materiales.
 - **Declaraciones aisladas:** Una declaración que no cuenta con otros elementos es una atestación y no satisface por sí sola la carga probatoria. Para este fin, la declaración de un reclamante, sujeto, impugnante u oficina de su línea de control es una autoatestación.
 - **Declaraciones que explican una omisión:** Cuando la declaración explica *por qué* se dejó el registro de posición tal como estaba —por ejemplo, si un registrador anterior dice que se omitió un elemento porque no se había verificado—, constituye prueba del estado del registro en ese momento y de lo que entonces no estaba verificado. No determina si el hecho omitido se ha verificado desde entonces; eso lo decide el puesto de verificación a partir de los materiales actuales.
@@ -1002,8 +1002,8 @@ Todo cambio en un registro de posición deja un historial conforme a estos térm
 
 Desde el momento en que se recibe, una impugnación se gestiona conforme a estos términos:
 
-- **Estado, no suspensión:** [*Impugnado*](../../core_05.035_band_accountability.md#under-challenge) es un estado, no una suspensión: el registro de posición sigue siendo inspeccionable y sus versiones anteriores permanecen vigentes. La posibilidad de basarse en la versión impugnada para producir un efecto conforme al Capítulo Trece solo se suspende cuando así lo ordena el puesto que resuelve impugnaciones o un foro.
-- **Registrar, fijar el estado, notificar, derivar:** La [impugnabilidad](core_05_band_accountability.md#contestability) no comienza al llegar a un foro. Cuando una parte afectada impugna un registro de posición, una versión o un efecto que se alega que deriva de este —ante el custodio, la autoridad para abrir el registro o cualquier oficina de la institución—, el custodio, en el momento de recibirla:
+- **Estado, no suspensión:** [*Impugnado*](../../definitions/accountability_and_redress.md#under-challenge) es un estado, no una suspensión: el registro de posición sigue siendo inspeccionable y sus versiones anteriores permanecen vigentes. La posibilidad de basarse en la versión impugnada para producir un efecto conforme al Capítulo Trece solo se suspende cuando así lo ordena el puesto que resuelve impugnaciones o un foro.
+- **Registrar, fijar el estado, notificar, derivar:** La [impugnabilidad](definitions/accountability_and_redress.md#contestability) no comienza al llegar a un foro. Cuando una parte afectada impugna un registro de posición, una versión o un efecto que se alega que deriva de este —ante el custodio, la autoridad para abrir el registro o cualquier oficina de la institución—, el custodio, en el momento de recibirla:
   - **Registra:** la impugnación en el registro conforme a *Anotación atribuida*, arriba;
   - **Fija el estado:** establece el estado de revisión de la **sección 4.1** como *impugnado*;
   - **Notifica:** al sujeto y a todo reclamante; y

@@ -156,7 +156,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">வரையறை:</span></strong> [தேவை](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">வரையறை:</span></strong> [தேவை](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *எளிய சொற்களில்: மதிப்பீட்டாளர்கள் முதலில் அத்தியாயம் எட்டு தாக்க இடத்தை ஏற்று, பிறகு என்ன நடந்தது என்பதன் ஒரே ஒத்திசைவான படத்தைக் கட்டுகின்றனர்: ஒரே அத்தியாயம், ஒரே நீடித்த பிரச்சாரம், அல்லது பிற ஒருங்கிணைந்த நிகழ்வு. அரசியலமைப்புக்கு எதிரான பெயரிடல் பொருந்துமா என்று முடிவு செய்ய ஆறு சோதனைகளைப் பயன்படுத்துகின்றனர் — நோக்கம், பதிவுகள், பின்வாங்கல், உண்மை உலகத் தடை, வலுக்கட்டாயக் கைப்பற்றுதல், நிவாரணங்களின் நடைமுறை வெறுமையாக்கம். உடனடியாகச் சரிசெய்யப்படும் உண்மையான வரைவுப் பிழை சில மாற்றம் அல்லது பதிவு வழக்குகளில் பெயரிடலைத் தோற்கடிக்கலாம், ஆனால் உண்மையான ஆட்சிக்கவிழ்ப்புப் பாதையை மன்னிக்காது. பெயரிடலை விளையாட ஒரே திட்டத்தைப் பிரிக்கக் கூடாது.*
 
@@ -251,7 +251,7 @@
 இறுதிப் பெயரிடல் கேட்கிறது:
 
 - உயர்த்தப்பட்ட மதிப்பாய்வு;
-- [சான்று பாதுகாப்பு](core_05_band_oversight.md#evidence-preservation);
+- [சான்று பாதுகாப்பு](definitions/transparency_and_audit.md#evidence-preservation);
 - வெளியிடப்பட்ட சரிசெய்தல் கட்டுப்பாடுகள்;
 - உறுதிப்படுத்தப்படும் இடத்தில் விகிதாசாரத் தடைகள் அல்லது பழுதுபார்ப்பு; மற்றும்
 - பொருந்தும் அத்தியாயம் ஒன்பது நிலைத்தட விளைவுகள்.
@@ -304,10 +304,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [நிவாரணமும் சரிசெய்தலும்](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [மீட்பு நீதி](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [பொறுப்புக்கூறல்](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [நிவாரணமும் சரிசெய்தலும்](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [மீட்பு நீதி](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

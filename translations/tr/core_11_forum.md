@@ -76,7 +76,7 @@ Bu bölüm, hangi **forum ailelerinin** hangi birincil soruları **katılım** (
    - **Sekizinci Bölüm** Katkı ve İhlal kayıtları §7 birleşik orantılı LEQU ölçeğinde ölçülür, karakter betimleyicileri ve güzergâh etkisi — doğrulanmış bulgular, doğrulanmış-girdi kapısını karşıladıklarında [Sekizinci Bölüm §3](core_08_standing_assessment.md#3-standing-record-operational-requirements) altında güzergâh kayıtlarını **açabilir, güncelleyebilir ya da düzeltebilir** — ya da **kötü bir kaydı itiraz üzerine bir kenara koyabilir**; dosyalanmış bir dava tek başına güzergâh değildir ve forum anlatısı Sekizinci Bölüm güzergâh ölçümünün yerine geçmemelidir ([Sekizinci Bölüm §3.6](core_08_standing_assessment.md#36-forum-boundary)).
    - Bu bölümün çare ve sıralama forum gözetimini atadığı yerde **Dokuzuncu Bölüm** güzergâh etkileri ve bütünleştirme.
    - Bir Sekizinci Bölüm yuva 7–9 kaydı için o atamanın söz konusu olduğu yerde **Onuncu Bölüm** anayasa karşıtı kötü davranış ataması.
-   - **Birinci Bölümden Altıncı Bölüme** ve belirlenmiş [corpus](core_05_band_integrative.md#corpus) uygulama katmanlarının, o uyuşmazlıkların uyguladığı normlar olarak uygulanması.
+   - **Birinci Bölümden Altıncı Bölüme** ve belirlenmiş [corpus](definitions/corpus_and_authority.md#corpus) uygulama katmanlarının, o uyuşmazlıkların uyguladığı normlar olarak uygulanması.
 
 2. **Sistem hizalama belgelendirmesi** ([Yedinci Bölüm](core_07_a_system_alignment_certification_evaluation.md#chapter-seven-system-alignment-certification))
    - [Yedinci Bölüm B Kısmı](core_07_b_system_alignment_certification_record_process.md#chapter-seven-part-b-certification-record-and-process) altında forum-gözetimli tanıma, koşullu tanıma, doğrulama, yeniden doğrulama, geri çekme ve ilgili belgelendirme-kayıt sonuçları.
@@ -91,7 +91,7 @@ Bu bölüm, hangi **forum ailelerinin** hangi birincil soruları **katılım** (
 **Forum aileleri**, bu aracın o şeritleri **gözettiği** birincil kurumlardır. Kabul edilmiş kuralların rutin yürütme yönetişiminden ayrıdırlar.
 
 <a id="dispute-sequencing"></a>
-**Uyuşmazlık sıralaması.** Zaten yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanında, olağan bir uyuşmazlık önce yayımlanmış [Etkilenen Tarafların Sistem Katılımı](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) itiraz ve usul güvencesi yolunu kullanır. O yol hâlâ itirazlı bir sonuç üretirse, eksikse, ele geçirilmişse ya da gereken rahatlamayı hukuka uygun veremezse, bu bölüm meseleyi **kesit 2** altında birincil paya göre yönlendirir. **Bütünlük**, **Teknik Forum Alanları**, **Çevre** ve **Anayasal**, o birincil pay olduğunda öntanımlı lider ailelerdir — sıralamayı atlayan istisnalar değil. Bitmemiş iç süreç, tüketme etiketleri ya da iç incelemenin bitmemiş olduğu savı o liderleri durdurmamalı, esaslarını yerinden etmemeli ya da **Madde XXV-C** (*Zamanında çözüm ve gecikme karşıtı taban*) saatlerini yemememelidir. Gecikme hakları, kanıtı, bağımsızlığı ya da pratik restorasyonu maddi olarak tehlikeye atacaksa doğrudan erişim kullanılabilir kalır.
+**Uyuşmazlık sıralaması.** Zaten yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanında, olağan bir uyuşmazlık önce yayımlanmış [Etkilenen Tarafların Sistem Katılımı](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) itiraz ve usul güvencesi yolunu kullanır. O yol hâlâ itirazlı bir sonuç üretirse, eksikse, ele geçirilmişse ya da gereken rahatlamayı hukuka uygun veremezse, bu bölüm meseleyi **kesit 2** altında birincil paya göre yönlendirir. **Bütünlük**, **Teknik Forum Alanları**, **Çevre** ve **Anayasal**, o birincil pay olduğunda öntanımlı lider ailelerdir — sıralamayı atlayan istisnalar değil. Bitmemiş iç süreç, tüketme etiketleri ya da iç incelemenin bitmemiş olduğu savı o liderleri durdurmamalı, esaslarını yerinden etmemeli ya da **Madde XXV-C** (*Zamanında çözüm ve gecikme karşıtı taban*) saatlerini yemememelidir. Gecikme hakları, kanıtı, bağımsızlığı ya da pratik restorasyonu maddi olarak tehlikeye atacaksa doğrudan erişim kullanılabilir kalır.
 
 ```mermaid
 flowchart TD
@@ -360,7 +360,7 @@ Bu kurallar, tablonun öntanımlı liderlerinin nasıl etkileştiğini sınırla
 
 - Yukarı: [§1](#1-purpose-and-role) (*amaç, birincil uygulama rolü, hesap verebilirlik gerekleri, yayımlanmış eşik yönlendirme, ayrıntının yerinden edilmemesi, bağımsızlık ve inceleme beklentileri*); [§2](#2-default-venue-and-primary-stakes) (*öntanımlı yer tablosu, birincil-pay sınaması, giriş triajı, karma paylar ve ivedi itiraz edilebilir eşik erişimi*); [§3](#3-transfer-consolidation-and-coordination) (*aktarım, birleştirme ve kendi-kendini-yargılama karşıtı*).
 - Aşağı: [§5](#5-escalation-and-certification) (*aileden-aileye yükseltme; işlemsel ve anayasal paylar birleştiğinde belgelendirme; hizalama hükümleri ve genel öğreti*); [§6](#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*maddilik kademeleri ve gecikme karşıtı disiplin*); [§7](#7-forum-support-before-during-and-after-review) (*incelemeden önce, sırasında ve sonra forum desteği*).
-- Birlikte oku: [Önsöz §3.1](core_00_preamble.md#31-using-measurements-in-governance) (*ölçüm standartları vesayeti ve yönetişim köprüsü*); [corpus_forum.md](../../corpus_forum.md) (**CF-3** (*Forum oluşumu — aile envanteri, unvan esnekliği ve çökertmeme*); **CF-7** hizalama hükümleri); [corpus_institutions.md](../../corpus_institutions.md) (*kurum ödevleri ve kurumsal ailede yansıyan gözetimli-kapsam dili*); [Beşinci Bölüm — Corpus](core_05_band_integrative.md#corpus) (*dahil edilmiş kurum kuralları için uygulama-dosyası ataması ve vesayet terimleri*).
+- Birlikte oku: [Önsöz §3.1](core_00_preamble.md#31-using-measurements-in-governance) (*ölçüm standartları vesayeti ve yönetişim köprüsü*); [corpus_forum.md](../../corpus_forum.md) (**CF-3** (*Forum oluşumu — aile envanteri, unvan esnekliği ve çökertmeme*); **CF-7** hizalama hükümleri); [corpus_institutions.md](../../corpus_institutions.md) (*kurum ödevleri ve kurumsal ailede yansıyan gözetimli-kapsam dili*); [Beşinci Bölüm — Corpus](definitions/corpus_and_authority.md#corpus) (*dahil edilmiş kurum kuralları için uygulama-dosyası ataması ve vesayet terimleri*).
 - §4 içinde: [§4.1](#41-sentient-forums); [§4.2](#42-technical-forum-domains); [§4.3](#43-institutional-forums); [§4.4](#44-environment-forums); [§4.5](#45-integrity-forums); [§4.6](#46-constitutional-forums); [§4.7](#47-provisional-implementation-operational-law).
 
 </details>
@@ -455,7 +455,7 @@ Her aile **iç odalar**, bölümler ya da atanmış heyetler kullanabilir; **ail
 **Örnek meseleler.** Bu aile şunlar üzerindeki itirazları içerir:
 - kurumsal yetki, izinli eylem ya da görevlendirilmiş işlev;
 - benimseme araçları altında gözetimli-kapsam sınırları ve sınıflama;
-- [Kapsam belgesi](../../core_05.040_band_continuity.md) kapsamı, kapsam belgesi değişiklik yetkisi, kapsam belgesi–davranış uyumsuzluğu ya da belgelenmiş kapsam dışında işlem;
+- [Kapsam belgesi](../../core_03.000_definitions_home.md#continuity-band) kapsamı, kapsam belgesi değişiklik yetkisi, kapsam belgesi–davranış uyumsuzluğu ya da belgelenmiş kapsam dışında işlem;
 - **`corpus_institutions.md`** ve akraba katmanlar altında kurumsal-ödev uyumu ve performans;
 - paylaşılan yargı-yetkisi-ötesi ya da kurum-ötesi standartların yerel yaptırımı;
 - bir kurumun gerekli taraf olduğu ya da kurumsal yetkinin birincil olduğu sistem-hizalama işlemlerinde kurumsal-yetki ve Hak Tabanı bileşen soruları.
@@ -485,7 +485,7 @@ Her aile **iç odalar**, bölümler ya da atanmış heyetler kullanabilir; **ail
 - karşılaştırılabilir **ekolojik** **esas**.
 - Bu, **Sekizinci Bölüm** ölçümü, **Altıncı Bölüm** Hak Tabanı yaptırımı ya da **Beşinci Bölüm**ün (*Ekolojik bütünlük*, *Çevresel önkoşullar*) o belirlemeye bel bağladığı **örüntü** ya da **sistemik** ekolojik başarısızlığı içerir.
 
-**Temsilci dosyalama.** Birincil payı [Doğal sistemler güzergâhı](../../core_05.055_band_participation.md#natural-systems-standing) ya da ekolojik bütünlük olan bir dava, yaşam-destekleyen sistemin kendi yararına yayımlanmış bir temsilci — etkilenen bir topluluk, yerli-süreklilik tutucusu ya da atanmış bir vasi — tarafından açılabilir. Bu, sistemi bir algılayan yapmaz. Temsilcilerin ataması, çekilmesi ve yayımlanması [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*Yönlendirme işlemleri, aktarım, belgelendirme ve temsilci muamele*))de yaşar ve bu tabanı **işlemeli, daraltmamalıdır**.
+**Temsilci dosyalama.** Birincil payı [Doğal sistemler güzergâhı](../../definitions/sentience_and_personhood.md#natural-systems-standing) ya da ekolojik bütünlük olan bir dava, yaşam-destekleyen sistemin kendi yararına yayımlanmış bir temsilci — etkilenen bir topluluk, yerli-süreklilik tutucusu ya da atanmış bir vasi — tarafından açılabilir. Bu, sistemi bir algılayan yapmaz. Temsilcilerin ataması, çekilmesi ve yayımlanması [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*Yönlendirme işlemleri, aktarım, belgelendirme ve temsilci muamele*))de yaşar ve bu tabanı **işlemeli, daraltmamalıdır**.
 
 **Örnek meseleler.** Bu aile şunlar üzerindeki itirazları içerir:
 - ekolojik bütünlük ya da çevresel-önkoşul taban çizgileri ve ihlalleri;
@@ -688,7 +688,7 @@ Bir dava, alan ailenin **birincil-pay** yönlendirme, **kendi-kendini-yargılama
 
 - Herhangi bir yetkin aile, şunlar için gerekli geçici rahatlamayı çıkarabilir:
   - yakın geri döndürülemez zararı önlemek;
-  - [Kanıt koruma](core_05_band_oversight.md#evidence-preservation) altında kanıtı korumak;
+  - [Kanıt koruma](definitions/transparency_and_audit.md#evidence-preservation) altında kanıtı korumak;
   - **Ekolojik kurtarma kapasitesi**ni sürdürmek;
   - yönlendirme, belgelendirme ya da teknik inceleme **tamamlanırken** maddi yükseltmeyi durdurmak; ya da
   - **esas** beklerken **statükoyu** korumak.
@@ -791,7 +791,7 @@ Bir dava, alan ailenin **birincil-pay** yönlendirme, **kendi-kendini-yargılama
 - Yukarı: [Madde XXV-C](core_06_rights_part_d.md) (*zamanında, verimli ve adil taban*); [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [Madde XIII-B](core_06_rights_part_c.md) (*itiraz ve giderme erişimi*); [Madde XXIV-D](core_06_rights_part_d.md) (*sürdürme disiplini*); [§5](#5-escalation-and-certification) (*yükseltme ve belgelendirme saatlerinin etkileştiği*).
 - Aşağı: [§7](#7-forum-support-before-during-and-after-review) (*denetim, adli ve izleme desteği*); [§5](#interim-protection) (*Geçici koruma*); [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*hedef pencereler ve zamanlama tabanları*)); [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*erişilebilir yollar*)); [Sekizinci–On Birinci Bölüm uygulama vinyetleri](../../core_10.005_application_vignettes.md); [Madde XXIV-D](core_06_rights_part_d.md) (*öntanımlı restorasyon-itiraz pencereleriyle aynı dış sınırlar*).
 - Dörtlü bacağı(ları): **zamanındalık** (kesitler-arası yaptırım); **katılım** ve **gözetim** (erişilebilir giriş ve yayımlanmış kilometre taşları). Birincil amaç(lar): **Gelişim** ve **Süreklilik**.
-- Birlikte oku: Zamanındalık ölçüm ailesi (*Zamanında çözüm ve gecikme karşıtı ve çözüm-yolu disiplini*); [Maddilik belirlemesi](core_05_band_oversight.md#materiality-determination); [Zamanında çözüm](../../core_05.035_band_accountability.md#timely-resolution-constitutional); [Çözüm yollarının ele geçirilmesi](../../core_05.035_band_accountability.md#capture-of-resolution-pathways); [Anayasal verimlilik](../../core_05.040_band_continuity.md#constitutional-efficiency).
+- Birlikte oku: Zamanındalık ölçüm ailesi (*Zamanında çözüm ve gecikme karşıtı ve çözüm-yolu disiplini*); [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#materiality-determination); [Zamanında çözüm](../../definitions/accountability_and_redress.md#timely-resolution-constitutional); [Çözüm yollarının ele geçirilmesi](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); [Anayasal verimlilik](../../core_05.040_band_continuity.md#constitutional-efficiency).
 - Sorumlu yönetim kapısı (işlemsel değil): Bağlayıcı sonraki-adım bildirimi: [İşlemsel sorumlu yönetim bildirimi (Madde XXV-C)](core_06_rights_part_d.md). Destek işaretçileri onu daraltamaz.
 
 </details>
@@ -799,9 +799,9 @@ Bir dava, alan ailenin **birincil-pay** yönlendirme, **kendi-kendini-yargılama
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Zamanında çözüm](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [Maddilik belirlemesi](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [Çözüm yollarının ele geçirilmesi](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [Zamanında çözüm](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [Çözüm yollarının ele geçirilmesi](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [Anayasal verimlilik](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -812,7 +812,7 @@ Bir dava, alan ailenin **birincil-pay** yönlendirme, **kendi-kendini-yargılama
 
 Bu kesit, **Sekizinci Bölümden On Birinci Bölüme** güzergâh zincirinin forum gözetimi için **Madde XXV-C**yi (*Zamanında çözüm ve gecikme karşıtı taban*) işler. Benimseme araçları bu kesiti ya da **Madde XXV-C**yi (*Zamanında çözüm ve gecikme karşıtı taban*) **işlemeli, daraltmamalıdır**.
 
-- **Maddilik kademeleri:** Benimseyenler her maddi uyuşmazlığı [Maddilik belirlemesi](core_05_band_oversight.md#materiality-determination) altında beş kademeden birine (A/B/C/L/P) sınıflamalı, **CS-3**teki sistem sınıflama alfabesini yansıtmalı ve **Hak Tabanı** ivediliğinin daha dar bir pencere istemediği ya da **Madde XXIV-D** (*Sürdürme disiplini*) altında belgelenmiş bir uzatmanın yetkilendirilmediği sürece aşağıdaki öntanımlı pencereleri uygulamalıdır:
+- **Maddilik kademeleri:** Benimseyenler her maddi uyuşmazlığı [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#materiality-determination) altında beş kademeden birine (A/B/C/L/P) sınıflamalı, **CS-3**teki sistem sınıflama alfabesini yansıtmalı ve **Hak Tabanı** ivediliğinin daha dar bir pencere istemediği ya da **Madde XXIV-D** (*Sürdürme disiplini*) altında belgelenmiş bir uzatmanın yetkilendirilmediği sürece aşağıdaki öntanımlı pencereleri uygulamalıdır:
   - **Kademe A — yakın ya da bağımlılığa-kırılgan süregelen zarar, ya da son yüksek-etki incelemesi**
     - Zarar kapsamı:
       - gecikmenin kendisinin zararı biriktirdiği akut ya da süregelen yaralanma;
@@ -824,7 +824,7 @@ Bu kesit, **Sekizinci Bölümden On Birinci Bölüme** güzergâh zincirinin for
       - bağımlılık-asimetrik ortamlarda katılım-engeli yaralanması;
       - son bir Sekizinci Bölüm **İhlal Ekseni s = 7, 8 ya da 9** etki-yuvası incelemesi; ya da
       - uygulandığı yerde karşılık gelen **Onuncu Bölüm** ataması.
-    - Beklenti: hukuka uygun **geçici koruma** tam esas beklenmeden kullanılabilir olmalıdır; giriş, alındı ve kanıt koruma, [Mücbir sebep](../../core_05.035_band_accountability.md#force-majeure-constitutional) ya da belgelenmiş bir güvenlik kısıtı engellemedikçe **günler içinde**, haftalar içinde değil, başlamalıdır.
+    - Beklenti: hukuka uygun **geçici koruma** tam esas beklenmeden kullanılabilir olmalıdır; giriş, alındı ve kanıt koruma, [Mücbir sebep](../../definitions/accountability_and_redress.md#force-majeure-constitutional) ya da belgelenmiş bir güvenlik kısıtı engellemedikçe **günler içinde**, haftalar içinde değil, başlamalıdır.
   - **Kademe B — maddi hak etkisi, yakın değil**
     - Zarar kapsamı: şimdi önemli olan maddi hak, güzergâh ya da kurumsal yaralanma, ama henüz Kademe A ivediliğinin akut süregelen zararı değil.
     - Örnekler:
@@ -856,7 +856,7 @@ Bu kesit, **Sekizinci Bölümden On Birinci Bölüme** güzergâh zincirinin for
       - özel sınırı terk etmeyen bir Sınıf P-sınırlı anlaşmazlık.
     - Beklenti: en yalın usul yolu; dış haklar söz konusu olmadığında resmi forum süreci asgari olabilir ya da feragat edilebilir; oyun karşıtı ve gecikme karşıtı kurallar yalnızca dış anayasal çıkarlar söz konusu olduğunda uygulanır.
 <a id="urgency-classification-and-time-scale"></a>
-- **İvedilik sınıflaması ve zaman ölçeği:** A/B/C/L/P etiketi uyuşmazlığın ivedilik ve maddilik bulgusudur. [§5](#5-escalation-and-certification) forum-ailesi yükseltmesi, eklenen taraflar, sınır-ötesi eşgüdüm ya da bir Onuncu Bölüm dosyası tek başına meseleyi farklı bir ivedilik kademesine **taşımaz**. O olgular, giriş, kanıt koruma ve gereken herhangi bir **geçici koruma** sınıflanmış kademenin tabanında kaldığı sürece sonraki-aşama pencerelerini (**Soru 1** ile bütünleşik çözüm) daha uzun yayımlanmış bir zaman ölçeğinde uzatabilir. Daha yavaş bir kademenin saatlerini o bulgunun yerine kullanmak uyumsuzluktur. İvedilik etiketinin kendisi değişmeden önce yeni bir [Maddilik belirlemesi](core_05_band_oversight.md#materiality-determination) gerekir — tipik olarak zarar yakın olduğunda ya da son bir Sekizinci Bölüm **İhlal Ekseni s = 7, 8 ya da 9** incelemesi ya da karşılık gelen **Onuncu Bölüm** ataması pay olduğunda **Kademe A**ya **yukarı**.
+- **İvedilik sınıflaması ve zaman ölçeği:** A/B/C/L/P etiketi uyuşmazlığın ivedilik ve maddilik bulgusudur. [§5](#5-escalation-and-certification) forum-ailesi yükseltmesi, eklenen taraflar, sınır-ötesi eşgüdüm ya da bir Onuncu Bölüm dosyası tek başına meseleyi farklı bir ivedilik kademesine **taşımaz**. O olgular, giriş, kanıt koruma ve gereken herhangi bir **geçici koruma** sınıflanmış kademenin tabanında kaldığı sürece sonraki-aşama pencerelerini (**Soru 1** ile bütünleşik çözüm) daha uzun yayımlanmış bir zaman ölçeğinde uzatabilir. Daha yavaş bir kademenin saatlerini o bulgunun yerine kullanmak uyumsuzluktur. İvedilik etiketinin kendisi değişmeden önce yeni bir [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#materiality-determination) gerekir — tipik olarak zarar yakın olduğunda ya da son bir Sekizinci Bölüm **İhlal Ekseni s = 7, 8 ya da 9** incelemesi ya da karşılık gelen **Onuncu Bölüm** ataması pay olduğunda **Kademe A**ya **yukarı**.
 - **Zincir-aşaması kilometre taşları:** **Sekizinci Bölümden On Birinci Bölüme** yönlendirilen uyuşmazlıklar için benimseyenler her aşama için kademeye ölçeklenmiş, algılayana erişilebilir öntanımlı pencereler yayımlamalıdır. Sayısal taban tabloları [CF-11.3.1](../../corpus_forum/cf_13.445_performance_backlog_publication_accessibility.md)te yaşar ve bu kesitin dış sınırları içine sığmalıdır:
   1. forum erişimi ve giriş;
   2. kanıt koruma;
@@ -878,7 +878,7 @@ Bu kesit, **Sekizinci Bölümden On Birinci Bölüme** güzergâh zincirinin for
   - iddia sahiplerini tüketmek için tasarlanmış gecikme rejimleri;
   - kilometre taşı gerekçesi olmadan çözümü uzatmak için kullanılan kendinden-yaratılmış gecikme, usul katmanlama, forum alışverişi ya da kayıt parçalanması;
   - zaman satın almak için iddiaları doğrulanmış güzergâh girdileri saymak ([Sekizinci Bölüm §3.1](core_08_standing_assessment.md#verified-inputs-for-standing));
-  - gecikme, opaklık ya da çözümleyici yanlılığı yoluyla [Çözüm yollarının ele geçirilmesi](../../core_05.035_band_accountability.md#capture-of-resolution-pathways);
+  - gecikme, opaklık ya da çözümleyici yanlılığı yoluyla [Çözüm yollarının ele geçirilmesi](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
   - Birinci Bölüm [§12.2 Anayasal verimlilik](core_01_c_stewardship_capacity_principles.md)e aykırı verimlilik savları ki:
     - olgu denetimini atlar;
     - yanlış tarafı cezalandırır;

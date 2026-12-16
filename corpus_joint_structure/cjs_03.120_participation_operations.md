@@ -55,20 +55,20 @@ This family operationalizes the **Participation** leg of the [Constitutional Tet
   - [Article X-B Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
   - [Article XIV Stakeholder System Participation, Representation, and Due Process](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process).
 - Constitutional basis:
-  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Foundational Constitutional Choice](../subcore_03.080_band_integrative.md#foundational-constitutional-choice) · [O](../subcore_03.080_band_integrative.md#foundational-constitutional-choice) · [M](../subcore_03.080_band_integrative.md#foundational-constitutional-choice-a) · [A](../subcore_03.080_band_integrative.md#foundational-constitutional-choice-a) · [C](../subcore_03.080_band_integrative.md#foundational-constitutional-choice-c)
-- [Stakeholder Weight](../subcore_03.090_band_participation.md#stakeholder-weight) · [O](../subcore_03.090_band_participation.md#stakeholder-weight) · [M](../subcore_03.090_band_participation.md#stakeholder-weight-a) · [A](../subcore_03.090_band_participation.md#stakeholder-weight-a) · [C](../subcore_03.090_band_participation.md#stakeholder-weight-c)
-- [Constitutional Contract Layer](../subcore_03.080_band_integrative.md#constitutional-contract-layer) · [O](../subcore_03.080_band_integrative.md#constitutional-contract-layer) · [M](../subcore_03.080_band_integrative.md#constitutional-contract-layer-a) · [A](../subcore_03.080_band_integrative.md#constitutional-contract-layer-a) · [C](../subcore_03.080_band_integrative.md#constitutional-contract-layer-c)
-- [Material Impact](../subcore_03.085_band_oversight.md#material-impact) · [O](../subcore_03.085_band_oversight.md#material-impact) · [M](../subcore_03.085_band_oversight.md#material-impact-a) · [A](../subcore_03.085_band_oversight.md#material-impact-a) · [C](../subcore_03.085_band_oversight.md#material-impact-c)
-- [Contestability](../subcore_03.070_band_accountability.md#contestability) · [O](../subcore_03.070_band_accountability.md#contestability) · [M](../subcore_03.070_band_accountability.md#contestability-a) · [A](../subcore_03.070_band_accountability.md#contestability-a) · [C](../subcore_03.070_band_accountability.md#contestability-c)
-- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
+- [Foundational Constitutional Choice](../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) · [O](../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) · [M](../definitions/corpus_and_authority.md#foundational-constitutional-choice-a) · [A](../definitions/corpus_and_authority.md#foundational-constitutional-choice-a) · [C](../definitions/corpus_and_authority.md#foundational-constitutional-choice-c)
+- [Stakeholder Weight](../definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](../definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [A](../definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](../definitions/collective_choice_and_association.md#stakeholder-weight-c)
+- [Constitutional Contract Layer](../definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [O](../definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [M](../definitions/corpus_and_authority.md#constitutional-contract-layer-a) · [A](../definitions/corpus_and_authority.md#constitutional-contract-layer-a) · [C](../definitions/corpus_and_authority.md#constitutional-contract-layer-c)
+- [Material Impact](../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) · [O](../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) · [M](../definitions/materiality_and_scrutiny.md#material-impact-a) · [A](../definitions/materiality_and_scrutiny.md#material-impact-a) · [C](../definitions/materiality_and_scrutiny.md#material-impact-c)
+- [Contestability](../definitions/accountability_and_redress.md#defa-s16-contestability) · [O](../definitions/accountability_and_redress.md#defa-s16-contestability) · [M](../definitions/accountability_and_redress.md#contestability-a) · [A](../definitions/accountability_and_redress.md#contestability-a) · [C](../definitions/accountability_and_redress.md#contestability-c)
+- [Reversibility](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](../definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -135,7 +135,7 @@ Eligibility and engagement pathway check
 *In plain terms: for the decision scope, keep eligibility routing and engagement records that show who could take part and who did.*
 
 - **What it is**
-  - **In scope:** Apply [Participation](../subcore_03.060_apex_participation_leg.md#participation-constitutional) by publishing and retaining eligibility routing and engagement records for the decision scope so eligible actors can be reached and ineligible actors are not counted.
+  - **In scope:** Apply [Participation](../definitions/apex_participation_leg.md#participation-constitutional) by publishing and retaining eligibility routing and engagement records for the decision scope so eligible actors can be reached and ineligible actors are not counted.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in eligibility and engagement pathway checks; the constitutional meaning of Participation itself.
 <a id="eligibility-and-engagement-pathway-check-a"></a>
 - **How to measure and assess**
@@ -220,7 +220,7 @@ Participation-window timing
 *In plain terms: notice, engagement, challenge, and escalation windows must fit the decision's impact, scope, and reversibility.*
 
 - **What it is**
-  - **In scope:** Apply [Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) to participation pathways by sizing notice, engagement, challenge, and escalation windows to the decision's impact, scope, and reversibility.
+  - **In scope:** Apply [Timeliness](../definitions/apex_timeliness_leg.md#timeliness-constitutional) to participation pathways by sizing notice, engagement, challenge, and escalation windows to the decision's impact, scope, and reversibility.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in participation-window timing; the constitutional meaning of Timeliness itself.
 <a id="participation-window-timing-a"></a>
 - **How to measure and assess**
@@ -307,20 +307,20 @@ Weighted participation
 
 - Read with: [Chapter Two §5.2 Plain-Language Accessibility](../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (2.000 §5.2), [Article VI-D Accessibility](../core_04.010_rights_part_b.md#article-vi-d-accessibility), and [Article XX Comprehensibility and Complexity Stewardship](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship).
 - Read with: [**CS-4.315**](../corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 - Chapter Two basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Accessibility](../subcore_03.090_band_participation.md#accessibility) · [O](../subcore_03.090_band_participation.md#accessibility) · [M](../subcore_03.090_band_participation.md#accessibility-constitutional-a) · [A](../subcore_03.090_band_participation.md#accessibility-constitutional-a) · [C](../subcore_03.090_band_participation.md#accessibility-constitutional-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Stakeholder](../subcore_03.090_band_participation.md#stakeholder) · [O](../subcore_03.090_band_participation.md#stakeholder) · [M](../subcore_03.090_band_participation.md#stakeholder-a) · [A](../subcore_03.090_band_participation.md#stakeholder-a) · [C](../subcore_03.090_band_participation.md#stakeholder-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Accessibility](../definitions/community_and_fairness.md#defp-i1-accessibility) · [O](../definitions/community_and_fairness.md#defp-i1-accessibility) · [M](../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../definitions/community_and_fairness.md#accessibility-constitutional-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../definitions/collective_choice_and_association.md#stakeholder-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -472,7 +472,7 @@ Meaningful transparency minimum
 *In plain terms: disclosure for the system, institution, or decision domain concerned must let qualified stakeholders follow purpose, operation, impact, and key decision paths — not drown them in volume.*
 
 - **What it is**
-  - **In scope:** Apply [Transparency](../subcore_03.085_band_oversight.md#transparency) by testing whether disclosed materials let qualified stakeholders understand purpose, operation, impact, and key decision paths for the system, institution, or decision domain concerned.
+  - **In scope:** Apply [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) by testing whether disclosed materials let qualified stakeholders understand purpose, operation, impact, and key decision paths for the system, institution, or decision domain concerned.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in meaningful transparency minimum; the constitutional meaning of Transparency itself.
 <a id="meaningful-transparency-minimum-a"></a>
 - **How to measure and assess**
@@ -533,7 +533,7 @@ Summary integrity
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -541,13 +541,13 @@ Summary integrity
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
-- [Sentient](../subcore_03.090_band_participation_2.md#sentient-composite) · [O](../subcore_03.090_band_participation_2.md#sentient-composite) · [M](../subcore_03.090_band_participation_2.md#sentient-composite-a) · [A](../subcore_03.090_band_participation_2.md#sentient-composite-a) · [C](../subcore_03.090_band_participation_2.md#sentient-composite-c)
-- [Consent](../subcore_03.090_band_participation.md#consent) · [O](../subcore_03.090_band_participation.md#consent) · [M](../subcore_03.090_band_participation.md#consent-constitutional-a) · [A](../subcore_03.090_band_participation.md#consent-constitutional-a) · [C](../subcore_03.090_band_participation.md#consent-constitutional-c)
-- [System](../subcore_03.075_band_continuity_3.md#system) · [O](../subcore_03.075_band_continuity_3.md#system) · [M](../subcore_03.075_band_continuity_3.md#system-definition-a) · [A](../subcore_03.075_band_continuity_3.md#system-definition-a) · [C](../subcore_03.075_band_continuity_3.md#system-definition-c)
-- [Risk](../subcore_03.075_band_continuity_2.md#risk) · [O](../subcore_03.075_band_continuity_2.md#risk) · [M](../subcore_03.075_band_continuity_2.md#risk-a) · [A](../subcore_03.075_band_continuity_2.md#risk-a) · [C](../subcore_03.075_band_continuity_2.md#risk-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
+- [Sentient](../definitions/sentience_and_personhood.md#sentient-composite) · [O](../definitions/sentience_and_personhood.md#sentient-composite) · [M](../definitions/sentience_and_personhood.md#sentient-composite-a) · [A](../definitions/sentience_and_personhood.md#sentient-composite-a) · [C](../definitions/sentience_and_personhood.md#sentient-composite-c)
+- [Consent](../definitions/agency_consent_expression.md#defp-s12-consent) · [O](../definitions/agency_consent_expression.md#defp-s12-consent) · [M](../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [System](../definitions/systems_institutions_charters.md#defc-s98-system) · [O](../definitions/systems_institutions_charters.md#defc-s98-system) · [M](../definitions/systems_institutions_charters.md#system-definition-a) · [A](../definitions/systems_institutions_charters.md#system-definition-a) · [C](../definitions/systems_institutions_charters.md#system-definition-c)
+- [Risk](../definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](../definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](../definitions/safety_resilience_emergency.md#risk-a) · [A](../definitions/safety_resilience_emergency.md#risk-a) · [C](../definitions/safety_resilience_emergency.md#risk-c)
 
 </details>
 
@@ -743,7 +743,7 @@ User agency and control
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -751,13 +751,13 @@ User agency and control
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Verifiability](../subcore_03.085_band_oversight.md#verifiability) · [O](../subcore_03.085_band_oversight.md#verifiability) · [M](../subcore_03.085_band_oversight.md#verifiability-a) · [A](../subcore_03.085_band_oversight.md#verifiability-a) · [C](../subcore_03.085_band_oversight.md#verifiability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
-- [Consent](../subcore_03.090_band_participation.md#consent) · [O](../subcore_03.090_band_participation.md#consent) · [M](../subcore_03.090_band_participation.md#consent-constitutional-a) · [A](../subcore_03.090_band_participation.md#consent-constitutional-a) · [C](../subcore_03.090_band_participation.md#consent-constitutional-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Verifiability](../definitions/transparency_and_audit.md#defo18-verifiability) · [O](../definitions/transparency_and_audit.md#defo18-verifiability) · [M](../definitions/transparency_and_audit.md#verifiability-a) · [A](../definitions/transparency_and_audit.md#verifiability-a) · [C](../definitions/transparency_and_audit.md#verifiability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
+- [Consent](../definitions/agency_consent_expression.md#defp-s12-consent) · [O](../definitions/agency_consent_expression.md#defp-s12-consent) · [M](../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../definitions/agency_consent_expression.md#consent-constitutional-c)
 
 </details>
 
@@ -846,7 +846,7 @@ Product and service health and safety information
     - Supplier and other third-party claims must be checked before they are passed on when health or safety depends on them.
     - The information must stay current when ingredients, suppliers, or processes change, and must be usable in forms that sentients with different sensory, cognitive, and language needs can use at the point of decision (**Article VI-D** (*Accessibility*)).
     - Where the system uses a sentient's own health, allergy, or dietary information to tailor what it says, it must apply that information correctly and use it only for that purpose ([Chapter Two §14.1.2 Derived-Information Principle](../core_02.030_constitutional_interpretation.md#1412-derived-information-principle)). Those profiles are **Type I** data ([Subcore 4-A §12.6 Type I: Personal Data](../subcore_04.070_data_types.md#126-type-i-personal-data)).
-    - **Article III-F** (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).
+    - **Article III-F** (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in product and service health and safety information.
 <a id="product-and-service-health-and-safety-information-a"></a>
 - **How to measure and assess**

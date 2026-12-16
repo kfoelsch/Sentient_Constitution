@@ -154,9 +154,9 @@ Sistem **XIII. Madde**de (*Güvenilir ve Güven Verilebilir Sistem Hakkı*) yer 
 - [Güven](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [Güven Verilebilirlik](../../core_05.040_band_continuity.md#trustworthiness) · [O](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [A](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
 - [Risk](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [İyi Niyet](../../core_05.035_band_accountability.md#good-faith) · [O](../../core_05.035_band_accountability.md#good-faith) · [M](../../core_05.035_band_accountability.md#good-faith-a) · [A](../../core_05.035_band_accountability.md#good-faith-a) · [C](../../core_05.035_band_accountability.md#good-faith-c)
-- [Korunan Bildirim (İhbarcılık)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [İyi Niyet](../../definitions/truth_and_publication.md#good-faith) · [O](../../definitions/truth_and_publication.md#good-faith) · [M](../../definitions/truth_and_publication.md#good-faith-a) · [A](../../definitions/truth_and_publication.md#good-faith-a) · [C](../../definitions/truth_and_publication.md#good-faith-c)
+- [Korunan Bildirim (İhbarcılık)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -200,9 +200,9 @@ Bu iki güvence devam eden güvenin iki yanıdır: güven güvencesi, sistemin y
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Giderim ve Telafi](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Çözüm Sistemi](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [O](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [M](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [A](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [C](../../core_05.035_band_accountability.md#remedy-system-constitutional-c)
-- [Zamanında Çözüm](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
+- [Giderim ve Telafi](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Çözüm Sistemi](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [O](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [M](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [A](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [C](../../definitions/accountability_and_redress.md#remedy-system-constitutional-c)
+- [Zamanında Çözüm](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -218,7 +218,7 @@ Bu Madde, giderim ve çözüm hakkını ve bu hakkı uygulamada kullanılabilir 
   - orantılı telafi.
 
   Maddi etkiler için giderim ve telafi, **Beşinci Bölüm** Bağımsız Tanımlarındaki (*Giderim ve Telafi*) tanıma tabidir.
-- **Çözüm sisteminin kalıcılığı:** Giderim, kâğıt üzerinde bir yol değil, kalıcı kurumsal kapasitesi olan gerçek bir [Çözüm Sistemi](../../core_05.035_band_accountability.md#remedy-system-constitutional) gerektirir; [Birinci Bölüm §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*Düzeltme ve Çözüm*) uyarınca düzeltme maliyetini sorumlu olanlar üstlenir.
+- **Çözüm sisteminin kalıcılığı:** Giderim, kâğıt üzerinde bir yol değil, kalıcı kurumsal kapasitesi olan gerçek bir [Çözüm Sistemi](../../definitions/accountability_and_redress.md#remedy-system-constitutional) gerektirir; [Birinci Bölüm §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*Düzeltme ve Çözüm*) uyarınca düzeltme maliyetini sorumlu olanlar üstlenir.
 - **Zamanında giderim:** Pratik erişim şunları içerir:
   - süreyle sınırlı başvuru kabulü;
   - başvurunun alındığının bildirilmesi;
@@ -240,7 +240,7 @@ Kademeye uygun ve belgelenmiş bir gerekçe olmaksızın süresiz bekletme bu Ma
 
 - [Güven](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [Güven Verilebilirlik](../../core_05.040_band_continuity.md#trustworthiness) · [O](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [A](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [Hakikat (Anayasal Kısıt)](core_05_band_oversight.md#doğruluk-anayasal-kısıt) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#doğruluk-anayasal-kısıt) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -270,9 +270,9 @@ Bu Madde, sahte güven yasağını ve kapsamını belirler:
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Teşvik Uyumu](core_05_band_integrative.md#teşvik-hizalaması) · [O](core_05_band_integrative.md#teşvik-hizalaması) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
+- [Teşvik Uyumu](definitions/markets_incentives_innovation.md#teşvik-hizalaması) · [O](definitions/markets_incentives_innovation.md#teşvik-hizalaması) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [Güven Verilebilirlik](../../core_05.040_band_continuity.md#trustworthiness) · [O](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [A](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [Anlamlı Eyleyicilik](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [Anlamlı Eyleyicilik](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -319,10 +319,10 @@ Bu Madde, güvenlik ve güven teşviklerine ilişkin hak düzeyindeki kısıtlar
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Hakikat (Anayasal Kısıt)](core_05_band_oversight.md#doğruluk-anayasal-kısıt) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [Gereklilik](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#doğruluk-anayasal-kısıt) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -373,8 +373,8 @@ Bu Madde, yüksek otonomili sistemlerin süreç bütünlüğüne nasıl bağlı 
 - [Kendi Kendini İyileştirme](../../core_05.040_band_continuity.md#self-healing-constitutional) · [O](../../core_05.040_band_continuity.md#self-healing-constitutional) · [M](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [A](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [C](../../core_05.040_band_continuity.md#self-healing-constitutional-c)
 - [Tersine Çevrilebilirlik](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [Zincirleme Başarısızlık](../../core_05.040_band_continuity.md#cascading-failure) · [O](../../core_05.040_band_continuity.md#cascading-failure) · [M](../../core_05.040_band_continuity.md#cascading-failure-a) · [A](../../core_05.040_band_continuity.md#cascading-failure-a) · [C](../../core_05.040_band_continuity.md#cascading-failure-c)
-- [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) · [O](core_05_band_oversight.md#denetlenebilirlik) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) · [O](definitions/transparency_and_audit.md#denetlenebilirlik) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [Kaçınılabilir Yük](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
 
 </details>
@@ -388,7 +388,7 @@ Bu Madde, tespitten kök nedenin giderilmesine kadar iyileşme tabanını düzen
 - **Gereklilik:** Bu Madde kapsamındaki her sistem arızalardan kurtulabilmelidir. Bir sistemin etkisi, başkalarının ona bağımlılığı ve riski arttıkça iyileşme kabiliyeti de güçlenmelidir. Bu, **Birinci Bölüm**deki [**§10 Dayanıklılık ve Kendi Kendini İyileştirme Tasarımı**](core_01_a_values_principles.md#10-resilience-and-self-healing-design) ve **Beşinci Bölüm**deki [**Kendi Kendini İyileştirme**](../../core_05.040_band_continuity.md#self-healing-constitutional) ilkesini izler.
   - İyileşmenin nasıl tasarlanacağına ilişkin ayrıntılı teknik kurallar uygulama metninde bulunur: [**CS-5**](../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*Tasarım, test, doğrulama ve devreye alma*), [**CS-8**](../../corpus_systems/cs_06.325_adaptive_sustainability_ecosystem_resilience.md) (*Uyarlanabilir sürdürülebilirlik ve ekosistem dayanıklılığı*) ve [**CS-12**](../../corpus_systems/cs_06.330_decentralized_continuity_partition_resilience.md) (*Merkeziyetsiz süreklilik ve bölümleme dayanıklılığı*).
   - Uygulama metni ayrıntı ekleyebilir ancak bu Maddeyi zayıflatamaz.
-- **Sorunları zamanında fark etme:** Sistem; arızaları, yavaşlamaları, kısmi bozulmaları ve anayasal sınır ihlallerini **XVI-A. Madde**deki (*Denetlenebilirlik ve Gözlemlenebilir Kanıt*) kayıt standardını karşılayacak kadar hızlı ve görünür biçimde fark etmelidir ([Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik)). Bu yükümlülük yalnızca normal işleyişe değil, iyileşme sürecinin kendisine de uygulanır.
+- **Sorunları zamanında fark etme:** Sistem; arızaları, yavaşlamaları, kısmi bozulmaları ve anayasal sınır ihlallerini **XVI-A. Madde**deki (*Denetlenebilirlik ve Gözlemlenebilir Kanıt*) kayıt standardını karşılayacak kadar hızlı ve görünür biçimde fark etmelidir ([Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik)). Bu yükümlülük yalnızca normal işleyişe değil, iyileşme sürecinin kendisine de uygulanır.
 - **Zararı sınırlandırma:** İyileşme, arızanın ne kadar yayılabileceğini sınırlamalıdır. İyileşme sırasında sistem:
   - arızayı başka parçalara veya sistemlere aktaramaz ([Zincirleme Başarısızlık](../../core_05.040_band_continuity.md#cascading-failure) bölümüne bakın);
   - arızalı ve onarım altında ilan ettiği alanın **dışında** bulunan sentientlere, işletmecilere veya diğer sistemlere ait kayıtlı verileri, kimlik bilgilerini, yükümlülükleri ya da ayarları değiştiremez;
@@ -396,11 +396,11 @@ Bu Madde, tespitten kök nedenin giderilmesine kadar iyileşme tabanını düzen
   - izinlerini, erişimini ya da yapabileceği eylem aralığını—yani kendi yetkisini—arıza öncesindeki düzeyin ötesine genişletemez.
 - **Emin değilsen güvenli biçimde dur:** Otomatik onarımın işe yarayıp yaramayacağı açık değilse sistem, tahmine dayalı bir onarımı denemek yerine güvenli biçimde durmalı, sorunu yalıtmalı (karantinaya almalı) veya kontrolü düzenli biçimde devretmelidir. Seçenekler eşitse **XXIII-B. Madde**deki (*Denetlenebilirlik, İtiraz ve Tersine Çevrilebilirlik Tercihi*) [Tersine Çevrilebilirlik](../../core_05.040_band_continuity.md#reversibility-constitutional) terciği uyarınca en kolay geri alınabilir olan seçilir.
 - **Örtbas etmeme:** Otomatik iyileşme, **XXIII. Madde** (*Kök Neden Analizi ve Uyarlanabilir Müdahale*) uyarınca arızanın nedenini anlamak için gereken kanıtları gizleyemez, silemez veya geciktiremez.
-  - Her iyileşme eylemi, her iyileşme girişimi ve alıkonmuş ya da engellenmiş her iyileşme girişimi **XVI-A. Madde** uyarınca kaydedilmeli ve her birine itiraz edilebilmelidir ([İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) bölümüne bakın).
+  - Her iyileşme eylemi, her iyileşme girişimi ve alıkonmuş ya da engellenmiş her iyileşme girişimi **XVI-A. Madde** uyarınca kaydedilmeli ve her birine itiraz edilebilmelidir ([İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) bölümüne bakın).
 - **Kısıtlı kipte hakların korunması:** Sistem kısıtlı veya yedek kipte çalışırken de **Altıncı Bölüm** Hak Tabanını korumalıdır. Bunu yapamıyorsa korumaları sessizce azaltmak yerine sorunu açıkça üst mercie taşımalıdır.
   - "Kendi kendini iyileştirme" adına Hak Tabanı korumalarını sessizce zayıflatmak bu Anayasayı ihlal eder. Bu tür durumlar **XIII-C. Madde** (*Sahte Güven ve Yanıltıcı Dayanma Yasağı*) ile **XXVII. Madde** (*Geçiş Yönetişimi, Süreklilik ve Tabanın Yeniden Belirlenmesi*) kapsamına girer.
 - **Kendi başına hareket eden sistemlerin sınırları:** Yüksek otonomili bir sistem kendini onardığında **XIII-E. Madde** (*Yüksek Otonomili Sistemler ve Araç Aracılı Süreç Bütünlüğü*) uygulanır.
-  - İyileşme yetkisi, kimsenin itiraz hakkını ([İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) bölümüne bakın), **XIII-A. Madde** kapsamındaki itirazları veya **XVI. Madde** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) uyarınca bağımsız kontrolü aşmak için kullanılamaz.
+  - İyileşme yetkisi, kimsenin itiraz hakkını ([İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) bölümüne bakın), **XIII-A. Madde** kapsamındaki itirazları veya **XVI. Madde** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) uyarınca bağımsız kontrolü aşmak için kullanılamaz.
 - **Geçici çözüm, düzeltme değildir:** Otomatik iyileşme sistemi yeniden çalıştırsa bile bilinen bir kusur sürüyorsa sistemin durumu nihai değil geçicidir. Şunları taşımalıdır:
   - **XXIII. Madde** (*Kök Neden Analizi ve Uyarlanabilir Müdahale*) uyarınca kök nedeni bulmaya yönelik açık yükümlülük;
   - kusurun ne zaman giderilmesinin beklendiğine ilişkin, **XVI-A. Madde** (*Denetlenebilirlik ve Gözlemlenebilir Kanıt*) uyarınca açıklanmış takvim.
@@ -418,8 +418,8 @@ Bu Madde, tespitten kök nedenin giderilmesine kadar iyileşme tabanını düzen
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Gereklilik](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [Güç Kullanımı](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [O](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [M](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [A](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [C](../../core_05.035_band_accountability.md#use-of-force-constitutional-c)
 
 </details>
@@ -469,8 +469,8 @@ Bu tabanlar birbiriyle bağlantılı üç alandaki **istisnai kurumsal güce** u
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Gereklilik](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [Korunan İç Durum Sınırı](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
@@ -515,7 +515,7 @@ Bu Madde, güvenlik, istihbarat ve gizli güç üzerindeki sınırları belirler
   - maddi açıdan ciddi hukuka aykırı davranışı soruşturma.
 - **Bağımsız yetkilendirme:** Gizlilikle sınırlı soruşturma adımları dahil müdahaleci gizli tedbirler, hukuka uygun bağımsız bir süreçten önceden yetki almalıdır.
   - İstisna: Yakın ve maddi bir zararı önlemek için derhal harekete geçmek gerekiyorsa ve yetkilendirmedeki gecikme amacı boşa çıkaracaksa.
-  - Olağanüstü kullanım; hızlı sonradan incelemeyi, [Kanıtların Korunması](core_05_band_oversight.md#kanıt-koruma) uyarınca kayıtların saklanmasını ve zamanında yeniden yetkilendirme yoksa otomatik sona ermeyi gerektirir.
+  - Olağanüstü kullanım; hızlı sonradan incelemeyi, [Kanıtların Korunması](definitions/transparency_and_audit.md#kanıt-koruma) uyarınca kayıtların saklanmasını ve zamanında yeniden yetkilendirme yoksa otomatik sona ermeyi gerektirir.
 - **Dolaylı yoldan atlatma yoktur:** Hiçbir kurum; doğrudan topladığı veya çıkardığı bilgiye uygulanacak anayasal sınırları aşmak amacıyla aşağıdaki kanallardan bilgi edinemez, isteyemez, satın alamaz, alamaz, aklayamaz veya kullanamaz:
   - yabancı ortaklar;
   - aracılar;
@@ -567,11 +567,11 @@ Bu Madde, güvenlik, istihbarat ve gizli güç üzerindeki sınırları belirler
 - [Kitlesel Zarar Silahları](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [O](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [M](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [A](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [C](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-c)
 - [Muharip / Sivil Ayrımı](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [O](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [M](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [A](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [C](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
 - [Sentientliğin Dışlanmaması](../../core_05.055_band_participation.md#sentience-non-exclusion) · [O](../../core_05.055_band_participation.md#sentience-non-exclusion) · [M](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [A](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [C](../../core_05.055_band_participation.md#sentience-non-exclusion)
-- [Gereklilik](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [Korunan Nitelikler](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [Korunan Nitelikler](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [Varoluşsal Risk](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
-- [Giderim ve Telafi](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [Giderim ve Telafi](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -630,9 +630,9 @@ Bu Madde, aleni güç, silahlı çatışma ve askerî güç üzerindeki sınırl
 
 - [Otonom Ölümcül Sistem](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [O](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [M](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [A](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [C](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-c)
 - [Otonom Zorlama Aracı](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [O](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [M](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [A](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [C](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-c)
-- [Zorlama ve Manipülasyon](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [O](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [Hasmane, Ölçeklendirilmiş ve İstismar Edilmiş Koşullar](core_05_band_oversight.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar) · [O](core_05_band_oversight.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar) · [M](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [A](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [C](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [Güçlendirilmiş İnceleme](../../core_05.050_band_oversight.md#heightened-scrutiny) · [O](../../core_05.050_band_oversight.md#heightened-scrutiny) · [M](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [A](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [C](../../core_05.050_band_oversight.md#heightened-scrutiny-c)
+- [Zorlama ve Manipülasyon](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [O](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Hasmane, Ölçeklendirilmiş ve İstismar Edilmiş Koşullar](definitions/materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar) · [O](definitions/materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar) · [M](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [A](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [C](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
+- [Güçlendirilmiş İnceleme](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [O](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [M](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
 
 </details>
 
@@ -642,7 +642,7 @@ Bu Madde, aleni güç, silahlı çatışma ve askerî güç üzerindeki sınırl
 
 Bu Madde, otonom ölümcül ve zorlayıcı sistemler için güçlendirilmiş inceleme tabanını düzenler:
 
-- **Güçlendirilmiş inceleme tabanı:** [Güçlendirilmiş İnceleme](../../core_05.050_band_oversight.md#heightened-scrutiny) kapsamında iki sistem sınıfı incelenir:
+- **Güçlendirilmiş inceleme tabanı:** [Güçlendirilmiş İnceleme](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) kapsamında iki sistem sınıfı incelenir:
   - **otonom ölümcül sistemler**—eşzamanlı ve esaslı insan yargısı olmaksızın güç hedeflerini seçen, angaje olan veya maddi ölçüde yönlendiren sistemler;
   - **otonom zorlama araçları**—etkileri ölümcül olmasa da otonom ve uyarlanabilir davranışla sentientlere zorlayıcı etkiler uygulayan sistemler.
 
@@ -664,7 +664,7 @@ Bu Madde, otonom ölümcül ve zorlayıcı sistemler için güçlendirilmiş inc
 - **Muharip / sivil disiplini:** Otonom ölümcül sistemler **XIV-B. Madde**deki *Muharip / Sivil Ayrımı*na uymalıdır.
   - Sınıflandırma doğruluğu, hasmane veya ölçeklendirilmiş koşullara dayanıklılığı ya da arıza davranışı **XIV-B. Madde** bendini bağımsız olarak karşılamayan sistemler, işletmecinin niyetine dair açıklamadan bağımsız olarak uyumsuzdur.
   - **Hasmane, Ölçeklendirilmiş ve İstismar Edilmiş Koşullar** değerlendirmesi uygulanır.
-- **Varoluşsal risk etkileşimi:** Ölçekleri, kabiliyet düzeyleri veya devreye alma koşulları **I-D. Madde** varoluşsal risk incelemesini maddi ölçüde ilgilendiren otonom ölümcül sistemler, söz konusu hükmün [en üst düzey incelemesine](../../core_05.050_band_oversight.md#highest-scrutiny) tabidir.
+- **Varoluşsal risk etkileşimi:** Ölçekleri, kabiliyet düzeyleri veya devreye alma koşulları **I-D. Madde** varoluşsal risk incelemesini maddi ölçüde ilgilendiren otonom ölümcül sistemler, söz konusu hükmün [en üst düzey incelemesine](../../definitions/materiality_and_scrutiny.md#highest-scrutiny) tabidir.
   - Bu sistemleri **I-D. Madde** kapsamındaki nesneler yerine olağan kabiliyet genişletme araçları olarak gösteren çerçeveler uyumsuzdur.
 - **Sistem katmanı etkileşimi:** Operasyonel sınıflandırma, güvenilirlik ve **CS-3 — Sistem sınıflandırması ve işleme** sınıfına göre ölçeklenen yönetişim, sistem katmanına—**XIII-A. Madde** tabanına ve **[corpus_systems.md](../../corpus_systems.md), CS-3 — Sistem sınıflandırması ve işleme**ye—yönlendirilir.
   - Çatışmalar, Hak Tabanı daraltılmadan **Birinci Bölüm §13.1.5** (*En Az Kısıtlayıcı, Süreyle Sınırlı ve İncelenebilir Kısıtlama İlkesi*) uyarınca çözülür.
@@ -693,9 +693,9 @@ Bu Madde, karşı casusluk yetkisinin sınırlarını belirler:
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Epistemik Bütünlük](core_05_band_oversight.md#epistemik-bütünlük) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [Epistemik Bütünlük](definitions/truth_and_publication.md#epistemik-bütünlük) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 - [Kendi Kaderini Tayin](../../core_05.055_band_participation.md#self-determination-constitutional) · [O](../../core_05.055_band_participation.md#self-determination-constitutional) · [M](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [A](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [C](../../core_05.055_band_participation.md#self-determination-constitutional-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -703,7 +703,7 @@ Bu Madde, karşı casusluk yetkisinin sınırlarını belirler:
 
 *Basitçe: **XV. Madde** (*Bilgi Alanının Bütünlüğü*), bilgi bütünlüğüne ilişkin Hak Tabanıdır—öğrendiğimiz, eşgüdüm kurduğumuz ve karar verdiğimiz ortak ortam dürüst, çoğulcu ve itiraza açık kalmalıdır. Hakikat kanallarını kimse sahiplenemez. Sıralama sistemleri, özetler ve geçit bekçileri nasıl çalıştıklarını göstermeli; başka görüşleri karşılaştırıp bilgi sizi yanılttığında karşı çıkabilmelisiniz.*
 
-Bu Madde, [İki Anayasal Amaç](core_00_preamble.md#two-constitutional-aims) kapsamında [Bilgi Alanının](../../core_05.055_band_participation.md#info-sphere) bütünlüğü için **anayasal tabanları** düzenler:
+Bu Madde, [İki Anayasal Amaç](core_00_preamble.md#two-constitutional-aims) kapsamında [Bilgi Alanının](../../definitions/privacy_and_information.md#info-sphere) bütünlüğü için **anayasal tabanları** düzenler:
 
 - **Gelişim:** sentientler doğru ve ilgili bilgiye erişebilir, alternatif yorumları karşılaştırabilir ve epistemik ele geçirme, yapay mutabakat veya sistemlerin doğru olarak sunduğu şeylere yanıltıcı dayanma olmaksızın kendi kaderini tayin edebilir.
 - **Süreklilik:** bilgi alanı zaman ve ölçek boyunca çoğulcu, denetlenebilir ve dayanıklı kalır; bilgi altyapısı sessizce tek bir aracılık noktasında yoğunlaşamaz, düzeltmeyi bastıramaz veya yaşamda kalma, eşgüdüm ve uzun vadeli vesayetin dayandığı ortak kaydı aşındıramaz.
@@ -717,13 +717,13 @@ Meşru amaçlar, [Anayasal Dörtlü](core_00_preamble.md#constitutional-tetrad) 
 
 Doğru, ilgili ve itiraz edilebilir bilgi; kendi kaderini tayinin, eşgüdümün ve gerçeklik içindeki kaynak tahsisinin temelidir.
 
-[Epistemik Bütünlük](core_05_band_oversight.md#epistemik-bütünlük) hem bir haktır hem de sistem çapında bir kısıttır. Çatışma doğduğunda kısıt işlevi geçerlidir.
+[Epistemik Bütünlük](definitions/truth_and_publication.md#epistemik-bütünlük) hem bir haktır hem de sistem çapında bir kısıttır. Çatışma doğduğunda kısıt işlevi geçerlidir.
 
 *Komşu maddeler:*
 
 - **Birlikte okuyun:** sistem çıktılarının dayanmayı şekillendirdiği yerde **XIII. Madde** (*Güvenilir ve Güven Verilebilir Sistem Hakkı*); kayıtlar ve bağımsız doğrulama için **XVI. Madde** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*); yayın kapsamındaki bütünlüğün maddi ölçüde söz konusu olduğu yerde **XV-D. Madde** (*Bilimsel Yayın, İnceleme ve Tekrarlama Bütünlüğü*).
 - **Hakikat kısıtı:** Birinci Bölüm [§5 Hakikat](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) ve [Epistemik Açıklama Kısıtları](core_01_b_interaction_interpretation.md#132-bilgisel-açıklama-kısıtları) buradaki her alt maddeyi bağlar.
-- **Sınıflandırma:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — Sistem sınıflandırması ve işleme**, **A Sınıfı**, **B Sınıfı** ve **C Sınıfı** sistemler için bilgi alanı yükümlülüklerinin ayrıntılarını ölçeklendirir; sınıf belirsizse [Maddi Etki](core_05_band_oversight.md#maddi-impact) sınıflandırmayı tetikler.
+- **Sınıflandırma:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — Sistem sınıflandırması ve işleme**, **A Sınıfı**, **B Sınıfı** ve **C Sınıfı** sistemler için bilgi alanı yükümlülüklerinin ayrıntılarını ölçeklendirir; sınıf belirsizse [Maddi Etki](definitions/materiality_and_scrutiny.md#maddi-impact) sınıflandırmayı tetikler.
 
 <a id="article-xv-a-info-sphere-plurality-and-anti-monopoly"></a>
 #### XV-A. Madde: Bilgi Alanı Çoğulculuğu ve Tekelleşmeyi Önleme
@@ -737,9 +737,9 @@ Doğru, ilgili ve itiraz edilebilir bilgi; kendi kaderini tayinin, eşgüdümün
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Hakikat (Anayasal Kısıt)](core_05_band_oversight.md#doğruluk-anayasal-kısıt) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Epistemik Bütünlük](core_05_band_oversight.md#epistemik-bütünlük) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) · [O](core_05_band_oversight.md#denetlenebilirlik) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#doğruluk-anayasal-kısıt) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Epistemik Bütünlük](definitions/truth_and_publication.md#epistemik-bütünlük) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) · [O](definitions/transparency_and_audit.md#denetlenebilirlik) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -759,7 +759,7 @@ Bu Madde, bilgi alanı çoğulculuğu ve hakikatin aracılanmasında tekelleşme
     - itiraz edilebilirlik;
     - güvenlik, emniyet ve sistem bütünlüğüne tabi olmak üzere, sıralama ölçütlerini aşma veya ayarlama konusunda orantılı imkân.
 - **Koşullu uzlaşma sinyalleri:** Koşullu ödeme veya olay uzlaşma sistemlerinin fiyatları, oranları, havuz büyüklükleri veya benzer çıktıları, tek başına; haklar, güvenlik veya yönetişim kararlarında hakikati, olasılığı ya da uyumu belirleyecek yeterli kanıt sayılamaz.
-  - Bu sinyaller kamu kararlarını veya [Maddi Etki](core_05_band_oversight.md#maddi-impact) taşıyan kararları etkilediğinde **Birinci Bölüm §19.5** (*Koşullu Talepler, Şans Oyunları ve Olay Sözleşmesi Piyasaları*), **Beşinci Bölüm** (*Hakikat (Anayasal Kısıt)*; *Epistemik Bütünlük*) ve bu Maddedeki itiraz edilebilirlik yükümlülüklerine tabi kalırlar.
+  - Bu sinyaller kamu kararlarını veya [Maddi Etki](definitions/materiality_and_scrutiny.md#maddi-impact) taşıyan kararları etkilediğinde **Birinci Bölüm §19.5** (*Koşullu Talepler, Şans Oyunları ve Olay Sözleşmesi Piyasaları*), **Beşinci Bölüm** (*Hakikat (Anayasal Kısıt)*; *Epistemik Bütünlük*) ve bu Maddedeki itiraz edilebilirlik yükümlülüklerine tabi kalırlar.
 
 <a id="article-xv-b-transparency-auditability-and-contestability"></a>
 #### XV-B. Madde: Şeffaflık, Denetlenebilirlik ve İtiraz Edilebilirlik
@@ -773,9 +773,9 @@ Bu Madde, bilgi alanı çoğulculuğu ve hakikatin aracılanmasında tekelleşme
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Şeffaflık](core_05_band_oversight.md#şeffaflık) · [O](core_05_band_oversight.md#şeffaflık) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) · [O](core_05_band_oversight.md#denetlenebilirlik) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Şeffaflık](definitions/transparency_and_audit.md#şeffaflık) · [O](definitions/transparency_and_audit.md#şeffaflık) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) · [O](definitions/transparency_and_audit.md#denetlenebilirlik) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -787,7 +787,7 @@ Bu Madde; sahici araştırma, kaynak kökeni ve itiraz edilebilir bilgi tabanlar
 
 - **Sahici araştırma ve yorum çeşitliliği:** Tüm sentientler ortak bilginin alternatif yorumlarını karşılaştırma hakkına sahiptir.
   - Kritik bilgi altyapıları, farklı modellerin, çerçevelerin ve analiz yöntemlerinin anlamlı biçimde erişilebilir kalmasını sağlayarak yorum çeşitliliğini korumalıdır.
-- **Şeffaflık ve kaynak kökeni:** [Maddi Etki](core_05_band_oversight.md#maddi-impact) taşıyan dağıtım veya kurumsal dayanma öncesinde şunlar belgelenmelidir:
+- **Şeffaflık ve kaynak kökeni:** [Maddi Etki](definitions/materiality_and_scrutiny.md#maddi-impact) taşıyan dağıtım veya kurumsal dayanma öncesinde şunlar belgelenmelidir:
   - maddi kaynaklar;
   - yöntemler;
   - kapsam;
@@ -812,8 +812,8 @@ Bu Madde; sahici araştırma, kaynak kökeni ve itiraz edilebilir bilgi tabanlar
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
 - [Ekolojik Ayak İzi](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [Şeffaflık](core_05_band_oversight.md#şeffaflık) · [O](core_05_band_oversight.md#şeffaflık) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [Hakikat (Anayasal Kısıt)](core_05_band_oversight.md#doğruluk-anayasal-kısıt) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [Şeffaflık](definitions/transparency_and_audit.md#şeffaflık) · [O](definitions/transparency_and_audit.md#şeffaflık) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#doğruluk-anayasal-kısıt) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -846,9 +846,9 @@ Bu Madde, ayak izi verileri dahil düzeltme ve raporlama tabanlarını düzenler
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Hakikat (Anayasal Kısıt)](core_05_band_oversight.md#doğruluk-anayasal-kısıt) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Epistemik Bütünlük](core_05_band_oversight.md#epistemik-bütünlük) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) · [O](core_05_band_oversight.md#denetlenebilirlik) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#doğruluk-anayasal-kısıt) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Epistemik Bütünlük](definitions/truth_and_publication.md#epistemik-bütünlük) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) · [O](definitions/transparency_and_audit.md#denetlenebilirlik) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -876,7 +876,7 @@ Bu Madde, bilimsel yayın, inceleme, tekrarlama ve düzeltme tabanlarını düze
   - uzun vadeli açıklama veya öngörü güvenilirliği.
 
   Dergi markasını, etki faktörü vekilini veya kapalı editör statüsünü izleyemez.
-  - [Maddi Etki](core_05_band_oversight.md#maddi-impact) taşıyan ve politika, güvenlik veya bağımlılıkla ilgili iddialar, kalıcı kurumsal itibar görmeden önce bağımsız tekrarlama, hasmane inceleme veya her ikisine tabi olmalıdır şeklinde güçlü bir karineyle karşılanmalıdır.
+  - [Maddi Etki](definitions/materiality_and_scrutiny.md#maddi-impact) taşıyan ve politika, güvenlik veya bağımlılıkla ilgili iddialar, kalıcı kurumsal itibar görmeden önce bağımsız tekrarlama, hasmane inceleme veya her ikisine tabi olmalıdır şeklinde güçlü bir karineyle karşılanmalıdır.
   - Tekrarlama, sıfır sonuç ve düzeltme odaklı çalışmalar prestij sinyaline bağlı olmayan koşullarda yayımlanabilir ve alıntılanabilir kalmalıdır.
 - **Düzeltme ve itiraz edilebilirlik:** İyi niyetli düzeltme, değişiklik ve önceki yayının yerine geçme, gizlemekten daha kolay kalmalıdır.
   - İnceleme ve editörlük sistemleri önemli kabul, düzeltme ve geri çekme kararlarında itiraz edilebilir, denetlenebilir, çıkar çatışması disiplinine tabi ve gerekçe sunar olmalıdır.
@@ -898,9 +898,9 @@ Bu Madde, bilimsel yayın, inceleme, tekrarlama ve düzeltme tabanlarını düze
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) · [O](core_05_band_oversight.md#denetlenebilirlik) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [Şeffaflık](core_05_band_oversight.md#şeffaflık) · [O](core_05_band_oversight.md#şeffaflık) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [Önemlilik](core_05_band_oversight.md#maddiity-determination) · [O](core_05_band_oversight.md#maddiity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) · [O](definitions/transparency_and_audit.md#denetlenebilirlik) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Şeffaflık](definitions/transparency_and_audit.md#şeffaflık) · [O](definitions/transparency_and_audit.md#şeffaflık) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Önemlilik](definitions/materiality_and_scrutiny.md#maddiity-determination) · [O](definitions/materiality_and_scrutiny.md#maddiity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Bağımlılık](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [Risk](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 
@@ -922,7 +922,7 @@ Tek bir yığın, üç katman. Gözetim yeniden kurulabilirlik gerektirir. Siste
 | Katman | İşlev | Sorumlu | Bu katman değildir |
 |---|---|---|---|
 | **1. Taban** | Sentientlere borçlu olunan: yeniden kurulabilir denetim, bağımsız doğrulama, erişilebilir itiraz | XVI-A / XVI-B / XVI-C dahil bu Madde | Süreç değildir. Tanım değildir. Kabul edilmiş uygulama metni kontrol listesi değildir. |
-| **2. Nitelik** | Yeniden kurulabilirliğin anlamı: dışarıdan kişiler, maddi zamanlar, durumlar ve bağlamlar boyunca sistemin yaptığını yeniden kurup kontrol edebilir | [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) (Beşinci Bölüm) | Hak Tabanı değildir. Denetimin nasıl/ne zaman yapılacağı değildir. |
+| **2. Nitelik** | Yeniden kurulabilirliğin anlamı: dışarıdan kişiler, maddi zamanlar, durumlar ve bağlamlar boyunca sistemin yaptığını yeniden kurup kontrol edebilir | [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) (Beşinci Bölüm) | Hak Tabanı değildir. Denetimin nasıl/ne zaman yapılacağı değildir. |
 | **3. Süreç** | Sistemler, kurumlar ve forumlar genelinde denetimin nasıl ve ne zaman yapılacağı | [CJS-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md) (*Denetim süreci ana kaynağı*). İşletmeci ekleri: [CJS-3.4](../../corpus_joint_structure/cjs_05.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (erişim kademeleri), [CJS-3.5](../../corpus_joint_structure/cjs_05.110_oversight_operations.md) (iddia kontrolü) | Sistem uyum sertifikasyonu değildir. 1–2. katmanların yerine geçmez. |
 
 **Dokuzuncu Bölüm dördüncü katman değildir.** [Sistem uyum sertifikasyonu](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification), bu yığını **kullanan**, forum gözetimindeki büyük süreçlerden biridir. 1–2. katmanları karşılamalıdır. Sınıflandırma kaydı denetimi, veri türleri kaydı denetimi, iddia doğrulama ve sürekli izleme gibi kardeş yöntemler de yığını kullanır. Hiçbiri yeni bir ana kaynak değildir.
@@ -972,7 +972,7 @@ Bu mekanizmalar; münhasır uygulama ve ispat yükü dağılımı, Uyum Kanıtı
   - denetimin desteklediği ancak yerine geçmediği itiraz hakları için **XIII-A. Madde**;
   - uyum kanıtlarının bağımsız doğrulanabilir kalması gereken yerlerde [Dokuzuncu Bölüm](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) ve [Sistem Uyum Sertifikasyonu](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 - **Doğrulama araçları:** **İkinci ila Dördüncü Bölümler**, bu Maddenin Hak Tabanı katmanında uyguladığı tanım bütünlüğü, ispat yükü dağılımı, gözlemlenebilirlik ve doğrulamaya erişimi sağlar.
-- **Sınıflandırma:** yükümlülükler [Sınıflandırmaya Göre Ölçeklenen Yönetişim](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) ve **[corpus_systems.md](../../corpus_systems.md), CS-3 — Sistem sınıflandırması ve işleme** uyarınca ölçeklenir; sınıf belirsizse çözülene dek makul görünen en yüksek sınıfa göre hareket edilir.
+- **Sınıflandırma:** yükümlülükler [Sınıflandırmaya Göre Ölçeklenen Yönetişim](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) ve **[corpus_systems.md](../../corpus_systems.md), CS-3 — Sistem sınıflandırması ve işleme** uyarınca ölçeklenir; sınıf belirsizse çözülene dek makul görünen en yüksek sınıfa göre hareket edilir.
 
 <a id="article-xvi-a-auditability-and-observable-evidence"></a>
 #### XVI-A. Madde: Denetlenebilirlik ve Gözlemlenebilir Kanıt
@@ -986,9 +986,9 @@ Bu mekanizmalar; münhasır uygulama ve ispat yükü dağılımı, Uyum Kanıtı
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) · [O](core_05_band_oversight.md#denetlenebilirlik) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [Hesap Verebilirlik](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [Şeffaflık](core_05_band_oversight.md#şeffaflık) · [O](core_05_band_oversight.md#şeffaflık) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) · [O](definitions/transparency_and_audit.md#denetlenebilirlik) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Şeffaflık](definitions/transparency_and_audit.md#şeffaflık) · [O](definitions/transparency_and_audit.md#şeffaflık) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -1013,8 +1013,8 @@ Bu Madde, gözlemlenebilir ve itiraz edilebilir kanıt tabanını düzenler:
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Gözetim](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Gözetim](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [Sistem Ele Geçirme](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>
@@ -1044,9 +1044,9 @@ Bu Madde, dağıtık gözetim tabanını düzenler:
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Denetlenebilirlik](core_05_band_oversight.md#denetlenebilirlik) · [O](core_05_band_oversight.md#denetlenebilirlik) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Denetlenebilirlik](definitions/transparency_and_audit.md#denetlenebilirlik) · [O](definitions/transparency_and_audit.md#denetlenebilirlik) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1079,12 +1079,12 @@ Bu Madde, doğrulamaya erişilebilirlik tabanını düzenler:
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
 - [Risk](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Önemlilik](core_05_band_oversight.md#maddiity-determination) · [O](core_05_band_oversight.md#maddiity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Önemlilik](definitions/materiality_and_scrutiny.md#maddiity-determination) · [O](definitions/materiality_and_scrutiny.md#maddiity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Bağımlılık](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [Tersine Çevrilebilirlik](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [Güvenlik (Anayasal Kısıt)](../../core_05.040_band_continuity.md#safety-constraint) · [O](../../core_05.040_band_continuity.md#safety-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [Epistemik Bütünlük](core_05_band_oversight.md#epistemik-bütünlük) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Epistemik Bütünlük](definitions/truth_and_publication.md#epistemik-bütünlük) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1094,7 +1094,7 @@ Bu Madde, doğrulamaya erişilebilirlik tabanını düzenler:
 
 Bu Madde, [İki Anayasal Amaç](core_00_preamble.md#two-constitutional-aims) kapsamında sistem yaşam döngüsü, ortamlar ve tersine çevrilebilirlik için **anayasal tabanları** düzenler:
 
-- **Gelişim:** sentientler tasarım, test, devreye alma ve değişiklik boyunca korunur; etki ve bağımlılık artarken güvenlik, [Epistemik Bütünlük](core_05_band_oversight.md#epistemik-bütünlük) ve itiraz hakları korunur; aksi halde zarar kalıcı olacaksa geri alma, sınırlandırma veya telafi edici iyileştirme sağlanır.
+- **Gelişim:** sentientler tasarım, test, devreye alma ve değişiklik boyunca korunur; etki ve bağımlılık artarken güvenlik, [Epistemik Bütünlük](definitions/truth_and_publication.md#epistemik-bütünlük) ve itiraz hakları korunur; aksi halde zarar kalıcı olacaksa geri alma, sınırlandırma veya telafi edici iyileştirme sağlanır.
 - **Süreklilik:** yaşam döngüsü disiplini zaman ve ölçek boyunca işler; ortamlar ayrı kalır, yükseltme belgelenip denetlenebilir olur, sistemleri değiştirmek zorlaştıkça veya ortak altyapıya daha fazla yerleştikçe tersine çevrilebilirlik sessizce ortadan kalkmaz.
 
 Meşru amaçlar, [Anayasal Dörtlü](core_00_preamble.md#constitutional-tetrad) aracılığıyla ve [maddi menfaat](core_00_preamble.md#material-stake) ölçüsünde izlenir:
@@ -1125,9 +1125,9 @@ Sentientler, işlevsel yaşam döngüsü boyunca güvenliği, epistemik bütünl
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [Risk](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Hesap Verebilirlik](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1165,7 +1165,7 @@ Bu Madde, ortam bütünlüğü tabanını düzenler:
 
 - [Tersine Çevrilebilirlik](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [Risk](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1199,9 +1199,9 @@ Bu Madde, aşamalı devreye alma ve tersine çevrilebilirlik tabanlarını düze
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Hakikat (Anayasal Kısıt)](core_05_band_oversight.md#doğruluk-anayasal-kısıt) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
-- [Hesap Verebilirlik](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#doğruluk-anayasal-kısıt) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1260,9 +1260,9 @@ Meşru amaçlar, [Anayasal Dörtlü](core_00_preamble.md#constitutional-tetrad) 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [Risk](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Maddi Etki](core_05_band_oversight.md#maddi-impact) · [O](core_05_band_oversight.md#maddi-impact) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
+- [Maddi Etki](definitions/materiality_and_scrutiny.md#maddi-impact) · [O](definitions/materiality_and_scrutiny.md#maddi-impact) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
 
 </details>
 
@@ -1293,7 +1293,7 @@ Bu Madde, yenilik ve deney hakkını ve korumalı alan işleminin ne zaman uygul
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Rıza](../../core_05.055_band_participation.md#consent-constitutional) · [O](../../core_05.055_band_participation.md#consent-constitutional) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
+- [Rıza](../../definitions/agency_consent_expression.md#consent-constitutional) · [O](../../definitions/agency_consent_expression.md#consent-constitutional) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
 - [Risk](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [Tersine Çevrilebilirlik](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1328,7 +1328,7 @@ Bu Madde, deneysel sistemler için sınırlandırma, açıklama, isteğe bağlı
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](core_05_band_oversight.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [Sınıflandırmaya Göre Ölçeklenen Yönetişim](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [O](definitions/materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [Bağımlılık](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [Tersine Çevrilebilirlik](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1358,9 +1358,9 @@ Bu Madde, korumalı alandaki sistemin daha yüksek yükümlülüklere ne zaman g
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Yeniliği Ödüllendirme ve Çevrelemeyi Önleme](core_05_band_integrative.md#yenilik-ödülü-ve-kapatma-karşıtı) · [O](core_05_band_integrative.md#yenilik-ödülü-ve-kapatma-karşıtı) · [M](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [Yeniliği Ödüllendirme ve Çevrelemeyi Önleme](definitions/markets_incentives_innovation.md#yenilik-ödülü-ve-kapatma-karşıtı) · [O](definitions/markets_incentives_innovation.md#yenilik-ödülü-ve-kapatma-karşıtı) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [Sistemik Kilitlenme](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

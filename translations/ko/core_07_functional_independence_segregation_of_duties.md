@@ -21,7 +21,7 @@
 - 상위 근거: [헌법 4중 구조](core_00_preamble.md#constitutional-tetrad) — 특히 **감독**과 **책임성**; [중요 이해관계](core_00_preamble.md#material-stake); [제1장 §17.1 공동 책무 기준](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard); [책무 규율하의 통치, 제1장 §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [제XVI조](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*감사, 투명성 및 독립 검증*).
 - 하위 절: [§1](#1-purpose-scope-and-owner-boundary); [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§6](#6-proportional-scaling-and-merged-hosting); [§7](#7-emergency-and-urgent-action); [§8](#8-act-records-and-attributable-handoffs); [§9](#9-relationship-to-later-processes).
 - 하위 규정: [제8장](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [제9장](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [제12장](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [제13장](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); 위에 지정된 이행 문서.
-- 함께 읽을 문서: [불일치 감지, 제1장 §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*다원적 감지와 검토*); [귀속 가능한 조치](../../core_05.035_band_accountability.md#attributable-action); [귀속 무결성](../../core_05.035_band_accountability.md#attribution-integrity); [감사 가능성](core_05_band_oversight.md#auditability); [이의제기 가능성](../../core_05.035_band_accountability.md#contestability); [비례성](../../core_05.035_band_accountability.md#proportionality).
+- 함께 읽을 문서: [불일치 감지, 제1장 §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*다원적 감지와 검토*); [귀속 가능한 조치](../../definitions/accountability_and_redress.md#attributable-action); [귀속 무결성](../../definitions/accountability_and_redress.md#attribution-integrity); [감사 가능성](definitions/transparency_and_audit.md#auditability); [이의제기 가능성](../../definitions/accountability_and_redress.md#contestability); [비례성](../../definitions/harm_and_proportionality.md#proportionality).
 
 </details>
 
@@ -35,7 +35,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적 경로</span></strong></summary>
 
-- 상위 근거: 장 서두의 소관 주장; [제1장 §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [감독](core_05_apex_oversight_leg.md#oversight-constitutional); [책임성](core_05_apex_accountability_leg.md#accountability).
+- 상위 근거: 장 서두의 소관 주장; [제1장 §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [감독](definitions/apex_oversight_leg.md#oversight-constitutional); [책임성](definitions/apex_accountability_leg.md#accountability).
 - 하위 규정: [§2](#2-four-seat-constitutional-requirement)부터 [§9](#9-relationship-to-later-processes)까지; 실질적으로 구속력 있는 행위를 만들거나 변경하는 모든 후속 절차.
 - 함께 읽을 문서: 검증 기반에 관한 [제4장](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification); 이의제기 및 구제를 위한 [제XIII-A조](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*신뢰성 및 신뢰 가능성 기준*)와 [제XIII-B조](core_06_rights_part_c.md#article-xiii-b-right-to-redress-and-remedy) (*시정 및 구제받을 권리*); 독립 검증 권리 기준선에 관한 [제XVI조](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*감사, 투명성 및 독립 검증*).
 
@@ -43,7 +43,7 @@
 
 <br>
 
-*쉽게 말해, 헌법 절차 또는 이미 승인된 시스템·기관·제한된 의사결정 영역 내부의 이해관계자 수준 결정을 신뢰하려면 그 안의 업무를 분리해야 합니다. 이 기준선은 [헌법 계약 계층](core_05_band_integrative.md#constitutional-contract-layer)과 [이해관계자의 시스템 참여](../../core_05.055_band_participation.md#stakeholder-status-and-weight) 모두에 적용됩니다. 결과를 추구하는 지각 있는 존재, 직위, AI 시스템, 이해관계자 단체 또는 대표자는 독립적이라고 여겨지는 검사를 직접 수행하거나, 그 검사의 공식 기록을 통제하거나, 그 검사에 대한 이의를 결정할 수 없습니다.*
+*쉽게 말해, 헌법 절차 또는 이미 승인된 시스템·기관·제한된 의사결정 영역 내부의 이해관계자 수준 결정을 신뢰하려면 그 안의 업무를 분리해야 합니다. 이 기준선은 [헌법 계약 계층](definitions/corpus_and_authority.md#constitutional-contract-layer)과 [이해관계자의 시스템 참여](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) 모두에 적용됩니다. 결과를 추구하는 지각 있는 존재, 직위, AI 시스템, 이해관계자 단체 또는 대표자는 독립적이라고 여겨지는 검사를 직접 수행하거나, 그 검사의 공식 기록을 통제하거나, 그 검사에 대한 이의를 결정할 수 없습니다.*
 
 이 장은 제5장이 정의한 모든 [실질적으로 구속력 있는 행위](../../core_05.035_band_accountability.md#materially-binding-act)에 적용되며, 다음을 포함합니다.
 
@@ -216,9 +216,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">추적 경로</span></strong></summary>
 
-- 상위 근거: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [투명성](core_05_band_oversight.md#transparency); [감사 가능성](core_05_band_oversight.md#auditability).
+- 상위 근거: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [투명성](definitions/transparency_and_audit.md#transparency); [감사 가능성](definitions/transparency_and_audit.md#auditability).
 - 후속 규정: [§8](#8-act-records-and-attributable-handoffs); [CI-8.205 §2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes)(*기능 분리 레인*); [CI-16.205 §5](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-16205-5-authorized-roles-and-accountability-chains)(*승인된 역할과 책무 연쇄*); 제9장과 제11장의 기록.
-- 함께 읽을 문서: [헌장](../../core_05.040_band_continuity.md) 및 [제13장 §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
+- 함께 읽을 문서: [헌장](../../core_03.000_definitions_home.md#continuity-band) 및 [제13장 §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -243,7 +243,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">추적 경로</span></strong></summary>
 
-- 상위 근거: [§2](#2-four-seat-constitutional-requirement); [중요 이해관계](core_00_preamble.md#material-stake); [필요성](../../core_05.035_band_accountability.md#necessity); [비례성](../../core_05.035_band_accountability.md#proportionality).
+- 상위 근거: [§2](#2-four-seat-constitutional-requirement); [중요 이해관계](core_00_preamble.md#material-stake); [필요성](../../definitions/harm_and_proportionality.md#necessity); [비례성](../../definitions/harm_and_proportionality.md#proportionality).
 - 후속 규정: [제11장 §5.9](../../core_11.000_standing_assessment.md#59-informal-and-small-scope-records)(11.000 §5.9); [CJS-20.110 §4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy)(*등급별 레인 인력 배치와 역량 중복성*); [CI-8.205 §2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes)(*기능 분리 레인*).
 - 함께 읽을 문서: [피할 수 있는 부담](../../core_05.040_band_continuity.md#avoidable-burden) 및 제1장 [§3.3 비굴욕적 절차](core_01_a_values_principles.md#33-anti-degrading-process).
 
@@ -276,7 +276,7 @@ flowchart TB
 
 - 상위 근거: [§2](#2-four-seat-constitutional-requirement); [§6](#6-proportional-scaling-and-merged-hosting); [제12장 §6.1 비상 조치와 지속 부담](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden); [기본 임시 입장](core_01_b_interaction_interpretation.md#default-interim-posture).
 - 하위 규정: 지정된 이행 문서의 사고, 억제, 공개, 지속 및 사후 검토 절차.
-- 함께 보기: [적시성](core_05_apex_timeliness_leg.md#timeliness-constitutional), [증거 보존](core_05_band_oversight.md#evidence-preservation), [CI-16.205 §6 좌석 목록 — 절차 역할 원형 및 운영 경계](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
+- 함께 보기: [적시성](definitions/apex_timeliness_leg.md#timeliness-constitutional), [증거 보존](definitions/transparency_and_audit.md#evidence-preservation), [CI-16.205 §6 좌석 목록 — 절차 역할 원형 및 운영 경계](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
 
 </details>
 
@@ -313,7 +313,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">추적 경로</span></strong></summary>
 
-- 상위 근거: [§2](#2-four-seat-constitutional-requirement)부터 [§7](#7-emergency-and-urgent-action)까지; [실질적 구속 행위 기록](../../core_05.035_band_accountability.md#materially-binding-act-record); [귀속 가능한 조치](../../core_05.035_band_accountability.md#attributable-action); [귀속 무결성](../../core_05.035_band_accountability.md#attribution-integrity).
+- 상위 근거: [§2](#2-four-seat-constitutional-requirement)부터 [§7](#7-emergency-and-urgent-action)까지; [실질적 구속 행위 기록](../../core_05.035_band_accountability.md#materially-binding-act-record); [귀속 가능한 조치](../../definitions/accountability_and_redress.md#attributable-action); [귀속 무결성](../../definitions/accountability_and_redress.md#attribution-integrity).
 - 후속 규정: [CS-16.305 §10 검사 가능하고 귀속 가능한 행위](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action); [CI-16.205 §6 공유 좌석 규칙](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules); §8의 규율을 받는 모든 절차 기록; [`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json)(*기계 검사 가능한 기본 양식; 절차 지원이지 두 번째 정의가 아님*).
 - 함께 읽을 문서: [§4 잘못된 좌석으로의 이관](#4-wrong-seat-routing) 및 [제4장 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - 상위 근거: [§1](#1-purpose-scope-and-owner-boundary)부터 [§8](#8-act-records-and-attributable-handoffs)까지.
 - 하위 규정: [제8장](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [제9장](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [제12장](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [제13장](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- 함께 읽을 문서: [권한 체계와 내부 위계](core_05_band_integrative.md#owner-non-relocation) 및 [서문 소관 등록부](core_00_preamble.md#4-principles-definitions-and-rights).
+- 함께 읽을 문서: [권한 체계와 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation) 및 [서문 소관 등록부](core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

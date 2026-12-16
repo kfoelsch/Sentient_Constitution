@@ -154,7 +154,7 @@ Bir `s` = 7–9 bulgusu için son bir **anayasa karşıtı kötü davranış** a
 
 </details>
 
-<strong><span style="color: #2563eb;">Tanım:</span></strong> [Gereklilik](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">Tanım:</span></strong> [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *Yalın dille: değerlendiriciler önce Sekizinci Bölüm etki yuvasını kabul eder, sonra ne olduğunun tutarlı bir resmini kurar: bir bölüm, süregelen bir kampanya ya da başka bir birleşik olay. Anayasa karşıtı atamanın uygulanıp uygulanmadığına karar vermek için altı denetim kullanırlar — kast, kayıtlar, geri alma, gerçek-dünya tıkanması, zorla ele geçirme ve çarelerin pratikte geçersiz kılınması. Hızla giderilen gerçek bir kaleme alma hatası bazı değişim ya da kayıt davalarında atamayı düşürebilir, ama gerçek bir darbe yolunu bağışlamaz. Atamayı oynamak için tek bir planı bölemezler.*
 
@@ -249,7 +249,7 @@ Atama, aşağıdakilerin ikisi de doğru olduğunda ilişir:
 Son bir atama şunları ister:
 
 - yükseltilmiş inceleme;
-- [Kanıt koruma](core_05_band_oversight.md#evidence-preservation);
+- [Kanıt koruma](definitions/transparency_and_audit.md#evidence-preservation);
 - yayımlanmış onarım denetimleri;
 - doğrulandığı yerde orantılı yaptırımlar ya da onarım; ve
 - eşleşen Dokuzuncu Bölüm güzergâh sonuçları.
@@ -302,10 +302,10 @@ Bu korumaların karşılandığı **kesit 3** altında son atamadan sonra [§4.1
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Onarım ve giderme](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Onarıcı adalet](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [Hesap verebilirlik](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [Orantılılık](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Onarım ve giderme](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Onarıcı adalet](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

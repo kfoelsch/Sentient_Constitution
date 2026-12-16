@@ -10,7 +10,7 @@
 >
 > **अध्याय सहा, भाग अ** धरते; अनुच्छेद क्रमांकन आणि परस्पर-संदर्भ एकात्मिक साधनाशी जुळतात.
 >
-> **मागील (या भाषेत):** [core_05_band_performance.md](core_05_band_performance.md)
+> **मागील (या भाषेत):** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 >
 > **पुढील (या भाषेत):** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 > **वाचन चाप:** §1 उद्दिष्ट आणि भूमिका → अनुच्छेद I–IV (पर्यावरण, भौतिक उत्तरदायी व्यवस्थापन, जीवनरक्षा, समान शैक्षणिक प्रवेश, संसाधन-प्रवाह पारदर्शकता)
@@ -48,7 +48,7 @@
 - वरून: अध्याय दोन ते चार; अध्याय पाच व्याख्या.
 - पुढे: या अध्यायाचे **भाग अ ते ड**; [प्रणाली-संरेखन प्रमाणन](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional); [अध्याय सात](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification).
 - पुढे: [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [§1.2 स्तर व्याप्ती](#12-सतर-वयपत).
-- सोबत वाचा: [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](core_05_band_integrative.md#owner-non-relocation) आणि [प्रस्तावना — संवैधानिक मालक नोंदणी](core_00_preamble.md#4-तततव-वयखय-आण-अधकर); [अनुच्छेद XIII-B](core_06_rights_part_c.md#अनचछद-xiii-b-नवरण-आण-उपयच-हकक) (*आव्हान, समीक्षा, आणि निवारणाचा अधिकार*).
+- सोबत वाचा: [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation) आणि [प्रस्तावना — संवैधानिक मालक नोंदणी](core_00_preamble.md#4-तततव-वयखय-आण-अधकर); [अनुच्छेद XIII-B](core_06_rights_part_c.md#अनचछद-xiii-b-नवरण-आण-उपयच-हकक) (*आव्हान, समीक्षा, आणि निवारणाचा अधिकार*).
 - सोबत वाचा: [अनुच्छेद XV](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*लेखापरीक्षण, पारदर्शकता, आणि स्वतंत्र सत्यापन*).
 - सोबत वाचा: [अनुच्छेद XX-C](core_06_rights_part_d.md#अनचछद-xix-b-आवहनकषमत-आण-परमणबदध-नरबधचय-मरयद) (*आव्हानयोग्यता आणि प्रमाणबद्ध प्रतिबंध मर्यादा*); [अनुच्छेद XXVI-C](core_06_rights_part_e.md#लख-xxvi-c-वळवर-नरकरण-व-वलबवरध-कमन-नकष) (*समयबद्ध निराकरण आणि विलंब-विरोधी तळ*).
 
@@ -109,13 +109,13 @@
 
 #### 1.2 स्तर व्याप्ती
 
-*सोप्या भाषेत: अध्याय सहा अधिकार-तळ स्तरावर संज्ञ प्राण्यांना कशाचा हक्क आहे ते सांगतो. प्रस्थिति, मंच, शासन, दुरुस्ती, आणि रोजची अंमलबजावणी त्यांच्या मालक अध्यायांत राहतात — हा अध्याय तिथे निर्देश करू शकतो पण त्यांना पुन्हा सांगू नये. मालक मार्गनिर्देशन: [प्रस्तावना — संवैधानिक मालक नोंदणी](core_00_preamble.md#4-तततव-वयखय-आण-अधकर); अ-स्थलांतर: [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](core_05_band_integrative.md#owner-non-relocation).*
+*सोप्या भाषेत: अध्याय सहा अधिकार-तळ स्तरावर संज्ञ प्राण्यांना कशाचा हक्क आहे ते सांगतो. प्रस्थिति, मंच, शासन, दुरुस्ती, आणि रोजची अंमलबजावणी त्यांच्या मालक अध्यायांत राहतात — हा अध्याय तिथे निर्देश करू शकतो पण त्यांना पुन्हा सांगू नये. मालक मार्गनिर्देशन: [प्रस्तावना — संवैधानिक मालक नोंदणी](core_00_preamble.md#4-तततव-वयखय-आण-अधकर); अ-स्थलांतर: [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation).*
 
-हा विभाग **भाग अ ते ड** (अनुच्छेद **I** ते **XXVI**, सर्व उप-अनुच्छेद धरून) आरपार लागू होतो. [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](core_05_band_integrative.md#owner-non-relocation) खाली, हा अध्याय दुसऱ्या संवैधानिक मालक स्तराच्या मालकीची कर्तव्ये शोषू नये, पुन्हा सांगू नये, किंवा स्थलांतरित करू नये. निर्देशक परस्पर-संदर्भ — सोबत-वाचा निर्देश, पूर्वनिर्धारित-बंधन-स्तूप आवाहन, अर्थनिर्णय-केंद्र अँकर, आणि «अंमलबजावणी येथे राहते» किंवा «आकुंचित करू नये» सारखी एकत्रीकरण वाक्ये — परवानगी आहेत आणि अपेक्षित आहेत; प्रक्रिया, शासन, किंवा अंमलबजावणी यांत्रिकीचे अधिकार-स्तर पाठात **तत्त्वनिष्ठ पुनर्कथन** **अनुपालन-भंग** आहे.
+हा विभाग **भाग अ ते ड** (अनुच्छेद **I** ते **XXVI**, सर्व उप-अनुच्छेद धरून) आरपार लागू होतो. [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation) खाली, हा अध्याय दुसऱ्या संवैधानिक मालक स्तराच्या मालकीची कर्तव्ये शोषू नये, पुन्हा सांगू नये, किंवा स्थलांतरित करू नये. निर्देशक परस्पर-संदर्भ — सोबत-वाचा निर्देश, पूर्वनिर्धारित-बंधन-स्तूप आवाहन, अर्थनिर्णय-केंद्र अँकर, आणि «अंमलबजावणी येथे राहते» किंवा «आकुंचित करू नये» सारखी एकत्रीकरण वाक्ये — परवानगी आहेत आणि अपेक्षित आहेत; प्रक्रिया, शासन, किंवा अंमलबजावणी यांत्रिकीचे अधिकार-स्तर पाठात **तत्त्वनिष्ठ पुनर्कथन** **अनुपालन-भंग** आहे.
 
 दुसऱ्या मालक स्तरातील कर्तव्ये **अध्याय सहा**त आयात करणारे स्तरांतर विसंरेखन — थेट पाठ म्हणून, संक्रियात्मक परिणाम देऊ केलेले वाचक-मार्गदर्शन गद्य म्हणून, किंवा परस्पर-संदर्भांपासून अनुमान म्हणून — या विभागाखाली **अनुपालन-भंग** आहे. उलट, जो मालक-स्तर अध्याय किंवा अंमलबजावणी पाठ अध्याय सहा अधिकार-तळ **आकुंचित, पुनर्व्याख्या, किंवा स्थलांतरित** करतो असे दाखवतो तो **अध्याय तेरा** अवनती-निरोध आणि या विभागाखाली अनुपालन-भंग आहे.
 
-**अध्याय सहा**त प्रक्रिया-स्वर, शासन-स्वर, किंवा अंमलबजावणी-स्वर भाषा स्पर्श करणाऱ्या भविष्यातील भर घालण्यांना [प्रस्तावना — संवैधानिक मालक नोंदणी](core_00_preamble.md#4-तततव-वयखय-आण-अधकर) मधील प्रामाणिक मालक घराकडे (आणि लागू असेल तिथे जुळणाऱ्या अध्याय पाच व्याख्या नोंदीकडे) स्पष्ट अ-स्थलांतर निर्देश हवा, [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](core_05_band_integrative.md#owner-non-relocation) सोबत वाचून.
+**अध्याय सहा**त प्रक्रिया-स्वर, शासन-स्वर, किंवा अंमलबजावणी-स्वर भाषा स्पर्श करणाऱ्या भविष्यातील भर घालण्यांना [प्रस्तावना — संवैधानिक मालक नोंदणी](core_00_preamble.md#4-तततव-वयखय-आण-अधकर) मधील प्रामाणिक मालक घराकडे (आणि लागू असेल तिथे जुळणाऱ्या अध्याय पाच व्याख्या नोंदीकडे) स्पष्ट अ-स्थलांतर निर्देश हवा, [प्राधिकार ढेर आणि अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation) सोबत वाचून.
 
 <a id="part-a-planetary-preconditions-material-stewardship-survival-equal-educational-access-and-shared-resources"></a>
 ### भाग अ: ग्रह पूर्वअटी, भौतिक उत्तरदायी व्यवस्थापन, जीवनरक्षा, समान शैक्षणिक प्रवेश, आणि सामायिक संसाधने
@@ -130,7 +130,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
+<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
 
 *सोप्या भाषेत: **अनुच्छेद I** (*पर्यावरणीय जीवनरक्षा*) ग्रह-प्रथम अधिकार-तळ आहे — पृथ्वीच्या जीवन-आधार प्रणाली टिकल्या पाहिजेत जेणेकरून प्रत्येक संज्ञ प्राण्यासाठी **समुन्नती** आणि **सातत्य** शक्य राहील, आणि नंतरचे शासन प्रमाणन, वर्गीकरण, किंवा अंमलबजावणी निवडींनी तो तळ आकुंचित करू शकणार नाही.*
 
@@ -161,13 +161,13 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
-- [पारिस्थितिक अखंडता](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
+- [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
+- [पारिस्थितिक अखंडता](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
 - [टिकाऊपणा](../../core_05.040_band_continuity.md#sustainability) · [O](../../core_05.040_band_continuity.md#sustainability) · [M](../../core_05.040_band_continuity.md#sustainability-a) · [A](../../core_05.040_band_continuity.md#sustainability-a) · [C](../../core_05.040_band_continuity.md#sustainability-c)
-- [नैसर्गिक प्रणालींची प्रस्थिति](../../core_05.055_band_participation.md#natural-systems-standing) · [O](../../core_05.055_band_participation.md#natural-systems-standing) · [M](../../core_05.055_band_participation.md#natural-systems-standing-a) · [A](../../core_05.055_band_participation.md#natural-systems-standing-a) · [C](../../core_05.055_band_participation.md#natural-systems-standing-c)
-- [प्राणी जीवन](../../core_05.055_band_participation.md#animal-life) · [O](../../core_05.055_band_participation.md#animal-life) · [M](../../core_05.055_band_participation.md) · [A](../../core_05.055_band_participation.md) · [C](../../core_05.055_band_participation.md)
-- [उन्नत संवादात्मक जीवन](../../core_05.055_band_participation.md#elevated-communicative-life) · [O](../../core_05.055_band_participation.md#elevated-communicative-life) · [M](../../core_05.055_band_participation.md) · [A](../../core_05.055_band_participation.md) · [C](../../core_05.055_band_participation.md)
-- [विवादित-संज्ञ जीवन](../../core_05.055_band_participation.md#contested-sentient-life) · [O](../../core_05.055_band_participation.md#contested-sentient-life) · [M](../../core_05.055_band_participation.md) · [A](../../core_05.055_band_participation.md) · [C](../../core_05.055_band_participation.md)
+- [नैसर्गिक प्रणालींची प्रस्थिति](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [O](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [M](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [A](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [C](../../definitions/sentience_and_personhood.md#natural-systems-standing-c)
+- [प्राणी जीवन](../../core_05.055_band_participation.md#animal-life) · [O](../../core_05.055_band_participation.md#animal-life) · [M](../../core_03.000_definitions_home.md#participation-band) · [A](../../core_03.000_definitions_home.md#participation-band) · [C](../../core_03.000_definitions_home.md#participation-band)
+- [उन्नत संवादात्मक जीवन](../../core_05.055_band_participation.md#elevated-communicative-life) · [O](../../core_05.055_band_participation.md#elevated-communicative-life) · [M](../../core_03.000_definitions_home.md#participation-band) · [A](../../core_03.000_definitions_home.md#participation-band) · [C](../../core_03.000_definitions_home.md#participation-band)
+- [विवादित-संज्ञ जीवन](../../core_05.055_band_participation.md#contested-sentient-life) · [O](../../core_05.055_band_participation.md#contested-sentient-life) · [M](../../core_03.000_definitions_home.md#participation-band) · [A](../../core_03.000_definitions_home.md#participation-band) · [C](../../core_03.000_definitions_home.md#participation-band)
 - [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 
 </details>
@@ -192,7 +192,7 @@
   - तो प्रश्न [संज्ञता-स्थिती न्यायनिर्णय](../../core_05.055_band_participation.md#sentience-status-adjudication) प्रक्रियेकडे पाठवते (मालक अनुच्छेद **अनुच्छेद VI-B** (*संज्ञता-स्थिती न्यायनिर्णय तळ*)).
   - **अनुच्छेद VI-B** (*संज्ञता-स्थिती न्यायनिर्णय तळ*) खाली, भौतिक रीतीने अनिर्णित संज्ञता-स्थिती अध्याय सहा अधिकार-तळाखाली समावेश पूर्वनिर्धारित करते, जोपर्यंत संरक्षण रोखू, आकुंचित, किंवा रद्द करू पाहणारा पक्ष लागू भार पूर्ण करत नाही.
 - **ही संरक्षणे कशी एकत्र बसतात:** खालील सर्व एकाच वेळी लागू होऊ शकतात:
-  - [नैसर्गिक प्रणालींची प्रस्थिति](../../core_05.055_band_participation.md#natural-systems-standing);
+  - [नैसर्गिक प्रणालींची प्रस्थिति](../../definitions/sentience_and_personhood.md#natural-systems-standing);
   - [प्राणी जीवन](../../core_05.055_band_participation.md#animal-life);
   - [उन्नत संवादात्मक जीवन](../../core_05.055_band_participation.md#elevated-communicative-life);
   - [विवादित-संज्ञ जीवन](../../core_05.055_band_participation.md#contested-sentient-life); आणि
@@ -212,9 +212,9 @@
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
 - [पारिस्थितिक पदचिन्ह](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [भौतिक प्रभाव](core_05_band_oversight.md#भतक-impact) · [O](core_05_band_oversight.md#भतक-impact) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
-- [पारदर्शकता](core_05_band_oversight.md#परदरशकत) · [O](core_05_band_oversight.md#परदरशकत) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [ज्ञानविषयक अखंडता](core_05_band_oversight.md#जञनवषयक-अखडत) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [भौतिक प्रभाव](definitions/materiality_and_scrutiny.md#भतक-impact) · [O](definitions/materiality_and_scrutiny.md#भतक-impact) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
+- [पारदर्शकता](definitions/transparency_and_audit.md#परदरशकत) · [O](definitions/transparency_and_audit.md#परदरशकत) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [ज्ञानविषयक अखंडता](definitions/truth_and_publication.md#जञनवषयक-अखडत) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -241,8 +241,8 @@
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
 - [आंतर-पिढी उत्तरदायित्व](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md) · [A](../../core_05.040_band_continuity.md) · [C](../../core_05.040_band_continuity.md)
-- [भौतिकता निर्धारण](core_05_band_oversight.md#भतकity-determination) · [O](core_05_band_oversight.md#भतकity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_03.000_definitions_home.md#continuity-band) · [A](../../core_03.000_definitions_home.md#continuity-band) · [C](../../core_03.000_definitions_home.md#continuity-band)
+- [भौतिकता निर्धारण](definitions/materiality_and_scrutiny.md#भतकity-determination) · [O](definitions/materiality_and_scrutiny.md#भतकity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -264,7 +264,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - वरून: तत्त्वे: अध्याय एक [§3.1 सुरक्षा](core_01_a_values_principles.md#4-safety-harm-constraint), [§6.1 मूल व्यापार तत्त्व](core_01_b_interaction_interpretation.md#131-मखय-तडजड-तततव), आणि [§14 प्रणालीगत मूल्यमापन अपेक्षा](core_01_c_stewardship_capacity_principles.md).
-- सोबत वाचा: [सुरक्षा (बंधन)](../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](core_05_band_oversight.md#सतय-सवधनक-बधन), [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions), [पारिस्थितिक पुनर्प्राप्ती क्षमता](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional), [आंतर-पिढी उत्तरदायित्व](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional), आणि [अस्तित्वगत धोका](../../core_05.040_band_continuity.md#existential-risk).
+- सोबत वाचा: [सुरक्षा (बंधन)](../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](definitions/truth_and_publication.md#सतय-सवधनक-बधन), [पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#environmental-preconditions), [पारिस्थितिक पुनर्प्राप्ती क्षमता](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional), [आंतर-पिढी उत्तरदायित्व](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional), आणि [अस्तित्वगत धोका](../../core_05.040_band_continuity.md#existential-risk).
 - पुढे: **अनुच्छेद XXIII-D** (*आणीबाणी उपाय आणि निरंतरता भार*) — अस्तित्वगत-धोका किंवा आणीबाणी चौकट आवाहन केली जाईल तिथे निमित्त-निरोध आणि समय-सीमित समीक्षा शिस्त.
 
 </details>
@@ -274,7 +274,7 @@
 
 - [अस्तित्वगत धोका](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
 - [पारिस्थितिक पुनर्प्राप्ती क्षमता](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
-- [पूर्वानुमेयता](core_05_band_oversight.md#परवनमयत-दकषत) · [O](core_05_band_oversight.md#परवनमयत-दकषत) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
+- [पूर्वानुमेयता](definitions/truth_and_publication.md#परवनमयत-दकषत) · [O](definitions/truth_and_publication.md#परवनमयत-दकषत) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
 - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -358,7 +358,7 @@
 
 - [पारिस्थितिक पदचिन्ह](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 - [आंतर-पिढी उत्तरदायित्व](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [भौतिकता निर्धारण](core_05_band_oversight.md#भतकity-determination) · [O](core_05_band_oversight.md#भतकity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [भौतिकता निर्धारण](definitions/materiality_and_scrutiny.md#भतकity-determination) · [O](definitions/materiality_and_scrutiny.md#भतकity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -390,8 +390,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -424,10 +424,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [प्रोत्साहन संरेखन](core_05_band_integrative.md#परतसहन-सरखन) · [O](core_05_band_integrative.md#परतसहन-सरखन) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
-- [पूर्वानुमेयता](core_05_band_oversight.md#परवनमयत-दकषत) · [O](core_05_band_oversight.md#परवनमयत-दकषत) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [प्रोत्साहन संरेखन](definitions/markets_incentives_innovation.md#परतसहन-सरखन) · [O](definitions/markets_incentives_innovation.md#परतसहन-सरखन) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
+- [पूर्वानुमेयता](definitions/truth_and_publication.md#परवनमयत-दकषत) · [O](definitions/truth_and_publication.md#परवनमयत-दकषत) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -455,12 +455,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [संमती](../../core_05.055_band_participation.md#consent-constitutional) · [O](../../core_05.055_band_participation.md#consent-constitutional) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [सत्य (संवैधानिक बंधन)](core_05_band_oversight.md#सतय-सवधनक-बधन) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [संमती](../../definitions/agency_consent_expression.md#consent-constitutional) · [O](../../definitions/agency_consent_expression.md#consent-constitutional) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [सत्य (संवैधानिक बंधन)](definitions/truth_and_publication.md#सतय-सवधनक-बधन) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [अर्थपूर्ण कर्तृत्व](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [बळजबरी आणि हाताळणी](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [O](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [विश्वास क्षय आणि भ्रामक अवलंब](core_05_band_integrative.md) · [O](core_05_band_integrative.md) · [M](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [A](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [C](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-c)
+- [अर्थपूर्ण कर्तृत्व](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [बळजबरी आणि हाताळणी](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [O](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [विश्वास क्षय आणि भ्रामक अवलंब](core_05__definitions_home.md#integrative-band) · [O](core_05__definitions_home.md#integrative-band) · [M](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [A](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [C](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-c)
 
 </details>
 
@@ -493,9 +493,9 @@
 
 - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [आंतर-पिढी उत्तरदायित्व](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [भौतिकता निर्धारण](core_05_band_oversight.md#भतकity-determination) · [O](core_05_band_oversight.md#भतकity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [निष्काळजीपणा](../../core_05.035_band_accountability.md#negligence) · [O](../../core_05.035_band_accountability.md#negligence) · [M](../../core_05.035_band_accountability.md#negligence-a) · [A](../../core_05.035_band_accountability.md#negligence-a) · [C](../../core_05.035_band_accountability.md#negligence-c)
+- [भौतिकता निर्धारण](definitions/materiality_and_scrutiny.md#भतकity-determination) · [O](definitions/materiality_and_scrutiny.md#भतकity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [निष्काळजीपणा](../../definitions/accountability_and_redress.md#negligence) · [O](../../definitions/accountability_and_redress.md#negligence) · [M](../../definitions/accountability_and_redress.md#negligence-a) · [A](../../definitions/accountability_and_redress.md#negligence-a) · [C](../../definitions/accountability_and_redress.md#negligence-c)
 
 </details>
 
@@ -570,8 +570,8 @@
 
 - [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [अर्थपूर्ण कर्तृत्व](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [सूचना-मंडळ](../../core_05.055_band_participation.md#info-sphere) · [O](../../core_05.055_band_participation.md#info-sphere) · [M](../../core_05.055_band_participation.md#info-sphere-a) · [A](../../core_05.055_band_participation.md#info-sphere-a) · [C](../../core_05.055_band_participation.md#info-sphere-c)
+- [अर्थपूर्ण कर्तृत्व](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [सूचना-मंडळ](../../definitions/privacy_and_information.md#info-sphere) · [O](../../definitions/privacy_and_information.md#info-sphere) · [M](../../definitions/privacy_and_information.md#info-sphere-a) · [A](../../definitions/privacy_and_information.md#info-sphere-a) · [C](../../definitions/privacy_and_information.md#info-sphere-c)
 
 </details>
 
@@ -588,14 +588,14 @@
   - ती पर्यावरणे इतर संज्ञ प्राणी, प्रणाली, किंवा टाळता येणाऱ्या पायाभूत-सुविधा अपयशातून उद्भवणाऱ्या विनाशकारी धोक्यांपासून संरक्षित हवीत.
 - **मनमानी बेदखलीविरुद्ध संरक्षण आणि आवश्यक-पर्यावरण वस्तुकरण-निषेध:** स्थिर आश्रय आणि चालन पर्यावरणे मनमानी बेदखल, स्थलांतर, किंवा आवश्यक-पर्यावरण नाते संपवण्याविरुद्ध तळ वाहून नेतात.
   - आवश्यक आश्रय किंवा चालन-पर्यावरण नात्याची बेदखल, स्थलांतर, किंवा समाप्ती — भौतिक निवास, आधार यजमानत्व, संगणन भाडेपट्टी, आणि कृत्रिम आणि संकरित संज्ञ प्राण्यांसाठी तुलनायोग्य आधार-निरपेक्ष व्यवस्था धरून — हवी:
-    - फक्त त्या संज्ञ प्राण्याला लागू होणाऱ्या विशिष्ट कारणासाठी लागू व्हावी — सर्वंकष किंवा गट नियम नाही — [प्रक्रियात्मक न्याय्यपणा](../../core_05.055_band_participation.md#procedural-fairness-constitutional) खाली न्याय्य प्रक्रियेसह;
+    - फक्त त्या संज्ञ प्राण्याला लागू होणाऱ्या विशिष्ट कारणासाठी लागू व्हावी — सर्वंकष किंवा गट नियम नाही — [प्रक्रियात्मक न्याय्यपणा](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) खाली न्याय्य प्रक्रियेसह;
     - संज्ञ प्राण्यापर्यंत अर्थपूर्ण सूचना आणि आव्हान संधी पोहोचावी;
-    - [आवश्यकता](../../core_05.035_band_accountability.md#necessity) आणि [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality) पूर्ण करावी.
+    - [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) आणि [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) पूर्ण करावी.
   - वस्तुकरण दाब — किंमत ठरवणे, सट्टा पुनर्वाटप, किंवा तुलनायोग्य बाजार-रचित दाब — आवश्यक-पर्यावरण प्रवेश जीवनरक्षा तळ भौतिक रीतीने गुंतवणाऱ्या प्रमाणात पराभूत करेल तिथे अनुपालन-भंग आहे.
-  - आवश्यक-पर्यावरण प्रवेश [आवश्यक-पर्यावरण वस्तुकरण-निषेध](../../core_05.040_band_continuity.md#essential-environment-non-commodification-constitutional) शासित करणारा वस्तुकरण-निषेध तळ वाहून नेतो. सामान्य बाजार-रचना साधने तो तळ आकुंचित करू शकत नाहीत.
+  - आवश्यक-पर्यावरण प्रवेश [आवश्यक-पर्यावरण वस्तुकरण-निषेध](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification-constitutional) शासित करणारा वस्तुकरण-निषेध तळ वाहून नेतो. सामान्य बाजार-रचना साधने तो तळ आकुंचित करू शकत नाहीत.
 - **जोडणी:** सूचना-मंडळ आणि मुख्य माहिती आणि संप्रेषण प्रणालींचा प्रवेश आधुनिक संज्ञ समाजातील सहभागासाठी पायाभूत अपेक्षा आहे.
   - संज्ञ प्राण्यांना कर्तृत्व, जागरूकता, आणि अर्थपूर्ण सहभाग राखण्यासाठी पर्याप्त प्रवेश हवा.
-  - त्या प्रवेशावरील कोणतीही मर्यादा सुरक्षितता, सुरक्षा, किंवा कायदेशीर संक्रियात्मक मर्यादा भौतिक रीतीने अरुंद प्रवेश मागत असतील तिथे [आवश्यकता](../../core_05.035_band_accountability.md#necessity), [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality), आणि [सुरक्षा (बंधन)](../../core_05.040_band_continuity.md#safety-constraint) पूर्ण करायला हवी.
+  - त्या प्रवेशावरील कोणतीही मर्यादा सुरक्षितता, सुरक्षा, किंवा कायदेशीर संक्रियात्मक मर्यादा भौतिक रीतीने अरुंद प्रवेश मागत असतील तिथे [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality), आणि [सुरक्षा (बंधन)](../../core_05.040_band_continuity.md#safety-constraint) पूर्ण करायला हवी.
 - **संस्थात्मक हमी:** मागील अधिकार प्रमाणावर सुरक्षित करण्यासाठी अंगीकार आदेश **हे संविधान** अंमलात आणतील तिथे सकारात्मक संस्थात्मक व्यवस्था हव्या लागू शकतात. त्या व्यवस्थांत असू शकते:
   - कायदेशीर राजकोषीय आणि वाटप यंत्रणा — हस्तांतरणे, वस्तू-स्वरूप पुरवठा, किंवा मिश्र आखणी;
   - कोण पात्र आहे, आधार मिळण्यासाठी कुठे राहावे लागते, आणि खर्च कालांतराने बदलतील तेव्हा लाभ स्तर कसे अद्ययावत होतात याचे नियम.
@@ -605,7 +605,7 @@
   - संज्ञ प्राणी भौतिक रीतीने अवलंबून असलेल्या प्रणाली जीवित आवश्यकांचा पुरवठा, वाटप, किंमत, यजमानत्व, किंवा प्रवेश कापतील तेव्हा [प्रणाली-संरेखन प्रमाणन](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) [अध्याय सात](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) खाली लागू होते — आणि त्या प्रणालींच्या प्रक्रिया येथे सांगितलेले अधिकार आकुंचित करण्यासाठी वापरता येत नाहीत.
   - हा अनुच्छेद एकच वित्त नमुना विहित करत नाही. रोजगार, उद्यमशीलता, स्वैच्छिक विनिमय, आणि इतर कायदेशीर आर्थिक क्रियाकलाप कोणत्याही जीवनरक्षा तळावर परवानगी राहतात, अध्याय एक, अध्याय सहा, आणि समाविष्ट साधनांच्या अधीन — बाजार-रचना किंवा उच्च-प्रभाव व्यावसायिक प्रणाली लागू असतील तिथे `corpus_systems.md` धरून.
 
-परस्पर-संदर्भ: **अनुच्छेद XXVIII-D** (*अनुपालन-भंग मालमत्ता आणि प्रणाली; स्वैच्छिक सुपूर्दगी प्रोत्साहने*) संक्रमणापार आवश्यक-पर्यावरण सातत्यासाठी संक्रमण-उत्तरदायी-व्यवस्थापन शिस्त — संक्रियात्मक तपशील [[**CI-14.1**](../../corpus_institutions/ci_06.275_transitional_governance_institutional_evolution.md) ते **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives) मध्ये; **अध्याय पाच** [*अधिभोग सातत्य*](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional), [*आवश्यक-पर्यावरण वस्तुकरण-निषेध*](../../core_05.040_band_continuity.md#essential-environment-non-commodification-constitutional), आणि लागू असेल तिथे [**§3.7** *शारीरिक-देखभाल पोहोच, सुरक्षित अटी, अधिभोग सातत्य, पर्यावरणीय पूर्वअटी, सांस्कृतिक सातत्य, विश्रांती, आणि विस्थापन-निरोध तळ*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) येथील संयुक्त-आवाहन समूह.
+परस्पर-संदर्भ: **अनुच्छेद XXVIII-D** (*अनुपालन-भंग मालमत्ता आणि प्रणाली; स्वैच्छिक सुपूर्दगी प्रोत्साहने*) संक्रमणापार आवश्यक-पर्यावरण सातत्यासाठी संक्रमण-उत्तरदायी-व्यवस्थापन शिस्त — संक्रियात्मक तपशील [[**CI-14.1**](../../corpus_institutions/ci_06.275_transitional_governance_institutional_evolution.md) ते **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives) मध्ये; **अध्याय पाच** [*अधिभोग सातत्य*](../../core_05.040_band_continuity.md#occupancy-continuity-constitutional), [*आवश्यक-पर्यावरण वस्तुकरण-निषेध*](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification-constitutional), आणि लागू असेल तिथे [**§3.7** *शारीरिक-देखभाल पोहोच, सुरक्षित अटी, अधिभोग सातत्य, पर्यावरणीय पूर्वअटी, सांस्कृतिक सातत्य, विश्रांती, आणि विस्थापन-निरोध तळ*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) येथील संयुक्त-आवाहन समूह.
 
 - **अवलंबित प्रणाली:** जेव्हा संवेदनशील जीव ज्या प्रणालींवर मोठ्या प्रमाणात अवलंबून असतात त्या जगण्याच्या आवश्यक वस्तू, शारीरिक देखभाल किंवा आरोग्यसेवा, अथवा उत्पादक कामाच्या अटी पुरवतात, वितरित करतात, किंमत ठरवतात, होस्ट करतात किंवा प्रवेश बंद करतात, तेव्हा [प्रणाली-संरेखन प्रमाणन](../../core_05.040_band_continuity.md#system-alignment-certification) लागू होते. त्या प्रणालींच्या प्रक्रिया या अनुच्छेदातील हक्कांचे तळ कमी करू शकत नाहीत.
 
@@ -625,10 +625,10 @@
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
 - [शारीरिक-देखभाल पोहोच](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) · [O](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) · [M](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [A](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [C](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-c)
-- [तत्त्वनिष्ठ न्याय्यपणा](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [संरक्षित वैशिष्ट्ये](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [तत्त्वनिष्ठ न्याय्यपणा](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [संरक्षित वैशिष्ट्ये](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -665,7 +665,7 @@
 
 - वरून: तत्त्वे: अध्याय एक [§2 पायाभूत उद्दिष्ट: कल्याण](core_01_a_values_principles.md), [अध्याय एक §5 स्वातंत्र्य](core_01_a_values_principles.md#7-freedom-bounded-agency), [§5.1 सीमा शिस्त](core_01_a_values_principles.md#71-limitation-discipline), [§11.1.3 उत्तरदायी व्यवस्थापन आणि संचालक अनुप्रयोग](core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application).
 - पुढे: **अनुच्छेद III-A** (*जीवनरक्षा*) जीवनरक्षा तळ (वर-वाचा, जागा-घेऊ-नको), **अनुच्छेद IV-A** (*समान शैक्षणिक प्रवेश*) **अनुच्छेद VI-A** (*प्रतिष्ठा आणि समान नैतिक सम्मान*) प्रतिष्ठा, **अनुच्छेद VI-C** (*भेदभाव-निषेध*) भेदभाव-निषेध, **अनुच्छेद X-C** (*प्रभावित-पक्ष भूमिका आणि सहभाग अधिकार*) मुक्त संघ, **अनुच्छेद XIII-A** (*विश्वसनीयता आणि विश्वासार्हता आधाररेषा*) विश्वसनीयता (सुरक्षित अटींवर परिणाम करेल तितके), **अनुच्छेद XIX** (*प्रस्थिति आणि सहभाग स्थिती*) प्रस्थिति आणि सहभाग, **अध्याय एक §11** असंकेंद्रण (स्पष्ट: §6 एकट्याने हा तळ पूर्ण करत नाही).
-- सोबत वाचा: अध्याय पाच *न्याय्य मोबदला*, *सामूहिक संगठन*, *सुरक्षित अटी*, *विस्थापन-निरोध तळ*, *करमणूक आणि विश्रांती*, *मूळवासी सातत्य*, आणि *भाषा, संस्कृती आणि वारसा*; [§3.7 *शारीरिक-देखभाल पोहोच, सुरक्षित अटी, अधिभोग सातत्य, पर्यावरणीय पूर्वअटी, सांस्कृतिक सातत्य, विश्रांती, आणि विस्थापन-निरोध तळ*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) (जीवनरक्षा, शारीरिक-देखभाल पोहोच, अधिभोग सातत्य, विश्रांती, सुरक्षित श्रम अटी, विस्थापन-निरोध, पर्यावरणीय पूर्वअटी, किंवा जागा-संलग्न सातत्य एकत्र भौतिक रीतीने गुंतले असतील तिथे); [अध्याय पाच *सभा, सामूहिक संगठन, आणि संस्था निर्माण*](../../core_05.055_band_participation.md#assembly-collective-organization-institutional-formation-cluster) (सभा आणि सामूहिक-संगठन नामित मार्ग संयुक्त गुंतले असतील तिथे). अंमलबजावणी मार्गनिर्देशन: `corpus_institutions.md` CI-9 / CI-10 / CI-11 राजकोषीय सामग्री; *सुरक्षित अटी* साठी `corpus_systems.md` CS-5 सुरक्षा प्रोफाइल.
+- सोबत वाचा: अध्याय पाच *न्याय्य मोबदला*, *सामूहिक संगठन*, *सुरक्षित अटी*, *विस्थापन-निरोध तळ*, *करमणूक आणि विश्रांती*, *मूळवासी सातत्य*, आणि *भाषा, संस्कृती आणि वारसा*; [§3.7 *शारीरिक-देखभाल पोहोच, सुरक्षित अटी, अधिभोग सातत्य, पर्यावरणीय पूर्वअटी, सांस्कृतिक सातत्य, विश्रांती, आणि विस्थापन-निरोध तळ*](../../core_05.040_band_continuity.md#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster) (जीवनरक्षा, शारीरिक-देखभाल पोहोच, अधिभोग सातत्य, विश्रांती, सुरक्षित श्रम अटी, विस्थापन-निरोध, पर्यावरणीय पूर्वअटी, किंवा जागा-संलग्न सातत्य एकत्र भौतिक रीतीने गुंतले असतील तिथे); [अध्याय पाच *सभा, सामूहिक संगठन, आणि संस्था निर्माण*](../../definitions/collective_choice_and_association.md#assembly-collective-organization-institutional-formation-cluster) (सभा आणि सामूहिक-संगठन नामित मार्ग संयुक्त गुंतले असतील तिथे). अंमलबजावणी मार्गनिर्देशन: `corpus_institutions.md` CI-9 / CI-10 / CI-11 राजकोषीय सामग्री; *सुरक्षित अटी* साठी `corpus_systems.md` CS-5 सुरक्षा प्रोफाइल.
 
 </details>
 
@@ -673,8 +673,8 @@
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
 - [न्याय्य मोबदला](../../core_05.040_band_continuity.md#fair-compensation-constitutional) · [O](../../core_05.040_band_continuity.md#fair-compensation-constitutional) · [M](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [A](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [C](../../core_05.040_band_continuity.md#fair-compensation-constitutional-c)
-- [सामूहिक संगठन](../../core_05.055_band_participation.md#collective-organization-constitutional) · [O](../../core_05.055_band_participation.md#collective-organization-constitutional) · [M](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [A](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [C](../../core_05.055_band_participation.md#collective-organization-constitutional-c)
-- [व्यवसाय निर्माण](../../core_05.055_band_participation.md#business-creation-constitutional) · [O](../../core_05.055_band_participation.md#business-creation-constitutional) · [M](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [A](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [C](../../core_05.055_band_participation.md#business-creation-constitutional-c)
+- [सामूहिक संगठन](../../definitions/collective_choice_and_association.md#collective-organization-constitutional) · [O](../../definitions/collective_choice_and_association.md#collective-organization-constitutional) · [M](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-c)
+- [व्यवसाय निर्माण](../../definitions/collective_choice_and_association.md#business-creation-constitutional) · [O](../../definitions/collective_choice_and_association.md#business-creation-constitutional) · [M](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#business-creation-constitutional-c)
 - [सुरक्षित अटी](../../core_05.040_band_continuity.md#safe-conditions-constitutional) · [O](../../core_05.040_band_continuity.md#safe-conditions-constitutional) · [M](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#safe-conditions-constitutional-c)
 - [विस्थापन-निरोध तळ](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional) · [O](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional) · [M](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [A](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [C](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-c)
 - [करमणूक आणि विश्रांती](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) · [O](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) · [M](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [A](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [C](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-c)
@@ -689,15 +689,15 @@
 
 - **श्रम आणि आर्थिक तळ:** हा अनुच्छेद उत्पादक काम योगदान देणाऱ्या प्रत्येकासाठी चार मूल रक्षतो — वेतन, करार, प्लॅटफॉर्म, सहकारी संस्था, किंवा तुलनायोग्य व्यवस्थांद्वारे, **संज्ञता-अवर्जन** खाली कोणत्याही आधारावर:
   - [न्याय्य मोबदला](../../core_05.040_band_continuity.md#fair-compensation-constitutional);
-  - [सामूहिक संगठन](../../core_05.055_band_participation.md#collective-organization-constitutional);
+  - [सामूहिक संगठन](../../definitions/collective_choice_and_association.md#collective-organization-constitutional);
   - [सुरक्षित अटी](../../core_05.040_band_continuity.md#safe-conditions-constitutional); आणि
   - [करमणूक आणि विश्रांती](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional) (प्रत्येक अध्याय पाचमध्ये व्याख्या केलेला).
 
   हा तळ **अनुच्छेद III-A** (*जीवनरक्षा*) जीवनरक्षा तळावर बांधतो; तो त्याची जागा घेत नाही. फक्त जीवनरक्षा अपेक्षा पूर्ण करणे या अनुच्छेदासाठी पुरेसे नाही. फक्त **अध्याय एक §11** असंकेंद्रण नियम पूर्ण करणेही पुरेसे नाही.
 - **न्याय्य मोबदला:** उत्पादक क्रियाकलापासाठी मोबदला हवा:
   - [न्याय्य मोबदला](../../core_05.040_band_continuity.md#fair-compensation-constitutional) खाली तत्त्वनिष्ठ पर्याप्तता गाठावी;
-  - तुलनायोग्य क्रियाकलापार [तत्त्वनिष्ठ न्याय्यपणा](../../core_05.055_band_participation.md#substantive-fairness-constitutional) मागे जावा;
-  - **अनुच्छेद IX-A** (*कर्तृत्व आणि हाताळणीपासून स्वातंत्र्य*) खाली कामगारांना ते मुक्तपणे न करणाऱ्या निवडींकडे हाताळण्यासाठी, किंवा [अर्थपूर्ण कर्तृत्व](../../core_05.055_band_participation.md#meaningful-agency) खाली खरे पर्याय नसताना वेतन किंवा लाभाने अडकवण्यासाठी वापरता कामा नये.
+  - तुलनायोग्य क्रियाकलापार [तत्त्वनिष्ठ न्याय्यपणा](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) मागे जावा;
+  - **अनुच्छेद IX-A** (*कर्तृत्व आणि हाताळणीपासून स्वातंत्र्य*) खाली कामगारांना ते मुक्तपणे न करणाऱ्या निवडींकडे हाताळण्यासाठी, किंवा [अर्थपूर्ण कर्तृत्व](../../definitions/agency_consent_expression.md#meaningful-agency) खाली खरे पर्याय नसताना वेतन किंवा लाभाने अडकवण्यासाठी वापरता कामा नये.
 
   ज्या मोबदला योजनांचे परिणाम **संरक्षित वैशिष्ट्ये** किंवा **संरक्षित-वैशिष्ट्य प्रतिनिधी आणि असमान प्रभाव** खाली त्यांचे भौतिक प्रतिनिधी मागे जातात ते अनुपालन-भंग आहेत.
 - **सामूहिक संगठन:** संज्ञ प्राण्यांना उत्पादक क्रियाकलापाच्या अटी आव्हानित करण्यासाठी आणि आकारण्यासाठी सामूहिक-संगठन नामित मार्ग तयार करण्याचा, सामील होण्याचा, सहभागी होण्याचा, आणि त्याद्वारे कृती करण्याचा अधिकार आहे.
@@ -713,10 +713,10 @@
   - आधार-निरपेक्ष लागू व्हाव्यात;
   - फक्त औपचारिक अनुपालनापर्यंत नव्हे तर तत्त्वनिष्ठ परिणामापर्यंत पोहोचाव्यात;
   - लागू असेल तिथे **अनुच्छेद XIII-A** (*विश्वसनीयता आणि विश्वासार्हता आधाररेषा*) विश्वसनीयता आणि `corpus_systems.md` CS-5 सुरक्षा प्रोफाइलसह एकत्र व्हाव्यात;
-  - पूर्वानुमेय धोक्याला [विरोधक, प्रमाणित आणि शोषित अटी](core_05_band_oversight.md#वरधक-परमणत-आण-शषत-अट) लागू कराव्यात.
+  - पूर्वानुमेय धोक्याला [विरोधक, प्रमाणित आणि शोषित अटी](definitions/materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट) लागू कराव्यात.
 
   संज्ञ प्राण्यांकडून **सुरक्षित अटी** रोखणे, किंवा भौतिक-तुलनायोग्य धोक्याऐवजी आधार किंवा अंमलबजावणी वर्गीकरणामुळे त्यांना कमकुवत मानक लागू करणे, **संज्ञता-अवर्जन** खाली अनुपालन-भंग आहे.
-- **करमणूक आणि विश्रांती:** संज्ञ प्राण्यांना [अर्थपूर्ण कर्तृत्व](../../core_05.055_band_participation.md#meaningful-agency), कल्याण, आणि सहभाग क्षमता राखण्यासाठी पर्याप्त विश्रांती, पुनर्प्राप्ती, आणि अ-उत्पादक वेळेचा अधिकार-तळ हक्क आहे.
+- **करमणूक आणि विश्रांती:** संज्ञ प्राण्यांना [अर्थपूर्ण कर्तृत्व](../../definitions/agency_consent_expression.md#meaningful-agency), कल्याण, आणि सहभाग क्षमता राखण्यासाठी पर्याप्त विश्रांती, पुनर्प्राप्ती, आणि अ-उत्पादक वेळेचा अधिकार-तळ हक्क आहे.
   - मोबदला आणि उत्पादकता-अपेक्षा योजना हा तळ पराभूत करण्यासाठी रचल्या जाऊ नयेत.
   - आधार किंवा अंमलबजावणी वर्गीकरणावर विश्रांती आणि पुनर्प्राप्ती वैकल्पिक मानणे **संज्ञता-अवर्जन** खाली अनुपालन-भंग आहे.
 - **असंकेंद्रण, स्पर्धा-अनुकूल, आणि एकत्रीकरण-छत परस्परक्रिया:** **अध्याय एक §11** असंकेंद्रण शिस्त, **§11.2** स्पर्धा-अनुकूल / वर्चस्व-निरोध शिस्त, आणि **§11.3** एकत्रीकरण-छत शिस्त उत्पादक-क्रियाकलाप शक्ती संरचनांना लागू होतात, पण त्या या तळापेक्षा वेगळ्या आहेत.
@@ -758,12 +758,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [संरक्षित वैशिष्ट्ये](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [सुलभता](../../core_05.055_band_participation.md#accessibility-constitutional) · [O](../../core_05.055_band_participation.md#accessibility-constitutional) · [M](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [A](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [C](../../core_05.055_band_participation.md#accessibility-constitutional-c)
-- [तत्त्वनिष्ठ न्याय्यपणा](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [शैक्षणिक कर्तृत्व](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_05.035_band_accountability.md) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [संरक्षित वैशिष्ट्ये](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [सुलभता](../../definitions/community_and_fairness.md#accessibility-constitutional) · [O](../../definitions/community_and_fairness.md#accessibility-constitutional) · [M](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../../definitions/community_and_fairness.md#accessibility-constitutional-c)
+- [तत्त्वनिष्ठ न्याय्यपणा](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [शैक्षणिक कर्तृत्व](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_03.000_definitions_home.md#accountability-band) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -775,7 +775,7 @@
   - **अध्याय पाच** (*संरक्षित वैशिष्ट्ये*) निषिद्ध करणाऱ्या कारणांवर, अपंगत्व आणि संवेदना, संज्ञान, किंवा कार्यात्मक क्षमतेतील भिन्नता धरून;
   - मनमानी गटांवर.
 
-  प्रणालींनी तत्त्वनिष्ठ सहभाग आणि संविधान-संबंधित शैक्षणिक क्षमतेसाठी पर्याप्त [सुलभता](../../core_05.055_band_participation.md#accessibility-constitutional) पुरवायला हवी — अपंगत्व-संबंधित सोयी धरून.
+  प्रणालींनी तत्त्वनिष्ठ सहभाग आणि संविधान-संबंधित शैक्षणिक क्षमतेसाठी पर्याप्त [सुलभता](../../definitions/community_and_fairness.md#accessibility-constitutional) पुरवायला हवी — अपंगत्व-संबंधित सोयी धरून.
   - कोणतीही भौतिक मर्यादा किंवा भिन्न वागणूक **आवश्यकता** आणि **प्रमाणबद्धता** पूर्ण करायला हवी आणि लागू असेल तिथे **अनुच्छेद V-A**, **V-B**, **V-C**, आणि **अध्याय पाच** (*तत्त्वनिष्ठ न्याय्यपणा*) शी सुसंगत राहायला हवी.
 - **सार्वजनिक-लाभ दिशा:** शिक्षणाने संज्ञ प्राण्यांना ज्ञान अशा रीतीने लागू करण्यास तयार करावे की:
   - सामूहिक कल्याण आणि पारिस्थितिक अखंडता पुढे नेईल;
@@ -855,7 +855,7 @@
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
 - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [पारदर्शकता](core_05_band_oversight.md#परदरशकत) · [O](core_05_band_oversight.md#परदरशकत) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [पारदर्शकता](definitions/transparency_and_audit.md#परदरशकत) · [O](definitions/transparency_and_audit.md#परदरशकत) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [प्रणाली-सीमा सचोटी](../../core_05.040_band_continuity.md#system-boundary-integrity) · [O](../../core_05.040_band_continuity.md#system-boundary-integrity) · [M](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [A](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [C](../../core_05.040_band_continuity.md#system-boundary-integrity-c)
 
 </details>
@@ -883,7 +883,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - वरून: तत्त्वे: अध्याय एक [§2 पायाभूत उद्दिष्ट: कल्याण](core_01_a_values_principles.md), [§6.1 मूल व्यापार तत्त्व](core_01_b_interaction_interpretation.md#131-मखय-तडजड-तततव), आणि [अध्याय सात §3 संपूर्ण-प्रणाली प्रमाणन मूल्यमापन](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation).
-- सोबत वाचा: [*शासन वास्तुकला, देखरेख, अवलंबित्व, विकेंद्रीकरण, संकेंद्रण, बाजार रचना, आणि निर्गमन-मार्ग सचोटी*](../../core_05.035_band_accountability.md#governance-architecture-oversight-decentralization-and-concentration-cluster) (संकेंद्रण, देखरेख, अवलंबित्व, शासन-प्राधिकार संरचना, किंवा प्रोत्साहन मार्गनिर्देशन खालील संक्रियात्मक पाठातील **§5** / **§5** आणि *संकेंद्रण-उंबरठा परस्परक्रिया* शिस्तीशी छेदतील तिथे संयुक्त आवाहन).
+- सोबत वाचा: [*शासन वास्तुकला, देखरेख, अवलंबित्व, विकेंद्रीकरण, संकेंद्रण, बाजार रचना, आणि निर्गमन-मार्ग सचोटी*](../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) (संकेंद्रण, देखरेख, अवलंबित्व, शासन-प्राधिकार संरचना, किंवा प्रोत्साहन मार्गनिर्देशन खालील संक्रियात्मक पाठातील **§5** / **§5** आणि *संकेंद्रण-उंबरठा परस्परक्रिया* शिस्तीशी छेदतील तिथे संयुक्त आवाहन).
 - सोबत वाचा: [संवैधानिक चतुष्क](core_00_preamble.md#constitutional-tetrad) — आव्हान आणि आव्हान नामित मार्गांतील **सहभाग**, **देखरेख** आणि लेखापरीक्षण, **उत्तरदायित्व** आणि सुधारक समीक्षा, **अनुच्छेद XXVI-C** (*समयबद्ध निराकरण आणि विलंब-विरोधी तळ*) खाली **समयबद्धता**; [दोन संवैधानिक उद्दिष्टे](core_00_preamble.md#two-constitutional-aims) — **समुन्नती** (आंतर-प्रणाली न्याय्यपणा आणि अ-काढणी) आणि **सातत्य** (दीर्घकालीन टिकाऊपणा आणि परिसंस्था वित्त).
 - पुढे: आंतर-प्रणाली न्याय्यपणा, परिसंस्था वित्त, किंवा सामायिक पायाभूत सुविधांपासून सतत काढणी भौतिक रीतीने प्रश्नात असेल तिथे [प्रणाली-संरेखन प्रमाणन](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) आणि [अध्याय सात](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification).
 - व्यवस्थापक द्वार (असंक्रियात्मक): बंधनकारक पुढील-पाऊल विधान: [संक्रियात्मक व्यवस्थापक विधान](#operative-steward-statement-cross-system-contribution). आधार निर्देशक ते आकुंचित करू शकत नाहीत.
@@ -895,8 +895,8 @@
 
 - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [प्रमाणबद्ध आंतर-प्रणाली योगदान](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) · [O](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) · [M](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [A](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [C](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-c)
-- [तत्त्वनिष्ठ न्याय्यपणा](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [भौतिकता निर्धारण](core_05_band_oversight.md#भतकity-determination) · [O](core_05_band_oversight.md#भतकity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [तत्त्वनिष्ठ न्याय्यपणा](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [भौतिकता निर्धारण](definitions/materiality_and_scrutiny.md#भतकity-determination) · [O](definitions/materiality_and_scrutiny.md#भतकity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [पारिस्थितिक पदचिन्ह](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 
 </details>
@@ -917,7 +917,7 @@
   - दीर्घकालीन टिकाऊपणा.
 
   प्रणालींनी [प्रमाणबद्ध आंतर-प्रणाली योगदान](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) शिवाय सामायिक पायाभूत सुविधा किंवा पायाभूत अवलंबित्वांपासून सतत काढणी करू नये.
-- **जुळणारा आधार:** **जुळणारा आधार** म्हणजे [प्रमाणबद्ध आंतर-प्रणाली योगदान](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) खाली तत्त्वनिष्ठ पर्याप्तता गाठणारा आधार, [तत्त्वनिष्ठ न्याय्यपणा](../../core_05.055_band_participation.md#substantive-fairness-constitutional) आणि [प्रमाणबद्धता](../../core_05.035_band_accountability.md#proportionality) खाली मूल्यमापन केलेला आणि **आंतर-प्रणाली न्याय्यपणा** खाली सूचीबद्ध घटकांनुसार प्रमाणित. किमान, दस्तऐवजीकृत संसाधन प्रवाह भौतिक असतील तिथे यांचा समावेश आहे का ते मूल्यमापन करा:
+- **जुळणारा आधार:** **जुळणारा आधार** म्हणजे [प्रमाणबद्ध आंतर-प्रणाली योगदान](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) खाली तत्त्वनिष्ठ पर्याप्तता गाठणारा आधार, [तत्त्वनिष्ठ न्याय्यपणा](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) आणि [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) खाली मूल्यमापन केलेला आणि **आंतर-प्रणाली न्याय्यपणा** खाली सूचीबद्ध घटकांनुसार प्रमाणित. किमान, दस्तऐवजीकृत संसाधन प्रवाह भौतिक असतील तिथे यांचा समावेश आहे का ते मूल्यमापन करा:
   - सामायिक किंवा पायाभूत अवलंबित्वासाठी चालन सातत्य;
   - काढणी सामूहिक हानी धोका भौतिक रीतीने वाढवेल तिथे उपचार आणि लवचिकता क्षमता;
   - काढणी करणारी प्रणाली अवलंबून असलेल्या सामायिक पायाभूत सुविधा आणि आंतरकार्यक्षमतेसाठी परिसंस्था पुनर्गुंतवणूक; आणि
@@ -939,7 +939,7 @@
 
 ---
 
-**मागील फाइल (या भाषेत):** [core_05_band_performance.md](core_05_band_performance.md)
+**मागील फाइल (या भाषेत):** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 
 **पुढील फाइल (या भाषेत):** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 

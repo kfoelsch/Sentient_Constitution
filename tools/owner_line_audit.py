@@ -285,7 +285,7 @@ def check_pre_s1(rel: str, text: str) -> list[str]:
 
 def chapter_files(root: Path) -> list[str]:
     return sorted(
-        p.name for pat in ("core_*.md", "subcore_*.md") for p in root.glob(pat)
+        p.relative_to(root).as_posix() for pat in ("core_*.md", "subcore_*.md", "definitions/*.md") for p in root.glob(pat)
         if p.is_file() and not re.search(r" \d+\.md$", p.name)
     )
 

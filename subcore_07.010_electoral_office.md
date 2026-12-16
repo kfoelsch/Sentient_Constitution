@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Subcore 20-B §3](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) (*Disclosure Register and Protected-Identity Route*); [Subcore 20-D §6](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) (*Lot Drawn from an Elected Pool*); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
@@ -89,9 +89,9 @@ Those rules must apply equally to every kind of sentient and stay open to public
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): every entitled sentient is on the roll and can vote;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): the roll, the count, and the draws are run outside those who compete;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): every result and every correction is published and can be checked;
+    - [Participation](definitions/apex_participation_leg.md#participation): every entitled sentient is on the roll and can vote;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): the roll, the count, and the draws are run outside those who compete;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): every result and every correction is published and can be checked;
 - Chapter Twenty:
   - [§6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility), whose entitlement, residence, and one-subject rules the roll applies;
   - [§6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), which requires rules in advance and verifiable outcomes;
@@ -278,7 +278,7 @@ The office's duties under the register are:
 - **Timely entries:** each gift is entered within the **register entry period**, which is seven days, or twenty-four hours for a gift received within the fourteen days before a vote.
 - **Protected-identity panel:** the "independent seat" of Subcore 20-B §3 *Disclosure Register and Protected-Identity Route* is a panel of the office drawn separately from its other seats. Its members see the donor's identity and the risk, never a campaign's plans, and do not sit on decisions about that campaign's other filings.
 - **Apparent violations:** the office publishes each apparent violation of a cap or limit and refers it to the forum that hears it. It does not itself impose a sanction.
-- **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](subcore_03.070_band_accountability_2.md#interested-party) with the Public Disclosure Office, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects), keeping the protected-identity route.
+- **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](definitions/governance_architecture.md#defa-s46-interested-party) with the Public Disclosure Office, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects), keeping the protected-identity route.
 
 <a id="7-public-draws"></a>
 

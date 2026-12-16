@@ -204,7 +204,7 @@ Bir **güzergâh kilidi** bir önleme ve risk-azaltma önlemidir. Doğrulanmış
 **Yol ayrımı — governance-voting vs stakeholder-participation:**
 
 - **governance-voting**, [On İkinci Bölüm §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) altında yönetişim oylamasına ve karşılaştırılabilir meşruiyet-düzeneği bağlayıcı kolektif seçime katılımı kapsar, **Temel Anayasal Seçim** dahil. Zaten yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanı içindeki paya-ağırlıklı sesi **kapsamaz**.
-- **stakeholder-participation**, [Etkilenen taraf ağırlığı](../../core_05.055_band_participation.md#stakeholder-weight) ve [Bağlayıcı Etkilenen Taraf Seçimi](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) altında paya-ağırlıklı etkiyi, bağlayıcı etkilenen taraf seçimini ve karşılaştırılabilir Etkilenen Tarafların Sistem Katılımı adlandırılmış yollarını kapsar. [Etkilenen taraf](../../core_05.055_band_participation.md#stakeholder) statüsünün kendisini **silmez** ve bir **governance-voting** kilidinin yerine **geçmez**.
+- **stakeholder-participation**, [Etkilenen taraf ağırlığı](../../definitions/collective_choice_and_association.md#stakeholder-weight) ve [Bağlayıcı Etkilenen Taraf Seçimi](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) altında paya-ağırlıklı etkiyi, bağlayıcı etkilenen taraf seçimini ve karşılaştırılabilir Etkilenen Tarafların Sistem Katılımı adlandırılmış yollarını kapsar. [Etkilenen taraf](../../definitions/collective_choice_and_association.md#stakeholder) statüsünün kendisini **silmez** ve bir **governance-voting** kilidinin yerine **geçmez**.
 
 Doğrulanmış etkilenen-taraf-yolu yolsuzluğu, ele geçirme, sahte-pay kötüye kullanımı ya da zorlayıcı katılım-ağırlığı oyunu tetikleyici olduğunda, [§5.5](#55-special-locks) altındaki [Etkilenen Taraf Katılım Güzergâh Kilidini](#55-special-locks) uygulayın.
 
@@ -257,7 +257,7 @@ Anayasa karşıtı kötü davranış uzmanlaşmaları — sahici olmayan ifade i
 
 **Muafiyetler.** Tetik teli [§5.5](#55-special-locks) özel kilitlerini, İhlal Ekseni yuvası **7**, **8** ya da **9** bulgularına iliştirilmiş kilitleri ya da [§5.4](#54-special-violation-rules) altındaki zorlayıcı ya da özgürlük-kısıtlayan korumaları gevşetmez. [§10.10](#1010-contest-pathway-or-info-sphere-flooding) altında itiraz-yolu doldurması olarak doğrulanmış başvurular, bu kuralı tetikleyen birikime sayılmaz.
 
-**Ölçüm.** Çıkarılan kilitlerin başlanan çarelere ve kararlaştırılan restorasyonlara oranı, [Anayasal performans ölçüm ailesi](core_05_band_performance.md#performance-measurement-family) altında anayasal bir performans göstergesidir. Ardışık dönemler boyunca genişleyen bir oran, ihlal tarafında [Önlenebilir yük](../../core_05.040_band_continuity.md#avoidable-burden) ve çare tarafında [§9](#9-enforcement-realism) kâğıt-yol başarısızlığı kanıtıdır; yansız bir işletim ölçütü değildir.
+**Ölçüm.** Çıkarılan kilitlerin başlanan çarelere ve kararlaştırılan restorasyonlara oranı, [Anayasal performans ölçüm ailesi](definitions/apex_constitutional_performance.md#performance-measurement-family) altında anayasal bir performans göstergesidir. Ardışık dönemler boyunca genişleyen bir oran, ihlal tarafında [Önlenebilir yük](../../core_05.040_band_continuity.md#avoidable-burden) ve çare tarafında [§9](#9-enforcement-realism) kâğıt-yol başarısızlığı kanıtıdır; yansız bir işletim ölçütü değildir.
 
 <a id="5-lock-design-and-enforcement"></a>
 ### 5. Kilit tasarımı ve yaptırımı
@@ -467,9 +467,9 @@ Bu kilitler doğrulanmış tetikleyicileri karşılandığında zorunludur. Her 
   - paya-ağırlıklı etki;
   - bağlayıcı etkilenen taraf seçimine katılım;
   - etkilenen taraf temsil yetkisi; ve
-  - [Etkilenen taraf ağırlığı](../../core_05.055_band_participation.md#stakeholder-weight) ve [Bağlayıcı Etkilenen Taraf Seçimi](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) altında etkilenen sistem, kurum ya da sınırlı karar alanı içindeki karşılaştırılabilir Etkilenen Tarafların Sistem Katılımı adlandırılmış yolları.
+  - [Etkilenen taraf ağırlığı](../../definitions/collective_choice_and_association.md#stakeholder-weight) ve [Bağlayıcı Etkilenen Taraf Seçimi](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) altında etkilenen sistem, kurum ya da sınırlı karar alanı içindeki karşılaştırılabilir Etkilenen Tarafların Sistem Katılımı adlandırılmış yolları.
 - **Tek başına kısıtlamaz:**
-  - [Etkilenen taraf](../../core_05.055_band_participation.md#stakeholder) statüsü ya da algılayanın maddi olarak etkilendiğinin tanınması;
+  - [Etkilenen taraf](../../definitions/collective_choice_and_association.md#stakeholder) statüsü ya da algılayanın maddi olarak etkilendiğinin tanınması;
   - **governance-voting** adlandırılmış yolu, **Temel Anayasal Seçim** ya da [On İkinci Bölüm §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) altında karşılaştırılabilir meşruiyet-düzeneği bağlayıcı kolektif seçim;
   - Hak Tabanı asgarileri, hayatta kalmaya kritik erişim ya da anayasal olarak gereken denetim, itiraz ve çare adlandırılmış yolları.
 - **Risk:** etkilenen taraf sesinin süregelen ele geçirilmesi ya da çarpıtılması, sahte-pay egemenliği, zorlanmış katılım ağırlığı ve aynı ya da ilgili alanlarda etkilenen-taraf-yolu kötüye kullanımının yinelenmesi.
@@ -707,7 +707,7 @@ Ayrıca kullanılan girdileri, ağırlıkları, kuralları ve inceleme yolların
   - beklenen süre ya da inceleme temposu; ve
   - **Madde XIII-B** (*İtiraz, inceleme ve onarım hakkı*) altında itiraz yolu.
 - **Dürüst maliyet:** Bir güzergâh kilidi gerçek kapılar kapatır ve incelenebilir-eylem ödevi onu taşıyan sorumlu yönetici üzerinde gerçek bir yüktür. Benimseyenler o maliyetleri, güzergâhın ne olmadığını yanında, güzergâhı etkilenen algılayanlara betimleyen malzemede yalın belirtmelidir. Yalnızca güzergâhın sınırlarını betimleyip ağırlığını atlamak bir [Doğruluk](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) kusurudur.
-- **Hissedilen-yük ölçüsü:** Benimseyenler, [Katılım ölçüm ailesi](core_05_apex_participation_leg.md#participation-measurement-family) altında, etkilenen algılayanların güzergâh etkilerini sınırlı adlandırılmış-yol koşulları olarak değil genel bir değer sırası, itibar puanı ya da kalıcı statü olarak yaşayıp yaşamadığını ölçmelidir. Yasal kategori ile yaşanan arasındaki maddi sapma, [Birinci Bölüm §6.2.4](core_01_b_interaction_interpretation.md#1324-proxy-divergence-invalidation) altında [Vekil sapması](core_05_band_oversight.md#proxy-divergence)dır: belgelenmeli, yükseltilmeli ve tasarım, açıklama ya da [§7.1](#71-anti-aggregation-of-named-pathway-effects) yaptırımı yoluyla düzeltilmelidir — açıklanarak geçiştirilmemelidir.
+- **Hissedilen-yük ölçüsü:** Benimseyenler, [Katılım ölçüm ailesi](definitions/apex_participation_leg.md#participation-measurement-family) altında, etkilenen algılayanların güzergâh etkilerini sınırlı adlandırılmış-yol koşulları olarak değil genel bir değer sırası, itibar puanı ya da kalıcı statü olarak yaşayıp yaşamadığını ölçmelidir. Yasal kategori ile yaşanan arasındaki maddi sapma, [Birinci Bölüm §6.2.4](core_01_b_interaction_interpretation.md#1324-proxy-divergence-invalidation) altında [Vekil sapması](definitions/materiality_and_scrutiny.md#proxy-divergence)dır: belgelenmeli, yükseltilmeli ve tasarım, açıklama ya da [§7.1](#71-anti-aggregation-of-named-pathway-effects) yaptırımı yoluyla düzeltilmelidir — açıklanarak geçiştirilmemelidir.
 
 <a id="8-restoration-and-reassessment"></a>
 ### 8. Restorasyon ve yeniden değerlendirme
@@ -734,7 +734,7 @@ Restorasyon otomatik bağışlama, kayıt silme ya da katkı mahsubu değildir. 
 - yuva **4**, **5** ya da **6** bulguları, [§6.1](#61-recency-and-currentness) katkı yarılanma ömrünü aşamayacak yayımlanmış bir dönemden sonra arşivlenir;
 - yuva **7**, **8** ya da **9** bulguları, [§5.5](#55-special-locks) restorasyon kurallarına ve Onuncu Bölüme tabi olarak belirsiz etkin kalır.
 
-Arşivleme silme değildir. [Kanıt koruma](core_05_band_oversight.md#evidence-preservation) sürer; arşivlenmiş kayıt, canlı bir meselede yinelenme riskine ilişkin belgelenmiş bir gösterim üzerine bir foruma ulaşılabilir kalır; ve arşivleme [Sekizinci Bölüm §3.4](core_08_standing_assessment.md#34-versioning) altında sürüm tarihinde kaydedilir. Arşivlenmiş bir kayıt adlandırılmış-yol etkisi üretmez, adlandırılmış-yol kapılayıcılarına açıklanmaz ve belirli bir yüksek-duyarlı adlandırılmış yol için yayımlanmış bir eşiğin daha uzun bir geriye bakış belirttiği ve o bildirimin kendisinin [Gereklilik](../../core_05.035_band_accountability.md#necessity) ile [Orantılılık](../../core_05.035_band_accountability.md#proportionality)ı karşıladığı yer hariç yetkinlik eşiklerine girdi değildir.
+Arşivleme silme değildir. [Kanıt koruma](definitions/transparency_and_audit.md#evidence-preservation) sürer; arşivlenmiş kayıt, canlı bir meselede yinelenme riskine ilişkin belgelenmiş bir gösterim üzerine bir foruma ulaşılabilir kalır; ve arşivleme [Sekizinci Bölüm §3.4](core_08_standing_assessment.md#34-versioning) altında sürüm tarihinde kaydedilir. Arşivlenmiş bir kayıt adlandırılmış-yol etkisi üretmez, adlandırılmış-yol kapılayıcılarına açıklanmaz ve belirli bir yüksek-duyarlı adlandırılmış yol için yayımlanmış bir eşiğin daha uzun bir geriye bakış belirttiği ve o bildirimin kendisinin [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) ile [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality)ı karşıladığı yer hariç yetkinlik eşiklerine girdi değildir.
 
 <a id="9-enforcement-realism"></a>
 <a id="9-enforcement-realism-and-remedy-systems"></a>
@@ -742,7 +742,7 @@ Arşivleme silme değildir. [Kanıt koruma](core_05_band_oversight.md#evidence-p
 
 *Yalın dille: güzergâh sonuçları ve giderme yalnızca gerçek kurumlar onları teslim edebildiğinde sayılır. Bu kesit o makine için anayasal tabandır. Gündelik kadro, finansman, birikim ve halefiyet kuralları kurumlar katmanında yaşar.*
 
-Dokuzuncu Bölüm, Soru 3 sonuçlarının ve ilgili gidermenin kurumsal olarak gerçek olması gerektiği anayasal tabanı sahiplenir. Bir [Çare Sistemi](../../core_05.035_band_accountability.md#remedy-system-constitutional) itiraz, alım, koruma, inceleme, onarım, izleme, koruma yaptırımı ve kilit incelemesini teslim eden kalıcı kapasitedir — bir kâğıt yol değil. Uygulama ayrıntısı [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md) (*Çare sistemleri ve kurumsal giderme kapasitesi*)nin sahipliğindedir. Forum gözetimi için **Madde XIII-B** (*İtiraz, inceleme ve onarım hakkı*) ve [On Birinci Bölüm](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) ile birlikte okuyun.
+Dokuzuncu Bölüm, Soru 3 sonuçlarının ve ilgili gidermenin kurumsal olarak gerçek olması gerektiği anayasal tabanı sahiplenir. Bir [Çare Sistemi](../../definitions/accountability_and_redress.md#remedy-system-constitutional) itiraz, alım, koruma, inceleme, onarım, izleme, koruma yaptırımı ve kilit incelemesini teslim eden kalıcı kapasitedir — bir kâğıt yol değil. Uygulama ayrıntısı [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md) (*Çare sistemleri ve kurumsal giderme kapasitesi*)nin sahipliğindedir. Forum gözetimi için **Madde XIII-B** (*İtiraz, inceleme ve onarım hakkı*) ve [On Birinci Bölüm](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) ile birlikte okuyun.
 
 Güzergâh bütünleştirmesi sonuçlar yalnızca kâğıtta varsa başarısız olur. Benimseyenler düzeltmeyi uygulamak, çareyi finanse etmek, kısıtları incelemek, kayıtları korumak, korumaları yaptırmak ve maliyet, gecikme, sınırlar, yeniden yapılandırma ya da biçimsel kimlik değişiklikleri üzerinden kaçışı önlemek için pratik, zamanında kapasite tutmalıdır.
 
@@ -819,7 +819,7 @@ Forumlar ve uygulama sistemleri biçimsel yapıdan işlevsel denetime, yarara, s
 <a id="95-timely-implementation"></a>
 #### 9.5 Zamanında uygulama
 
-Çare başlaması, düzeltme kilometre taşları, kilit incelemesi ve yeniden değerlendirme [Zamanındalık](core_05_apex_timeliness_leg.md#timeliness-constitutional), [On Birinci Bölüm §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) ve **Madde XXV-C** (*Zamanında çözüm ve gecikme karşıtı taban*)yı karşılamalıdır. Zararı biriktiren, yerine getirmemeyi gizleyen ya da incelemeyi düşüren gecikme Soru 3 için yeni bir doğrulanmış olgudur ve özgün Sekizinci Bölüm yuvasını değiştirmeden yükseltilmiş korumaları haklı kılabilir.
+Çare başlaması, düzeltme kilometre taşları, kilit incelemesi ve yeniden değerlendirme [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness-constitutional), [On Birinci Bölüm §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) ve **Madde XXV-C** (*Zamanında çözüm ve gecikme karşıtı taban*)yı karşılamalıdır. Zararı biriktiren, yerine getirmemeyi gizleyen ya da incelemeyi düşüren gecikme Soru 3 için yeni bir doğrulanmış olgudur ve özgün Sekizinci Bölüm yuvasını değiştirmeden yükseltilmiş korumaları haklı kılabilir.
 
 Haklar ve güzergâh sonuçları yalnızca algılayanlar onları çağırabildiğinde, doğrulayabildiğinde, pratik onarımı finanse edebildiğinde, zamanında inceleme alabildiğinde ve yükümlülükleri işlevsel olarak sorumlu aktörlere karşı yaptırabildiğinde gerçektir.
 
@@ -966,7 +966,7 @@ Aşağıdaki alt kesitler yaygın Soru 3 durumlarının bu bölümde zaten belir
   - [§4](#4-violation-correction-and-prevention) (*çare, düzeltme ve önleme*);
   - [§4.2](#42-general-standing-locks) (*yol ayrımı — governance-voting vs stakeholder-participation*); ve
   - [§5.5](#55-special-locks) (*Etkilenen Taraf Katılım Güzergâh Kilidi*).
-- **Tartışılmaz:** Etkilenen Taraf Katılım Güzergâh Kilidi doğrulanmış tetikleyicisi karşılandığında ilişir. Etkilenen alanda paya-ağırlıklı etkiyi ve bağlayıcı etkilenen taraf seçimini sınırlar. Tek başına **governance-voting**, **Temel Anayasal Seçim** ya da [Etkilenen taraf](../../core_05.055_band_participation.md#stakeholder) statüsünü soymaz. Bir **governance-voting** kilidi bu kilidin yerine geçmez.
+- **Tartışılmaz:** Etkilenen Taraf Katılım Güzergâh Kilidi doğrulanmış tetikleyicisi karşılandığında ilişir. Etkilenen alanda paya-ağırlıklı etkiyi ve bağlayıcı etkilenen taraf seçimini sınırlar. Tek başına **governance-voting**, **Temel Anayasal Seçim** ya da [Etkilenen taraf](../../definitions/collective_choice_and_association.md#stakeholder) statüsünü soymaz. Bir **governance-voting** kilidi bu kilidin yerine geçmez.
 
 <a id="1013-obstruction-of-accountability"></a>
 #### 10.13 Hesap verebilirliğin engellenmesi
@@ -978,7 +978,7 @@ Aşağıdaki alt kesitler yaygın Soru 3 durumlarının bu bölümde zaten belir
   - [§5.4](#54-special-violation-rules) (*gizleme, kaçınma, aldatma ve ödevle ilgili şekillendirme*);
   - [§5.5](#55-special-locks) (*Forum-Hizmet Güzergâh Kilidi yalnızca [§10.3](#103-forum-integrity-deception-or-recusal-failure) altında forum-bütünlüğü / gereken-çekilme tetikleyicisi karşılandığında*); ve
   - [§10.8](#108-anti-constitutional-misconduct-allegation) (`s` = 7–9 ve anayasa karşıtı kötü davranış maddi olarak iddia edildiğinde Onuncu Bölüm kapısı).
-- **Tartışılmaz:** Bu ipucu bir Engelleme Kilidi ya da başka bir [§5.5](#55-special-locks) türü yaratmaz. Engelleme karakteri İhlal Ekseni yuvasını asla kaydırmaz. Olağan adlandırılmış yol kilitleri herhangi bir yuvada sabit kayıttan ilerler. Atama-tarafı ölçüt yönlendirmesi [Onuncu Bölüm §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction)te kalır; yalnızca son bir atama [§10.8](#108-anti-constitutional-misconduct-allegation) altında Anayasa Karşıtı Güven Kilidini tetikler. Doğrulanmış engelleme *davranışını* yapısal bir koşul olarak [Çözüm Yollarının Ele Geçirilmesi](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)nden ayırın.
+- **Tartışılmaz:** Bu ipucu bir Engelleme Kilidi ya da başka bir [§5.5](#55-special-locks) türü yaratmaz. Engelleme karakteri İhlal Ekseni yuvasını asla kaydırmaz. Olağan adlandırılmış yol kilitleri herhangi bir yuvada sabit kayıttan ilerler. Atama-tarafı ölçüt yönlendirmesi [Onuncu Bölüm §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction)te kalır; yalnızca son bir atama [§10.8](#108-anti-constitutional-misconduct-allegation) altında Anayasa Karşıtı Güven Kilidini tetikler. Doğrulanmış engelleme *davranışını* yapısal bir koşul olarak [Çözüm Yollarının Ele Geçirilmesi](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)nden ayırın.
 
 <a id="1014-verified-cruelty-character"></a>
 #### 10.14 Doğrulanmış zalimlik karakteri

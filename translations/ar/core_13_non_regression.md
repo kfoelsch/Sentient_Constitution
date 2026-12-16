@@ -160,7 +160,7 @@
 
 - أعلى: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) انضباط الإحالة فقط؛ [الفصل الثامن](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) و[الفصل العاشر](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) المالكان الأصيلان.
 - أسفل: [الفصل الخامس عشر §12](../../core_17_amendment_ratification.md#12-layer-scope) انضباط الطبقة الإجرائية المعكوس؛ نص التنفيذ لميكانيكا تنفيذ المراجعة.
-- يُقرأ مع: [رصّة السلطة والتراتب الداخلي](core_05_band_integrative.md#owner-non-relocation) و[الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-principles-definitions-and-rights)؛ [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) في مسار التغيير والإدماج؛ [الفصل الخامس عشر](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) لاختبارات الصحة التي لا تكرر تصنيف تصنيف الخانة.
+- يُقرأ مع: [رصّة السلطة والتراتب الداخلي](definitions/corpus_and_authority.md#owner-non-relocation) و[الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-principles-definitions-and-rights)؛ [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) في مسار التغيير والإدماج؛ [الفصل الخامس عشر](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) لاختبارات الصحة التي لا تكرر تصنيف تصنيف الخانة.
 
 </details>
 
@@ -174,11 +174,11 @@
 - [حفظ الدليل](../../core_05_band_oversight.md#evidence-preservation)؛ و
 - نشر المعالجة.
 
-تحت [رصّة السلطة والتراتب الداخلي](core_05_band_integrative.md#owner-non-relocation)، يجب ألا يمتص هذا الفصل واجبات تملكها طبقة مالك دستوري أخرى أو يعيد بيانها أو ينقلها — بما في ذلك التصنيف النهائي للمخالفة وتصنيف الجزاءات وقياس الوضعية وتدفق العمل البتّي أو صحة التعديل الإجرائية التي يملكها على التوالي الفصول الثامن والعاشر والحادي عشر والخامس عشر. تعمل اللغة ذات طعم الخانة أو التصنيف في هذا الفصل أو في **الفصل الخامس عشر** فقط **محفّزًا أو استدلال إحالة** للتوجيه إلى المالكين الأصيلين وهي **غير أصيلة** للتصنيف النهائي للمخالفة.
+تحت [رصّة السلطة والتراتب الداخلي](definitions/corpus_and_authority.md#owner-non-relocation)، يجب ألا يمتص هذا الفصل واجبات تملكها طبقة مالك دستوري أخرى أو يعيد بيانها أو ينقلها — بما في ذلك التصنيف النهائي للمخالفة وتصنيف الجزاءات وقياس الوضعية وتدفق العمل البتّي أو صحة التعديل الإجرائية التي يملكها على التوالي الفصول الثامن والعاشر والحادي عشر والخامس عشر. تعمل اللغة ذات طعم الخانة أو التصنيف في هذا الفصل أو في **الفصل الخامس عشر** فقط **محفّزًا أو استدلال إحالة** للتوجيه إلى المالكين الأصيلين وهي **غير أصيلة** للتصنيف النهائي للمخالفة.
 
 عدم المواءمة عبر الطبقات الذي يستورد تدفق عمل بتّيًا أو ميكانيكا جزاء أو جوهر تصنيف من طبقة مالك أخرى إلى **الفصل الثالث عشر** أو **الفصل الخامس عشر** — سواء كنص مباشر أو برفع نثر توجيه القارئ إلى أثر تشغيلي أو بالاستدلال من لغة محفّز المراجعة — **عدم امتثال** تحت هذا القسم.
 
-يجب أن تحمل الإضافات المستقبلية التي تمس لغة بطعم المخالفة أو الجزاء أو التصنيف مؤشرًا صريحًا بمنع النقل إلى موطن المالك الأصيل في [الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-principles-definitions-and-rights)، يُقرأ مع [رصّة السلطة والتراتب الداخلي](core_05_band_integrative.md#owner-non-relocation).
+يجب أن تحمل الإضافات المستقبلية التي تمس لغة بطعم المخالفة أو الجزاء أو التصنيف مؤشرًا صريحًا بمنع النقل إلى موطن المالك الأصيل في [الديباجة — سجل المالكين الإيجابي](core_00_preamble.md#4-principles-definitions-and-rights)، يُقرأ مع [رصّة السلطة والتراتب الداخلي](definitions/corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">توجيه للقارئ (غير تشغيلي): فهرس توجيه طبقات الفصل الثالث عشر</span></strong></summary>

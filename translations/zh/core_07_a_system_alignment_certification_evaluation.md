@@ -13,7 +13,7 @@
 >
 > 本文件包含**第七章，A 部分** — 认证**评价**要求（系统类、整系统因素，以及领域评价挂钩）。**B 部分** — 认证记录、评议所过程、轨迹桥接与重开 — 在 [`core_07_b_system_alignment_certification_record_process.md`](core_07_b_system_alignment_certification_record_process.md)。
 >
-> - **宪法主责者（与 B 部分共同）：** 评议所监督的**系统对齐认证及相关记录** — 评价领域（A 部分）；认证记录职责、承认结果、再核验节奏、监督顺序、可质疑性链，以及通向第八章的经核实输入桥接（B 部分）。在四元的**监督**腿下，SAC 是诸多审计过程中一项特别大型、高利害的；审计底线仍在 **Article XVI** 与第五章 [可审计性](core_05_band_oversight.md#auditability)。
+> - **宪法主责者（与 B 部分共同）：** 评议所监督的**系统对齐认证及相关记录** — 评价领域（A 部分）；认证记录职责、承认结果、再核验节奏、监督顺序、可质疑性链，以及通向第八章的经核实输入桥接（B 部分）。在四元的**监督**腿下，SAC 是诸多审计过程中一项特别大型、高利害的；审计底线仍在 **Article XVI** 与第五章 [可审计性](definitions/transparency_and_audit.md#auditability)。
 > - **核验底层主责者：** [第四章 — 举证责任、可追溯性与核验](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification)（在第二至四章之内）主责负担分配、合规证据、定义可追溯性、可观察性，以及受安全约束的核验。第七章把那套纪律**适用于**系统对齐认证记录；它**不**重述第四章第 **1** 至 **5** 节。
 > - **审计家园（不迁到此处）：** **Article XVI**（《审计、透明与独立核验》）、**Def.O1**（《透明、可审计性与核验》）与 **CJS-3.3**–**CJS-3.5** 主责审计底线与操作性用语。第七章运转一项特别大型的 SAC 审计过程，必须满足那些底线；它并不主责全部审计。
 > - **实施主责者：** 指定实施文件中的系统类处理、CS-5 与评议所过程细节必须与第七章保持一致，并且凡文本库已提供更严规则逻辑之处可以更严。
@@ -46,9 +46,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追溯关系</span></strong></summary>
 
-- **上游依据：**[序言——宪法责任主体登记](core_00_preamble.md#4-principles-definitions-and-rights)和[权限层级](core_05_band_integrative.md#authority-stack-and-internal-hierarchy)；[宪法四元](core_00_preamble.md#constitutional-tetrad)；[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)；[实质利害](core_00_preamble.md#material-stake)；[比例原则](../../core_05.035_band_accountability.md#proportionality)和[实质公平](../../core_05.055_band_participation.md#substantive-fairness)（第五章）；参与测量系列（*发声、可及性和争议路径*）；[第一章 §16 尽责管理深入论述](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)；[第一章 §12 系统性评估要求](core_01_a_values_principles.md#12-systemic-evaluation-requirement)（*原则层面的整体系统评估视角，不只看一个角落*）；第二章至第四章；[第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)（*规范定义*）；[第七章 §2 四席宪法底线](core_07_functional_independence_segregation_of_duties.md#2-four-seat-constitutional-requirement)；[系统对齐认证](../../core_05.040_band_continuity.md#system-alignment-certification)（第五章规范术语；非操作性简称 **SAC**）；[系统认证记录](../../core_05.040_band_continuity.md#system-certification-record)（第五章所定含义）。
+- **上游依据：**[序言——宪法责任主体登记](core_00_preamble.md#4-principles-definitions-and-rights)和[权限层级](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)；[宪法四元](core_00_preamble.md#constitutional-tetrad)；[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)；[实质利害](core_00_preamble.md#material-stake)；[比例原则](../../definitions/harm_and_proportionality.md#proportionality)和[实质公平](../../definitions/community_and_fairness.md#substantive-fairness)（第五章）；参与测量系列（*发声、可及性和争议路径*）；[第一章 §16 尽责管理深入论述](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)；[第一章 §12 系统性评估要求](core_01_a_values_principles.md#12-systemic-evaluation-requirement)（*原则层面的整体系统评估视角，不只看一个角落*）；第二章至第四章；[第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)（*规范定义*）；[第七章 §2 四席宪法底线](core_07_functional_independence_segregation_of_duties.md#2-four-seat-constitutional-requirement)；[系统对齐认证](../../core_05.040_band_continuity.md#system-alignment-certification)（第五章规范术语；非操作性简称 **SAC**）；[系统认证记录](../../core_05.040_band_continuity.md#system-certification-record)（第五章所定含义）。
 - **下游关联：**[§2](#2-system-class-evaluation)（*系统类别评估*）；[B部分 §9.1](../../core_09.005_system_alignment_certification_record_process.md#91-challenging-a-certification)（*对认证提出异议*）；类别档案、整体系统演练及各领域示例见[C部分](../../core_09.010_system_alignment_certification_illustrations.md)：[系统类别示例档案](../../core_09.010_system_alignment_certification_illustrations.md#illustrative-system-class-profiles-non-exhaustive)、[按系统类别进行整体系统应用的示例演练](../../core_09.010_system_alignment_certification_illustrations.md#illustrative-whole-system-application-by-system-class-non-exhaustive)、数据处理[§3.4.8](../../core_09.010_system_alignment_certification_illustrations.md#348-illustrative-data-handling-application-by-system-class-non-exhaustive)、生态足迹[§5.1.5](../../core_09.010_system_alignment_certification_illustrations.md#515-illustrative-ecological-footprint-application-by-system-class-non-exhaustive)、教育能力[§5.2.5](../../core_09.010_system_alignment_certification_illustrations.md#525-illustrative-educational-capability-application-by-system-class-non-exhaustive)、跨系统支持[§5.3.8](../../core_09.010_system_alignment_certification_illustrations.md#538-illustrative-cross-system-support-application-by-system-class-non-exhaustive)、不歧视[§5.4.5](../../core_09.010_system_alignment_certification_illustrations.md#545-illustrative-nondiscrimination-application-by-system-class-non-exhaustive)、无障碍[§5.5.6](../../core_09.010_system_alignment_certification_illustrations.md#556-illustrative-accessibility-application-by-system-class-non-exhaustive)和可信赖性[§5.6.5](../../core_09.010_system_alignment_certification_illustrations.md#565-illustrative-trustworthiness-application-by-system-class-non-exhaustive)；[§3](#3-whole-system-certification-evaluation)（*整体系统认证评估因素*）；[§3.4](#34-data-types-and-handling-evaluation)至[§5.6](#56-trustworthiness-and-system-reliance-integrity-evaluation)（*领域评估*）；[B部分 §6](../../core_09.005_system_alignment_certification_record_process.md#6-forum-process)（*监督顺序与争议链*）；[B部分 §6.1](../../core_09.005_system_alignment_certification_record_process.md#61-forum-supervision-and-component-roles)（*评议所组件的角色*）；[B部分 §8](../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record)（*系统认证记录内容*）；[B部分 §8.2](../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability)（*记录完整性*）；[B部分 §7](../../core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)（*重新开启与反规避*）；[B部分 §10](../../core_09.005_system_alignment_certification_record_process.md#10-relationship-to-standing)（*通往轨迹记录的桥梁*）；[第九章](core_08_standing_assessment.md)（*轨迹记录及经核验的输入门槛*）；[第十章](core_09_standing_integration.md)（*轨迹效果与整合*）；[第十二章](core_11_forum.md)（*评议所监督、认证、对齐认证与复核*）。
-- **配套阅读：**[corpus_systems.md](../../corpus_systems.md)，尤其是 **CS-3——系统分类与处理**、**CS-2——信息类型与处理**及 **CS-5**（*面向用户的能力界面*）；[corpus_forum.md](../../corpus_forum.md)，尤其是 **CF-5**（*路由、移交、认证与代表处理操作*）及 **CF-7**（*完整性保障、反俘获操作及防止自我裁判的支持*）；**第十六条**（*审计、透明度与独立核验*）及[可审计性](core_05_band_oversight.md#auditability)（*审计底线——SAC 是监督下一个特别庞大的审计流程，但不是唯一的审计归属处*）；**CJS-3.3**（*监督：可审计性与可重构性术语*）至**CJS-3.5**（*独立核验与主张完整性术语*）。
+- **配套阅读：**[corpus_systems.md](../../corpus_systems.md)，尤其是 **CS-3——系统分类与处理**、**CS-2——信息类型与处理**及 **CS-5**（*面向用户的能力界面*）；[corpus_forum.md](../../corpus_forum.md)，尤其是 **CF-5**（*路由、移交、认证与代表处理操作*）及 **CF-7**（*完整性保障、反俘获操作及防止自我裁判的支持*）；**第十六条**（*审计、透明度与独立核验*）及[可审计性](definitions/transparency_and_audit.md#auditability)（*审计底线——SAC 是监督下一个特别庞大的审计流程，但不是唯一的审计归属处*）；**CJS-3.3**（*监督：可审计性与可重构性术语*）至**CJS-3.5**（*独立核验与主张完整性术语*）。
 
 </details>
 
@@ -56,11 +56,11 @@
 
 *直白地说：如果某个系统确实关系到感知者的生活，认证就必须**合乎比例**——严格程度应与系统的实际影响、依赖程度和风险相称，而不能是一张千篇一律的检查表或盖章走过场。认证也必须**允许参与**：受影响的感知者和社群必须能够看到审查了什么、理解作出了什么决定，并在有错误时提出争议。评议所审查证据，将其记入认证记录，并按系统风险相称的时间表要求复查。A、B、C类适用完整流程，L类适用较轻流程。鼓励P类使用该流程；当其影响超出私人单元，或运营者声称符合宪法时，该流程即成为强制要求。*
 
-*认证不是人气分数、永久通行证，也不是绕过权利审查的办法。它是一项有时限、可提出争议的声明，说明目前对系统对齐情况所知为何。根据宪法四元的**监督**一环，监督要求审计。系统对齐认证是众多审计流程中一个特别庞大、利害重大的流程，而不是审计的唯一归属处（**第十六条**，[可审计性](core_05_band_oversight.md#auditability)）。*
+*认证不是人气分数、永久通行证，也不是绕过权利审查的办法。它是一项有时限、可提出争议的声明，说明目前对系统对齐情况所知为何。根据宪法四元的**监督**一环，监督要求审计。系统对齐认证是众多审计流程中一个特别庞大、利害重大的流程，而不是审计的唯一归属处（**第十六条**，[可审计性](definitions/transparency_and_audit.md#auditability)）。*
 
 **系统对齐认证**针对明确的范围和审查时间表回答一个问题：系统是否已充分证明其符合宪法，以支持认证、有条件认证、验证、再认证、继续依赖、部署或实质性解除条件？
 
-认证深度、记录负担、再认证频率、利益相关方审查和争议路径，必须依照[比例原则](../../core_05.035_band_accountability.md#proportionality)，随[实质利害](core_00_preamble.md#material-stake)相应调整：
+认证深度、记录负担、再认证频率、利益相关方审查和争议路径，必须依照[比例原则](../../definitions/harm_and_proportionality.md#proportionality)，随[实质利害](core_00_preamble.md#material-stake)相应调整：
 
 - 影响、依赖程度和风险较高的系统，需要更有力的证明、更清晰的记录和更可行的参与方式，包括实质可及性、利益相关方意见，以及与依赖系统者相称的争议途径。
 - 系统类别较低或适用范围有限，仍须诚实分类并提供相称保证；只要存在外部影响，就不能免除实质义务。
@@ -80,7 +80,7 @@
 - **问责**——缺陷、错误分类以及挫败底线的运营，应根据事实导向补救、附加条件、撤回，或提供轨迹记录输入；
 - **及时性**——审查和争议的时限应防止认证过时，同时确保仍可预防或扭转伤害。
 
-作为监督工具，认证是[可审计性](core_05_band_oversight.md#auditability)和**第十六条**（*审计、透明度与独立核验*）之下一个特别庞大的审计流程。它由评议所监督，涵盖多个领域，并授予状态。认证可以整合其他相关审计模式的结果，但不会吸收或取代它们。每种模式都保留自己的责任主体，责任主体列于审计流程所属文件的[相关审计模式责任方图](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map)：
+作为监督工具，认证是[可审计性](definitions/transparency_and_audit.md#auditability)和**第十六条**（*审计、透明度与独立核验*）之下一个特别庞大的审计流程。它由评议所监督，涵盖多个领域，并授予状态。认证可以整合其他相关审计模式的结果，但不会吸收或取代它们。每种模式都保留自己的责任主体，责任主体列于审计流程所属文件的[相关审计模式责任方图](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map)：
 
 - **CS-2**（*信息类型与处理*）下的系统数据类型记录审计；
 - **CS-3**（*系统分类机制*）下的系统分类记录审计；
@@ -209,7 +209,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
-- 上游：[§1](#1-purpose-and-role)（*目的与角色*）；整合性实质性（[实质性](core_05_band_oversight.md#materiality)）（*实质性*）；[宪法四元](core_00_preamble.md#constitutional-tetrad)；[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)；[实质影响](core_05_band_oversight.md#material-impact)、[依赖](../../core_05.040_band_continuity.md#dependency)、[风险](../../core_05.040_band_continuity.md#risk)、[系统边界](../../core_05.040_band_continuity.md#system-boundaries)和[章程](../../core_05.040_band_continuity.md)（第五章）；[第一章§12 系统性评估要求](core_01_a_values_principles.md#12-systemic-evaluation-requirement)；**第三条-A**（*生存*）和**第四条-A**（*分类控制准入时的权利底线交付*）；**第五条-A**（*依赖关系映射与资源流透明度*）和**第五条-B**（*认证限制对共享基础设施的依赖时的资源分配与依赖管理*）。
+- 上游：[§1](#1-purpose-and-role)（*目的与角色*）；整合性实质性（[实质性](definitions/materiality_and_scrutiny.md#materiality)）（*实质性*）；[宪法四元](core_00_preamble.md#constitutional-tetrad)；[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)；[实质影响](definitions/materiality_and_scrutiny.md#material-impact)、[依赖](../../core_05.040_band_continuity.md#dependency)、[风险](../../core_05.040_band_continuity.md#risk)、[系统边界](../../core_05.040_band_continuity.md#system-boundaries)和[章程](../../core_03.000_definitions_home.md#continuity-band)（第五章）；[第一章§12 系统性评估要求](core_01_a_values_principles.md#12-systemic-evaluation-requirement)；**第三条-A**（*生存*）和**第四条-A**（*分类控制准入时的权利底线交付*）；**第五条-A**（*依赖关系映射与资源流透明度*）和**第五条-B**（*认证限制对共享基础设施的依赖时的资源分配与依赖管理*）。
 - 下游：[§2.1](#21-how-system-class-scales-every-evaluation)（*按系统类别调整参与和比例性*）；[§2.2](#22-pilot-certification)（*试点认证*）；[C部分的系统类别档案与重新分类](../../core_09.010_system_alignment_certification_illustrations.md#illustrative-system-class-profiles-non-exhaustive)（*系统类别示例档案*）；[C部分的整体系统演练](../../core_09.010_system_alignment_certification_illustrations.md#illustrative-whole-system-application-by-system-class-non-exhaustive)（*按系统类别划分的整体系统实例*）；[§3.4.8](../../core_09.010_system_alignment_certification_illustrations.md#348-illustrative-data-handling-application-by-system-class-non-exhaustive)（*按系统类别划分的数据处理实例*）；[§5.1.5](../../core_09.010_system_alignment_certification_illustrations.md#515-illustrative-ecological-footprint-application-by-system-class-non-exhaustive)（*按系统类别划分的生态足迹实例*）；[§5.2.5](../../core_09.010_system_alignment_certification_illustrations.md#525-illustrative-educational-capability-application-by-system-class-non-exhaustive)（*按系统类别划分的教育能力实例*）；[§5.3.8](../../core_09.010_system_alignment_certification_illustrations.md#538-illustrative-cross-system-support-application-by-system-class-non-exhaustive)（*按系统类别划分的跨系统支持实例*）；[§5.4.5](../../core_09.010_system_alignment_certification_illustrations.md#545-illustrative-nondiscrimination-application-by-system-class-non-exhaustive)（*按系统类别划分的非歧视实例*）；[§5.5.6](../../core_09.010_system_alignment_certification_illustrations.md#556-illustrative-accessibility-application-by-system-class-non-exhaustive)（*按系统类别划分的无障碍实例*）；[§5.6.5](../../core_09.010_system_alignment_certification_illustrations.md#565-illustrative-trustworthiness-application-by-system-class-non-exhaustive)（*按系统类别划分的可信度实例*）；[§3.4](#34-data-types-and-handling-evaluation)（*联合数据处理评估*）；[§5.1](#51-ecological-footprint-evaluation)（*生态足迹评估*）；[§5.3](#53-proportionate-cross-system-support-evaluation)（*比例适当的跨系统支持评估*）；[B部分§8.2](../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability)（*记录完整性*）；[B部分§10](../../core_09.005_system_alignment_certification_record_process.md#10-relationship-to-standing)（*已核实输入门槛*）；[B部分§7](../../core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)（*分类漂移与重新分类触发条件*）。
 - 配合阅读：[系统分类记录](../../core_05.040_band_continuity.md#system-classification-record)；[corpus_systems.md](../../corpus_systems.md)，**CS-3 — 系统分类与处理**，包括**[CS-3 §3.5 重新分类要求](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)**（*触发条件、按系统类别调整的评估深度及SAC核验桥接*）和**[CS-3 §7](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-7-classification-governance-disclosure-and-challenge)**（*分类治理、披露与质疑*）——系统分类记录治理职责与SAC桥接；[CS-5 — 设计、测试、核验与部署](../../corpus_systems/cs_06.345_design_testing_verification_deployment.md)；[CJS-3.21 — 对抗鲁棒性与滥用抵御术语](../../corpus_joint_structure/cjs_05.130_continuity_operations.md#cjs-5130-21-continuity-adversarial-robustness-and-abuse-resistance-terms)（*回归与强化周期义务*）；[corpus_forum.md](../../corpus_forum.md)，**CF-7.2**（*宪法一致性认证与审查*）。
 
@@ -242,7 +242,7 @@ flowchart TB
   - 分类是否由系统的实际行为与影响决定，而非：
     - 声明的意图；
     - 名义范围；
-    - 单凭[章程](../../core_05.040_band_continuity.md)文本；或
+    - 单凭[章程](../../core_03.000_definitions_home.md#continuity-band)文本；或
     - 单凭自我描述；
   - 每当重大变化需要重新检查时，是否依照**[CS-3 §3.5 重新分类要求](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)**重新核查系统类别；以及
   - [系统分类记录](../../core_05.040_band_continuity.md#system-classification-record)是否显示当前条件下**适用的最高系统类别**。
@@ -312,7 +312,7 @@ flowchart TB
 
 #### 2.2 试点认证
 
-**[试点](../../core_05.040_band_continuity.md#pilot)**属于[上线运行](../../core_05.040_band_continuity.md#go-live)，因此在开始前需要单独认证，依据是[B部分§7 认证结果](../../core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)中的上线规则。
+**[试点](../../definitions/system_certification.md#pilot)**属于[上线运行](../../definitions/system_certification.md#go-live)，因此在开始前需要单独认证，依据是[B部分§7 认证结果](../../core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)中的上线规则。
 
 - 预期任何系统类别的系统在全面部署前都运行试点；未这样做的系统须记录原因。
 - 试点仍须如实分类，并完成所有触发条件适用的评估；其范围、参与群体和持续时间须写入记录。
@@ -329,7 +329,7 @@ flowchart TB
 
 - 上游：[第一章 §12 系统性评价要求](core_01_a_values_principles.md#12-systemic-evaluation-requirement)；繁盛测量族（《福祉、安全、伤害与生存底线通路》）；宪法绩效测量族（《宪法效率、可避免负担与生产能力》）；[宪法四元](core_00_preamble.md#constitutional-tetrad)；[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)；[实质利害](core_00_preamble.md#material-stake)；[§1 目的与角色](#1-purpose-and-role)。
 - 下游：[C 部分整系统走查](../../core_09_c_system_alignment_certification_illustrations.md#illustrative-whole-system-application-by-system-class-non-exhaustive)（《整系统示例走查》）；[§3.4](#34-data-types-and-handling-evaluation) 至 [§5.6](#56-trustworthiness-and-system-reliance-integrity-evaluation)（《领域评价》）；[C 部分系统类别画像](../../core_09_c_system_alignment_certification_illustrations.md#illustrative-system-class-profiles-non-exhaustive)（《系统类别示例画像》）；[B 部分 §8](core_07_b_system_alignment_certification_record_process.md#11-certification-record)（《记录内容》）；[B 部分 §8.2](core_07_b_system_alignment_certification_record_process.md#12-transparency-auditability-and-contestability)（《记录完整性》）；[B 部分 §6](core_07_b_system_alignment_certification_record_process.md#14-supervisory-sequence-and-contestability-chain)（《可质疑性链》）；[B 部分 §7](core_07_b_system_alignment_certification_record_process.md#16-reopening-drift-and-non-evasion)（《重开与反规避》）。
-- 一并阅读：[第一章 §16](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)、[§18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) 与 [§19](core_01_c_stewardship_capacity_principles.md#19-incentive-alignment-and-system-capture)；[第一章 §7.4 自愿终止、重大自我修改与退出权](core_01_a_values_principles.md#74-voluntary-discontinuation-and-exit-rights)；[第一章 §7.2 集会、集体组织与机构组建](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation)；**第十六条**（《审计、透明与独立核验》），凡审计、透明或独立核验的权利底线具有实质利害；延续测量族（[§3.1](#31-systemic-scope-and-risk-factors) — 韧性、可逆性与系统性风险）；[风险评价](../../core_05.040_band_continuity.md#risk-evaluation)；[风险披露](core_05_band_oversight.md#risk-disclosure)；[公共监督基线披露](core_05_band_oversight.md#public-oversight-baseline-disclosure)；参与测量族（[§4.1](#41-privacy-informational-joint-invocation) — 隐私与数据尽责管理）；问责测量族（[§3.3](#33-governance-incentive-and-contestability-discipline) — 激励对齐与市场可竞争性）；[系统边界](../../core_05.040_band_continuity.md#system-boundaries)；[章程](../../core_05.040_band_continuity.md)。
+- 一并阅读：[第一章 §16](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)、[§18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) 与 [§19](core_01_c_stewardship_capacity_principles.md#19-incentive-alignment-and-system-capture)；[第一章 §7.4 自愿终止、重大自我修改与退出权](core_01_a_values_principles.md#74-voluntary-discontinuation-and-exit-rights)；[第一章 §7.2 集会、集体组织与机构组建](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation)；**第十六条**（《审计、透明与独立核验》），凡审计、透明或独立核验的权利底线具有实质利害；延续测量族（[§3.1](#31-systemic-scope-and-risk-factors) — 韧性、可逆性与系统性风险）；[风险评价](../../core_05.040_band_continuity.md#risk-evaluation)；[风险披露](definitions/transparency_and_audit.md#risk-disclosure)；[公共监督基线披露](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)；参与测量族（[§4.1](#41-privacy-informational-joint-invocation) — 隐私与数据尽责管理）；问责测量族（[§3.3](#33-governance-incentive-and-contestability-discipline) — 激励对齐与市场可竞争性）；[系统边界](../../core_05.040_band_continuity.md#system-boundaries)；[章程](../../core_03.000_definitions_home.md#continuity-band)。
 - 子节：[§3.1](#31-systemic-scope-and-risk-factors) 至 [§3.4](#34-data-types-and-handling-evaluation)（《始终适用：系统性因素、时间跨度、治理以及数据类型与处理》）。第二阶段还包括[§4 相关时的评价](#4-evaluations-where-implicated)（《在相关时：隐私位置、退出权、集会与异议》）和[§5 权利底线与领域评价](#5-rights-floor-and-domain-evaluations)（《在触发时》）。
 
 </details>
@@ -368,14 +368,14 @@ flowchart TB
 - **聚合与规模效应**——大量小行动汇集时会发生什么变化；
 - **延迟、累积与概率性影响**——稍后才显现、逐步累积或取决于偶然性的伤害；
 - **对抗性条件与滥用可能性**——恶意行为者或可预见的滥用会如何利用系统；
-- **章程范围与功能边界**——治理[章程](../../core_05.040_band_continuity.md)（如存在或被要求）是否与观察到的[系统边界](../../core_05.040_band_continuity.md#system-boundaries)相符，所述范围是否低估了实质影响或依赖；
+- **章程范围与功能边界**——治理[章程](../../core_03.000_definitions_home.md#continuity-band)（如存在或被要求）是否与观察到的[系统边界](../../core_05.040_band_continuity.md#system-boundaries)相符，所述范围是否低估了实质影响或依赖；
 - **生态恢复能力**——系统是否可能在任何尺度损害任何自然生态系统的[生态恢复能力](../../core_05.040_band_continuity.md#ecological-recovery-capacity)，使其受损后无法再生；
 - **生存性风险**——可能在文明尺度威胁感知者生存的结果。
 
 **风险评价与披露衔接。** 若上述因素使系统性[风险](../../core_05.040_band_continuity.md#risk)纳入范围，认证必须核验第五章所规定的一对要求的两个方面——不得另行创设一种专名风险披露记录：
 
-- **[风险评价](../../core_05.040_band_continuity.md#risk-evaluation)**——是否确实在相关条件下（依赖、时间跨度，以及[对抗、扩展与遭利用的条件](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)）评价系统性风险，并按系统类别和[实质利害](core_00_preamble.md#material-stake)确定相称尺度；以及
-- **[风险披露](core_05_band_oversight.md#risk-disclosure)**——经评价的风险是否及时传达给需要了解它、以便理解、质疑并采取行动的感知者。
+- **[风险评价](../../core_05.040_band_continuity.md#risk-evaluation)**——是否确实在相关条件下（依赖、时间跨度，以及[对抗、扩展与遭利用的条件](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)）评价系统性风险，并按系统类别和[实质利害](core_00_preamble.md#material-stake)确定相称尺度；以及
+- **[风险披露](definitions/transparency_and_audit.md#risk-disclosure)**——经评价的风险是否及时传达给需要了解它、以便理解、质疑并采取行动的感知者。
 
 只做到其中一项即不合格：
 
@@ -385,7 +385,7 @@ flowchart TB
 **缺陷与失准。** 以下情形必须视为认证缺陷：
 
 - 将内部便笺、埋藏的附录、核对清单或事后陈述当作评价或披露；
-- 在[透明度](core_05_band_oversight.md#transparency)或[安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)要求时，未向需要了解的人披露已评价的系统性风险；或
+- 在[透明度](definitions/transparency_and_audit.md#transparency)或[安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)要求时，未向需要了解的人披露已评价的系统性风险；或
 - 在已知风险未记录、未披露、未处理的情况下，仍批准继续依赖该系统。
 
 其后果见[§7 认证结果](core_07_b_system_alignment_certification_record_process.md#16-reopening-drift-and-non-evasion)。
@@ -420,7 +420,7 @@ flowchart TB
 
 - 上游：[§3](#3-whole-system-certification-evaluation)（《整系统评价因素》）；[C 部分整系统走查](../../core_09_c_system_alignment_certification_illustrations.md#illustrative-whole-system-application-by-system-class-non-exhaustive)（《整系统示例走查》）；[B 部分 §8](core_07_b_system_alignment_certification_record_process.md#11-certification-record)（《记录内容》）；[§2](#2-system-class-evaluation)（《系统类别评价》）；监督测量族（《作为宪法测量的真相与认知完整性》）；[第十五条：信息圈完整性](../../core_06_rights_part_c.md#article-xv-info-sphere-integrity)；[第十六条：审计、透明与独立核验](../../core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)；[第七条：自我所有权](../../core_06_rights_part_b.md#article-vii-self-ownership)。
 - 下游：[§3.4.8](../../core_09_c_system_alignment_certification_illustrations.md#348-illustrative-data-handling-application-by-system-class-non-exhaustive)（《数据处理示例走查》）；[§5.1](#51-ecological-footprint-evaluation)与[§5.1.5](../../core_09_c_system_alignment_certification_illustrations.md#515-illustrative-ecological-footprint-application-by-system-class-non-exhaustive)（《生态足迹评价与走查》）；[B 部分 §8.2](core_07_b_system_alignment_certification_record_process.md#12-transparency-auditability-and-contestability)（《记录完整性》）；[B 部分 §10](core_07_b_system_alignment_certification_record_process.md#15-relationship-to-standing)（《经核验输入门槛》）；[B 部分 §7](core_07_b_system_alignment_certification_record_process.md#16-reopening-drift-and-non-evasion)（《重新分类与处理失准》）。
-- 一并阅读：[corpus_systems.md](../../corpus_systems.md)，**CS-2——信息类型与处理**（包括**[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)**（《重新分类与生命周期治理》）和**[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)**（《系统数据类型记录治理》））；[系统数据类型记录](../../core_05.040_band_continuity.md#system-data-types-record)；[公共监督基线披露](core_05_band_oversight.md#public-oversight-baseline-disclosure)；在具有实质相关性时适用的**CJS-3.18**（《数据保留与生命周期完整性条款》）、**CJS-3.21**（《对抗稳健性与滥用抵御条款》）和**CJS-3.17**（《互操作性、可移植性与退出完整性条款》）；涉及隐私位置时的[§4.1 隐私（信息）联合调用](#41-privacy-informational-joint-invocation)。
+- 一并阅读：[corpus_systems.md](../../corpus_systems.md)，**CS-2——信息类型与处理**（包括**[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)**（《重新分类与生命周期治理》）和**[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)**（《系统数据类型记录治理》））；[系统数据类型记录](../../core_05.040_band_continuity.md#system-data-types-record)；[公共监督基线披露](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)；在具有实质相关性时适用的**CJS-3.18**（《数据保留与生命周期完整性条款》）、**CJS-3.21**（《对抗稳健性与滥用抵御条款》）和**CJS-3.17**（《互操作性、可移植性与退出完整性条款》）；涉及隐私位置时的[§4.1 隐私（信息）联合调用](#41-privacy-informational-joint-invocation)。
 - 子节：[§3.4.1](#341-type-o-baseline-disclosure)（《O 类基线披露》）；[§3.4.2](#342-privacy-discipline)（《隐私纪律》）；[§3.4.3](#343-protective-storage-and-key-custody)（《保护性存储与密钥托管》）；[§3.4.4](#344-periodic-data-type-re-evaluation)（《定期重新评价数据类型》）；[§3.4.5](#345-system-class-scaled-infrastructure-assurance)（《按系统类别扩展的基础设施保障》）；[§3.4.6](#346-infrastructure-robustness-for-data)（《数据基础设施稳健性》）；[§3.4.7](#347-defects-and-misalignment)（《缺陷与失准》）；[§3.4.8](../../core_09_c_system_alignment_certification_illustrations.md#348-illustrative-data-handling-application-by-system-class-non-exhaustive)（《按系统类别划分的数据处理示例》）。
 
 </details>
@@ -446,9 +446,9 @@ flowchart TB
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 O 类基线披露
 
-若**[CS-2 A 部分 §7 O 类基线](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**适用，认证还必须核验已发布的[公共监督基线披露](core_05_band_oversight.md#public-oversight-baseline-disclosure)（**O 类**）涵盖**经认证的范围**；该范围应根据下列内容映射确定：
+若**[CS-2 A 部分 §7 O 类基线](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**适用，认证还必须核验已发布的[公共监督基线披露](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)（**O 类**）涵盖**经认证的范围**；该范围应根据下列内容映射确定：
 
-- 治理[章程](../../core_05.040_band_continuity.md)（或同等的已发布范围文件）；
+- 治理[章程](../../core_03.000_definitions_home.md#continuity-band)（或同等的已发布范围文件）；
 - 指定的系统类别；以及
 - 观察到的[系统边界](../../core_05.040_band_continuity.md#system-boundaries)。
 
@@ -461,7 +461,7 @@ flowchart TB
 
 认证必须使数据处理遵守以下隐私纪律：
 
-- *H、I、N、S 与 Y 类。* 对于**H 类**、**I 类**、**N 类**、**S 类**和**Y 类**数据，认证必须核验处理是否满足**CS-2**（《信息类型与处理》）中各类型指定的[隐私归属项](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)，包括[必要性](../../core_05.035_band_accountability.md#necessity)、[比例性](../../core_05.035_band_accountability.md#proportionality)、最小化，以及同意或其他充分授权。
+- *H、I、N、S 与 Y 类。* 对于**H 类**、**I 类**、**N 类**、**S 类**和**Y 类**数据，认证必须核验处理是否满足**CS-2**（《信息类型与处理》）中各类型指定的[隐私归属项](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)，包括[必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)、最小化，以及同意或其他充分授权。
 - *联合调用。* 若涉及多个隐私位置，[§4.1 隐私（信息）联合调用](#41-privacy-informational-joint-invocation)也适用。
 - *只有标签不够。* 类型标签正确本身并不能证明符合隐私要求。
 - *W、U 与 T 类作品。* 对于**W 类**、**U 类**和**T 类**作品，认证必须核验创作者的控制权受到尊重，包括：
@@ -559,7 +559,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
-- 一并阅读：第五章的[**Def.C3**（《隐私（信息）》——同级集群首项）](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)以及作为集群首项归属处的[隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational)；二者规定其含义。
+- 一并阅读：第五章的[**Def.C2**（《隐私（信息）》——同级集群首项）](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)以及作为集群首项归属处的[隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational)；二者规定其含义。
 
 </details>
 
@@ -569,7 +569,7 @@ flowchart TB
 
 当认证事项对第六章一个以上的隐私位置产生实质影响时，认证必须处理每个相关位置。仅依据一个位置结案并不充分。
 
-- *支持参与。*[隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational)使实质性的[参与](core_05_apex_participation_leg.md#participation-constitutional)成为可能。认证必须确认，支撑发声、审议、结社与质疑的隐私保护，不会因分段、跨情境推断或暴露压力而失效。
+- *支持参与。*[隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational)使实质性的[参与](definitions/apex_participation_leg.md#participation-constitutional)成为可能。认证必须确认，支撑发声、审议、结社与质疑的隐私保护，不会因分段、跨情境推断或暴露压力而失效。
 - *集群位置。* 分散的隐私保护涵盖**第七条-A**（《身体自我所有权》）、**第七条-B**（《心智自我所有权》）、**第九条**（《肖像、体验数据与发布权》）、**第十条-A**（《能动性与免受操纵的自由》）以及**第十四条-A**（《安全、情报与隐蔽权力限制》）。
 - *联合调用规则。* 若事项对多个位置产生实质影响，认证必须逐一涵盖这些位置；不得只经由一个位置处理事项，以便规避另一位置。
 - *不得通过跨情境推断放宽标准。* 集群每一成员在其自身范围内明示的标准均具有支配效力，不得通过引入另一成员较宽松的标准而放宽。
@@ -1049,7 +1049,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
-- 上游：[B 部分 §8](core_07_b_system_alignment_certification_record_process.md#11-certification-record)（*记录内容*）；[§2](#2-system-class-evaluation)（*系统类别评价*）；监督测量族系（*真理与认知完整性；作为宪法测量的可信度、信任弱化与误导性依赖*）；**Article XIII**（*可靠可信系统权*）；[可信度](../../core_05_band_continuity.md#trustworthiness)、[信任](../../core_05_band_continuity.md#trust)、[信任弱化与误导性依赖](../../core_05_band_continuity.md#trust-degradation-and-misleading-reliance)、[可质疑性](../../core_05_band_accountability.md#contestability)、[补救与修复](../../core_05_band_accountability.md#redress-and-remediation)、[激励对齐](../../core_05_band_integrative.md#incentive-alignment)、[可逆性](../../core_05_band_continuity.md#reversibility)、[实质性](../../core_05_band_oversight.md#materiality)、[依赖](../../core_05_band_continuity.md#dependency)及[风险](../../core_05_band_continuity.md#risk)（第五章）。
+- 上游：[B 部分 §8](core_07_b_system_alignment_certification_record_process.md#11-certification-record)（*记录内容*）；[§2](#2-system-class-evaluation)（*系统类别评价*）；监督测量族系（*真理与认知完整性；作为宪法测量的可信度、信任弱化与误导性依赖*）；**Article XIII**（*可靠可信系统权*）；[可信度](../../core_05_band_continuity.md#trustworthiness)、[信任](../../core_05_band_continuity.md#trust)、[信任弱化与误导性依赖](../../core_05_band_continuity.md#trust-degradation-and-misleading-reliance)、[可质疑性](../../core_05_band_accountability.md#contestability)、[补救与修复](../../core_05_band_accountability.md#redress-and-remediation)、[激励对齐](../../definitions/markets_incentives_innovation.md#incentive-alignment)、[可逆性](../../core_05_band_continuity.md#reversibility)、[实质性](../../core_05_band_oversight.md#materiality)、[依赖](../../core_05_band_continuity.md#dependency)及[风险](../../core_05_band_continuity.md#risk)（第五章）。
 - 下游：[§5.6.5](../../core_09_c_system_alignment_certification_illustrations.md#565-illustrative-trustworthiness-application-by-system-class-non-exhaustive)（*可信度示例走查*）；[B 部分 §8.2](core_07_b_system_alignment_certification_record_process.md#12-transparency-auditability-and-contestability)（*记录完整性*）；[B 部分 §10](core_07_b_system_alignment_certification_record_process.md#15-relationship-to-standing)（*经核实输入门*）；[B 部分 §7](core_07_b_system_alignment_certification_record_process.md#16-reopening-drift-and-non-evasion)（*虚假信任错位、反常激励错位与恢复完整性错位*）。
 - 一并阅读：**Article XIII-A**（*可靠性与可信基线*）、**Article XIII-B**（*补救与救济权*）及 **Article XVI**（*审计、透明与独立核验*）——质疑与审计权仍由这些条款主责；高自主系统实质性地介入治理或核验路径时的 **Article XIII-E**（*高自主系统与工具介导流程完整性*）；继续依赖系统会影响生存必需访问时的 **Article III-A**（*生存*）；[第一章 §6 信任](../../core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)与[第一章 §5 真理](../../core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)。
 - 子节：[§5.6.1](#561-materiality-trigger-and-governing-rules)（*实质性触发与主导规则*）；[§5.6.2](#562-evaluation-requirement)（*评价要求*）；[§5.6.3](#563-system-class-scaling-and-escalation)（*按系统类别调整与升级*）；[§5.6.4](#564-defects-and-misalignment)（*缺陷与错位*）；[§5.6.5](../../core_09_c_system_alignment_certification_illustrations.md#565-illustrative-trustworthiness-application-by-system-class-non-exhaustive)（*按系统类别应用可信度的示例*）。

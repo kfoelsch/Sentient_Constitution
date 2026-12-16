@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-J**. It was added on 2026-12-08.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-J**. It was added on 2026-12-08.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Research Evaluation Office*); [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 > **Read with:** [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), and [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
@@ -90,9 +90,9 @@
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): scientific claims relied on for public action are checked outside the control of their authors, sponsors, and prestige gatekeepers;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): evaluations, replications, and corrections stay on the public record, and the office scores its own past ratings against later evidence;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): any sentient may submit replications, null results, or critiques and challenge an evaluation;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): scientific claims relied on for public action are checked outside the control of their authors, sponsors, and prestige gatekeepers;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): evaluations, replications, and corrections stay on the public record, and the office scores its own past ratings against later evidence;
+    - [Participation](definitions/apex_participation_leg.md#participation): any sentient may submit replications, null results, or critiques and challenge an evaluation;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because durable decisions on health, ecology, technology, and safety depend on reliable, self-correcting knowledge;
 - Chapter Two principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
@@ -141,7 +141,7 @@ The Public Research Evaluation Office is an Independent Body and meets [Chapter 
 The office evaluates external scientific and empirical claims under these rules:
 
 - **Choosing and rating:**
-  - **Priority and triggers:** the office publishes clear, neutral priority rules focused on [Material Impact](subcore_03.085_band_oversight.md#material-impact) claims that are policy-relevant, safety-relevant, or dependency-relevant. Evaluations may be triggered by:
+  - **Priority and triggers:** the office publishes clear, neutral priority rules focused on [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) claims that are policy-relevant, safety-relevant, or dependency-relevant. Evaluations may be triggered by:
     - a public body, Independent Body, or forum proposing to rely on a claim for a materially consequential decision;
     - a request from one of these offices:
       - the [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*);

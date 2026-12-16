@@ -76,7 +76,7 @@
    - **第八章**贡献与违规记录按 §7 统一比例 LEQU 标尺测量、性格描述符与轨迹效果 — 经核实认定可以按[第八章 §3](core_08_standing_assessment.md#3-standing-record-operational-requirements)**打开、更新或更正**轨迹记录 — 或**在质疑时把一份坏记录搁置** — 当它们满足经核实输入门时；提交案件本身不是轨迹，评议所叙事不得替代第八章轨迹测量（[第八章 §3.6](core_08_standing_assessment.md#36-forum-boundary)）。
    - **第九章**轨迹效果与整合，凡本章指派评议所监督救济与排序之处。
    - **第十章**反宪法不当行为指定，凡该指定对第八章槽位 7–9 记录成为争点之处。
-   - 适用**第一至六章**与指定[文本库](core_05_band_integrative.md#corpus)实施层，作为那些争议所适用的规范。
+   - 适用**第一至六章**与指定[文本库](definitions/corpus_and_authority.md#corpus)实施层，作为那些争议所适用的规范。
 
 2. **系统对齐认证**（[第七章](core_07_a_system_alignment_certification_evaluation.md#chapter-seven-system-alignment-certification)）
    - 评议所监督的承认、附条件承认、核验、再核验、撤回及相关认证记录结果，按[第七章 B 部分](core_07_b_system_alignment_certification_record_process.md#chapter-seven-part-b-certification-record-and-process)。
@@ -91,7 +91,7 @@
 **评议所族系**是本文书**监督**那些轨道的首要制度。它们有别于已颁布规则的例行执行行政。
 
 <a id="dispute-sequencing"></a>
-**争议顺序。** 在已获授权系统、机构或有界决定域内部，普通争议先走已公布的[受影响方的系统参与](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster)质疑与正当程序路径。若该路径产出仍被争议的结果、缺失、被俘获，或不能合法给予所需救济，本章按**第 2 节**依首要利害路由该事项。**廉正**、**技术评议所领域**、**环境**与**宪法**在那是首要利害时是默认牵头族系 — 不是跳过顺序的例外。未完成的内部过程、穷尽标签，或主张内部审查未完成，不得拖延那些牵头、挪走其实体，或吃掉 **Article XXV-C**（《及时解决与反拖延底线》）时钟。当拖延会实质危及权利、证据、独立或实践恢复时，直接通路仍可用。
+**争议顺序。** 在已获授权系统、机构或有界决定域内部，普通争议先走已公布的[受影响方的系统参与](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)质疑与正当程序路径。若该路径产出仍被争议的结果、缺失、被俘获，或不能合法给予所需救济，本章按**第 2 节**依首要利害路由该事项。**廉正**、**技术评议所领域**、**环境**与**宪法**在那是首要利害时是默认牵头族系 — 不是跳过顺序的例外。未完成的内部过程、穷尽标签，或主张内部审查未完成，不得拖延那些牵头、挪走其实体，或吃掉 **Article XXV-C**（《及时解决与反拖延底线》）时钟。当拖延会实质危及权利、证据、独立或实践恢复时，直接通路仍可用。
 
 ```mermaid
 flowchart TD
@@ -359,7 +359,7 @@ flowchart TD
 
 - 上游：[§1](#1-purpose-and-role)（*宗旨、首要适用角色、问责要求、已公布门槛路由、细节非挪位、独立与审查期望*）；[§2](#2-default-venue-and-primary-stakes)（*默认场所表、首要利害检验、收件分诊、混合利害，以及及时可质疑的门槛通路*）；[§3](#3-transfer-consolidation-and-coordination)（*移送、合并与反自我裁判*）。
 - 下游：[§5](#5-escalation-and-certification)（*族系间升级；当操作与宪法利害合并时的认证；对齐裁定与一般学说*）；[§6](#6-timely-resolution-materiality-tiers-and-anti-delay-discipline)（*实质性层级与反拖延纪律*）；[§7](#7-forum-support-before-during-and-after-review)（*审查前、中、后的评议所支持*）。
-- 一并阅读：[序言 §3.1](core_00_preamble.md#31-using-measurements-in-governance)（*测量标准保管与治理桥*）；[corpus_forum.md](../../corpus_forum.md)（**CF-3**（《评议所形成 — 族系清单、标题灵活性与非压垮》）；**CF-7** 对齐裁定）；[corpus_institutions.md](../../corpus_institutions.md)（*机构职责与受监督范围语言，镜像于机构族系*）；[第五章 — 文本库](core_05_band_integrative.md#corpus)（*被纳入机构规则的实施文件指定与保管用语*）。
+- 一并阅读：[序言 §3.1](core_00_preamble.md#31-using-measurements-in-governance)（*测量标准保管与治理桥*）；[corpus_forum.md](../../corpus_forum.md)（**CF-3**（《评议所形成 — 族系清单、标题灵活性与非压垮》）；**CF-7** 对齐裁定）；[corpus_institutions.md](../../corpus_institutions.md)（*机构职责与受监督范围语言，镜像于机构族系*）；[第五章 — 文本库](definitions/corpus_and_authority.md#corpus)（*被纳入机构规则的实施文件指定与保管用语*）。
 - 第 4 节内：[§4.1](#41-sentient-forums)；[§4.2](#42-technical-forum-domains)；[§4.3](#43-institutional-forums)；[§4.4](#44-environment-forums)；[§4.5](#45-integrity-forums)；[§4.6](#46-constitutional-forums)；[§4.7](#47-provisional-implementation-operational-law)。
 
 </details>
@@ -454,7 +454,7 @@ flowchart TD
 **示例事项。** 本族系包括对下列事项的质疑：
 - 机构授权、被允许行动或被责成功能；
 - 已采纳文书下的受监督范围边界与分类；
-- [章程](../../core_05.040_band_continuity.md)范围、章程修正权威、章程–行为不匹配，或在章程范围之外运营；
+- [章程](../../core_03.000_definitions_home.md#continuity-band)范围、章程修正权威、章程–行为不匹配，或在章程范围之外运营；
 - **`corpus_institutions.md`** 与同源层下的机构职责合规与绩效；
 - 共享跨管辖或跨机构标准的本地执行；
 - 系统对齐程序中的机构授权与权利底线组件问题，凡机构是必要当事方或机构授权为首要之处。
@@ -484,7 +484,7 @@ flowchart TD
 - 可比**生态****实体**。
 - 这包括**第八章**测量、**第六章**权利底线执行或**第五章**（*生态完整性*、*环境先决条件*）依赖该项认定的**模式**或**系统性**生态失败。
 
-**代表性提交。** 其首要利害为[自然系统轨迹](../../core_05.055_band_participation.md#natural-systems-standing)或生态完整性的案件，可以由已公布代表 — 受影响共同体、原住民延续持有者或指定监护人 — 为生命支持系统自身利益打开。这不使该系统成为感知者。代表的任命、回避与公布住在 [`corpus_forum.md`](../../corpus_forum.md)（**CF-5**（《路由操作、移送、认证与代表性对待》）），且必须**实施，而非收窄**本底线。
+**代表性提交。** 其首要利害为[自然系统轨迹](../../definitions/sentience_and_personhood.md#natural-systems-standing)或生态完整性的案件，可以由已公布代表 — 受影响共同体、原住民延续持有者或指定监护人 — 为生命支持系统自身利益打开。这不使该系统成为感知者。代表的任命、回避与公布住在 [`corpus_forum.md`](../../corpus_forum.md)（**CF-5**（《路由操作、移送、认证与代表性对待》）），且必须**实施，而非收窄**本底线。
 
 **示例事项。** 本族系包括对下列事项的质疑：
 - 生态完整性或环境先决条件基线与违约；
@@ -687,7 +687,7 @@ flowchart TD
 
 - 任何有权族系可以签发为下列各项所必要的临时救济：
   - 防止迫近的不可逆伤害；
-  - 按[证据保全](core_05_band_oversight.md#evidence-preservation)保全证据；
+  - 按[证据保全](definitions/transparency_and_audit.md#evidence-preservation)保全证据；
   - 维持**生态恢复能力**；
   - 在路由、认证或技术审查**完成**时停止实质升级；或
   - 在**实体**待决期间保全**现状**。
@@ -790,7 +790,7 @@ flowchart TD
 - 上游：[Article XXV-C](core_06_rights_part_d.md)（*及时、高效且公正的底线*）；[README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)；[Article XIII-B](core_06_rights_part_c.md)（*质疑与救济通路*）；[Article XXIV-D](core_06_rights_part_d.md)（*延续纪律*）；[§5](#5-escalation-and-certification)（*升级与认证时钟与之交互*）。
 - 下游：[§7](#7-forum-support-before-during-and-after-review)（*检查、取证与跟进支持*）；[§5](#interim-protection)（*临时保护*）；[corpus_forum.md](../../corpus_forum.md)（**CF-11.3.1**（《目标窗口与时限底线》））；[corpus_institutions.md](../../corpus_institutions.md)（**CI-8**（《可及路径》））；[第八至十一章应用 vignettes](../../core_10.005_application_vignettes.md)；[Article XXIV-D](core_06_rights_part_d.md)（*与默认恢复质疑窗口相同的外限*）。
 - 四元腿：**及时性**（横断执行）；**参与**与**监督**（可及收件与已公布里程碑）。首要宗旨：**繁盛**与**延续**。
-- 一并阅读：及时性测量族（*及时解决以及反拖延与解决路径纪律*）；[实质性认定](core_05_band_oversight.md#materiality-determination)；[及时解决](../../core_05.035_band_accountability.md#timely-resolution-constitutional)；[解决路径俘获](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)；[宪法效率](../../core_05.040_band_continuity.md#constitutional-efficiency)。
+- 一并阅读：及时性测量族（*及时解决以及反拖延与解决路径纪律*）；[实质性认定](definitions/materiality_and_scrutiny.md#materiality-determination)；[及时解决](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)；[解决路径俘获](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)；[宪法效率](../../core_05.040_band_continuity.md#constitutional-efficiency)。
 - 尽责管理入口（非操作性）：有约束力的下一步声明：[操作性尽责管理声明（Article XXV-C）](core_06_rights_part_d.md)。支持性指针不得收窄它。
 
 </details>
@@ -798,9 +798,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [及时解决](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [实质性认定](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [解决路径俘获](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [及时解决](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [实质性认定](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [解决路径俘获](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [宪法效率](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -811,7 +811,7 @@ flowchart TD
 
 本节为评议所监督**第八至十一章**轨迹链实施 **Article XXV-C**（《及时解决与反拖延底线》）。已采纳文书必须**实施，而非收窄**本节或 **Article XXV-C**（《及时解决与反拖延底线》）。
 
-- **实质性层级：** 采纳者必须按[实质性认定](core_05_band_oversight.md#materiality-determination)把每一实质争议分类为五个层级之一（A/B/C/L/P），镜像 **CS-3** 中的系统分类字母，并适用下方默认窗口，除非**权利底线**紧急程度要求更窄窗口，或按 **Article XXIV-D**（《延续纪律》）授权有记载的延期：
+- **实质性层级：** 采纳者必须按[实质性认定](definitions/materiality_and_scrutiny.md#materiality-determination)把每一实质争议分类为五个层级之一（A/B/C/L/P），镜像 **CS-3** 中的系统分类字母，并适用下方默认窗口，除非**权利底线**紧急程度要求更窄窗口，或按 **Article XXIV-D**（《延续纪律》）授权有记载的延期：
   - **层级 A — 迫近或依赖脆弱的持续伤害，或最终高影响审查**
     - 伤害范围：
       - 拖延本身叠加损害的急性或持续伤害；
@@ -823,7 +823,7 @@ flowchart TD
       - 依赖不对称设置中的参与障碍伤害；
       - 最终第八章**违规轴 s = 7、8 或 9** 影响槽位审查；或
       - 适用处的相匹配**第十章**指定。
-    - 期望：合法**临时保护**必须在不等待完整实体的情况下可用；收件、确认与证据保全必须在**数日**内开始，而不是数周，除非[不可抗力](../../core_05.035_band_accountability.md#force-majeure-constitutional)或有记载的安全约束阻止。
+    - 期望：合法**临时保护**必须在不等待完整实体的情况下可用；收件、确认与证据保全必须在**数日**内开始，而不是数周，除非[不可抗力](../../definitions/accountability_and_redress.md#force-majeure-constitutional)或有记载的安全约束阻止。
   - **层级 B — 实质权利影响，非迫近**
     - 伤害范围：现在要紧的实质权利、轨迹或机构伤害，但尚非层级 A 紧急程度的急性持续伤害。
     - 例子：
@@ -855,7 +855,7 @@ flowchart TD
       - 不离开私人边界的 Class P 受控分歧。
     - 期望：最简程序路径；凡没有外部权利利害之处，正式评议所过程可以最小或被放弃；反博弈与反拖延规则仅在外部宪法利益被牵涉时适用。
 <a id="urgency-classification-and-time-scale"></a>
-- **紧急分类与时间尺度：** A/B/C/L/P 标签是该争议的紧急程度与实质性认定。[§5](#5-escalation-and-certification) 评议所族系升级、增加当事方、跨境协调或第十章案卷，**本身不**把事项移入不同紧急层级。那些事实可以在更长已公布时间尺度上拉长后期窗口（**问题 1** 至整合解决），只要收件、证据保全与任何被要求的**临时保护**保持在已分类层级的底线。用更慢层级的时钟替代该项认定即不合规。紧急标签本身改变之前，需要新的[实质性认定](core_05_band_oversight.md#materiality-determination) — 通常在伤害变为迫近，或最终第八章**违规轴 s = 7、8 或 9** 审查或相匹配**第十章**指定是利害时，**上调**到**层级 A**。
+- **紧急分类与时间尺度：** A/B/C/L/P 标签是该争议的紧急程度与实质性认定。[§5](#5-escalation-and-certification) 评议所族系升级、增加当事方、跨境协调或第十章案卷，**本身不**把事项移入不同紧急层级。那些事实可以在更长已公布时间尺度上拉长后期窗口（**问题 1** 至整合解决），只要收件、证据保全与任何被要求的**临时保护**保持在已分类层级的底线。用更慢层级的时钟替代该项认定即不合规。紧急标签本身改变之前，需要新的[实质性认定](definitions/materiality_and_scrutiny.md#materiality-determination) — 通常在伤害变为迫近，或最终第八章**违规轴 s = 7、8 或 9** 审查或相匹配**第十章**指定是利害时，**上调**到**层级 A**。
 - **流程链阶段里程碑：** 对经**第八至十一章**路由的争议，采纳者必须公布每一阶段感知者可及的默认窗口，按层级缩放。数字底线表住在 [CF-11.3.1](../../corpus_forum/cf_13.445_performance_backlog_publication_accessibility.md)，且必须落在本节外限之内：
   1. 评议所通路与收件；
   2. 证据保全；
@@ -877,7 +877,7 @@ flowchart TD
   - 设计来耗尽主张者的拖延制度；
   - 自我制造的拖延、程序叠层、评议所挑选，或用于在没有里程碑正当化的情况下延长解决的记录碎片化；
   - 把指控当作经核实轨迹输入以换取时间（[第八章 §3.1](core_08_standing_assessment.md#verified-inputs-for-standing)）；
-  - 通过拖延、不透明或解决者偏私的[解决路径俘获](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)；
+  - 通过拖延、不透明或解决者偏私的[解决路径俘获](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)；
   - 违背第一章 [§12.2 宪法效率](core_01_c_stewardship_capacity_principles.md) 的效率主张，它们：
     - 跳过事实核对；
     - 惩罚错误一方；

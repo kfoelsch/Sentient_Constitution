@@ -67,7 +67,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সন্ধান</span></strong></summary>
 
-- ঊর্ধ্ব: [অধ্যায় তেরো](#chapter-thirteen-non-regression-and-substantive-amendment-validity) খোলার তল তালিকা (অধ্যায় এক থেকে চার, দশ, এগারো); সমন্বিত সংজ্ঞা — [নিরাপত্তা (বন্ধন)](../../core_05_band_continuity.md#safety-constraint), [সত্য (সাংবিধানিক বন্ধন)](core_05_band_oversight.md#truth-constitutional-constraint), [জ্ঞানতাত্ত্বিক সততা](core_05_band_oversight.md#epistemic-integrity) ([সত্য ও জ্ঞানতাত্ত্বিক সততা](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster)-এর অধীনে প্রামাণিক O/M/A/C), [মর্যাদা ও সমান নৈতিক মর্যাদা](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [অর্থপূর্ণ কর্তৃত্ব](../../core_05_band_participation.md#meaningful-agency), এবং কার্যকরী পাঠে নামকৃত সংশ্লিষ্ট তল ([অধ্যায় পাঁচ সংজ্ঞা](core_05__definitions_home.md#chapter-five-foundational-definitions))।
+- ঊর্ধ্ব: [অধ্যায় তেরো](#chapter-thirteen-non-regression-and-substantive-amendment-validity) খোলার তল তালিকা (অধ্যায় এক থেকে চার, দশ, এগারো); সমন্বিত সংজ্ঞা — [নিরাপত্তা (বন্ধন)](../../core_05_band_continuity.md#safety-constraint), [সত্য (সাংবিধানিক বন্ধন)](definitions/truth_and_publication.md#truth-constitutional-constraint), [জ্ঞানতাত্ত্বিক সততা](definitions/truth_and_publication.md#epistemic-integrity) ([সত্য ও জ্ঞানতাত্ত্বিক সততা](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster)-এর অধীনে প্রামাণিক O/M/A/C), [মর্যাদা ও সমান নৈতিক মর্যাদা](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [অর্থপূর্ণ কর্তৃত্ব](../../core_05_band_participation.md#meaningful-agency), এবং কার্যকরী পাঠে নামকৃত সংশ্লিষ্ট তল ([অধ্যায় পাঁচ সংজ্ঞা](core_05__definitions_home.md#chapter-five-foundational-definitions))।
 - অধঃ: [§2](#2-test-1-substantive-non-regression-validity) পরীক্ষা 1 তালিকা; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) এড়ানো-নিরোধ ও প্রেরণ ট্রিগার।
 - সঙ্গে পড়ুন: অধিকার-তলের বিস্তারের জন্য [অধ্যায় ছয়](core_06_rights_part_a.md#chapter-six-foundational-rights); সম্ভাব্য পরোক্ষ সংকোচন ভেক্টর হিসেবে যাচাই, প্রস্থিতি ফটক ও পর্যবেক্ষণযোগ্যতার জন্য [অধ্যায় দুই থেকে চার](core_02_definition_structure.md)।
 
@@ -160,7 +160,7 @@
 
 - ঊর্ধ্ব: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) শুধু-প্রেরণ শৃঙ্খলা; [অধ্যায় আট](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) ও [অধ্যায় দশ](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) প্রামাণিক মালিক।
 - অধঃ: [অধ্যায় পনেরো §12](../../core_17_amendment_ratification.md#12-layer-scope) প্রতিবিম্বিত পদ্ধতি-স্তর শৃঙ্খলা; পর্যালোচনা নিষ্পাদন যন্ত্রপাতির বাস্তবায়ন পাঠ।
-- সঙ্গে পড়ুন: [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](core_05_band_integrative.md#owner-non-relocation) এবং [প্রস্তাবনা — ধনাত্মক স্বত্বাধিকারী পঞ্জি](core_00_preamble.md#4-principles-definitions-and-rights); পরিবর্তন-পথ ও অন্তর্ভুক্তির উপর [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); স্লট-শ্রেণিবিন্যাস শ্রেণিবিন্যাস নকল করে না এমন বৈধতা পরীক্ষার জন্য [অধ্যায় পনেরো](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity)।
+- সঙ্গে পড়ুন: [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#owner-non-relocation) এবং [প্রস্তাবনা — ধনাত্মক স্বত্বাধিকারী পঞ্জি](core_00_preamble.md#4-principles-definitions-and-rights); পরিবর্তন-পথ ও অন্তর্ভুক্তির উপর [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); স্লট-শ্রেণিবিন্যাস শ্রেণিবিন্যাস নকল করে না এমন বৈধতা পরীক্ষার জন্য [অধ্যায় পনেরো](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity)।
 
 </details>
 
@@ -171,14 +171,14 @@
 এই অধ্যায় তাৎক্ষণিক বৈধতা-সুরক্ষা নিয়ন্ত্রণ আরোপ করতে পারে। সেই নিয়ন্ত্রণে অন্তর্ভুক্ত:
 - উচ্চতর পর্যালোচনা;
 - যেখানে বস্তুগতভাবে প্রয়োজন অস্থায়ী স্থগিতাদেশ;
-- [প্রমাণ সংরক্ষণ](core_05_band_oversight.md#evidence-preservation); এবং
+- [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#evidence-preservation); এবং
 - সংশোধন প্রকাশ।
 
-[কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](core_05_band_integrative.md#owner-non-relocation)-এর অধীনে এই অধ্যায় অন্য সাংবিধানিক মালিক স্তরের কর্তব্য গ্রাস, পুনর্লিখন বা স্থানান্তর করতে পারে না — চূড়ান্ত অবৈধ-কাজ শ্রেণিবিন্যাস, নিষেধ শ্রেণিবিন্যাস, প্রস্থিতি পরিমাপ, নিষ্পত্তি কর্মপ্রবাহ, বা যথাক্রমে অধ্যায় আট, দশ, এগারো ও পনেরোর মালিকানাধীন পদ্ধতিগত সংশোধন বৈধতা সহ। এই অধ্যায় বা **অধ্যায় পনেরো**-তে স্লট-স্বাদ বা শ্রেণিবিন্যাস-স্বাদের ভাষা শুধু প্রামাণিক মালিকের দিকে রাউটিংয়ের **ট্রিগার বা প্রেরণ হিউরিস্টিক** হিসেবে চলে এবং চূড়ান্ত অবৈধ-কাজ শ্রেণিবিন্যাসের জন্য **অ-প্রামাণিক**।
+[কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#owner-non-relocation)-এর অধীনে এই অধ্যায় অন্য সাংবিধানিক মালিক স্তরের কর্তব্য গ্রাস, পুনর্লিখন বা স্থানান্তর করতে পারে না — চূড়ান্ত অবৈধ-কাজ শ্রেণিবিন্যাস, নিষেধ শ্রেণিবিন্যাস, প্রস্থিতি পরিমাপ, নিষ্পত্তি কর্মপ্রবাহ, বা যথাক্রমে অধ্যায় আট, দশ, এগারো ও পনেরোর মালিকানাধীন পদ্ধতিগত সংশোধন বৈধতা সহ। এই অধ্যায় বা **অধ্যায় পনেরো**-তে স্লট-স্বাদ বা শ্রেণিবিন্যাস-স্বাদের ভাষা শুধু প্রামাণিক মালিকের দিকে রাউটিংয়ের **ট্রিগার বা প্রেরণ হিউরিস্টিক** হিসেবে চলে এবং চূড়ান্ত অবৈধ-কাজ শ্রেণিবিন্যাসের জন্য **অ-প্রামাণিক**।
 
 অন্য মালিক স্তর থেকে নিষ্পত্তি কর্মপ্রবাহ, নিষেধ যন্ত্রপাতি, বা শ্রেণিবিন্যাস সারবস্তু **অধ্যায় তেরো** বা **অধ্যায় পনেরো**-তে আমদানি করা স্তর-আড়াআড়ি বিচ্যুতি — সরাসরি পাঠ হিসেবে, পাঠক-নির্দেশনাকে কার্যকরী ফল দেওয়া হিসেবে, বা পর্যালোচনা-ট্রিগার ভাষা থেকে অনুমান হিসেবে — এই ধারার অধীনে **অনুপালনহীন**।
 
-ভবিষ্যৎ সংযোজন যে অবৈধ-কাজ-স্বাদ, নিষেধ-স্বাদ, বা শ্রেণিবিন্যাস-স্বাদের ভাষা ছোঁয়, তাতে [প্রস্তাবনা — ধনাত্মক স্বত্বাধিকারী পঞ্জি](core_00_preamble.md#4-principles-definitions-and-rights)-তে প্রামাণিক মালিক ঘরের স্পষ্ট অ-স্থানান্তর পয়েন্টার থাকতে হয়, [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](core_05_band_integrative.md#owner-non-relocation)-এর সঙ্গে পড়া।
+ভবিষ্যৎ সংযোজন যে অবৈধ-কাজ-স্বাদ, নিষেধ-স্বাদ, বা শ্রেণিবিন্যাস-স্বাদের ভাষা ছোঁয়, তাতে [প্রস্তাবনা — ধনাত্মক স্বত্বাধিকারী পঞ্জি](core_00_preamble.md#4-principles-definitions-and-rights)-তে প্রামাণিক মালিক ঘরের স্পষ্ট অ-স্থানান্তর পয়েন্টার থাকতে হয়, [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#owner-non-relocation)-এর সঙ্গে পড়া।
 
 <details>
 <summary><strong><span style="color: #2563eb;">পাঠক নির্দেশনা (অ-কার্যকরী): অধ্যায় তেরোর স্তর রাউটিং সূচি</span></strong></summary>

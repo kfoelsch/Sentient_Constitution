@@ -40,11 +40,11 @@
 
 **第一の問い：** 次のいずれかが公然と、またはひそかに報われず、あるいは罰せられるなら、システムはこの問いに失敗する：
 
-- 善意で問題を報告すること（[保護される報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)）
+- 善意で問題を報告すること（[保護される報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)）
 - 決定に異議を唱えること
 - 不正への加担を拒むこと（[第一章 §17.5 抵抗する義務](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）
 
-罰には、脇へ追いやること、報復（[保護報告への報復とアクセス妨害](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)）、または疲弊させることがある。
+罰には、脇へ追いやること、報復（[保護報告への報復とアクセス妨害](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)）、または疲弊させることがある。
 
 **第二の問い：** 次のいずれかが公然と、またはひそかに利益をもたらすなら、システムはこの問いに失敗する：
 
@@ -61,7 +61,7 @@
 
 この問いは、システムが何に報い、何を罰するかを決めるすべての者を拘束する。賃金、昇進、アクセス、目標、評価を定める運営者、制度、管理者を含む。また、AIを訓練または最適化するシステムの設計者も含む。その目的関数とフィードバックシグナルは、まさにこの意味で報酬だからである。人間とAIの管理者は同じ基準に従う（[第一章 §17.1 共同管理基準](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)）。
 
-第一章は、この問いをインセンティブの規則にする：[第一章 §19.1.1 インセンティブがすべきこと](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do)が第一の問いを支え、[第一章 §19.1.2 インセンティブがしてはならないこと](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do)が第二の問いを支える。誰かの主張を信じるのでなく、実際に何が起きるかを確かめて答える。[インセンティブ整合](core_05_band_integrative.md#incentive-alignment)と[代替指標の乖離](core_05_band_oversight.md#proxy-divergence)が方法を示し、[**実質的利害**](#material-stake)が調査の深さを決める。第一節の四つの義務が、回答の誠実さを保つ。
+第一章は、この問いをインセンティブの規則にする：[第一章 §19.1.1 インセンティブがすべきこと](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do)が第一の問いを支え、[第一章 §19.1.2 インセンティブがしてはならないこと](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do)が第二の問いを支える。誰かの主張を信じるのでなく、実際に何が起きるかを確かめて答える。[インセンティブ整合](definitions/markets_incentives_innovation.md#incentive-alignment)と[代替指標の乖離](definitions/materiality_and_scrutiny.md#proxy-divergence)が方法を示し、[**実質的利害**](#material-stake)が調査の深さを決める。第一節の四つの義務が、回答の誠実さを保つ。
 
 ### 1. モデル
 
@@ -79,7 +79,7 @@
 - <a id="flourishing"></a>**繁栄** — 真理、安全、信頼可能性、意味ある行為主体性を通じて持続する感知者の福祉
 - <a id="continuity"></a>**継続** — 長い時間地平の安定、持続可能性、回復力、生態的福祉
 
-これらの目的は、つねにこの憲法が定める交渉不能の原則制約と権利保護の内側で、ともに追求されなければならない。[**憲法四元**](#constitutional-tetrad)は、その追求がどのように正当性を保つかを統治する。[**実質的利害**](#material-stake)に応じて尺度を合わせた**参加**、**監督**、**説明責任**、**適時性**である。四元の各脚と憲法上の目的の拘束力ある定義は第五章にある。[参加](core_05_apex_participation_leg.md#participation-constitutional)、[監督](core_05_apex_oversight_leg.md#oversight-constitutional)、[説明責任](core_05_apex_accountability_leg.md#accountability)、[適時性](core_05_apex_timeliness_leg.md#timeliness-constitutional)、[繁栄](core_05_apex_flourishing_aim.md#flourishing-constitutional)、[継続](core_05_apex_continuity_aim.md#continuity-aim-constitutional)。
+これらの目的は、つねにこの憲法が定める交渉不能の原則制約と権利保護の内側で、ともに追求されなければならない。[**憲法四元**](#constitutional-tetrad)は、その追求がどのように正当性を保つかを統治する。[**実質的利害**](#material-stake)に応じて尺度を合わせた**参加**、**監督**、**説明責任**、**適時性**である。四元の各脚と憲法上の目的の拘束力ある定義は第五章にある。[参加](definitions/apex_participation_leg.md#participation-constitutional)、[監督](definitions/apex_oversight_leg.md#oversight-constitutional)、[説明責任](definitions/apex_accountability_leg.md#accountability)、[適時性](definitions/apex_timeliness_leg.md#timeliness-constitutional)、[繁栄](definitions/apex_flourishing_aim.md#flourishing-constitutional)、[継続](definitions/apex_continuity_aim.md#continuity-aim-constitutional)。
 
 <a id="2-measurements-overview"></a>
 
@@ -94,19 +94,19 @@
 
 この憲法における測定は、システムが主張することではなく、実際に行うことに[**二つの根本的な問い**](#two-fundamental-questions)を投げかける。測定は点数のための点数ではない — 感知者の福祉と地球の生態的健全性に沿った、持続可能で、回復力があり、思いやりのある成果を確保するための道具である。その義務は[二つの憲法上の目的](#two-constitutional-aims)を通じて拘束力を持つ。**繁栄**と**継続**である。
 
-測定は、それらの目的と、この憲法が定める権利保護へとたどれるままでなければならない。生の処理量、稼働率、人員数、収益、遅延、その他都合のよい代替指標は、[代替指標の乖離](core_05_band_oversight.md#proxy-divergence)が予見できるところでは、憲法上の実績の代わりにはならない。
+測定は、それらの目的と、この憲法が定める権利保護へとたどれるままでなければならない。生の処理量、稼働率、人員数、収益、遅延、その他都合のよい代替指標は、[代替指標の乖離](definitions/materiality_and_scrutiny.md#proxy-divergence)が予見できるところでは、憲法上の実績の代わりにはならない。
 
 以下の概観は、[二つの憲法上の目的](#two-constitutional-aims)と[憲法四元](#constitutional-tetrad)に対応づけた測定**カテゴリー**を列挙する。各カテゴリーには平たい言葉の問いが一つと、指名された**下位カテゴリー**がある。各カテゴリーは、その**第五章の測定ファミリーの本拠** — ファミリー表、憲法上の用法、定義の経路が住むところ — へリンクし、各下位カテゴリーは第五章の典範定義へリンクする。**実質性**は、別の測定カテゴリーではない。下記の各カテゴリーがどれだけ強く適用されるかを、[**実質的利害**](#material-stake) — どれだけの影響、依存、リスクが関わるか — に基づいて定める。**憲法上の実績**は横断的である — 両目的に対して手段となる。下記の各カテゴリーから典範の本拠をたどるには、[第五章の測定クロスウォーク](core_05__definitions_home.md#chapter-five-measurement-crosswalk)を用いる。
 
 | カテゴリー | 平たい問い | 下位カテゴリー |
 |---|---|---|
-| **[繁栄](core_05_apex_flourishing_aim.md#flourishing-measurement-family)** | 感知者は実際に、生命、安全、必需品への通路において支えられているか。 | [福祉](../../core_05.040_band_continuity.md#wellbeing) · [安全、危害、リスク](../../core_05.040_band_continuity.md#safety-constraint) · [生存の床への通路](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
-| **[継続](core_05_apex_continuity_aim.md#continuity-measurement-family)** | 感知者とシステムは、生態的に、信頼できるように、失敗を越えて持ちこたえられるか。 | [生態的足跡と環境的前提条件](../../core_05.040_band_continuity.md#ecological-footprint) · [回復力、可逆性、システム的リスク](../../core_05.040_band_continuity.md#reversibility-constitutional) · [依存と資源の流れ](../../core_05.040_band_continuity.md#dependency) · [システム横断の支援](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[参加](core_05_apex_participation_leg.md#participation-measurement-family)** | 影響を受ける感知者は公正に関われるか — 声、通路、学習、プライバシー。 | [公正、通路、行為主体性](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [プライバシーとデータの責務ある管理](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
-| **[監督](core_05_apex_oversight_leg.md#oversight-measurement-family)** | 感知者は、システムが表すものを見て、検証し、依拠できるか。 | [真理と認識的誠実性](core_05_band_oversight.md#truth-constitutional-constraint) · [信頼可能性](../../core_05.040_band_continuity.md#trustworthiness) |
-| **[説明責任](core_05_apex_accountability_leg.md#accountability-measurement-family)** | 報酬構造、市場支配力、応答義務は、義務を実際のものに保っているか。 | [誘因整合と代替指標の誠実性](core_05_band_integrative.md#incentive-alignment) · [市場構造と争訟可能性](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[適時性](core_05_apex_timeliness_leg.md#timeliness-measurement-family)** | 紛争、是正、修復は、救済がまだ意味を持つあいだに解決されるか。 | [適時解決](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [遅延防止と解決経路の規律](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) |
-| **[憲法上の実績](core_05_band_performance.md#performance-measurement-family)** | 憲法上の成果は、無意味な浪費なしに効率よく届けられるか。 | [憲法上の効率](../../core_05.040_band_continuity.md#constitutional-efficiency) · [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [生産能力](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
+| **[繁栄](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | 感知者は実際に、生命、安全、必需品への通路において支えられているか。 | [福祉](../../core_05.040_band_continuity.md#wellbeing) · [安全、危害、リスク](../../core_05.040_band_continuity.md#safety-constraint) · [生存の床への通路](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
+| **[継続](definitions/apex_continuity_aim.md#continuity-measurement-family)** | 感知者とシステムは、生態的に、信頼できるように、失敗を越えて持ちこたえられるか。 | [生態的足跡と環境的前提条件](../../core_05.040_band_continuity.md#ecological-footprint) · [回復力、可逆性、システム的リスク](../../core_05.040_band_continuity.md#reversibility-constitutional) · [依存と資源の流れ](../../core_05.040_band_continuity.md#dependency) · [システム横断の支援](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
+| **[参加](definitions/apex_participation_leg.md#participation-measurement-family)** | 影響を受ける感知者は公正に関われるか — 声、通路、学習、プライバシー。 | [公正、通路、行為主体性](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [プライバシーとデータの責務ある管理](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[監督](definitions/apex_oversight_leg.md#oversight-measurement-family)** | 感知者は、システムが表すものを見て、検証し、依拠できるか。 | [真理と認識的誠実性](definitions/truth_and_publication.md#truth-constitutional-constraint) · [信頼可能性](../../core_05.040_band_continuity.md#trustworthiness) |
+| **[説明責任](definitions/apex_accountability_leg.md#accountability-measurement-family)** | 報酬構造、市場支配力、応答義務は、義務を実際のものに保っているか。 | [誘因整合と代替指標の誠実性](definitions/markets_incentives_innovation.md#incentive-alignment) · [市場構造と争訟可能性](../../core_05.035_band_accountability.md#market-structure-constitutional) |
+| **[適時性](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | 紛争、是正、修復は、救済がまだ意味を持つあいだに解決されるか。 | [適時解決](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [遅延防止と解決経路の規律](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[憲法上の実績](definitions/apex_constitutional_performance.md#performance-measurement-family)** | 憲法上の成果は、無意味な浪費なしに効率よく届けられるか。 | [憲法上の効率](../../core_05.040_band_continuity.md#constitutional-efficiency) · [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [生産能力](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 これらの測定カテゴリーは、何が大切かを示す — しかしそれだけでは、すべての数字、資金公式、インタフェース規則、配慮の一覧、技術指標、評価設計を定めない。特定の章または採択された文書が明示的に要求するときにのみ、拘束力を持つ。
 
@@ -138,7 +138,7 @@
 - **スタンディング記録**（[第十一章](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)）— 行為や害が憲法上重要な場合、検証済みの事実を貢献または違反の正式な事件記録に記載する。噂や評判だけでは不十分。
 - **是正と救済**（[第十三章 §5.1（*救済と是正*）](../../core_13.000_standing_integration.md#51-remedy-and-correction)）— 根本的な失敗を正し、被害を受けた者に相応の承認、修復、回復、または補償を行う。
 - **フォーラム審査**（[第十五章](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture)）
-  - すでに授権されたシステムの内部の通常の紛争は、まず公表された[影響を受ける側のシステム参加](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster)の異議経路を用いる
+  - すでに授権されたシステムの内部の通常の紛争は、まず公表された[影響を受ける側のシステム参加](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)の異議経路を用いる
   - その経路がなお争われている、欠けている、捕捉されている、または救済を与えられない場合、第一次利害に従って監督されたフォーラムへ経路づける
   - それらのフォーラムは、**第 XXV-C 条**（《適時解決と遅延防止の床》）のもとで、証拠、適法な移送、適時の時計を支える
 
@@ -149,21 +149,21 @@
 
 私たちの憲法のもとで[**憲法四元**](#constitutional-tetrad)を果たす統治には、関連するが異なる二つの層がある。
 
-- [**憲法契約層**](core_05_band_integrative.md#constitutional-contract-layer)は、統治権限そのものの授権を統治する — 誰が統治してよいか、どの正当性の仕組みにより、どの範囲と持続する条件のもとでか。
-- [**影響を受ける側のシステム参加**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster)は、すでに授権されたシステム、制度、有界な決定領域によって実質的に影響を受ける感知者に対して負う参加、代表、争訟可能性、[適正手続](../../core_05.035_band_accountability.md#due-process-constitutional)を統治する。
+- [**憲法契約層**](definitions/corpus_and_authority.md#constitutional-contract-layer)は、統治権限そのものの授権を統治する — 誰が統治してよいか、どの正当性の仕組みにより、どの範囲と持続する条件のもとでか。
+- [**影響を受ける側のシステム参加**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)は、すでに授権されたシステム、制度、有界な決定領域によって実質的に影響を受ける感知者に対して負う参加、代表、争訟可能性、[適正手続](../../definitions/accountability_and_redress.md#due-process-constitutional)を統治する。
 
 これらの層は実務では重なりうる。その重なりは、それらを一つに潰さない。すでに授権されたシステムにおける影響を受ける側の参加は、憲法上の授権の代わりではない。公表された異議経路、参加投票、信頼得点は、それ自体では誰が統治してよいかを決めない。
 
 参加の層における争訟可能性は、すでに権限が付与されたシステム内の紛争に関する通常の第一歩である。影響を受けるセンティエントは、まず公表された異議申立て経路を使う。独立した[フォーラム審査](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture)はその経路に取って代わらず、経路もまた、なお争われている、欠落または掌握されている、あるいは必要な救済を与えられない場合にフォーラム審査に取って代わらない。[紛争処理の順序](../../core_15.000_forum.md#dispute-sequencing)は、いつフォーラムへの経路づけに移るかを第十五章に定める。
 
-憲法上の授権も、[影響を受ける側のシステム参加](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster)層のもとで負う義務を消さない。それらの義務には、すでに授権されたシステム、制度、有界な決定領域によって実質的に影響を受ける感知者に対する参加、代表、[争訟可能性](../../core_05.035_band_accountability.md#contestability)、[適正手続](../../core_05.035_band_accountability.md#due-process-constitutional)がなお含まれる。
+憲法上の授権も、[影響を受ける側のシステム参加](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)層のもとで負う義務を消さない。それらの義務には、すでに授権されたシステム、制度、有界な決定領域によって実質的に影響を受ける感知者に対する参加、代表、[争訟可能性](../../definitions/accountability_and_redress.md#contestability)、[適正手続](../../definitions/accountability_and_redress.md#due-process-constitutional)がなお含まれる。
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. 原則、定義、権利
 
 *平たい言葉で言えば：第一から第六章は価値、語の組み立てと点検の仕方、辞書、権利の床を所管する。後の章はそれらの本拠を尊重しなければならず、静かに動かしてはならない。*
 
-第 **4 から 7** 節は、この憲法の**積極的所管登録**である。各ブロックは、その章（または付属コーパス）が所管する実質領域と、それが産出するものを名指しする。拘束力ある一行の所管主張は、各番号付き章の冒頭にも現れる。他の層は所管者を指してよい — 静かに書き換えてはならず、移してもならない。その不移転の規律は、[権限スタックと内部階層](core_05_band_integrative.md#authority-stack)のもとにある。
+第 **4 から 7** 節は、この憲法の**積極的所管登録**である。各ブロックは、その章（または付属コーパス）が所管する実質領域と、それが産出するものを名指しする。拘束力ある一行の所管主張は、各番号付き章の冒頭にも現れる。他の層は所管者を指してよい — 静かに書き換えてはならず、移してもならない。その不移転の規律は、[権限スタックと内部階層](definitions/corpus_and_authority.md#authority-stack)のもとにある。
 
 第 **一から六** 章は、後のすべてが尊重しなければならない価値、語彙、検証の仕組み、権利の床を供給する — 第 5 節の[主要な実務プロセスパイプライン](#5-key-practical-process-pipelines)、第 6 節の統治と変更経路の章、第 7 節の[付属実施コーパス](#7-companion-implementation-corpus)を含む。
 
@@ -191,7 +191,7 @@
 
 **第五章 — 基礎定義**（[`core_05__definitions_home.md`](core_05__definitions_home.md#chapter-five-foundational-definitions)）
 
-- **その職掌：** 典範の定義スタックを供給する — 監督、参加、説明責任、継続、統合の帯 — 加えて[権限スタックと内部階層](core_05_band_integrative.md#authority-stack)、[コーパス](core_05_band_integrative.md#corpus)、関連する境界規則。
+- **その職掌：** 典範の定義スタックを供給する — 監督、参加、説明責任、継続、統合の帯 — 加えて[権限スタックと内部階層](definitions/corpus_and_authority.md#authority-stack)、[コーパス](definitions/corpus_and_authority.md#corpus)、関連する境界規則。
 - **その産出：** 解釈、監査、裁定のための精密な憲法語彙。それは**定義スタック**であり、権利の床ではない。拘束力ある権利は第六章にある。文書全体の所管領域の経路づけは、本前文の登録（第 4–7 節）にある。
 
 **第六章 — 基礎権利**（[A部](core_06_rights_part_a.md) · [B部](core_06_rights_part_b.md) · [C部](core_06_rights_part_c.md) · [D部](core_06_rights_part_d.md)）
@@ -256,7 +256,7 @@
   - 事項がどう移送され、または併合されるか
   - 自己裁定禁止の規則が、捕捉されたフォーラムが唯一の最終本拠になるのをどう防ぐか
   - **第 XXV-C 条**（《適時解決と遅延防止の床》）のもとでの時計が、救済がもう意味を持たなくなるほど長く事件が未解決のまま座るのを防ぐ
-- **その産出：** 軌跡記録を開き、または更新しうる**検証済み認定**、加えて救済と[適時解決](../../core_05.035_band_accountability.md#timely-resolution-constitutional)へ向かう適法な経路づけ。フォーラムはパイプラインを監督する。第八章の軌跡測定を置き換えない。
+- **その産出：** 軌跡記録を開き、または更新しうる**検証済み認定**、加えて救済と[適時解決](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)へ向かう適法な経路づけ。フォーラムはパイプラインを監督する。第八章の軌跡測定を置き換えない。
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 鎖全体がどう噛み合うか
@@ -284,8 +284,8 @@
 
 **第十二章 — 憲法契約、正当性、責務ある管理**（[`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)）
 
-- **その職掌：** [**憲法契約層**](core_05_band_integrative.md#constitutional-contract-layer)を所管する — 誰が統治してよいか、どの正当性の仕組みにより、どの範囲と持続する条件のもとでか、どのような責務ある管理の品格が維持されなければならないか。
-- **その産出：** すでに授権されたシステムにおける[**影響を受ける側のシステム参加**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster)とは区別される、授権と正当性の要件 — 統治権限そのものの規則であり、その内部の参加だけではない。
+- **その職掌：** [**憲法契約層**](definitions/corpus_and_authority.md#constitutional-contract-layer)を所管する — 誰が統治してよいか、どの正当性の仕組みにより、どの範囲と持続する条件のもとでか、どのような責務ある管理の品格が維持されなければならないか。
+- **その産出：** すでに授権されたシステムにおける[**影響を受ける側のシステム参加**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)とは区別される、授権と正当性の要件 — 統治権限そのものの規則であり、その内部の参加だけではない。
 
 **第十三章 — 不後退**（[`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity)）
 
@@ -319,7 +319,7 @@
 - **[corpus_institutions](../../corpus_institutions.md)** — 制度の形成、統治、監督、比例性、解散の規律。
 - **[corpus_forum](../../corpus_forum.md)** — フォーラム運用：パネル形成、回避、審査レーン、経路づけの細部、鑑識支援。
 
-採択者が[第十六章](../../core_20.000_incorporation.md)のもとでそれらを有効に編入するとき、これらのファイルは採択範囲内で実施本文として拘束する。感知者憲法の意味がなお制御する — それらは上の各章を**実施し、狭めない**。版の固定、保管鎖、沈黙の不整合を禁じる規則は、採択本文を実際に批准されたものへたどれるように保つ。典範の一覧と境界規則は[第五章 — コーパス](core_05_band_integrative.md#corpus)にある。
+採択者が[第十六章](../../core_20.000_incorporation.md)のもとでそれらを有効に編入するとき、これらのファイルは採択範囲内で実施本文として拘束する。感知者憲法の意味がなお制御する — それらは上の各章を**実施し、狭めない**。版の固定、保管鎖、沈黙の不整合を禁じる規則は、採択本文を実際に批准されたものへたどれるように保つ。典範の一覧と境界規則は[第五章 — コーパス](definitions/corpus_and_authority.md#corpus)にある。
 
 原則、定義、権利、プロセスパイプライン、統治、改正規則、編入された実施は、憲法の保護目的を保つために、ともに読まれなければならない。
 

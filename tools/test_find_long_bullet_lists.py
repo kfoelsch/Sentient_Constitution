@@ -40,6 +40,9 @@ class LongBulletListsTests(unittest.TestCase):
     def test_fences_and_comments_are_not_bullets(self):
         text = '```\n- a\n- b\n- c\n- d\n- e\n```\n<!--\n- a\n- b\n- c\n- d\n- e\n-->\n'
         self.assertEqual(find_lists(text), [])
+        comment_heavy = '<!--\n- ' + 'word ' * 80 + '\n- one; two.\n-->\n'
+        self.assertEqual(find_heavy(comment_heavy, 350), [])
+        self.assertEqual(find_inline(comment_heavy), [])
 
     def test_mixed_markers_and_custom_minimum(self):
         self.assertEqual(find_lists('- A\n* B\n+ C\n', 3)[0].count, 3)

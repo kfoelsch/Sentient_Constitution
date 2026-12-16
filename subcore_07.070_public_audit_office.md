@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-G**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-G**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Audit Office*); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 > **Read with:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*).
@@ -83,9 +83,9 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): figures that trigger consequences are checked outside the body that reports them;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): a body that misstates its figures answers for it;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): verification keeps pace with the windows it serves;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): figures that trigger consequences are checked outside the body that reports them;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): a body that misstates its figures answers for it;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): verification keeps pace with the windows it serves;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the system's safeguards switch on when they should, and [Flourishing](core_00.000_preamble.md#flourishing), because no one's matter waits on a false number;
 - Chapter Two principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

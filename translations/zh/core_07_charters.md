@@ -10,7 +10,7 @@
 > 本文件是**感知者宪法**的一部分，且**只有与其他带编号的 `core_*` 文件作为同一文本一并阅读时才具有约束力**。本文件包含**第七章**：系统与机构发布范围文件的最低标准，即系统章程与机构章程。本章位于第六章权利底线之后、第[八章](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties)之前；第八章将任何实质约束行为中的席位彼此分开。
 >
 > - **宪法规范归属：**何时系统必须发布系统章程、何时机构必须发布机构章程（L 类及以上为强制，P 类为自愿）、章程必须载明的最低内容、修订与审查方式，以及对相关职务持有者的地位和真实性所作的成立审查。
-> - **定义所在：**[系统章程](../../core_05.040_band_continuity.md#system-charter)、[机构章程](../../core_05.040_band_continuity.md#institutional-charter)、[章程角色图](../../core_05.040_band_continuity.md#charter-role-map)、[章程方](../../core_05.040_band_continuity.md#chartered-party)和[运营方](../../core_05.050_band_oversight.md#operating-party)均在第五章定义。本章适用这些术语，不另行定义。
+> - **定义所在：**[系统章程](../../core_05.040_band_continuity.md#system-charter)、[机构章程](../../core_05.040_band_continuity.md#institutional-charter)、[章程角色图](../../core_05.040_band_continuity.md#charter-role-map)、[章程方](../../core_05.040_band_continuity.md#chartered-party)和[运营方](../../definitions/materiality_and_scrutiny.md#operating-party)均在第五章定义。本章适用这些术语，不另行定义。
 > - **实施规范归属：**[CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template)（*系统与机构章程内容、审查及成立模板*）载有完整字段模板、审查清单、成立程序和成立审查声明模板。其要求可以更严格、可以增加字段，但不得缩窄本章。其文本仅在有效采纳范围内作为已纳入的实施文本而具有约束力（[第十八章 §4 采纳框架与权限范围](../../core_18.000_incorporation.md#4-adoption-framing-and-scope-of-authority)）；本章底线作为核心文本具有约束力。
 > - **下游适用方：**[第八章 §5 已发布的席位安排、空缺与替补](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution)要求提供章程角色图。第九章依据系统章程作出范围和边界认定，第九章 D 部分审查机构的成立审查声明。[第十章 §3.7 地位记录保管与开启权限](../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority)将其适用于地位记录。[第十三章 §4.3 机构论坛](../../core_13.000_forum.md#43-institutional-forums)审理有关机构章程的争议。
 >
@@ -28,7 +28,7 @@
   - [第 XI-E 条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创设*）。
 - 子节：[§1](#1-何时必须制定系统章程和机构章程)；[§2](#2-组织成立权与四项狭窄限制)；[§3](#3-系统章程和机构章程必须载明的事项)；[§4](#4-章程角色图与地位记录保管)；[§5](#5-成立审查职务持有者的地位与真实性)；[§6](#6-职务持有人未通过成立审查时)；[§7](#7-修订审查与范围不一致)。
 - 下游：[第八章](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties)（8.000）；[第九章](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)（9.000）；[第十章](../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)（10.000）；[第十三章](../../core_13.000_forum.md#chapter-thirteen-forums-and-jurisdiction)（13.000）；[第十四章](../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)（14.000），以及上文指定的实施文本。
-- 一并阅读：[权限层级与内部位阶](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy)；[系统边界](../../core_05.040_band_continuity.md#system-boundaries)；[系统边界完整性](../../core_05.040_band_continuity.md#system-boundary-integrity)；[系统创设](../../core_05.055_band_participation.md#system-creation)；[企业创设](../../core_05.055_band_participation.md#business-creation)。
+- 一并阅读：[权限层级与内部位阶](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)；[系统边界](../../core_05.040_band_continuity.md#system-boundaries)；[系统边界完整性](../../core_05.040_band_continuity.md#system-boundary-integrity)；[系统创设](../../definitions/collective_choice_and_association.md#system-creation)；[企业创设](../../definitions/collective_choice_and_association.md#business-creation)。
 
 </details>
 
@@ -50,7 +50,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
-- 上游：[§2](#2-组织成立权与四项狭窄限制)；[重大利害](../../core_00.000_preamble.md#material-stake)；[比例原则](../../core_05.035_band_accountability.md#proportionality)及本章开篇所述规范归属；[第一章 §18 受托纪律下的治理](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)；[监督](../../core_05.020_apex_oversight_leg.md#oversight-constitutional)；[问责](../../core_05.005_apex_accountability_leg.md#accountability)。
+- 上游：[§2](#2-组织成立权与四项狭窄限制)；[重大利害](../../core_00.000_preamble.md#material-stake)；[比例原则](../../definitions/harm_and_proportionality.md#proportionality)及本章开篇所述规范归属；[第一章 §18 受托纪律下的治理](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)；[监督](../../definitions/apex_oversight_leg.md#oversight-constitutional)；[问责](../../definitions/apex_accountability_leg.md#accountability)。
 - 下游：[§3](#3-系统章程和机构章程必须载明的事项)；[第九章 A 部分 §2 系统类别评估](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation)（9.005 §2）（*类别和认证深度*）；[第九章 D 部分 §12.1 机构类别](../../core_09.015_institutional_alignment_certification.md#121-institution-class)（9.020 §12.1）（*机构类别*）；类别目录见**CS-9.305（*系统分类机制*）和 CS-9.310**（*系统分类机制*）。
 - 一并阅读：**CI-8.205 §6**（*系统与机构章程内容、审查及成立模板*）；**CF-13.415 §5**（*机构与地方登记员*）；**CI-9.210**（*与分类挂钩的机构义务*）；[第五章 系统章程](../../core_05.040_band_continuity.md#system-charter)；[第五章 机构章程](../../core_05.040_band_continuity.md#institutional-charter)；[第 XI-E 条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创设*）。
 
@@ -61,7 +61,7 @@
 
 - [系统章程](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [机构章程](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [按分类调整的治理](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [按分类调整的治理](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -110,11 +110,11 @@ L 类或更高类别的系统必须发布并维护[系统章程](../../core_05.0
 <a id="13-what-class-p-is"></a>
 #### 1.3 P 类是什么
 
-运营方只有在九个[领域特定实质性](../../core_05.050_band_oversight.md#domain-specific-materiality)领域中都低于界线时才属于 P 类。实际上，其行为及影响必须始终处于[私人单元](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit)范围内：
+运营方只有在九个[领域特定实质性](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)领域中都低于界线时才属于 P 类。实际上，其行为及影响必须始终处于[私人单元](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)范围内：
 
 - **跨越界线：**在任何一个领域跨线，就会依照**CS-9.305（*系统分类机制*）和 CS-9.310**至少归为 L 类，不论其规模或名称。
 - **所有领域都低于界线：**成员数量不会改变类别；其仍为 P 类。
-- **参与其中的人：**P 类身份也取决于身处其中的人。任何身处其中的人若发现运营方跨越界线，都必须报告；该报告受到保护（[领域特定实质性](../../core_05.050_band_oversight.md#domain-specific-materiality)）。
+- **参与其中的人：**P 类身份也取决于身处其中的人。任何身处其中的人若发现运营方跨越界线，都必须报告；该报告受到保护（[领域特定实质性](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)）。
 
 第八章的四席底线不适用于仍处于私人单元内的 P 类运营方行为。因此，单个感知者配一台计算机无需第二名席位持有者。运营方一旦作出[实质约束行为](../../core_05.035_band_accountability.md#materially-binding-act)，且其他方必须遵守或可将其视为确定事项予以依赖，四席底线便开始适用。该行为跨越对他人行使权限的领域界线，使其至少成为 L 类。
 
@@ -169,7 +169,7 @@ L 类或更高类别的系统必须发布并维护[系统章程](../../core_05.0
 
 期限按以下方式适用：
 
-- **答复期限：**章程方须在相应 Tier 的 **CF-13.445 §3.1**受理目标内答复，自请求之日起计算。答复可为发布章程、告知计划发布日期、指明已发布的章程，或说明其活动低于所有[领域特定实质性](../../core_05.050_band_oversight.md#domain-specific-materiality)界线，并提供该入口要求的书面说明。
+- **答复期限：**章程方须在相应 Tier 的 **CF-13.445 §3.1**受理目标内答复，自请求之日起计算。答复可为发布章程、告知计划发布日期、指明已发布的章程，或说明其活动低于所有[领域特定实质性](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)界线，并提供该入口要求的书面说明。
 - **解决期限：**章程及与其相应的成立审查声明（[§5 成立审查](#5-成立审查职务持有者的地位与真实性)）须在 **CF-13.445 §3.1**相应 Tier 的最终上限内提交，自请求之日起计算。尚无独立席位的章程方按该节规定，以声明形式连同证据提交。
 - **运营方声称其活动未达界线：**该请求同时构成该条目*挑战途径*所规定的分类挑战：
   - **期限继续计算：**挑战待决期间，解决期限仍继续计算。
@@ -246,7 +246,7 @@ flowchart TB
 
 - 上游：[§1](#1-何时必须制定系统章程和机构章程)；[第 XI-E 条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创设*）。
 - 下游：[§1 何时必须制定系统章程和机构章程](#1-何时必须制定系统章程和机构章程)；[§5 成立审查：职务持有者的地位与真实性](#5-成立审查职务持有者的地位与真实性)。
-- 一并阅读：[临时暂缓](../../core_05.035_band_accountability.md#interim-hold)；[第十一章 §4.2 预防——一般地位锁](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks)（11.000 §4.2）；[第十一章 §5.5 特别锁](../../core_11.000_standing_integration.md#55-special-locks)（11.000 §5.5）；[第十三章 §5 对指定感知者路径的临时暂缓](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)（13.000 §5）。
+- 一并阅读：[临时暂缓](../../definitions/accountability_and_redress.md#interim-hold)；[第十一章 §4.2 预防——一般地位锁](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks)（11.000 §4.2）；[第十一章 §5.5 特别锁](../../core_11.000_standing_integration.md#55-special-locks)（11.000 §5.5）；[第十三章 §5 对指定感知者路径的临时暂缓](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)（13.000 §5）。
 
 </details>
 
@@ -265,7 +265,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### 2.1 组织成立权
 
-任何人都可以成立新的系统、机构或企业。[第 XI-E 条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)规定了这项权利。本章增加的是随之而来的义务：当运营方在[领域特定实质性](../../core_05.050_band_oversight.md#domain-specific-materiality)的九个领域中，任何一个领域的活动对他人产生实质影响时，它必须事先公开其声称具有的权限（[§1](#1-何时必须制定系统章程和机构章程)）。采纳系统章程或机构章程不得被解释为缩限该组织成立权或任何权利底线保护。
+任何人都可以成立新的系统、机构或企业。[第 XI-E 条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)规定了这项权利。本章增加的是随之而来的义务：当运营方在[领域特定实质性](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)的九个领域中，任何一个领域的活动对他人产生实质影响时，它必须事先公开其声称具有的权限（[§1](#1-何时必须制定系统章程和机构章程)）。采纳系统章程或机构章程不得被解释为缩限该组织成立权或任何权利底线保护。
 
 **组织成立权不涵盖的情况。**除[§2.2](#22-第一项限制对某感知者尚未解除的锁)、[§2.3](#23-第二项限制基于特定已核实事实的短期暂缓)和[§2.4](#24-第三项限制对运营方本身施加的锁)中的三项门槛外，**第 XI-E 条**（*机构成立与企业创设*）不保护以下运营方：
 
@@ -286,7 +286,7 @@ flowchart TB
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 第二项限制：基于特定已核实事实的短期暂缓
 
-若有管辖权的论坛依据特定已核实事实命令[临时暂缓](../../core_05.035_band_accountability.md#interim-hold)，且这些事实表明持有者与章程方的既定目的不一致的可能性超过相反可能性，则本项限制适用。只有该论坛可以命令暂缓（[第十三章 §5 对指定感知者路径的临时暂缓](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)）。章程方不得自行决定禁止某人担任职务，因为那会使其成为自己成员案件的裁判者。完整依据见该[第十三章 §5](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)；本简述不能替代原条文。
+若有管辖权的论坛依据特定已核实事实命令[临时暂缓](../../definitions/accountability_and_redress.md#interim-hold)，且这些事实表明持有者与章程方的既定目的不一致的可能性超过相反可能性，则本项限制适用。只有该论坛可以命令暂缓（[第十三章 §5 对指定感知者路径的临时暂缓](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)）。章程方不得自行决定禁止某人担任职务，因为那会使其成为自己成员案件的裁判者。完整依据见该[第十三章 §5](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)；本简述不能替代原条文。
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 第三项限制：对运营方本身施加的锁
@@ -397,7 +397,7 @@ flowchart TB
 系统章程或机构章程的部分内容随类别调整，部分内容不随类别调整：
 
 - **随类别调整的事项：**章程深度、审查频率和审查独立性根据类别和[重大利害](../../core_00.000_preamble.md#material-stake)调整。
-- **L 类：**若[按分类调整的治理](../../core_05.050_band_oversight.md#classification-scaled-governance)允许，L 类系统或机构的章程可以简短，记录也可较为简化，但仍须涵盖每一项必备内容。
+- **L 类：**若[按分类调整的治理](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance)允许，L 类系统或机构的章程可以简短，记录也可较为简化，但仍须涵盖每一项必备内容。
 - **审查频率：**系统章程或机构章程不决定自身审查频率；该频率由类别规定。
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -598,7 +598,7 @@ flowchart TB
 
 - 上游：[§2](#2-组织成立权与四项狭窄限制)；[§1.5](#15-系统章程或机构章程的到期时间)；[§3](#3-系统章程和机构章程必须载明的事项)；[§4](#4-章程角色图与地位记录保管)；[第 XI-E 条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创设*）；[系统奖励什么](../../core_00.000_preamble.md#what-systems-reward)和[两个根本问题](../../core_00.000_preamble.md#two-fundamental-questions)；[第一章 §19.1.4 角色深度与实质责任路径](../../core_01.010_stewardship_capacity_principles.md#1914-role-depth-and-material-responsibility-pathways)（1.015 §19.1.4）；[第一章 §19.4 错位纠正与俘获应对](../../core_01.010_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response)；[第十一章 §4.2 预防——一般地位锁](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks)、[§5.5 特别锁](../../core_11.000_standing_integration.md#55-special-locks)和[§6.2 能力标准与准入](../../core_11.000_standing_integration.md#62-competency-bars-and-clearances)。
 - 下游：[§6 职务持有人未通过成立审查时](#6-职务持有人未通过成立审查时)；[第九章 D 部分 §12.2 机构评估始终适用](../../core_09.015_institutional_alignment_certification.md#122-institutional-evaluation-always)（第7项，*论坛审查声明*）；[第九章 A 部分 §3.3 治理、激励与可争议性纪律](../../core_09.000_system_alignment_certification_evaluation.md#33-governance-incentive-and-contestability-discipline)；**CI-8.205 §6**（*系统与机构章程内容、审查及成立模板*）中的声明模板。
-- 一并阅读：[实质控制界线](../../core_05.035_band_accountability.md#material-control-line)；[地位记录](../../core_05.035_band_accountability.md#standing-record)；[受保护的报告（举报）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)；[第一章 §17.5 抵制义务](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)；**CI-14.205 §2**（*角色标准、任命标准与撤职路径*）；**CI-8.210**（*利益冲突完整性、反俘获与反腐败*）。
+- 一并阅读：[实质控制界线](../../core_05.035_band_accountability.md#material-control-line)；[地位记录](../../core_05.035_band_accountability.md#standing-record)；[受保护的报告（举报）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)；[第一章 §17.5 抵制义务](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)；**CI-14.205 §2**（*角色标准、任命标准与撤职路径*）；**CI-8.210**（*利益冲突完整性、反俘获与反腐败*）。
 
 </details>
 
@@ -626,7 +626,7 @@ flowchart TB
 感知者就任受涵盖职务之前，章程方须检查并记录以下事项：
 
 - 不存在阻止该职务所涉特定路径的[地位锁](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks)或[特别锁](../../core_11.000_standing_integration.md#55-special-locks)，包括[机构权限地位锁](../../core_11.000_standing_integration.md#55-special-locks)（**第 XI-E 条**（*机构成立与企业创设*）规定的未解除锁门槛）；
-- 感知者没有因该职务而受到有效的[临时限制](../../core_05.035_band_accountability.md#interim-hold)（**第 XI-E 条**（*机构成立与企业创设*））；
+- 感知者没有因该职务而受到有效的[临时限制](../../definitions/accountability_and_redress.md#interim-hold)（**第 XI-E 条**（*机构成立与企业创设*））；
 - 已达到该特定路径公布的[能力标准](../../core_11.000_standing_integration.md#62-competency-bars-and-clearances)，若该路径要求能力准入，也已取得准入；并且
 - 已根据 **CI-8.210**（*利益冲突完整性、反俘获与反腐败*）披露所有利益冲突，并由独立于持有者的席位予以清理；同时遵守 **CI-14.205 §2**（*角色标准、任命标准与撤职路径*）规定的任何冷却期。
 
@@ -644,7 +644,7 @@ flowchart TB
 - **行为：**持有者在相同职能中经核实的作为，包括经核实的隐瞒、报复举报者或规避同类审查记录，也包括[§5.5 持有者曾说过什么](#55-持有者曾说过什么)所述经核实的言论。
   - 持有者没有记录，不等于有不良记录；不得因首次创立组织者没有既往经历而判定其未通过真实性审查。
   - 没有记录意味着无既往经历可供考察，因此成立审查应看持有者当下承诺并采取的行动：书面同意章程方不得采取的行动界限，接受独立方核查，并在不同意针对自己的认定时使用异议途径。
-- **受保护的发声权：**持有者有可用途径拒绝违法或违宪指令（[第一章 §17.5 抵制义务](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)），并就宪法不合规、实质伤害、安全或真实性失误、腐败、俘获、滥用、报复或阻挠强制审查的合理怀疑作出受保护的报告（[受保护的报告（举报）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)）。章程方不得因持有者善意使用任一途径而惩罚其。
+- **受保护的发声权：**持有者有可用途径拒绝违法或违宪指令（[第一章 §17.5 抵制义务](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)），并就宪法不合规、实质伤害、安全或真实性失误、腐败、俘获、滥用、报复或阻挠强制审查的合理怀疑作出受保护的报告（[受保护的报告（举报）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)）。章程方不得因持有者善意使用任一途径而惩罚其。
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 成立审查可使用的证据
@@ -670,7 +670,7 @@ flowchart TB
 - **权重：**
   - 这是意图伤害，以及与章程方或职务所影响对象的公平待遇不一致的证据。
   - 若持有者的职务或章程方赋予其对这些对象的权力，此证据权重更高。
-  - 单独一项言论绝不满足签发[临时限制](../../core_05.035_band_accountability.md#interim-hold)的条件；临时限制还需要关于行为、控制或奖励的独立核实事实。
+  - 单独一项言论绝不满足签发[临时限制](../../definitions/accountability_and_redress.md#interim-hold)的条件；临时限制还需要关于行为、控制或奖励的独立核实事实。
   - 若言论是申请限制的理由之一，须以清楚且经核实的证据证明；存疑应对限制不利；并须记录适用于言论限制的最高审查标准，即[**第 XI-B 条**（*表达*）](../../core_06.005_rights_part_b.md#article-xi-b-expression)。
 - **不计入的事项：**认为某团体、理念或机构错误的观点、严厉批评、合法异议、讽刺、引述、报道和学术研究均不计入，因为这些都没有陈述或呼吁伤害他人或歧视他人。冒犯或意见分歧本身不构成伤害（[**第 XI-G 条**（*集体伤害边界与执行接口*）](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)）。
 - **如何认定：**须核实言论并结合语境阅读。证据来自已经公开的内容、在章程方或职务相关场合所说的话，或受保护的报告。章程方不得监控创立者或持有者的私人言论或交往以寻找此类材料。
@@ -760,7 +760,7 @@ flowchart TB
 
 - 上游：[§5](#5-成立审查职务持有者的地位与真实性)；[§2](#2-组织成立权与四项狭窄限制)；[§1.6](#16-系统章程或机构章程缺失时)；[第 XI-E 条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创设*）；[第十三章 §5 对具名感知者路径的临时限制](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)（13.000 §5）。
 - 下游：[第九章 D 部分 §13.5 机构补救准备度、拒绝与撤销](../../core_09.015_institutional_alignment_certification.md#135-remediation-readiness-denial-and-revocation-for-an-institution)（9.020 §13.5）；[第八章 §3 独立性、利益冲突与控制界线](../../core_08.000_functional_independence_separation_of_duties.md#3-independence-conflict-and-control-lines)；**CI-11.210**（*机构失灵与解散*）；**CI-11.215**（*机构问责与制裁*）；**CJS-5.125 §15**（*问责：结构审查、纠正紧迫性与披露条款*）。
-- 一并阅读：[临时限制](../../core_05.035_band_accountability.md#interim-hold)；[暂缓](../../core_05.035_band_accountability.md#stay)；**CI-14.205 §2**（*角色标准、任命标准与撤职路径*）。
+- 一并阅读：[临时限制](../../definitions/accountability_and_redress.md#interim-hold)；[暂缓](../../core_05.035_band_accountability.md#stay)；**CI-14.205 §2**（*角色标准、任命标准与撤职路径*）。
 
 </details>
 
@@ -796,7 +796,7 @@ flowchart TB
 成立审查可能发现支持签发临时限制的事实，按以下方式处理：
 
 - **提交论坛：**事实具体且经核实，并且更有可能表明职务持有者与章程方所述目的不一致时，章程方须将事实提交给有管辖权的论坛。
-- **谁可以签发限制：**只有该论坛可根据[第十三章 §5 对具名感知者路径的临时限制](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)签发[临时限制](../../core_05.035_band_accountability.md#interim-hold)。任何时候均可对受涵盖职务的持有者签发，不限于成立时。
+- **谁可以签发限制：**只有该论坛可根据[第十三章 §5 对具名感知者路径的临时限制](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)签发[临时限制](../../definitions/accountability_and_redress.md#interim-hold)。任何时候均可对受涵盖职务的持有者签发，不限于成立时。
 - **不得由章程方自行决定：**章程方不得自行决定禁止某人担任职务，因为这等于自行裁判其成员。
 - **论坛必须具备的依据：**只有在事实具体且经核实、风险发生的可能性更高、事实显示存在无法等待的对他人造成严重伤害或破坏机构、论坛或认证监督的风险，且较窄的保障措施不足时，论坛才可签发限制。完整检验标准见[第十三章 §5 对具名感知者路径的临时限制](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)。
 
@@ -930,7 +930,7 @@ flowchart TB
 
 - **审查频率：**依照章程方类别适用的[第十三章 §6 及时解决、实质性层级与反拖延纪律](../../core_13.000_forum.md#review-cadence)（*审查频率*）进行。
 - **提前审查情形：**
-  - 发生重大事件，即其实际或可能造成的伤害足以改变适用义务的事件或相关事件系列（[实质性](../../core_05.050_band_oversight.md#materiality)）；
+  - 发生重大事件，即其实际或可能造成的伤害足以改变适用义务的事件或相关事件系列（[实质性](../../definitions/materiality_and_scrutiny.md#materiality)）；
   - 依赖关系增加；
   - 类别变化；
   - 出现可信的异议；或
@@ -948,7 +948,7 @@ flowchart TB
   - 每个受涵盖职务是否仍由声明所列感知者担任；
   - 可指示、资助、替换或奖励每位持有者的感知者是否仍与声明所述相同；
   - 每位持有者的薪酬及其他奖励是否仍与声明所述相符；以及
-  - 每位持有者是否仍有有效途径拒绝违法、违宪指令（[第一章 §17.5 抵制义务](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)），并对宪法不合规、实质伤害、安全或真实性失误、腐败、俘获、滥用、报复或阻挠强制审查的合理怀疑作出受保护的报告（[受保护的报告（举报）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)）。
+  - 每位持有者是否仍有有效途径拒绝违法、违宪指令（[第一章 §17.5 抵制义务](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)），并对宪法不合规、实质伤害、安全或真实性失误、腐败、俘获、滥用、报复或阻挠强制审查的合理怀疑作出受保护的报告（[受保护的报告（举报）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)）。
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 增加、退役或合并系统

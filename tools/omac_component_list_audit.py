@@ -37,7 +37,7 @@ FENCE_RE = re.compile(r"^(```|~~~)")
 
 
 def corpus_files(root: Path) -> list[Path]:
-    pats = ("core_*.md", "subcore_*.md", "corpus_*.md", "corpus_*/*.md")
+    pats = ("core_*.md", "subcore_*.md", "definitions/*.md", "corpus_*.md", "corpus_*/*.md")
     return sorted({p for pat in pats for p in root.glob(pat) if p.is_file()})
 
 

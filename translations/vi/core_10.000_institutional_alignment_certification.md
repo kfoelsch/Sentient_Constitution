@@ -47,8 +47,8 @@ Source SHA-256: a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221
   - [Điều XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Thành lập Tổ chức và Tạo lập Doanh nghiệp*).
 - Hạ nguồn: [§1](#1-purpose-and-role) đến [§11](#11-relationship-to-standing); Chương Mười Một ([11.000](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)); [Chương Mười Bốn](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000).
 - Đọc cùng với:
-  - [Chứng nhận Mức độ Phù hợp của Tổ chức](../../core_05.040_band_continuity.md#institutional-alignment-certification) và
-  - [Hồ sơ Chứng nhận Tổ chức](../../core_05.040_band_continuity.md#institutional-certification-record) (*ý nghĩa theo Chương Năm*);
+  - [Chứng nhận Mức độ Phù hợp của Tổ chức](../../definitions/institutional_certification.md#institutional-alignment-certification) và
+  - [Hồ sơ Chứng nhận Tổ chức](../../definitions/institutional_certification.md#institutional-certification-record) (*ý nghĩa theo Chương Năm*);
   - **CI-8.205 §6** (*Nội dung Điều lệ Hệ thống và Điều lệ Tổ chức, rà soát và mẫu thành lập*);
   - **CF-14.425** (*Biện pháp bảo vệ tính toàn vẹn, hoạt động chống chi phối và hỗ trợ chống tự xét xử*).
 
@@ -83,7 +83,7 @@ Chương Mười là chủ thể hiến pháp quy định **chứng nhận mức
   - [Tổ chức](../../core_05.040_band_continuity.md#institution);
   - [Điều lệ Tổ chức](../../core_05.040_band_continuity.md#institutional-charter);
   - [Điều lệ Hệ thống](../../core_05.040_band_continuity.md#system-charter);
-  - [Tạo lập Doanh nghiệp](../../core_05.055_band_participation.md#business-creation).
+  - [Tạo lập Doanh nghiệp](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -126,7 +126,7 @@ Về phía Hệ thống:
 
 #### 1.1 Đối tượng được chứng nhận
 
-Tổ chức từ Lớp L trở lên thuộc phạm vi Chương này; lớp được xác định theo [§2.1 Lớp Tổ chức](#21-institution-class). Điều đó bao gồm cả Tổ chức không vận hành Hệ thống nào: Tổ chức không có Hồ sơ Chứng nhận Hệ thống để dẫn chiếu, và lớp được xác định từ tác động của chính Tổ chức. **Danh mục Hệ thống** của Tổ chức là tập hợp các Hệ thống mà Tổ chức vận hành, quản trị có trách nhiệm hoặc kiểm soát trọng yếu ([Danh mục Hệ thống](../../core_05.040_band_continuity.md#portfolio)).
+Tổ chức từ Lớp L trở lên thuộc phạm vi Chương này; lớp được xác định theo [§2.1 Lớp Tổ chức](#21-institution-class). Điều đó bao gồm cả Tổ chức không vận hành Hệ thống nào: Tổ chức không có Hồ sơ Chứng nhận Hệ thống để dẫn chiếu, và lớp được xác định từ tác động của chính Tổ chức. **Danh mục Hệ thống** của Tổ chức là tập hợp các Hệ thống mà Tổ chức vận hành, quản trị có trách nhiệm hoặc kiểm soát trọng yếu ([Danh mục Hệ thống](../../definitions/efficiency_capacity_dependency.md#portfolio)).
 
 - **Lớp A, B, C và L:** quy trình áp dụng, được điều chỉnh theo lớp theo [§2.2 Điều chỉnh theo Lớp](#22-scaling-by-class).
 - **Lớp P:** khuyến khích sử dụng quy trình và có thể tự nguyện áp dụng. Quy trình trở thành bắt buộc khi Tổ chức được phân loại lại thành Lớp L trở lên hoặc khi Tổ chức tự nguyện khẳng định tuân thủ hiến pháp. Tổ chức Lớp P quyết định đảm nhận thẩm quyền mới trọng yếu được phân loại lại tối thiểu thành Lớp L khi gửi thông báo tại [§9.2.2 Tái chứng nhận cho thẩm quyền mới trọng yếu](#922-recertification-for-new-material-authority), vì thẩm quyền đó theo định nghĩa là trọng yếu ([§9.2.1 Điều gì được tính là thẩm quyền mới trọng yếu](#921-what-counts-as-new-material-authority)) và Tổ chức có tính trọng yếu trong bất kỳ lĩnh vực nào cũng thuộc tối thiểu Lớp L ([§2.1 Lớp Tổ chức](#21-institution-class), mục 2). Việc phân loại lại có hiệu lực từ khi gửi thông báo cho đến khi thông báo được rút trước khi giải quyết cho phép, hoặc thẩm quyền không được cho phép, với điều kiện chưa thực hiện thẩm quyền đó. Sau đó Tổ chức trở lại Lớp P và chứng nhận ban đầu giới hạn kết thúc. Thông báo mới sẽ bắt đầu lại quy trình; nếu thực hiện thẩm quyền mà chưa được cho phép, điều đó vẫn là kết luận theo [§9.2.2 Tái chứng nhận cho thẩm quyền mới trọng yếu](#922-recertification-for-new-material-authority) (*Không có thông báo hoặc thực hiện trước khi được cho phép*). Điều này tương ứng với [Chương Chín, Phần A, §1 Mục đích và Vai trò](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role).
@@ -150,7 +150,7 @@ Chứng nhận mức độ phù hợp của tổ chức là một cuộc kiểm 
 - **Chờ thẩm quyền mới trọng yếu:** Tổ chức quyết định đảm nhận thẩm quyền mới trọng yếu phải chờ tái chứng nhận cho phép thẩm quyền đó trước khi thực hiện, theo các điều khoản tại [§9.2.2 Tái chứng nhận cho thẩm quyền mới trọng yếu](#922-recertification-for-new-material-authority). **Điều XI-E** (*Thành lập Tổ chức và Tạo lập Doanh nghiệp*) quy định thời gian chờ này. Đây không phải một trong ba điều kiện hẹp, cũng không phải điều kiện để thành lập hoặc vận hành. Quy định này chỉ áp dụng cho thẩm quyền mới; mọi hoạt động khác của Tổ chức vẫn tiếp tục. Hình tại [§9.2.2 Tái chứng nhận cho thẩm quyền mới trọng yếu](#922-recertification-for-new-material-authority) tóm tắt các bước.
 - **Không có lối cửa sau:** Diễn đàn, bên tiếp nhận hoặc bên đang tại vị không được sử dụng Chương này làm ngưỡng cấp phép để gạt người sáng lập ra ngoài hoặc bảo vệ bên đang tại vị. Làm vậy sẽ vô hiệu hóa [Điều XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Thành lập Tổ chức và Tạo lập Doanh nghiệp*).
   - [Gánh nặng Tránh được](../../core_05.040_band_continuity.md#avoidable-burden) áp dụng cho chi phí của quy trình.
-  - [Quản trị Điều chỉnh theo Phân loại](core_05_band_oversight.md#classification-scaled-governance) áp dụng cho mức độ sâu của quy trình.
+  - [Quản trị Điều chỉnh theo Phân loại](definitions/materiality_and_scrutiny.md#classification-scaled-governance) áp dụng cho mức độ sâu của quy trình.
   - Thời gian chờ thẩm quyền mới trọng yếu áp dụng với cùng điều kiện cho mọi Tổ chức thuộc lớp tương ứng và chỉ áp dụng với thẩm quyền vốn đã trọng yếu đối với người khác.
 
 Điều kiện cho Hệ thống đưa vào vận hành là riêng biệt và vẫn áp dụng cho Hệ thống. Theo [Chương Chín, Phần B, §7.1 Điều kiện Đưa vào Vận hành](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate), Hệ thống mới hoặc một lần mở rộng trọng yếu của Hệ thống chỉ được đưa vào vận hành khi có chứng nhận riêng, bất kể trạng thái của Tổ chức.
@@ -161,7 +161,7 @@ Chứng nhận mức độ phù hợp của tổ chức là một cuộc kiểm 
 
 Hồ sơ Chứng nhận Tổ chức đầu tiên phải được lập trong thời hạn mà văn bản tiếp nhận quy định cho lớp của Tổ chức.
 
-- **Tổ chức mới:** thời hạn bắt đầu từ ngày Tổ chức lần đầu có tác động trọng yếu đến người khác, theo đánh giá [Tính Trọng yếu Cụ thể theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality); chứng nhận đầu tiên là chứng nhận tạm thời.
+- **Tổ chức mới:** thời hạn bắt đầu từ ngày Tổ chức lần đầu có tác động trọng yếu đến người khác, theo đánh giá [Tính Trọng yếu Cụ thể theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality); chứng nhận đầu tiên là chứng nhận tạm thời.
 - **Tổ chức Lớp P được phân loại lại khi gửi thông báo:** thời hạn bắt đầu từ ngày Tổ chức gửi thông báo theo [§9.2.2 Tái chứng nhận cho thẩm quyền mới trọng yếu](#922-recertification-for-new-material-authority), giống như với một Tổ chức mới, không bao giờ tính từ thời hạn Chuyển tiếp Tiếp nhận đã kết thúc.
 - **Tổ chức đã hoạt động:** thời hạn là thời hạn Chuyển tiếp Tiếp nhận theo [Điều XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Tiếp nhận theo Giai đoạn và Duy trì Sàn Quyền*), phù hợp với quy tắc mặc định tại [Chương Bảy §1.5 Khi nào đến hạn phải có Điều lệ Hệ thống hoặc Điều lệ Tổ chức](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due).
 - **Quá hạn:** Tổ chức để thời hạn kết thúc mà không có lượt chứng nhận đầu tiên, và không thuộc diện miễn trừ bên dưới, có sai sót phải ghi lại và khắc phục; việc quá hạn cũng khởi động lượt chứng nhận đó. Tổ chức từ Lớp L trở lên đã hoạt động còn có vi phạm mốc thời gian dưới đây. Tổ chức không bị đình chỉ hoặc cấm hoạt động vì không có điều kiện cấp phép ([§1.2 Không cần Xin phép và Không có Điều kiện để Thành lập hoặc Vận hành](#12-no-permission-and-no-gate-on-forming-or-running)).
@@ -206,14 +206,14 @@ Mục này là **Giai đoạn I, Định khung** đối với một Tổ chức.
      - quyết định về quyền tiếp cận của hữu tri khác đối với nhu cầu thiết yếu để sinh tồn, giáo dục, an toàn, sinh kế, quyền hoặc vị thế; và
      - tài sản nắm giữ, như quỹ, hồ sơ, tư cách thành viên, quyền lưu giữ hồ sơ vị thế hoặc chức năng của diễn đàn, đơn vị chứng nhận hay văn phòng hồ sơ.
    - **Tính trọng yếu:**
-     - hoạt động của chính Tổ chức có trọng yếu trong bất kỳ lĩnh vực nào theo [Tính Trọng yếu Cụ thể theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality) hay không, bao gồm việc thực hiện [Hành vi Ràng buộc Trọng yếu](../../core_05.035_band_accountability.md#materially-binding-act) mà người khác phải tuân theo hoặc có thể dựa vào như điều đã được giải quyết;
+     - hoạt động của chính Tổ chức có trọng yếu trong bất kỳ lĩnh vực nào theo [Tính Trọng yếu Cụ thể theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality) hay không, bao gồm việc thực hiện [Hành vi Ràng buộc Trọng yếu](../../core_05.035_band_accountability.md#materially-binding-act) mà người khác phải tuân theo hoặc có thể dựa vào như điều đã được giải quyết;
      - Tổ chức có tính trọng yếu trong bất kỳ lĩnh vực nào thì ít nhất thuộc Lớp L theo **CS-9.305 (*Cơ chế phân loại hệ thống*) và CS-9.310** (*Phân loại tác động hệ thống*); và
      - việc cung cấp viện trợ, hàng hóa, lao động hoặc dịch vụ mà người khác có thể tự do nhận hoặc từ chối và không kiểm soát quyền tiếp cận thứ họ cần không ràng buộc ai. Đây là hành vi, không phải Hành vi Ràng buộc Trọng yếu, và chỉ được tính theo các yếu tố khác.
    - **Mức độ phụ thuộc vào Tổ chức:**
      - số lượng hữu tri phụ thuộc vào tổ chức và khả năng thay thế tổ chức;
      - mức độ tập trung thẩm quyền theo nghĩa của Ranh giới Kiểm soát Trọng yếu; và
      - mức độ có thể đảo ngược các quyết định của tổ chức.
-3. **Kiểm soát chung:** Các Bên Vận hành là một hoạt động thống nhất theo quy tắc tổng hợp của [Tính Trọng yếu Cụ thể theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality) (cùng một quyền kiểm soát thực tế trong [Ranh giới Kiểm soát Trọng yếu](../../core_05.035_band_accountability.md#material-control-line); riêng việc tài trợ không được tính) được phân loại cùng nhau khi trên thực tế họ hành động như một Tổ chức. Chia tách một Bên Vận hành, danh mục hoặc thẩm quyền của bên đó để không phần nào đạt Lớp L là né tránh phạm vi và ranh giới theo [Chương Ba §2.1 Các kiểu né tránh thường gặp](core_03_definition_integrity.md#21-common-evasion-patterns).
+3. **Kiểm soát chung:** Các Bên Vận hành là một hoạt động thống nhất theo quy tắc tổng hợp của [Tính Trọng yếu Cụ thể theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality) (cùng một quyền kiểm soát thực tế trong [Ranh giới Kiểm soát Trọng yếu](../../core_05.035_band_accountability.md#material-control-line); riêng việc tài trợ không được tính) được phân loại cùng nhau khi trên thực tế họ hành động như một Tổ chức. Chia tách một Bên Vận hành, danh mục hoặc thẩm quyền của bên đó để không phần nào đạt Lớp L là né tránh phạm vi và ranh giới theo [Chương Ba §2.1 Các kiểu né tránh thường gặp](core_03_definition_integrity.md#21-common-evasion-patterns).
 4. **Phân loại lại:** lớp được đánh giá lại theo các gatilho tại [§9.2 Các gatilho mở lại](#92-reopening-triggers). Lớp được ghi trong Hồ sơ Chứng nhận Tổ chức cùng với lý do.
 
 <a id="22-scaling-by-class"></a>
@@ -223,7 +223,7 @@ Mục này là **Giai đoạn I, Định khung** đối với một Tổ chức.
 Lớp tổ chức điều chỉnh độ sâu của bằng chứng, tính độc lập của việc rà soát, chu kỳ chứng nhận mặc định và thông tin công bố trong hồ sơ, tương tự như [Chương Chín, Phần A, §2.2 Cách lớp hệ thống điều chỉnh mọi đánh giá](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation). Chu kỳ chứng nhận được nêu tại [Chương Mười Bốn §6 Giải quyết kịp thời, các cấp độ trọng yếu và kỷ luật chống trì hoãn](../../core_15.000_forum.md#review-cadence) (*Chu kỳ rà soát*); văn bản tiếp nhận có thể quy định chu kỳ ngắn hơn và quy định số lượt tái chứng nhận tạm thời sạch.
 
 - **Lớp A, B và C:** áp dụng cả tám nội dung tại [§3 Đánh giá Chứng nhận Toàn Tổ chức](#3-whole-institution-certification-evaluation), với bằng chứng và tính độc lập tương xứng với lớp.
-- **Lớp L:** vẫn áp dụng cả tám nội dung nhưng theo cách đơn giản hóa, với hồ sơ đơn giản hơn và chu kỳ chứng nhận mặc định dài hơn khi [Quản trị Điều chỉnh theo Phân loại](core_05_band_oversight.md#classification-scaled-governance) cho phép. Nội dung cốt lõi của lượt đánh giá Lớp L là so sánh Điều lệ Tổ chức với thực tế, Bản đồ Vai trò, tuyên bố về kiểm tra việc thành lập và tính hiện hành của các chứng nhận Hệ thống được dẫn chiếu. Không được bỏ mục nào; mục không có phát hiện phải được ghi thành một dòng.
+- **Lớp L:** vẫn áp dụng cả tám nội dung nhưng theo cách đơn giản hóa, với hồ sơ đơn giản hơn và chu kỳ chứng nhận mặc định dài hơn khi [Quản trị Điều chỉnh theo Phân loại](definitions/materiality_and_scrutiny.md#classification-scaled-governance) cho phép. Nội dung cốt lõi của lượt đánh giá Lớp L là so sánh Điều lệ Tổ chức với thực tế, Bản đồ Vai trò, tuyên bố về kiểm tra việc thành lập và tính hiện hành của các chứng nhận Hệ thống được dẫn chiếu. Không được bỏ mục nào; mục không có phát hiện phải được ghi thành một dòng.
 - **Lớp P:** tự nguyện, theo quy định tại [§1.1 Đối tượng được chứng nhận](#11-who-is-certified).
 
 **Tổ chức chủ trì trong hoạt động chuyên môn chung.** Khi Tổ chức là đơn vị chủ trì ([**CI-15.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory) (*Giấy phép hành nghề, chấp thuận hành nghề và hoạt động chuyên môn chung*)), chứng nhận của tổ chức còn lấy mẫu các hành vi của thành viên đối chiếu với những ghế mà đơn vị chủ trì đảm nhận và so sánh thông báo tiếp nhận của thành viên với hoạt động của đơn vị chủ trì. Phát hiện về hành vi của một thành viên là phát hiện về thành viên đó; chỉ áp dụng cho đơn vị chủ trì khi một ghế mà đơn vị này đảm nhận có sai sót.
@@ -288,7 +288,7 @@ Mỗi lượt chứng nhận đánh giá tám nội dung này, tương ứng v�
      - ai thực sự chỉ đạo người giữ chức vụ;
      - người giữ chức vụ được trả công và thăng chức vì điều gì;
      - người giữ chức vụ có bằng chứng đã thực hiện công việc gì trong chức năng đó; và
-     - liệu có người nào, kể cả người giữ chức vụ, đã lập [báo cáo được bảo vệ](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) hoặc từ chối chỉ thị bất hợp pháp hay trái hiến pháp ([Chương Một §17.5 Nghĩa vụ Chống lại](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) bị trừng phạt vì việc đó hay không.
+     - liệu có người nào, kể cả người giữ chức vụ, đã lập [báo cáo được bảo vệ](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) hoặc từ chối chỉ thị bất hợp pháp hay trái hiến pháp ([Chương Một §17.5 Nghĩa vụ Chống lại](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) bị trừng phạt vì việc đó hay không.
    - Không kiểm tra từng nhân viên không giữ chức vụ thuộc phạm vi. Biện pháp bảo vệ nhân viên được quy định trong [Chương Bảy §5.6 Kiểm tra Biện pháp bảo vệ Nhân viên](core_07_charters.md#56-staff-safeguards-check), và diễn đàn đối chiếu với hoạt động quan sát được theo cùng cách. Việc kiểm tra xem:
      - quy tắc bổ nhiệm, trả lương, thăng chức và sa thải của Tổ chức không khen thưởng hành vi chống lại mục đích đã tuyên bố;
      - có lộ trình báo cáo được bảo vệ và không nhân viên nào sử dụng lộ trình đó hoặc từ chối chỉ thị bất hợp pháp hay trái hiến pháp bị trừng phạt; và
@@ -722,7 +722,7 @@ Việc một Bên Vận hành có nằm ngoài quyền thành lập theo các Gi
   - [CS-6.310 Phần B §9.3 Loại O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data).
 - Hạ nguồn: [§9](#9-recertification-and-reopening); [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing).
 - Đọc cùng:
-  - [Hồ sơ Chứng nhận Tổ chức](../../core_05.040_band_continuity.md#institutional-certification-record);
+  - [Hồ sơ Chứng nhận Tổ chức](../../definitions/institutional_certification.md#institutional-certification-record);
   - [Bản đồ Vai trò trong Điều lệ](../../core_05.040_band_continuity.md#charter-role-map).
 
 </details>
@@ -786,9 +786,9 @@ Các quy tắc về tính toàn vẹn tại [Chương Chín, Phần C, §8.2 Tí
   - [Chương Một §19.6 Duy trì Trách nhiệm khi Quyền sở hữu hoặc Cấu trúc Thay đổi](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6).
 - Hạ nguồn: [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing); [Chương Mười Bốn](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000).
 - Đọc cùng:
-  - [Tái chứng nhận](../../core_05.040_band_continuity.md#recertification);
-  - [Chứng nhận Tạm thời](../../core_05.040_band_continuity.md#provisional-certification);
-  - [Chứng nhận Đầy đủ](../../core_05.040_band_continuity.md#full-certification);
+  - [Tái chứng nhận](../../definitions/system_certification.md#recertification);
+  - [Chứng nhận Tạm thời](../../definitions/system_certification.md#provisional-certification);
+  - [Chứng nhận Đầy đủ](../../definitions/system_certification.md#full-certification);
   - **CF-14.435 §6** (*không tự điều tra*).
 
 </details>
@@ -837,7 +837,7 @@ Hồ sơ Chứng nhận Tổ chức được tái chứng nhận theo chu kỳ �
 - **Thay đổi danh mục:**
   - thêm, ngừng, hợp nhất, chia tách hoặc chuyển một Hệ thống đến hay đi khỏi Tổ chức; hoặc
   - thay đổi chủ thể kiểm soát một Hệ thống;
-- **Thẩm quyền trọng yếu mới:** Tổ chức nhận thẩm quyền đối với các chủ thể khác, có tính trọng yếu theo [Tính trọng yếu Đặc thù theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality), nhưng thẩm quyền đó chưa được Điều lệ Tổ chức và hồ sơ hiện hành bao quát (định nghĩa tại [§9.2.1 Nội dung nào được xem là thẩm quyền trọng yếu mới](#921-what-counts-as-new-material-authority); việc tái chứng nhận cần thiết được nêu tại [§9.2.2 Tái chứng nhận đối với thẩm quyền trọng yếu mới](#922-recertification-for-new-material-authority));
+- **Thẩm quyền trọng yếu mới:** Tổ chức nhận thẩm quyền đối với các chủ thể khác, có tính trọng yếu theo [Tính trọng yếu Đặc thù theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality), nhưng thẩm quyền đó chưa được Điều lệ Tổ chức và hồ sơ hiện hành bao quát (định nghĩa tại [§9.2.1 Nội dung nào được xem là thẩm quyền trọng yếu mới](#921-what-counts-as-new-material-authority); việc tái chứng nhận cần thiết được nêu tại [§9.2.2 Tái chứng nhận đối với thẩm quyền trọng yếu mới](#922-recertification-for-new-material-authority));
 - **Thay đổi quyền sở hữu, quyền kiểm soát hoặc cấu trúc,** bao gồm mọi thay đổi đưa thẩm quyền ra ngoài tuyến đã được đánh giá ([Chương Một §19.6 Duy trì Trách nhiệm khi Quyền sở hữu hoặc Cấu trúc Thay đổi](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes));
 - **Thay đổi khen thưởng và động cơ khuyến khích:** thay đổi trọng yếu đối với cơ cấu lương, thăng chức, chỉ tiêu hoặc khen thưởng của Tổ chức;
 - **Khiếm khuyết trong Bản đồ Vai trò hoặc việc lưu giữ:**
@@ -847,7 +847,7 @@ Hồ sơ Chứng nhận Tổ chức được tái chứng nhận theo chu kỳ �
 - **Sự kiện liên quan đến người giữ chức vụ:**
   - thay đổi người giữ chức vụ trong văn phòng thuộc phạm vi;
   - thay đổi chủ thể kiểm soát một văn phòng;
-  - có khóa tư cách đã xác minh hoặc [Lệnh Tạm giữ](../../core_05.035_band_accountability.md#interim-hold) áp dụng cho người giữ chức vụ; hoặc
+  - có khóa tư cách đã xác minh hoặc [Lệnh Tạm giữ](../../definitions/accountability_and_redress.md#interim-hold) áp dụng cho người giữ chức vụ; hoặc
   - phát hiện tuyên bố về kiểm tra thành lập là sai hoặc thiếu;
 - **Sự kiện về mức độ sẵn sàng,** theo [Chương Chín, Phần B, §7.3 Mức độ Sẵn sàng Khắc phục: Sẵn lòng và Có năng lực Khắc phục](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct):
   - bỏ lỡ bước chứng minh hoặc thời hạn điều kiện chứng nhận; hoặc
@@ -861,7 +861,7 @@ Hồ sơ Chứng nhận Tổ chức được tái chứng nhận theo chu kỳ �
 
 Thẩm quyền là **thẩm quyền trọng yếu mới** khi đồng thời đáp ứng cả hai điều kiện sau:
 
-- **Trọng yếu:** Đó là thẩm quyền quyết định, chỉ đạo, phân bổ, hạn chế hoặc kiểm soát điều gì đó cho các chủ thể khác, và có tính trọng yếu đối với họ theo [Tính trọng yếu Đặc thù theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality).
+- **Trọng yếu:** Đó là thẩm quyền quyết định, chỉ đạo, phân bổ, hạn chế hoặc kiểm soát điều gì đó cho các chủ thể khác, và có tính trọng yếu đối với họ theo [Tính trọng yếu Đặc thù theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - **Chưa được bao quát:** Cả Điều lệ Tổ chức lẫn Hồ sơ Chứng nhận Tổ chức hiện hành đều chưa bao quát thẩm quyền đó.
 
 Thẩm quyền này bao gồm:
@@ -869,8 +869,8 @@ Thẩm quyền này bao gồm:
 - chức năng mới hoặc loại quyết định mới đối với các chủ thể khác;
 - nhóm hữu tri mới do Tổ chức quản trị hoặc gây ảnh hưởng;
 - lĩnh vực, tài nguyên hoặc hệ thống dùng chung mới do Tổ chức kiểm soát;
-- phạm vi chỉ trở nên trọng yếu khi được tính gộp với các Bên Vận hành thuộc cùng quyền kiểm soát hoặc với các bên khác trên cùng hệ thống dùng chung ([Ràng buộc về Tính toàn vẹn của Trọng yếu](core_05_band_oversight.md#materiality-integrity-constraint); [Tính trọng yếu Hệ thống](../../core_05.040_band_continuity.md#systemic-materiality)); và
-- chương trình thí điểm hoặc thử nghiệm thuộc bất kỳ nội dung nào kể trên mà tự nó có tính trọng yếu, được đánh giá theo [Tính trọng yếu Đặc thù theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality), dựa trên phạm vi, nhóm đối tượng và thời lượng thực tế. Chương trình thí điểm như vậy thực thi thẩm quyền nên phải chờ tái chứng nhận như thẩm quyền đầy đủ, theo cách [Chương Chín, Phần A, §2.3 Chứng nhận thí điểm](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) xem chương trình thí điểm Hệ thống là một lần đưa vào hoạt động. Việc tái chứng nhận được điều chỉnh theo phạm vi, nhóm đối tượng và thời lượng thực tế của chương trình thí điểm. Chương trình thí điểm không trọng yếu theo các tiêu chí đó không phải là thẩm quyền trọng yếu mới.
+- phạm vi chỉ trở nên trọng yếu khi được tính gộp với các Bên Vận hành thuộc cùng quyền kiểm soát hoặc với các bên khác trên cùng hệ thống dùng chung ([Ràng buộc về Tính toàn vẹn của Trọng yếu](definitions/materiality_and_scrutiny.md#materiality-integrity-constraint); [Tính trọng yếu Hệ thống](../../core_05.040_band_continuity.md#systemic-materiality)); và
+- chương trình thí điểm hoặc thử nghiệm thuộc bất kỳ nội dung nào kể trên mà tự nó có tính trọng yếu, được đánh giá theo [Tính trọng yếu Đặc thù theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality), dựa trên phạm vi, nhóm đối tượng và thời lượng thực tế. Chương trình thí điểm như vậy thực thi thẩm quyền nên phải chờ tái chứng nhận như thẩm quyền đầy đủ, theo cách [Chương Chín, Phần A, §2.3 Chứng nhận thí điểm](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) xem chương trình thí điểm Hệ thống là một lần đưa vào hoạt động. Việc tái chứng nhận được điều chỉnh theo phạm vi, nhóm đối tượng và thời lượng thực tế của chương trình thí điểm. Chương trình thí điểm không trọng yếu theo các tiêu chí đó không phải là thẩm quyền trọng yếu mới.
 
 Thẩm quyền này không bao gồm:
 
@@ -892,7 +892,7 @@ Tổ chức quyết định nhận thẩm quyền trọng yếu mới phải đ�
   - **Xác nhận đủ điều kiện, không từ chối:** Rà soát tự động có thể xác nhận thẩm quyền mới đủ điều kiện, hoàn toàn hoặc kèm các điều kiện chứng nhận đã được hồ sơ hiện tại cho phép. Tự mình, rà soát tự động không được nêu điều kiện ngăn cản (một trong các điều kiện tại [§9.2.3 Điều kiện ngăn cản xác nhận thẩm quyền trọng yếu mới](#923-blockers-to-clearing-new-material-authority)) hoặc từ chối xác nhận. Hệ thống rà soát có thể nêu dấu hiệu về điều kiện ngăn cản khả dĩ, nhưng chỉ người rà soát hữu tri thuộc diễn đàn chủ trì mới được nêu điều kiện ngăn cản, sau khi xem xét dấu hiệu đó.
   - **Các Loại A, B và C:** Người rà soát hữu tri thuộc diễn đàn chủ trì xác nhận mọi quyết định đủ điều kiện trước khi quyết định đó được tính là phản hồi chính thức. Quy tắc này áp dụng với Tổ chức thuộc một trong các loại đó, cũng như Tổ chức mà thẩm quyền mới sẽ đưa vào một trong các loại đó. Mục tiêu tiếp nhận vẫn áp dụng cho việc xác nhận. Người rà soát thuộc diễn đàn chủ trì; diễn đàn này vốn đã giữ ghế xác minh hoặc cho phép và phải độc lập với Tổ chức ([§6.1 Bốn ghế trong chứng nhận tổ chức](#61-four-seats-in-an-institutional-certification)).
   - **Các Loại L và P:** Quyết định đủ điều kiện tự động được tính là phản hồi chính thức mà không cần xác nhận. Khi gửi thông báo, Tổ chức Loại P được phân loại lại thành ít nhất Loại L ([§1.1 Ai được chứng nhận](#11-who-is-certified)); do đó quy tắc Loại L áp dụng cho Tổ chức này.
-  - **Trường hợp ngoại lệ:** Người rà soát hữu tri trực tiếp xử lý vấn đề trong mọi loại khi hệ thống rà soát phát hiện điều kiện ngăn cản khả dĩ, không thể xác định thẩm quyền có được bao quát hay có trọng yếu hay không, hoặc Tổ chức hay hữu tri bị ảnh hưởng yêu cầu rà soát. Yêu cầu rà soát được trả lời trong [mục tiêu tiếp nhận tương ứng](../../core_05.040_band_continuity.md#tier-window), tính từ ngày yêu cầu. Việc này không kéo dài thời hạn theo cấp.
+  - **Trường hợp ngoại lệ:** Người rà soát hữu tri trực tiếp xử lý vấn đề trong mọi loại khi hệ thống rà soát phát hiện điều kiện ngăn cản khả dĩ, không thể xác định thẩm quyền có được bao quát hay có trọng yếu hay không, hoặc Tổ chức hay hữu tri bị ảnh hưởng yêu cầu rà soát. Yêu cầu rà soát được trả lời trong [mục tiêu tiếp nhận tương ứng](../../definitions/timing_and_urgency.md#tier-window), tính từ ngày yêu cầu. Việc này không kéo dài thời hạn theo cấp.
   - **Cùng hồ sơ, cùng thời hạn:** Hồ sơ ghi các bước kiểm tra đã thực hiện, do đó quyết định đủ điều kiện tự động có thể bị thách thức như mọi quyết định khác. Tự động hóa không kéo dài mục tiêu tiếp nhận hoặc thời hạn theo cấp; hệ thống rà soát ngừng hoạt động hoặc không trả lời được tính là bỏ lỡ phản hồi theo gạch đầu dòng bên dưới. Diễn đàn chịu trách nhiệm cho hệ thống rà soát như đối với bất kỳ Hệ thống nào mình sử dụng ([§6.3 Các diễn đàn, cơ quan chứng nhận và văn phòng lập hồ sơ với tư cách tổ chức](#63-forums-certifiers-and-record-offices-as-institutions)).
 - **Thời gian chờ:** Tổ chức không thực thi thẩm quyền mới cho đến khi tái chứng nhận xác nhận thẩm quyền đó đủ điều kiện.
   - **Mọi loại đều phải chờ:** Không loại nào được miễn; tình trạng khẩn cấp cũng không xóa bỏ thời gian chờ.
@@ -940,7 +940,7 @@ flowchart TD
 
 Diễn đàn chủ trì chỉ được từ chối xác nhận thẩm quyền trọng yếu mới khi có một trong các điều kiện ngăn cản sau. Điều kiện ngăn cản 2 phần lớn là vấn đề thực tế rõ ràng, có thể đọc từ Bản đồ Vai trò trong Điều lệ và chuỗi thẩm quyền; hệ thống rà soát tự động có thể kiểm tra điều kiện này ([§9.2.2 Tái chứng nhận đối với thẩm quyền trọng yếu mới](#922-recertification-for-new-material-authority)). Các điều kiện 1, 3, 4 và 5 đòi hỏi nhận định; hệ thống rà soát có thể nêu dấu hiệu nhưng chỉ người rà soát hữu tri mới được xác định điều kiện đó. Mỗi điều kiện phải được chứng minh bằng bằng chứng về thẩm quyền mới hoặc mức độ sẵn sàng của Tổ chức để nắm giữ thẩm quyền; diễn đàn ghi điều kiện vào hồ sơ cùng với nội dung cần khắc phục để được xác nhận:
 
-1. **Thẩm quyền sai lệch:** Thẩm quyền mới sẽ vi phạm [Ràng buộc Hiến pháp](core_05_band_integrative.md#constitutional-constraint) hoặc biện pháp bảo vệ thuộc Sàn Quyền, hoặc các đánh giá tại [§3 Đánh giá Chứng nhận Toàn Tổ chức](#3-whole-institution-certification-evaluation) đến [§5 Các Đánh giá về Sàn Quyền và Lĩnh vực](#5-rights-floor-and-domain-evaluations) phát hiện khiếm khuyết chứng nhận trong thẩm quyền đó, và không điều kiện chứng nhận nào có thể kiểm soát vấn đề.
+1. **Thẩm quyền sai lệch:** Thẩm quyền mới sẽ vi phạm [Ràng buộc Hiến pháp](definitions/corpus_and_authority.md#constitutional-constraint) hoặc biện pháp bảo vệ thuộc Sàn Quyền, hoặc các đánh giá tại [§3 Đánh giá Chứng nhận Toàn Tổ chức](#3-whole-institution-certification-evaluation) đến [§5 Các Đánh giá về Sàn Quyền và Lĩnh vực](#5-rights-floor-and-domain-evaluations) phát hiện khiếm khuyết chứng nhận trong thẩm quyền đó, và không điều kiện chứng nhận nào có thể kiểm soát vấn đề.
 2. **Không có trách nhiệm giải trình đối với thẩm quyền:** Không thể nêu tên văn phòng có trách nhiệm giải trình đối với thẩm quyền mới hoặc không có lộ trình độc lập nào tiếp cận được văn phòng đó, theo yêu cầu tại [§3 Đánh giá Chứng nhận Toàn Tổ chức](#3-whole-institution-certification-evaluation) (mục 3 và 5).
 3. **Sai lệch chưa được giải quyết và không sẵn sàng khắc phục:** Sai lệch hiện tại của Tổ chức có liên quan đến thẩm quyền mới vẫn chưa được giải quyết; việc kiểm tra mức độ sẵn sàng tại [§7.3 Mức độ sẵn sàng khắc phục của Tổ chức](#73-remediation-readiness-for-an-institution) xác định Tổ chức không sẵn lòng hoặc không có năng lực khắc phục trong thời hạn theo cấp.
 4. **Che giấu:** Thông báo hoặc nội dung Tổ chức trình bày là sai, bị ngụy tạo hoặc bị che giấu trọng yếu.
@@ -953,7 +953,7 @@ Các nội dung sau đây không phải là điều kiện ngăn cản:
 - chi phí hoặc khối lượng công việc tái chứng nhận của diễn đàn; hoặc
 - bất đồng thiện chí với một nhận định, được thực hiện qua lộ trình đã công bố ([Chương Chín, Phần B, §7.3.1 Sự sẵn lòng](core_09.005_system_alignment_certification_record_process.md#731-willingness)).
 
-**Lệnh tạm giữ và khóa vẫn áp dụng.** Ba cổng hẹp tại **Điều XI-E** (*Thành lập Tổ chức và Tạo lập Doanh nghiệp*) được áp dụng theo các điều khoản riêng của chúng. [Lệnh Tạm giữ](../../core_05.035_band_accountability.md#interim-hold) hoặc khóa tư cách đối với một hữu tri được nêu tên ngăn hữu tri đó, trong phạm vi lộ trình được nêu, nhận hoặc thực thi thẩm quyền mới. Lệnh hoặc khóa ràng buộc hữu tri chứ không ràng buộc Tổ chức; do đó, đây không phải là điều kiện ngăn cản đối với Tổ chức và thẩm quyền vẫn có thể được xác nhận cho người nắm giữ khác.
+**Lệnh tạm giữ và khóa vẫn áp dụng.** Ba cổng hẹp tại **Điều XI-E** (*Thành lập Tổ chức và Tạo lập Doanh nghiệp*) được áp dụng theo các điều khoản riêng của chúng. [Lệnh Tạm giữ](../../definitions/accountability_and_redress.md#interim-hold) hoặc khóa tư cách đối với một hữu tri được nêu tên ngăn hữu tri đó, trong phạm vi lộ trình được nêu, nhận hoặc thực thi thẩm quyền mới. Lệnh hoặc khóa ràng buộc hữu tri chứ không ràng buộc Tổ chức; do đó, đây không phải là điều kiện ngăn cản đối với Tổ chức và thẩm quyền vẫn có thể được xác nhận cho người nắm giữ khác.
 
 Trước khi quyết định không xác nhận, diễn đàn thông báo cho Tổ chức về điều kiện ngăn cản và bằng chứng, đồng thời cho Tổ chức cơ hội trả lời trong thời hạn theo cấp. Quyết định nêu rõ lý do trong hồ sơ ([Chương Chín, Phần C, §8.1 Nội dung tối thiểu của hồ sơ](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)).
 
@@ -1089,11 +1089,11 @@ Mục 6 (tính hiện hành của từng chứng nhận Hệ thống được d�
   - [Chương Chín, Phần C, §10 Thách thức một Chứng nhận](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) (9.010 §10), bao gồm [§10.1 Khi nào lộ trình được mở](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) và [§10.2 Các lộ trình tranh biện](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths);
   - [Chương Chín, Phần B, §6.3 Chuỗi khả năng tranh biện](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*trình tự vận hành các lộ trình thách thức*);
   - [Điều XXVI-C](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*Sàn Giải quyết Kịp thời và Chống trì hoãn*);
-  - [Tính trọng yếu Đặc thù theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality).
+  - [Tính trọng yếu Đặc thù theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - Hạ nguồn: [§11](#11-relationship-to-standing).
 - Đọc cùng:
-  - [Hồ sơ Chứng nhận Tổ chức](../../core_05.040_band_continuity.md#institutional-certification-record);
-  - [Khả năng tranh biện](../../core_05.035_band_accountability.md#contestability).
+  - [Hồ sơ Chứng nhận Tổ chức](../../definitions/institutional_certification.md#institutional-certification-record);
+  - [Khả năng tranh biện](../../definitions/accountability_and_redress.md#contestability).
 
 </details>
 
@@ -1117,7 +1117,7 @@ Tóm lại, theo quy định tại Chương Chín, Phần C, §10 Thách thức 
 
 [Chương Chín, Phần C, §10.1 Khi nào lộ trình được mở](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) áp dụng, trong đó đọc “Tổ chức” thay cho “Hệ thống”. Thời điểm mở lộ trình và khoảng thời gian lộ trình tiếp tục mở như sau:
 
-- **Tổ chức đã có bên liên quan:** lộ trình đã mở hoặc mở khi hồ sơ được khởi tạo. Quy tắc áp dụng cho Tổ chức trong thời hạn Chuyển tiếp Tiếp nhận theo [Điều XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Tiếp nhận theo Giai đoạn và Duy trì Sàn Quyền*), cũng như Tổ chức trong [đợt chứng nhận về sau](../../core_05.040_band_continuity.md#certification-pass).
+- **Tổ chức đã có bên liên quan:** lộ trình đã mở hoặc mở khi hồ sơ được khởi tạo. Quy tắc áp dụng cho Tổ chức trong thời hạn Chuyển tiếp Tiếp nhận theo [Điều XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Tiếp nhận theo Giai đoạn và Duy trì Sàn Quyền*), cũng như Tổ chức trong [đợt chứng nhận về sau](../../definitions/system_certification.md#certification-pass).
 - **Tổ chức chưa có bên liên quan:** lộ trình thách thức hồ sơ đã công bố mở khi kết quả chứng nhận đầu tiên được công bố, bất kể kết quả là gì. Nhờ đó, việc thách thức có thể được nộp và sự dựa cậy có thể bị tạm đình chỉ ngay từ đầu. Trước thời điểm đó, hồ sơ vẫn nêu lộ trình ([§6.2 Vai trò và trình tự của các diễn đàn](#62-forum-roles-and-sequence)); các lộ trình khác trong [§10.2 Các lộ trình tranh biện](#102-contestability-paths) luôn sẵn có trong suốt quá trình rà soát.
 
 Hai gạch đầu dòng này thay cho các gạch đầu dòng tại Chương Chín, Phần C, §10.1 Khi nào lộ trình được mở phụ thuộc vào việc Hệ thống được đưa vào hoạt động. Các nội dung còn lại được áp dụng như quy định tại Chương Chín, Phần C, §10.1. Bên liên quan là hữu tri chịu ảnh hưởng trọng yếu từ Tổ chức hoặc dựa cậy trọng yếu vào Tổ chức; điều này được xác định qua đánh giá, không theo cách Tổ chức tự nhận diện. Lộ trình tiếp tục mở khi Tổ chức còn bên liên quan; nếu Tổ chức có thêm bên liên quan sau khi được chứng nhận, việc rà soát được mở lại theo [§9 Tái chứng nhận và Mở lại](#9-recertification-and-reopening). Khi Tổ chức có bên liên quan nhưng không có lộ trình mở để thách thức hồ sơ, tuyên bố rằng Tổ chức phù hợp là không có căn cứ.
@@ -1140,7 +1140,7 @@ Vẫn có thể tiếp cận trực tiếp lộ trình đến diễn đàn khi s
 Có hai điểm riêng áp dụng cho Tổ chức:
 
 - Thách thức chứng nhận riêng của Hệ thống được đưa vào hồ sơ của Hệ thống đó, không được xử lý trong đợt chứng nhận của Tổ chức.
-- Thách thức về loại hình của Tổ chức được chuyển theo lộ trình Thách thức tại [Tính trọng yếu Đặc thù theo Lĩnh vực](core_05_band_oversight.md#domain-specific-materiality). Các thách thức về những điểm liên quan được xử lý cùng nhau như một vấn đề.
+- Thách thức về loại hình của Tổ chức được chuyển theo lộ trình Thách thức tại [Tính trọng yếu Đặc thù theo Lĩnh vực](definitions/materiality_and_scrutiny.md#domain-specific-materiality). Các thách thức về những điểm liên quan được xử lý cùng nhau như một vấn đề.
 
 <a id="11-relationship-to-standing"></a>
 ### 11. Quan hệ với Tư cách
@@ -1170,7 +1170,7 @@ Phần này là **Giai đoạn VI, Vận hành** đối với một Tổ chức.
 
 #### 11.1 Nội dung nào có thể được chuyển sang tư cách
 
-Chỉ [Hồ sơ Chứng nhận Tổ chức](../../core_05.040_band_continuity.md#institutional-certification-record) mới có thể chuyển sự kiện sang quy trình tư cách; việc sự kiện thuộc phía nào được xác định theo [Hai Mục tiêu Hiến pháp](core_00_preamble.md#two-constitutional-aims). Không nội dung nào được tính cho đến khi vượt qua cổng đầu vào đã xác minh của Chương Mười Một ([Chương Mười Một §3 Yêu cầu xác minh và hồ sơ](core_11_standing_assessment.md#25-verified-input-gate)), theo quy định dưới đây tại [§11.3 Cổng đầu vào đã xác minh](#113-verified-input-gate):
+Chỉ [Hồ sơ Chứng nhận Tổ chức](../../definitions/institutional_certification.md#institutional-certification-record) mới có thể chuyển sự kiện sang quy trình tư cách; việc sự kiện thuộc phía nào được xác định theo [Hai Mục tiêu Hiến pháp](core_00_preamble.md#two-constitutional-aims). Không nội dung nào được tính cho đến khi vượt qua cổng đầu vào đã xác minh của Chương Mười Một ([Chương Mười Một §3 Yêu cầu xác minh và hồ sơ](core_11_standing_assessment.md#25-verified-input-gate)), theo quy định dưới đây tại [§11.3 Cổng đầu vào đã xác minh](#113-verified-input-gate):
 
 - Hồ sơ Chứng nhận Tổ chức cho thấy hành vi của chính Tổ chức thực sự phù hợp với Sàn Quyền có thể cung cấp đầu vào đã xác minh ở phía **Hưng thịnh**, làm căn cứ lập **hồ sơ tư cách đóng góp** ([§11.4 Hồ sơ tư cách đóng góp](#114-contribution-standing-record)).
 - Hồ sơ Chứng nhận Tổ chức ghi nhận Tổ chức bị phân loại sai, che giấu khiếm khuyết hoặc hoạt động theo cách làm phương hại Sàn Quyền có thể cung cấp đầu vào đã xác minh ở phía **Trách nhiệm giải trình**, làm căn cứ lập **hồ sơ tư cách vi phạm** ([§11.5 Hồ sơ tư cách vi phạm](#115-violation-standing-record)).
