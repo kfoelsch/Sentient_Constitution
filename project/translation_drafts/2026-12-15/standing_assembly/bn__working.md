@@ -223,7 +223,13 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: bn__section_6_2_method.md; unreviewed. -->
+
+আনুপাতিকতার অধীনে যাচাইকৃত সমন্বিত লাভ বা ক্ষতি LEQU-তে হিসাব করুন। লঙ্ঘনে LEQU ক্ষতি ও ঝুঁকিতে থাকা LEQU-এর মধ্যে বড়টি নিন। যে সংখ্যাগত সীমায় পরিমাণটি পড়ে সেই এক স্লট দিন। দুই অক্ষে সীমা একই। স্বাধীন হিসাব স্লট-সীমার দুই পাশে পড়লে প্রযোজ্য প্রমাণমান অনুযায়ী উচ্চতরটি প্রমাণিত না হলে নিম্ন স্লট নিন এবং হিসাবের বিস্তার ও কারণ লিখুন। অবদানে ভিত্তি ও সাংবিধানিক সামঞ্জস্যের শর্ত বহাল থাকে। সংখ্যাগত সীমা অন্যের ওপর চাপানো বা সংবিধানবিরোধী ফলকে অবদান বানায় না। উপকার, ক্ষতি ও আচরণের বিবরণ আলাদা রাখুন। আচরণ দায় নির্ধারণ, সুরক্ষা বা প্রশ্ন 3-এর ফলকে প্রভাবিত করতে পারে, স্লটকে নয়। অধ্যায় চৌদ্দ আলাদাভাবে নির্ধারণ করে 7–9 স্লটের যাচাইকৃত লঙ্ঘনে ACMD যুক্ত হবে কি না।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/bn__section_7_opening.md; unreviewed. -->
 

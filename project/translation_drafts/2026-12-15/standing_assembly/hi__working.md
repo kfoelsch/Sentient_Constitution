@@ -223,7 +223,13 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: hi__section_6_2_method.md; unreviewed. -->
+
+अनुपातिकता के अनुसार सत्यापित कुल लाभ या हानि का LEQU अनुमान लगाएँ। उल्लंघन में LEQU हानि और जोखिम में LEQU में से बड़ा लें। उसी एक स्थान को चुनें जिसकी संख्यात्मक सीमा में यह मात्रा आती है। दोनों अक्षों पर सीमा समान है। स्वतंत्र अनुमान सीमा के दोनों ओर हों तो लागू प्रमाण मानक के अनुसार उच्च स्थान सिद्ध न होने तक निचला स्थान दें, और अनुमान का फैलाव तथा कारण लिखें। योगदान के आधार और संवैधानिक अनुरूपता की शर्तें बनी रहती हैं। संख्यात्मक सीमा बाहरीकृत या संविधान-विरुद्ध परिणाम को योगदान नहीं बनाती। लाभ, हानि और आचरण के विवरण अलग दर्ज करें। आचरण आरोपण, सुरक्षा या प्रश्न 3 के परिणाम बदल सकता है, LEQU स्थान नहीं। अध्याय चौदह स्वतंत्र रूप से तय करता है कि सत्यापित 7–9 उल्लंघन पर ACMD लगेगा या नहीं।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/hi__section_7_opening.md; unreviewed. -->
 

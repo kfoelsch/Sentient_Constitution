@@ -223,7 +223,13 @@ Etki yalnızca kişi sayısıyla ölçülmez. Bir kişi üzerindeki derin etki, 
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: tr__section_6_2_method.md; unreviewed. -->
+
+Doğrulanmış bütünleşik fayda veya kaybı Orantılılık uyarınca LEQU ile tahmin edin. İhlalde LEQU kaybı ile riskteki LEQU değerinden büyüğünü alın. Bu büyüklüğün sayısal aralığına düştüğü tek konumu atayın. İki eksenin eşikleri aynıdır. Bağımsız tahminler sınırın iki tarafına düşerse, uygulanabilir kanıt standardıyla üst konum gösterilmedikçe alt konumu atayın; aralığı ve gerekçeyi kaydedin. Katkı için temel ve anayasal uyum koşulları sürer. Sayısal eşik, dışsallaştırılmış veya Anayasa tarafından geçersiz kılınmış çıktıyı katkıya dönüştürmez. Fayda, zarar ve davranış tanımlayıcılarını ayrı kaydedin. Davranış atıf, güvence veya 3. soru sonuçlarını etkileyebilir, LEQU konumunu değiştirmez. Bölüm on dört, 7–9 konumundaki doğrulanmış ihlale ACMD uygulanıp uygulanmayacağını ayrıca belirler.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/tr__section_7_opening.md; unreviewed. -->
 

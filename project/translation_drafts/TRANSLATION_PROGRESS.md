@@ -282,5 +282,15 @@ estimates remain unchanged.
 The candidates remain unreviewed and unpublished. The source-based cost
 estimates are unchanged.
 
+## Scaling-method continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. Source-linked opening and §1 candidates now exist for all 19 locales in the [Home assembly](2026-12-15/home_assembly/README.md). | Example fields, mixed language and semantic review remain. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. The [standing assembly](2026-12-15/standing_assembly/README.md) adds §6.2 scaling method candidates for 13 non-Group-B locales. | Six-row table, risk dimensions, Trace, table alignment and semantic review remain. |
+
+These candidates remain unreviewed and unpublished. Source estimates are
+unchanged and do not measure actual usage.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

@@ -106,6 +106,9 @@ def build():
             if locale in SECTION4_LOCALES and section in ("6", "6.1", "6.2"):
                 names = [f"assembly:section_{section.replace('.', '_')}_plain"]
                 gap = "Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open."
+            if locale in SECTION4_LOCALES and section == "6.2":
+                names.append("assembly:section_6_2_method")
+                gap = "Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open."
             if locale in SECTION4_LOCALES and section == "6.1":
                 names.append("assembly:section_6_1_labels")
                 if locale in {"ar", "es", "fr", "tr", "zh"}:

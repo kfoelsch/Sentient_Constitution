@@ -223,7 +223,13 @@ Le nombre seul ne mesure pas l’impact. Un effet profond sur une personne peut 
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: fr__section_6_2_method.md; unreviewed. -->
+
+Estimez le bénéfice ou la perte vérifiés intégrés en LEQU selon la proportionnalité. Pour une violation, retenez le plus élevé entre la perte LEQU et le LEQU exposé au risque. Attribuez l’unique position dont la plage numérique contient ce montant; les seuils sont identiques sur les deux axes. Si des estimations indépendantes encadrent une limite, attribuez la position inférieure sauf si la supérieure est démontrée selon la norme de preuve applicable, et consignez l’écart et les motifs. Les conditions de base et d’alignement constitutionnel restent applicables aux contributions. Un seuil numérique ne transforme pas un résultat externalisé ou contraire à la Constitution en contribution. Consignez séparément les descripteurs de bénéfice, préjudice et conduite. La conduite peut influer sur l’attribution, les garanties ou la question 3, mais pas sur la position LEQU. Le chapitre quatorze décide séparément si l’ACMD s’applique à une violation vérifiée en position 7–9.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/fr__section_7_opening.md; unreviewed. -->
 

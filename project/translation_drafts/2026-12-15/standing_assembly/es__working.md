@@ -223,7 +223,13 @@ El impacto no se mide solo por cantidad de personas. Un efecto profundo en una p
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: es__section_6_2_method.md; unreviewed. -->
+
+Estime el beneficio o la pérdida verificados e integrados en LEQU conforme a la proporcionalidad; en una infracción use el mayor entre la pérdida LEQU y el LEQU en riesgo. Asigne la única posición cuyo intervalo numérico contenga la magnitud. Los umbrales son iguales en ambos ejes. Si estimaciones independientes quedan a ambos lados del límite, asigne la posición inferior salvo que la superior se demuestre según la norma probatoria aplicable; registre el rango y los motivos. Se mantienen los requisitos de base y alineación constitucional para contribuciones. Un umbral no convierte en contribución el resultado externalizado o contrario a la Constitución. Registre por separado descriptores de beneficio, daño y conducta. La conducta puede afectar atribución, salvaguardas o consecuencias de la pregunta 3, pero no la posición LEQU. El capítulo catorce determina por separado si se aplica ACMD a una infracción verificada en posiciones 7–9.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/es__section_7_opening.md; unreviewed. -->
 

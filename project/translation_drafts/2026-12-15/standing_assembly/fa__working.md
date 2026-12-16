@@ -223,7 +223,13 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: fa__section_6_2_method.md; unreviewed. -->
+
+منفعت یا زیان تأییدشده یکپارچه را بر پایه تناسب و با LEQU برآورد کنید؛ در تخلف، مقدار بزرگ‌تر میان زیان LEQU و LEQU در معرض خطر را بگیرید. جایگاهی را تعیین کنید که بازه عددی آن این مقدار را دربرگیرد. آستانه‌ها در هر دو محور یکسان‌اند. اگر برآوردهای مستقل دو سوی مرز قرار گیرند، مگر آنکه جایگاه بالاتر با معیار اثبات مربوط نشان داده شود، جایگاه پایین‌تر را ثبت و دامنه و دلیل را بنویسید. شروط پایه و همسویی قانون اساسی برای مشارکت پابرجاست؛ آستانه عددی، خروجی زیان‌بار یا مغایر قانون اساسی را مشارکت نمی‌کند. توصیفگرهای منفعت، زیان و رفتار را جدا ثبت کنید. رفتار می‌تواند انتساب، تدابیر حفاظتی یا پیامدهای پرسش سوم را تغییر دهد، نه جایگاه LEQU را. فصل چهاردهم مستقلاً تعیین می‌کند که آیا سوءرفتار ضدقانون اساسی به تخلف تأییدشده جایگاه 7 تا 9 تعلق می‌گیرد.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/fa__section_7_opening.md; unreviewed. -->
 

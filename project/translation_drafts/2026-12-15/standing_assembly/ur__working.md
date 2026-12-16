@@ -223,7 +223,13 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: ur__section_6_2_method.md; unreviewed. -->
+
+تناسب کے تحت تصدیق شدہ مجموعی فائدے یا نقصان کا LEQU میں اندازہ لگائیں۔ خلاف ورزی میں LEQU نقصان اور خطرے میں LEQU میں سے بڑا لیں۔ اسی عددی حد والا واحد مقام دیں۔ دونوں محوروں کی حدود یکساں ہیں۔ آزاد اندازے حد کے دونوں طرف ہوں تو قابل اطلاق ثبوتی معیار کے مطابق اونچا مقام ثابت نہ ہونے تک نچلا مقام دیں اور اندازوں کا پھیلاؤ اور وجوہ درج کریں۔ شراکت کی بنیادی اور آئینی مطابقت کی شرائط برقرار رہتی ہیں۔ عددی حد بیرونی نقصان یا آئین سے شکستہ نتیجے کو شراکت نہیں بناتی۔ فائدے، نقصان اور طرزعمل کے اوصاف الگ درج کریں۔ طرزعمل نسبت، تحفظات یا سوال 3 کے نتائج پر اثر ڈال سکتا ہے، LEQU مقام پر نہیں۔ باب چودہ الگ سے طے کرتا ہے کہ 7–9 مقام کی تصدیق شدہ خلاف ورزی پر ACMD لاگو ہوگا یا نہیں۔
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/ur__section_7_opening.md; unreviewed. -->
 

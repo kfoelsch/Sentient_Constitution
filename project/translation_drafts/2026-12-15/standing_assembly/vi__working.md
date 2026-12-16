@@ -223,7 +223,13 @@ Không chỉ đếm người để đo tác động. Tác động sâu với m�
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: vi__section_6_2_method.md; unreviewed. -->
+
+Ước tính lợi ích hoặc tổn thất tổng hợp đã xác minh bằng LEQU theo tính tương xứng. Với vi phạm, lấy giá trị lớn hơn giữa tổn thất LEQU và LEQU có nguy cơ. Gán vị trí duy nhất có khoảng số chứa mức đó. Hai trục dùng cùng ngưỡng. Nếu các ước tính độc lập nằm hai phía ranh giới, gán vị trí thấp hơn trừ khi vị trí cao hơn được chứng minh theo chuẩn chứng cứ áp dụng; ghi lại khoảng ước tính và lý do. Điều kiện nền và phù hợp hiến định vẫn áp dụng cho đóng góp. Ngưỡng số không biến kết quả đẩy chi phí sang người khác hoặc trái Hiến pháp thành đóng góp. Ghi riêng mô tả lợi ích, thiệt hại và hành vi. Hành vi có thể ảnh hưởng quy trách nhiệm, bảo đảm hoặc hệ quả Câu hỏi 3, nhưng không đổi vị trí LEQU. Chương mười bốn quyết định riêng ACMD có gắn với vi phạm đã xác minh ở mức 7–9 hay không.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+
+> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/vi__section_7_opening.md; unreviewed. -->
 
