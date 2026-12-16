@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1826–1832
+# Archived doc_architecture move history: moves 1826–1834
 
 Archived on 2026-12-16 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -17,3 +17,7 @@ Archived on 2026-12-16 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and thirty-first move (Subcore 3 definition rule labels, custodian asked to continue, 2026-12-14, uncommitted).** Added Rule lines to 14 definitions in 3-L2, 3-L3, and 3-N using their existing failure conditions and measurement requirements. Kept the existing conditions and scope limits.
 
 **One thousand eight hundred and thirty-second move (Custodian sign-off on Subcore 7-A Electoral Office; custodian decision; 2026-12-14; committed).** Recorded custodian sign-off on [Subcore 7-A](../subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*) in `tools/architecture/custodian_signoff.json`.
+
+**One thousand eight hundred and thirty-third move (Subcore 3 review status and Self-Healing wording, custodian asked to continue, 2026-12-14, uncommitted).** Clarified that the root-cause obligation stays open when recovery closes a defective condition, as the existing failure rule requires. Updated the review tracker with the cleanup status and the certification reopening question for custodian sign-off. No duties or scope changed.
+
+**One thousand eight hundred and thirty-fourth move (Support Documents layer and inventory in custodian sign-off audit; custodian decision; 2026-12-14; committed).** At the custodian's direction, added a fourth **Support** layer (*Support Documents*) to `tools/custodian_signoff_audit.py` covering all reader-facing non-binding documents across six auto-discovered categories (Front Doors, Guides and Overviews, Adoption Kits, Easy-Entry Guides, Implementation Guides and References, and AI Corpus Guides), added `--inventory` and `--write-inventory` flags plus `make support-docs-inventory` in `Makefile`, and generated the clickable Support Documents inventory at `doc_architecture/generated/support_documents_inventory.md`.

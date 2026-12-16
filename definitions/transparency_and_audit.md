@@ -670,7 +670,7 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - **Covers:** whether a system's or institution's behavior, outputs, and effects can be detected and measured from outside, and validated independently, for [Auditability](transparency_and_audit.md#defo11-auditability).
     - **Rule:** verification counts only when all of these hold:
-      - **detectable from outside:** behavior can be detected from outside before independent validation counts;
+      - **detectable from outside:** behavior can be detected and measured from outside before independent validation counts — including, especially for **Class A**, **Class B**, and **Class C** systems and institutions, enough repeatable external observations over time to apply **statistical process control (SPC)** against baselines;
       - **practical access:** under [Article XVIII-C](../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*) and [Feasibility](harm_and_proportionality.md#defa-i3-feasibility);
       - **independent:** it does not rest on the operator's or institution's own word;
       - **proportionate burden:** under [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact); and
@@ -698,7 +698,7 @@ See **Anti-Segmentation Principle**.
 
     **Secondary assessment:** confirm independent validation by methods that:
     - affected and properly authorized parties can actually carry out ([Article XVIII-C](../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](harm_and_proportionality.md#defa-i3-feasibility));
-    - rest on evidence detectable from outside, not on internal claims or inferred intent;
+    - rest on evidence detectable from outside — not on internal claims or inferred intent — with enough repeated comparable observations, especially for **Class A**, **Class B**, and **Class C** systems and institutions, to apply **statistical process control (SPC)** against baselines;
     - are sized to the system's or institution's impact under [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact); and
     - stay reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
   - **Tertiary measure:**

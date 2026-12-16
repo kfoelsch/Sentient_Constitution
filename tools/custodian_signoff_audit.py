@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dirt-simple custodian sign-off progress report across core, subcore, corpus, and support documents."""
+"""Dirt-simple custodian sign-off progress report across core, definitions, subcore, corpus, and support documents."""
 
 from __future__ import annotations
 
@@ -70,7 +70,9 @@ def collect_support_groups(root: Path) -> list[tuple[str, list[Path]]]:
 
 def collect_layers(root: Path) -> dict[str, list[Path]]:
     core = sorted(root.glob("core_*.md"))
-    subcore = sorted(root.glob("subcore_*.md")) + sorted((root / "definitions").glob("*.md"))
+    defs_dir = root / "definitions"
+    definitions = sorted(defs_dir.glob("*.md")) if defs_dir.is_dir() else []
+    subcore = sorted(root.glob("subcore_*.md"))
     corpus: list[Path] = []
     for hub in CORPUS_HUBS:
         p = root / hub
@@ -83,7 +85,13 @@ def collect_layers(root: Path) -> dict[str, list[Path]]:
     support: list[Path] = []
     for _group_name, paths in collect_support_groups(root):
         support.extend(paths)
-    return {"Core": core, "Subcore": subcore, "Corpus": corpus, "Support": support}
+    return {
+        "Core": core,
+        "Definitions": definitions,
+        "Subcore": subcore,
+        "Corpus": corpus,
+        "Support": support,
+    }
 
 
 def count_lines(path: Path) -> int:
@@ -237,11 +245,11 @@ def main(argv: list[str] | None = None) -> int:
         totals["tl"] += tl
 
     print("Custodian Sign-Off Progress:")
-    print(f"  {'Layer':<8} {'Signed Files':>18} {'Unsigned Files':>18} {'Signed Lines':>22} {'Unsigned Lines':>22}")
+    print(f"  {'Layer':<12} {'Signed Files':>18} {'Unsigned Files':>18} {'Signed Lines':>22} {'Unsigned Lines':>22}")
     for name, sf, tf, sl, tl in rows:
         uf, ul = tf - sf, tl - sl
         print(
-            f"  {name:<8} "
+            f"  {name:<12} "
             f"{sf:>3}/{tf:<3} ({pct(sf, tf):5.1f}%)   "
             f"{uf:>3}/{tf:<3} ({pct(uf, tf):5.1f}%)   "
             f"{sl:>6}/{tl:<6} ({pct(sl, tl):5.1f}%)   "
@@ -250,7 +258,7 @@ def main(argv: list[str] | None = None) -> int:
     sf, tf, sl, tl = totals["sf"], totals["tf"], totals["sl"], totals["tl"]
     uf, ul = tf - sf, tl - sl
     print(
-        f"  {'Total':<8} "
+        f"  {'Total':<12} "
         f"{sf:>3}/{tf:<3} ({pct(sf, tf):5.1f}%)   "
         f"{uf:>3}/{tf:<3} ({pct(uf, tf):5.1f}%)   "
         f"{sl:>6}/{tl:<6} ({pct(sl, tl):5.1f}%)   "
@@ -269,16 +277,21 @@ def main(argv: list[str] | None = None) -> int:
 
     by_name = {r[0]: r for r in rows}
     c = by_name["Core"]
+    d = by_name["Definitions"]
     s = by_name["Subcore"]
     k = by_name["Corpus"]
     u = by_name["Support"]
     print(
         "ADVISORY: SIGN-OFF: "
-        f"Total {sf}/{tf} files ({pct(sf, tf):.1f}%), {sl}/{tl} lines ({pct(sl, tl):.1f}%) | "
-        f"Core {c[1]}/{c[2]} ({pct(c[1], c[2]):.1f}% files, {pct(c[3], c[4]):.1f}% lines) | "
-        f"Subcore {s[1]}/{s[2]} ({pct(s[1], s[2]):.1f}% files, {pct(s[3], s[4]):.1f}% lines) | "
-        f"Corpus {k[1]}/{k[2]} ({pct(k[1], k[2]):.1f}% files, {pct(k[3], k[4]):.1f}% lines) | "
-        f"Support {u[1]}/{u[2]} ({pct(u[1], u[2]):.1f}% files, {pct(u[3], u[4]):.1f}% lines)"
+        f"Total {sf}/{tf} ({pct(sf, tf):.1f}%f, {pct(sl, tl):.1f}%l) | "
+        f"Core {c[1]}/{c[2]} ({pct(c[1], c[2]):.1f}%f) | "
+        f"Subcore {s[1]}/{s[2]} ({pct(s[1], s[2]):.1f}%f, {pct(s[3], s[4]):.1f}%l) | "
+        f"Corpus {k[1]}/{k[2]} ({pct(k[1], k[2]):.1f}%f) | "
+        f"Support {u[1]}/{u[2]} ({pct(u[1], u[2]):.1f}%f)"
+    )
+    print(
+        "ADVISORY: SIGN-OFF (Definitions): "
+        f"{d[1]}/{d[2]} files ({pct(d[1], d[2]):.1f}%), {d[3]}/{d[4]} lines ({pct(d[3], d[4]):.1f}%)"
     )
     return 0
 
