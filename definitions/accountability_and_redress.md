@@ -535,7 +535,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 19-A §3.1 Whether to Act](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Enforcement Record*).
+- Canonical owner: [Subcore 19-A §3.1 Whether to Act](../subcore_19.010_special_enforcement.md#enforcement-record) (19.010 §3.1) (*Enforcement Record*).
 - Upstream: **Article XXIX** (*Justice After Verified Violation*); [Chapter Nineteen §8 Routing to Special Enforcement](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
 - Cluster component: none.
 - Read with:
@@ -554,8 +554,8 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What it is**
   - **In scope:**
     - **Covers:** The written authorization that a forum issues for a step routed to special enforcement, entered on the Forum Case Record of the matter. It names:
-      - the outcome being carried out;
-      - the Standing Record on which that outcome rests;
+      - the [binding order](accountability_and_redress.md#defa-s14-binding-order) being carried out;
+      - the Standing Record on which that binding order rests;
       - the enforcement body that carries it out;
       - the steps it authorizes and their limits; and
       - the material facts on which it rests.
@@ -567,7 +567,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - **Type I / Type N preserved:** victim, witness, contact, location, and private Standing Record details (slots 1–4) keep their **Type I** or **Type N** protections and are never exposed by **Type O** release or **Type S** expiry.
     - **Not a defense:** An unwritten authorization does not establish an Enforcement Record.
   - **Out of scope:**
-    - the outcome and findings it carries out, which the merits decision sets;
+    - the binding order and findings it carries out, which the merits decision sets;
     - an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which limits an authority while facts are still being verified; and
     - the floors for each step, which [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states —
     those sit under their own homes, not under this entry.

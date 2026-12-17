@@ -2,10 +2,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore, read as one text. It contains **Subcore 19-A** — the added rules for carrying out an outcome when the step involves money or assets, or force, and for finding and removing the root causes of enforcement failure. It follows [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement), which routes those steps here under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement), and it is read before [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship). Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore, read as one text. It contains **Subcore 19-A** — the added rules for carrying out a binding order when the step involves money or assets, or force, and for finding and removing the root causes of enforcement failure. It follows [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement), which routes those steps here under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement), and it is read before [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship). Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
 >
 > - **Constitutional owner:** the added safeguards for money and seizure, for any use or threat of force, and for root-cause evaluation of enforcement failure.
-> - **Anti-relocation rule:** this file adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and never lowers it. It does not restate how outcomes are reached, who rules on disputes, or the Rights Floor limits on restriction, which stay where they are.
+> - **Anti-relocation rule:** this file adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and never lowers it. It does not restate how binding orders are issued, who rules on disputes, or the Rights Floor limits on restriction, which stay where they are.
 >
 > **Upstream:** [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
 > **Downstream:** [Subcore 19-B](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) (*Special Enforcement Procedure*).
@@ -29,7 +29,7 @@
 
 <br>
 
-Subcore 19-A is the constitutional owner of **special enforcement**: the added safeguards that apply when carrying out an outcome means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
+Subcore 19-A is the constitutional owner of **special enforcement**: the added safeguards that apply when carrying out a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -43,14 +43,14 @@ Subcore 19-A is the constitutional owner of **special enforcement**: the added s
 
 <br>
 
-*In plain terms: taking someone's money or property, or using force, can do lasting harm even when the outcome behind it is right. This file holds the extra rules for those steps, and for finding out why enforcement keeps failing so that the cause can be fixed. The aim is that enforcement leaves as little trauma behind as the outcome allows.*
+*In plain terms: taking someone's money or property, or using force, can do lasting harm even when the binding order behind it is right. This file holds the extra rules for those steps, and for finding out why enforcement keeps failing so that the cause can be fixed. The aim is that enforcement leaves as little trauma behind as the binding order allows.*
 
-**Purpose:** Subcore 19-A states the added rules for the steps of enforcement that carry the greatest risk of lasting harm, so that outcomes are delivered in a way that supports a sustainable, healthy society rather than wearing it down.
+**Purpose:** Subcore 19-A states the added rules for the steps of enforcement that carry the greatest risk of lasting harm, so that binding orders are carried out in a way that supports a sustainable, healthy society rather than wearing it down.
 
 **Role:** Where this file sits:
 
 - It receives the steps that [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) sends here. The rest of the binding order stays under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*).
-- It adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) sections 3 to 7 and never lowers them. It adds no new kind of consequence and does not reopen any outcome.
+- It adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) sections 3 to 7 and never lowers them. It adds no new kind of consequence and does not reopen any binding order.
 - Its rules are read with **Article XXIX** (*Justice After Verified Violation*), so that no step under this file becomes revenge, cruelty, or a second punishment.
 
 Every step under this file applies these principles:
@@ -64,8 +64,8 @@ This file says how those principles apply when money, assets, or force are invol
 **Chapter scope:** The chapter covers:
 
 - **money and seizure:** freezing, seizing, taking, or recovering money, funds, or other assets, including protection of what a sentient needs to live and of those who depend on the party;
-- **potential violence:** any use or threat of physical force, and any carrying out of an outcome where violence is reasonably foreseeable, with de-escalation first and force only as a last resort;
-- **root-cause evaluation:** finding out why the same kind of outcome keeps going undelivered, or why refusals or stalling recur, so that the cause can be removed rather than repeated; and
+- **potential violence:** any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable, with de-escalation first and force only as a last resort;
+- **root-cause evaluation:** finding out why the same kind of binding order repeatedly goes unenforced, or why refusals or stalling recur, so that the cause can be removed rather than repeated; and
 - **minimal trauma:** in all three areas, carry out the binding order in the way that causes the least lasting harm to each sentient involved. This protects those who enforce the order, those it is enforced against, and others affected by it, such as dependents and bystanders.
 
 <a id="2-why-special-enforcement-exists"></a>
@@ -80,13 +80,13 @@ This file says how those principles apply when money, assets, or force are invol
 
 <br>
 
-*In plain terms: some outcomes can only be delivered by freezing or seizing money or property, or by using force. These steps keep sentients safe from someone who is still dangerous, protect the wellbeing of those who depend on an outcome, and recover what is owed so harm can be repaired. Because they are so strong, this file makes sure they are used with the most care, and that enforcement failures are fixed at their source.*
+*In plain terms: some binding orders can only be carried out by freezing or seizing money or property, or by using force. These steps keep sentients safe from someone who is still dangerous, protect the wellbeing of those who depend on a binding order, and recover what is owed so harm can be repaired. Because they are so strong, this file makes sure they are used with the most care, and that enforcement failures are fixed at their source.*
 
-Special enforcement exists because some outcomes cannot be delivered any other way. A sentient who keeps threatening others has to be stopped for everyone's **safety**. Sentients harmed by a violation need what they are owed, and assets that are about to vanish have to be frozen before they do, or **remediation** never comes. Communities need to know that a verified outcome will actually be carried out, because their **wellbeing** depends on rules that hold. Without these powers, the most dangerous and most determined actors would be the ones the Constitution could not reach.
+Special enforcement exists because some binding orders cannot be carried out any other way. A sentient who keeps threatening others has to be stopped for everyone's **safety**. Sentients harmed by a violation need what they are owed, and assets that are about to vanish have to be frozen before they do, or **remediation** never comes. Communities need to know that a verified binding order will actually be carried out, because their **wellbeing** depends on rules that hold. Without these powers, the most dangerous and most determined actors would be the ones the Constitution could not reach.
 
-The same powers can do lasting harm if they are used carelessly, so this file sets how they are used: freeze or seize no more than the outcome needs, leave what a household needs to live, and prefer non-lethal and indirect means wherever they will still achieve those three ends. Enforcement carried out this way, with as little trauma as the outcome allows, keeps sentients willing to come forward, to comply, and to repair, and it builds trust in enforcement rather than fear of it.
+The same powers can do lasting harm if they are used carelessly, so this file sets how they are used: freeze or seize no more than the binding order requires, leave what a household needs to live, and prefer non-lethal and indirect means wherever they will still achieve those three ends. Enforcement carried out this way, with as little trauma as the binding order allows, keeps sentients willing to come forward, to comply, and to repair, and it builds trust in enforcement rather than fear of it.
 
-The same logic applies to failure. When the same kind of outcome keeps going undelivered, the cause is usually in the design: a body without the capacity to act, an incentive that rewards delay, a gap that lets assets slip away. [What Systems Reward](core_00.000_preamble.md#what-systems-reward) applies here too: if the system rewards dodging, it gets dodging. [**Article XXI** (*Root Cause Analysis and Adaptive Response*)](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) states the principle: when something keeps failing, the real cause is found and fixed, not patched over. Finding and removing the cause is cheaper and kinder than repeating the failure.
+The same logic applies to failure. When the same kind of binding order repeatedly goes unenforced, the cause is usually in the design: a body without the capacity to act, an incentive that rewards delay, a gap that lets assets slip away. [What Systems Reward](core_00.000_preamble.md#what-systems-reward) applies here too: if the system rewards dodging, it gets dodging. [**Article XXI** (*Root Cause Analysis and Adaptive Response*)](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) states the principle: when something keeps failing, the real cause is found and fixed, not patched over. Finding and removing the cause is cheaper and kinder than repeating the failure.
 
 **Grounded in:**
 
@@ -137,14 +137,14 @@ No step is taken without an Enforcement Record, a named body, and a reason why n
 Every step under this file starts from an Enforcement Record.
 
 - **Who issues it:** the issuing forum issues it and enters it on the Forum Case Record of the matter.
-- **What it names:** the outcome being carried out, the Standing Record on which that outcome rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
+- **What it names:** the [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) being carried out, the Standing Record on which that binding order rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
 
 <a id="312-acting-on-the-enforcement-record-and-pausing-a-step"></a>
 ##### 3.1.2 Acting on the Enforcement Record and Pausing a Step
 
 While the material facts named in the Enforcement Record hold, the enforcement body acts on the Enforcement Record without going back to the forum.
 
-Unless the outcome is carried out, the sentient surrenders, or a forum hearing a contest of that Standing Record pauses or ends reliance on it, a step is paused or abandoned only when a material fact it names changes materially: that is, in a way that would have led the forum to issue a different Enforcement Record or none. The enforcement body then pauses and returns the matter to the forum, which confirms, amends, or withdraws the Enforcement Record.
+Unless the binding order is carried out, the sentient surrenders, or a forum hearing a contest of that Standing Record pauses or ends reliance on it, a step is paused or abandoned only when a material fact it names changes materially: that is, in a way that would have led the forum to issue a different Enforcement Record or none. The enforcement body then pauses and returns the matter to the forum, which confirms, amends, or withdraws the Enforcement Record.
 
 <a id="313-immediate-danger"></a>
 ##### 3.1.3 Immediate Danger
@@ -165,19 +165,19 @@ Different parts of the Enforcement Record have different disclosure rules.
 
 A step is taken only by an enforcement body that the Enforcement Record names, acting within its authority under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
 
-Before the step, or as soon after it as safety allows, the enforcement body records in writing what it will do, the outcome it carries out, and why a less intrusive step would not work.
+Before the step, or as soon after it as safety allows, the enforcement body records in writing what it will do, the binding order it carries out, and why a less intrusive step would not work.
 
 <a id="316-necessity-proportion-and-the-least-intrusive-step"></a>
 ##### 3.1.6 Necessity, Proportion, and the Least Intrusive Step
 
-The step must be necessary to carry the outcome out, proportionate to what the outcome requires, and the least intrusive step that will work, under the principles named in [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope).
+The step must be necessary to carry out the binding order, proportionate to what the binding order requires, and the least intrusive step that will work, under the principles named in [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope).
 
 Where two steps would work, the one that leaves less lasting harm is taken.
 
 <a id="317-using-enforcement-and-emergency-contacts-first"></a>
 ##### 3.1.7 Using Enforcement and Emergency Contacts First
 
-Where the party bound by the outcome has a System Charter or Institutional Charter, the enforcement body uses the enforcement and emergency contacts that System Charter or Institutional Charter publishes ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10) before any more intrusive step, unless doing so would defeat the step or put someone in danger.
+Where the party bound by the binding order has a System Charter or Institutional Charter, the enforcement body uses the enforcement and emergency contacts that System Charter or Institutional Charter publishes ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10) before any more intrusive step, unless doing so would defeat the step or put someone in danger.
 
 <a id="32-how-to-act"></a>
 #### 3.2 How to Act
@@ -186,10 +186,10 @@ A step is shaped around everyone it touches, may be negotiated, and leaves as li
 
 - **Dependents and bystanders:**
   - **Who is reached:** before a step, the enforcement body checks who else it will reach: dependents, workers, customers, and anyone who relies on what the step touches.
-  - **Protecting them:** the step is planned so that harm to them is as low as the outcome allows.
-- <a id="negotiation-within-normal-limits"></a>**Negotiation within normal limits:** the enforcement body may negotiate with the sentient or party about how the outcome is carried out, without going back to the forum.
-  - **What may be agreed:** the time, place, and manner of surrender or payment; a payment schedule inside the outcome's time limits; who accompanies the sentient; the care of dependents, animals, and property; and a pause in escalation of no more than one prompt-review window at a time while talks go on in good faith.
-  - **What may not:** a change to the outcome, a finding, or the Enforcement Record; giving up the protected minimum or any floor in this file; or a promise of anything the outcome does not allow. An agreement that would need any of those goes to the forum.
+  - **Protecting them:** the step is planned so that harm to them is as low as the binding order allows.
+- <a id="negotiation-within-normal-limits"></a>**Negotiation within normal limits:** the enforcement body may negotiate with the sentient or party about how the binding order is carried out, without going back to the forum.
+  - **What may be agreed:** the time, place, and manner of surrender or payment; a payment schedule inside the binding order's time limits; who accompanies the sentient; the care of dependents, animals, and property; and a pause in escalation of no more than one prompt-review window at a time while talks go on in good faith.
+  - **What may not:** a change to the binding order, a finding, or the Enforcement Record; giving up the protected minimum or any floor in this file; or a promise of anything the binding order does not allow. An agreement that would need any of those goes to the forum.
   - **Recording:** the talks and any agreement are entered on the Forum Case Record.
 - **Minimal trauma:**
   - **Least lasting harm:** every step is designed, carried out, and reviewed to minimize lasting harm to each sentient while still fulfilling the binding order. This protection extends to those who enforce the order, those it is enforced against, and everyone else affected.
@@ -233,7 +233,7 @@ Freezing, seizing, taking, and recovering money, funds, and other assets serve [
   - **Assets used for harm:** an asset being used for violence or active harm may be taken at once, claims to it are heard as soon as the harm stops, it is returned to anyone not involved, and it is never returned to the sentient that used it ([Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return)).
   - **Third parties and dependents:** anyone with a claim is heard before a seizure, and no seizure leaves dependents without survival essentials.
 - **Profit and hidden assets:**
-  - **No profit, and excess returned:** nothing taken goes to the enforcement body's budget, no one is paid by the size of a seizure, an accounting goes to the affected party, and anything taken beyond what the outcome requires is returned.
+  - **No profit, and excess returned:** nothing taken goes to the enforcement body's budget, no one is paid by the size of a seizure, an accounting goes to the affected party, and anything taken beyond what the binding order requires is returned.
   - **Hidden assets and institutions:** look-through, anti-evasion, and institutional sanctions follow the rules named in [Subcore 19-B §3.4 Hidden Assets and Institutions](subcore_19.020_special_enforcement_procedure.md#34-hidden-assets-and-institutions).
 
 <a id="5-potential-violence-and-force"></a>
@@ -248,9 +248,9 @@ Freezing, seizing, taking, and recovering money, funds, and other assets serve [
 
 <br>
 
-*In plain terms: where enforcement could turn violent, the risk is checked first and talking comes first. Force is a last resort, used only by trained enforcement bodies that are allowed to use it, and only as much as it takes. Force is never used to collect money, and no one is ever killed to carry out an outcome. Every use of force is recorded and independently reviewed, and anyone hurt is cared for.*
+*In plain terms: where enforcement could turn violent, the risk is checked first and talking comes first. Force is a last resort, used only by trained enforcement bodies that are allowed to use it, and only as much as it takes. Force is never used to collect money, and no one is ever killed to carry out a binding order. Every use of force is recorded and independently reviewed, and anyone hurt is cared for.*
 
-This section governs any use or threat of physical force, and any carrying out of an outcome where violence is reasonably foreseeable. The full text is in [Subcore 19-B §4 Potential Violence and Force](subcore_19.020_special_enforcement_procedure.md#4-potential-violence-and-force). Its guarantees are:
+This section governs any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable. The full text is in [Subcore 19-B §4 Potential Violence and Force](subcore_19.020_special_enforcement_procedure.md#4-potential-violence-and-force). Its guarantees are:
 
 **Before force:**
 
@@ -261,7 +261,7 @@ This section governs any use or threat of physical force, and any carrying out o
 **Limits on force:**
 
 - **Never to collect money:** force is never used only to collect money or assets ([Subcore 19-B §4.3 Limits on Force](subcore_19.020_special_enforcement_procedure.md#43-limits-on-force)).
-- **No killing:** no one is killed to carry out an outcome, and killing is never a justice measure. Force that risks death is used only against an imminent threat of death or serious bodily injury that nothing less could stop in time.
+- **No killing:** no one is killed to carry out a binding order, and killing is never a justice measure. Force that risks death is used only against an imminent threat of death or serious bodily injury that nothing less could stop in time.
 
 **How force is used and how it ends:**
 

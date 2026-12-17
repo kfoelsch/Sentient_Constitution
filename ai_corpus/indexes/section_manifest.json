@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-17T16:59:39+00:00",
+  "generated_at": "2026-12-17T17:08:59+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -845,7 +845,7 @@
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":81,"anchor":null},
         {"header":"2. Why Enforcement Exists","level":3,"line_start":82,"line_end":105,"anchor":"#2-why-enforcement-exists"},
         {"header":"3. What Must Be Carried Out, and From When","level":3,"line_start":106,"line_end":123,"anchor":"#3-what-must-be-carried-out-and-from-when"},
-        {"header":"4. Who Carries Outcomes Out","level":3,"line_start":124,"line_end":169,"anchor":"#4-who-carries-outcomes-out"},
+        {"header":"4. Who Carries Out Binding Orders","level":3,"line_start":124,"line_end":169,"anchor":"#4-who-carries-out-binding-orders"},
         {"header":"4.1 Oath of Office","level":4,"line_start":141,"line_end":149,"anchor":"#41-oath-of-office"},
         {"header":"4.2 Naming Who Acts","level":4,"line_start":150,"line_end":157,"anchor":"#42-naming-who-acts"},
         {"header":"4.3 Separation, Public Offices, and Service","level":4,"line_start":158,"line_end":169,"anchor":"#43-separation-public-offices-and-service"},

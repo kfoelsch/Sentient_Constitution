@@ -1481,7 +1481,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 - Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Downstream:
-  - [Chapter Nineteen §4 Who Carries Outcomes Out](core_19.000_enforcement.md#4-who-carries-outcomes-out) (19.000 §4);
+  - [Chapter Nineteen §4 Who Carries Out Binding Orders](core_19.000_enforcement.md#4-who-carries-out-binding-orders) (19.000 §4);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7);
   - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
@@ -1506,7 +1506,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 **Who takes it, and when:**
 
 - **Public office:** every sentient who takes a public office, including a seat in a forum or an Independent Body, swears or affirms before acting in it that they will uphold this Constitution and faithfully carry out the duties of the office.
-- **Enforcers:** a sentient who holds enforcement power, such as carrying out outcomes, investigating, applying a lock, detaining, holding custody, or using force, including under delegated authority, takes the oath before first using that power.
+- **Enforcers:** a sentient who holds enforcement power, such as carrying out [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order), investigating, applying a lock, detaining, holding custody, or using force, including under delegated authority, takes the oath before first using that power.
 - **Stewards:** before first acting in the role, these sentients take the stewardship oath:
   - **Representatives:** every steward who represents constituents, that is, a steward chosen by, or seated to speak for, a group of stakeholders, such as workers, members, users, or a community, in an institution or system of any class;
   - **Primary Roles in large institutions:** every sentient who holds a [Primary Role](definitions/governance_architecture.md#defa-s35-primary-role) in an Institution of Class C or higher; and

@@ -4144,11 +4144,11 @@ anything a forum or the standing pipeline orders someone to do must be done, sta
 
 [Source](../../core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when)
 
-#### 4. Who Carries Outcomes Out
+#### 4. Who Carries Out Binding Orders
 
 every binding order names who must act and by when. The one who carries it out is not the one who decided it, and nobody may hide behind not having been named.
 
-[Source](../../core_19.000_enforcement.md#4-who-carries-outcomes-out)
+[Source](../../core_19.000_enforcement.md#4-who-carries-out-binding-orders)
 
 ##### 4.1 Oath of Office
 
@@ -4188,7 +4188,7 @@ a binding order is carried out exactly as decided. Carrying it out harder, wider
 
 #### 8. Routing to Special Enforcement
 
-freezing or seizing money or property, anything that could turn violent, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcore 19-A. This section says which matters go there.
+freezing or seizing money or property, anything that could turn violent, domestic violence or coercive-control disputes, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcores 19-A through 19-D. This section says which matters go there.
 
 [Source](../../core_19.000_enforcement.md#8-routing-to-special-enforcement)
 

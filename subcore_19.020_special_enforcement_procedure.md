@@ -76,14 +76,14 @@ The guarantees in Subcore 19-A hold only if the steps that carry them out hold t
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-This section governs freezing, seizing, taking, and recovering money, funds, and other assets to carry an outcome out. Its purpose is [remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm, so that the harm can be repaired.
+This section governs freezing, seizing, taking, and recovering money, funds, and other assets to carry out a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order). Its purpose is [remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm, so that the harm can be repaired.
 
 <a id="31-freezes"></a>
 #### 3.1 Freezes
 
 A freeze comes first, and it does not last indefinitely.
 
-- **Freeze before seizure:** where an outcome requires money or assets, the first step is a freeze that stops them being moved, unless the outcome itself orders immediate payment and the party can pay. A seizure follows only when a freeze has not secured what the outcome requires.
+- **Freeze before seizure:** where a binding order requires money or assets, the first step is a freeze that stops them being moved, unless the binding order itself requires immediate payment and the party can pay. A seizure follows only when a freeze has not secured what the binding order requires.
 - **Freezes end:** a freeze lasts no longer than the outer bound of the matter's tier under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), counted from when it is imposed. The end date is set when it is imposed. An extension needs a forum review with reasons before the freeze ends, and each extension lasts no longer than that same tier bound.
 
 <a id="32-the-protected-minimum"></a>
@@ -111,8 +111,8 @@ A seizure respects the claims of others, profits no one who carries it out, and 
     - **Never back to the user:** a weapon or other means of harm is never returned to the sentient that used it.
     - **Dependents:** dependents who relied on the asset are given survival essentials another way.
 - **Third parties and dependents:** before a seizure, anyone who claims an interest in the asset is given notice and a chance to be heard. A seizure that would leave dependents without survival essentials is not taken.
-- **No profit for the enforcement body:** money or assets taken go first to the remedy the outcome orders. They never go to the budget of the enforcement body that took them, and no one who takes part in a seizure is paid by its size. Anything left after the remedy is dealt with as the outcome or the issuing forum directs.
-- **Valuation, accounting, and return:** assets are valued fairly, and an accounting of everything frozen, seized, sold, and paid out is kept and given to the affected party. Anything taken beyond what the outcome requires is returned.
+- **No profit for the enforcement body:** money or assets taken go first to the remedy the binding order requires. They never go to the budget of the enforcement body that took them, and no one who takes part in a seizure is paid by its size. Anything left after the remedy is dealt with as the binding order or the issuing forum directs.
+- **Valuation, accounting, and return:** assets are valued fairly, and an accounting of everything frozen, seized, sold, and paid out is kept and given to the affected party. Anything taken beyond what the binding order requires is returned.
 
 <a id="34-hidden-assets-and-institutions"></a>
 #### 3.4 Hidden Assets and Institutions
@@ -134,9 +134,9 @@ Two further rules govern assets that are hidden or moved, and assets held by ins
 
 <br>
 
-*In plain terms: where enforcement could turn violent, the risk is checked first and talking comes first. Force is a last resort, used only by trained enforcement bodies that are allowed to use it, and only as much as it takes. Force is never used to collect money, and no one is ever killed to carry out an outcome. Every use of force is recorded and independently reviewed, and anyone hurt is cared for.*
+*In plain terms: where enforcement could turn violent, the risk is checked first and talking comes first. Force is a last resort, used only by trained enforcement bodies that are allowed to use it, and only as much as it takes. Force is never used to collect money, and no one is ever killed to carry out a binding order. Every use of force is recorded and independently reviewed, and anyone hurt is cared for.*
 
-This section governs any use or threat of physical force, and any carrying out of an outcome where violence is reasonably foreseeable.
+This section governs any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable.
 
 <a id="41-who-may-use-force"></a>
 #### 4.1 Who May Use Force
@@ -153,7 +153,7 @@ How this Constitution relates to external law is set out in [Chapter Twenty-Thre
 
 Force comes last; the risk is checked and talking is tried first.
 
-- **Risk check first:** before carrying out an outcome where violence is reasonably foreseeable, the enforcement body assesses the risk to everyone present and plans how to lower it.
+- **Risk check first:** before carrying out a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) where violence is reasonably foreseeable, the enforcement body assesses the risk to everyone present and plans how to lower it.
 - **De-escalation first:** the enforcement body tries communication, time, distance, and other non-forceful steps first, and keeps trying them while it is safe to do so.
 - <a id="trusted-voices"></a>**Trusted voices:** the enforcement body offers the sentient contact with family, friends, a faith or community leader, or anyone else the sentient trusts, who may help persuade them to stop or to surrender. This happens on these terms:
   - **Consent and screening:**
@@ -165,7 +165,7 @@ Force comes last; the risk is checked and talking is tried first.
   - **Protection and care:**
     - **What is said stays protected:** a helper is not made to give evidence of what the sentient told them during the contact, except to prevent an imminent threat to life.
     - **Care for helpers:** a helper is offered support afterward, whatever the outcome.
-- **Last resort and least force:** force is used only when no non-forceful step will carry the outcome out or prevent imminent harm, and only as much force as that requires. It stops as soon as the need ends.
+- **Last resort and least force:** force is used only when no non-forceful step will carry out the binding order or prevent imminent harm, and only as much force as that requires. It stops as soon as the need ends.
 
 <a id="43-limits-on-force"></a>
 #### 4.3 Limits on Force
@@ -173,7 +173,7 @@ Force comes last; the risk is checked and talking is tried first.
 Some uses of force are never allowed:
 
 - **Never to collect money:** force is never used only to collect money or assets.
-- **No killing:** no one is killed to carry out an outcome, and killing is never a justice measure ([Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*)). Force that risks death (force level 5) may be used only where someone faces an imminent threat of death or serious bodily injury from the sentient, and no lower level of force could prevent it in time. It stops the moment that danger ends, and every such use gets a full independent review as a possible violation.
+- **No killing:** no one is killed to carry out a binding order, and killing is never a justice measure ([Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*)). Force that risks death (force level 5) may be used only where someone faces an imminent threat of death or serious bodily injury from the sentient, and no lower level of force could prevent it in time. It stops the moment that danger ends, and every such use gets a full independent review as a possible violation.
 
 <a id="44-the-force-ladder"></a>
 #### 4.4 The Force Ladder
@@ -189,7 +189,7 @@ Non-lethal force is preferred to force that risks injury, and indirect force is 
    - **Full freeze and water cut:** the protected amount is frozen too, and water to where the sentient is staying is cut.
 3. **Non-lethal direct means:** restraint and incapacitation that carry a low risk of injury, such as tranquilizer darts and similar agents, used with medical support on hand to manage dose and reaction.
 4. **Force that risks injury:** only to stop serious harm to others that the lower force levels cannot stop, and with medical care ready.
-5. **Force that risks death:** only against an imminent threat of death or serious bodily injury (see *No killing* in [§4.3 Limits on Force](#43-limits-on-force)), never to carry out an outcome.
+5. **Force that risks death:** only against an imminent threat of death or serious bodily injury (see *No killing* in [§4.3 Limits on Force](#43-limits-on-force)), never to carry out a binding order.
 
 - **Regular options:** these force levels are regular, expected options: a enforcement body that may face violence must have force levels 1 to 3 available, trained, and tried before it risks injury or death.
 - **Sentients that are not biological:** for a sentient that runs on a digital or other non-biological substrate, the same force levels apply in the same order and under the same limits, read this way:
@@ -276,7 +276,7 @@ Every use of force is recorded and reviewed, and anyone hurt is cared for.
 This section governs referrals under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) for patterns of enforcement failure.
 
 - **Opening an evaluation:**
-  - **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement): the same kind of outcome repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same body or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
+  - **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement): the same kind of binding order repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same body or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
   - **Automatic triggers:** an evaluation also opens without a referral when:
     - the same body misses time limits, or has refusals, stalling, or mal-enforcement findings, in more than a published share of its cases over a review period. Each adopter publishes the share and the period, and the threshold may not be set so high that a recurring failure escapes evaluation; or
     - any step of enforcement causes a death or serious bodily injury.

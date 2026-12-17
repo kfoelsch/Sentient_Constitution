@@ -20,7 +20,7 @@
   - **Misconduct and forums:**
     - [Subcore 14-A §6](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce) (*shielding misconduct and failing to enforce*);
     - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forums and jurisdiction*).
-- This file covers purpose and why (§§1–2), binding outcomes and who carries them out (§§3–4), time limits and evasion (§§5–6), delivery limits (§7), and routing to special enforcement (§8).
+- This file covers purpose and why (§§1–2), binding orders and who carries them out (§§3–4), time limits and evasion (§§5–6), delivery limits (§7), and routing to special enforcement (§8).
 - Downstream:
   - **Enforcement subcores:**
     - [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (S19-A);
@@ -36,7 +36,7 @@
   - **Public offices and evaluation standards:**
     - [Subcore 7-F — Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*protective and coercive public-safety compliance under this chapter*);
     - [Subcore 7-L — Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*post-order remedy administration and default referrals to enforcement*);
-    - [Subcore 3-C §3](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (*a different use of "enforcement": the exclusive pathway for the evaluation standards in Subcores 3-A to 3-C, not the carrying out of outcomes*).
+    - [Subcore 3-C §3](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (*a different use of "enforcement": the exclusive pathway for the evaluation standards in Subcores 3-A to 3-C, not the carrying out of binding orders*).
 </details>
 
 <br>
@@ -89,7 +89,7 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): an outcome counts only when it has actually happened;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): a binding order counts as carried out only when the required action or restraint has actually occurred;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ordered remedies are delivered without open-ended delay;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients receive the remedies they are owed;
@@ -120,8 +120,8 @@ This section says which [binding orders](definitions/accountability_and_redress.
 - **From when:** an interim or emergency measure binds when it is issued. Any other binding order binds from the date it states, or, where it states none, from the date it becomes final.
 - **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend a binding order unless the forum hearing it orders a [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze), with stated reasons and a defined lifting condition (bounded by [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) anti-delay limits).
 
-<a id="4-who-carries-outcomes-out"></a>
-### 4. Who Carries Outcomes Out
+<a id="4-who-carries-out-binding-orders"></a>
+### 4. Who Carries Out Binding Orders
 
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
