@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-17T16:46:43+00:00",
+  "generated_at": "2026-12-17T16:53:13+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2775,11 +2775,11 @@
       ]
     },
     "definitions/forums_and_routing.md": {
-      "total_lines": 823,
+      "total_lines": 824,
       "sections": [
-        {"header":"DEFINITIONS: FORUMS AND ROUTING","level":1,"line_start":2,"line_end":823,"anchor":"#definitions-forums-and-routing"},
+        {"header":"DEFINITIONS: FORUMS AND ROUTING","level":1,"line_start":2,"line_end":824,"anchor":"#definitions-forums-and-routing"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.A2 Forum Families and Dispute Routing","level":3,"line_start":28,"line_end":724,"anchor":"#forum-families-and-dispute-routing-cluster"},
+        {"header":"Def.A2 Forum Families and Dispute Routing","level":3,"line_start":28,"line_end":725,"anchor":"#forum-families-and-dispute-routing-cluster"},
         {"header":"Def.A2.1 Constitutional Archive","level":4,"line_start":92,"line_end":130,"anchor":"#constitutional-archive"},
         {"header":"Def.A2.2 Constitutional Library","level":4,"line_start":131,"line_end":169,"anchor":"#constitutional-library"},
         {"header":"Def.A2.3 Direct Case","level":4,"line_start":170,"line_end":209,"anchor":"#direct-case"},
@@ -2791,12 +2791,12 @@
         {"header":"Def.A2.9 Forum Family, Integrity","level":4,"line_start":434,"line_end":481,"anchor":"#forum-family-integrity"},
         {"header":"Def.A2.10 Forum Family, Sentient","level":4,"line_start":482,"line_end":514,"anchor":"#forum-family-sentient"},
         {"header":"Def.A2.11 Forum Family, Technical","level":4,"line_start":515,"line_end":553,"anchor":"#forum-family-technical"},
-        {"header":"Def.A2.12 Jurisdiction","level":4,"line_start":554,"line_end":608,"anchor":"#jurisdiction"},
-        {"header":"Def.A2.13 Non-Compliance Finding Profile","level":4,"line_start":609,"line_end":645,"anchor":"#non-compliance-finding-profile"},
-        {"header":"Def.A2.14 Primary-Stakes Routing","level":4,"line_start":646,"line_end":683,"anchor":"#primary-stakes-routing"},
-        {"header":"Def.A2.15 Review Case","level":4,"line_start":684,"line_end":724,"anchor":"#review-case"},
-        {"header":"Def.C-I10 Challenge Path","level":3,"line_start":725,"line_end":773,"anchor":"#challenge-path"},
-        {"header":"Def.C-I26 Lead Forum","level":3,"line_start":774,"line_end":823,"anchor":"#lead-forum"}
+        {"header":"Def.A2.12 Jurisdiction","level":4,"line_start":554,"line_end":609,"anchor":"#jurisdiction"},
+        {"header":"Def.A2.13 Non-Compliance Finding Profile","level":4,"line_start":610,"line_end":646,"anchor":"#non-compliance-finding-profile"},
+        {"header":"Def.A2.14 Primary-Stakes Routing","level":4,"line_start":647,"line_end":684,"anchor":"#primary-stakes-routing"},
+        {"header":"Def.A2.15 Review Case","level":4,"line_start":685,"line_end":725,"anchor":"#review-case"},
+        {"header":"Def.C-I10 Challenge Path","level":3,"line_start":726,"line_end":774,"anchor":"#challenge-path"},
+        {"header":"Def.C-I26 Lead Forum","level":3,"line_start":775,"line_end":824,"anchor":"#lead-forum"}
       ]
     },
     "definitions/governance_architecture.md": {
