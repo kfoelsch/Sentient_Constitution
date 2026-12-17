@@ -129,26 +129,55 @@ This section sets the floors that every step routed to this file must meet. They
 
 No step is taken without an Enforcement Record, a named body, and a reason why nothing gentler would work.
 
-- <a id="enforcement-record"></a>**Enforcement Record:** every step under this file starts from an Enforcement Record.
-  - **Issuing it:**
-    - **Who issues it:** the issuing forum issues it and enters it on the Forum Case Record of the matter.
-    - **What it names:** the outcome being carried out, the Standing Record on which that outcome rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
-  - **Acting and pausing:**
-    - **Acting on it:** while those facts hold, the enforcement body acts on the Enforcement Record without going back to the forum.
-    - **Pausing or abandoning:** unless the outcome is carried out, the sentient surrenders, or a forum hearing a contest of that Standing Record pauses or ends reliance on it, a step is paused or abandoned only when a material fact it names changes materially: that is, in a way that would have led the forum to issue a different Enforcement Record or none. The enforcement body then pauses and returns the matter to the forum, which confirms, amends, or withdraws the Enforcement Record.
-  - **Danger:**
-    - **Immediate danger:** where a life is in immediate danger, a step may be taken first and the Enforcement Record issued as soon after as safety allows.
-  - **Data-type posture (Type O, Type S, and overlapping Type I):**
-    - **Default public baseline (Type O):** once an enforcement step is open or completed, the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O** ([Subcore 4-A §12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data)) so that freezes, seizures, and uses of force stay publicly answerable.
-    - **Temporary operational secrecy (Type S):** where advance or immediate disclosure would defeat the enforcement step (such as enabling asset flight or evidence destruction) or put a sentient, witness, or responder in danger, the sensitive parts of the Enforcement Record are held as **Type S** ([Subcore 4-A §12.9 Type S](subcore_04.076_data_types_restricted_and_non_accessible.md#129-type-s-safety-security-and-restricted-investigation-data)), explicitly time-bound and review-bound, auditable by independent oversight, and moving to **Type O** (or a **Type O** summary where overlapping protections apply) as soon as that risk ends.
-    - **Protected personal and private-standing details (Type I / Type N):** victim, witness, contact, location, and private Standing Record details (Violation Axis slots 1–4 under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)) keep their **Type I** or **Type N** protections under [Subcore 4-A §3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification); **Type O** publication or **Type S** expiry never exposes them without lawful authority.
-- **Authority and reasons:**
-  - **Named body:** a step is taken only by an enforcement body that the Enforcement Record names, acting within its authority under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
-  - **Written reasons:** before the step, or as soon after it as safety allows, the enforcement body records in writing what it will do, the outcome it carries out, and why a less intrusive step would not work.
-- **Necessity, proportion, and the least intrusive step:**
-  - **The test:** the step must be necessary to carry the outcome out, proportionate to what the outcome requires, and the least intrusive step that will work, under the Chapter Two principles named in [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope).
-  - **Choosing between steps:** where two steps would work, the one that leaves less lasting harm is taken.
-- **Contacts first:** where the party bound by the outcome has a System Charter or Institutional Charter, the enforcement body uses the enforcement and emergency contacts that System Charter or Institutional Charter publishes ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10) before any more intrusive step, unless doing so would defeat the step or put someone in danger.
+<a id="311-issuing-the-enforcement-record"></a>
+##### 3.1.1 Issuing the Enforcement Record
+
+<a id="enforcement-record"></a>
+
+Every step under this file starts from an Enforcement Record.
+
+- **Who issues it:** the issuing forum issues it and enters it on the Forum Case Record of the matter.
+- **What it names:** the outcome being carried out, the Standing Record on which that outcome rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
+
+<a id="312-acting-on-the-enforcement-record-and-pausing-a-step"></a>
+##### 3.1.2 Acting on the Enforcement Record and Pausing a Step
+
+While the material facts named in the Enforcement Record hold, the enforcement body acts on the Enforcement Record without going back to the forum.
+
+Unless the outcome is carried out, the sentient surrenders, or a forum hearing a contest of that Standing Record pauses or ends reliance on it, a step is paused or abandoned only when a material fact it names changes materially: that is, in a way that would have led the forum to issue a different Enforcement Record or none. The enforcement body then pauses and returns the matter to the forum, which confirms, amends, or withdraws the Enforcement Record.
+
+<a id="313-immediate-danger"></a>
+##### 3.1.3 Immediate Danger
+
+Where a life is in immediate danger, a step may be taken first and the Enforcement Record issued as soon after as safety allows.
+
+<a id="314-disclosure-and-protection-of-the-enforcement-record"></a>
+##### 3.1.4 Disclosure and Protection of the Enforcement Record
+
+Different parts of the Enforcement Record have different disclosure rules.
+
+- **Default public baseline (Type O):** once an enforcement step is open or completed, the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O** ([Subcore 4-A §12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data)) so that freezes, seizures, and uses of force stay publicly answerable.
+- **Temporary operational secrecy (Type S):** where advance or immediate disclosure would defeat the enforcement step (such as enabling asset flight or evidence destruction) or put a sentient, witness, or responder in danger, the sensitive parts of the Enforcement Record are held as **Type S** ([Subcore 4-A §12.9 Type S](subcore_04.076_data_types_restricted_and_non_accessible.md#129-type-s-safety-security-and-restricted-investigation-data)), explicitly time-bound and review-bound, auditable by independent oversight, and moving to **Type O** (or a **Type O** summary where overlapping protections apply) as soon as that risk ends.
+- **Protected personal and private-standing details (Type I / Type N):** victim, witness, contact, location, and private Standing Record details (Violation Axis slots 1–4 under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)) keep their **Type I** or **Type N** protections under [Subcore 4-A §3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification); **Type O** publication or **Type S** expiry never exposes them without lawful authority.
+
+<a id="315-authority-and-written-reasons"></a>
+##### 3.1.5 Authority and Written Reasons
+
+A step is taken only by an enforcement body that the Enforcement Record names, acting within its authority under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+
+Before the step, or as soon after it as safety allows, the enforcement body records in writing what it will do, the outcome it carries out, and why a less intrusive step would not work.
+
+<a id="316-necessity-proportion-and-the-least-intrusive-step"></a>
+##### 3.1.6 Necessity, Proportion, and the Least Intrusive Step
+
+The step must be necessary to carry the outcome out, proportionate to what the outcome requires, and the least intrusive step that will work, under the principles named in [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope).
+
+Where two steps would work, the one that leaves less lasting harm is taken.
+
+<a id="317-using-enforcement-and-emergency-contacts-first"></a>
+##### 3.1.7 Using Enforcement and Emergency Contacts First
+
+Where the party bound by the outcome has a System Charter or Institutional Charter, the enforcement body uses the enforcement and emergency contacts that System Charter or Institutional Charter publishes ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10) before any more intrusive step, unless doing so would defeat the step or put someone in danger.
 
 <a id="32-how-to-act"></a>
 #### 3.2 How to Act

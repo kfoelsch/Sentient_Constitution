@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-17T16:53:13+00:00",
+  "generated_at": "2026-12-17T16:59:39+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2335,18 +2335,25 @@
       ]
     },
     "subcore_19.010_special_enforcement.md": {
-      "total_lines": 274,
+      "total_lines": 303,
       "sections": [
-        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":274,"anchor":null},
+        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":303,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Special Enforcement Exists","level":3,"line_start":72,"line_end":111,"anchor":"#2-why-special-enforcement-exists"},
-        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":184,"anchor":"#3-shared-floors"},
-        {"header":"3.1 Whether to Act","level":4,"line_start":128,"line_end":153,"anchor":"#31-whether-to-act"},
-        {"header":"3.2 How to Act","level":4,"line_start":154,"line_end":169,"anchor":"#32-how-to-act"},
-        {"header":"3.3 Checks and Care","level":4,"line_start":170,"line_end":184,"anchor":"#33-checks-and-care"},
-        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":185,"line_end":210,"anchor":"#4-money-assets-and-seizure"},
-        {"header":"5. Potential Violence and Force","level":3,"line_start":211,"line_end":249,"anchor":"#5-potential-violence-and-force"},
-        {"header":"6. Root-Cause Evaluation","level":3,"line_start":250,"line_end":274,"anchor":"#6-root-cause-evaluation"}
+        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":213,"anchor":"#3-shared-floors"},
+        {"header":"3.1 Whether to Act","level":4,"line_start":128,"line_end":182,"anchor":"#31-whether-to-act"},
+        {"header":"3.1.1 Issuing the Enforcement Record","level":5,"line_start":133,"line_end":142,"anchor":"#311-issuing-the-enforcement-record"},
+        {"header":"3.1.2 Acting on the Enforcement Record and Pausing a Step","level":5,"line_start":143,"line_end":149,"anchor":"#312-acting-on-the-enforcement-record-and-pausing-a-step"},
+        {"header":"3.1.3 Immediate Danger","level":5,"line_start":150,"line_end":154,"anchor":"#313-immediate-danger"},
+        {"header":"3.1.4 Disclosure and Protection of the Enforcement Record","level":5,"line_start":155,"line_end":163,"anchor":"#314-disclosure-and-protection-of-the-enforcement-record"},
+        {"header":"3.1.5 Authority and Written Reasons","level":5,"line_start":164,"line_end":170,"anchor":"#315-authority-and-written-reasons"},
+        {"header":"3.1.6 Necessity, Proportion, and the Least Intrusive Step","level":5,"line_start":171,"line_end":177,"anchor":"#316-necessity-proportion-and-the-least-intrusive-step"},
+        {"header":"3.1.7 Using Enforcement and Emergency Contacts First","level":5,"line_start":178,"line_end":182,"anchor":"#317-using-enforcement-and-emergency-contacts-first"},
+        {"header":"3.2 How to Act","level":4,"line_start":183,"line_end":198,"anchor":"#32-how-to-act"},
+        {"header":"3.3 Checks and Care","level":4,"line_start":199,"line_end":213,"anchor":"#33-checks-and-care"},
+        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":214,"line_end":239,"anchor":"#4-money-assets-and-seizure"},
+        {"header":"5. Potential Violence and Force","level":3,"line_start":240,"line_end":278,"anchor":"#5-potential-violence-and-force"},
+        {"header":"6. Root-Cause Evaluation","level":3,"line_start":279,"line_end":303,"anchor":"#6-root-cause-evaluation"}
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {
