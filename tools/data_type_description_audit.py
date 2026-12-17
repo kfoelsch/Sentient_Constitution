@@ -136,7 +136,10 @@ def main() -> int:
     root = parser.parse_args().root.resolve()
     count = 0
     try:
-        canonical = (root / 'subcore_04.070_data_types.md').read_text(encoding='utf-8')
+        dt_files = sorted(root.glob('subcore_04.07*_data_*.md'))
+        if not dt_files:
+            dt_files = [root / 'subcore_04.070_data_types.md']
+        canonical = '\n\n'.join(p.read_text(encoding='utf-8') for p in dt_files)
         expected = canonical_types(canonical)
         subtypes = canonical_subtypes(canonical)
     except (OSError, ValueError) as exc:

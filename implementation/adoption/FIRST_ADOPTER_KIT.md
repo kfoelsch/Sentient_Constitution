@@ -120,7 +120,7 @@ Fill this block **before** claiming an adoption document. If any “cannot bind�
 | Systems the adopter actually has authority to bind | Non-consenting sentients, third parties, or “the internet” |
 | A mutual cooperation protocol **only if** that protocol is in scope **and** the adopter can bind it | Other parties’ self-application declarations |
 | Obligations the adopter takes on for itself under the pinned edition | A later unadopted corpus edit ([Chapter Twenty-Four §4](../../core_24.000_incorporation.md#4-safeguards) no silent drift) |
-| How the adopter holds and discloses Type I personal data about sentients (the onward-transfer rule in [Subcore 4-A §6.6 Onward transfer of Type I personal data](../../subcore_04.070_data_types.md#66-onward-transfer-of-type-i-personal-data)) | Data brokers, scrapers, and compilers outside the adopter's reach, and data about sentients that is already out in the world |
+| How the adopter holds and discloses Type I personal data about sentients (the onward-transfer rule in [Subcore 4-A §4.6 Onward transfer of Type I personal data](../../subcore_04.070_data_types.md#46-onward-transfer-of-type-i-personal-data)) | Data brokers, scrapers, and compilers outside the adopter's reach, and data about sentients that is already out in the world |
 
 Partial adoption may not wipe the [Chapter Twenty-One](../../core_21.000_non_regression.md#3-non-regression-floor) non-regression floor. Incorporation and partial adoption must not shrink land, consultation, or free, prior, and informed consent (FPIC) duties the adopter already bears.
 

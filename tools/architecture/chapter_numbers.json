@@ -570,6 +570,54 @@
       "pre_subcore_2026_11_20": "CS-04310"
     },
     {
+      "machine_id": "SUB-04072",
+      "display_id": "S4-A",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-A",
+      "destination_file": "subcore_04.072_data_governance_and_control.md",
+      "status": "active",
+      "machine_number": "04072",
+      "layer_digit": "0",
+      "ordinal_name": "S4-A"
+    },
+    {
+      "machine_id": "SUB-04074",
+      "display_id": "S4-A",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-A",
+      "destination_file": "subcore_04.074_data_types_open_and_audit.md",
+      "status": "active",
+      "machine_number": "04074",
+      "layer_digit": "0",
+      "ordinal_name": "S4-A"
+    },
+    {
+      "machine_id": "SUB-04076",
+      "display_id": "S4-A",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-A",
+      "destination_file": "subcore_04.076_data_types_restricted_and_non_accessible.md",
+      "status": "active",
+      "machine_number": "04076",
+      "layer_digit": "0",
+      "ordinal_name": "S4-A"
+    },
+    {
+      "machine_id": "SUB-04078",
+      "display_id": "S4-A",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-A",
+      "destination_file": "subcore_04.078_data_types_creative_works_and_grants.md",
+      "status": "active",
+      "machine_number": "04078",
+      "layer_digit": "0",
+      "ordinal_name": "S4-A"
+    },
+    {
       "old_id": "CI-6.210 §§3-4",
       "original_file": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md",
       "machine_id": "SUB-04080",

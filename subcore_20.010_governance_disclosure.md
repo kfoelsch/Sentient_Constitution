@@ -21,7 +21,7 @@
 - Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
 - Read with:
   - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
-  - [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions); and
+  - [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.072_data_governance_and_control.md#10-type-o-baseline-for-class-abc-systems-and-institutions); and
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*).
 
 </details>
@@ -71,7 +71,7 @@ Governing power is legitimate only while those it affects can see how it is used
 - Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
 - Read with:
   - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
-  - [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions); and
+  - [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.072_data_governance_and_control.md#10-type-o-baseline-for-class-abc-systems-and-institutions); and
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*).
 
 </details>
@@ -96,7 +96,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 
 **Publication posture (Type O):** For **Class A**, **Class B**, and **Class C** institutions, the Governance Disclosure Report is part of [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
 
-- **Type O release:** it is published as **Type O** data under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions) and [§12.3 Type O](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data), freely available online without a paywall wherever lawful publication infrastructure exists;
+- **Type O release:** it is published as **Type O** data under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.072_data_governance_and_control.md#10-type-o-baseline-for-class-abc-systems-and-institutions) and [§12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data), freely available online without a paywall wherever lawful publication infrastructure exists;
 - **Lawful substitutes:** where raw protected or non-baseline records stay restricted, the institution publishes the strongest feasible lawful **Type O** substitute; and
 - **Certification review:** sufficiency of publication is verified during institutional alignment certification under [Subcore 9-B — Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation).
 
@@ -107,7 +107,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 
 In addition to the Governance Disclosure Report above, every public institution (as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution) meets two standing reporting floors:
 
-- **Dedicated reporting section:** the constitutional subcore, Institutional Charter, or adopted implementation text that governs the public institution includes a dedicated reporting section stating what it must publish, its data-type boundaries under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), and how affected sentients can audit or challenge its reports.
+- **Dedicated reporting section:** the constitutional subcore, Institutional Charter, or adopted implementation text that governs the public institution includes a dedicated reporting section stating what it must publish, its data-type boundaries under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications), and how affected sentients can audit or challenge its reports.
 - **Yearly public report:** at least once each reporting year, the public institution publishes a plain-language yearly report covering:
   - its work, service levels, and how it met its duties;
   - its accounts, reserve balances, and material spending;

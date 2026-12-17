@@ -461,7 +461,7 @@
         - depiction of a sentient in documentary, reporting, or comparable factual framing;
         - synthetic or generated depiction held out as authentic; and
         - voice and comparable identity-bearing modalities where a sentient remains reasonably identifiable.
-      - **Data types:** Recognizably identifiable likeness and voice are [**Type I**](../subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A). Depiction or analysis that infers a sentient's internal states from likeness or voice is also [**Type N**](../subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data).
+      - **Data types:** Recognizably identifiable likeness and voice are [**Type I**](../subcore_04.076_data_types_restricted_and_non_accessible.md#126-type-i-personal-data) (Subcore 4-A). Depiction or analysis that infers a sentient's internal states from likeness or voice is also [**Type N**](../subcore_04.076_data_types_restricted_and_non_accessible.md#128-type-n-neurocognitive-and-internal-data).
     - **Not a defense:** A synthetic depiction held out as authentic, deceptive editing, or unrelated identity-linked reuse does not qualify as factual reporting.
   - **Out of scope:**
     - non-identifiable generic imagery or anonymized depiction that cannot reasonably identify a sentient;
@@ -596,7 +596,7 @@
       - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational)
       - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution).
     - **Not a defense:** pooling or labeling identifiable work as non-personal does not remove applicable consent and attribution duties.
-  - **Data types:** Covered interaction-derived information is [**Type I**](../subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where it concerns an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](../subcore_04.070_data_types.md#125-type-h-non-personal-system-and-operational-history). Training, evaluation, or analysis that infers or reconstructs a sentient's internal states is [**Type N**](../subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data). Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
+  - **Data types:** Covered interaction-derived information is [**Type I**](../subcore_04.076_data_types_restricted_and_non_accessible.md#126-type-i-personal-data) (Subcore 4-A) where it concerns an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](../subcore_04.076_data_types_restricted_and_non_accessible.md#125-type-h-non-personal-system-and-operational-history). Training, evaluation, or analysis that infers or reconstructs a sentient's internal states is [**Type N**](../subcore_04.076_data_types_restricted_and_non_accessible.md#128-type-n-neurocognitive-and-internal-data). Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) consent and attribution duties do not apply; or
     - ordinary operational aggregates that are not traced to specific sentients — for example:

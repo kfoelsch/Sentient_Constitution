@@ -303,3 +303,24 @@ The Home assembly README now accurately states that all 19 locales have opening 
 
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.
+
+## Chapter Three after migration, 2026-12-16
+
+The custodian identified the migrated definitions at c4f6f594e as the drafting
+baseline. Compare [the tracker](definitions/README.md) before each pass.
+
+For definitions/transparency_and_audit.md the migration snapshot 7b122f948
+and c4f6f594e differ in two wording lines of 735 (about 0.3%). Neither line
+moved or contains links. Eighteen locales have a Def.O1.8 heading and Portuguese
+lacks one. The migration pins describe file placement only. Older oversight
+drafts predate the new SPC conditions. No matching SPC wording was found in
+the migrated bodies or earlier oversight drafts. Choose fresh drafting of
+the two changed bullets in all 19 locales (38 bullets plus comparison and
+review). Reworking roughly 90 lines per locale would also require checking
+legacy wording, references and alignment throughout the entry. Defer those
+checks to integration. No unchanged text is credited as complete.
+
+Completed the two [Verifiability passages](definitions/verifiability/) for
+all 19 locales as unreviewed drafts. The source slot is released. Remaining
+work includes alignment of the rest of Def.O1.8, the separate Auditability
+SPC changes from move 1881, terminology, links and fluent review.

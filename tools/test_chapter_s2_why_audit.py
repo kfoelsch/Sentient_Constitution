@@ -47,6 +47,8 @@ class ChapterS2WhyTests(unittest.TestCase):
         self.assertFalse(in_scope("core_00.000_preamble.md"))
         self.assertFalse(in_scope("core_02.000_values_principles.md"))
         self.assertFalse(in_scope("corpus_systems/cs_08.305_x.md"))
+        self.assertTrue(in_scope("subcore_04.070_data_types.md", {"subcore_04.072_data_governance_and_control.md"}))
+        self.assertFalse(in_scope("subcore_04.072_data_governance_and_control.md", {"subcore_04.072_data_governance_and_control.md"}))
 
 
 if __name__ == "__main__":

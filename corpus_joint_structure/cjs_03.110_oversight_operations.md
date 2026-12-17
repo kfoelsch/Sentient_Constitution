@@ -400,8 +400,8 @@ Operational transparency and structured logging requirements
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*)
     - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, for:
       - **Type O**, **Type G**, and access-posture bands;
-      - [Subcore 4-A §8.2 Transparency levels and audit access](../subcore_04.070_data_types.md#82-transparency-levels-and-audit-access); and
-      - [Subcore 4-A §10](../subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions).
+      - [Subcore 4-A §8.2 Transparency levels and audit access](../subcore_04.072_data_governance_and_control.md#82-transparency-levels-and-audit-access); and
+      - [Subcore 4-A §10](../subcore_04.072_data_governance_and_control.md#10-type-o-baseline-for-class-abc-systems-and-institutions).
   - **Oversight:**
     - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);

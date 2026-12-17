@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Check that every chapter lead file and every subcore file has a section 2 *why*.
 
-Each core chapter lead file (``core_NN.000_*.md``) and each subcore file
-(``subcore_*.md``) must carry, as its section 2:
+Each core chapter lead file (``core_NN.000_*.md``) and each subcore lead file
+(``subcore_*.md`` — the first file for each subcore ``display_id`` in
+``tools/architecture/chapter_numbers.json``) must carry, as its section 2:
 
 - a ``### 2. Why …`` heading (the section explains why the chapter or file
   exists); and
@@ -18,6 +19,7 @@ Rule ID: CHAPTER-S2-WHY-01 (blocking; part of ``make preflight``).
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from dataclasses import dataclass
@@ -51,9 +53,33 @@ class Finding:
     message: str
 
 
-def in_scope(rel_path: str) -> bool:
+def subcore_continuation_files(root: Path) -> set[str]:
+    """Return non-lead files of any multi-file subcore in chapter_numbers.json."""
+    reg = root / "tools/architecture/chapter_numbers.json"
+    if not reg.is_file():
+        return set()
+    data = json.loads(reg.read_text(encoding="utf-8"))
+    rows = data if isinstance(data, list) else next(v for v in data.values() if isinstance(v, list))
+    by_display: dict[str, list[str]] = {}
+    for row in rows:
+        if not isinstance(row, dict) or row.get("layer") != "SUBCORE":
+            continue
+        dest = row.get("destination_file", "")
+        disp = row.get("display_id", "")
+        if dest and disp:
+            by_display.setdefault(disp, []).append(Path(dest).name)
+    continuations: set[str] = set()
+    for files in by_display.values():
+        if len(files) > 1:
+            continuations.update(sorted(files)[1:])
+    return continuations
+
+
+def in_scope(rel_path: str, continuations: set[str] | None = None) -> bool:
     name = Path(rel_path).name
     if name != rel_path or name in EXEMPT:
+        return False
+    if continuations and name in continuations:
         return False
     return bool(LEAD_RE.match(name) or SUBCORE_RE.match(name))
 
@@ -118,7 +144,8 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     root = args.root.resolve()
-    scope = [rel for rel in binding_corpus_scope(root) if in_scope(rel)]
+    continuations = subcore_continuation_files(root)
+    scope = [rel for rel in binding_corpus_scope(root) if in_scope(rel, continuations)]
     findings = [f for rel in scope for f in scan_file(root, rel)]
     if not findings:
         print(

@@ -255,7 +255,7 @@ The office works with other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications).
+- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).
 
 </details>
 
@@ -263,7 +263,7 @@ The office works with other bodies as follows:
 
 *In plain terms: the asset register, shelf queue, throttle inputs, reserve balance, and every contract cost are public; only narrow security details and personal data stay protected; and anyone affected can challenge a refusal or award.*
 
-**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), the asset-condition register, shovel-ready shelf queue, countercyclical throttle formula and trigger inputs, reserve balance and draws, contract awards, change orders, and post-completion cost and quality reviews are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow exploit-sensitive critical-infrastructure details (such as control-system vulnerabilities) are restricted as time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*), and any personal data of affected sentients stays **Type I** (*Personal Data*).
+**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications), the asset-condition register, shovel-ready shelf queue, countercyclical throttle formula and trigger inputs, reserve balance and draws, contract awards, change orders, and post-completion cost and quality reviews are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow exploit-sensitive critical-infrastructure details (such as control-system vulnerabilities) are restricted as time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*), and any personal data of affected sentients stays **Type I** (*Personal Data*).
 
 **Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering the overall condition of public infrastructure and deferred-maintenance backlog, the depth and readiness of the shovel-ready shelf, every project started, underway, or completed, how the countercyclical throttle responded to verified economic conditions, the balance and draws of the Countercyclical Infrastructure Reserve, and actual contract costs and quality outcomes measured against published benchmarks.
 

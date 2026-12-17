@@ -31,7 +31,8 @@ SUBCORE-CITE-02 (title, aligned with SECTION-CITE-NAME-01 for chapter citing):
 Chapter Three's definition files (Subcores 3-A to 3-O) are out of scope: they
 are cited by the defined term. Footer navigation lines (``**Previous file:**``,
 ``**Next file:**``), headings, and fenced code are out of scope, as is a link
-from a file to itself.
+from a file to itself or to another file sharing the same subcore ``display_id``
+(parts of one multi-file subcore).
 
 Rule IDs: SUBCORE-CITE-01, SUBCORE-CITE-02
 """
@@ -107,6 +108,7 @@ def scan_text_detailed(
     seen: Counter[str] = Counter()
     in_fence = False
     own = Path(rel).name
+    own_label = labels.get(own)
     for lineno, line in enumerate(text.splitlines(), 1):
         if line.lstrip().startswith("```"):
             in_fence = not in_fence
@@ -126,6 +128,8 @@ def scan_text_detailed(
                 label_findings.append(
                     f"{rel}:{lineno}: SUBCORE-CITE-01: link to {fname}, which has no subcore display label in chapter_numbers.json"
                 )
+                continue
+            if own_label is not None and label == own_label:
                 continue
             text_plain = _plain(m.group(1))
             if text_plain.startswith(label) or text_plain.startswith("Subcores "):
