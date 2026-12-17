@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1858–1873
+# Archived doc_architecture move history: moves 1858–1874
 
 Archived on 2026-12-17 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -35,3 +35,5 @@ Archived on 2026-12-17 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and seventy-second move (Home openings and standing slot grammar; custodian asked in session; 2026-12-15; uncommitted).** Added Thai and Telugu opening and §1 candidates to Definitions Home, bringing the set to 14 locales. Added standing measurement §6, §6.1 and §6.2 introductions for the 13 non-Group-B locales. The [progress ledger](../project/translation_drafts/TRANSLATION_PROGRESS.md) records the method decisions and remaining gaps. Drafts remain unreviewed and published translations unchanged. No constitutional duties or audit rules changed.
 
 **One thousand eight hundred and seventy-third move (Home openings and standing labels; custodian asked in session; 2026-12-15; uncommitted).** Completed opening and §1 candidates for all 19 Definitions Home locales, including Turkish, Urdu, French, Vietnamese and Chinese. Integrated §6.1 display-label tables into the standing measurement drafts for the 13 non-Group-B locales. Five have translated candidates and eight retain English labels marked for translation. The [progress ledger](../project/translation_drafts/TRANSLATION_PROGRESS.md) records gaps and per-source method choices. Drafts remain unreviewed and unpublished. No constitutional duties or audit rules changed.
+
+**One thousand eight hundred and seventy-fourth move (Home opening completion and standing scaling method; custodian asked in session; 2026-12-15; uncommitted).** Completed source-linked opening and §1 candidates for all 19 Definitions Home locales. Added standing measurement §6.2 method prose candidates for the 13 non-Group-B locales. Home examples and mixed fields remain partial. Standing risk dimensions, table alignment, full Trace and semantic review remain open. The [progress ledger](../project/translation_drafts/TRANSLATION_PROGRESS.md) records the method decisions and remaining work. Drafts remain unreviewed; published translations and constitutional duties are unchanged.
