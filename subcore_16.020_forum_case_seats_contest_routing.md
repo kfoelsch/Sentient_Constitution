@@ -284,7 +284,7 @@ The forum must **not** set the plan, its gate criteria, or its target, lower the
 
 *In plain terms: every adopter publishes who hears each kind of appeal. Constitutional questions go to the Constitutional Forums, and a manifest constitutional error in a Constitutional Forum ruling goes to a separately formed Constitutional Review Panel that fixes only that error.*
 
-This section sets who reviews a forum decision. The outcomes a review body may order, and the records of appeal and secondary review, are in **CF-16.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*).
+This section sets who reviews a forum decision. The [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) a review body may issue, and the records of appeal and secondary review, are in **CF-16.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*).
 
 **Review-body assignment.** Adopting documents must publish which body hears each appeal, secondary review, emergency review, and manifest-constitutional-error review. The assignment must identify the reviewer by forum family, panel type, appointing or selection method, and independence safeguards. Unless a more specific constitutional rule controls:
 

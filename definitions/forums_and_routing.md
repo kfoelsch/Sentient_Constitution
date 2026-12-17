@@ -561,6 +561,7 @@ See **Anti-Segmentation Principle**.
   - [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing),
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [Binding Order](accountability_and_redress.md#defa-s14-binding-order),
   - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability);
   - [Chapter Twenty-Four](../core_24.000_incorporation.md) (24.000) and
@@ -574,7 +575,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A forum's or forum family's authority to hear a matter and decide it, including the interim orders that go with deciding it, as [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
+    - **Covers:** A forum's or forum family's authority to hear a matter, decide it, and issue [binding orders](accountability_and_redress.md#defa-s14-binding-order) and interim orders, as [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*Standards, Routing, and Forum Cases*) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
       - assigned by this Constitution and the forum rules adopted under it, never self-declared by the forum and never conferred by a party's filing, consent, or choice of forum;
       - limited to the matter and the relief the assignment covers; and
       - separate from skill, capacity, and independence, which are measured elsewhere. Having one does not create, remove, or stand in for another.

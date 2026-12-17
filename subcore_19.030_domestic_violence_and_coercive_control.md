@@ -56,7 +56,7 @@
 
 <br>
 
-*In plain terms: domestic violence and coercive control rarely look like one isolated event. They work through repeated threats, violence, isolation, and control over housing, money, care, credentials, or accounts. This file lets forums see that pattern, order fast protective separation, protect household essentials and safe exit, and enforce outcomes without hiding abuse behind family privacy or formal labels.*
+*In plain terms: domestic violence and coercive control rarely look like one isolated event. They work through repeated threats, violence, isolation, and control over housing, money, care, credentials, or accounts. This file lets forums see that pattern, order fast protective separation, protect household essentials and safe exit, and enforce binding orders without hiding abuse behind family privacy or formal labels.*
 
 **Purpose:** **Subcore 19-C** sets the binding constitutional enforcement and protective floor for domestic violence, intimate-partner abuse, household abuse, and relational coercive control.
 
@@ -154,9 +154,9 @@ When credible risk of domestic violence or coercive control is shown, protective
 
 *In plain terms: protective orders must be carried out on time and without excuses. Where violence is foreseeable, special enforcement rules apply so intervention stays safe and leaves as little trauma as possible.*
 
-Carrying out protective outcomes connects general enforcement, special enforcement, and institutional support:
+Carrying out protective binding orders connects general enforcement, special enforcement, and institutional support:
 
-- **Timely enforcement without stalling:** Protective separation orders, emergency support directives, and dependency-unblocking orders are binding outcomes under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*). Refusal, selective non-enforcement, or stalling by an enforcer or institution is reviewable non-performance under **Chapter Nineteen §6** (*Refusal, Stalling, and Evasion*).
+- **Timely enforcement without stalling:** Protective separation orders, emergency support directives, and dependency-unblocking orders are [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*). Refusal, selective non-enforcement, or stalling by an enforcer or institution is reviewable non-performance under **Chapter Nineteen §6** (*Refusal, Stalling, and Evasion*).
 - **Routing foreseeable violence to special enforcement:** Any enforcement step where physical violence is reasonably foreseeable routes to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*), applying de-escalation first, minimal trauma, and force only as a last resort.
 - **Coordinated institutional and survivor safeguards:** Institutional intake, crisis hotlines, shelter, and asymmetry review operate under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*), and broader survivor privacy, safety, and trauma-informed participation floors apply in full under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
 

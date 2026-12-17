@@ -109,7 +109,7 @@ The following points introduce the paths:
 - When [Chapter Four — Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), [Subcore 8-B — System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), an incorporated document, or another constitutional provision expressly requires it, take the material constitutional issue into one or more of the paths below.
 - The [Key Practical Process Pipelines](#8-key-practical-process-pipelines) turn measurement into records, certification, verified inputs, classification, forum supervision, correction, and timely remedy.
 - Through these pipelines, authorized governance is tested, contested, and repaired in practice — but the pipelines do not authorize governance by themselves; they make it reviewable, contestable, correctable, and timely.
-- [Section 8.2](#82-how-the-full-chain-fits-together) shows how the stages fit together: separating decision-making seats, certification, Standing Records and measurement, standing effects, designation review when applicable, forum supervision, and carrying out outcomes.
+- [Section 8.2](#82-how-the-full-chain-fits-together) shows how the stages fit together: separating decision-making seats, certification, Standing Records and measurement, standing effects, designation review when applicable, forum supervision, and carrying out binding orders.
 
 **The paths:**
 
@@ -320,7 +320,7 @@ flowchart TB
     M["Chapter Fourteen<br/><br/>Anti-constitutional misconduct review"]
     L["Chapter Twelve<br/><br/>Anti-Constitutional Trust Lock"]
     F["Chapters Sixteen and Seventeen forums<br/><br/>Supervision, challenge and timely review"]
-    X["Chapters Nineteen and Twenty<br/><br/>Enforcement: carrying out outcomes,<br/>special enforcement within limits"]
+    X["Chapters Nineteen and Twenty<br/><br/>Enforcement: carrying out binding orders,<br/>special enforcement within limits"]
     D -.->|separates authority in the published seat map| H
     H -->|publishes institutional scope and seats| I
     H -->|publishes scope and seats for certification| S
@@ -378,7 +378,7 @@ The full chain runs in the following order:
 4. **Apply standing effects on each track** ([Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)) — verified contribution may grant competency clearance and must support proportionate recognition and material rewards; verified violation may trigger standing locks, correction, and [remedy for those harmed](core_12.000_violation_consequences.md#31-remedy-and-correction).
 5. **Conduct anti-constitutional designation review** ([Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)) — if a highest-impact violation finding may also satisfy anti-constitutional criteria, Chapter Fourteen must decide whether the corresponding ACMD attaches. That ACMD does not change how serious Chapter Ten already found the harm to be. Ordinary Chapter Ten effects continue in parallel until a final ACMD triggers the Anti-Constitutional Trust Lock.
 6. **Route disputes and keep remedy timely** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-and-scope) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)) — forums must supervise how cases move, which track handles them, and whether windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) are met so remedy does not die in delay. Ordinary disputes follow [Dispute sequencing](core_16.000_forum.md#dispute-sequencing). Forums must also classify disputes into five [materiality tiers](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (A/B/C/L/P) mirroring the system classification alphabet — from survival-critical urgency through private/contained matters. Integrity-family default routing applies when final Chapter Fourteen designation is the primary stake.
-7. **Carry out outcomes** ([Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)) — a final effect, lock, remedy, or forum order is carried out by a named party within its window, and is not dodged, delayed, or quietly dropped. Where the bound actor resists, special enforcement applies within its shared floors: seizure of money and assets with a protected minimum, a standard surrender-pressure ladder, a non-lethal-first force ladder, and root-cause evaluation so the same failure is not repeated.
+7. **Carry out binding orders** ([Chapter Nineteen — Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)) — a final effect, lock, remedy, or forum order is carried out by a named party within its window, and is not dodged, delayed, or quietly dropped. Where the bound actor resists, special enforcement applies within its shared floors: seizure of money and assets with a protected minimum, a standard surrender-pressure ladder, a non-lethal-first force ladder, and root-cause evaluation so the same failure is not repeated.
 
 Each stage above links to its owner chapter, so the chain can be walked from here — including Chapter Eight’s potential verified inputs into standing measurement.
 
@@ -464,13 +464,13 @@ Each step below states what the chapter owns and what it produces, filling in th
 
 **[Chapter Nineteen — Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)**
 
-- **What it owns:** How outcomes are carried out: who carries out an outcome the standing pipeline or a forum has produced, within what time, and what stops it from being dodged, delayed, or quietly dropped.
-- **What it produces:** Outcomes that are actually delivered, not left on paper. It adds no new kind of consequence; it governs how the consequences set in Chapters Ten through Seventeen (*Standing, Misconduct, and Forums*) are carried out.
+- **What it owns:** Who carries out a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) from the standing pipeline, a forum, or a certification process, within what time, and what stops it from being dodged, delayed, or quietly dropped.
+- **What it produces:** Binding orders carried out in practice. It adds no new kind of consequence; it governs how the consequences set in [Chapter Ten — Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment) through [Chapter Seventeen — Forum Families, Escalation, Timely Resolution, and Support](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) are carried out.
 
 **[Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)**
 
-- **What it owns:** The added safeguards when carrying out an outcome means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
-- **What it produces:** Enforcement that leaves the least lasting harm that still carries the outcome out, and root causes of enforcement failure found and removed rather than repeated.
+- **What it owns:** The added safeguards when carrying out a binding order means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
+- **What it produces:** Enforcement that carries out the binding order with as little lasting harm as possible, and root causes of enforcement failure found and removed rather than repeated.
 
 ### 10. Governance, Change, and Incorporation
 

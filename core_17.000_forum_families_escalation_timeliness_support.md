@@ -73,7 +73,7 @@ Chapter Seventeen is the constitutional owner of **forum family definitions, esc
 **Role:** Where this chapter sits:
 - It works with [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), which supervises forums, sets the default venue, opens forum cases, and moves matters between forums. The two chapters are read together.
 - Its clocks in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) are the single clock table that other chapters point to.
-- How outcomes are carried out is in [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement).
+- How [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out is in [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*).
 
 **Chapter scope:** The chapter covers:
 - forum family definitions, internal chambers, shared standards, and provisional operational law (**section 3**);
@@ -342,7 +342,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - The **Integrity** forum remains the official lead forum for the System or Institutional Certification Record unless primary-stakes routing, anti-self-judging protection, or certification assigns a component question elsewhere.
 - Where the system has material ecological exposure, environmental-precondition dependency, lifecycle burden, restoration duty, or reasonably foreseeable ecological risk, the **Environment** forum family's environmental-alignment component determination (sign-off or objection) is required before final certification, validation, recertification, or material release from environmental conditions. Lead **Integrity** coordination must not finalize certification, validation, recertification, or material release from environmental conditions while a timely Environment Forum objection, remediation condition, or environmental question for ruling remains unresolved.
 - Certification and validation must be evidence-based, contestable, and traceable under **Subcores 3-A to 3-C**, **Chapter Ten**, **Chapter Four**, and **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*).
-- Outcomes may include:
+- Outcomes and [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) may include:
   - certification;
   - conditional certification;
   - remediation;
@@ -354,7 +354,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 **Supervisory coordination.** An **Integrity** forum that issues an **alignment** ruling retains lead responsibility for one coordinated record for that proceeding, as **Chapter Sixteen section 5** provides, and must manage neutral coordination — including freezes, sequencing, status review, and implementation milestones — until alignment remediation is achieved or the forum lawfully closes supervision.
 - Coordination must not convert the forum into party advocacy.
 - Coordination must not displace other forums' jurisdiction or preempt final merits on non-integrity primary questions reserved to **Constitutional**, **Institutional**, **Environment**, **specialized technical**, or **Sentient** forums.
-- Conflicting simultaneous orders must be resolved through published coordination rules, including freezes and sequencing in the alignment ruling or implementation text, consistent with **section 5** and **CF-16.425** (*Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support*).
+- Conflicting simultaneous binding orders must be resolved through published coordination rules, including freezes and sequencing in the alignment ruling or implementation text, consistent with **section 5** and **CF-16.425** (*Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support*).
 
 **Component referral.** Discrete sub-issues that belong primarily in another forum family under primary-stakes routing must be referred, sent for ruling, or frozen as adopting documents provide.
 - Component matters referred or sent for ruling to other families remain with those forums for primary-stakes merits.
@@ -844,7 +844,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   - At the **Emergency setting** (see **Time-scale settings** above) the window is **3 days**, not 7.
   - Continuation past the bound is the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), not a new window.
 <a id="prompt-review"></a>
-- **Prompt review:** Where this Constitution requires a measure, order, hold, freeze, or interim decision to be reviewed promptly, or a request to freeze or limit reliance to be acted on promptly, a reviewer or deciding authority outside the control line of the body whose measure, order, or record is in question must **begin** the review, or act, no later than the **intake target** of the matching tier in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds): 24 hours for Tier A, and 2, 4, 8, and 12 calendar days for Tiers B, C, L, and P. That span is the **prompt-review window**. It runs from the day the measure takes effect.
+- **Prompt review:** Where this Constitution requires a measure, [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order), interim hold, freeze, or interim decision to be reviewed promptly, or a request to freeze or limit reliance to be acted on promptly, a reviewer or deciding authority outside the control line of the body whose measure, binding order, or record is in question must **begin** the review, or act, no later than the **intake target** of the matching tier in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds): 24 hours for Tier A, and 2, 4, 8, and 12 calendar days for Tiers B, C, L, and P. That span is the **prompt-review window**. It runs from the day the measure takes effect.
   - Unlike a stage target, it is a compliance line, because the measure is already in force against someone.
   - The review must also be decided before the measure lapses.
   - To **begin** the review means that a reviewer is assigned, the reasons for the measure are delivered to the sentient it affects, and a decision date is published.

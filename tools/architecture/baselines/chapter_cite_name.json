@@ -103,10 +103,6 @@
       "snippet": "Chapter Three | Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the fi"
     },
     {
-      "key": "core_01.000_constitutional_map.md::3ec597f7e811",
-      "snippet": "Chapters Ten | - **What it produces:** Outcomes that are actually delivered, not left on paper. It adds no new kind of consequence; it "
-    },
-    {
       "key": "core_01.000_constitutional_map.md::46115f71b70e",
       "snippet": "Chapter Three | - **What it produces:** Precise constitutional vocabulary for interpretation, audit, and adjudication. It is the **defin"
     },
@@ -249,10 +245,6 @@
     {
       "key": "core_01.000_constitutional_map.md::dba56ab50ca3",
       "snippet": "Chapter Six | *In plain terms: Chapters Eight through Twenty-One apply Chapter Six's separation-of-duties requirement in one chain: ce"
-    },
-    {
-      "key": "core_01.000_constitutional_map.md::dcf39448f80d",
-      "snippet": "Chapter Nineteen | 7. **Carry out outcomes** ([Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-A"
     },
     {
       "key": "core_01.000_constitutional_map.md::dd180323fcb7",
@@ -3533,10 +3525,6 @@
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::52cd66ff268d",
       "snippet": "Chapter Eleven | When a certification review finds misalignment or a defect, the **Integrity** lead routes the remediation-readiness find"
-    },
-    {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::540a1d914e31",
-      "snippet": "Chapter Nineteen | - How outcomes are carried out is in [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)."
     },
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::5da0f4a880cb",
@@ -7155,10 +7143,6 @@
       "snippet": "Chapter Twenty-One | - **Out of scope:** ordinary intra-family docket assignment, clerk scheduling, or secondary-component referral when prim"
     },
     {
-      "key": "definitions/forums_and_routing.md::c5342e03dd97",
-      "snippet": "Chapter Sixteen | - **Covers:** A forum's or forum family's authority to hear a matter and decide it, including the interim orders that go"
-    },
-    {
       "key": "definitions/forums_and_routing.md::d83d749d3222",
       "snippet": "Chapter Sixteen | - A forum may hear and decide only the matters Chapter Sixteen assigns it, and only to the extent of that assignment. Ch"
     },
@@ -10531,10 +10515,6 @@
       "snippet": "Chapter Twenty | > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the "
     },
     {
-      "key": "subcore_19.010_special_enforcement.md::6f318e6bfd6c",
-      "snippet": "Chapter Six | - **Named body:** a step is taken only by an enforcement body that the Enforcement Record names, acting within its autho"
-    },
-    {
       "key": "subcore_19.010_special_enforcement.md::743209e6465c",
       "snippet": "Chapter Two | - Chapter Two principles:"
     },
@@ -10543,20 +10523,8 @@
       "snippet": "Chapter Nineteen | > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the "
     },
     {
-      "key": "subcore_19.010_special_enforcement.md::77e3436b4651",
-      "snippet": "Chapter Twenty-Four | - It receives the steps that [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-t"
-    },
-    {
-      "key": "subcore_19.010_special_enforcement.md::a3562c3d334c",
-      "snippet": "Chapter Two | - **The test:** the step must be necessary to carry the outcome out, proportionate to what the outcome requires, and the"
-    },
-    {
       "key": "subcore_19.010_special_enforcement.md::b98c8108bb8c",
       "snippet": "Chapter Nineteen | - It adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) sections 3 to 7 and never lower"
-    },
-    {
-      "key": "subcore_19.010_special_enforcement.md::e1cc6b67edcb",
-      "snippet": "Chapter Two | - Every step under this file applies these Chapter Two principles:"
     },
     {
       "key": "subcore_19.020_special_enforcement_procedure.md::1dd57c4fd76f",

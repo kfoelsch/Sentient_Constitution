@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-17T16:00:12+00:00",
+  "generated_at": "2026-12-17T17:23:04+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -845,7 +845,7 @@
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":81,"anchor":null},
         {"header":"2. Why Enforcement Exists","level":3,"line_start":82,"line_end":105,"anchor":"#2-why-enforcement-exists"},
         {"header":"3. What Must Be Carried Out, and From When","level":3,"line_start":106,"line_end":123,"anchor":"#3-what-must-be-carried-out-and-from-when"},
-        {"header":"4. Who Carries Outcomes Out","level":3,"line_start":124,"line_end":169,"anchor":"#4-who-carries-outcomes-out"},
+        {"header":"4. Who Carries Out Binding Orders","level":3,"line_start":124,"line_end":169,"anchor":"#4-who-carries-out-binding-orders"},
         {"header":"4.1 Oath of Office","level":4,"line_start":141,"line_end":149,"anchor":"#41-oath-of-office"},
         {"header":"4.2 Naming Who Acts","level":4,"line_start":150,"line_end":157,"anchor":"#42-naming-who-acts"},
         {"header":"4.3 Separation, Public Offices, and Service","level":4,"line_start":158,"line_end":169,"anchor":"#43-separation-public-offices-and-service"},
@@ -2335,18 +2335,25 @@
       ]
     },
     "subcore_19.010_special_enforcement.md": {
-      "total_lines": 271,
+      "total_lines": 323,
       "sections": [
-        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":271,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":68,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Special Enforcement Exists","level":3,"line_start":69,"line_end":108,"anchor":"#2-why-special-enforcement-exists"},
-        {"header":"3. Shared Floors","level":3,"line_start":109,"line_end":181,"anchor":"#3-shared-floors"},
-        {"header":"3.1 Whether to Act","level":4,"line_start":125,"line_end":150,"anchor":"#31-whether-to-act"},
-        {"header":"3.2 How to Act","level":4,"line_start":151,"line_end":166,"anchor":"#32-how-to-act"},
-        {"header":"3.3 Checks and Care","level":4,"line_start":167,"line_end":181,"anchor":"#33-checks-and-care"},
-        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":182,"line_end":207,"anchor":"#4-money-assets-and-seizure"},
-        {"header":"5. Potential Violence and Force","level":3,"line_start":208,"line_end":246,"anchor":"#5-potential-violence-and-force"},
-        {"header":"6. Root-Cause Evaluation","level":3,"line_start":247,"line_end":271,"anchor":"#6-root-cause-evaluation"}
+        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":323,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Special Enforcement Exists","level":3,"line_start":72,"line_end":111,"anchor":"#2-why-special-enforcement-exists"},
+        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":229,"anchor":"#3-shared-floors"},
+        {"header":"3.1 Whether to Act","level":4,"line_start":128,"line_end":195,"anchor":"#31-whether-to-act"},
+        {"header":"3.1.1 Issuing the Enforcement Record","level":5,"line_start":133,"line_end":142,"anchor":"#311-issuing-the-enforcement-record"},
+        {"header":"3.1.2 Acting on the Enforcement Record and Pausing a Step","level":5,"line_start":143,"line_end":156,"anchor":"#312-acting-on-the-enforcement-record-and-pausing-a-step"},
+        {"header":"3.1.3 Immediate Danger","level":5,"line_start":157,"line_end":161,"anchor":"#313-immediate-danger"},
+        {"header":"3.1.4 Disclosure and Protection of the Enforcement Record","level":5,"line_start":162,"line_end":176,"anchor":"#314-disclosure-and-protection-of-the-enforcement-record"},
+        {"header":"3.1.5 Authority and Written Reasons","level":5,"line_start":177,"line_end":183,"anchor":"#315-authority-and-written-reasons"},
+        {"header":"3.1.6 Necessity, Proportion, and the Least Intrusive Step","level":5,"line_start":184,"line_end":190,"anchor":"#316-necessity-proportion-and-the-least-intrusive-step"},
+        {"header":"3.1.7 Using Enforcement and Emergency Contacts First","level":5,"line_start":191,"line_end":195,"anchor":"#317-using-enforcement-and-emergency-contacts-first"},
+        {"header":"3.2 How to Act","level":4,"line_start":196,"line_end":211,"anchor":"#32-how-to-act"},
+        {"header":"3.3 Checks and Care","level":4,"line_start":212,"line_end":229,"anchor":"#33-checks-and-care"},
+        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":230,"line_end":259,"anchor":"#4-money-assets-and-seizure"},
+        {"header":"5. Potential Violence and Force","level":3,"line_start":260,"line_end":298,"anchor":"#5-potential-violence-and-force"},
+        {"header":"6. Root-Cause Evaluation","level":3,"line_start":299,"line_end":323,"anchor":"#6-root-cause-evaluation"}
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {
@@ -2775,11 +2782,11 @@
       ]
     },
     "definitions/forums_and_routing.md": {
-      "total_lines": 823,
+      "total_lines": 824,
       "sections": [
-        {"header":"DEFINITIONS: FORUMS AND ROUTING","level":1,"line_start":2,"line_end":823,"anchor":"#definitions-forums-and-routing"},
+        {"header":"DEFINITIONS: FORUMS AND ROUTING","level":1,"line_start":2,"line_end":824,"anchor":"#definitions-forums-and-routing"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.A2 Forum Families and Dispute Routing","level":3,"line_start":28,"line_end":724,"anchor":"#forum-families-and-dispute-routing-cluster"},
+        {"header":"Def.A2 Forum Families and Dispute Routing","level":3,"line_start":28,"line_end":725,"anchor":"#forum-families-and-dispute-routing-cluster"},
         {"header":"Def.A2.1 Constitutional Archive","level":4,"line_start":92,"line_end":130,"anchor":"#constitutional-archive"},
         {"header":"Def.A2.2 Constitutional Library","level":4,"line_start":131,"line_end":169,"anchor":"#constitutional-library"},
         {"header":"Def.A2.3 Direct Case","level":4,"line_start":170,"line_end":209,"anchor":"#direct-case"},
@@ -2791,12 +2798,12 @@
         {"header":"Def.A2.9 Forum Family, Integrity","level":4,"line_start":434,"line_end":481,"anchor":"#forum-family-integrity"},
         {"header":"Def.A2.10 Forum Family, Sentient","level":4,"line_start":482,"line_end":514,"anchor":"#forum-family-sentient"},
         {"header":"Def.A2.11 Forum Family, Technical","level":4,"line_start":515,"line_end":553,"anchor":"#forum-family-technical"},
-        {"header":"Def.A2.12 Jurisdiction","level":4,"line_start":554,"line_end":608,"anchor":"#jurisdiction"},
-        {"header":"Def.A2.13 Non-Compliance Finding Profile","level":4,"line_start":609,"line_end":645,"anchor":"#non-compliance-finding-profile"},
-        {"header":"Def.A2.14 Primary-Stakes Routing","level":4,"line_start":646,"line_end":683,"anchor":"#primary-stakes-routing"},
-        {"header":"Def.A2.15 Review Case","level":4,"line_start":684,"line_end":724,"anchor":"#review-case"},
-        {"header":"Def.C-I10 Challenge Path","level":3,"line_start":725,"line_end":773,"anchor":"#challenge-path"},
-        {"header":"Def.C-I26 Lead Forum","level":3,"line_start":774,"line_end":823,"anchor":"#lead-forum"}
+        {"header":"Def.A2.12 Jurisdiction","level":4,"line_start":554,"line_end":609,"anchor":"#jurisdiction"},
+        {"header":"Def.A2.13 Non-Compliance Finding Profile","level":4,"line_start":610,"line_end":646,"anchor":"#non-compliance-finding-profile"},
+        {"header":"Def.A2.14 Primary-Stakes Routing","level":4,"line_start":647,"line_end":684,"anchor":"#primary-stakes-routing"},
+        {"header":"Def.A2.15 Review Case","level":4,"line_start":685,"line_end":725,"anchor":"#review-case"},
+        {"header":"Def.C-I10 Challenge Path","level":3,"line_start":726,"line_end":774,"anchor":"#challenge-path"},
+        {"header":"Def.C-I26 Lead Forum","level":3,"line_start":775,"line_end":824,"anchor":"#lead-forum"}
       ]
     },
     "definitions/governance_architecture.md": {
