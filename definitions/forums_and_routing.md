@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **forums and routing** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -57,17 +59,19 @@ Where admission scope is met, this cluster brings together the six constitutiona
 
 **Cluster members.** This cluster comprises:
 
-- [Forum Family, Sentient](forums_and_routing.md#defa210-forum-family-sentient);
-- [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical);
-- [Forum Family, Institutional](forums_and_routing.md#defa28-forum-family-institutional);
-- [Forum Family, Environment](forums_and_routing.md#defa27-forum-family-environment);
-- [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity);
-- [Forum Family, Constitutional](forums_and_routing.md#defa26-forum-family-constitutional);
-- [Jurisdiction](forums_and_routing.md#defa212-jurisdiction);
-- [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing);
-- [Forum Case Record](forums_and_routing.md#defa25-forum-case-record);
-- [Direct Case](forums_and_routing.md#defa23-direct-case);
-- [Review Case](forums_and_routing.md#defa215-review-case).
+- **Forum families:**
+  - [Forum Family, Constitutional](forums_and_routing.md#defa26-forum-family-constitutional);
+  - [Forum Family, Environment](forums_and_routing.md#defa27-forum-family-environment);
+  - [Forum Family, Institutional](forums_and_routing.md#defa28-forum-family-institutional);
+  - [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity);
+  - [Forum Family, Sentient](forums_and_routing.md#defa210-forum-family-sentient);
+  - [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical).
+- **Routing and case types:**
+  - [Direct Case](forums_and_routing.md#defa23-direct-case);
+  - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record);
+  - [Jurisdiction](forums_and_routing.md#defa212-jurisdiction);
+  - [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing);
+  - [Review Case](forums_and_routing.md#defa215-review-case).
 
 **Anti-bypass.** Compartments: case title, intake category, and specialist panel. Separating them is non-compliant where it would:
 

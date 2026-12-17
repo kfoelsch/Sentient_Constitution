@@ -9,12 +9,14 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **markets, incentives, and innovation** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
 |---|---|
-| Def.A-S2 | Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage |
 | Def.A-S5 | Market Structure and Concentration |
+| Def.A-S6 | Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage |
 | Def.I-I9 | Innovation Reward and Anti-Enclosure |
 | Def.I-I12 | Prior Art |
 | Def.I-S1 | Incentive Alignment, Proxy Integrity, and Contingent Settlement |
@@ -23,264 +25,6 @@
 
 
 <a id="accountability-semi-independent-terms"></a>
-<a id="contingent-claim-event-contract-market-game-of-chance-and-insider-advantage"></a>
-<a id="contingent-claims-games-of-chance-and-event-contract-markets-semi-independent"></a>
-
-### Def.A-S2 Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage
-
-**Semi-independent context** (component definitions may still operate outside joint-invocation scope):
-
-- **Joint invocation:** where contingent claims, games of chance, or event-contract markets are material, consistent with [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
-- **Scope:** where joint invocation is met, the Accountability home for contingent settlement forms and the integrity overlay that governs unfair edges in those structures.
-
-**Topic group members.** This group comprises:
-- [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim) — the genus: a right to a payout that depends on an uncertain future event outside the claim itself.
-- [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market) — a kind of Contingent Claim: external-event settlement venues.
-- [Game of Chance](markets_incentives_innovation.md#defa-s23-game-of-chance) — a kind of Contingent Claim: chance-based payouts.
-- [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage) — the integrity overlay for non-public or role-based edges in staking, trading, settlement, or influence over those structures.
-- [Outcome-Resolution Source](markets_incentives_innovation.md#defa-s25-outcome-resolution-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
-
-*Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim), [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market), [Game of Chance](markets_incentives_innovation.md#defa-s23-game-of-chance), [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage), and [Outcome-Resolution Source](markets_incentives_innovation.md#defa-s25-outcome-resolution-source) below.
-
----
-
-
-<a id="contingent-claim"></a>
-
-#### Def.A-S2.1 Contingent Claim
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
-- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
-- Read with:
-  - [Game of Chance](markets_incentives_innovation.md#defa-s23-game-of-chance),
-  - [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market),
-  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
-  - [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage),
-  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
-  - [Risk](safety_resilience_emergency.md#defc-s65-risk),
-  - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), and
-  - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation).
-
-</details>
-
-<br>
-
-*In plain terms: a payout that depends on whether some uncertain future event happens, does not happen, or resolves to a measured result — like a bet, a prediction stake, or an insurance-style payment. The event has to be outside the claim itself.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** A right to a payout that depends on an uncertain future event outside the claim itself — whether the event happens, does not happen, or resolves to a measured result. This covers speculative bets and insurance-like structures. [Game of Chance](markets_incentives_innovation.md#defa-s23-game-of-chance) and [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market) are kinds of Contingent Claim.
-    - **Rule:** Identify claims whose payout depends on an uncertain external event.
-    - **Not a defense:** A fixed price or ordinary wage alone does not establish a contingent claim.
-  - **Out of scope:** fixed-price sale, ordinary wage, or other payment with no uncertain external event settling the payout.
-<a id="contingent-claim-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Identify the event that settles the payout, who or what decides that outcome (the outcome-resolution source under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)), and how much [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and concentration the structure creates. Where many such claims together could sway fiduciary, public, or rights-relevant decisions, also apply [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage), and [System Capture](capture_and_resistance.md#defc-s102-system-capture).
-<a id="contingent-claim-c"></a>
-- **What must hold**
-  - **Primary failure:** Structures that reliably pay for unlawful [Harm](harm_and_proportionality.md#defa15-harm), for twisting rights-relevant decisions, or for [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) — without proportionate safeguards — are non-compliant. A contingent-claim label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
-
----
-
-
-<a id="event-contract-market"></a>
-
-#### Def.A-S2.2 Event-Contract Market
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
-- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
-- Read with:
-  - [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim),
-  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
-  - [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage),
-  - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment), and
-  - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity).
-
-</details>
-
-<br>
-
-*In plain terms: a market or pool where sentients bet, trade, or get paid based on how an external future event turns out — prediction markets, event-settlement systems, insurance pools, and similar setups.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** A [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim) venue that matches counterparties, sets prices, or pays out based on how an external event resolves. Includes:
-      - prediction-style event markets;
-      - event-settlement systems;
-      - insurance pools;
-      - health plans; and
-      - other structures where payment depends on a future event the parties do not control.
-    - **Rule:** Assess venues that match, price, or settle contingent claims on external events under the safeguards listed here.
-    - **Not a defense:** An ordinary bilateral sale does not by itself constitute an event-contract market.
-  - **Out of scope:** ordinary bilateral contract, fixed-price sale, or non-market pool with no external-event settlement venue.
-<a id="event-contract-market-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Check:
-    - that whoever decides the outcome (the outcome-resolution source) is independent;
-    - that more than one source is used where feasible;
-    - privileged-information pathways, [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage), and coordination risk; and
-    - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
-
-    Do not treat settlement prices or odds as authoritative [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) — under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), prices or odds alone are not enough evidence for rights, safety, or governance decisions.
-<a id="event-contract-market-c"></a>
-- **What must hold**
-  - **Primary failure:** Markets built to twist fiduciary, public, or rights-relevant decisions — or that allow [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage) without proportionate safeguards — are non-compliant. An event-contract-market label or paperwork when the venue does not actually work that way for the matter this Constitution governs is also non-compliant.
-
----
-
-
-<a id="game-of-chance"></a>
-
-#### Def.A-S2.3 Game of Chance
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
-- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
-- Read with:
-  - [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim),
-  - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
-  - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency),
-  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), and
-  - [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage).
-
-</details>
-
-<br>
-
-*In plain terms: a bet or payout decided mainly by random chance — such as a draw or other random process — rather than by how an outside real-world event turns out.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** A [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim) decided mainly by randomization, mechanical draws, or another chance-based process. Unlike an event contract, it is not tied to an outside real-world event whose result has its own importance for knowledge or rights.
-    - **Rule:** Apply the chance-based claim rules where randomization mainly determines the outcome.
-    - **Not a defense:** A skill contest or an externally settled event claim does not by itself meet this definition.
-  - **Out of scope:** skill contest, fixed-price sale, or event-settled claim whose payout turns on an outside real-world event rather than randomization.
-<a id="game-of-chance-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Check whether the random process is honest, whether the source that decides the outcome is independent, whether stakes are concentrated, whether the design exploits vulnerability, and whether it creates [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Addictive designs or designs that target vulnerable sentients trigger [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) review under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
-<a id="game-of-chance-c"></a>
-- **What must hold**
-  - **Primary failure:** A design is non-compliant if it exploits vulnerability, falsifies randomness, or produces [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways). A game-of-chance label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
-
----
-
-
-<a id="insider-advantage"></a>
-
-#### Def.A-S2.4 Insider Advantage
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
-- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
-- Read with:
-  - [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim),
-  - [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market),
-  - [Game of Chance](markets_incentives_innovation.md#defa-s23-game-of-chance),
-  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
-  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
-  - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
-  - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), and
-  - [Oversight](apex_oversight_leg.md#oversight-constitutional).
-
-</details>
-
-<br>
-
-*In plain terms: an unfair edge in betting, trading, settlement, or another rights-relevant outcome that comes from secret information, an official role, privileged access, or similar power that others do not have on fair terms.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** A meaningful advantage in staking, trading, settling, or influencing a [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim) or a similar rights-relevant outcome. The advantage comes from non-public information, an official or fiduciary role, privileged access to whoever decides the outcome, or similar power not available to the other parties on proportionate terms. It includes advantages hidden through intermediaries or disguised contracts.
-    - **Rule:** Assess non-public power that creates a meaningful advantage in staking, trading, settlement, or influence.
-    - **Not a defense:** An ordinary public-information research advantage does not establish insider advantage.
-  - **Out of scope:** ordinary public-information skill, disclosed research edge, or market judgment available on proportionate terms.
-<a id="insider-advantage-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Identify:
-    - unequal access to information;
-    - conflicts between roles;
-    - timing leverage such as timed pressure or selective disclosure; and
-    - closeness to the source that decides the outcome.
-
-    Check whether disclosure, cooling-off periods, trading restrictions, blind procedures, or resolution by multiple sources reduce the advantage. Separate lawful skill and public information from an edge based on non-public power. Read with [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market) evaluation discipline, [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), and [Contestability](accountability_and_redress.md#defa-s16-contestability) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
-<a id="insider-advantage-c"></a>
-- **What must hold**
-  - **Primary failure:** A structure is non-compliant if it allows [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage) based on non-public power without proportionate safeguards. An insider-advantage label or paperwork when no such advantage actually affects the matter this Constitution governs is also non-compliant.
-
----
-
-
-<a id="outcome-resolution-source"></a>
-
-#### Def.A-S2.5 Outcome-Resolution Source
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Principles: [Chapter Two §19.5.2 Who Decides Outcomes](../core_02.050_governance_incentive_application.md#1952-who-decides-outcomes) (2.050 §19.5.2).
-- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
-- Read with:
-  - [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim),
-  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
-  - [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
-
-</details>
-
-<br>
-
-*In plain terms: whoever or whatever decides whether a bet paid out must be independent, open to challenge, and hard to capture.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** The actors, processes, data feeds, or authorities that determine whether and how a [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim) settles. Examples include:
-      - official results;
-      - certified measurements;
-      - designated committees; and
-      - documented third-party feeds.
-    - **Rule:** Identify the actors, processes, data feeds, or authorities that determine settlement.
-    - **Not a defense:** Prices, odds, or pool sizes alone do not establish settlement or truth.
-  - **Out of scope:** prices, odds, or pool sizes as market signals alone — they do not decide settlement and are not proof of truth or compliance.
-<a id="outcome-resolution-source-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the source that decides settlement stays independent of parties with a material stake.
-
-    **Primary assessment:** Check how the source is authorized, designed, and operated:
-    - independence from parties with a material stake;
-    - more than one source where feasible;
-    - contestable dispute pathways; and
-    - resistance to [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) and [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage) where materially relevant.
-<a id="outcome-resolution-source-c"></a>
-- **What must hold**
-  - **Primary failure:** Authorization, design, or operation leaves the source:
-    - not independent;
-    - not contestable; or
-    - open to capture where materially relevant.
-
----
-
 ### Def.A-S5 Market Structure and Concentration
 
 The [shared governance rule](governance_architecture.md#governance-architecture-decentralization-and-concentration) sets the group’s scope and joint invocation conditions for all three parts of this group.
@@ -512,6 +256,265 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 ---
 
 
+<a id="contingent-claim-event-contract-market-game-of-chance-and-insider-advantage"></a>
+<a id="contingent-claims-games-of-chance-and-event-contract-markets-semi-independent"></a>
+
+### Def.A-S6 Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage
+
+**Semi-independent context** (component definitions may still operate outside joint-invocation scope):
+
+- **Joint invocation:** where contingent claims, games of chance, or event-contract markets are material, consistent with [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
+- **Scope:** where joint invocation is met, the Accountability home for contingent settlement forms and the integrity overlay that governs unfair edges in those structures.
+
+**Topic group members.** This group comprises:
+- [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) — the genus: a right to a payout that depends on an uncertain future event outside the claim itself.
+- [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) — a kind of Contingent Claim: external-event settlement venues.
+- [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance) — a kind of Contingent Claim: chance-based payouts.
+- [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) — the integrity overlay for non-public or role-based edges in staking, trading, settlement, or influence over those structures.
+- [Outcome-Resolution Source](markets_incentives_innovation.md#defa-s65-outcome-resolution-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
+
+*Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim), [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market), [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance), [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and [Outcome-Resolution Source](markets_incentives_innovation.md#defa-s65-outcome-resolution-source) below.
+
+---
+
+
+<a id="contingent-claim"></a>
+
+#### Def.A-S6.1 Contingent Claim
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
+- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
+- Read with:
+  - [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance),
+  - [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market),
+  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
+  - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage),
+  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
+  - [Risk](safety_resilience_emergency.md#defc-s65-risk),
+  - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), and
+  - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation).
+
+</details>
+
+<br>
+
+*In plain terms: a payout that depends on whether some uncertain future event happens, does not happen, or resolves to a measured result — like a bet, a prediction stake, or an insurance-style payment. The event has to be outside the claim itself.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** A right to a payout that depends on an uncertain future event outside the claim itself — whether the event happens, does not happen, or resolves to a measured result. This covers speculative bets and insurance-like structures. [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance) and [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) are kinds of Contingent Claim.
+    - **Rule:** Identify claims whose payout depends on an uncertain external event.
+    - **Not a defense:** A fixed price or ordinary wage alone does not establish a contingent claim.
+  - **Out of scope:** fixed-price sale, ordinary wage, or other payment with no uncertain external event settling the payout.
+<a id="contingent-claim-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
+
+    **Primary assessment:** Identify the event that settles the payout, who or what decides that outcome (the outcome-resolution source under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)), and how much [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and concentration the structure creates. Where many such claims together could sway fiduciary, public, or rights-relevant decisions, also apply [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and [System Capture](capture_and_resistance.md#defc-s102-system-capture).
+<a id="contingent-claim-c"></a>
+- **What must hold**
+  - **Primary failure:** Structures that reliably pay for unlawful [Harm](harm_and_proportionality.md#defa15-harm), for twisting rights-relevant decisions, or for [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) — without proportionate safeguards — are non-compliant. A contingent-claim label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
+
+---
+
+
+<a id="event-contract-market"></a>
+
+#### Def.A-S6.2 Event-Contract Market
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
+- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
+- Read with:
+  - [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim),
+  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
+  - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage),
+  - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment), and
+  - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity).
+
+</details>
+
+<br>
+
+*In plain terms: a market or pool where sentients bet, trade, or get paid based on how an external future event turns out — prediction markets, event-settlement systems, insurance pools, and similar setups.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** A [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) venue that matches counterparties, sets prices, or pays out based on how an external event resolves. Includes:
+      - prediction-style event markets;
+      - event-settlement systems;
+      - insurance pools;
+      - health plans; and
+      - other structures where payment depends on a future event the parties do not control.
+    - **Rule:** Assess venues that match, price, or settle contingent claims on external events under the safeguards listed here.
+    - **Not a defense:** An ordinary bilateral sale does not by itself constitute an event-contract market.
+  - **Out of scope:** ordinary bilateral contract, fixed-price sale, or non-market pool with no external-event settlement venue.
+<a id="event-contract-market-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
+
+    **Primary assessment:** Check:
+    - that whoever decides the outcome (the outcome-resolution source) is independent;
+    - that more than one source is used where feasible;
+    - privileged-information pathways, [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and coordination risk; and
+    - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+
+    Do not treat settlement prices or odds as authoritative [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) — under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), prices or odds alone are not enough evidence for rights, safety, or governance decisions.
+<a id="event-contract-market-c"></a>
+- **What must hold**
+  - **Primary failure:** Markets built to twist fiduciary, public, or rights-relevant decisions — or that allow [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) without proportionate safeguards — are non-compliant. An event-contract-market label or paperwork when the venue does not actually work that way for the matter this Constitution governs is also non-compliant.
+
+---
+
+
+<a id="game-of-chance"></a>
+
+#### Def.A-S6.3 Game of Chance
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
+- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
+- Read with:
+  - [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim),
+  - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
+  - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), and
+  - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage).
+
+</details>
+
+<br>
+
+*In plain terms: a bet or payout decided mainly by random chance — such as a draw or other random process — rather than by how an outside real-world event turns out.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** A [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) decided mainly by randomization, mechanical draws, or another chance-based process. Unlike an event contract, it is not tied to an outside real-world event whose result has its own importance for knowledge or rights.
+    - **Rule:** Apply the chance-based claim rules where randomization mainly determines the outcome.
+    - **Not a defense:** A skill contest or an externally settled event claim does not by itself meet this definition.
+  - **Out of scope:** skill contest, fixed-price sale, or event-settled claim whose payout turns on an outside real-world event rather than randomization.
+<a id="game-of-chance-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
+
+    **Primary assessment:** Check whether the random process is honest, whether the source that decides the outcome is independent, whether stakes are concentrated, whether the design exploits vulnerability, and whether it creates [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Addictive designs or designs that target vulnerable sentients trigger [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) review under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+<a id="game-of-chance-c"></a>
+- **What must hold**
+  - **Primary failure:** A design is non-compliant if it exploits vulnerability, falsifies randomness, or produces [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways). A game-of-chance label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
+
+---
+
+
+<a id="insider-advantage"></a>
+
+#### Def.A-S6.4 Insider Advantage
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
+- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
+- Read with:
+  - [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim),
+  - [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market),
+  - [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance),
+  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
+  - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
+  - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity),
+  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), and
+  - [Oversight](apex_oversight_leg.md#oversight-constitutional).
+
+</details>
+
+<br>
+
+*In plain terms: an unfair edge in betting, trading, settlement, or another rights-relevant outcome that comes from secret information, an official role, privileged access, or similar power that others do not have on fair terms.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** A meaningful advantage in staking, trading, settling, or influencing a [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) or a similar rights-relevant outcome. The advantage comes from non-public information, an official or fiduciary role, privileged access to whoever decides the outcome, or similar power not available to the other parties on proportionate terms. It includes advantages hidden through intermediaries or disguised contracts.
+    - **Rule:** Assess non-public power that creates a meaningful advantage in staking, trading, settlement, or influence.
+    - **Not a defense:** An ordinary public-information research advantage does not establish insider advantage.
+  - **Out of scope:** ordinary public-information skill, disclosed research edge, or market judgment available on proportionate terms.
+<a id="insider-advantage-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
+
+    **Primary assessment:** Identify:
+    - unequal access to information;
+    - conflicts between roles;
+    - timing leverage such as timed pressure or selective disclosure; and
+    - closeness to the source that decides the outcome.
+
+    Check whether disclosure, cooling-off periods, trading restrictions, blind procedures, or resolution by multiple sources reduce the advantage. Separate lawful skill and public information from an edge based on non-public power. Read with [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) evaluation discipline, [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), and [Contestability](accountability_and_redress.md#defa-s16-contestability) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+<a id="insider-advantage-c"></a>
+- **What must hold**
+  - **Primary failure:** A structure is non-compliant if it allows [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) based on non-public power without proportionate safeguards. An insider-advantage label or paperwork when no such advantage actually affects the matter this Constitution governs is also non-compliant.
+
+---
+
+
+<a id="outcome-resolution-source"></a>
+
+#### Def.A-S6.5 Outcome-Resolution Source
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Principles: [Chapter Two §19.5.2 Who Decides Outcomes](../core_02.050_governance_incentive_application.md#1952-who-decides-outcomes) (2.050 §19.5.2).
+- Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
+- Read with:
+  - [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim),
+  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
+  - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage),
+  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+
+</details>
+
+<br>
+
+*In plain terms: whoever or whatever decides whether a bet paid out must be independent, open to challenge, and hard to capture.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The actors, processes, data feeds, or authorities that determine whether and how a [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) settles. Examples include:
+      - official results;
+      - certified measurements;
+      - designated committees; and
+      - documented third-party feeds.
+    - **Rule:** Identify the actors, processes, data feeds, or authorities that determine settlement.
+    - **Not a defense:** Prices, odds, or pool sizes alone do not establish settlement or truth.
+  - **Out of scope:** prices, odds, or pool sizes as market signals alone — they do not decide settlement and are not proof of truth or compliance.
+<a id="outcome-resolution-source-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the source that decides settlement stays independent of parties with a material stake.
+
+    **Primary assessment:** Check how the source is authorized, designed, and operated:
+    - independence from parties with a material stake;
+    - more than one source where feasible;
+    - contestable dispute pathways; and
+    - resistance to [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) and [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) where materially relevant.
+<a id="outcome-resolution-source-c"></a>
+- **What must hold**
+  - **Primary failure:** Authorization, design, or operation leaves the source:
+    - not independent;
+    - not contestable; or
+    - open to capture where materially relevant.
+
+---
+
+
 <a id="innovation-reward-and-anti-enclosure"></a>
 
 ### Def.I-I9 Innovation Reward and Anti-Enclosure
@@ -700,7 +703,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - [Chapter Two §19.4 Misalignment Correction and Capture Response](../core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) (2.050 §19.4).
 - Read with:
   - [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](governance_architecture.md#governance-architecture-decentralization-and-concentration), where dependency, concentration, incentives built into a form of governance, or the quality of exit paths is materially at issue;
-  - [*Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage) (S3-K), where contingent structures are materially at issue;
+  - [*Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage) (S3-K), where contingent structures are materially at issue;
   - System Capture, Proxy Divergence, Truth (Constitutional Constraint), Epistemic Integrity, and Meaningful Agency.
 - Cluster component: [Incentive Alignment, Proxy Integrity, and Contingent Settlement](markets_incentives_innovation.md#incentive-alignment-semi-independent)
 
@@ -827,7 +830,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - Cluster component: [Incentive Alignment, Proxy Integrity, and Contingent Settlement](markets_incentives_innovation.md#incentive-alignment-semi-independent)
 - Read with:
   - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment)
-  - [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
+  - [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
 
 </details>
 
@@ -837,7 +840,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 
 - **What it is**
   - **In scope:**
-    - **Covers:** [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim) structures, including [Game of Chance](markets_incentives_innovation.md#defa-s23-game-of-chance) and [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market) forms, where they matter materially, with [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage) as the safeguard for fair play. It reaches any system, whatever its technical form, through which value is staked or paid on uncertain future outcomes, and that:
+    - **Covers:** [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) structures, including [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance) and [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) forms, where they matter materially, with [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) as the safeguard for fair play. It reaches any system, whatever its technical form, through which value is staked or paid on uncertain future outcomes, and that:
       - matches the parties to a bet or contract;
       - pools stakes;
       - settles payments that depend on an outcome; or
@@ -860,15 +863,15 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Secondary measure:** three further checks on fair play. Any of them can show that settlement is still misaligned, even when the design controls in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) look satisfied:
     - [Risk](safety_resilience_emergency.md#defc-s65-risk);
     - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways); and
-    - [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage).
+    - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage).
 
     **Secondary assessment:** When checking the primary measure, ask whether these overlays still show misalignment:
     - outcome-manipulation [Risk](safety_resilience_emergency.md#defc-s65-risk);
     - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways); or
-    - [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage) or other privileged-information pathways.
+    - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) or other privileged-information pathways.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **What must hold**
-  - **Primary failure:** Non-compliant when settlement structures within [Contingent Claim](markets_incentives_innovation.md#defa-s21-contingent-claim), [Game of Chance](markets_incentives_innovation.md#defa-s23-game-of-chance), or [Event-Contract Market](markets_incentives_innovation.md#defa-s22-event-contract-market):
+  - **Primary failure:** Non-compliant when settlement structures within [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim), [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance), or [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market):
     - predictably reward any of these, without proportionate mitigation:
       - unlawful harm;
       - corrupt advantage drawn from non-public power; or

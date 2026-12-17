@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **reopening and review** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -36,10 +38,10 @@
 - Downstream: [**CI-4.275 §1**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through [**CI-4.275 §3**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-3-article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives--operative-adoption-transition-scoped-remediation-requirements) (*operative Adoption Transition-scoped remediation requirements*).
 - Read with:
   - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
-- Distinguish: Asset Remediation acts on materially non-compliant property, systems, or instrumentalities during an Adoption Transition; it is not [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation) for harmed sentients, not the permanent rule for assets used in anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), and not a punitive or restrictive measure under **Article XXIX-B** (*Restriction Floors*).
+- Distinguish: Asset Remediation acts on materially non-compliant property, systems, or instrumentalities during an Adoption Transition; it is not [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) for harmed sentients, not the permanent rule for assets used in anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), and not a punitive or restrictive measure under **Article XXIX-B** (*Restriction Floors*).
 
 </details>
 
@@ -56,7 +58,7 @@
     - **Rule:** Use lawful, documented, reviewable measures authorized under the published Adoption Transition plan for materially non-compliant assets.
     - **Not a defense:** Ordinary asset management outside the transition does not establish Asset Remediation.
   - **Out of scope:**
-    - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation), which corrects harm to affected sentients;
+    - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), which corrects harm to affected sentients;
     - measures against property, funds, or systems used to carry out, finance, or sustain anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), which apply permanently and not only during an Adoption Transition;
     - any deprivation or restriction whose primary effect exceeds Asset Remediation, restitution, preservation, or forward protection, which triggers **Article XXIX-B** (*Restriction Floors*); and
     - pretextual, retaliatory, discriminatory, or unreviewed seizure of property.

@@ -88,13 +88,13 @@ Every system that affects sentients holds some power over them. Accountability i
 
 - **What it is**
   - Hold actors answerable — the Tetrad leg this entry names.
-  - **In scope:** Material decisions, failures, and behaviors can be attributed to identifiable actors, roles, or system components, who can be answered for through review, [redress](accountability_and_redress.md#defa-s117-redress-and-remediation), or correction proportional to impact.
+  - **In scope:** Material decisions, failures, and behaviors can be attributed to identifiable actors, roles, or system components, who can be answered for through review, [redress](accountability_and_redress.md#defa-s118-redress-and-remediation), or correction proportional to impact.
   - **Depends on:** Accountability needs the following conditions and channels. Each definition states what the term covers and how to measure it. See [Tetrad Leg Decomposition](#accountability-tetrad-leg-decomposition).
     - [Contestability](accountability_and_redress.md#defa-s16-contestability)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action)
     - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity)
-    - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation)
+    - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation)
   - **Out of scope:** what the other Accountability definitions set for themselves, namely the scope of each term and its measures, and how the leg is put into practice, which the implementation files set.
 <a id="accountability-m"></a>
 <a id="accountability-a"></a>
@@ -134,7 +134,7 @@ Definitions under this leg inherit this leg's scope unless they expressly narrow
 
 **Sibling Tetrad legs:** [Oversight](apex_oversight_leg.md#oversight-constitutional), [Participation](apex_participation_leg.md#participation-constitutional), and [Timeliness](apex_timeliness_leg.md#timeliness-constitutional).
 
-**Independent and semi-independent terms** live under [Accountability: Independent Terms](truth_and_publication.md#accountability-independent-terms) and [Accountability: Semi-Independent Terms](markets_incentives_innovation.md#accountability-semi-independent-terms).
+**Independent and semi-independent terms** live under [Accountability: Independent Terms](truth_and_publication.md#accountability-independent-terms) and [Accountability: Semi-Independent Terms](markets_incentives_innovation.md#defa-s5-market-structure-and-concentration).
 
 ---
 
@@ -161,7 +161,7 @@ Subcore 3-D is the home of the Accountability measurement family. [Preamble §2 
 |---|---|---|
 | Incentive alignment and proxy integrity | Do rewards and metrics track real constitutional outcomes? | Detects perverse incentives, capture, and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence); the measurement form of the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions) |
 | Market structure and contestability | Can entry, exit, bargaining, and alternatives remain real? | Applies anti-concentration and anti-domination discipline where capacity claims depend on open markets |
-| Attribution and recourse | Can harm be traced to someone who must answer, and can affected sentients make them answer? | Tests the [Primary failure](#accountability-c) of this leg through [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation) |
+| Attribution and recourse | Can harm be traced to someone who must answer, and can affected sentients make them answer? | Tests the [Primary failure](#accountability-c) of this leg through [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) |
 
 The detailed how-to-measure rules live on each definition:
 
@@ -176,8 +176,8 @@ The detailed how-to-measure rules live on each definition:
   - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity)
 - **Recourse:**
   - [Contestability](accountability_and_redress.md#defa-s16-contestability)
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation)
-  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing)
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation)
+  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)
 
 ---
 

@@ -1,0 +1,854 @@
+{
+  "rule": "STRUCTURE-DENSITY-01",
+  "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
+  "entries": [
+    {
+      "key": "core_01.000_constitutional_map.md::969a2b22eb8f",
+      "snippet": "ungrouped | 7. System and Institutional Charters, Functional Independence, and Separation of Duties | - initiation;"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::3895af91b7ce",
+      "snippet": "ungrouped | 11.3.1 Consolidation Risk (Pre-Lock-In Impairment) | - federated form(s);"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::53a17a1ba68c",
+      "snippet": "ungrouped | 11.2.2 Anti-Domination Prohibitions (Don'ts) | - market;"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::57fe23ac419d",
+      "snippet": "ungrouped | 11.3.1 Consolidation Risk (Pre-Lock-In Impairment) | - contestability;"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::d2887e236ef5",
+      "snippet": "ungrouped | 11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable) | - markets;"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::f0605e718570",
+      "snippet": "ungrouped | 11.2.2 Anti-Domination Prohibitions (Don'ts) | - wellbeing;"
+    },
+    {
+      "key": "core_02.020_interaction_interpretation.md::d68d07aa1c50",
+      "snippet": "ungrouped | 12.2.3 Privacy and Informational Self-Determination | - Environmental and survival-coordination (**Type E**)."
+    },
+    {
+      "key": "core_02.030_constitutional_interpretation.md::34e2adfdb9cd",
+      "snippet": "ungrouped | 14.1 Constitutional No-Bypass Principle | - Rights-Floor minimums;"
+    },
+    {
+      "key": "core_02.030_constitutional_interpretation.md::79e66b1e6bb6",
+      "snippet": "ungrouped | 14.1 Constitutional No-Bypass Principle | - emergency designation;"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::3cc7f2856385",
+      "snippet": "ungrouped | 15.7 Missed Windows Escalate | - **What stands keeps standing:** the requirement, protection, or duty stays as it was until the rev"
+    },
+    {
+      "key": "core_02.050_governance_incentive_application.md::88b71618c349",
+      "snippet": "ungrouped | 18. Systemic Evaluation Requirement | - classification;"
+    },
+    {
+      "key": "core_04.000_rights_part_a.md::3289bd325c69",
+      "snippet": "ungrouped | Article II-E: Data Handling and Network Dependency | - delete the data within a disclosed period:"
+    },
+    {
+      "key": "core_04.000_rights_part_a.md::d4730f2cdf01",
+      "snippet": "ungrouped | Article IV-B: Capability-Building Education Right | - self-determination;"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::0161f96aaeb7",
+      "snippet": "ungrouped | Article IX-C: Truthful Publication and High-Impact Publication Limits | - truthfulness and recklessness;"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::2335cb2471a0",
+      "snippet": "ungrouped | Article VII-D: Voluntary Discontinuation of One's Own Existence | - **Article III-A** (*Survival*);"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::87c528bb7170",
+      "snippet": "ungrouped | Article X-A: Agency and Freedom from Manipulation | - threats, or undue exploitation of a sentient's [Dependency](definitions/efficiency_capacity_de"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::33e2b5117c63",
+      "snippet": "ungrouped | Article XI-A: Freedom of Conscience, Religion, and Comparable Worldview | - hold, change, or abstain from religious or non-religious beliefs and wor"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::3dfc516a2bbf",
+      "snippet": "overlong | Article XIII-B: Institutional Formation and Business Creation | - **Planning for risks is not a gate on forming:** Forming and getting ready always s"
+    },
+    {
+      "key": "core_04.030_rights_part_d.md::04f36e9e3bc0",
+      "snippet": "ungrouped | Article XIX-A: Lifecycle Governance and Environment Separation | - development;"
+    },
+    {
+      "key": "core_04.030_rights_part_d.md::69b7e0709583",
+      "snippet": "ungrouped | Article XXII-D: Scientific Publication, Review, and Replication Integrity | - quality of evidence;"
+    },
+    {
+      "key": "core_04.030_rights_part_d.md::82bd3ec06878",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Article XVII** (*Right to Reliable and Trustworthy Systems*);"
+    },
+    {
+      "key": "core_04.040_rights_part_e.md::4ec608c1fd06",
+      "snippet": "ungrouped | Article XXVII-E: Safeguards on Covert Measures | - political participation;"
+    },
+    {
+      "key": "core_04.040_rights_part_e.md::5a4b5c692656",
+      "snippet": "ungrouped | Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols | - what facts are enough to open an investigation;"
+    },
+    {
+      "key": "core_04.040_rights_part_e.md::ffecf042e243",
+      "snippet": "ungrouped | Article XXVII-A: Security, Intelligence, and Covert-Power Limits | - a **secret police**;"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::0b9278778ac8",
+      "snippet": "ungrouped | Article XXIX-E: Suspension | - **A liberty restriction, and a bridge only:** A suspension is itself a liberty restriction from th"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::6909c82fbd0b",
+      "snippet": "ungrouped | Article XXVIII: Standing and Participation Status | - [XXVIII-A](#article-xxviii-a-standing-distinction) states the scope of standing mechanisms and"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::b734a1036976",
+      "snippet": "ungrouped | Article XXIX-B: Restriction Floors | - freedom;"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::c09c18f338b4",
+      "snippet": "ungrouped | Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility | - **The bar:** A [Competency Bar](definitions/standing.md#defa32-co"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::ea7318835f02",
+      "snippet": "ungrouped | Article XXVIII-C: Standing Forums and Record Supervision | - **open, update, or correct** Standing Records under [Subcore 10-B §6.1 Minimum Record C"
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::0481b363fd60",
+      "snippet": "ungrouped | Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining | - **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity"
+    },
+    {
+      "key": "core_05.000_charters.md::1d320cfd9c1c",
+      "snippet": "overlong | 4.4 Third Limit: A Lock on the Operating Party Itself | - A dissolved Chartered Party: a final dissolution order under [Subcore 12-C §9 Dissolution]("
+    },
+    {
+      "key": "core_05.000_charters.md::203539030024",
+      "snippet": "ungrouped | 5.1 What a System Charter States | 1. **Identity and version:** the name, the steward or governing body, the version, the effective dat"
+    },
+    {
+      "key": "core_06.000_functional_independence_separation_of_duties.md::51f26aa19766",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - why the jobs are separated and why there are four seats (**section 2**);"
+    },
+    {
+      "key": "core_06.000_functional_independence_separation_of_duties.md::688635902175",
+      "snippet": "ungrouped | 9. Act Records and Attributable Handoffs | - a stable record identity, the current version, and the material creation and change timestamps;"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::0d6c3aee7f6f",
+      "snippet": "ungrouped | 3. What Makes a Body Independent | - **Competency gate:** for each decision seat, the body publishes role criteria and qualification st"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::5eb801fef1aa",
+      "snippet": "ungrouped | 4. The Bodies This Constitution Creates | - **Public Information Office:** is the primary public measurer of constitutional results, mapping e"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::fa265f3e5b4d",
+      "snippet": "ungrouped | 3. What Makes a Body Independent | - **Own track:** its funding floor is set on its own published track, by a published formula tied to"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::03d4bc8beac4",
+      "snippet": "ungrouped | 3.2.3 Special Locks for Particular Findings | - **Forum-Service Standing Lock:** the trigger is a verified failure to recuse from a forum role whe"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::15e9f0ecd84f",
+      "snippet": "ungrouped | 4.4 Special Violation Rules | - [§4.4.1 Negligence and Neglect](#441-negligence-and-neglect);"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::258b72833d78",
+      "snippet": "ungrouped | 4.5 Special Locks | - [§4.5.1 Forum-Service Standing Lock](#451-forum-service-standing-lock);"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::6c558679f5da",
+      "snippet": "ungrouped | 4.1 Definition and Attachment | - [§4.1.1 Attachment Fields](#411-attachment-fields);"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::b3283addb2d3",
+      "snippet": "ungrouped | 3.2.1 What a Standing Lock Is | - trust pathways;"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::c25706671a70",
+      "snippet": "ungrouped | 4.1.2 What a Lock Attaches To | - violence;"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::ebd7d0d53c6a",
+      "snippet": "ungrouped | 4.4.2 Misaligned Rewards | - operation stays within a **documented Adoption Transition plan** and published [Adoption Transitio"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0426b6fd7ecc",
+      "snippet": "ungrouped | 3.5 Integrity Forums | - integrity of office;"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0b4550bd0e88",
+      "snippet": "ungrouped | Sending Questions to **Constitutional** Forums for Ruling | - the system scope;"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::1aeb463a29d2",
+      "snippet": "ungrouped | 5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline | - designed backlog, chronic underfunding, or inaccessible intake that defeats *"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::419e9ed1b1fb",
+      "snippet": "ungrouped | 3.2 Technical Forum Domains | - technical-governance procedure;"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::4218cd7bbfc8",
+      "snippet": "ungrouped | 5.2 Escalation Chain, Capacity, and Emergency Succession | - **Grade of the emergency:** the emergency is graded by the most urgent tier, under *Mat"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::609e629ae2e9",
+      "snippet": "ungrouped | 3.2 Technical Forum Domains | - measurement methods;"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::6a8023ce99a1",
+      "snippet": "ungrouped | 3.1 Sentient Forums | - community-level exclusion;"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ad8ed4d8fdb1",
+      "snippet": "ungrouped | 5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline | - **Certification interval:** full certification or recertification at least ev"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b41b1996f68a",
+      "snippet": "ungrouped | Interim Hold on a Named Sentient's Pathway | - liberty or physical separation, including detention and the separation of a protected care relatio"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ce5840a7e679",
+      "snippet": "ungrouped | Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook) | - **lead family** — Technical Forum D"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::e567a1ad569a",
+      "snippet": "ungrouped | 5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline | - Unlike a stage target, it is a compliance line, because the measure is alread"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ec319c513d07",
+      "snippet": "ungrouped | 5.2 Escalation Chain, Capacity, and Emergency Succession | - **Published measure:** a backup has capacity when its published figures are below its s"
+    },
+    {
+      "key": "core_18.000_assemblies.md::7220e7494f5a",
+      "snippet": "ungrouped | 8. Emergencies | - **Declared, then confirmed:** the declaration names the type, the area, the facts, and the powers "
+    },
+    {
+      "key": "core_18.000_assemblies.md::aa80b179642e",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - what assemblies decide (**section 3**);"
+    },
+    {
+      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::f6c838950b92",
+      "snippet": "ungrouped | CF-16.405 §4 Family-to-Forum-Structure Translation Map | - which forum, bench, panel, or set of adjudicative bodies performs the work of each consti"
+    },
+    {
+      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::67726fb0d6f7",
+      "snippet": "ungrouped | CF-16.410 §15 Required Records for Panel Formation and Recusal | - panel-formation record;"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::7165cd462aba",
+      "snippet": "ungrouped | CF-16.415 §1 Purpose, Role, and Scope | - published intake classes and intake triage (**CF-16.415 §3** (*Published Intake Classes*), **CF-16"
+    },
+    {
+      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::19dde933b260",
+      "snippet": "ungrouped | CF-16.425 §4.3 Minimum System Certification Record | - the system, operator or steward, claimed scope, deployment context, and affected stakeholder "
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::0b3f68d76372",
+      "snippet": "overlong | CF-16.445 §6 Performance Thresholds and Alerts | - dissolution or disbandment trigger threshold requires suspension of ordinary forum authority, afte"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::1238dd271eae",
+      "snippet": "ungrouped | CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - a forum-performance dashboard or e"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::1fcb9d0ad3fb",
+      "snippet": "ungrouped | CF-16.445 §7 Required Remediation Actions for Threshold Crossings | - temporary reassignment;"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::27a7dffbc6fc",
+      "snippet": "ungrouped | CF-16.445 §7 Required Remediation Actions for Threshold Crossings | - the affected **CF-16.445 §4** (*Urgency-Scaled Service Requirements (Notice th"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::5eb3e17e201d",
+      "snippet": "ungrouped | CF-16.445 §6 Performance Thresholds and Alerts | - aging alert threshold triggers internal review and scheduling explanation;"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::75ff7aab7ff0",
+      "snippet": "ungrouped | CF-16.445 §6 Performance Thresholds and Alerts | - an aging alert threshold;"
+    },
+    {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::a5a844278b92",
+      "snippet": "ungrouped | CF-16.445 §11 Non-Compliant Performance Patterns | - chronic delay concentrated in Rights-Floor or emergency matters;"
+    },
+    {
+      "key": "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md::0b242e30a28b",
+      "snippet": "ungrouped | CF-16.465 §3 Minimum Record Set | - filing intake and routing decision;"
+    },
+    {
+      "key": "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md::6c9f1813715c",
+      "snippet": "ungrouped | CF-16.465 §8 Non-Compliant Record Patterns | - material forum action with no attributable Forum Case Record;"
+    },
+    {
+      "key": "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md::6cb96245c0f4",
+      "snippet": "ungrouped | CF-16.465 §4 Required Fields | - forum family, chamber or panel, and docket identity;"
+    },
+    {
+      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::d46177780e7a",
+      "snippet": "ungrouped | CF-16.470 §3 Composition and Competence Requirements | - specifies the qualifications, experience, and competence expected for ordinary service in t"
+    },
+    {
+      "key": "corpus_forum/cf_16.475_sentience_status_record.md::5aef5918332b",
+      "snippet": "ungrouped | 3. Record Format and Boundaries | - the subject entity;"
+    },
+    {
+      "key": "corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md::a5b9e798b83d",
+      "snippet": "ungrouped | CI-4.220: Neurodiversity, Disability Justice, and Trauma-Informed Participation | - **The basic idea** — formally open participation is not enough; "
+    },
+    {
+      "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::0d3afddd9ff4",
+      "snippet": "ungrouped | CI-4.240 §3: Institutional Interfaces and Local Duties | - **application-record custody** — the official file showing how **Article VII-E** (*Adult "
+    },
+    {
+      "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::35bb3ad9c743",
+      "snippet": "overlong | CI-4.255 §3: Institutional Interfaces and Local Duties | - **commons-governance records recognition** — who accepts legible records of stewardship ro"
+    },
+    {
+      "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::6bd681a84b20",
+      "snippet": "overlong | CI-4.255 §3: Institutional Interfaces and Local Duties | - **standard contribution measures** — who publishes, and on what cadence revisits, any [Sub"
+    },
+    {
+      "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::9447ee4c7d1a",
+      "snippet": "ungrouped | CI-4.255 §1: Purpose, Role, and Scope | - **The basic idea** — commons and mutual-aid pathways must stay legible enough for funding, continu"
+    },
+    {
+      "key": "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::2e25548b537c",
+      "snippet": "overlong | CI-4.265 §3: Institutional Interfaces and Local Duties | - **open-licensing fee schedule** — who sets and publishes the LEQU-based fee for each claim"
+    },
+    {
+      "key": "corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md::de13709d4de3",
+      "snippet": "ungrouped | CI-4.270 §1: Purpose, Role, and Scope | - **The basic idea** — material empirical or analytical claims must be publishable with enough metho"
+    },
+    {
+      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::308d50764df6",
+      "snippet": "ungrouped | CI-4.275 §1: Interface — **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) (Non-Compliant Property, Seizure"
+    },
+    {
+      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::4b0992a7a6fa",
+      "snippet": "ungrouped | CI-4.275 §4.1: Ledger Structure | - the domain and the constitutional floor it measures;"
+    },
+    {
+      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::74d72792b839",
+      "snippet": "ungrouped | CI-4.275: Adoption Transition Governance and Institutional Evolution | - **The basic idea** — institutional redesign, consolidation, or transfer mus"
+    },
+    {
+      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::9ab53434b62a",
+      "snippet": "ungrouped | CI-4.275 §6: **Article XXV-C** (*Non-Statelessness*) — Interim Recognition Arrangements | - **gap finder** — who decides that the origin, expelling,"
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::09f16d55f15c",
+      "snippet": "ungrouped | CI-6.205 §6.3: Minimum Fields (Formation Template) | - the **record-opening authority** that verifies the factual basis and authorizes opening, corr"
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::258e8227bed4",
+      "snippet": "ungrouped | CI-6.205 §6.3: Minimum Fields (Formation Template) | 1. **Identity** — legal or organizational name; steward or governing body; version and effectiv"
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::4fea465211ee",
+      "snippet": "ungrouped | CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template | - **CI-6.205 §6.1** (*Owner boundary*) — what Chapter Five "
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::ee489a30bb26",
+      "snippet": "ungrouped | CI-6.205 §6.6: Scheduled Review | - stated purpose and in-scope / out-of-scope limits still match observed operation and [System Bound"
+    },
+    {
+      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::13c5da682bd9",
+      "snippet": "ungrouped | CI-7.205 §1: Evaluation Template | 1. **The aim:** the effect the sponsor says the proposal will have, in the sponsor's words, and how "
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::02d37eddb43c",
+      "snippet": "ungrouped | CI-7.210 §2: Long-Term Risk Register Fields | - **Reference** and a short name;"
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::2f2a03b1047b",
+      "snippet": "ungrouped | CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template | - **Population and wellbeing:** population size, age structure, and movement"
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::a7c4d8532e2f",
+      "snippet": "ungrouped | CI-7.210 §4: Strategic-Development List Form | 1. **Reference** and the date it was added;"
+    },
+    {
+      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::5bf73b28e1d9",
+      "snippet": "ungrouped | CI-12.210: Institutional Failure and Dissolution | - the order that opened dissolution review or alignment-supervision review, and the facts that tr"
+    },
+    {
+      "key": "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md::556ecb19946a",
+      "snippet": "ungrouped | CI-20.205: Appointment, Competency, Rotation, and Removal | - **CI-20.205 §1** — shared minimum for lane staffing, competency backup, and succession"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::0c6afc2b963a",
+      "snippet": "ungrouped | CJS-24.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model) | - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::023bd6125d59",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - Whether the **Article XVII** (*Right to Reliable and Trustworthy Systems*)"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::1b62513952d6",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - Whether represented behavior and limits support justified reliance for dai"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::25b541e34cad",
+      "snippet": "ungrouped | CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class | - Source-water extraction and watershed stress;"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::2b7bf00db5e7",
+      "snippet": "ungrouped | CS-8.320 §7 Illustrative Educational-Capability Application by System Class | - The **Article IV** (*Right to Sentient-Centered Education*) material"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::3acbab9e38a6",
+      "snippet": "ungrouped | CS-8.320 §4 Illustrative Whole-System Application by System Class | - Whether dependency and cascade maps include power, chemical, vendor, and distr"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::3afb0b02c80c",
+      "snippet": "ungrouped | CS-8.320 §4 Illustrative Whole-System Application by System Class | - Material findings under each implicated factor in [Subcore 8-B §4.1 Governance"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::71c09d7fe0bb",
+      "snippet": "ungrouped | CS-8.320 §4 Illustrative Whole-System Application by System Class | - Whether whole-system review treats the platform as coordination infrastructure"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::87967c979101",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - Telemetry and **SCADA** (supervisory control and data acquisition) accurac"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::9e866920e60c",
+      "snippet": "ungrouped | CS-8.320 §4 Illustrative Whole-System Application by System Class | - Whether dependency maps cover participant hospitals, identity brokers, and fal"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::a7c9ff9a82af",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - Whether and why the **Article XVII** (*Right to Reliable and Trustworthy S"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::a8189af816c9",
+      "snippet": "ungrouped | CS-8.320 §10 Illustrative Accessibility Application by System Class | - The **Article VI-D** (*Accessibility*) materiality trigger relied on;"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::b9bc23eee307",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - Uptime, latency, and matching-accuracy representations;"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::d61830b81c26",
+      "snippet": "ungrouped | CS-8.320 §4 Illustrative Whole-System Application by System Class | - Whole-system findings scaled to **Class B** operational criticality;"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::e4679682c6a7",
+      "snippet": "ungrouped | CS-8.320 §4 Illustrative Whole-System Application by System Class | - Whole-system findings proportionate to **Class C** coordination risk — not a t"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::eab4247d3ebb",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - Whether represented behavior, limits, and failure modes support justified "
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::ebe6e4ee4d57",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - The **Article XVII** (*Right to Reliable and Trustworthy Systems*) materia"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::f69daf8e0ed3",
+      "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - Shift-routing and on-call availability claims;"
+    },
+    {
+      "key": "definitions/agency_consent_expression.md::0c4f0d5827a3",
+      "snippet": "ungrouped | Def.P4.2 Expression | - political;"
+    },
+    {
+      "key": "definitions/agency_consent_expression.md::0c6a71e1a857",
+      "snippet": "ungrouped | Def.P4.5 Volitional Integrity | - covert manipulation;"
+    },
+    {
+      "key": "definitions/agency_consent_expression.md::2fbe8d23f44b",
+      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - information is accurate and complete;"
+    },
+    {
+      "key": "definitions/agency_consent_expression.md::668bed14df66",
+      "snippet": "ungrouped | Def.P4.2 Expression | - bans or other restrictions;"
+    },
+    {
+      "key": "definitions/agency_consent_expression.md::bb4168568829",
+      "snippet": "ungrouped | Def.P-S1.1 Coercion and Manipulation | - bodily integrity;"
+    },
+    {
+      "key": "definitions/agency_consent_expression.md::d513cdae25dd",
+      "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - coercion;"
+    },
+    {
+      "key": "definitions/capture_and_resistance.md::648b76911e89",
+      "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - [Governance](governance_architecture.md#defa-s43-governance);"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::235abae70741",
+      "snippet": "ungrouped | Def.P-I1 Accessibility | - governance;"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::6179f0ed495b",
+      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - disparate impact;"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::864d7e78880f",
+      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Disparate Impact | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::c38422c4b675",
+      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - disparate impact;"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::dd952b513a52",
+      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics)"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::e8e3e77dd7d1",
+      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::edc842f11566",
+      "snippet": "ungrouped | Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Cir"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::f64b6f8e8af1",
+      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - material disadvantage;"
+    },
+    {
+      "key": "definitions/ecology_and_sustainability.md::8a4b1023c0ed",
+      "snippet": "ungrouped | Def.C-S4.3 Ecological Recovery Capacity | - **Thresholds and system shifts:** threshold crossings, extinction cascades, and climate or biogeoc"
+    },
+    {
+      "key": "definitions/ecology_and_sustainability.md::96690454bf12",
+      "snippet": "ungrouped | Def.C-S4.5 Sustainability | - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);"
+    },
+    {
+      "key": "definitions/ecology_and_sustainability.md::c743e52810f4",
+      "snippet": "ungrouped | Def.C-S4.5 Sustainability | - lifecycle;"
+    },
+    {
+      "key": "definitions/ecology_and_sustainability.md::e0aae91446d5",
+      "snippet": "ungrouped | Def.C-S4.4 Intergenerational Responsibility | - delayed;"
+    },
+    {
+      "key": "definitions/efficiency_capacity_dependency.md::2c6991497d88",
+      "snippet": "ungrouped | Def.C-S2.3 Constitutional Efficiency | - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity);"
+    },
+    {
+      "key": "definitions/efficiency_capacity_dependency.md::6098aeb65d2f",
+      "snippet": "ungrouped | Def.C-S2.4 Productive Capacity | - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden);"
+    },
+    {
+      "key": "definitions/efficiency_capacity_dependency.md::691349a18fc1",
+      "snippet": "ungrouped | Def.C-S3.3 Proportionate Cross-System Support | - continued function;"
+    },
+    {
+      "key": "definitions/efficiency_capacity_dependency.md::84ca3d2ac2c3",
+      "snippet": "ungrouped | Def.C-S3.1 Cross-System Extraction | - money, fees, and public funding;"
+    },
+    {
+      "key": "definitions/efficiency_capacity_dependency.md::9cfad25012cd",
+      "snippet": "ungrouped | Def.C-S2.3 Constitutional Efficiency | - raw throughput;"
+    },
+    {
+      "key": "definitions/efficiency_capacity_dependency.md::a55b0ee3e1b6",
+      "snippet": "ungrouped | Def.C-S2.2 Burden-Reduction Duty | - simplifying;"
+    },
+    {
+      "key": "definitions/efficiency_capacity_dependency.md::f6b059589e9e",
+      "snippet": "ungrouped | Def.C-S3.3 Proportionate Cross-System Support | - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);"
+    },
+    {
+      "key": "definitions/force_and_coercion.md::649a7dab9a93",
+      "snippet": "ungrouped | Def.A4.4 Irreversible Deprivation Measure | - re-introduction framings that route the prohibited measure through:"
+    },
+    {
+      "key": "definitions/force_and_coercion.md::b1216fe8021a",
+      "snippet": "ungrouped | Def.A4.6 Weapons of Mass Harm | - environmental-preconditions discipline under **Article I-A** (*Environmental Preconditions and Eco"
+    },
+    {
+      "key": "definitions/force_and_coercion.md::f621f97bc216",
+      "snippet": "ungrouped | Def.A4.5 Use of Force | - that authorization is lawful and published;"
+    },
+    {
+      "key": "definitions/forums_and_routing.md::1ffc4273ed9e",
+      "snippet": "ungrouped | Def.A2.5 Forum Case Record | - the matter;"
+    },
+    {
+      "key": "definitions/governance_architecture.md::6919477171e6",
+      "snippet": "ungrouped | Def.A-S4 Governance, Covered Bodies, and Influence | - [Covered Body](#defa-s41-covered-body)"
+    },
+    {
+      "key": "definitions/governance_architecture.md::85a7170671da",
+      "snippet": "ungrouped | Def.A-S3 Governance Seats, Records, and Binding Acts | - [Contest Seat](#defa-s31-contest-seat)"
+    },
+    {
+      "key": "definitions/harm_and_proportionality.md::1034acf5ecca",
+      "snippet": "ungrouped | Def.A1.4 Harassment and Bullying | - how long and how intensely the conduct continues;"
+    },
+    {
+      "key": "definitions/harm_and_proportionality.md::7b7b3275cdcd",
+      "snippet": "ungrouped | Def.A1.5 Harm | - direct;"
+    },
+    {
+      "key": "definitions/labor_and_economic_floor.md::1b6bc9aaf5f8",
+      "snippet": "ungrouped | Def.C1.1 Anti-Displacement Floor | - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);"
+    },
+    {
+      "key": "definitions/labor_and_economic_floor.md::71af6de17b6c",
+      "snippet": "ungrouped | Def.C1.6 Safe Conditions | - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional"
+    },
+    {
+      "key": "definitions/labor_and_economic_floor.md::7979ff476c43",
+      "snippet": "ungrouped | Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work | - compensation;"
+    },
+    {
+      "key": "definitions/labor_and_economic_floor.md::8409888f3d57",
+      "snippet": "ungrouped | Def.C1.4 Leisure and Rest | - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);"
+    },
+    {
+      "key": "definitions/labor_and_economic_floor.md::aa4a108ba52a",
+      "snippet": "ungrouped | Def.C1.3 Fair Compensation | - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions);"
+    },
+    {
+      "key": "definitions/labor_and_economic_floor.md::b6a362148901",
+      "snippet": "ungrouped | Def.C1.2 Creative Work Attribution | - [Consent](agency_consent_expression.md#defp-s12-consent);"
+    },
+    {
+      "key": "definitions/living_conditions_and_belonging.md::331edaa3cfb9",
+      "snippet": "ungrouped | Def.C-S1.1 Indigenous Continuity | - inclusive — \"not indigenous, so out of scope\"; and"
+    },
+    {
+      "key": "definitions/living_conditions_and_belonging.md::8ccd8541633a",
+      "snippet": "ungrouped | Def.C-S1.2 Language, Culture, and Heritage | - language;"
+    },
+    {
+      "key": "definitions/living_conditions_and_belonging.md::f5c6b95f9df0",
+      "snippet": "ungrouped | Def.P-S5.1 Movement and Relocation | - paperwork;"
+    },
+    {
+      "key": "definitions/markets_incentives_innovation.md::7c7a16362d98",
+      "snippet": "ungrouped | Def.A-S5.3 Market Structure | - markets;"
+    },
+    {
+      "key": "definitions/markets_incentives_innovation.md::854669dbd2c6",
+      "snippet": "ungrouped | Def.A-S5.2 Market Concentration Threshold | - **Covered domains:** jurisdictional authority, capability, markets, platforms, infrastructure, lab"
+    },
+    {
+      "key": "definitions/materiality_and_scrutiny.md::58eb58057178",
+      "snippet": "ungrouped | Def.O-S1.9 Proxy Divergence | - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constrain"
+    },
+    {
+      "key": "definitions/privacy_and_information.md::1c285ac61414",
+      "snippet": "ungrouped | Def.C2.4 Surveillance Boundary | - scope;"
+    },
+    {
+      "key": "definitions/privacy_and_information.md::d23edec7072b",
+      "snippet": "ungrouped | Def.C2.2 Privacy (Informational) | - collection;"
+    },
+    {
+      "key": "definitions/safety_resilience_emergency.md::9b9c1f7e330b",
+      "snippet": "ungrouped | Def.C-S6.8 Self-Healing | - disturbance;"
+    },
+    {
+      "key": "definitions/sentience_and_personhood.md::0cad4d4869d0",
+      "snippet": "ungrouped | Def.P1.6 Sentience-Status Adjudication Record | - the subject entity;"
+    },
+    {
+      "key": "definitions/sentience_and_personhood.md::176708ef69b6",
+      "snippet": "ungrouped | Def.P1.5 Sentience Status Adjudication | - getting candidates into a real hearing, not stuck at the door;"
+    },
+    {
+      "key": "definitions/sentience_and_personhood.md::1e1644fd0702",
+      "snippet": "ungrouped | Def.P1.2 Contested-Sentient Life | - default inclusion; and"
+    },
+    {
+      "key": "definitions/sentience_and_personhood.md::4b323b455cda",
+      "snippet": "ungrouped | Def.P1.6 Sentience-Status Adjudication Record | 1. identifies the subject and the status posture clearly enough for independent review;"
+    },
+    {
+      "key": "definitions/sentience_and_personhood.md::6018c714120f",
+      "snippet": "ungrouped | Def.P1.2 Contested-Sentient Life | - permanent non-sentient labeling while status remains materially contested;"
+    },
+    {
+      "key": "definitions/sentience_and_personhood.md::68db42ce9a65",
+      "snippet": "ungrouped | Def.P1 Animal Life, Sentient Life, and Sentience Status | - origin;"
+    },
+    {
+      "key": "definitions/sentience_and_personhood.md::b4f1987e4141",
+      "snippet": "ungrouped | Def.P1.5 Sentience Status Adjudication | - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestab"
+    },
+    {
+      "key": "definitions/standing.md::188f88f0c0ba",
+      "snippet": "ungrouped | Def.A3.12 Standing Record | - type;"
+    },
+    {
+      "key": "definitions/standing.md::2e734a6366fe",
+      "snippet": "ungrouped | Def.A3.12 Standing Record | - the record-opening authority that verified it; and"
+    },
+    {
+      "key": "definitions/standing.md::664df1df63b7",
+      "snippet": "ungrouped | Def.A3.15 Unified Incident Record | - intent;"
+    },
+    {
+      "key": "definitions/standing.md::680585b14831",
+      "snippet": "ungrouped | Def.A3.10 Standing Effect | - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.m"
+    },
+    {
+      "key": "definitions/standing.md::881e4e02a352",
+      "snippet": "ungrouped | Def.A3.16 Verified Inputs for Standing | - the source record;"
+    },
+    {
+      "key": "definitions/standing.md::8dfdddff0b4e",
+      "snippet": "ungrouped | Def.A3.17 Violation Nature | - Classify **standing** only from findings that satisfy Subcores **3-A to 3-C** and the [Subcore 10-"
+    },
+    {
+      "key": "definitions/standing.md::982be3e8a4c8",
+      "snippet": "ungrouped | Def.A3.11 Standing Lock | - trust;"
+    },
+    {
+      "key": "definitions/standing.md::b7ace30e7494",
+      "snippet": "ungrouped | Def.A3.8 Participant Standing | - trust;"
+    },
+    {
+      "key": "definitions/standing.md::bd627f7f84d4",
+      "snippet": "ungrouped | Def.A3.11 Standing Lock | - A standing-effect constraint based on a verified Violation Axis assessment."
+    },
+    {
+      "key": "definitions/standing.md::be54d774f26e",
+      "snippet": "ungrouped | Def.A3.10 Standing Effect | - The **consequence layer** that uses [**contribution nature**](standing.md#defa34-contribution-natu"
+    },
+    {
+      "key": "definitions/standing.md::d2411f1247aa",
+      "snippet": "ungrouped | Def.A3.12 Standing Record | - use an undifferentiated label without a bounded Standing Record;"
+    },
+    {
+      "key": "definitions/standing.md::e9bd5b953ac0",
+      "snippet": "ungrouped | Def.A3.12 Standing Record | - A bounded, **axis-pure** record that applies Subcore 10-D measurements to a defined subject, funct"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::6d3c4dcb684e",
+      "snippet": "ungrouped | Def.C3.6 Stewardship | - foresight;"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::73f37cce924a",
+      "snippet": "ungrouped | Def.C4.3 Trustworthiness | - evidentiary basis and temporal consistency;"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::9b63a60616e7",
+      "snippet": "ungrouped | Def.C4.2 Trust Degradation and Misleading Reliance | - **Representation-behavior consistency:** check that what the system says matches what it actu"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::9d0df0475b5e",
+      "snippet": "ungrouped | Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity | - stewardship orientation;"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::a3d510c96a56",
+      "snippet": "ungrouped | Def.C3.8 Strategic Stewardship Obligation | - strategy;"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::a426f00e0eae",
+      "snippet": "ungrouped | Def.C4.3 Trustworthiness | - evidentiary basis grounded in observable behavior and [Attributable Action](accountability_and_red"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::ae7972e3f166",
+      "snippet": "ungrouped | Def.C3.8 Strategic Stewardship Obligation | - foresight;"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::deb3255597bf",
+      "snippet": "ungrouped | Def.C4.2 Trust Degradation and Misleading Reliance | - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity);"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::e3e180145958",
+      "snippet": "ungrouped | Def.C3.7 Stewardship Failure | - stewardship;"
+    },
+    {
+      "key": "definitions/stewardship_and_trust.md::f9f9fd1a35b3",
+      "snippet": "ungrouped | Def.C3.7 Stewardship Failure | - known-risk neglect;"
+    },
+    {
+      "key": "definitions/systems_institutions_charters.md::d35c8dc955c1",
+      "snippet": "ungrouped | Def.C-S9.11 System Charter | - claimed purpose;"
+    },
+    {
+      "key": "definitions/timing_and_urgency.md::0d53a5ff1376",
+      "snippet": "ungrouped | Def.C-I29 Notification Urgency | - **NU-1 (immediate):** active ongoing harm; unlawful **Type N** access, exposure, or reconstruction"
+    },
+    {
+      "key": "definitions/transparency_and_audit.md::2c511b96ca26",
+      "snippet": "ungrouped | Def.O1.7 Transparency | - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity)"
+    },
+    {
+      "key": "definitions/transparency_and_audit.md::3e13598194d9",
+      "snippet": "ungrouped | Def.O1.5 Public Oversight Baseline Disclosure | - [Transparency](transparency_and_audit.md#defo17-transparency)"
+    },
+    {
+      "key": "definitions/transparency_and_audit.md::78a987ef27c3",
+      "snippet": "ungrouped | Def.O1.2 Evaluation Completeness Constraint | - **use it here to ask:** whether evaluation covers plausible failure, misuse, interaction, and adve"
+    },
+    {
+      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::f1a7a5dcbb54",
+      "snippet": "overlong | 12.7.1 Type K Access and Handling Duties | - **Interaction with Type S and other types:** **Private K** credentials and cryptographic keys are "
+    },
+    {
+      "key": "subcore_04.078_data_types_creative_works_and_grants.md::f5f7a1c6c9b8",
+      "snippet": "overlong | 12.15.1 What Can Be Granted | - **Type H**, **Type I**, **Type K**, **Type N**, and **Type S** data — non-personal system history,"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::09743ff40d56",
+      "snippet": "overlong | 5. Seat Catalog — Process-Role Archetypes and Operational Boundaries | 3. **Wrong-seat rule:** A steward asked to take a step their seat type does no"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::9ae614458317",
+      "snippet": "ungrouped | 5. Seat Catalog — Process-Role Archetypes and Operational Boundaries | 1. **Seats are act-relative:** The same sentient may hold different seat type"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::a1759fef0af1",
+      "snippet": "ungrouped | 15.2 Insider Reporting of a Domain Crossing | - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what "
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::06f068ecb78a",
+      "snippet": "overlong | 6.5.3 System Class Scaling and Escalation | - If a system's billing, collection, or cutoff process could cut sentients off from survival essenti"
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::8b9513c503f9",
+      "snippet": "ungrouped | 4. The Eight Evaluation Items | 1. **Institutional Charter against practice:**"
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::ac37869aab89",
+      "snippet": "ungrouped | 4. Whole-Institution Certification Evaluation | 1. **Institutional Charter against practice:** the Institutional Charter is tested against observed "
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::49b85305d20c",
+      "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architect"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::83edd1416911",
+      "snippet": "overlong | 3. Opening a Consequence Matter | 5. **A forum performance trigger** under **CF-16.445** (*Forum performance, backlog requirements, pu"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::a2057f81a7bb",
+      "snippet": "ungrouped | 3. Opening a Consequence Matter | 1. **Realignment resistance** under **CJS-3.125 §15** (*Accountability: Structural Review, Correctio"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::bc4e0ee5f9f1",
+      "snippet": "ungrouped | 9. Dissolution | 1. sets an **effective date** after the wind-down plan is approved and the continuity transfer is co"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::c437f5994633",
+      "snippet": "overlong | 9. Dissolution | 10. sets a **bar on return:** the order carries a Dissolution Reformation Lock under [Chapter Twelve"
+    },
+    {
+      "key": "subcore_17.040_forum_record_retention_custody.md::9bcf11e8e6b5",
+      "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - a decision, order, or reasoned record that ends or shapes the merits of a matter;"
+    },
+    {
+      "key": "subcore_17.040_forum_record_retention_custody.md::d8ef43124eaf",
+      "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - constitutional holdings and general doctrine, including alignment rulings that set doctrine and qu"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::e045c473a98f",
+      "snippet": "ungrouped | 3. Records, Gates, and Method Neutrality | - single-mark;"
+    }
+  ]
+}

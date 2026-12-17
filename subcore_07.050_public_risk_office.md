@@ -181,7 +181,7 @@ The office makes the risk finding on which a practice license or practice cleara
 The office's information comes from three sources:
 
 - **Its own access:** it may obtain the information its duties need under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*), from public bodies and from any body whose risk to others it is assessing.
-- **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
+- **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
 - **Public statistics:** it uses the Public Information Office's published statistics and may question in public whether a statistic captures a risk.
 
 <a id="5-the-public-risk-register-and-warnings"></a>

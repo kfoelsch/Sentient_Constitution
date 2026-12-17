@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **development, family, and care** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -277,7 +279,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
       - operational-reconfiguration.
     - Interact with:
       - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility);
-      - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation); and
+      - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation); and
       - for derived-sentient cases, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / XVII-F Rights-Floor continuity.
 <a id="non-separation-constitutional-c"></a>
 - **What must hold**

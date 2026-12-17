@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **capture and resistance** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -36,7 +38,7 @@
 - Read with:
   - [Stewardship](stewardship_and_trust.md#defc36-stewardship),
   - [Good Faith](truth_and_publication.md#defa-i4-good-faith),
-  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing), and
+  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), and
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action).
 
 </details>
@@ -47,7 +49,7 @@
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The duty of a sentient exercising material stewardship or operational authority, with material capacity to refuse, contest, document, or escalate, to resist an instruction that requires unlawful or unconstitutional conduct. No instruction, order, policy, or contract requiring that conduct is a valid compliance defense, and a principal's statement that they will take responsibility does not transfer the duty. Resistance is proportionate and in good faith, uses [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) and forum routes where they apply, and keeps contest routes open.
+    - **Covers:** The duty of a sentient exercising material stewardship or operational authority, with material capacity to refuse, contest, document, or escalate, to resist an instruction that requires unlawful or unconstitutional conduct. No instruction, order, policy, or contract requiring that conduct is a valid compliance defense, and a principal's statement that they will take responsibility does not transfer the duty. Resistance is proportionate and in good faith, uses [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and forum routes where they apply, and keeps contest routes open.
     - **Rule:** A materially capable steward or operator must resist instructions requiring unlawful or unconstitutional conduct.
     - **Not a defense:** An instruction, contract, or principal’s offer to accept responsibility does not excuse compliance.
   - **Out of scope:** an instruction that is merely unwelcome, inconvenient, or disliked for its tone or timing; and a role with no material capacity to refuse, contest, document, or escalate.
@@ -292,7 +294,7 @@
     - [Systemic](capture_and_resistance.md#defc-s103-systemic);
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality); and
     - [Trust Degradation and Misleading Reliance](stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance);
-    - for the named form, [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Oversight](apex_oversight_leg.md#oversight-constitutional), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), which tests whether settlement prices, odds, or resolution metrics substitute for independent outcome-resolution discipline.
+    - for the named form, [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Oversight](apex_oversight_leg.md#oversight-constitutional), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), which tests whether settlement prices, odds, or resolution metrics substitute for independent outcome-resolution discipline.
 
     **Secondary assessment:** When evaluating the primary trace, read with [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture) for whether foreseeable safeguards were missing, and with [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) where outcome-resolution pathways are [materially implicated](materiality_and_scrutiny.md#materially-implicated) (where those outcome-resolution pathways are materially in play), and test whether distortion persists behind formally compliant governance structures.
 <a id="system-capture-c"></a>

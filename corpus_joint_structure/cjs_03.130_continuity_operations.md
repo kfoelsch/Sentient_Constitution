@@ -416,7 +416,7 @@ Continuity-preserving handoff safeguards
 <a id="dependency-based-coercion-and-reputation-lock-pathway-integrity"></a>
 Dependency-based coercion and reputation-lock pathway integrity
 
-*In plain terms: Where dependency or other chokepoints can defeat exit or recourse, pathways must account for coercive-control patterns as practical routing facts.*
+*In plain terms: Where dependency or other chokepoints can defeat exit or recourse, exit and remedy pathways must account for coercive-control patterns as practical routing facts.*
 
 - **What it is**
   - **In scope:** Where dependency, credential control, reputation scoring, platform visibility, housing, care access, workplace leverage, household control, or comparable chokepoints can materially defeat exit, reporting, remedy, or participation, the affected exit, reporting, remedy, or participation pathway must treat coercive-control patterns as practical routing facts even when no single transaction, contract label, or criminal category captures the whole pattern.

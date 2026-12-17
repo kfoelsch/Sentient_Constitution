@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **community and fairness** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -288,7 +290,7 @@
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness).
 </details>
 

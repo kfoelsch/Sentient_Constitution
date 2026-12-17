@@ -23,7 +23,7 @@ class StructureDensityTests(unittest.TestCase):
     def test_fewer_provisions_with_many_items_flag(self) -> None:
         self.assertEqual(self.count(run(5, 4)), 1)
         self.assertEqual(self.count(run(5, 3)), 0)
-        self.assertEqual(self.count(run(4, 9)), 0)
+        self.assertEqual(self.count(run(4, 6)), 0)
 
     def test_groups_and_headings_break_the_run(self) -> None:
         self.assertEqual(self.count(run(5) + "\n**Limits:**\n\n" + run(5)), 0)
@@ -75,6 +75,26 @@ class StructureDensityTests(unittest.TestCase):
         self.assertEqual(self.count("#### Steps\n\n" + numbered), 1)
         commented = "<!--\n" + numbered + "-->\n"
         self.assertEqual(self.count(commented), 0)
+
+    def test_nested_long_sibling_list_flags(self) -> None:
+        nested = (
+            "- **What must hold**\n"
+            "  - **Primary failure:** It is non-compliant to:\n"
+            + "".join(f"    - bad item {i};\n" for i in range(MANY))
+        )
+        self.assertEqual(self.count(nested), 1)
+        kept = (
+            "- **What must hold**\n"
+            "  - **Primary failure:** It is non-compliant to:\n"
+            "    - bad item 0; <!-- structure-density: keep -->\n"
+            + "".join(f"    - bad item {i};\n" for i in range(1, MANY))
+        )
+        self.assertEqual(self.count(kept), 0)
+
+    def test_finding_snippet_is_populated_for_baseline_keys(self) -> None:
+        found = scan_text("core_x.md", "#### Section\n\n" + run(MANY))
+        self.assertEqual(len(found), 1)
+        self.assertIn("Rule 0", found[0].snippet)
 
 
 if __name__ == "__main__":

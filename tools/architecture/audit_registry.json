@@ -1201,6 +1201,28 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "definition-member-list-audit": {
+      "category": "ch5",
+      "run": "auto",
+      "writes": false,
+      "note": "DEF-MEMBER-LIST-01: blocking check that Topic group members and Cluster members lists have at most 6 top-level items and 6 sub-items per category"
+    },
+    "definition-member-list-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "chapter-cite-name-audit": {
+      "category": "links",
+      "run": "auto",
+      "writes": false,
+      "note": "CHAPTER-CITE-NAME-01: blocking check (with shrink-only baseline) that bare Chapter <Name> citations carry a chapter title or specific section/article"
+    },
+    "chapter-cite-name-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }

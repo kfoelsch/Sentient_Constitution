@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **systems, institutions, and charters** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -130,17 +132,20 @@
 - **Floor protection:** drawing boundaries or framing a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) must not shrink that full-scope look, or defeat [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) or [Contestability](accountability_and_redress.md#defa-s16-contestability).
 
 **Topic group members.** This group comprises:
-- [System](systems_institutions_charters.md#defc-s98-system) — structured technical, organizational, and governance components producing effects on sentients, environments, or other systems;
-- [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) — functional scope defined by material impact and dependency rather than formal or jurisdictional limits;
-- [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity) — accuracy and stability in boundary definition against manipulation or silent exclusion;
-- [Process](systems_institutions_charters.md#defc-s97-process) — a repeatable sequence of steps, decisions, records, clocks, or handoffs by which a duty is carried out, judged as part of its system;
-- [Institution](systems_institutions_charters.md#defc-s95-institution) — a durable holder of authority or of an organized role, defined by function and continuing through turnover of its occupants;
-- [System Charter](systems_institutions_charters.md#defc-s911-system-charter) — the published, amendable scope document of one system, stating what it claims authority to do, subject to scheduled alignment review;
-- [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) — the published, amendable scope document of an institution that runs more than one system, holding their System Charters and the reason it runs them;
-- [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter) — the founding document by which a political community authorizes those who govern it, adopted with recorded assent;
-- [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) — the published, versioned placement of seats kept with a System Charter or Institutional Charter, naming who may hold each seat, who substitutes, and the independent route;
-- [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) — the reference a System Charter or Institutional Charter uses to name another published document or provision instead of copying it, which must resolve to the current published version;
-- [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in) — conditions where exit or corrective action is foreclosed, negating meaningful agency or contestability.
+- **Core systems, processes, and boundaries:**
+  - [Institution](systems_institutions_charters.md#defc-s95-institution) — a durable holder of authority or of an organized role, defined by function and continuing through turnover of its occupants;
+  - [Process](systems_institutions_charters.md#defc-s97-process) — a repeatable sequence of steps, decisions, records, clocks, or handoffs by which a duty is carried out, judged as part of its system;
+  - [System](systems_institutions_charters.md#defc-s98-system) — structured technical, organizational, and governance components producing effects on sentients, environments, or other systems;
+  - [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) — functional scope defined by material impact and dependency rather than formal or jurisdictional limits;
+  - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity) — accuracy and stability in boundary definition against manipulation or silent exclusion.
+- **Charters and role maps:**
+  - [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) — the reference a System Charter or Institutional Charter uses to name another published document or provision instead of copying it, which must resolve to the current published version;
+  - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) — the published, versioned placement of seats kept with a System Charter or Institutional Charter, naming who may hold each seat, who substitutes, and the independent route;
+  - [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter) — the founding document by which a political community authorizes those who govern it, adopted with recorded assent;
+  - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) — the published, amendable scope document of an institution that runs more than one system, holding their System Charters and the reason it runs them;
+  - [System Charter](systems_institutions_charters.md#defc-s911-system-charter) — the published, amendable scope document of one system, stating what it claims authority to do, subject to scheduled alignment review.
+- **Lock-in failure:**
+  - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in) — conditions where exit or corrective action is foreclosed, negating meaningful agency or contestability.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
 
@@ -554,7 +559,7 @@
   - [Governance](governance_architecture.md#defa-s43-governance),
   - [Due Process](accountability_and_redress.md#defa-s17-due-process),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution),
+  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution),
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), and
   - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification).
 - Distinguish: [Due Process](accountability_and_redress.md#defa-s17-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Sixteen is a routing act, not a Process in this sense.
@@ -586,7 +591,7 @@
     1. each step is performed by an identifiable actor and leaves a process record;
     2. the clocks and handoffs match those that are published; and
     3. relabeling, rerouting, splitting, or moving the sequence to another owner leaves every requirement that applied to it in place.
-  - **Secondary measure:** [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) and [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution) — co-measures that place the Process inside the system it serves and test its clocks.
+  - **Secondary measure:** [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — co-measures that place the Process inside the system it serves and test its clocks.
 
     **Secondary assessment:** When evaluating the primary trace, evaluate the Process in the full functional scope of the [System](systems_institutions_charters.md#defc-s98-system) it runs in. A Process is held to that system's class and is not classified or certified separately.
 <a id="process-c"></a>

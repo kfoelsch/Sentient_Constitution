@@ -62,11 +62,11 @@ FEATURED_QUERIES: tuple[tuple[str, str, str], ...] = (
     ("Oversight", "definitions/apex_oversight_leg.md", "oversight-constitutional"),
     ("Accountability", "definitions/apex_accountability_leg.md", "accountability"),
     ("Timeliness", "definitions/apex_timeliness_leg.md", "timeliness-constitutional"),
-    ("standing", "core_03.000_definitions_home.md", "standing-record-chapter-six"),
-    ("sentience", "core_03.000_definitions_home.md", "sentient"),
-    ("certification", "core_03.000_definitions_home.md", "system-alignment-certification-constitutional"),
-    ("Contestability", "core_03.000_definitions_home.md", "contestability"),
-    ("Auditability", "core_03.000_definitions_home.md", "auditability"),
+    ("standing", "definitions/standing.md", "defa312-standing-record"),
+    ("sentience", "definitions/sentience_and_personhood.md", "defp17-sentient"),
+    ("certification", "definitions/system_certification.md", "defc-s81-system-alignment-certification"),
+    ("Contestability", "definitions/accountability_and_redress.md", "defa-s16-contestability"),
+    ("Auditability", "definitions/transparency_and_audit.md", "defo11-auditability"),
     ("independent review", "core_16.000_forum.md", "chapter-sixteen-standards-routing-and-forum-cases"),
 )
 

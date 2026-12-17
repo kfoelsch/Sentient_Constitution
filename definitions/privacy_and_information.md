@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **privacy and information** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -68,15 +70,17 @@
 See **Anti-Segmentation Principle**.
 
 **Cluster members.** This cluster comprises the **Def.C2** enumeration:
-- [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) — lifecycle protection of personal, relational, experiential, likeness, metadata, internal-state-adjacent, and comparable information;
-- [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary) — protection of cognitive, emotional, motivational, memory, preference, identity, and volitional internal states from unauthorized extraction, compelled disclosure, inference, or bypass;
-- [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection) — the ban on using identity-linked data to infer or reconstruct protected internal states;
-- [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary) — the line between permissible observation or logging and surveillance that impairs agency, privacy, or Rights-Floor access;
-- [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*);
-- [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
-- [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
-- [Article X-A](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
-- [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+- **Core privacy definitions:**
+  - [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection) — the ban on using identity-linked data to infer or reconstruct protected internal states;
+  - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) — lifecycle protection of personal, relational, experiential, likeness, metadata, internal-state-adjacent, and comparable information;
+  - [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary) — protection of cognitive, emotional, motivational, memory, preference, identity, and volitional internal states from unauthorized extraction, compelled disclosure, inference, or bypass;
+  - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary) — the line between permissible observation or logging and surveillance that impairs agency, privacy, or Rights-Floor access.
+- **Constitutional rights articles:**
+  - [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*);
+  - [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
+  - [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
+  - [Article X-A](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
+  - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 
 *Measurements (family routing):* Measured under the Participation measurement family (*Privacy and data stewardship*). Find the concrete measures on the member definitions below.
 

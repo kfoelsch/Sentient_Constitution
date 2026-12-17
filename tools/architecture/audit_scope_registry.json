@@ -1341,6 +1341,12 @@
     },
     "pending-tests-audit": {
       "scope": "corpus"
+    },
+    "definition-member-list-audit": {
+      "scope": "corpus"
+    },
+    "chapter-cite-name-audit": {
+      "scope": "corpus"
     }
   }
 }

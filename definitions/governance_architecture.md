@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **governance architecture** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Governance Architecture, Decentralization, and Concentration
 
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
@@ -19,25 +21,30 @@
 - **Principle-layer interface:** read with [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization). That principle explains how sentient-initiated and community-initiated constitutional work receives a real procedural path without allowing incumbents to monopolize initiative or review. It is not a grant of governing, enforcement, coercive, or decision-making authority and is not an additional definition in this group.
 
 **Topic group members.** This group comprises:
-- [Governance](governance_architecture.md#defa-s43-governance) — structures, rules, and processes by which systems are directed and held accountable.
-- [Material Control Line](governance_architecture.md#defa-s48-material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
-- [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
-- [Covered Body](governance_architecture.md#defa-s41-covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
-- [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
-- [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
-- [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
-- [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
-- [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
-- [Record Seat](governance_architecture.md#defa-s37-record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
-- [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.
-- [Primary Role](governance_architecture.md#defa-s35-primary-role) — a seat or office that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others.
-- [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
-- [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
-- [Decentralization](governance_architecture.md#defa-s42-decentralization) — placement of authority at the least centralized scale that can satisfy binding requirements.
-- [Standardization](governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
-- [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure) — principle-layer discipline for contestable productive conditions.
-- [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) — operational trigger for heightened review when material concentration reaches problematic levels.
-- [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
+- **Core governance and structural design:**
+  - [Decentralization](governance_architecture.md#defa-s42-decentralization) — placement of authority at the least centralized scale that can satisfy binding requirements.
+  - [Governance](governance_architecture.md#defa-s43-governance) — structures, rules, and processes by which systems are directed and held accountable.
+  - [Standardization](governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
+- **Binding acts and records:**
+  - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
+  - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
+- **Covered bodies, influence, and integrity:**
+  - [Covered Body](governance_architecture.md#defa-s41-covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
+  - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
+  - [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
+  - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
+  - [Material Control Line](governance_architecture.md#defa-s48-material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
+  - [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
+- **Market concentration controls:**
+  - [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
+  - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) — operational trigger for heightened review when material concentration reaches problematic levels.
+  - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure) — principle-layer discipline for contestable productive conditions.
+- **Required seats and roles:**
+  - [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.
+  - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
+  - [Primary Role](governance_architecture.md#defa-s35-primary-role) — a seat or office that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others.
+  - [Record Seat](governance_architecture.md#defa-s37-record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
+  - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
 
 *Measurements (family routing):* Measured under the Accountability measurement family. Find the concrete measures on [Material Control Line](governance_architecture.md#defa-s48-material-control-line), [Interested Party](governance_architecture.md#defa-s46-interested-party), the four seat definitions, [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure), and [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) below.
 
@@ -89,7 +96,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Record Seat](governance_architecture.md#defa-s37-record-seat),
   - [Contestability](accountability_and_redress.md#defa-s16-contestability),
   - [Due Process](accountability_and_redress.md#defa-s17-due-process),
-  - [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution), and
+  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), and
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](../core_00.000_preamble.md#32-governance-layers).
 
@@ -110,7 +117,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to test whether challenge produces independent review, correction, limits, or routing inside the **intake target** of the matching tier ([Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) rather than a procedural dead end.
 
     **Primary assessment:** Identify the published challenge path, holder, authority, clock, available corrective or limiting action, and required routing. Test whether the holder is independent of the challenged verification and outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of any materially interested party.
-  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s16-contestability), [Due Process](accountability_and_redress.md#defa-s17-due-process), [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures for access, fairness, evidence integrity, and reconstructability.
+  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s16-contestability), [Due Process](accountability_and_redress.md#defa-s17-due-process), [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures for access, fairness, evidence integrity, and reconstructability.
 
     **Secondary assessment:** Check whether a challenge is received and preserved as made, the official record is marked when required, interim limits are available where authorized, and questions outside the seat's authority are routed without resetting or hiding the challenge.
 <a id="contest-seat-c"></a>
@@ -252,7 +259,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat),
   - [Record Seat](governance_architecture.md#defa-s37-record-seat),
   - [Contest Seat](governance_architecture.md#defa-s31-contest-seat),
-  - [Record Integrity](accountability_and_redress.md#defa-s116-record-integrity),
+  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity),
   - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation),
   - [Auditability](transparency_and_audit.md#defo11-auditability), and
   - [Contestability](accountability_and_redress.md#defa-s16-contestability).
@@ -278,7 +285,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether the act and its authority, seats, determination, custody, routing, and challenge posture remain reconstructable and independently reviewable.
 
     **Primary assessment:** Apply the minimum-content requirements in [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). Check stable identity, attribution, version integrity, preservation, material timestamps and clocks, the governing standard and determination, each required seat and authority, every material handoff or departure, current challenge status, and links to evidence and any process-specific record that carries part of the official trail.
-  - **Secondary measure:** [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution) — co-measures for reliable identity, custody, reconstruction, challenge, and clocks.
+  - **Secondary measure:** [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — co-measures for reliable identity, custody, reconstruction, challenge, and clocks.
 
     **Secondary assessment:** Test whether linked official records resolve to the same act without contradiction or silent gaps, whether superseded versions and corrections remain traceable, and whether an outsider with lawful access can follow the act from initiation through determination, record entry, challenge, and correction without treating a log or recorder statement as proof of the merits.
 <a id="materially-binding-act-record-c"></a>

@@ -40,6 +40,11 @@ MD_LINK_RE = re.compile(
 JSON_HREF_RE = re.compile(
     r'(?P<prefix>"href"\s*:\s*")(?P<href>[^"]+)(?P<suffix>")'
 )
+LEGACY_ANCHOR_STUB_RE = re.compile(
+    r"\b(?:legacy\s+anchor|legacy\s+redirect|former\s+anchor|old\s+anchor|anchor\s+now\s+points\s+to)\b",
+    re.I,
+)
+FENCE_RE = re.compile(r"^\s*(?:```|~~~)")
 SKIP_PREFIXES = (
     "archive/",
     "evidence/",
@@ -323,6 +328,29 @@ def remaining_citations(root: Path, prunes: list[Prune]) -> list[str]:
     return findings
 
 
+def legacy_anchor_stubs(root: Path) -> list[str]:
+    """Flag prose legacy-anchor redirect stubs anywhere in the binding corpus."""
+    findings: list[str] = []
+    for rel in binding_corpus_scope(root):
+        if rel == "doc_architecture.md":
+            continue
+        path = root / rel
+        if not path.is_file() or path.suffix != ".md":
+            continue
+        in_fence = False
+        for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            if FENCE_RE.match(line):
+                in_fence = not in_fence
+                continue
+            if in_fence:
+                continue
+            if LEGACY_ANCHOR_STUB_RE.search(line):
+                findings.append(
+                    f"{rel}:{lineno}: legacy anchor redirect stub is not allowed pre-release ({RULE}): {line.strip()[:120]}"
+                )
+    return findings
+
+
 def main() -> int:
     args = parse_args()
     root = Path(args.root).resolve()
@@ -331,9 +359,10 @@ def main() -> int:
         changed = apply_prunes(root, prunes)
         prunes = collect_prunes(root)
         leftovers = remaining_citations(root, prunes)
-        if leftovers:
+        stubs = legacy_anchor_stubs(root)
+        if leftovers or stubs:
             print("Fossil-anchor prune left unresolved items:", file=sys.stderr)
-            for item in leftovers:
+            for item in [*leftovers, *stubs]:
                 print(f"  - {item}", file=sys.stderr)
             return 1
         print(
@@ -343,11 +372,12 @@ def main() -> int:
         return 0
 
     leftovers = remaining_citations(root, prunes)
-    if not prunes and not leftovers:
+    stubs = legacy_anchor_stubs(root)
+    if not prunes and not leftovers and not stubs:
         print("PASS: no leftover fossil or legacy fragment ids.")
         return 0
     print(
-        f"FAIL: {len(prunes)} leftover fragment id(s); "
+        f"FAIL: {len(prunes)} leftover fragment id(s), {len(stubs)} legacy anchor stub(s); "
         "pre-release keeps current numbering only.",
         file=sys.stderr,
     )
@@ -359,6 +389,8 @@ def main() -> int:
     if len(prunes) > 40:
         print(f"  - … {len(prunes) - 40} more", file=sys.stderr)
     for item in leftovers[:20]:
+        print(f"  - {item}", file=sys.stderr)
+    for item in stubs[:20]:
         print(f"  - {item}", file=sys.stderr)
     print(f"Re-run with --write to retarget and strip. ({RULE})", file=sys.stderr)
     return 1

@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **safety, resilience, and emergency** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -42,7 +44,7 @@
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Relief that a family with jurisdiction over a matter issues while the matter is pending. An [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold) is interim protection directed at one named sentient's exercise of one named authority, pathway, or matter, on less than a verified violation finding; it is not a violation finding, a lock, or a penalty.
+    - **Covers:** Relief that a family with jurisdiction over a matter issues while the matter is pending. An [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold) is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter, on less than a verified violation finding; it is not a violation finding, a lock, or a penalty.
     - **Rule:** Use relief issued by a family with jurisdiction while the matter is pending under the conditions listed here.
     - **Not a defense:** An informal pause does not constitute interim protection.
   - **Out of scope:**

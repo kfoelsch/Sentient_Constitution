@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **stewardship and trust** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -93,14 +95,17 @@
 See **Anti-Segmentation Principle**.
 
 **Cluster members.** This cluster comprises:
-- [Stewardship](stewardship_and_trust.md#defc36-stewardship) — principle-layer orientation toward preserving constitutional alignment, repair capacity, distributed understanding, and long-horizon Continuity-aim effects;
-- [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding) — workable opportunities for materially affected sentients to understand how shared systems operate;
-- [Institutional Development](stewardship_and_trust.md#defc32-institutional-development) — organizational learning through feedback loops, documented correction, strategy alignment, and retained competence that keep institutions able to repair and adapt;
-- [Openness Aspiration](stewardship_and_trust.md#defc33-openness-aspiration) — the aspiration for shared systems to be open enough to inspect, verify, repair, and leave, within safety, truth, confidentiality, and security limits;
-- [Strategic Stewardship Obligation](stewardship_and_trust.md#defc38-strategic-stewardship-obligation) — the duty of materially influential actors to govern strategy, incentives, and long-horizon consequences for durable alignment;
-- [Short-Horizon Governance Failure](stewardship_and_trust.md#defc35-short-horizon-governance-failure) — governance that optimizes immediate metrics at foreseeable expense of medium- or long-horizon alignment or Rights-Floor integrity;
-- [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure) — material failure of stewardship, strategy, incentive design, monitoring, correction, or disclosure that foreseeably permits misalignment or harm;
-- [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty) — periodic revalidation of stewardship claims against outcomes, with revision within time-bounded windows scaled to material stake.
+- **Core stewardship and openness:**
+  - [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding) — workable opportunities for materially affected sentients to understand how shared systems operate;
+  - [Institutional Development](stewardship_and_trust.md#defc32-institutional-development) — organizational learning through feedback loops, documented correction, strategy alignment, and retained competence that keep institutions able to repair and adapt;
+  - [Openness Aspiration](stewardship_and_trust.md#defc33-openness-aspiration) — the aspiration for shared systems to be open enough to inspect, verify, repair, and leave, within safety, truth, confidentiality, and security limits;
+  - [Stewardship](stewardship_and_trust.md#defc36-stewardship) — principle-layer orientation toward preserving constitutional alignment, repair capacity, distributed understanding, and long-horizon Continuity-aim effects.
+- **Failures:**
+  - [Short-Horizon Governance Failure](stewardship_and_trust.md#defc35-short-horizon-governance-failure) — governance that optimizes immediate metrics at foreseeable expense of medium- or long-horizon alignment or Rights-Floor integrity;
+  - [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure) — material failure of stewardship, strategy, incentive design, monitoring, correction, or disclosure that foreseeably permits misalignment or harm.
+- **Obligations and review:**
+  - [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty) — periodic revalidation of stewardship claims against outcomes, with revision within time-bounded windows scaled to material stake;
+  - [Strategic Stewardship Obligation](stewardship_and_trust.md#defc38-strategic-stewardship-obligation) — the duty of materially influential actors to govern strategy, incentives, and long-horizon consequences for durable alignment.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
 
@@ -829,7 +834,7 @@ See **Anti-Segmentation Principle**.
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity),
   - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
 
 </details>
 
@@ -883,7 +888,7 @@ See **Anti-Segmentation Principle**.
     - **Ongoing misalignment:** harms or inaccuracies that pile up or stay unresolved and change whether continued reliance is justified.
     - **Attribution and correction:** support:
       - attribution of causes along an [Accountability](apex_accountability_leg.md#accountability) answerability chain; and
-      - proportionate correction aligned with root causes and [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation) where systems are assessed under adopted implementation requirements on trust and reliability.
+      - proportionate correction aligned with root causes and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) where systems are assessed under adopted implementation requirements on trust and reliability.
     - **External detectability, independent verification, and stressed-condition effectiveness:** supporting capabilities must be:
       - [Verifiability](transparency_and_audit.md#defo18-verifiability)-grounded (externally detectable and independently validated); and
       - effective under normal, degraded, and adversarial conditions.

@@ -450,7 +450,7 @@ Each step below states what the chapter owns and what it produces, filling in th
   - how forum cases are opened and kept;
   - how matters transfer or consolidate; and
   - how anti-self-judging rules prevent captured forums from being the sole final home.
-- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s121-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten standing measurement.
+- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s122-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten standing measurement.
 
 **[Chapter Seventeen — Forum families, escalation, timely resolution, and support](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)**
 

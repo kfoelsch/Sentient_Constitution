@@ -67,7 +67,7 @@ The chapter leaves:
 - numeric standing measurement to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it);
 - anti-constitutional-misconduct designation to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
 - Procedural Tests 2 to 4, ratification, and the referral of serious bad-faith conduct to [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity):
-  - **Procedural Test 2:** procedural validity and publication integrity;
+  - **Procedural Test 2:** procedural validity and proposal publication integrity;
   - **Procedural Test 3:** authority-chain and custody validity; and
   - **Procedural Test 4:** contestability and independent review validity; and
 - additive expansion of protection and supremacy relative to other norms to [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders).

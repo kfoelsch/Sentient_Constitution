@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **system certification** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -95,7 +97,7 @@
   - [Provisional Certification](system_certification.md#defc-i35-provisional-certification),
   - [Full Certification](system_certification.md#defc-i16-full-certification),
   - [Recertification](system_certification.md#defc-i36-recertification),
-  - [Remediation Readiness](accountability_and_redress.md#defa-s118-remediation-readiness), and
+  - [Remediation Readiness](accountability_and_redress.md#defa-s119-remediation-readiness), and
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record).
 
 </details>
@@ -201,7 +203,7 @@
   - [Provisional Certification](system_certification.md#defc-i35-provisional-certification),
   - [Full Certification](system_certification.md#defc-i16-full-certification),
   - [Recertification](system_certification.md#defc-i36-recertification),
-  - [Remediation Readiness](accountability_and_redress.md#defa-s118-remediation-readiness), and
+  - [Remediation Readiness](accountability_and_redress.md#defa-s119-remediation-readiness), and
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record).
 
 </details>
@@ -756,7 +758,7 @@
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and [Auditability](transparency_and_audit.md#defo11-auditability).
   - **Forum, contestability, and standing:**
     - [Dependency and Cross-System Support](efficiency_capacity_dependency.md#defc-s3-dependency-and-cross-system-support) where shared-infrastructure reliance or **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource stewardship is materially implicated;
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution);
+    - [Contestability](accountability_and_redress.md#defa-s16-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution);
     - [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and [Standing Record](standing.md#defa312-standing-record).
   - **Continuity and system structure:**
     - [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
@@ -804,7 +806,7 @@
           - misalignment reopening; and
           - non-regressive review.
     - **Not a defense:** vendor attestation, internal sign-off, a reputation score, or a permanent permission slip does not substitute for the forum-supervised Chapter Eight process.
-  - **Depends on:** [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), and [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution) — constitutive operating frame. Certification:
+  - **Depends on:** [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — constitutive operating frame. Certification:
     - supplies **oversight** and **accountability** verification;
     - preserves **participation** and **contestability** through forum-supervised review;
     - serves **Flourishing** (primary) and **Continuity**; and

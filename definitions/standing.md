@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **standing** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -66,22 +68,25 @@ Where admission scope is met, this cluster is the shared home for the Chapter Th
 
 **Cluster members.** This cluster comprises:
 
-- [Participant Standing](standing.md#defa38-participant-standing), where **Article XXVIII** (*Standing and Participation Status*) participation status intersects Chapter Ten Standing Records, standing effects, or role-eligibility criteria;
-- [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing);
-- [Contribution Nature](standing.md#defa34-contribution-nature);
-- [Violation Nature](standing.md#defa317-violation-nature);
-- [Standing Effect](standing.md#defa310-standing-effect);
-- [Standing Record](standing.md#defa312-standing-record);
-- [Gated Pathway](standing.md#defa35-gated-pathway);
-- [Influence Pathway](standing.md#defa36-influence-pathway);
-- [Competency Bar](standing.md#defa32-competency-bar);
-- [Competency Clearance](standing.md#defa33-competency-clearance);
-- [Standing Lock](standing.md#defa311-standing-lock);
-- [Anti-Constitutional Misconduct Review](standing.md#defa31-anti-constitutional-misconduct-review);
-- [Unified Incident](standing.md#defa314-unified-incident);
-- [Unified Incident Record](standing.md#defa315-unified-incident-record);
-- [Single Catastrophic Incident](standing.md#defa39-single-catastrophic-incident);
-- [Sustained High-Gravity Pattern](standing.md#defa313-sustained-high-gravity-pattern).
+- **Core standing and inputs:**
+  - [Contribution Nature](standing.md#defa34-contribution-nature);
+  - [Participant Standing](standing.md#defa38-participant-standing), where **Article XXVIII** (*Standing and Participation Status*) participation status intersects Chapter Ten Standing Records, standing effects, or role-eligibility criteria;
+  - [Standing Effect](standing.md#defa310-standing-effect);
+  - [Standing Record](standing.md#defa312-standing-record);
+  - [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing);
+  - [Violation Nature](standing.md#defa317-violation-nature).
+- **Chapter Fourteen designation review:**
+  - [Anti-Constitutional Misconduct Review](standing.md#defa31-anti-constitutional-misconduct-review);
+  - [Single Catastrophic Incident](standing.md#defa39-single-catastrophic-incident);
+  - [Sustained High-Gravity Pattern](standing.md#defa313-sustained-high-gravity-pattern);
+  - [Unified Incident](standing.md#defa314-unified-incident);
+  - [Unified Incident Record](standing.md#defa315-unified-incident-record).
+- **Gated pathways, bars, and locks:**
+  - [Competency Bar](standing.md#defa32-competency-bar);
+  - [Competency Clearance](standing.md#defa33-competency-clearance);
+  - [Gated Pathway](standing.md#defa35-gated-pathway);
+  - [Influence Pathway](standing.md#defa36-influence-pathway);
+  - [Standing Lock](standing.md#defa311-standing-lock).
 
 **Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Fourteen designation review, or non-substitution discipline required by Chapters Fourteen through Twenty. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
@@ -417,7 +422,7 @@ See **Anti-Segmentation Principle**.
   - [Gated Pathway](standing.md#defa35-gated-pathway),
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Interested Party](governance_architecture.md#defa-s46-interested-party),
-  - [Insider Advantage](markets_incentives_innovation.md#defa-s24-insider-advantage),
+  - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture),
   - [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture),
   - [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and
@@ -520,7 +525,7 @@ See **Anti-Segmentation Principle**.
   - [Contestability](accountability_and_redress.md#defa-s16-contestability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Transparency](transparency_and_audit.md#defo17-transparency), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
 
 </details>
 
@@ -726,7 +731,7 @@ See **Anti-Segmentation Principle**.
   - [Competency Clearance](standing.md#defa33-competency-clearance),
   - [Violation Nature](standing.md#defa317-violation-nature),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
 
 </details>
 

@@ -144,7 +144,7 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
        - who actually directs the holder;
        - what the holder is paid and promoted for;
        - what the holder has verifiably done in the function; and
-       - whether anyone, the holder included, who made a [protected report](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) or refused an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) was penalized for it.
+       - whether anyone, the holder included, who made a [protected report](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) or refused an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) was penalized for it.
      - Staff who hold no covered office are not checked one by one. The staff safeguards check ([Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check)) covers them, and the forums test it against observed operation in the same way. It asks whether:
        - the Institution's appointment, pay, promotion, and removal rules do not reward working against its stated purpose;
        - a protected reporting route exists, and no staff member who used it, or who refused an unlawful or unconstitutional instruction, has been penalized; and

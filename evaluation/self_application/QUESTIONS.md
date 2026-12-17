@@ -81,7 +81,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Can disputes, corrections, and repairs finish in time for the remedy to help, rather than delay serving as denial?
 
-**Named homes (start here):** [Timeliness measurement family](../../definitions/apex_timeliness_leg.md#measuring-timeliness); [Timely Resolution](../../definitions/accountability_and_redress.md#defa-s121-timely-resolution).
+**Named homes (start here):** [Timeliness measurement family](../../definitions/apex_timeliness_leg.md#measuring-timeliness); [Timely Resolution](../../definitions/accountability_and_redress.md#defa-s122-timely-resolution).
 
 ---
 

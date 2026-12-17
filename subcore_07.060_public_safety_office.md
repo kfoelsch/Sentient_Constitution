@@ -152,7 +152,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 The office runs one public route for reporting incidents, injuries, near misses, and dangers:
 
 - **Open to every sentient:** the route is free, accessible in the ways [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*What Makes a Body Independent*) requires, and open to anyone who saw, suffered, or caused an incident.
-- **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
+- **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
 - **Not used against the reporter:** a report of a sentient's own mistake or near miss is never used to punish that sentient, unless it shows a deliberate act meant to harm others.
 - **Answer:** the office tells each reporter who asks how the report was recorded and whether it was referred.
 
