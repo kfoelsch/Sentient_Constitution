@@ -574,7 +574,7 @@
     {
       "id": "CHAPTER-S1-PURPOSE-01",
       "legacy_ref": "section 1 says what the chapter is for, where it sits, and what it covers",
-      "summary": "Every core chapter lead file (core_NN.000) except the Preamble opens with the exact heading ### 1. Purpose, Role, and Scope, holding the lead-ins **Purpose:**, **Role:** and **Chapter scope:** in that order.",
+      "summary": "Each numbered core chapter and subcore lead file opens with ### 1. Purpose, Role, and Scope and visible **Purpose:**, **Role:** and **Chapter scope:** (core) or **Subcore scope:** (subcore) in order. The Preamble and continuation parts do not open a numbered chapter or subcore.",
       "make_target": "chapter-s1-purpose-audit",
       "status": "blocking"
     },

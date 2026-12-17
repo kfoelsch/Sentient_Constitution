@@ -14,6 +14,9 @@
 
 ---
 
+Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**.
+
+<a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -25,9 +28,17 @@
 
 <br>
 
-Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**: how money and assets are frozen, seized, and returned; how force is approached, limited, climbed, paced, and ended; what happens when someone dies; and how root-cause evaluation opens and runs. [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states the shared floors, issues the Enforcement Record, and states each guarantee in one line; this file gives the detail every adopter applies the same way. Where a line in Subcore 19-A and the text here seem to differ, the reading more protective of the affected sentient controls.
+*In plain terms: adopters follow the same steps when they freeze or seize assets, use force, or investigate why enforcement keeps failing.*
 
-*In plain terms: Subcore 19-A says what a sentient is owed when money is taken or force is used. This file sets out, step by step, how that is done, so that it is done the same way everywhere.*
+**Purpose:** Subcore 19-B sets a common procedure so every adopter applies the same safeguards during special enforcement.
+
+**Role:** [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) sets the shared safeguards and explains when the issuing forum must issue an Enforcement Record. This Subcore gives the full procedure for each guarantee. If the two texts appear to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This Subcore covers:
+
+- [§3 Money, Assets, and Seizure](#3-money-assets-and-seizure) explains how money and assets are frozen, seized, and returned.
+- [§4 Potential Violence and Force](#4-potential-violence-and-force) sets the limits on force, when to escalate or stop, and what happens when someone dies.
+- [§5 Root-Cause Evaluation](#5-root-cause-evaluation) explains when an evaluation begins and how it proceeds.
 
 ### 2. Why the Procedure Is the Same for Every Adopter
 <details>
