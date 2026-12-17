@@ -39,7 +39,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
   - [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm),
   - [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -380,7 +380,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
   - [Consent](agency_consent_expression.md#defp-s12-consent),
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
   - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in), and
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
 
@@ -422,10 +422,10 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - [Consent](agency_consent_expression.md#defp-s12-consent)
     - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in)
 
-    **Secondary assessment:** When checking the primary answer, include [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in), and [Contestability](accountability_and_redress.md#defa-s16-contestability) pathways that would hollow agency.
+    **Secondary assessment:** When checking the primary answer, include [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in), and [Contestability](accountability_and_redress.md#defa-s17-contestability) pathways that would hollow agency.
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where engagement, utilization, or acceptance metrics substitute for substantive agency.
 
     **Tertiary assessment:** Where operators rely on nominal acceptance or engagement metrics, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — distinguish durable agency from symbolic participation.
@@ -538,12 +538,12 @@ See **Anti-Segmentation Principle**.
   - **Secondary measure:** Even when credentials or enrollment exist on paper, also check whether education autonomy is hollowed out by:
     - weak [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — choice that is not real in practice;
     - [Accessibility](community_and_fairness.md#defp-i1-accessibility) barriers that keep sentients out;
-    - weak [Contestability](accountability_and_redress.md#defa-s16-contestability) — no real way to challenge bad outcomes; or
+    - weak [Contestability](accountability_and_redress.md#defa-s17-contestability) — no real way to challenge bad outcomes; or
     - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in) that traps sentients in one path.
 
     **Secondary assessment:** When checking the primary answer, also apply:
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — is the learning path actually choosable and usable?;
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability) — can sentients challenge grades, placements, or lock-in?; and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability) — can sentients challenge grades, placements, or lock-in?; and
     - **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*) — can sentients keep learning, retrain, and contest high-stakes education systems over time?
 <a id="educational-agency-c"></a>
 - **What must hold**

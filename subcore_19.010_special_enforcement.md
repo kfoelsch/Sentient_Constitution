@@ -192,7 +192,7 @@ Every step is open to notice, challenge, and review, and harm it causes is cared
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 19-B §3 Money, Assets, and Seizure](subcore_19.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are:
+Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 19-B §3 Money, Assets, and Seizure](subcore_19.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are:
 
 - **Freezes and limits:**
   - **Freeze first, and freezes end:** a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier ([Subcore 19-B §3.1 Freezes](subcore_19.020_special_enforcement_procedure.md#31-freezes)).

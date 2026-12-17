@@ -95,10 +95,10 @@
     {
       "query": "Contestability",
       "file": "definitions/accountability_and_redress.md",
-      "anchor": "#defa-s16-contestability",
+      "anchor": "#defa-s17-contestability",
       "title": "Contestability",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s16-contestability"
+      "href": "../../definitions/accountability_and_redress.md#defa-s17-contestability"
     },
     {
       "query": "Auditability",
@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 337,
+  "term_count": 338,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -288,6 +288,13 @@
       "href": "../../definitions/development_family_care.md#defp31-best-interest-standard"
     },
     {
+      "term": "Binding Order",
+      "file": "definitions/accountability_and_redress.md",
+      "anchor": "#binding-order",
+      "plain_terms": null,
+      "href": "../../definitions/accountability_and_redress.md#defa-s14-binding-order"
+    },
+    {
       "term": "Binding Stakeholder Choice — Decision-Resolution Requirements",
       "file": "definitions/collective_choice_and_association.md",
       "anchor": "#binding-stakeholder-choice-decision-resolution-requirements",
@@ -404,7 +411,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#class-repair-window",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s14-class-repair-window"
+      "href": "../../definitions/accountability_and_redress.md#defa-s15-class-repair-window"
     },
     {
       "term": "Classification-Scaled Governance",
@@ -432,7 +439,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#collective-accountability-failure",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s15-collective-accountability-failure"
+      "href": "../../definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure"
     },
     {
       "term": "Collective Harm Boundary",
@@ -593,7 +600,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#contestability",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s16-contestability"
+      "href": "../../definitions/accountability_and_redress.md#defa-s17-contestability"
     },
     {
       "term": "Contested-Sentient Life",
@@ -740,7 +747,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#due-process-constitutional",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s17-due-process"
+      "href": "../../definitions/accountability_and_redress.md#defa-s18-due-process"
     },
     {
       "term": "Duty to Resist",
@@ -803,7 +810,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#enforcement-record",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s18-enforcement-record"
+      "href": "../../definitions/accountability_and_redress.md#defa-s19-enforcement-record"
     },
     {
       "term": "Environmental Preconditions",
@@ -901,7 +908,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#force-majeure-constitutional",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s19-force-majeure"
+      "href": "../../definitions/accountability_and_redress.md#defa-s110-force-majeure"
     },
     {
       "term": "Foreseeability",
@@ -915,7 +922,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#formation-check",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s110-formation-check"
+      "href": "../../definitions/accountability_and_redress.md#defa-s111-formation-check"
     },
     {
       "term": "Forum Case Record",
@@ -985,7 +992,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#freeze",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s111-freeze"
+      "href": "../../definitions/accountability_and_redress.md#defa-s112-freeze"
     },
     {
       "term": "Fresh Review",
@@ -1293,7 +1300,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#interim-hold",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s112-interim-hold"
+      "href": "../../definitions/accountability_and_redress.md#defa-s113-interim-hold"
     },
     {
       "term": "Interim Protection",
@@ -1475,7 +1482,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#merits-determination",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s113-merits-determination"
+      "href": "../../definitions/accountability_and_redress.md#defa-s114-merits-determination"
     },
     {
       "term": "Minority",
@@ -1524,7 +1531,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#negligence",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s114-negligence"
+      "href": "../../definitions/accountability_and_redress.md#defa-s115-negligence"
     },
     {
       "term": "New Material Authority",
@@ -1587,7 +1594,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#obstruction",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s115-obstruction"
+      "href": "../../definitions/accountability_and_redress.md#defa-s116-obstruction"
     },
     {
       "term": "Occupancy Continuity",
@@ -1769,7 +1776,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#proposal-publication-integrity-constitutional",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity"
+      "href": "../../definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity"
     },
     {
       "term": "Protected Characteristic Proxying and Disparate Impact",
@@ -1895,7 +1902,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#record-integrity-constitutional",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s117-record-integrity"
+      "href": "../../definitions/accountability_and_redress.md#defa-s118-record-integrity"
     },
     {
       "term": "Record Seat",
@@ -1916,7 +1923,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#redress-and-remediation-constitutional",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s118-redress-and-remediation"
+      "href": "../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation"
     },
     {
       "term": "Refuge from Non-Compliance",
@@ -1937,14 +1944,14 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#remediation-readiness",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s119-remediation-readiness"
+      "href": "../../definitions/accountability_and_redress.md#defa-s120-remediation-readiness"
     },
     {
       "term": "Remedy System",
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#remedy-system-constitutional",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s120-remedy-system"
+      "href": "../../definitions/accountability_and_redress.md#defa-s121-remedy-system"
     },
     {
       "term": "Reopened Review",
@@ -1979,7 +1986,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#restorative-justice",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s121-restorative-justice"
+      "href": "../../definitions/accountability_and_redress.md#defa-s122-restorative-justice"
     },
     {
       "term": "Reversibility",
@@ -2336,7 +2343,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#timely-resolution-constitutional",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s122-timely-resolution"
+      "href": "../../definitions/accountability_and_redress.md#defa-s123-timely-resolution"
     },
     {
       "term": "Training-Data Use",
@@ -2392,7 +2399,7 @@
       "file": "definitions/accountability_and_redress.md",
       "anchor": "#under-challenge",
       "plain_terms": null,
-      "href": "../../definitions/accountability_and_redress.md#defa-s123-under-challenge"
+      "href": "../../definitions/accountability_and_redress.md#defa-s124-under-challenge"
     },
     {
       "term": "Unified Incident",

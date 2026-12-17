@@ -62,5 +62,12 @@ class ChapterCiteNameAuditTests(unittest.TestCase):
         self.assertEqual(scan_text("doc_architecture.md", "Chapter Four applies."), [])
 
 
+    def test_plural_bare_chapters_cite_fails(self) -> None:
+        self.assertEqual(
+            len(scan_text("core_19.000_enforcement.md", "No text moved from Chapters Twelve, Thirteen, or Sixteen.")),
+            1,
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

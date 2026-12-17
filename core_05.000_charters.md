@@ -352,7 +352,7 @@ flowchart TB
 - Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 - Downstream: [§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required); [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity).
 - Read with:
-  - [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold);
+  - [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold);
   - [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2)
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)
   - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4)
@@ -395,7 +395,7 @@ A [standing lock](core_12.000_violation_consequences.md#32-prevention--general-s
 <a id="43-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 4.3 Second Limit: A Short Hold on Specific Verified Facts
 
-This limit applies when a forum with jurisdiction has ordered an [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) on specific verified facts that make it more likely than not that the holder is misaligned with the Chartered Party's stated purpose. Only that forum can order it ([Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)). The Chartered Party can't decide on its own to bar someone from an office, because that would make it the judge of its own member. While the hold lasts, the sentient may not move the held authority into a new institution or enterprise. The full ground is the one in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway); this short form does not replace it.
+This limit applies when a forum with jurisdiction has ordered an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) on specific verified facts that make it more likely than not that the holder is misaligned with the Chartered Party's stated purpose. Only that forum can order it ([Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)). The Chartered Party can't decide on its own to bar someone from an office, because that would make it the judge of its own member. While the hold lasts, the sentient may not move the held authority into a new institution or enterprise. The full ground is the one in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway); this short form does not replace it.
 
 <a id="44-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 4.4 Third Limit: A Lock on the Operating Party Itself
@@ -795,7 +795,7 @@ The formation check sets out which offices it covers, who falls outside it, and 
 Before a sentient takes a covered office, the Chartered Party checks and records that:
 
 - no [standing lock](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [special lock](core_12.000_violation_consequences.md#45-special-locks), including the [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), is in force that blocks the gated pathway the office is (the outstanding-lock gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*));
-- no [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) (**Article XIII-A** (*Locks and Holds on Institutional Authority*)) is in force on the sentient for that office;
+- no [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) (**Article XIII-A** (*Locks and Holds on Institutional Authority*)) is in force on the sentient for that office;
 - the published [competency bar](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for that gated pathway is met, with competency clearance where the gated pathway needs it; and
 - each conflict is disclosed under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and cleared by a seat independent of the holder, and any cooling-off period under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) is observed.
 
@@ -839,7 +839,7 @@ One kind of statement is conduct and counts against the holder: a verified state
 - **Weight:**
   - It is evidence of intent to harm and of misalignment with fair treatment of those the Chartered Party or office affects.
   - It weighs more where the holder's office or the Chartered Party gives power over those others.
-  - A statement alone never meets the ground for an [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold): the hold also needs independent verified facts of conduct, control, or reward.
+  - A statement alone never meets the ground for an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold): the hold also needs independent verified facts of conduct, control, or reward.
   - Where speech is part of the basis for the hold, it is shown by clear, verified evidence, open doubt counts against the hold, and the highest scrutiny that [**Article XI-B** (*Ordinary Expression*)](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) applies to limits based on what is said is recorded as applying.
 - **What does not count:** A view that a group, idea, or institution is wrong, harsh criticism, lawful dissent, satire, quotation, reporting, and scholarship do not count, because none of them states or calls for harm or discriminatory treatment of others. Offense or disagreement alone is not harm ([**Article XII-C** (*Collective Harm Boundary and Enforcement Interface*)](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface)).
 - **How it is found:** The statement must be verified and read in context. It comes from what is already public, from what was said in or about the Chartered Party or office, or from a protected report. No Chartered Party may surveil a founder's or holder's private speech or associations to look for one.
@@ -939,7 +939,7 @@ The formation check is kept in proportion to what it protects:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*);
   - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
-- Read with: [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold); [Freeze](definitions/accountability_and_redress.md#defa-s111-freeze); [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Read with: [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold); [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze); [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 </details>
 
 <br>
@@ -974,7 +974,7 @@ When a sentient fails the standing check:
 The formation check may turn up facts that support an Interim Hold. They are handled as follows:
 
 - **Referral:** Where those facts are specific and verified, and make it more likely than not that a holder is misaligned with the Chartered Party's stated purpose, the Chartered Party refers them to the forum with jurisdiction.
-- **Who may issue a hold:** Only that forum may issue an [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and it may do so for a holder of a covered office at any time and not only at formation.
+- **Who may issue a hold:** Only that forum may issue an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and it may do so for a holder of a covered office at any time and not only at formation.
 - **Not the Chartered Party's call:** The Chartered Party can't decide on its own to keep someone out of an office, because it would be judging its own member.
 - **What the forum needs:** The forum can issue a hold only if the facts are specific and verified, the risk is more likely real than not, the facts show a risk of serious harm to others, or of defeating the oversight of a body, a forum, or a certification, that can't wait, and a narrower safeguard would not be enough. The full test is in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
@@ -1042,7 +1042,7 @@ If a failure is still not resolved when the resolution window ends:
 A holder who receives an adverse standing finding is protected as follows:
 
 - A holder sees any adverse standing finding and the evidence for it, may answer it, and may contest it through the contest seat before it takes effect, except where urgent protection is needed. A holder under a lock or an Interim Hold contests it by the route that lock or hold states.
-- Removing, moving, or refusing a holder who made a protected report or refused an unlawful or unconstitutional instruction is presumed retaliatory, and a forum may [Freeze](definitions/accountability_and_redress.md#defa-s111-freeze) the action while the review is pending. The formation check may not be used to remove dissenters, reporters, or worker organizers.
+- Removing, moving, or refusing a holder who made a protected report or refused an unlawful or unconstitutional instruction is presumed retaliatory, and a forum may [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze) the action while the review is pending. The formation check may not be used to remove dissenters, reporters, or worker organizers.
 
 <a id="9-amendment-review-and-scope-misalignment"></a>
 ### 9. Amendment, Review, and Scope Misalignment

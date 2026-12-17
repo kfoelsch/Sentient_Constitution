@@ -265,7 +265,7 @@ Each Institution's class sets its recertification interval under [Chapter Sevent
   - **Office-holder events:**
     - a change of holder in a covered office;
     - a change in who controls one;
-    - a verified standing lock or an [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) on a holder; or
+    - a verified standing lock or an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) on a holder; or
     - a finding that the formation check statement was false or incomplete;
   - **Readiness events,** under [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct):
     - a missed proof step or certification condition deadline; or
@@ -473,7 +473,7 @@ When an Institution has a **governance violation**, review of each System in its
 - Downstream: [§6](#6-relationship-to-standing).
 - Read with:
   - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record);
-  - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -486,7 +486,7 @@ This section is **Phase VI, Operate** for an Institution. It covers how affected
 In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 - **Real ways to challenge:** the Institutional Certification Record must state the contestability paths of [§5.2 Contestability Paths](#52-contestability-paths), enough to contest its content, scope, classification assumptions, evidence reliance, supervisory integrity, outcome, and continued reliance. The paths must work and be easy to use, and not be ceremonial.
-- **What a challenge can do:** it must be able to reopen review, [freeze](definitions/accountability_and_redress.md#defa-s111-freeze) or limit reliance where material error or integrity risk is credibly shown, and route to the forum family with lawful jurisdiction over the challenged point.
+- **What a challenge can do:** it must be able to reopen review, [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) or limit reliance where material error or integrity risk is credibly shown, and route to the forum family with lawful jurisdiction over the challenged point.
 - **Scale:** these duties scale with institution class and material impact, and they do not go away because of how the Institution or its activity is labeled, where material impact is present.
 
 <a id="51-when-the-path-opens"></a>

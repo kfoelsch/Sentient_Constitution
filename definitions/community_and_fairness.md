@@ -285,12 +285,12 @@ This file is the constitutional owner of definitions on **community and fairness
 - Downstream: Principles: [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) and [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), where process, reasons, and review preserve rights-collision integrity.
 - Cluster component: [the dependent cluster *Substantive and Procedural Fairness*](community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness).
 </details>
 
@@ -323,8 +323,8 @@ This file is the constitutional owner of definitions on **community and fairness
     **Primary assessment:** Assess whether those capacities hold in practice for the decision at issue.
   - **Secondary measure:** These factors can defeat fair process even when formal steps exist.
     - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
-    - [Due Process](accountability_and_redress.md#defa-s17-due-process)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
+    - [Due Process](accountability_and_redress.md#defa-s18-due-process)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
 
     **Secondary assessment:** When evaluating the primary trace, scale process to:
@@ -478,7 +478,7 @@ This file is the constitutional owner of definitions on **community and fairness
 
       Intimate-history or intimate-media signals may be used only where a documented, materially specific safeguarding, security, or comparable legal duty makes them necessary, evaluated under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). Where used:
       - use the least intrusive verified means; and
-      - preserve [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - preserve [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
       Do not use those signals as a default for:
       - employment;
@@ -633,7 +633,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - **Article XVIII-A** (*Auditability and Observable Evidence*);
     - [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*);
     - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
     - [Transparency](transparency_and_audit.md#defo17-transparency); and
     - **Article VI-C** (*Nondiscrimination*).
 

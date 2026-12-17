@@ -541,7 +541,7 @@ This subsection sets out interim protection while a matter is pending:
 
 #### Interim Hold on a Named Sentient's Pathway
 
-This subsection sets out the [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold), a measure between an allegation and a verified violation finding. It is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter. It is not a violation finding, a lock, or a penalty.
+This subsection sets out the [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold), a measure between an allegation and a verified violation finding. It is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter. It is not a violation finding, a lock, or a penalty.
 
 **When and how a hold issues:**
 
@@ -585,7 +585,7 @@ This subsection sets out the [Interim Hold](definitions/accountability_and_redre
 
 **Mistakes and publication:**
 
-- **If the hold was wrong:** A hold that lapses without a violation finding, or is set aside, is recorded as such. No adverse inference follows. The sentient is entitled to [Redress and Remediation](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) for loss during the hold, and a pattern of wrongful holds opens **Integrity** review.
+- **If the hold was wrong:** A hold that lapses without a violation finding, or is set aside, is recorded as such. No adverse inference follows. The sentient is entitled to [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for loss during the hold, and a pattern of wrongful holds opens **Integrity** review.
 - **Publication:** For each application and each period, the adopter publishes the holds issued, the merits matters opened, the holds that lapsed without a violation finding, the holds set aside, and the median duration, on the schedule of **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*). A pattern of holds that lapse unused or are set aside, or of repeat holds on the same sentient and matter, is evidence for **Integrity** review.
 
 **Where a hold may be used:**
@@ -734,7 +734,7 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 - Tetrad leg(s): **timeliness** (cross-cutting enforcement); **participation** and **oversight** (accessible intake and published milestones). Primary aim(s): **Flourishing** and **Continuity**.
 - Read with: Timeliness measurement family (*Timely Resolution and anti-delay and resolution-pathway discipline*);
   - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [Timely Resolution](definitions/accountability_and_redress.md#defa-s122-timely-resolution);
+  - [Timely Resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
   - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
   - [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - Steward door (non-operative): Next-step card: [Delay](implementation/STEWARD_ENTRY_DOORS.md#delay).
@@ -743,7 +743,7 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Timely Resolution](definitions/accountability_and_redress.md#defa-s122-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s122-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Timely Resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
 - [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
@@ -770,7 +770,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
       - participation-barrier injury in dependency-asymmetric settings;
       - a final Chapter Ten **Violation Axis slot 7, 8, or 9** impact-slot review; or
       - the corresponding **Chapter Fourteen** designation where applicable.
-    - Expectation: lawful **interim protection** must be available without waiting for full merits; intake, acknowledgment, and evidence preservation must begin **within days**, not weeks, unless [Force Majeure](definitions/accountability_and_redress.md#defa-s19-force-majeure) or a documented safety constraint prevents it.
+    - Expectation: lawful **interim protection** must be available without waiting for full merits; intake, acknowledgment, and evidence preservation must begin **within days**, not weeks, unless [Force Majeure](definitions/accountability_and_redress.md#defa-s110-force-majeure) or a documented safety constraint prevents it.
   - **Tier B — material rights impact, non-imminent**
     - Scope of harm: material rights, standing, or institutional injury that matters now, but is not yet acute ongoing harm of Tier A urgency.
     - Examples:

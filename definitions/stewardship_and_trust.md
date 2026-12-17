@@ -131,7 +131,7 @@ See **Anti-Segmentation Principle**.
   - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Accessibility](community_and_fairness.md#defp-i1-accessibility),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
   - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency),
@@ -152,7 +152,7 @@ See **Anti-Segmentation Principle**.
       supporting:
       - informed participation;
       - stewardship; and
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - **Rule:** Under [Chapter Two §15.1 Distributed Understanding](../core_02.040_stewardship_capacity_principles.md#151-distributed-understanding), access must be workable and proportionate to materiality and dependency.
       - **Access:** Proportionate, structured access to how shared systems that materially affect sentients operate, covering:
         - purposes;
@@ -169,7 +169,7 @@ See **Anti-Segmentation Principle**.
         The obligation stands whether or not every sentient uses every path.
       - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
       - **What the access supports:**
-        - the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+        - the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
         - the **oversight** leg — auditing under [Auditability](transparency_and_audit.md#defo11-auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) is one especially large process among sibling audit modes.
     - **Not a defense:** Disclosure alone does not establish workable learning. Internal expertise alone does not establish access for materially affected sentients.
   - **Out of scope:**
@@ -203,7 +203,7 @@ See **Anti-Segmentation Principle**.
     - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
     - applicable security limits —
     including expert-only or internal operator knowledge, or [Transparency](transparency_and_audit.md#defo17-transparency) disclosures, that do not create usable learning at the materiality scale that applies.
-  - **Secondary failure:** complexity or opacity used to defeat [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) or [Contestability](accountability_and_redress.md#defa-s16-contestability) where this chapter or **Chapter Four** assigns disclosure, education, or comprehensibility duties.
+  - **Secondary failure:** complexity or opacity used to defeat [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) or [Contestability](accountability_and_redress.md#defa-s17-contestability) where this chapter or **Chapter Four** assigns disclosure, education, or comprehensibility duties.
 
 ---
 
@@ -324,7 +324,7 @@ See **Anti-Segmentation Principle**.
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Verifiability](transparency_and_audit.md#defo18-verifiability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
   - [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance),
   - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
@@ -345,9 +345,9 @@ See **Anti-Segmentation Principle**.
       - **Aspiration:** Shared systems should **aspire** — consistent with those two facets and with [Chapter Two §16 Consequential Stewardship](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role)'s own auditability duty, subject to that duty's scope and limits stated in [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) — to:
         - **open** hardware and software;
         - **open** operational and governance processes; and
-        - interoperable **systems** that support inspection, independent verification, repair, and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+        - interoperable **systems** that support inspection, independent verification, repair, and [Contestability](accountability_and_redress.md#defa-s17-contestability).
       - **Grounding:** The aspiration serves the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs and the **Continuity** aim under the [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), as the alternative to opaque lock-in by default.
-      - **Presentation:** Where this chapter and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s16-contestability), read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+      - **Presentation:** Where this chapter and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability), read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
     - **Not a defense:** Openness does not override those limits or replace disclosure and interoperability duties.
   - **Out of scope:**
     - ranking openness above [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), justified confidentiality, or security constraints — those limits control, as [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance) states;
@@ -420,7 +420,7 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](apex_constitutional_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Apply [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and evidence-of-misalignment tests consistent with:
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
     - [Timeliness](apex_timeliness_leg.md#timeliness-constitutional); and
     - Subcore 10-D **contribution** **inputs** where stewardship claims are material to classification or standing.
 <a id="review-and-correction-duty-constitutional-c"></a>
@@ -833,8 +833,8 @@ See **Anti-Segmentation Principle**.
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -882,13 +882,13 @@ See **Anti-Segmentation Principle**.
       - enough surrounding context to understand what is being relied on.
     - **Verification, challenge, dependency, and exit:** integrate:
       - practical [Verifiability](transparency_and_audit.md#defo18-verifiability);
-      - practical [Contestability](accountability_and_redress.md#defa-s16-contestability);
+      - practical [Contestability](accountability_and_redress.md#defa-s17-contestability);
       - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) conditions; and
       - exit conditions under [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in).
     - **Ongoing misalignment:** harms or inaccuracies that pile up or stay unresolved and change whether continued reliance is justified.
     - **Attribution and correction:** support:
       - attribution of causes along an [Accountability](apex_accountability_leg.md#accountability) answerability chain; and
-      - proportionate correction aligned with root causes and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) where systems are assessed under adopted implementation requirements on trust and reliability.
+      - proportionate correction aligned with root causes and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) where systems are assessed under adopted implementation requirements on trust and reliability.
     - **External detectability, independent verification, and stressed-condition effectiveness:** supporting capabilities must be:
       - [Verifiability](transparency_and_audit.md#defo18-verifiability)-grounded (externally detectable and independently validated); and
       - effective under normal, degraded, and adversarial conditions.
@@ -902,7 +902,7 @@ See **Anti-Segmentation Principle**.
       - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
       - [Transparency](transparency_and_audit.md#defo17-transparency);
       - [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability);
       - [Auditability](transparency_and_audit.md#defo11-auditability);
       - [Verifiability](transparency_and_audit.md#defo18-verifiability);
       - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
@@ -970,7 +970,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Ask whether the system is trustworthy under the joint evidence requirements below where they matter. Judge by current behavior that can be observed and verified — not by claims, reputation, or past performance alone:
     - evidentiary basis and temporal consistency;
     - psychological safety and substantive agency;
-    - modeling, methodology, and [Contestability](accountability_and_redress.md#defa-s16-contestability);
+    - modeling, methodology, and [Contestability](accountability_and_redress.md#defa-s17-contestability);
     - class-scaled assessment under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*);
     - consent and non-coercive participation;
     - justified reliance scope boundaries;

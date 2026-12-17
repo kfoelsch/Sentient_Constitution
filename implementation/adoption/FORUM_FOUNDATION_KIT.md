@@ -61,7 +61,7 @@ This kit also does **not**:
   - Starting useful dispute-handling work does not make the founding group the merits bench ([Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)).
 - **Bind people who did not agree, or mint official files**
   - Host products, labs, vendors, platforms, and other sentients who did not consent are not bound.
-  - This page does not create a Chapter Ten Standing Record, a Chapter Eight system-alignment certificate, a [forum case record](../../definitions/forums_and_routing.md#defa25-forum-case-record), or a [Merits Determination](../../definitions/accountability_and_redress.md#defa-s113-merits-determination).
+  - This page does not create a Chapter Ten Standing Record, a Chapter Eight system-alignment certificate, a [forum case record](../../definitions/forums_and_routing.md#defa25-forum-case-record), or a [Merits Determination](../../definitions/accountability_and_redress.md#defa-s114-merits-determination).
   - A filed case is not standing by itself ([Chapter Sixteen §5](../../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [Subcore 10-B §4.7](../../subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Stand in for an institution, collapse families, or invent a seventh family**
   - Do not staff a forum family from the cooperating crew and call that independent review.

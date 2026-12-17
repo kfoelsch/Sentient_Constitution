@@ -112,7 +112,7 @@ Three rules follow:
 
 - plain language does **not** change or reduce what Subcores 3-A to 3-C require;
 - if a plain-language version says something different from the definition or verification rules in Subcores 3-A to 3-C, those subcores' rules are the ones that apply, not the plain-language version; and
-- using jargon, stacked complexity, or opacity to block [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) or [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) access is non-compliant under this Subcore and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
+- using jargon, stacked complexity, or opacity to block [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) or [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) access is non-compliant under this Subcore and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
 
 ### 4. Definition Traceability Requirement
 <details>

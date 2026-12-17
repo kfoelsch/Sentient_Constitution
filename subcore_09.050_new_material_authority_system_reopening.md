@@ -219,7 +219,7 @@ These are not blockers:
 - the cost or workload of the recertification for the forum; or
 - a good-faith dispute with a finding, made through the published route ([Subcore 8-D §4.3.1 Willingness](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#431-willingness)).
 
-**Holds and locks still apply.** The three narrow gates of **Article XIII-A** (*Locks and Holds on Institutional Authority*) apply on their own terms. An [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) or a standing lock on a named sentient bars that sentient, within its gated pathway, from taking or exercising the new authority. It bars the sentient and not the Institution, and it is not a blocker on the Institution, so the authority can still be cleared for another holder.
+**Holds and locks still apply.** The three narrow gates of **Article XIII-A** (*Locks and Holds on Institutional Authority*) apply on their own terms. An [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) or a standing lock on a named sentient bars that sentient, within its gated pathway, from taking or exercising the new authority. It bars the sentient and not the Institution, and it is not a blocker on the Institution, so the authority can still be cleared for another holder.
 
 Before the forum decides not to clear, the Institution is told the blocker and the evidence and has the chance to answer inside the tier window. The decision states its reasons on the Institutional Certification Record ([Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)).
 

@@ -342,6 +342,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Autonomous Lethal System](definitions/force_and_coercion.md#defa42-autonomous-lethal-system)
 - [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)
 - [Best-Interest Standard](definitions/development_family_care.md#defp31-best-interest-standard)
+- [Binding Order](definitions/accountability_and_redress.md#defa-s14-binding-order)
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#defp21-binding-stakeholder-choice--decision-resolution-requirements)
 - [Bodily-Maintenance Access](definitions/living_conditions_and_belonging.md#defc-s71-bodily-maintenance-access)
 - [Burden-Reduction Duty](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
@@ -358,11 +359,11 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)
 - [Chartered Party](definitions/systems_institutions_charters.md#defc-s93-chartered-party)
 - [Cited System](definitions/systems_institutions_charters.md#defc-i11-cited-system)
-- [Class Repair Window](definitions/accountability_and_redress.md#defa-s14-class-repair-window)
+- [Class Repair Window](definitions/accountability_and_redress.md#defa-s15-class-repair-window)
 - [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 - [Clean Recertification](definitions/system_certification.md#defc-i12-clean-recertification)
 - [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)
-- [Collective Accountability Failure](definitions/accountability_and_redress.md#defa-s15-collective-accountability-failure)
+- [Collective Accountability Failure](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure)
 - [Collective Harm Boundary](definitions/harm_and_proportionality.md#defa12-collective-harm-boundary)
 - [Collective Organization](definitions/collective_choice_and_association.md#defp-s23-collective-organization)
 - [Combatant / Non-Combatant Distinction](definitions/force_and_coercion.md#defa43-combatant--non-combatant-distinction)
@@ -384,7 +385,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Constitutional Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency)
 - [Constitutional Library](definitions/forums_and_routing.md#defa22-constitutional-library)
 - [Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat)
-- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability)
+- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)
 - [Contested-Sentient Life](definitions/sentience_and_personhood.md#defp12-contested-sentient-life)
 - [Contingent Claim](definitions/markets_incentives_innovation.md#defa-s61-contingent-claim)
 - [Continuity (Constitutional Aim)](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
@@ -405,7 +406,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Distributed Understanding](definitions/stewardship_and_trust.md#defc31-distributed-understanding)
 - [Documented Legitimacy Mechanism](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)
 - [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
-- [Due Process](definitions/accountability_and_redress.md#defa-s17-due-process)
+- [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process)
 - [Duty to Resist](definitions/capture_and_resistance.md#defa-i2-duty-to-resist)
 - [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint)
 - [Ecological Integrity](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity)
@@ -414,7 +415,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Elevated Communicative Life](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life)
 - [Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency)
 - [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)
-- [Enforcement Record](definitions/accountability_and_redress.md#defa-s18-enforcement-record)
+- [Enforcement Record](definitions/accountability_and_redress.md#defa-s19-enforcement-record)
 - [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)
 - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)
 - [Essential Record](definitions/forums_and_routing.md#defa24-essential-record)
@@ -428,9 +429,9 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Family and Care Relationships](definitions/development_family_care.md#defp-s42-family-and-care-relationships)
 - [Feasibility](definitions/harm_and_proportionality.md#defa-i3-feasibility)
 - [Flourishing](definitions/apex_flourishing_aim.md#flourishing-constitutional)
-- [Force Majeure](definitions/accountability_and_redress.md#defa-s19-force-majeure)
+- [Force Majeure](definitions/accountability_and_redress.md#defa-s110-force-majeure)
 - [Foreseeability](definitions/truth_and_publication.md#defo22-foreseeability)
-- [Formation Check](definitions/accountability_and_redress.md#defa-s110-formation-check)
+- [Formation Check](definitions/accountability_and_redress.md#defa-s111-formation-check)
 - [Forum Case Record](definitions/forums_and_routing.md#defa25-forum-case-record)
 - [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional)
 - [Forum Family, Environment](definitions/forums_and_routing.md#defa27-forum-family-environment)
@@ -440,7 +441,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Forum Family, Technical](definitions/forums_and_routing.md#defa211-forum-family-technical)
 - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)
 - [Freedom (Bounded Agency)](definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency)
-- [Freeze](definitions/accountability_and_redress.md#defa-s111-freeze)
+- [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze)
 - [Fresh Review](definitions/reopening_and_review.md#defc-i15-fresh-review)
 - [Full Certification](definitions/system_certification.md#defc-i16-full-certification)
 - [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect)
@@ -484,7 +485,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger)
 - [Interested Party](definitions/governance_architecture.md#defa-s46-interested-party)
 - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility)
-- [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold)
+- [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)
 - [Interim Protection](definitions/safety_resilience_emergency.md#defc-i25-interim-protection)
 - [Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)
 - [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm)
@@ -509,14 +510,14 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act)
 - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)
 - [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency)
-- [Merits Determination](definitions/accountability_and_redress.md#defa-s113-merits-determination)
+- [Merits Determination](definitions/accountability_and_redress.md#defa-s114-merits-determination)
 - [Minority](definitions/community_and_fairness.md#defp-i7-minority)
 - [Misaligned Reward Correction](definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction)
 - [Misalignment Detection](definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection)
 - [Movement and Relocation](definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation)
 - [Natural Systems Standing](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing)
 - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity)
-- [Negligence](definitions/accountability_and_redress.md#defa-s114-negligence)
+- [Negligence](definitions/accountability_and_redress.md#defa-s115-negligence)
 - [New Material Authority](definitions/reopening_and_review.md#defc-i28-new-material-authority)
 - [No-Bypass](definitions/interpretation_and_compliance.md#defi-i10-no-bypass)
 - [Non-Compliance](definitions/interpretation_and_compliance.md#defi-i11-non-compliance)
@@ -525,7 +526,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Non-Separation](definitions/development_family_care.md#defp-s44-non-separation)
 - [Non-Statelessness](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness)
 - [Notification Urgency](definitions/timing_and_urgency.md#defc-i29-notification-urgency)
-- [Obstruction](definitions/accountability_and_redress.md#defa-s115-obstruction)
+- [Obstruction](definitions/accountability_and_redress.md#defa-s116-obstruction)
 - [Occupancy Continuity](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity)
 - [One-System Evaluation](definitions/system_certification.md#defc-i30-one-system-evaluation)
 - [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)
@@ -553,7 +554,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Promptly](definitions/timing_and_urgency.md#defc-i34-promptly)
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality)
 - [Proportionate Cross-System Support](definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support)
-- [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity)
+- [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity)
 - [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)
 - [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics)
 - [Protected Data and Internal-State Publication Constraint](definitions/truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint)
@@ -571,19 +572,19 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Recertification](definitions/system_certification.md#defc-i36-recertification)
 - [Recognized Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)
 - [Record Custodian](definitions/governance_architecture.md#defa-s36-record-custodian)
-- [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity)
+- [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity)
 - [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat)
 - [Record-Opening Authority](definitions/governance_architecture.md#defa-s38-record-opening-authority)
-- [Redress and Remediation](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation)
+- [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)
 - [Refuge from Non-Compliance](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance)
 - [Reliance Limits](definitions/reopening_and_review.md#defc-i37-reliance-limits)
-- [Remediation Readiness](definitions/accountability_and_redress.md#defa-s119-remediation-readiness)
-- [Remedy System](definitions/accountability_and_redress.md#defa-s120-remedy-system)
+- [Remediation Readiness](definitions/accountability_and_redress.md#defa-s120-remediation-readiness)
+- [Remedy System](definitions/accountability_and_redress.md#defa-s121-remedy-system)
 - [Reopened Review](definitions/reopening_and_review.md#defc-i38-reopened-review)
 - [Reopening Trigger](definitions/reopening_and_review.md#defc-i39-reopening-trigger)
 - [Reproductive Autonomy](definitions/development_family_care.md#defp-s46-reproductive-autonomy)
 - [Residual Risk / Misalignment](definitions/materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment)
-- [Restorative Justice](definitions/accountability_and_redress.md#defa-s121-restorative-justice)
+- [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice)
 - [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility)
 - [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
 - [Review Case](definitions/forums_and_routing.md#defa215-review-case)
@@ -635,14 +636,14 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Systemic Materiality](definitions/capture_and_resistance.md#defc-s104-systemic-materiality)
 - [Tier Window](definitions/timing_and_urgency.md#defc-i41-tier-window)
 - [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional)
-- [Timely Resolution](definitions/accountability_and_redress.md#defa-s122-timely-resolution)
+- [Timely Resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution)
 - [Training-Data Use](definitions/labor_and_economic_floor.md#defc17-training-data-use)
 - [Transparency](definitions/transparency_and_audit.md#defo17-transparency)
 - [Trust](definitions/stewardship_and_trust.md#defc41-trust)
 - [Trust Degradation and Misleading Reliance](definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance)
 - [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness)
 - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)
-- [Under Challenge](definitions/accountability_and_redress.md#defa-s123-under-challenge)
+- [Under Challenge](definitions/accountability_and_redress.md#defa-s124-under-challenge)
 - [Unified Incident](definitions/standing.md#defa314-unified-incident)
 - [Unified Incident Record](definitions/standing.md#defa315-unified-incident-record)
 - [Urgent Protection](definitions/safety_resilience_emergency.md#defc-i42-urgent-protection)
@@ -723,7 +724,7 @@ A dependent cluster adds a head before its members. The head says when the clust
   - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
   - [Accountability](definitions/apex_accountability_leg.md#accountability),
   - [Auditability](definitions/transparency_and_audit.md#defo11-auditability), and
-  - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
+  - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -740,7 +741,7 @@ A dependent cluster adds a head before its members. The head says when the clust
       - **some requirements no framing may bypass:**
         - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
         - **checks:**
-          - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability)
+          - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)
           - [Auditability](definitions/transparency_and_audit.md#defo11-auditability)
           - [Accountability](definitions/apex_accountability_leg.md#accountability)
         - **independence:** functional independence and separation of duties.
@@ -904,7 +905,7 @@ See **Anti-Segmentation Principle**.
       verify plural and appropriately independent evaluation rather than:
       - sole-authority lock-in; or
       - unchallengeable interpretation lock-in.
-    - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) when any of the following arises:
+    - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) when any of the following arises:
       - results turned out meaningfully different from what was expected;
       - important new evidence comes to light; or
       - the process itself is shown to have been defective.

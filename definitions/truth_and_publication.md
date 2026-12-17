@@ -35,7 +35,7 @@ This file is the constitutional owner of definitions on **truth and publication*
   - [Subcore 12-A §3.4 Perjury Standing Lock](../subcore_12.010_special_locks.md#34-perjury-standing-lock);
   - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
 - Read with:
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process),
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process),
   - [Expression](agency_consent_expression.md#defp42-expression), and
   - [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance).
 
@@ -120,7 +120,7 @@ This file is the constitutional owner of definitions on **truth and publication*
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Verifiability](transparency_and_audit.md#defo18-verifiability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
   - [Risk](safety_resilience_emergency.md#defc-s65-risk), and Subcores 3-A to 3-C mechanics where materially implicated.
 
@@ -258,10 +258,10 @@ See **Anti-Segmentation Principle**.
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Verifiability](transparency_and_audit.md#defo18-verifiability)
     - [Transparency](transparency_and_audit.md#defo17-transparency)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - **use them here to ask:** whether integrity fails even though methods are formally documented.
 
-    **Secondary assessment:** alongside the primary assessment, also check [Auditability](transparency_and_audit.md#defo11-auditability), [Verifiability](transparency_and_audit.md#defo18-verifiability), and [Contestability](accountability_and_redress.md#defa-s16-contestability) wherever they matter, and include testing for foreseeable misuse and adversarial use under [Foreseeability](truth_and_publication.md#defo22-foreseeability).
+    **Secondary assessment:** alongside the primary assessment, also check [Auditability](transparency_and_audit.md#defo11-auditability), [Verifiability](transparency_and_audit.md#defo18-verifiability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) wherever they matter, and include testing for foreseeable misuse and adversarial use under [Foreseeability](truth_and_publication.md#defo22-foreseeability).
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), for cases where authority, prestige, scale, or complexity stands in for integrity that can be shown.
 
     **Tertiary assessment:** where operators lean on authority, model opacity, or assertions no one can check, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) to tell lasting epistemic integrity apart from procedural form.
@@ -565,7 +565,7 @@ See **Anti-Segmentation Principle**.
     - presentation that misleads by its structure.
 
     This includes using polite tone or procedural form in place of honest treatment of what is known, unknown, and uncertain.
-  - **Secondary failure:** using jargon, stacked complexity, or procedural opacity to defeat [Contestability](accountability_and_redress.md#defa-s16-contestability) or [Auditability](transparency_and_audit.md#defo11-auditability) where they materially matter.
+  - **Secondary failure:** using jargon, stacked complexity, or procedural opacity to defeat [Contestability](accountability_and_redress.md#defa-s17-contestability) or [Auditability](transparency_and_audit.md#defo11-auditability) where they materially matter.
   - **Tertiary failure:**
     - treating prices, odds, or market resolution sources as enough to decide what is true for rights, safety, or governance, where Chapter Two forbids that; or
     - refusing to correct course once [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) can reasonably be seen.

@@ -137,7 +137,7 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
     - **Constitutional Forums:** keep the meaning, validity, and structural-remedy questions.
 - **Systems are referred, not decided:**
   - **Where it goes:** a component question that belongs to one System goes to that System's own certification pass, and not to the Institution's.
-  - **What the lead forum may do:** it may refer the question, send it for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s111-freeze) it, as [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) provides.
+  - **What the lead forum may do:** it may refer the question, send it for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) it, as [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) provides.
     - **Refer:** hand the question to the forum family it belongs to.
     - **Send for ruling:** send it to another forum as a question for ruling and wait for the answer. The matter stays with the lead forum.
     - **Stay:** pause it.

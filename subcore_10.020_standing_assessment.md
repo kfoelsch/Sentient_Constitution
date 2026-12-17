@@ -981,7 +981,7 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*evidence standard the verify seat applies to recorder and party statements*);
     - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*candour presumption, not accuracy*);
   - **Challenge:**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) and
+    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) and
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
     - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*contests of Standing Records once they reach a forum*);
   - **Timing and copies:**
@@ -1040,8 +1040,8 @@ Every change to a Standing Record leaves a trail on these terms:
 A challenge is handled on these terms from the moment it arrives:
 
 - **Status and routing:**
-  - **Status, not suspension:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s123-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
-  - **Log, set status, notify, route:** [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
+  - **Status, not suspension:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
+  - **Log, set status, notify, route:** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
     - **Log:** logs the challenge on the Standing Record under *Attributed entry* above;
     - **Set status:** sets the review status under **section 6.1** to *under challenge*;
     - **Notify:** notifies the subject and any claimant; and

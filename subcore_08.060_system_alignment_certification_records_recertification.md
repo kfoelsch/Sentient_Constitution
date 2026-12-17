@@ -142,7 +142,7 @@ Systems change after they are certified: new versions ship, owners change, and r
     - [Subcores 3-A to 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*definition, burden, traceability, and verification substrate*);
     - [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) (*Chapter Three meaning*);
     - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-    - [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity) (*the reliability rule this section applies to the System Certification Record*);
+    - [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity) (*the reliability rule this section applies to the System Certification Record*);
   - **Act records and oversight:**
     - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
     - [**Def.O1** *Transparency, Auditability, and Verification*](definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
@@ -178,7 +178,7 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
   - **material-impact profile:** how much the system can affect sentients.
   - **System Version:** which version of the system is being certified.
     - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)). A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
-    - **Two kinds of versions:** the System Version is the one listed above. The System Certification Record has its own **Record Versions**. Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record. It does not change the System Version, and it does not open a new System Certification Record, because the decision the System Certification Record supports is the same. The Record Version that was relied on stays on file, marked as corrected ([Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity)).
+    - **Two kinds of versions:** the System Version is the one listed above. The System Certification Record has its own **Record Versions**. Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record. It does not change the System Version, and it does not open a new System Certification Record, because the decision the System Certification Record supports is the same. The Record Version that was relied on stays on file, marked as corrected ([Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity)).
 - **Who and what:**
   - **operator or steward:** who runs or looks after the system.
   - **scope:** what the certification covers.
@@ -200,7 +200,7 @@ It also records:
   - **outcome and reliance limits:** the certification outcome, the reliance limits, and the reopening triggers ([Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits)).
   - **operating plan:** the concise plan for operating and monitoring the system ([Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan)).
 
-The System Certification Record must also meet [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity). For this System Certification Record:
+The System Certification Record must also meet [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity). For this System Certification Record:
 
 - **Custody:**
   - **Who keeps it:** the [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat) opens, enters, amends, preserves, and publishes it ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)).
@@ -256,7 +256,7 @@ Those findings must reflect what the evaluation actually found, not section titl
 
 *In plain terms: a System Certification Record only works if sentients can read it and check it. This section puts transparency and auditability on the System Certification Record itself, as concrete requirements rather than abstract ideals. Under the **oversight** Tetrad leg, oversight requires auditing. System alignment certification is one especially large audit process, and it must meet those floors here. It does not own or replace [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) or the other audit modes. The third requirement, that sentients can push back, is in [§5 Challenging a Certification](#5-challenging-a-certification).*
 
-This section applies [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and [Auditability](definitions/transparency_and_audit.md#defo11-auditability) to System Certification Records. They are the "reachable" and "reconstructable" parts of [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity), which covers the whole System Certification Record ([§3 System Certification Record](#3-system-certification-record)). Canonical term homes and owner boundaries are in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation). Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+This section applies [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and [Auditability](definitions/transparency_and_audit.md#defo11-auditability) to System Certification Records. They are the "reachable" and "reconstructable" parts of [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity), which covers the whole System Certification Record ([§3 System Certification Record](#3-system-certification-record)). Canonical term homes and owner boundaries are in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation). Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
 
 - **Transparency** and **auditability** put **oversight** into practice; and
 - Record clarity under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) puts **timeliness** into practice, scaled to system class and [material stake](core_00.000_preamble.md#material-stake).
@@ -284,9 +284,9 @@ This section applies [Transparency](definitions/transparency_and_audit.md#defo17
 
 **Auditability** — sentients must be able to reconstruct and check the System Certification Record:
 
-- A System Certification Record must be attributable, reconstructable, and independently reviewable under Subcores 3-A to 3-C, [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity);
+- A System Certification Record must be attributable, reconstructable, and independently reviewable under Subcores 3-A to 3-C, [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity);
 - It must identify:
-  - who issued, adopted, referred, sent for ruling, [stayed](definitions/accountability_and_redress.md#defa-s111-freeze), or reviewed each material component;
+  - who issued, adopted, referred, sent for ruling, [stayed](definitions/accountability_and_redress.md#defa-s112-freeze), or reviewed each material component;
   - what evidence was materially relied on; and
   - what changed between Record Versions, who made each change, under what authority, and at whose request, and, for a new System Certification Record, what has changed since the completed System Certification Record it follows;
 - Audit scope must be enough to test whether the recorded outcome follows from the recorded evidence and assumptions; and
@@ -554,7 +554,7 @@ Evasion of this file's obligations is governed by Subcore 3-B — this file does
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -564,7 +564,7 @@ Evasion of this file's obligations is governed by Subcore 3-B — this file does
 
 This section is part of sub-phase **VIa** of Phase VI (Operate), with [§4 Recertification and Reopening](#4-recertification-and-reopening). It covers how affected parties challenge a System Certification Record. The published record challenge path opens when the outcome is published, as [§5.1 When the Path Opens](#51-when-the-path-opens) says.
 
-Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) puts **accountability** into practice and keeps **participation** open in challenge paths. Contest windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) put **timeliness** into practice.
+Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) puts **accountability** into practice and keeps **participation** open in challenge paths. Contest windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) put **timeliness** into practice.
 
 Affected parties must have real ways to challenge the System Certification Record:
 
@@ -584,7 +584,7 @@ Affected parties must have real ways to challenge the System Certification Recor
 - **Powers:**
   - A challenge must be able to:
     - reopen review;
-    - [freeze](definitions/accountability_and_redress.md#defa-s111-freeze) or limit reliance where material error or integrity risk is credibly shown; and
+    - [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) or limit reliance where material error or integrity risk is credibly shown; and
     - route to the forum family with lawful jurisdiction over the challenged point;
 - **Scale and labels:**
   - Contestability obligations scale with system class and material impact; and

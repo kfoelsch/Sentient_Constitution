@@ -38,10 +38,10 @@ This file is the constitutional owner of definitions on **reopening and review**
 - Downstream: [**CI-4.275 §1**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through [**CI-4.275 §3**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-3-article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives--operative-adoption-transition-scoped-remediation-requirements) (*operative Adoption Transition-scoped remediation requirements*).
 - Read with:
   - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
-- Distinguish: Asset Remediation acts on materially non-compliant property, systems, or instrumentalities during an Adoption Transition; it is not [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) for harmed sentients, not the permanent rule for assets used in anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), and not a punitive or restrictive measure under **Article XXIX-B** (*Restriction Floors*).
+- Distinguish: Asset Remediation acts on materially non-compliant property, systems, or instrumentalities during an Adoption Transition; it is not [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for harmed sentients, not the permanent rule for assets used in anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), and not a punitive or restrictive measure under **Article XXIX-B** (*Restriction Floors*).
 
 </details>
 
@@ -58,7 +58,7 @@ This file is the constitutional owner of definitions on **reopening and review**
     - **Rule:** Use lawful, documented, reviewable measures authorized under the published Adoption Transition plan for materially non-compliant assets.
     - **Not a defense:** Ordinary asset management outside the transition does not establish Asset Remediation.
   - **Out of scope:**
-    - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), which corrects harm to affected sentients;
+    - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), which corrects harm to affected sentients;
     - measures against property, funds, or systems used to carry out, finance, or sustain anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), which apply permanently and not only during an Adoption Transition;
     - any deprivation or restriction whose primary effect exceeds Asset Remediation, restitution, preservation, or forward protection, which triggers **Article XXIX-B** (*Restriction Floors*); and
     - pretextual, retaliatory, discriminatory, or unreviewed seizure of property.
@@ -264,7 +264,7 @@ This file is the constitutional owner of definitions on **reopening and review**
     - **Not a defense:** An informal warning does not establish a recorded or ordered reliance limit.
   - **Out of scope:**
     - a [Certification Condition](system_certification.md#defc-i6-certification-condition), which is a requirement the operator meets, where a reliance limit bounds what others may rely on; or
-    - a [Freeze](accountability_and_redress.md#defa-s111-freeze), which postpones or blocks an action or outcome —
+    - a [Freeze](accountability_and_redress.md#defa-s112-freeze), which postpones or blocks an action or outcome —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [Provisional Certification](system_certification.md#defc-i35-provisional-certification)

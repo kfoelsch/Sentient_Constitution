@@ -89,7 +89,7 @@ The detailed how-to-measure rules live on each definition:
 **What must hold:**
 
 - **Targets must track outcomes:** performance targets, rewards, and resource measures count only while they stay traceable to constitutional outcomes.
-- **No gain at the expense of the floors:** no efficiency gain or burden reduction may come from weakening [Safety](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth](truth_and_publication.md#defo28-truth-constitutional-constraint), the Chapter Four Rights Floor, audit, [Contestability](accountability_and_redress.md#defa-s16-contestability), or retrospective review, as the [topic group](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) already provides.
+- **No gain at the expense of the floors:** no efficiency gain or burden reduction may come from weakening [Safety](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth](truth_and_publication.md#defo28-truth-constitutional-constraint), the Chapter Four Rights Floor, audit, [Contestability](accountability_and_redress.md#defa-s17-contestability), or retrospective review, as the [topic group](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) already provides.
 
 ---
 

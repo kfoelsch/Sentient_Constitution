@@ -29,7 +29,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Merits Determination](../definitions/accountability_and_redress.md#defa-s113-merits-determination) · [O](../definitions/accountability_and_redress.md#defa-s113-merits-determination) · [M](../definitions/accountability_and_redress.md#merits-determination-a) · [A](../definitions/accountability_and_redress.md#merits-determination-a) · [C](../definitions/accountability_and_redress.md#merits-determination-c)
+- [Merits Determination](../definitions/accountability_and_redress.md#defa-s114-merits-determination) · [O](../definitions/accountability_and_redress.md#defa-s114-merits-determination) · [M](../definitions/accountability_and_redress.md#merits-determination-a) · [A](../definitions/accountability_and_redress.md#merits-determination-a) · [C](../definitions/accountability_and_redress.md#merits-determination-c)
 - [Adjudication and Dispute Resolution](../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [Classification-Scaled Governance](../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
@@ -54,14 +54,14 @@ This file is the joint-structure implementation home for **CJS-6.105 §9** (*Bou
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*); [Merits Determination](../definitions/accountability_and_redress.md#defa-s113-merits-determination).
+- Read with: **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*); [Merits Determination](../definitions/accountability_and_redress.md#defa-s114-merits-determination).
 </details>
 
 <br>
 
 *In plain terms: sentients who monitor performance, give forensic help, or support investigations help the process — they do not decide who wins, unless a separate lawful document clearly says they may.*
 
-Roles that monitor, review how challenge or review routes perform, provide forensic help, or support investigations must not make binding merits determinations within the meaning of [Merits Determination](../definitions/accountability_and_redress.md#defa-s113-merits-determination) under [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Adjudication and Dispute Resolution](../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution). The only exception is when a separate lawful document clearly gives a named role limited authority to decide merits issues.
+Roles that monitor, review how challenge or review routes perform, provide forensic help, or support investigations must not make binding merits determinations within the meaning of [Merits Determination](../definitions/accountability_and_redress.md#defa-s114-merits-determination) under [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Adjudication and Dispute Resolution](../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution). The only exception is when a separate lawful document clearly gives a named role limited authority to decide merits issues.
 
 Institutions must publish what each role may do and what it may **not** decide — including who the role reports to, how often it reports, and how it connects to assurance work. Oversight and support roles must not quietly take over merits decisions assigned to a lawfully constituted forum family under **Chapter Sixteen**.
 

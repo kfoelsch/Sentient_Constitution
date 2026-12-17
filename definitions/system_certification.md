@@ -59,7 +59,7 @@ This file is the constitutional owner of definitions on **system certification**
     - **Not a defense:** An informal expectation does not establish a written certification requirement.
   - **Out of scope:**
     - [Reliance Limits](reopening_and_review.md#defc-i37-reliance-limits), which bound what others may rely on and are not requirements the operator meets;
-    - a [Freeze](accountability_and_redress.md#defa-s111-freeze), which postpones or blocks an action or outcome; or
+    - a [Freeze](accountability_and_redress.md#defa-s112-freeze), which postpones or blocks an action or outcome; or
     - a recommendation with no consequence for the outcome —
     those sit under their own homes, not under this entry.
   - **Depends on:**
@@ -97,7 +97,7 @@ This file is the constitutional owner of definitions on **system certification**
   - [Provisional Certification](system_certification.md#defc-i35-provisional-certification),
   - [Full Certification](system_certification.md#defc-i16-full-certification),
   - [Recertification](system_certification.md#defc-i36-recertification),
-  - [Remediation Readiness](accountability_and_redress.md#defa-s119-remediation-readiness), and
+  - [Remediation Readiness](accountability_and_redress.md#defa-s120-remediation-readiness), and
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record).
 
 </details>
@@ -203,7 +203,7 @@ This file is the constitutional owner of definitions on **system certification**
   - [Provisional Certification](system_certification.md#defc-i35-provisional-certification),
   - [Full Certification](system_certification.md#defc-i16-full-certification),
   - [Recertification](system_certification.md#defc-i36-recertification),
-  - [Remediation Readiness](accountability_and_redress.md#defa-s119-remediation-readiness), and
+  - [Remediation Readiness](accountability_and_redress.md#defa-s120-remediation-readiness), and
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record).
 
 </details>
@@ -758,7 +758,7 @@ This file is the constitutional owner of definitions on **system certification**
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and [Auditability](transparency_and_audit.md#defo11-auditability).
   - **Forum, contestability, and standing:**
     - [Dependency and Cross-System Support](efficiency_capacity_dependency.md#defc-s3-dependency-and-cross-system-support) where shared-infrastructure reliance or **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource stewardship is materially implicated;
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution);
     - [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and [Standing Record](standing.md#defa312-standing-record).
   - **Continuity and system structure:**
     - [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
@@ -806,7 +806,7 @@ This file is the constitutional owner of definitions on **system certification**
           - misalignment reopening; and
           - non-regressive review.
     - **Not a defense:** vendor attestation, internal sign-off, a reputation score, or a permanent permission slip does not substitute for the forum-supervised Chapter Eight process.
-  - **Depends on:** [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — constitutive operating frame. Certification:
+  - **Depends on:** [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — constitutive operating frame. Certification:
     - supplies **oversight** and **accountability** verification;
     - preserves **participation** and **contestability** through forum-supervised review;
     - serves **Flourishing** (primary) and **Continuity**; and
@@ -887,7 +887,7 @@ This file is the constitutional owner of definitions on **system certification**
     - [System Data Types Record](system_certification.md#defc-s84-system-data-types-record); and
     - [System Charter](systems_institutions_charters.md#defc-s911-system-charter).
   - Assurance and challenge:
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - [Auditability](transparency_and_audit.md#defo11-auditability).
   - Standing and sentience status:
     - [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing);
@@ -1005,7 +1005,7 @@ This file is the constitutional owner of definitions on **system certification**
     - [System Charter](systems_institutions_charters.md#defc-s911-system-charter).
   - Review and accountability:
     - [Auditability](transparency_and_audit.md#defo11-auditability);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - [Standing Record](standing.md#defa312-standing-record).
 
 </details>
@@ -1082,7 +1082,7 @@ This file is the constitutional owner of definitions on **system certification**
     - [System Classification Record](system_certification.md#defc-s83-system-classification-record).
   - Oversight and challenge:
     - [Auditability](transparency_and_audit.md#defo11-auditability);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
   - Attribution:
     - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action); and

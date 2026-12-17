@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **515** of **802** headings carry a gloss (64%).
+Coverage: **515** of **805** headings carry a gloss (64%).
 
 ## Contents
 
@@ -39,7 +39,7 @@ Coverage: **515** of **802** headings carry a gloss (64%).
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
 - [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/27 glossed)
 - [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (11/19 glossed)
-- [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (8/9 glossed)
+- [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (8/12 glossed)
 - [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (16/33 glossed)
 - [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-one-non-regression-and-substantive-amendment-validity) — `core_21.000_non_regression.md` (7/8 glossed)
 - [CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](#chapter-twenty-two-amendment-ratification-and-procedural-validity) — `core_22.000_amendment_ratification.md` (23/34 glossed)
@@ -4124,17 +4124,17 @@ foreign policy and diplomatic negotiation stay with the national executive and n
 
 ## CHAPTER NINETEEN: ENFORCEMENT
 
-Source file: [`core_19.000_enforcement.md`](../../core_19.000_enforcement.md) · 8/9 headings glossed
+Source file: [`core_19.000_enforcement.md`](../../core_19.000_enforcement.md) · 8/12 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-earlier chapters decide what happened and what follows, and the forum chapter says who rules on disputes. This chapter is about what comes next: making sure the outcome is carried out, on time, by someone, and that it cannot be dodged.
+earlier chapters decide what happened and what follows, and the forum chapter says who rules on disputes. This chapter is about what comes next: making sure every binding order is carried out, on time, by someone, and that it cannot be dodged.
 
 [Source](../../core_19.000_enforcement.md#1-purpose-role-and-scope)
 
 #### 2. Why Enforcement Exists
 
-a remedy that is ordered but never delivered teaches everyone that harm pays. This chapter exists so that an outcome is real only when it has actually happened.
+a remedy that is ordered but never delivered teaches everyone that harm pays. This chapter exists so that a binding order is real only when it has actually happened.
 
 [Source](../../core_19.000_enforcement.md#2-why-enforcement-exists)
 
@@ -4146,25 +4146,43 @@ anything a forum or the standing pipeline orders someone to do must be done, sta
 
 #### 4. Who Carries Outcomes Out
 
-every outcome names who must act and by when. The one who carries it out is not the one who decided it, and nobody may hide behind not having been named.
+every binding order names who must act and by when. The one who carries it out is not the one who decided it, and nobody may hide behind not having been named.
 
 [Source](../../core_19.000_enforcement.md#4-who-carries-outcomes-out)
 
+##### 4.1 Oath of Office
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_enforcement.md#41-oath-of-office)
+
+##### 4.2 Naming Who Acts
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_enforcement.md#42-naming-who-acts)
+
+##### 4.3 Separation, Public Offices, and Service
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_enforcement.md#43-separation-public-offices-and-service)
+
 #### 5. Time Limits and Missed Deadlines
 
-outcomes run on the same published clocks as everything else, and a missed deadline is itself something a forum can act on.
+binding orders run on the same published clocks as everything else, and a missed deadline is itself something a forum can act on.
 
 [Source](../../core_19.000_enforcement.md#5-time-limits-and-missed-deadlines)
 
 #### 6. Refusal, Stalling, and Evasion
 
-you cannot escape an outcome by refusing, stalling, going broke, moving, or changing your name. The rules that stop this already exist; this section gathers them.
+you cannot escape a binding order by refusing, stalling, going broke, moving, or changing your name. The rules that stop this already exist; this section gathers them.
 
 [Source](../../core_19.000_enforcement.md#6-refusal-stalling-and-evasion)
 
 #### 7. Delivered as Found, and No Further
 
-an outcome is carried out exactly as decided. Carrying it out harder, wider, or longer than decided is itself a wrong that can be challenged and repaired.
+a binding order is carried out exactly as decided. Carrying it out harder, wider, or longer than decided is itself a wrong that can be challenged and repaired.
 
 [Source](../../core_19.000_enforcement.md#7-delivered-as-found-and-no-further)
 

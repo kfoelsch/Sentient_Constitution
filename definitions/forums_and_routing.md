@@ -34,7 +34,7 @@ This file is the constitutional owner of definitions on **forums and routing** u
 - Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -260,10 +260,10 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Standing Record](standing.md#defa312-standing-record),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing), and
-  - [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination).
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination).
 
 </details>
 
@@ -561,8 +561,8 @@ See **Anti-Segmentation Principle**.
   - [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing),
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability);
   - [Chapter Twenty-Four](../core_24.000_incorporation.md) (24.000) and
   - [Chapter Twenty-Three](../core_23.000_expansion_supremacy.md) (23.000) (*adopter enforceability and external legal authority, not defined here*).
 
@@ -693,7 +693,7 @@ See **Anti-Segmentation Principle**.
   - [Standing Record](standing.md#defa312-standing-record),
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
   - [Contest Seat](governance_architecture.md#defa-s31-contest-seat),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -745,7 +745,7 @@ See **Anti-Segmentation Principle**.
     - **Rule:** Name the published challenge route on the Certification Record, including recipient and filing method.
     - **Not a defense:** An informal contact does not establish the published challenge route.
   - **Out of scope:**
-    - a challenge itself, which [Contestability](accountability_and_redress.md#defa-s16-contestability) and Due Process govern;
+    - a challenge itself, which [Contestability](accountability_and_redress.md#defa-s17-contestability) and Due Process govern;
     - the [Contest Seat](governance_architecture.md#defa-s31-contest-seat), which holds the published path together with the competent review or backup forum; or
     - internal operator review, vendor attestation, or technical sign-off, which are not challenge paths —
     those sit under their own homes, not under this entry.

@@ -44,7 +44,7 @@
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action);
   - [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
   - [Auditability](definitions/transparency_and_audit.md#defo11-auditability);
-  - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability);
+  - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability);
   - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
 </details>
 
@@ -372,7 +372,7 @@ An unplaced seat, or a holder who is absent, excluded, captured, or conflicted, 
 
 - The seat does not pass automatically to the initiating seat, an interested party, an operator, or a superior in their [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
 - Until corrected, the act routes to the published substitute or independent path, however urgent the act.
-- <a id="63-general-seat-vacancy-rule"></a>**General seat-vacancy rule:** Every seat that falls vacant or whose holder cannot serve, whatever the cause, is filled, and the Charter Role Map or other published document that names it is updated, within the [Class Repair Window](definitions/accountability_and_redress.md#defa-s14-class-repair-window) of the System's, Institution's, or adopter's class ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)), counted from the logged notice of the vacancy, unless a more specific rule below or elsewhere sets its own window.
+- <a id="63-general-seat-vacancy-rule"></a>**General seat-vacancy rule:** Every seat that falls vacant or whose holder cannot serve, whatever the cause, is filled, and the Charter Role Map or other published document that names it is updated, within the [Class Repair Window](definitions/accountability_and_redress.md#defa-s15-class-repair-window) of the System's, Institution's, or adopter's class ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)), counted from the logged notice of the vacancy, unless a more specific rule below or elsewhere sets its own window.
 - For a certification seat that the Charter Role Map leaves unplaced, the correction must meet the response and resolution windows, counted from the logged notice of the gap, as set out in [Chapter Five §6.7.4 Certification Seats](core_05.000_charters.md#674-certification-seats).
 
 <a id="64-delegation"></a>
@@ -560,7 +560,7 @@ None of the following is by itself an emergency:
   - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action);
   - [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity).
+  - [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity).
 - Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [Subcore 6-A §5 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Read with: [§5 Wrong-Seat Routing](#5-wrong-seat-routing) and [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7).
 </details>

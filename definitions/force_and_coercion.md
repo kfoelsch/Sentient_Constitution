@@ -37,7 +37,7 @@ This file is the constitutional owner of definitions on **force and coercion** u
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk),
   - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
   - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), and
@@ -176,7 +176,7 @@ See **Anti-Segmentation Principle**.
   - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions),
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
   - [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
   - [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](../subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming) (S3-B §4.1.1).
 
 </details>
@@ -207,7 +207,7 @@ See **Anti-Segmentation Principle**.
     - classification accuracy, robustness under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), and failure-mode behavior independently satisfying [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
     - whether capability, scale, or deployment conditions materially implicate [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk), triggering [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny;
     - whether recovery, override, and intervention pathways under [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing) and [Article XVII-F](../core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) are substantive, not nominal; and
-    - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) for each application.
+    - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for each application.
 <a id="autonomous-lethal-system-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Deploying or using an Autonomous Lethal System under [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when:
@@ -317,7 +317,7 @@ See **Anti-Segmentation Principle**.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
   - [Voluntary Discontinuation](system_certification.md#defc-i43-voluntary-discontinuation),
   - [Use of Force](force_and_coercion.md#defa45-use-of-force),
@@ -336,13 +336,13 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:** Justice measures whose imposition produces irreversible deprivation of a sentient, including:
     - paradigmatically, deprivation of life by a state, operator, or comparable actor as a justice measure; and
-    - analytically, any measure whose effect is foreclosed to [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+    - analytically, any measure whose effect is foreclosed to [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
     Applies under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
   - **Depends on:** Constitutive bounds for what counts as irreversible deprivation and who is protected:
     - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
     - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility); and
-    - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+    - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
   - **Out of scope:**
     - durable but reversible containment under [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), subject to its duration-limit, review-cadence, and restoration discipline;
     - [Voluntary Discontinuation](system_certification.md#defc-i43-voluntary-discontinuation) (the sentient's own freely-formed decision under [Article VII-D](../core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*)); and
@@ -352,7 +352,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), regardless of its procedural form? Detect:
+    **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), regardless of its procedural form? Detect:
 
     - re-introduction framings that route the prohibited measure through:
       - Subcore 10-D impact slots or Chapter Fourteen designation ("final slot 8 / slot 9" predicates);
@@ -409,7 +409,7 @@ See **Anti-Segmentation Principle**.
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
   - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk).
 
 </details>
@@ -445,7 +445,7 @@ See **Anti-Segmentation Principle**.
     - targeting under [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
     - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) when scaled or adversarial deployment is foreseeable;
     - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) when [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm) are materially implicated; and
-    - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+    - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
     An emergency label fails this test if indefinite extension or routine reauthorization makes force normal in practice.
 <a id="use-of-force-constitutional-c"></a>
@@ -489,7 +489,7 @@ See **Anti-Segmentation Principle**.
   - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity),
   - [Info-Sphere](privacy_and_information.md#defp-i5-info-sphere),
   - [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 

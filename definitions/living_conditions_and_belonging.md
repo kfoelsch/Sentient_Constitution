@@ -451,8 +451,8 @@ This file is the constitutional owner of definitions on **living conditions and 
   - the Chapter Four Rights Floor; or
   - the foundational mechanisms of:
     - [Accountability](apex_accountability_leg.md#accountability);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
-    - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation); or
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
+    - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation); or
 - show documented contempt or repudiation of the constitutional community —
   meaning bad-faith rejection of the community as a legitimate constitutional order —
   not mere:
@@ -612,7 +612,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     - **Covers:** No sentient may be left without a regime that will:
       - recognize their baseline Rights-Floor;
       - adjudicate their standing; and
-      - provide [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) pathways.
+      - provide [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) pathways.
     - **Rule:** No sentient may be left without a regime recognizing the required protection.
       - **Structural discontinuity:** The following do not extinguish a sentient's Chapter Four protection:
         - parent-system collapse;
@@ -635,7 +635,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
       - restricted status on recognition —
         provided such conditions do not extinguish the core protections of:
           - the Rights-Floor;
-          - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation); and
+          - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation); and
           - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
   - **Out of scope:**
     - preferred citizenship shopping;
@@ -660,7 +660,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
   - **Secondary failure:** denial of recognition or standing-adjudication access contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
   - **Tertiary failure:**
     - interim recognition regimes that do not provide real standing, adjudication, and remedy access pending durable recognition;
-    - using anti-constitutional conduct, constitutional hostility, or contempt-or-repudiation claims to extinguish the core protections of the Rights-Floor, [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), or [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); or
+    - using anti-constitutional conduct, constitutional hostility, or contempt-or-repudiation claims to extinguish the core protections of the Rights-Floor, [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), or [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); or
     - fabricating or mislabeling restricted status as anti-constitutional conduct, constitutional hostility, or contempt or repudiation when those reasons are not actually present.
 
 ---
@@ -688,7 +688,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Any sentient whom an adopting regime — territorial, virtual, or federated — recognizes as holding baseline Rights-Floor protection, standing adjudication under [Article XXVIII](../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*), and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) pathways, together with the geography-independent pathway to participate and contribute in that community under [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
+    - **Covers:** Any sentient whom an adopting regime — territorial, virtual, or federated — recognizes as holding baseline Rights-Floor protection, standing adjudication under [Article XXVIII](../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*), and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) pathways, together with the geography-independent pathway to participate and contribute in that community under [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
     - **Rule:** An adopting regime’s recognition carries the baseline Rights Floor, standing adjudication, and redress described here.
     - **Not a defense:** Geography or substrate alone does not justify barring recognition or participation.
   - **Depends on:** [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) — recognition applies across substrates and does not require physical territory, physical hosting, or local territorial citizenship.
@@ -701,7 +701,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
   - **Primary assessment:** Verify that the recognizing community provides real — not merely formal — access to:
     1. baseline Rights-Floor protection and [Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) privacy and identity protection;
     2. geography-independent participation, contribution standing, and competency clearances under **Article XXVIII** (*Standing and Participation Status*); and
-    3. reachable forum adjudication and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), without conditioning recognition on physical residence or outside-state citizenship.
+    3. reachable forum adjudication and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), without conditioning recognition on physical residence or outside-state citizenship.
 <a id="recognized-sentient-c"></a>
 - **What must hold**
   - **Primary failure:** barring a sentient from recognition, contribution, or non-territorial participation based on physical geography, outside-state citizenship, lack of physical residency, or substrate.
@@ -727,7 +727,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 - Read with:
   - [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways);
   - [Movement, Refuge, Non-Statelessness, and Exit Integrity](../core_03.000_definitions_home.md#6-compass-and-definition-map),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Non-Statelessness](#defp-s52-non-statelessness),
   - [Article XXV-B](../core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*), cluster
   - [admission qualifier](#movement-refuge-admission-qualifier), and
