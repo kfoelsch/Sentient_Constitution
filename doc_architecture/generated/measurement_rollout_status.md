@@ -332,7 +332,7 @@ Approved progress: **331/331** terms pass tier audit.
 | Protected Reporting (Whistleblowing) | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Protected Reporting Retaliation and Access Interference | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Public Figure | approved | primary_only | cluster_member | `subcore_03.070_band_accountability_2.md` | yes | pass |
-| Publication Integrity | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
+| Proposal Publication Integrity | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Record Custodian | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability_2.md` | yes | pass |
 | Record Integrity | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability.md` | yes | pass |
 | Record Seat | approved | primary_secondary | cluster_member | `subcore_03.070_band_accountability_2.md` | yes | pass |

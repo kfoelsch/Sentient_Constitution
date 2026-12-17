@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **labor and economic floor** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -79,13 +81,16 @@
 - **Read with:** [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) where productive-activity organizing is materially implicated.
 
 **Cluster members.** This cluster comprises:
-- [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation) — substantively adequate compensation for productive, contributed, or comparable activity;
-- [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions) — protection from foreseeable harm during productive activity;
-- [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest) — rest and recuperation sufficient to preserve health, agency, and participation capacity;
-- [Likeness and Documentary Depiction Interface](labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) — the interaction between publication and recognizably identifiable likeness or voice;
-- [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution) — substantive traceability from derivative output to upstream creator-work;
-- [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use) — use of sentient-produced identifiable work as training data under applicable consent, privacy, and attribution duties;
-- [Anti-Displacement Floor](labor_and_economic_floor.md#defc11-anti-displacement-floor) — substantive mitigation where generative or automation deployment causes population-scale displacement of sentient labor.
+- **Labor conditions and fair pay:**
+  - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation) — substantively adequate compensation for productive, contributed, or comparable activity;
+  - [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest) — rest and recuperation sufficient to preserve health, agency, and participation capacity;
+  - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions) — protection from foreseeable harm during productive activity.
+- **Creative work, likeness, and training data:**
+  - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution) — substantive traceability from derivative output to upstream creator-work;
+  - [Likeness and Documentary Depiction Interface](labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) — the interaction between publication and recognizably identifiable likeness or voice;
+  - [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use) — use of sentient-produced identifiable work as training data under applicable consent, privacy, and attribution duties.
+- **Systemic displacement:**
+  - [Anti-Displacement Floor](labor_and_economic_floor.md#defc11-anti-displacement-floor) — substantive mitigation where generative or automation deployment causes population-scale displacement of sentient labor.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
 

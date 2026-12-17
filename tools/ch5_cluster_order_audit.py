@@ -34,27 +34,28 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                        'Def.A-S1.12 Interim Hold',
                                                                        'Def.A-S1.13 Merits Determination',
                                                                        'Def.A-S1.14 Negligence',
-                                                                       'Def.A-S1.15 Publication Integrity',
-                                                                       'Def.A-S1.16 Record Integrity',
-                                                                       'Def.A-S1.17 Redress and Remediation',
-                                                                       'Def.A-S1.18 Remediation Readiness',
-                                                                       'Def.A-S1.19 Remedy System',
-                                                                       'Def.A-S1.20 Restorative Justice',
-                                                                       'Def.A-S1.21 Timely Resolution',
-                                                                       'Def.A-S1.22 Under Challenge'],
- '### Def.A-S2 Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage': ['Def.A-S2.1 '
+                                                                       'Def.A-S1.15 Obstruction',
+                                                                       'Def.A-S1.16 Proposal Publication Integrity',
+                                                                       'Def.A-S1.17 Record Integrity',
+                                                                       'Def.A-S1.18 Redress and Remediation',
+                                                                       'Def.A-S1.19 Remediation Readiness',
+                                                                       'Def.A-S1.20 Remedy System',
+                                                                       'Def.A-S1.21 Restorative Justice',
+                                                                       'Def.A-S1.22 Timely Resolution',
+                                                                       'Def.A-S1.23 Under Challenge'],
+ '### Def.A-S6 Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage': ['Def.A-S6.1 '
                                                                                                  'Contingent '
                                                                                                  'Claim',
-                                                                                                 'Def.A-S2.2 '
+                                                                                                 'Def.A-S6.2 '
                                                                                                  'Event-Contract '
                                                                                                  'Market',
-                                                                                                 'Def.A-S2.3 '
+                                                                                                 'Def.A-S6.3 '
                                                                                                  'Game of '
                                                                                                  'Chance',
-                                                                                                 'Def.A-S2.4 '
+                                                                                                 'Def.A-S6.4 '
                                                                                                  'Insider '
                                                                                                  'Advantage',
-                                                                                                 'Def.A-S2.5 '
+                                                                                                 'Def.A-S6.5 '
                                                                                                  'Outcome-Resolution '
                                                                                                  'Source'],
  '### Def.A-S3 Governance Seats, Records, and Binding Acts': ['Def.A-S3.1 Contest Seat',
@@ -79,8 +80,8 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
  '### Def.A-S5 Market Structure and Concentration': ['Def.A-S5.1 Consolidation Ceiling',
                                                      'Def.A-S5.2 Market Concentration Threshold',
                                                      'Def.A-S5.3 Market Structure'],
- '### Def.A-S6 Protected Reporting and Anti-Retaliation': ['Def.A-S6.1 Protected Reporting (Whistleblowing)',
-                                                           'Def.A-S6.2 Protected Reporting Retaliation and '
+ '### Def.A-S2 Protected Reporting and Anti-Retaliation': ['Def.A-S2.1 Protected Reporting (Whistleblowing)',
+                                                           'Def.A-S2.2 Protected Reporting Retaliation and '
                                                            'Access Interference'],
  '### Def.C-S1 Community-Anchored Continuity: Indigenous, Language, Culture, and Heritage': ['Def.C-S1.1 '
                                                                                              'Indigenous '
@@ -255,39 +256,39 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
  '### Def.P-S6 Stakeholder Status and Weight': ['Def.P-S6.1 Stakeholder', 'Def.P-S6.2 Stakeholder Weight']}
 TOPIC_GROUP_HEADINGS = set(EXPECTED_TOPIC_GROUPS)
 EXPECTED_CLUSTERS = {'### Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying': ['Harm',
-                                                                            'Psychological Harm',
                                                                             'Irreversible Harm',
-                                                                            'Cruelty',
+                                                                            'Psychological Harm',
+                                                                            'Collective Harm Boundary',
                                                                             'Animal Cruelty',
-                                                                            'Harassment and Bullying',
-                                                                            'Collective Harm Boundary'],
- '### Def.A2 Forum Families and Dispute Routing': ['Forum Family, Sentient',
-                                                   'Forum Family, Technical',
-                                                   'Forum Family, Institutional',
+                                                                            'Cruelty',
+                                                                            'Harassment and Bullying'],
+ '### Def.A2 Forum Families and Dispute Routing': ['Forum Family, Constitutional',
                                                    'Forum Family, Environment',
+                                                   'Forum Family, Institutional',
                                                    'Forum Family, Integrity',
-                                                   'Forum Family, Constitutional',
+                                                   'Forum Family, Sentient',
+                                                   'Forum Family, Technical',
+                                                   'Direct Case',
+                                                   'Forum Case Record',
                                                    'Jurisdiction',
                                                    'Primary-Stakes Routing',
-                                                   'Forum Case Record',
-                                                   'Direct Case',
                                                    'Review Case'],
- '### Def.A3 Standing State, Contribution, and Violation': ['Participant Standing',
-                                                            'Verified Inputs for Standing',
-                                                            'Contribution Nature',
-                                                            'Violation Nature',
+ '### Def.A3 Standing State, Contribution, and Violation': ['Contribution Nature',
+                                                            'Participant Standing',
                                                             'Standing Effect',
                                                             'Standing Record',
-                                                            'Gated Pathway',
-                                                            'Influence Pathway',
-                                                            'Competency Bar',
-                                                            'Competency Clearance',
-                                                            'Standing Lock',
+                                                            'Verified Inputs for Standing',
+                                                            'Violation Nature',
                                                             'Anti-Constitutional Misconduct Review',
+                                                            'Single Catastrophic Incident',
+                                                            'Sustained High-Gravity Pattern',
                                                             'Unified Incident',
                                                             'Unified Incident Record',
-                                                            'Single Catastrophic Incident',
-                                                            'Sustained High-Gravity Pattern'],
+                                                            'Competency Bar',
+                                                            'Competency Clearance',
+                                                            'Gated Pathway',
+                                                            'Influence Pathway',
+                                                            'Standing Lock'],
  '### Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm': ['Use '
                                                                                                        'of '
                                                                                                        'Force',
@@ -310,57 +311,57 @@ EXPECTED_CLUSTERS = {'### Def.A1 Collective Harm Boundary, Harm, and Harassment 
                                                                                                        'Tool'],
  '### Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work': ['Fair '
                                                                                                                   'Compensation',
-                                                                                                                  'Safe '
-                                                                                                                  'Conditions',
                                                                                                                   'Leisure '
                                                                                                                   'and '
                                                                                                                   'Rest',
+                                                                                                                  'Safe '
+                                                                                                                  'Conditions',
+                                                                                                                  'Creative '
+                                                                                                                  'Work '
+                                                                                                                  'Attribution',
                                                                                                                   'Likeness '
                                                                                                                   'and '
                                                                                                                   'Documentary '
                                                                                                                   'Depiction '
                                                                                                                   'Interface',
-                                                                                                                  'Creative '
-                                                                                                                  'Work '
-                                                                                                                  'Attribution',
                                                                                                                   'Training-Data '
                                                                                                                   'Use',
                                                                                                                   'Anti-Displacement '
                                                                                                                   'Floor'],
- '### Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity': ['Stewardship',
-                                                                               'Distributed Understanding',
+ '### Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity': ['Distributed Understanding',
                                                                                'Institutional Development',
                                                                                'Openness Aspiration',
-                                                                               'Strategic Stewardship '
-                                                                               'Obligation',
+                                                                               'Stewardship',
                                                                                'Short-Horizon Governance '
                                                                                'Failure',
                                                                                'Stewardship Failure',
-                                                                               'Review and Correction Duty'],
+                                                                               'Review and Correction Duty',
+                                                                               'Strategic Stewardship '
+                                                                               'Obligation'],
  '### Def.C4 Trust and Trustworthiness': ['Trust',
                                           'Trustworthiness',
                                           'Trust Degradation and Misleading Reliance'],
  '### Def.I1 Corpus and Authority Stack': ['Corpus', 'Authority Stack and Internal Hierarchy'],
- '### Def.O1 Transparency, Auditability, and Verification': ['Transparency',
-                                                             'Public Oversight Baseline Disclosure',
+ '### Def.O1 Transparency, Auditability, and Verification': ['Public Oversight Baseline Disclosure',
                                                              'Risk Disclosure',
+                                                             'Transparency',
                                                              'Auditability',
-                                                             'Evidence Preservation',
                                                              'Evaluation Completeness Constraint',
+                                                             'Evidence Preservation',
                                                              'Verifiability'],
  '### Def.O2 Truth and Epistemic Integrity': ['Truth (Constitutional Constraint)',
                                               'Epistemic Integrity',
                                               'Foreseeability and Reasonably Foreseeable',
                                               'Publication and High-Impact Communication'],
- '### Def.P1 Animal Life, Sentient Life, and Sentience Status': ['Substrate Class',
-                                                                 'Sentience Non-Exclusion',
-                                                                 'Animal Life',
-                                                                 'Elevated Communicative Life',
+ '### Def.P1 Animal Life, Sentient Life, and Sentience Status': ['Animal Life',
                                                                  'Contested-Sentient Life',
+                                                                 'Elevated Communicative Life',
+                                                                 'Sentience Non-Exclusion',
+                                                                 'Sentient',
+                                                                 'Substrate Class',
+                                                                 'Sentience Evaluation',
                                                                  'Sentience Status Adjudication',
                                                                  'Sentience-Status Adjudication Record',
-                                                                 'Sentient',
-                                                                 'Sentience Evaluation',
                                                                  'Article VI-B'],
  '### Def.P2 Binding Stakeholder Choice': ['Binding Stakeholder Choice — Decision-Resolution Requirements',
                                            'Stakeholder Representation and Weight Limits (Binding '
@@ -373,19 +374,19 @@ EXPECTED_CLUSTERS = {'### Def.A1 Collective Harm Boundary, Harm, and Harassment 
                                                                                       'Standard',
                                                                                       'Graduated Capability',
                                                                                       'Article VIII-D'],
- '### Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity': ['Self-Determination',
-                                                                                                                'Meaningful '
+ '### Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity': ['Educational '
                                                                                                                 'Agency',
-                                                                                                                'Expression',
-                                                                                                                'Hard '
-                                                                                                                'Content',
-                                                                                                                'Educational '
-                                                                                                                'Agency',
-                                                                                                                'Volitional '
-                                                                                                                'Integrity',
                                                                                                                 'Freedom '
                                                                                                                 '(Bounded '
-                                                                                                                'Agency)']}
+                                                                                                                'Agency)',
+                                                                                                                'Meaningful '
+                                                                                                                'Agency',
+                                                                                                                'Self-Determination',
+                                                                                                                'Volitional '
+                                                                                                                'Integrity',
+                                                                                                                'Expression',
+                                                                                                                'Hard '
+                                                                                                                'Content']}
 
 H4_RE = re.compile(r"^####\s+(.+?)\s*$")
 MEMBER_LINK_RE = re.compile(r"^\s*-\s+\[(?P<name>[^\]]+)\]\(")
@@ -429,17 +430,20 @@ def collect_cluster_members(lines: list[str], heading: str) -> tuple[int, list[s
 
     members: list[str] = []
     for i in range(member_start + 1, len(lines)):
-        stripped = lines[i].strip()
+        raw = lines[i]
+        stripped = raw.strip()
         if not stripped:
             if members:
                 break
             continue
         m = MEMBER_LINK_RE.match(stripped)
-        if not m:
-            if members:
-                break
+        if m:
+            members.append(m.group("name"))
             continue
-        members.append(m.group("name"))
+        if raw.startswith("- **") or raw.startswith("  "):
+            continue
+        if members:
+            break
     return member_start + 1, members
 
 
@@ -480,6 +484,18 @@ def main() -> int:
                         f"{fname}:{line_no}: topic-group order drift under {heading}",
                         f"  expected: {expected}",
                         f"  actual:   {actual}",
+                    ]
+                )
+            )
+        titles = [re.sub(r"^Def\.[A-Za-z0-9.-]+\s+", "", e) for e in actual]
+        sorted_titles = sorted(titles, key=str.casefold)
+        if titles != sorted_titles:
+            failures.append(
+                "\n".join(
+                    [
+                        f"{fname}:{line_no}: topic-group entries not in alphabetical order under {heading}",
+                        f"  expected: {sorted_titles}",
+                        f"  actual:   {titles}",
                     ]
                 )
             )

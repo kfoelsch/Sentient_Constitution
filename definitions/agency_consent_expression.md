@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **agency, consent, and expression** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -474,13 +476,15 @@
 
 **Cluster members.** This cluster comprises:
 
-- [Self-Determination](agency_consent_expression.md#defp44-self-determination);
-- [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
-- [Expression](agency_consent_expression.md#defp42-expression);
-- [Hard Content](agency_consent_expression.md#defp43-hard-content);
-- [Educational Agency](agency_consent_expression.md#defp41-educational-agency);
-- [Volitional Integrity](agency_consent_expression.md#defp45-volitional-integrity);
-- [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency), where volitional or bounded-agency disciplines materially intersect this cluster.
+- **Agency and self-determination:**
+  - [Educational Agency](agency_consent_expression.md#defp41-educational-agency);
+  - [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency), where volitional or bounded-agency disciplines materially intersect this cluster;
+  - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
+  - [Self-Determination](agency_consent_expression.md#defp44-self-determination);
+  - [Volitional Integrity](agency_consent_expression.md#defp45-volitional-integrity).
+- **Expression and content:**
+  - [Expression](agency_consent_expression.md#defp42-expression);
+  - [Hard Content](agency_consent_expression.md#defp43-hard-content).
 
 **Anti-bypass.** Compartments: speech, platform, curricular, and surveillance. Separating them is non-compliant where it preserves nominal liberty while defeating substantive agency through coercion, manipulation, or informational capture. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 

@@ -90,7 +90,7 @@ Every protection in this Constitution can be defeated by delay: a review that ne
   - **In scope:** problems are found, challenged, resolved, and repaired in time, and stewards correct their own failures in time, with the time allowed scaled to the [material stake](../core_00.000_preamble.md#material-stake).
   - **Depends on:** timeliness works only when the terms below hold. Each term is defined and measured in its own entry, and the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition) maps them all:
     - **resolving in time:**
-      - [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution)
+      - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution)
       - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways)
     - **correcting in time:**
       - [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty)
@@ -130,7 +130,7 @@ Definitions under this leg inherit this leg's scope unless they expressly narrow
 **Definitions under this leg** (no dependent clusters; each is its own home):
 
 - **resolution:**
-  - [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution)
+  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution)
   - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways)
 - **correction:**
   - [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty)
@@ -162,7 +162,7 @@ Subcore 3-I is the home of the Timeliness measurement family. [Preamble §2 Meas
 
 The detailed how-to-measure rules live on each definition:
 
-- **Resolution:** [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution), read with [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
+- **Resolution:** [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), read with [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
 - **Detection and repair:**
   - [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty)
   - [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure)

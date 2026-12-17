@@ -560,7 +560,7 @@ None of the following is by itself an emergency:
   - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action);
   - [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Record Integrity](definitions/accountability_and_redress.md#defa-s116-record-integrity).
+  - [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity).
 - Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [Subcore 6-A §5 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Read with: [§5 Wrong-Seat Routing](#5-wrong-seat-routing) and [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7).
 </details>

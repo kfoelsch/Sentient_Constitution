@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from fossil_anchor_audit import collect_prunes, remaining_citations
+from fossil_anchor_audit import collect_prunes, legacy_anchor_stubs, remaining_citations
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -55,11 +55,26 @@ class FossilAnchorAuditTests(unittest.TestCase):
                 msg="\n".join(leftovers),
             )
 
+    def test_flags_legacy_anchor_redirect_stub(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            defs = root / "definitions"
+            defs.mkdir()
+            (defs / "accountability_and_redress.md").write_text(
+                '<a id="old-term"></a>\n\nThis legacy anchor now points to [Other](other.md#other).\n',
+                encoding="utf-8",
+            )
+            stubs = legacy_anchor_stubs(root)
+            self.assertEqual(len(stubs), 1)
+            self.assertIn("legacy anchor redirect stub", stubs[0])
+
     def test_repo_has_no_leftover_fragments(self) -> None:
         prunes = collect_prunes(ROOT)
         leftovers = remaining_citations(ROOT, prunes)
+        stubs = legacy_anchor_stubs(ROOT)
         self.assertEqual(prunes, [], msg="\n".join(f"{p.file}: #{p.fossil}" for p in prunes))
         self.assertEqual(leftovers, [], msg="\n".join(leftovers))
+        self.assertEqual(stubs, [], msg="\n".join(stubs))
 
 
 if __name__ == "__main__":

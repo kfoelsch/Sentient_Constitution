@@ -1145,7 +1145,7 @@ Concentrated or obscured control structures that materially undermine any of the
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture) (including [§19.1 Alignment Requirement](#191-alignment-requirement)); [Chapter Three *Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](definitions/markets_incentives_innovation.md#defa-s2-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage) (S3-J).
+- Upstream: [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture) (including [§19.1 Alignment Requirement](#191-alignment-requirement)); [Chapter Three *Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](definitions/markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage) (S3-J).
 - Downstream:
   - [§19.3 Misalignment Detection](#193-misalignment-detection);
   - [§19.3.1 Capture Escalation Triggers](#1931-capture-escalation-triggers);
@@ -1158,7 +1158,7 @@ Concentrated or obscured control structures that materially undermine any of the
   - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
   - [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation), and
   - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability);
-  - [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s24-insider-advantage).
+  - [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s64-insider-advantage).
 - Subsections (reading order):
   - [§19.5.1 What May Not Be Rewarded](#1951-what-may-not-be-rewarded) ·
   - [§19.5.2 Who Decides Outcomes](#1952-who-decides-outcomes) ·
@@ -1195,11 +1195,11 @@ Concentrated or obscured control structures that materially undermine any of the
 - [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/safety_resilience_emergency.md#wellbeing-a) · [A](definitions/safety_resilience_emergency.md#wellbeing-a) · [C](definitions/safety_resilience_emergency.md#wellbeing-c)
 - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
 - [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [Contingent Claim](definitions/markets_incentives_innovation.md#defa-s21-contingent-claim) · [O](definitions/markets_incentives_innovation.md#defa-s21-contingent-claim) · [M](definitions/markets_incentives_innovation.md#contingent-claim-a) · [A](definitions/markets_incentives_innovation.md#contingent-claim-a) · [C](definitions/markets_incentives_innovation.md#contingent-claim-c)
+- [Contingent Claim](definitions/markets_incentives_innovation.md#defa-s61-contingent-claim) · [O](definitions/markets_incentives_innovation.md#defa-s61-contingent-claim) · [M](definitions/markets_incentives_innovation.md#contingent-claim-a) · [A](definitions/markets_incentives_innovation.md#contingent-claim-a) · [C](definitions/markets_incentives_innovation.md#contingent-claim-c)
 - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Event-Contract Market](definitions/markets_incentives_innovation.md#defa-s22-event-contract-market) · [O](definitions/markets_incentives_innovation.md#defa-s22-event-contract-market) · [M](definitions/markets_incentives_innovation.md#event-contract-market-a) · [A](definitions/markets_incentives_innovation.md#event-contract-market-a) · [C](definitions/markets_incentives_innovation.md#event-contract-market-c)
-- [Game of Chance](definitions/markets_incentives_innovation.md#defa-s23-game-of-chance) · [O](definitions/markets_incentives_innovation.md#defa-s23-game-of-chance) · [M](definitions/markets_incentives_innovation.md#game-of-chance-a) · [A](definitions/markets_incentives_innovation.md#game-of-chance-a) · [C](definitions/markets_incentives_innovation.md#game-of-chance-c)
-- [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s24-insider-advantage) · [O](definitions/markets_incentives_innovation.md#defa-s24-insider-advantage) · [M](definitions/markets_incentives_innovation.md#insider-advantage-a) · [A](definitions/markets_incentives_innovation.md#insider-advantage-a) · [C](definitions/markets_incentives_innovation.md#insider-advantage-c)
+- [Event-Contract Market](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) · [O](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) · [M](definitions/markets_incentives_innovation.md#event-contract-market-a) · [A](definitions/markets_incentives_innovation.md#event-contract-market-a) · [C](definitions/markets_incentives_innovation.md#event-contract-market-c)
+- [Game of Chance](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance) · [O](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance) · [M](definitions/markets_incentives_innovation.md#game-of-chance-a) · [A](definitions/markets_incentives_innovation.md#game-of-chance-a) · [C](definitions/markets_incentives_innovation.md#game-of-chance-c)
+- [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s64-insider-advantage) · [O](definitions/markets_incentives_innovation.md#defa-s64-insider-advantage) · [M](definitions/markets_incentives_innovation.md#insider-advantage-a) · [A](definitions/markets_incentives_innovation.md#insider-advantage-a) · [C](definitions/markets_incentives_innovation.md#insider-advantage-c)
 - [Harm](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
 
 </details>
@@ -1211,7 +1211,7 @@ Concentrated or obscured control structures that materially undermine any of the
 **Contingent settlement systems** (defined in [Chapter Three](definitions/markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)):
 
 - **When they apply:** wherever value is staked or paid on uncertain future outcomes — including systems that match counterparties, pool stakes, settle contingent payments, or concentrate financial upside on those outcomes, whatever their technical form.
-- **Main forms:** [Contingent Claim](definitions/markets_incentives_innovation.md#defa-s21-contingent-claim), [Game of Chance](definitions/markets_incentives_innovation.md#defa-s23-game-of-chance), and [Event-Contract Market](definitions/markets_incentives_innovation.md#defa-s22-event-contract-market), with [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s24-insider-advantage) as the integrity overlay.
+- **Main forms:** [Contingent Claim](definitions/markets_incentives_innovation.md#defa-s61-contingent-claim), [Game of Chance](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance), and [Event-Contract Market](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market), with [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s64-insider-advantage) as the integrity overlay.
 - **Relation to this chapter:** a special application of [§19.1 Alignment Requirement](#191-alignment-requirement) through [§19.4 Misalignment Correction and Capture Response](#194-misalignment-correction-and-capture-response); it does not replace them.
 
 <a id="1951-what-may-not-be-rewarded"></a>
@@ -1225,7 +1225,7 @@ Concentrated or obscured control structures that materially undermine any of the
   - [§19.2 Convenient Proxies and Proxy Divergence](#192-convenient-proxies-and-proxy-divergence),
   - [§19.3 Misalignment Detection](#193-misalignment-detection), and
   - [§19.4 Misalignment Correction and Capture Response](#194-misalignment-correction-and-capture-response) (*this subsection applies those rules; it does not replace them*).
-- Read with: [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways); [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s24-insider-advantage).
+- Read with: [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways); [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s64-insider-advantage).
 </details>
 
 <br>
@@ -1237,7 +1237,7 @@ Incentive structures for such systems must not:
 - reward or normalize unlawful harm;
 - reward coercion of decisions protected under this Constitution;
 - reward corrupt use of office or non-public power to influence outcomes or resolution, including through intermediaries or disguised contracts; or
-- structurally invite material distortion of fiduciary, public, or rights-relevant decisions through timed pressure, selective disclosure, [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways), or [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s24-insider-advantage), without proportionate mitigation.
+- structurally invite material distortion of fiduciary, public, or rights-relevant decisions through timed pressure, selective disclosure, [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways), or [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s64-insider-advantage), without proportionate mitigation.
 
 <a id="1952-who-decides-outcomes"></a>
 ##### 19.5.2 Who Decides Outcomes
@@ -1245,7 +1245,7 @@ Incentive structures for such systems must not:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Outcome-Resolution Source](definitions/markets_incentives_innovation.md#defa-s25-outcome-resolution-source) (Chapter Three definition).
+- Downstream: [Outcome-Resolution Source](definitions/markets_incentives_innovation.md#defa-s65-outcome-resolution-source) (Chapter Three definition).
 - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability).
 </details>
 
@@ -1253,7 +1253,7 @@ Incentive structures for such systems must not:
 
 *In plain terms: whoever decides whether the bet paid out cannot be captured.*
 
-**Outcome-resolution sources** (defined in [Chapter Three](definitions/markets_incentives_innovation.md#defa-s25-outcome-resolution-source)):
+**Outcome-resolution sources** (defined in [Chapter Three](definitions/markets_incentives_innovation.md#defa-s65-outcome-resolution-source)):
 
 - **What they are:** the actors, processes, data feeds, or authorities — such as official results, certified measurements, designated committees, or documented third-party feeds — that decide whether and how a contingent claim settles.
 - **What must hold:** authorization, design, and operation keep them independent, contestable, and resistant to capture where materially relevant.

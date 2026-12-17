@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Find ungrouped lists of provisions, and overlong provisions and sub-items, that are hard to read.
 
-Rule ID: STRUCTURE-DENSITY-01 (advisory)
+Rule ID: STRUCTURE-DENSITY-01 (shrink-only baseline gate)
 
 Ungrouped list. A section that states many top-level list items in one unbroken list (whether
 bold-labeled provisions "- **Label:** ..." or plain bullets "- ..." at the left margin) is hard to
@@ -21,8 +21,11 @@ Not read: fenced code, the Trace and Definitions widgets (the ``<details>`` bloc
 and ``doc_architecture.md``. A run that reads better ungrouped, or a provision that reads better whole, can carry the
 marker ``<!-- structure-density: keep -->`` (on the run's first provision, or on that line).
 
-The audit reads every file of the constitutional text (AUDIT-SCOPE-01). Advisory: it prints
-its findings and exits 0. ``--strict`` exits 1 when it finds any, and ``--report`` prints
+The audit reads every file of the constitutional text (AUDIT-SCOPE-01). By default it enforces a
+shrink-only baseline (``tools/architecture/baselines/structure_density.json``): any new ungrouped
+list or overlong item exits 2, while legacy entries stay tracked in the baseline and reported on
+an ``ADVISORY:`` summary line. ``--write-baseline`` refreshes the baseline from a full scan,
+``--strict`` exits 1 when it finds any finding (ignoring the baseline), and ``--report`` prints
 the count per file.
 """
 
@@ -39,10 +42,12 @@ _TOOLS = Path(__file__).resolve().parent
 if str(_TOOLS) not in sys.path:
     sys.path.insert(0, str(_TOOLS))
 
+import audit_baseline  # noqa: E402
 from corpus_paths import binding_corpus_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "STRUCTURE-DENSITY-01"
+BASELINE_NAME = "structure_density"
 MANY = 8
 SOME = 5
 LONG = 25
@@ -63,6 +68,7 @@ class Finding:
     provisions: int
     items: int
     words: int = 0  # set for an overlong provision or sub-item
+    snippet: str = ""
 
 
 _TARGET = re.compile(r"\]\([^)\s]+\)")
@@ -80,13 +86,23 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
     findings: list[Finding] = []
     section = ""
     start = provisions = items = 0
+    start_snippet = ""
     flat = False
+    nested: list[list[int | bool | str]] = []  # [indent, start_line, count, kept, snippet]
+
+    def flush_nested(min_indent: int = 0) -> None:
+        while nested and int(nested[-1][0]) >= min_indent:
+            _ind, n_start, n_count, n_kept, n_snip = nested.pop()
+            if not n_kept and int(n_count) >= MANY:
+                findings.append(Finding(rel_path, int(n_start), section, int(n_count), int(n_count), 0, str(n_snip)))
 
     def close() -> None:
-        nonlocal start, provisions, items, flat
+        nonlocal start, provisions, items, flat, start_snippet
+        flush_nested(0)
         if not flat and (provisions >= MANY or (provisions >= SOME and items >= LONG)):
-            findings.append(Finding(rel_path, start, section, provisions, items))
+            findings.append(Finding(rel_path, start, section, provisions, items, 0, start_snippet))
         start = provisions = items = 0
+        start_snippet = ""
         flat = False
 
     fence = False
@@ -119,19 +135,28 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
             close()
             section = heading.group(1)
         elif _TOP_ITEM.match(raw):
+            flush_nested(0)
             if not provisions:
-                start, flat = idx, MARKER in raw
+                start, flat, start_snippet = idx, MARKER in raw, stripped[:100]
             provisions += 1
             items += 1
             words = overlong(raw)
             if words:
-                findings.append(Finding(rel_path, idx, section, 1, 1, words))
+                findings.append(Finding(rel_path, idx, section, 1, 1, words, stripped[:100]))
         elif raw[0].isspace():
+            indent = len(raw) - len(raw.lstrip(" "))
             if _ITEM.match(raw):
+                flush_nested(indent + 1)
+                if nested and int(nested[-1][0]) == indent:
+                    nested[-1][2] = int(nested[-1][2]) + 1
+                else:
+                    nested.append([indent, idx, 1, MARKER in raw, stripped[:100]])
                 items += bool(provisions)
                 words = overlong(raw)
                 if words:
-                    findings.append(Finding(rel_path, idx, section, 0, 1, words))
+                    findings.append(Finding(rel_path, idx, section, 0, 1, words, stripped[:100]))
+            else:
+                flush_nested(indent + 1)
         elif stripped.startswith("<a id="):
             continue
         else:
@@ -140,12 +165,38 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
     return findings
 
 
+def _format_finding(f: Finding) -> str:
+    what = (
+        f"one {'top-level item' if f.provisions else 'sub-item'} of {f.words} words"
+        if f.words
+        else f"{f.provisions} top-level items, {f.items} list items, no group headings"
+    )
+    return f"{f.file}:{f.line}: {RULE}: {what}: {f.section}"
+
+
+def _detailed_findings(findings: list[Finding]) -> list[tuple[str, str, str]]:
+    seen_by_file: dict[str, Counter[str]] = {}
+    out: list[tuple[str, str, str]] = []
+    for f in findings:
+        seen = seen_by_file.setdefault(f.file, Counter())
+        kind = "overlong" if f.words else "ungrouped"
+        snippet = f"{kind} | {f.section} | {f.snippet}"
+        key = audit_baseline.make_key(f.file, snippet, seen)
+        out.append((key, snippet, _format_finding(f)))
+    return out
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--paths", nargs="*", help="Scan only these corpus files.")
     parser.add_argument("--report", action="store_true", help="Print the count of findings per file.")
-    parser.add_argument("--strict", action="store_true", help="Exit 1 when there is any finding.")
+    parser.add_argument("--strict", action="store_true", help="Exit 1 when there is any finding (ignores baseline).")
+    parser.add_argument(
+        "--write-baseline",
+        action="store_true",
+        help="Rewrite the shrink-only STRUCTURE-DENSITY-01 baseline from a full scan.",
+    )
     args = parser.parse_args()
     root = args.root.resolve()
     findings: list[Finding] = []
@@ -160,12 +211,54 @@ def main() -> int:
             print(f"{n:4d}  {name}")
         print(f"{len(findings):4d}  total")
         return 0
-    for f in sorted(findings, key=lambda f: (-f.items, -f.words)):
-        what = f"one {'top-level item' if f.provisions else 'sub-item'} of {f.words} words" if f.words else f"{f.provisions} top-level items, {f.items} list items, no group headings"
-        print(f"  {f.file}:{f.line}: {RULE}: {what}: {f.section}")
-    verdict = "PASS" if not findings else ("FAIL" if args.strict else "ADVISORY")
-    print(f"{verdict}: {RULE}: {sum(not f.words for f in findings)} ungrouped list(s), {sum(bool(f.words) for f in findings)} overlong top-level item(s) or sub-item(s).")
-    return 1 if findings and args.strict else 0
+    if args.write_baseline:
+        detailed = _detailed_findings(findings)
+        entries = [(k, s) for k, s, _m in detailed]
+        audit_baseline.write(root, BASELINE_NAME, RULE, entries)
+        print(
+            f"Wrote {len(entries)} {RULE} baseline entry(ies) to "
+            f"{audit_baseline.BASELINE_DIR / (BASELINE_NAME + '.json')}."
+        )
+        return 0
+    if args.paths or args.strict:
+        for f in sorted(findings, key=lambda f: (-f.items, -f.words)):
+            print("  " + _format_finding(f))
+        verdict = "PASS" if not findings else ("FAIL" if args.strict else "ADVISORY")
+        print(
+            f"{verdict}: {RULE}: {sum(not f.words for f in findings)} ungrouped list(s), "
+            f"{sum(bool(f.words) for f in findings)} overlong top-level item(s) or sub-item(s)."
+        )
+        return 1 if findings and args.strict else 0
+
+    detailed = _detailed_findings(findings)
+    new_findings, stale = audit_baseline.split(root, BASELINE_NAME, detailed)
+    failed = False
+    if new_findings:
+        failed = True
+        print(f"FAIL: {RULE} — {len(new_findings)} new ungrouped list(s) or overlong item(s).")
+        for msg in new_findings:
+            print("  " + msg)
+    if stale:
+        failed = True
+        print(
+            f"FAIL: {RULE} — {len(stale)} stale baseline entry(ies) in "
+            f"{audit_baseline.BASELINE_DIR / (BASELINE_NAME + '.json')} (fixed; run --write-baseline to shrink)."
+        )
+        for k in stale[:20]:
+            print("  " + k)
+    if failed:
+        return 2
+    ungrouped = sum(not f.words for f in findings)
+    overlong_n = sum(bool(f.words) for f in findings)
+    print(
+        f"PASS: {RULE} — no new ungrouped lists or overlong items "
+        f"({len(findings)} legacy baseline entry(ies) tracked)."
+    )
+    print(
+        f"ADVISORY: {RULE}: {ungrouped} ungrouped list(s), "
+        f"{overlong_n} overlong top-level item(s) or sub-item(s) in shrink-only baseline."
+    )
+    return 0
 
 
 if __name__ == "__main__":

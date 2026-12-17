@@ -1050,9 +1050,10 @@ def scan_avoid_bare_drift(rel_path: str, text: str) -> list[Finding]:
     return findings
 
 
-def _pathway_preceding_word(check_line: str, start: int) -> str:
+def _pathway_preceding_word(check_line: str, start: int, *, include_comma: bool = False) -> str:
     before = check_line[:start].rstrip(" *_(")
-    if not before or before[-1] in ".:;|\u2014\u2022#-" or before.endswith("<br/>"):
+    stops = ".,:;|\u2014\u2022#-" if include_comma else ".:;|\u2014\u2022#-"
+    if not before or before[-1] in stops or before.endswith("<br/>"):
         return "^"
     token = before.split()[-1].lower().strip("*_(`[")
     if token.isdigit():
@@ -1080,7 +1081,7 @@ def scan_avoid_bare_pathway(rel_path: str, text: str) -> list[Finding]:
         bare = bool(_PATHWAY_PREFIX_COMPOUND.search(check_line)) or bool(_NAMED_PATHWAY.search(check_line))
         if not bare:
             for match in _PATHWAY_WORD.finditer(check_line):
-                if _pathway_preceding_word(check_line, match.start()) in _PATHWAY_BARE_PRECEDERS | {"^"}:
+                if _pathway_preceding_word(check_line, match.start(), include_comma=True) in _PATHWAY_BARE_PRECEDERS | {"^"}:
                     bare = True
                     break
         if bare:

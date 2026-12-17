@@ -463,7 +463,7 @@ This Article sets out heightened protection for journalistic activity and the cr
 - **Institutional formation:** The right to form and run institutions and enterprises, and the gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
 - **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
-- **Chapter Three definitions:** [Constitutional Community](definitions/community_and_fairness.md#defp-i2-constitutional-community), [Non-Imposition (Cooperative Interaction)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction), and [Restorative Justice](definitions/accountability_and_redress.md#defa-s120-restorative-justice) are defined in Chapter Three; restorative responses to harm align with that cluster where applicable documents require them.
+- **Chapter Three definitions:** [Constitutional Community](definitions/community_and_fairness.md#defp-i2-constitutional-community), [Non-Imposition (Cooperative Interaction)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction), and [Restorative Justice](definitions/accountability_and_redress.md#defa-s121-restorative-justice) are defined in Chapter Three; restorative responses to harm align with that cluster where applicable documents require them.
 
 </details>
 
@@ -486,7 +486,7 @@ This Article sets out heightened protection for journalistic activity and the cr
 
 - [Constitutional Community](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/community_and_fairness.md#constitutional-community-a) · [A](definitions/community_and_fairness.md#constitutional-community-a) · [C](definitions/community_and_fairness.md#constitutional-community-c)
 - [Non-Imposition (Cooperative Interaction)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-c)
-- [Restorative Justice](definitions/accountability_and_redress.md#defa-s120-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s120-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [Restorative Justice](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
 
 </details>
 

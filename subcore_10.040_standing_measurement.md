@@ -206,7 +206,7 @@ Measuring standing does **not** decide whether an entity is a **sentient**.
 - While a status dispute is open under [Contested-Sentient Life](definitions/sentience_and_personhood.md#defp12-contested-sentient-life), **Article VI-B** (*Sentience-Status Adjudication Floor*) includes the entity by default: it can still be measured and can still file a Standing Record until the dispute is decided, and operators must not treat the open dispute alone as a reason to deny it standing.
 - If the entity is found to be a [Sentient](definitions/sentience_and_personhood.md#defp17-sentient), or its status is narrowed or restored after adjudication in a decision that can itself be reviewed:
   - the Standing Record's subject is updated from that point on, and
-  - a wrongful exclusion must not be backdated to erase the entity's eligibility to be measured in the meantime, except through [Redress and Remediation](definitions/accountability_and_redress.md#defa-s117-redress-and-remediation).
+  - a wrongful exclusion must not be backdated to erase the entity's eligibility to be measured in the meantime, except through [Redress and Remediation](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation).
 
 ### 4. Magnitude and Severity Input Dimensions
 

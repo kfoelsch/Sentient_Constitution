@@ -765,7 +765,7 @@ The same clock applies to certification seats. If the map does not name who star
 - Read with:
   - [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line);
   - [Standing Record](definitions/standing.md#defa312-standing-record);
-  - [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing);
+  - [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
   - [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5);
   - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*).
@@ -813,7 +813,7 @@ A covered office is **authentic** when its holder holds it in their own right an
 - **Conduct:** what the holder has verifiably done in the same function, including a verified record of concealment, of retaliation against reporters, or of defeating the same kind of check, and including what the holder has verifiably said under [§7.5 What a Holder Has Said](#75-what-a-holder-has-said).
   - A holder with no Standing Record does not have a bad record, and a first-time founder cannot fail the authenticity check for lack of history.
   - A holder with no Standing Record has no history to look at, so the formation check looks at what they commit to and do now. They agree in writing to the limits the Chartered Party has set on what it will not do. They accept checking by an independent party. And when they disagree with a formation-check finding about them, they use the route for challenging it.
-- **Protected voice:** the holder has a working route to refuse an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) and to make a protected report of a reasonable suspicion of constitutional non-compliance, material harm, a safety or truth failure, corruption, capture, abuse, retaliation, or obstruction of required review ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing)). The Chartered Party may not penalize the holder for using either route in good faith.
+- **Protected voice:** the holder has a working route to refuse an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) and to make a protected report of a reasonable suspicion of constitutional non-compliance, material harm, a safety or truth failure, corruption, capture, abuse, retaliation, or obstruction of required review ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)). The Chartered Party may not penalize the holder for using either route in good faith.
 
 <a id="74-what-the-formation-check-may-use-as-evidence"></a>
 #### 7.4 What the Formation Check May Use as Evidence
@@ -1126,7 +1126,7 @@ The Chartered Party reviews its System Charter or Institutional Charter on a sch
   - each covered office is still held by the sentient the statement names;
   - the sentients who can instruct, fund, replace, or reward each holder are still the ones the statement describes;
   - each holder's pay and other rewards still match what the statement describes; and
-  - each holder still has a working way to refuse an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) and to make a protected report of a reasonable suspicion of constitutional non-compliance, material harm, a safety or truth failure, corruption, capture, abuse, retaliation, or obstruction of required review ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing)).
+  - each holder still has a working way to refuse an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) and to make a protected report of a reasonable suspicion of constitutional non-compliance, material harm, a safety or truth failure, corruption, capture, abuse, retaliation, or obstruction of required review ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)).
 
 <a id="94-adding-retiring-or-merging-systems"></a>
 #### 9.4 Adding, Retiring, or Merging Systems

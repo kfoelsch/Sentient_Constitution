@@ -76,7 +76,7 @@ The guarantees in Subcore 19-A hold only if the steps that carry them out hold t
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-This section governs freezing, seizing, taking, and recovering money, funds, and other assets to carry an outcome out. Its purpose is [remediation](definitions/accountability_and_redress.md#defa-s117-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm, so that the harm can be repaired.
+This section governs freezing, seizing, taking, and recovering money, funds, and other assets to carry an outcome out. Its purpose is [remediation](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm, so that the harm can be repaired.
 
 <a id="31-freezes"></a>
 #### 3.1 Freezes

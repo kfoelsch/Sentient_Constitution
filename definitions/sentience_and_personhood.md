@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **sentience and personhood** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -230,7 +232,7 @@
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
   - [Contestability](accountability_and_redress.md#defa-s16-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
   - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture), and the
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) entry.
@@ -282,22 +284,25 @@ It keeps welfare rules, species or category labels, subclass rules, and status d
 
 **Cluster members.** This cluster comprises:
 
-- [Substrate Class](sentience_and_personhood.md#substrate-class) — what an entity is made of or runs on, how it came to be, how it is built, or the form it inhabits;
-- [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) — recognition and Rights-Floor discipline that does not turn on Substrate Class;
-- [Animal Life](sentience_and_personhood.md#defp11-animal-life) — minimum cruelty / welfare floor;
-- [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) — stable communicative / habitat-priority floor above Animal Life;
-- [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) — threshold-rights treatment under material uncertainty or dispute;
-- [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) — reviewable process to determine, narrow, or restore status;
-- [Sentience-Status Adjudication Record](sentience_and_personhood.md#defp16-sentience-status-adjudication-record) — the bounded status file that process produces or updates;
-- [Sentient](sentience_and_personhood.md#defp17-sentient) — who counts as sentient, determined by Sentience Evaluation and Sentience Indicator Integrity;
-- [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) — indicator-based evaluation under uncertainty (housed under Sentient);
-- [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), as the Rights-Floor owner where sentience status is:
-  - materially uncertain;
-  - disputed;
-  - contested;
-  - narrowed;
-  - revoked; or
-  - restored.
+- **Core status categories and constraints:**
+  - [Animal Life](sentience_and_personhood.md#defp11-animal-life) — minimum cruelty / welfare floor;
+  - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) — threshold-rights treatment under material uncertainty or dispute;
+  - [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) — stable communicative / habitat-priority floor above Animal Life;
+  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) — recognition and Rights-Floor discipline that does not turn on Substrate Class;
+  - [Sentient](sentience_and_personhood.md#defp17-sentient) — who counts as sentient, determined by Sentience Evaluation and Sentience Indicator Integrity;
+  - [Substrate Class](sentience_and_personhood.md#substrate-class) — what an entity is made of or runs on, how it came to be, how it is built, or the form it inhabits.
+- **Adjudication and evaluation:**
+  - [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) — indicator-based evaluation under uncertainty (housed under Sentient);
+  - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) — reviewable process to determine, narrow, or restore status;
+  - [Sentience-Status Adjudication Record](sentience_and_personhood.md#defp16-sentience-status-adjudication-record) — the bounded status file that process produces or updates.
+- **Rights-Floor owner:**
+  - [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), as the Rights-Floor owner where sentience status is:
+    - materially uncertain;
+    - disputed;
+    - contested;
+    - narrowed;
+    - revoked; or
+    - restored.
 
 [Substrate Class](sentience_and_personhood.md#substrate-class) and [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) are cluster-level constraints. [Animal Life](sentience_and_personhood.md#defp11-animal-life), [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), and [Sentient](sentience_and_personhood.md#defp17-sentient) are housed in the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block (protection levels: Animal Life ⊂ Elevated Communicative Life where Elevated's who-test is met; Contested-Sentient Life always includes Animal Life and adds **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion, and includes Elevated only where Elevated's who-test or more-protective overlap applies; Sentient includes Contested; adjudication process beside the ladder).
 
@@ -743,7 +748,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - requiring periodic check-ins while a narrowing lasts;
         - reopening when new verified evidence appears — not only on the calendar;
         - deciding the subject count on the same evidence and review terms as status, with the burdens stated under [Subject Count](sentience_and_personhood.md#subject-count), and reopening the count when a branch elects to be distinct, reunion is abandoned, or sentients merge; and
-        - undoing wrongful calls, with [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation) for the time protection was wrongly withheld or narrowed.
+        - undoing wrongful calls, with [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) for the time protection was wrongly withheld or narrowed.
       - **Filing integrity:** A filing to confirm inclusion requires a showing of a credible indicator under [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) and [Sentience Indicator Integrity](sentience_and_personhood.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](sentience_and_personhood.md#substrate-class), product status, or a bare claim.
         - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination.
         - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
@@ -776,7 +781,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - carries a declared expected-closure timeline; and
         - is subject to mandatory periodic review under [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) ([Chapter Seventeen §3.2 Technical Forum Domains](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)) and anti-capture safeguards consistent with [System Capture](capture_and_resistance.md#defc-s102-system-capture);
       - new verified evidence triggers reopening or review, not only the periodic-review calendar;
-      - wrongful determinations remain reversible with [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation) for the interim period; and
+      - wrongful determinations remain reversible with [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) for the interim period; and
       - the process:
         - satisfies [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](../subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming); and
         - remains free of [System Capture](capture_and_resistance.md#defc-s102-system-capture) pressures on the adjudicator.

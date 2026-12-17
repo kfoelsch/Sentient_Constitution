@@ -335,7 +335,7 @@ A proposal above the threshold comes with its sponsor's own account of what it w
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-- Read with: [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity).
+- Read with: [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity).
 
 </details>
 
@@ -348,7 +348,7 @@ Each evaluation is timed to inform the decision, and the office advises without 
 - **Timing:**
   - **Before the decision:** the evaluation is published before the final decision, within the **evaluation period**, which is 60 days from the request, or 30 days for a short-form evaluation.
       - **No squeezing the time:** the governing authority may not cut that time short by delaying the request.
-      - **Published with the proposal:** the evaluation is part of what is published about the proposal under [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity).
+      - **Published with the proposal:** the evaluation is part of what is published about the proposal under [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity).
   - **Late evaluation:** if the office misses its time limit, the decision waits while the evaluation is escalated under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
       - **If the backup is also late:** the decision may go ahead, the matter escalates again, and the heavier consequences of a second miss apply.
       - **What is recorded:** the record of the decision states that no evaluation was available, and the office publishes its evaluation as soon as it is done.

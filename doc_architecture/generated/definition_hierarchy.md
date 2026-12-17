@@ -253,7 +253,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Psychological Harm | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.2 Flourishing · 3.6 Accountability | Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying |
 | Public Figure | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Public Oversight Baseline Disclosure | `subcore_03.085_band_oversight.md` | cluster_member | Flourishing | Oversight | 3.5 Oversight | Def.O1 Transparency, Auditability, and Verification |
-| Publication Integrity | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
+| Proposal Publication Integrity | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Publication Truthfulness and Recklessness Floor | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
 | Reasonably Foreseeable | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
 | Recertification | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |

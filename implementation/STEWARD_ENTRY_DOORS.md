@@ -108,7 +108,7 @@ Before taking a step on a binding act, name the seat you hold on **that act**: [
 | **3. Which instruction was followed or refused** | Refused: the cover instruction above. No competing instruction was followed. |
 | **4. Who authorized it** | Issued by Principal P (product lead). Refused by Steward S (duty-holder of record). A principal’s statement that they will take responsibility does not transfer the duty. |
 | **5. Contribution and Violation records that follow** | None opened yet. This log is not standing measurement. A later verified live failure of this case would record on the Subcore 10-D Contribution and Violation axes for both kinds of steward. |
-| **Escalate** | Opened a [Protected Reporting](../definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) channel; kept the [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) contest pathway open; did not transmit or enforce the bar; notified forum-supervision / oversight rather than returning the instruction to Principal P as sole reviewer. |
+| **Escalate** | Opened a [Protected Reporting](../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) channel; kept the [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) contest pathway open; did not transmit or enforce the bar; notified forum-supervision / oversight rather than returning the instruction to Principal P as sole reviewer. |
 
 Same sequence for an AI steward who received the same order.
 

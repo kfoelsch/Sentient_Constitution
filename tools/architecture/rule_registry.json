@@ -630,7 +630,7 @@
     {
       "id": "STRUCTURE-DENSITY-01",
       "legacy_ref": "structure density",
-      "summary": "Advisory: an unbroken list of 8 or more top-level list items (labeled or unlabeled), or of 5 or more with 25 or more list items counting sub-items, should be grouped under bold labels or category bullets with nested sub-items; a top-level item, or a sub-item at any depth, of more than 120 words should be broken up. <!-- structure-density: keep --> opts a line out. Prints findings and exits 0.",
+      "summary": "Shrink-only baseline gate (tools/architecture/baselines/structure_density.json): an unbroken list of 8 or more sibling list items (at top level or nested), or of 5 or more top-level items with 25 or more total list items, must be grouped under bold labels or category bullets with nested sub-items; a top-level item or sub-item at any depth of more than 120 words must be broken up. <!-- structure-density: keep --> opts a line out. New findings fail (exit 2); legacy entries are tracked in the shrink-only baseline.",
       "make_target": "structure-density-audit",
       "status": "advisory"
     },

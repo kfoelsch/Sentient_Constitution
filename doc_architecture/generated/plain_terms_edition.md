@@ -4510,11 +4510,11 @@ proposals have to show their work — who is affected, what might go wrong, and 
 
 [Source](../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)
 
-#### 6. Procedural Test 2 — Procedural Validity and Publication Integrity
+#### 6. Procedural Test 2 — Procedural Validity and Proposal Publication Integrity
 
 Procedural Test 2 is the "did you actually publish a real proposal with enough detail and time for **affected** **parties** to respond" test — shadow drafts and last-second rewrites that nobody can review do not pass.
 
-[Source](../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity)
+[Source](../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity)
 
 #### 7. Procedural Test 3 — Authority-Chain and Custody Validity
 

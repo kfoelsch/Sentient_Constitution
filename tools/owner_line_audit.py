@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Require a visible, binding owner line in every corpus file.
 
-Rules: **OWNER-OPENING-01** (``core_*`` files) and **NAV-IMPL-SUBFILE-01**
-(CJS, CS, CI, and CF subfiles) in ``doc_architecture.md``.
+Rules: **OWNER-OPENING-01** (``core_*`` files), **OWNER-OPENING-02**
+(pre-section-1 chapter openings), **OWNER-OPENING-03** (``definitions/*.md``
+files), and **NAV-IMPL-SUBFILE-01** (CJS, CS, CI, and CF subfiles) in
+``doc_architecture.md``.
 
 Core files (``core_*.md``)
     The first lines outside a collapsed ``<details>`` widget carry one claim:
@@ -366,12 +368,64 @@ def impl_files(root: Path) -> list[str]:
     return out
 
 
+def definition_files(root: Path) -> list[str]:
+    base = root / "definitions"
+    if not base.is_dir():
+        return []
+    return [
+        p.relative_to(root).as_posix()
+        for p in sorted(base.glob("*.md"))
+        if p.is_file() and not re.search(r" \d+\.md$", p.name)
+    ]
+
+
+DEF_OWNER_RE = re.compile(
+    r"^This file is the constitutional owner of definitions on \*\*[^*]+\*\* under "
+)
+APEX_OWNER_RE = re.compile(r"\bis the constitutional owner of\b")
+
+
+def check_definition(rel: str, text: str) -> list[str]:
+    """OWNER-OPENING-03: every definitions/*.md file must open with a visible ownership statement."""
+    vis = visible_lines(text)
+    name = Path(rel).name
+    if name.startswith("apex_"):
+        if any(APEX_OWNER_RE.search(line) for _n, line in vis):
+            return []
+        return [
+            f"{rel}: OWNER-OPENING-03: apex definition file needs a visible "
+            f"'is the constitutional owner of' statement outside collapsed widgets"
+        ]
+    stop = len(text.splitlines()) + 1
+    for number, raw in vis:
+        m = HEADING_RE.match(raw.strip())
+        if m and len(m.group(1)) >= 2:
+            stop = number
+            break
+    hit = next(((n, line) for n, line in vis if DEF_OWNER_RE.match(line.strip())), None)
+    if not hit:
+        return [
+            f"{rel}: OWNER-OPENING-03: needs a visible "
+            f"'This file is the constitutional owner of definitions on **<topic>** under [Chapter Three](...)' "
+            f"statement before the first section heading"
+        ]
+    number, _line = hit
+    if number > stop:
+        return [
+            f"{rel}:{number}: OWNER-OPENING-03: the ownership statement must come before "
+            f"the first section heading (line {stop})"
+        ]
+    return []
+
+
 def audit(root: Path) -> list[str]:
     findings: list[str] = []
     for rel in core_files(root):
         findings += check_core(rel, (root / rel).read_text(encoding="utf-8"))
     for rel in chapter_files(root):
         findings += check_pre_s1(rel, (root / rel).read_text(encoding="utf-8"))
+    for rel in definition_files(root):
+        findings += check_definition(rel, (root / rel).read_text(encoding="utf-8"))
     claims: dict[tuple[str, str | None], list[str]] = {}
     for rel in impl_files(root):
         f, keys = check_impl(rel, (root / rel).read_text(encoding="utf-8"))
@@ -400,7 +454,8 @@ def main() -> int:
             print(f"  {line}")
         return 2
     print(
-        f"PASS: owner lines — {len(core_files(root))} core files and "
+        f"PASS: owner lines — {len(core_files(root))} core files, "
+        f"{len(definition_files(root))} definition files, and "
         f"{len(impl_files(root))} implementation files each carry one visible owner line; "
         f"no chapter file has non-ownership text before section 1."
     )

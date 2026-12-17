@@ -1678,7 +1678,7 @@ Documented participation barriers count under [Chapter Two §6 Trust and Trustwo
         - [Trust Degradation and Misleading Reliance](definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance),
       - **Contest and redress:**
         - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability),
-        - [Redress and Remediation](definitions/accountability_and_redress.md#defa-s117-redress-and-remediation),
+        - [Redress and Remediation](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation),
       - **Incentives and reversibility:**
         - [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
         - [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility),

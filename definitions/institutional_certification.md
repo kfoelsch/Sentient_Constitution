@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **institutional certification** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |

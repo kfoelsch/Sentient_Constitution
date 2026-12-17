@@ -148,7 +148,7 @@ Every such change follows this chapter in full, including heightened review unde
 
 - Upstream:
   - [§4](#4-heightened-review-for-rights-affecting-changes) heightened review;
-  - [§6](#6-procedural-test-2--procedural-validity-and-publication-integrity) Procedural Test 2 and [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 and [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (stewards' duty to those the system affects);
   - [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (21.000 §4)Substantive Test 1 and who decides it.
 - Downstream: [§10](#10-provisional-effect-rule) provisional effect; [§3.3](#33-recorded-effectiveness) recorded effectiveness.
@@ -245,7 +245,7 @@ Any proposed amendment that materially affects Chapter Four Rights Floors, adjud
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) heightened review gate.
-- Downstream: [§6](#6-procedural-test-2--procedural-validity-and-publication-integrity) Procedural Test 2 publication elements; [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) traceability of definitions to results referenced in operative text.
+- Downstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 publication elements; [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) traceability of definitions to results referenced in operative text.
 - Read with: [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression compatibility as required justification content; [Subcore 7-B §4.7](subcore_07.020_public_policy_office.md#47-proposed-amendments) (*Proposed Amendments*) independent evaluation of a proposed amendment by the **Public Policy Office**.
 </details>
 
@@ -258,25 +258,25 @@ Proposed amendments must provide publicly auditable justification, including exp
 The proposer's claims are tested independently, not taken on trust:
 
 - **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1](subcore_07.020_public_policy_office.md#41-the-materiality-threshold) (*The Materiality Threshold*), or whose evaluation is asked for under Subcore 7-B §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Subcore 7-B §4.7](subcore_07.020_public_policy_office.md#47-proposed-amendments) (*Proposed Amendments*) before the adoption decision. The proposer's justification serves as the sponsor's impact statement under Subcore 7-B §5.2 (*The Sponsor's Impact Statement*).
-- **Part of the publication record:** the evaluation, the office's rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-publication-integrity).
+- **Part of the publication record:** the evaluation, the office's rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity).
 - **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty-One** or this chapter.
 
 
-<a id="6-procedural-test-2--procedural-validity-and-publication-integrity"></a>
-### 6. Procedural Test 2 — Procedural Validity and Publication Integrity
+<a id="6-procedural-test-2--procedural-validity-and-proposal-publication-integrity"></a>
+### 6. Procedural Test 2 — Procedural Validity and Proposal Publication Integrity
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§1](#validity-floor) validity-floor rule; [§5](#5-burden-of-justification-and-public-traceability) justification content.
 - Downstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) Procedural Test 3 custody; [§3.2](#32-proposal-hearing-and-comment-window) proposal and comment window.
-- Read with: [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity) (*the general test this section applies*); [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) burden and traceability requirements cited in operative text.
+- Read with: [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity) (*the general test this section applies*); [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) burden and traceability requirements cited in operative text.
 </details>
 
 <br>
 
 *In plain terms: Procedural Test 2 is the "did you actually publish a real proposal with enough detail and time for **affected** **parties** to respond" test — shadow drafts and last-second rewrites that nobody can review do not pass.*
 
-A proposed amendment is invalid unless its publication meets [Publication Integrity](definitions/accountability_and_redress.md#defa-s115-publication-integrity). For an amendment:
+A proposed amendment is invalid unless its publication meets [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity). For an amendment:
 
 - **Elements:** the publication includes the exact proposed text, the scope of the amendment, the provisions it affects, its expected impacts, the justification required by **section 5**, and the contest pathways.
 - **Response window:** the window is the amendment comment window in **section 3.2**, and a change to the wording restarts it as that subsection provides.
@@ -287,10 +287,10 @@ A proposed amendment is invalid unless its publication meets [Publication Integr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§6](#6-procedural-test-2--procedural-validity-and-publication-integrity) Procedural Test 2 publication integrity.
+- Upstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 proposal publication integrity.
 - Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L).
 - Read with:
-  - [Record Integrity](definitions/accountability_and_redress.md#defa-s116-record-integrity) and [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
+  - [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity) and [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
   - the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L) and [README.md](README.md) for edition identifiers.
   - [Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 cluster).
 </details>
@@ -299,7 +299,7 @@ A proposed amendment is invalid unless its publication meets [Publication Integr
 
 *In plain terms: Procedural Test 3 is the chain-of-custody test — if nobody can tell which text is authoritative, who approved it, or when it took effect, the amendment does not constitutionally exist as binding.*
 
-A proposed amendment is invalid unless the amendment records meet [Record Integrity](definitions/accountability_and_redress.md#defa-s116-record-integrity) and its chain of authority meets [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity). For an amendment:
+A proposed amendment is invalid unless the amendment records meet [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity) and its chain of authority meets [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity). For an amendment:
 
 - **Records:** the adoption document, edition identifier, effective date, and custodian chain are present, consistent, and reliable, measured against **section 12** (*Ratification and Adoption*) and **Corpus** custody controls;
 - **Authority:** anyone can tell which text is authoritative, who approved it, under what authority, and when it took effect.

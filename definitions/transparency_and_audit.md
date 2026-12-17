@@ -9,6 +9,8 @@
 
 <br>
 
+This file is the constitutional owner of definitions on **transparency and audit** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+
 ### Contents
 
 | ID | Definition |
@@ -32,7 +34,7 @@
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Contestability](accountability_and_redress.md#defa-s16-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing),
+  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
   - [Risk](safety_resilience_emergency.md#defc-s65-risk),
   - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
@@ -85,13 +87,16 @@ Higher-class systems and institutions (**Class A**, **B**, **C**) need more than
 
 **Cluster members.** This cluster comprises:
 
-- [Transparency](transparency_and_audit.md#defo17-transparency) — decision-relevant clarity about function, limits, and risk;
-- [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the required public disclosure floor for high-impact systems and institutions, including lawful substitutes;
-- [Risk Disclosure](transparency_and_audit.md#defo16-risk-disclosure) — communicating evaluated systemic risk to those who need it;
-- [Auditability](transparency_and_audit.md#defo11-auditability) — whether outsiders can reconstruct and check what a system or institution did, across the material times, states, and contexts that matter;
-- [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) — identify, secure, and keep materially relevant evidence reviewably available;
-- [Evaluation Completeness Constraint](transparency_and_audit.md#defo12-evaluation-completeness-constraint) — cover plausible failure, misuse, interaction, and adversarial pathways before claiming compliance; and
-- [Verifiability](transparency_and_audit.md#defo18-verifiability) — externally detect and measure behavior and effects, and independently validate what was observed under practical access, independence, proportionate burden, and stressed-condition reliability.
+- **Disclosure:**
+  - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the required public disclosure floor for high-impact systems and institutions, including lawful substitutes;
+  - [Risk Disclosure](transparency_and_audit.md#defo16-risk-disclosure) — communicating evaluated systemic risk to those who need it;
+  - [Transparency](transparency_and_audit.md#defo17-transparency) — decision-relevant clarity about function, limits, and risk.
+- **Auditability and evidence:**
+  - [Auditability](transparency_and_audit.md#defo11-auditability) — whether outsiders can reconstruct and check what a system or institution did, across the material times, states, and contexts that matter;
+  - [Evaluation Completeness Constraint](transparency_and_audit.md#defo12-evaluation-completeness-constraint) — cover plausible failure, misuse, interaction, and adversarial pathways before claiming compliance;
+  - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) — identify, secure, and keep materially relevant evidence reviewably available.
+- **Independent verification:**
+  - [Verifiability](transparency_and_audit.md#defo18-verifiability) — externally detect and measure behavior and effects, and independently validate what was observed under practical access, independence, proportionate burden, and stressed-condition reliability.
 
 **Anti-bypass.** It is non-compliant to split oversight into separate silos — such as disclosure, evidence preservation, logging, metrics, audit sampling, how easy verification is to use, and reviewer independence — so that one piece checks a box on paper while outsiders still cannot piece together what happened, challenge a claim, or get the level of assurance the risk requires. See [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
@@ -289,14 +294,14 @@ See **Anti-Segmentation Principle**.
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - Read with:
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Record Integrity](accountability_and_redress.md#defa-s116-record-integrity),
+  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity),
   - [Verifiability](transparency_and_audit.md#defo18-verifiability),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Contestability](accountability_and_redress.md#defa-s16-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation).
+  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
 
 </details>
 

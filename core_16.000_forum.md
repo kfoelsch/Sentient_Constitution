@@ -550,7 +550,7 @@ These rules cover how forum work reaches Standing Records:
     - contestable; and
     - verified under Subcores 3-A to 3-C and any required review safeguards.
   - [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) owns how verified contribution records and verified violation findings enter Standing Records.
-- A mixed-stakes case keeps its contribution, violation, designation, and standing-effect strands separable in the forum case record, as [§4.4.1 One Case Record, One Lead](#441-one-case-record-one-lead) requires.
+- A mixed-stakes case keeps its contribution, violation, anti-constitutional-misconduct designation, and standing-effect strands separable in the forum case record, as [§4.4.1 One Case Record, One Lead](#441-one-case-record-one-lead) requires.
 
 <a id="54-contests-of-certification-records"></a>
 
