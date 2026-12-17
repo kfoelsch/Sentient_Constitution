@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-17T16:00:12+00:00",
+  "generated_at": "2026-12-17T16:46:43+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2335,18 +2335,18 @@
       ]
     },
     "subcore_19.010_special_enforcement.md": {
-      "total_lines": 271,
+      "total_lines": 274,
       "sections": [
-        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":271,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":68,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Special Enforcement Exists","level":3,"line_start":69,"line_end":108,"anchor":"#2-why-special-enforcement-exists"},
-        {"header":"3. Shared Floors","level":3,"line_start":109,"line_end":181,"anchor":"#3-shared-floors"},
-        {"header":"3.1 Whether to Act","level":4,"line_start":125,"line_end":150,"anchor":"#31-whether-to-act"},
-        {"header":"3.2 How to Act","level":4,"line_start":151,"line_end":166,"anchor":"#32-how-to-act"},
-        {"header":"3.3 Checks and Care","level":4,"line_start":167,"line_end":181,"anchor":"#33-checks-and-care"},
-        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":182,"line_end":207,"anchor":"#4-money-assets-and-seizure"},
-        {"header":"5. Potential Violence and Force","level":3,"line_start":208,"line_end":246,"anchor":"#5-potential-violence-and-force"},
-        {"header":"6. Root-Cause Evaluation","level":3,"line_start":247,"line_end":271,"anchor":"#6-root-cause-evaluation"}
+        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":274,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Special Enforcement Exists","level":3,"line_start":72,"line_end":111,"anchor":"#2-why-special-enforcement-exists"},
+        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":184,"anchor":"#3-shared-floors"},
+        {"header":"3.1 Whether to Act","level":4,"line_start":128,"line_end":153,"anchor":"#31-whether-to-act"},
+        {"header":"3.2 How to Act","level":4,"line_start":154,"line_end":169,"anchor":"#32-how-to-act"},
+        {"header":"3.3 Checks and Care","level":4,"line_start":170,"line_end":184,"anchor":"#33-checks-and-care"},
+        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":185,"line_end":210,"anchor":"#4-money-assets-and-seizure"},
+        {"header":"5. Potential Violence and Force","level":3,"line_start":211,"line_end":249,"anchor":"#5-potential-violence-and-force"},
+        {"header":"6. Root-Cause Evaluation","level":3,"line_start":250,"line_end":274,"anchor":"#6-root-cause-evaluation"}
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {

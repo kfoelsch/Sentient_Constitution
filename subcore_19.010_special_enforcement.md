@@ -49,21 +49,24 @@ Subcore 19-A is the constitutional owner of **special enforcement**: the added s
 
 **Role:** Where this file sits:
 
-- It receives the steps that [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) sends here. The rest of each outcome stays under Chapter Twenty-Four.
+- It receives the steps that [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) sends here. The rest of the binding order stays under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*).
 - It adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) sections 3 to 7 and never lowers them. It adds no new kind of consequence and does not reopen any outcome.
 - Its rules are read with **Article XXIX** (*Justice After Verified Violation*), so that no step under this file becomes revenge, cruelty, or a second punishment.
-- Every step under this file applies these Chapter Two principles:
-  - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity);
-  - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality); and
-  - the [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- This file says how those principles apply when money, assets, or force are involved; it does not restate them.
+
+Every step under this file applies these principles:
+
+- [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity);
+- [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality); and
+- the [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+
+This file says how those principles apply when money, assets, or force are involved; it does not restate them.
 
 **Chapter scope:** The chapter covers:
 
 - **money and seizure:** freezing, seizing, taking, or recovering money, funds, or other assets, including protection of what a sentient needs to live and of those who depend on the party;
 - **potential violence:** any use or threat of physical force, and any carrying out of an outcome where violence is reasonably foreseeable, with de-escalation first and force only as a last resort;
 - **root-cause evaluation:** finding out why the same kind of outcome keeps going undelivered, or why refusals or stalling recur, so that the cause can be removed rather than repeated; and
-- **minimal trauma:** the design rule that runs through the other three, so that each step leaves the least lasting harm to every sentient involved that still carries the outcome out.
+- **minimal trauma:** in all three areas, carry out the binding order in the way that causes the least lasting harm to each sentient involved. This protects those who enforce the order, those it is enforced against, and others affected by it, such as dependents and bystanders.
 
 <a id="2-why-special-enforcement-exists"></a>
 ### 2. Why Special Enforcement Exists
@@ -160,7 +163,7 @@ A step is shaped around everyone it touches, may be negotiated, and leaves as li
   - **What may not:** a change to the outcome, a finding, or the Enforcement Record; giving up the protected minimum or any floor in this file; or a promise of anything the outcome does not allow. An agreement that would need any of those goes to the forum.
   - **Recording:** the talks and any agreement are entered on the Forum Case Record.
 - **Minimal trauma:**
-  - **Least lasting harm:** every step is designed, carried out, and reviewed so that it leaves the least lasting harm to every sentient involved that still carries the outcome out.
+  - **Least lasting harm:** every step is designed, carried out, and reviewed to minimize lasting harm to each sentient while still fulfilling the binding order. This protection extends to those who enforce the order, those it is enforced against, and everyone else affected.
   - **No degradation:** no step may be carried out as degradation, humiliation, spectacle, or retaliation ([Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)).
 
 <a id="33-checks-and-care"></a>
