@@ -900,7 +900,7 @@ Availability, observability, prior publication, platform possession, or technica
 - Governance and operational source (**Type G**).
 - Non-personal system and operational history (**Type H**).
 - Personal information about an identified or reasonably identifiable sentient (**Type I**).
-- Identity and verification information for sentients, systems, or institutions (**Type K**), with public and private subtypes.
+- Identity, verification, and cryptographic key material for sentients, systems, or institutions (**Type K**), with public and private subtypes.
 - Neurocognitive and internal (**Type N**).
 - Open public oversight disclosure (**Type O**).
 - Safety, security, and restricted investigation (**Type S**).

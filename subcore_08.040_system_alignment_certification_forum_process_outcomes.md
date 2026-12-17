@@ -411,7 +411,7 @@ When a forum-supervised challenge is required, internal operator review, vendor 
   - **Forums and Standing Records:**
     - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision*);
     - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- Read with: **[Subcore 4-A §8.1](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) for scheduled data-type re-evaluation, and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*) for system-class reassess triggers and SAC verification.
+- Read with: **[Subcore 4-A §8.1](subcore_04.072_data_governance_and_control.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) for scheduled data-type re-evaluation, and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*) for system-class reassess triggers and SAC verification.
 - Subsections:
   - **Gate and defects:**
     - [§4.1 Go-Live Gate](#41-go-live-gate) (with §4.1.1 and §4.1.2);

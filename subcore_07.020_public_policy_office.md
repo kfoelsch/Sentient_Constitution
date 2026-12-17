@@ -429,7 +429,7 @@ The office treats every sponsor and every aim alike:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications).
+- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).
 
 </details>
 
@@ -442,7 +442,7 @@ The office creates and publishes **open decision-making models**: the models, da
 - **What is published and how:**
   - **What is published:**
       - every model the office uses to estimate a policy's effects, costs, and distribution, with its code, documentation, and assumptions;
-      - the input data, as Type O data under [Subcore 4-A §12.3 Type O](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications); and
+      - the input data, as Type O data under [Subcore 4-A §12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications); and
       - plain-language guides, and a simple public way to run the main models without programming skills.
   - **Open to all:**
       - everything is published under an open license that lets anyone use, copy, change, and share it, for any lawful purpose, without fee;

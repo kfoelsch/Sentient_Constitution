@@ -1102,7 +1102,7 @@
     - The System Data Types Record is **material audited information**: data that auditing processes require.
     - **Rule:** the System Data Types Record states:
       - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
-      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](../subcore_04.070_data_types.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
+      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](../subcore_04.072_data_governance_and_control.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
                     - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**; and
                     - classification rationale for ambiguous or multi-type data.
                   - **Access and lifecycle controls:**

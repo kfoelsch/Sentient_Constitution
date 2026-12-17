@@ -77,6 +77,21 @@ class SubcoreCiteLabelTests(unittest.TestCase):
     def test_accepts_parenthetical_subcore_after_name(self) -> None:
         self.assertEqual(self._scan(f"The Voting Entitlement rules ([Subcore 20-C]({T20})) apply."), [])
 
+    def test_skips_links_between_parts_of_same_multifile_subcore(self) -> None:
+        labels = {
+            **LABELS,
+            "subcore_04.070_data_types.md": "Subcore 4-A",
+            "subcore_04.074_data_types_open_and_audit.md": "Subcore 4-A",
+        }
+        self.assertEqual(
+            scan_text(
+                "subcore_04.070_data_types.md",
+                "See [§12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).",
+                labels,
+            ),
+            [],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -228,7 +228,7 @@ The office works with other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
-- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications).
+- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).
 
 </details>
 
@@ -236,7 +236,7 @@ The office works with other bodies as follows:
 
 *In plain terms: every solicitation, scoring formula, winning bid, change order, beneficial owner, and quality rating is public; only narrow trade secrets and personal data stay protected; and any bidder or sentient can challenge an unfair award or score.*
 
-**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow verified proprietary technical methods submitted in a bid are protected as **Type F** (*Confidential Business and Functional Information*) without ever hiding price, ownership, hazards, or performance outcomes, and any personal data of individual sentients stays **Type I** (*Personal Data*).
+**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications), solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow verified proprietary technical methods submitted in a bid are protected as **Type F** (*Confidential Business and Functional Information*) without ever hiding price, ownership, hazards, or performance outcomes, and any personal data of individual sentients stays **Type I** (*Personal Data*).
 
 **Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions* and [Subcore 20-A §3.1](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section)) covering total public contracting volume by materiality tier, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, integrity referrals, and the results of independent audits.
 
