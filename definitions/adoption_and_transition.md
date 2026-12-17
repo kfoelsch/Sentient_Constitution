@@ -241,7 +241,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 - Read with:
   - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
@@ -280,7 +280,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - **Secondary measure:**
     - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
 
     **Secondary assessment:** alongside the primary assessment, test whether:
     - affected stakeholders could challenge the Adoption Transition gate decision; and
@@ -309,7 +309,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - **what must pass:**
     - [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
   - **how it scales and can be reversed:**
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
     - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility)
@@ -350,7 +350,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
   - **Secondary measure:**
     - [Auditability](transparency_and_audit.md#defo11-auditability)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 
     **Secondary assessment:** alongside the primary assessment, test whether:

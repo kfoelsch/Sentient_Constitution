@@ -140,7 +140,7 @@ Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the s
     - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*transfer, consolidation, and anti-self-judging*); Timeliness measurement family (*Timely Resolution and anti-delay discipline*);
   - **Tetrad and contest:**
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness**;
-    - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability).
+    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability).
 - Downstream:
   - **Outcomes and record:**
     - [§4](#4-certification-outcomes) (*outcomes and the go-live gate*);
@@ -237,7 +237,7 @@ Technical Forums supply the technical component findings for the System Certific
 
 - Lead official constitutional alignment certification and ongoing alignment validation, unless Chapter Sixteen assigns a different primary stake;
 - Use technical-forum standards where they materially apply; and
-- Refer, send for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s111-freeze) (pause) component questions that belong to other forum families, as [§3.2 Supervisory Sequence](#32-supervisory-sequence) requires.
+- Refer, send for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) (pause) component questions that belong to other forum families, as [§3.2 Supervisory Sequence](#32-supervisory-sequence) requires.
 
 <a id="314-environment-forums"></a>
 
@@ -339,7 +339,7 @@ The **contestability chain** is how affected parties can challenge a System Cert
 There are four paths, which [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) names for the System Certification Record. The paths are:
 
 1. **Published record challenge path:** Affected parties may challenge a System Certification Record's content, scope, classification assumptions, evidence reliance, outcome, reliance limits, or supervisory integrity. See [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification). For a system not yet operating, this step opens with the outcome (see [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens)).
-2. **Component forum path:** A challenge confined to one component finding goes to the forum family with jurisdiction over that component. The lead forum may [freeze](definitions/accountability_and_redress.md#defa-s111-freeze) reliance on the challenged component while timely review is pending.
+2. **Component forum path:** A challenge confined to one component finding goes to the forum family with jurisdiction over that component. The lead forum may [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) reliance on the challenged component while timely review is pending.
 3. **Lead-integrity path:** A challenge about how the lead forum ran the process goes under the integrity and anti-self-judging rules of [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases). That includes:
    - **Capture, secrecy, and self-review:**
      - capture;
@@ -814,7 +814,7 @@ These are the effects of a denial or revocation under [§4.4 Denial and Revocati
 - **Referral and standing:**
   - **Referral:** the lead forum refers the matter to the forum that has jurisdiction over the type of certification problem identified. This file decides none of what that forum decides.
     - **To the forum over a named sentient:** where the certification finding rests on a sentient's use of the system to carry out a violation, the lead forum refers the facts to the forum with jurisdiction over that sentient.
-    - **To a lock or an Interim Hold:** for a verified finding of violation, the matter goes to the standing lock that [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) provides for it. Where only the grounds for an [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) are met, it goes to an Interim Hold under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+    - **To a lock or an Interim Hold:** for a verified finding of violation, the matter goes to the standing lock that [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) provides for it. Where only the grounds for an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) are met, it goes to an Interim Hold under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
   - **Standing:** a denial or revocation does not itself change anyone's standing. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) alone decide that. The facts behind it can feed a violation Standing Record, but only through [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its [Subcore 8-F §6.3 Verified-Input Gate](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate):
     - Denial or revocation for concealment or fraudulent evidence may supply that input. So may revocation for a material violation of a certification condition or for operation outside certified scope.
     - A finding of willing and not able supplies none.

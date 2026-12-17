@@ -1157,7 +1157,7 @@ The principles and defects in [§6](#6-rights-floor-and-domain-evaluations) (*Ri
         - [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency),
         - [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in),
       - **Contest and audit:**
-        - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability),
+        - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability),
         - [Transparency](definitions/transparency_and_audit.md#defo17-transparency),
         - [Auditability](definitions/transparency_and_audit.md#defo11-auditability),
       - **Pressure, materiality, and dependency:**
@@ -1677,8 +1677,8 @@ Documented participation barriers count under [Chapter Two §6 Trust and Trustwo
         - [Trust](definitions/stewardship_and_trust.md#defc41-trust),
         - [Trust Degradation and Misleading Reliance](definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance),
       - **Contest and redress:**
-        - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability),
-        - [Redress and Remediation](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation),
+        - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability),
+        - [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
       - **Incentives and reversibility:**
         - [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
         - [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility),

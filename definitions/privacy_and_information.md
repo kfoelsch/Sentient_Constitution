@@ -421,10 +421,10 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the shared information environment still supports plural, contestable access to survival- and rights-relevant understanding.
 
-    **Primary assessment:** Treat info-sphere effects as systemic where propagation, concentration, dependency, or single-point mediation is material. Assess alignment with [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Transparency](transparency_and_audit.md#defo17-transparency), and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    **Primary assessment:** Treat info-sphere effects as systemic where propagation, concentration, dependency, or single-point mediation is material. Assess alignment with [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Transparency](transparency_and_audit.md#defo17-transparency), and [Contestability](accountability_and_redress.md#defa-s17-contestability).
 <a id="info-sphere-c"></a>
 - **What must hold**
-  - **Primary failure:** material monopolization, [capture](capture_and_resistance.md#defc-s102-system-capture), or degradation of mediation that forecloses plural, [contestable](accountability_and_redress.md#defa-s16-contestability) access to survival- or rights-relevant understanding, where such conduct lacks justification under Chapter Two and Chapter Four.
+  - **Primary failure:** material monopolization, [capture](capture_and_resistance.md#defc-s102-system-capture), or degradation of mediation that forecloses plural, [contestable](accountability_and_redress.md#defa-s17-contestability) access to survival- or rights-relevant understanding, where such conduct lacks justification under Chapter Two and Chapter Four.
 
 ---
 

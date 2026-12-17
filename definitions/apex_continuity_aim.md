@@ -106,7 +106,7 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
   - **Primary failure:** Non-compliant when:
     - **the aim is used as an excuse:**
       - **Continuity** is used to put off fixes indefinitely; or
-      - ordinary "keep the lights on" talk is used to block [Contestability](accountability_and_redress.md#defa-s16-contestability) or [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution);
+      - ordinary "keep the lights on" talk is used to block [Contestability](accountability_and_redress.md#defa-s17-contestability) or [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution);
     - **stability is only on the surface:**
       - "stability" is treated as compliant when it rests on hidden risk dumping, irreversible harm, or ecological burdens shifted onto others; or
       - near-term outputs go up while participation, oversight, accountability, or timeliness fall below what [material stake](../core_00.000_preamble.md#material-stake) requires ([Chapter Two §9 Shared-System Capacity](../core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity)); or

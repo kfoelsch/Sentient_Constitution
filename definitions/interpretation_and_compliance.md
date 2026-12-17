@@ -160,7 +160,7 @@ This file is the constitutional owner of definitions on **interpretation and com
   - keeping it reviewable:
     - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation);
     - [Auditability](transparency_and_audit.md#defo11-auditability);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -279,7 +279,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Auditability](transparency_and_audit.md#defo11-auditability), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -296,7 +296,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
       - **some requirements no framing may bypass:**
         - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
         - **checks:**
-          - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+          - [Contestability](accountability_and_redress.md#defa-s17-contestability)
           - [Auditability](transparency_and_audit.md#defo11-auditability)
           - [Accountability](apex_accountability_leg.md#accountability)
         - **independence:** functional independence and separation of duties.

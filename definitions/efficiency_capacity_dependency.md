@@ -128,7 +128,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - the Chapter Four Rights Floor.
   - **Oversight and review:**
     - audit;
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); or
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); or
     - retrospective-review obligations.
 
 **Evaluation measure.** Where magnitude assessment is material, [Lifespan Equivalent Unit (LEQU)](sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) may serve as one potential calibration measure for evaluating the scale of productive capacity contribution, burden reduction achievement, or efficiency gains in constitutional-outcome terms.
@@ -198,7 +198,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - burden sustained by institutional inertia, tradition, or preference alone; and
     - burden functioning as a pretextual barrier to:
       - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability); or
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability); or
       - participation.
 
     **Who carries the work:** Compare what the system handles with what each affected sentient must do before and after the change. Include work transferred to other sentients, including unpaid helpers. Account separately for the materials, infrastructure, and energy used. A transfer alone does not establish a reduction in [Avoidable Burden](#defc-s21-avoidable-burden).
@@ -232,7 +232,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - removal of unnecessary steps.
   - **Secondary failure:** burden functioning as a pretextual barrier — where a less-burdensome option would preserve the same outcomes — to:
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); or
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); or
     - participation.
   - **Tertiary failure:**
     - incentives that reward burden creation or maintenance contrary to [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment) and Chapter Two §19.1 (*Alignment Requirement*); or
@@ -259,7 +259,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
   - Harm and challenge:
     - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection); and
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability).
   - Safety and truth:
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint); and
     - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
@@ -300,11 +300,11 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
       - [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
     - Harm and review:
       - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection); and
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
     **Secondary assessment:** When evaluating the primary trace, distinguish burden reduction from:
     - Rights-Floor erosion;
-    - reductions in proportionate audit or [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - reductions in proportionate audit or [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) framed as efficiency.
 <a id="burden-reduction-duty-constitutional-c"></a>
 - **What must hold**
@@ -315,7 +315,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - Chapter Two §15 (*Stewardship in Depth*) tradeoff compliance.
   - **Secondary failure:** weakening the following to lower burden, or labeling such narrowing as burden reduction:
     - audit;
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); or
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); or
     - retrospective-review obligations.
 
 ---

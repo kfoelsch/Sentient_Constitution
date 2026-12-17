@@ -268,7 +268,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
   - **review standards:**
     - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
     - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
   - **scale and uncertainty:**
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance); and
     - [Materiality under Uncertainty](materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty).
@@ -294,7 +294,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
       - **heightened scrutiny:**
         - the actor seeking to act, continue, or expand must show that the requirements are met;
         - [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) are applied more strictly: safer alternatives that would still achieve the legitimate purpose must have been genuinely considered, and any limit must be narrowly tailored to the harm addressed;
-        - review is independent of the actor, and the decision is published with its reasons and open to challenge under [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+        - review is independent of the actor, and the decision is published with its reasons and open to challenge under [Contestability](accountability_and_redress.md#defa-s17-contestability); and
         - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly;
         <a id="highest-scrutiny"></a>
       - **highest scrutiny**, everything heightened scrutiny requires, plus:
@@ -325,7 +325,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
   - **Secondary measure:**
     - [Necessity](harm_and_proportionality.md#defa-i6-necessity)
     - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
 
     **Secondary assessment:** read those measures at the stricter setting this entry requires. Passing ordinary review does not show that heightened or highest scrutiny is passed.
 <a id="heightened-scrutiny-c"></a>

@@ -32,7 +32,7 @@ This file is the constitutional owner of definitions on **transparency and audit
 - Chapter Two basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
   - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -118,7 +118,7 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg;
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Verifiability](transparency_and_audit.md#defo18-verifiability),
@@ -151,7 +151,7 @@ See **Anti-Segmentation Principle**.
     - **use it here to ask:** whether outsiders can reconstruct and check what the system or institution did across the material times, states, and contexts, including whether claimed compliance rests on real capability and not on paper alone.
 
     **Primary assessment:**
-    - **where it must work:** across the relevant conditions and [Stakeholders](collective_choice_and_association.md#defp-s61-stakeholder), including the conditions that matter for [Contestability](accountability_and_redress.md#defa-s16-contestability) and [Oversight](apex_oversight_leg.md#oversight-constitutional);
+    - **where it must work:** across the relevant conditions and [Stakeholders](collective_choice_and_association.md#defp-s61-stakeholder), including the conditions that matter for [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Oversight](apex_oversight_leg.md#oversight-constitutional);
     - **what to look for:** material failures, [Risk](safety_resilience_emergency.md#defc-s65-risk), and constitutional misalignment, across:
       - [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries);
       - operating states; and
@@ -164,7 +164,7 @@ See **Anti-Segmentation Principle**.
   - **Secondary measure:**
     - [Verifiability](transparency_and_audit.md#defo18-verifiability)
     - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - **use them here to ask:** whether auditability failed even though some audit channel exists on paper.
 
     **Secondary assessment:** alongside the primary assessment:
@@ -195,7 +195,7 @@ See **Anti-Segmentation Principle**.
       - **what is in the system:** components, dependencies, and actors;
       - **when and where:** conditions, states, and contexts; or
       - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions); or
-    - claims of supremacy or compliance made while suppressing [Contestability](accountability_and_redress.md#defa-s16-contestability) or defeating auditable verification.
+    - claims of supremacy or compliance made while suppressing [Contestability](accountability_and_redress.md#defa-s17-contestability) or defeating auditable verification.
   - **Tertiary failure:** treating audit sampling, or "the metric looks fine", as decisive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) can reasonably be seen.
 
 ---
@@ -294,14 +294,14 @@ See **Anti-Segmentation Principle**.
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - Read with:
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity),
+  - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity),
   - [Verifiability](transparency_and_audit.md#defo18-verifiability),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
   - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -404,7 +404,7 @@ See **Anti-Segmentation Principle**.
   - [Subcore 9-F §3.2 Transparency and Auditability of the Institutional Certification Record](../subcore_09.060_institutional_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-institutional-certification-record); and
   - [Subcore 20-A — Governance Disclosure](../subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure) (*Governance Disclosure Report*).
 - Read with:
-  - **Oversight and accountability:** [Transparency](transparency_and_audit.md#defo17-transparency), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Auditability](transparency_and_audit.md#defo11-auditability), [Risk Disclosure](transparency_and_audit.md#defo16-risk-disclosure), and [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance);
+  - **Oversight and accountability:** [Transparency](transparency_and_audit.md#defo17-transparency), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Auditability](transparency_and_audit.md#defo11-auditability), [Risk Disclosure](transparency_and_audit.md#defo16-risk-disclosure), and [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance);
   - **Charters, boundaries, and records:** [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries), [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification), [System Certification Record](system_certification.md#defc-s82-system-certification-record), [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record), [System Classification Record](system_certification.md#defc-s83-system-classification-record), and [System Data Types Record](system_certification.md#defc-s84-system-data-types-record);
   - **Data typing and standing boundary:** [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) (**Type O**); [Chapter Thirteen §3.3 Public Notice of Violation Findings](../core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings).
 
@@ -468,11 +468,11 @@ See **Anti-Segmentation Principle**.
       - how it is doing: operational status, material risks, performance, and failures;
       - how it is run: governance and audit outcomes; and
       - its effects and alignment: stakeholder effects and constitutional compliance;
-    - **substitutes that work:** lawful substitutes still support meaningful accountability and [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - **substitutes that work:** lawful substitutes still support meaningful accountability and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - **free online:** the floor is freely available online wherever lawful publication infrastructure exists.
   - **Secondary measure:**
     - [Transparency](transparency_and_audit.md#defo17-transparency)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Risk Disclosure](transparency_and_audit.md#defo16-risk-disclosure)
@@ -512,7 +512,7 @@ See **Anti-Segmentation Principle**.
   - **Institutional certification:** [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation); [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents) (*findings on the Institutional Certification Record — not a separate named risk-disclosure record*).
 - Read with:
   - **Risk and safety:** [Risk Evaluation](safety_resilience_emergency.md#defc-s66-risk-evaluation), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
-  - **Oversight and challenge:** [Transparency](transparency_and_audit.md#defo17-transparency), [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity);
+  - **Oversight and challenge:** [Transparency](transparency_and_audit.md#defo17-transparency), [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity);
   - **Certification:** [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification), [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification), and [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record).
 
 </details>
@@ -544,7 +544,7 @@ See **Anti-Segmentation Principle**.
   - **Secondary measure:**
     - [Risk Evaluation](safety_resilience_emergency.md#defc-s66-risk-evaluation)
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity)
     - **use them here to ask:** whether disclosure failed even though some wording about risk is on file.
 
@@ -574,7 +574,7 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity),
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure),
   - [Risk Disclosure](transparency_and_audit.md#defo16-risk-disclosure),
@@ -593,7 +593,7 @@ See **Anti-Segmentation Principle**.
     - **Rule:**
       - **limits still apply:** legitimate safety and security limits still apply, consistent with [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity) and [Chapter Two §12.2 Epistemic Disclosure Constraints](../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
       - **free to the public:** wherever [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) applies and a material system, institution, forum process, or similar governed domain can lawfully publish online, its baseline transparency disclosure must be free to the public at the access level its system class or institution class requires, not behind a paywall or open only to insiders; and
-      - **substitutes when raw material is protected:** if publishing the raw material would violate lawful protections, the owner must still publish online the strongest public substitute reasonably possible, without gutting accountability or [Contestability](accountability_and_redress.md#defa-s16-contestability), such as:
+      - **substitutes when raw material is protected:** if publishing the raw material would violate lawful protections, the owner must still publish online the strongest public substitute reasonably possible, without gutting accountability or [Contestability](accountability_and_redress.md#defa-s17-contestability), such as:
         - aggregation;
         - de-identification;
         - summary disclosure;
@@ -659,7 +659,7 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
   - [Feasibility](harm_and_proportionality.md#defa-i3-feasibility),
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), and
@@ -709,7 +709,7 @@ See **Anti-Segmentation Principle**.
   - **Tertiary measure:**
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact)
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint)
     - **use them here to ask:** whether verification fails even though its methods are documented on paper.
 
@@ -723,7 +723,7 @@ See **Anti-Segmentation Principle**.
 <a id="verifiability-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - too little detectability from outside, so that [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s16-contestability), or independent validation is defeated;
+    - too little detectability from outside, so that [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s17-contestability), or independent validation is defeated;
     - claims that cannot be verified, under [Auditability](transparency_and_audit.md#defo11-auditability), [Transparency](transparency_and_audit.md#defo17-transparency), or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); or
     - the operator's or institution's own word used as proof of behavior that should be detectable from outside and validated independently.
   - **Secondary failure:** verification that:
@@ -731,7 +731,7 @@ See **Anti-Segmentation Principle**.
     - **cannot be used:** affected parties or authorized reviewers cannot practically reach or complete it, or an independent qualified reviewer cannot repeat it with the required evidence and access;
     - **is the wrong size:** its burden is excessive for low impact, or token for high impact; or
     - **breaks under pressure:** becomes unreliable under [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable) operating, degraded, scaled, or adversarial conditions.
-  - **Tertiary failure:** a verification channel that exists on paper while [Contestability](accountability_and_redress.md#defa-s16-contestability), or another condition in the Rule, is missing in practice.
+  - **Tertiary failure:** a verification channel that exists on paper while [Contestability](accountability_and_redress.md#defa-s17-contestability), or another condition in the Rule, is missing in practice.
 
 ---
 

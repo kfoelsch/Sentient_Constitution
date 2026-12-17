@@ -154,7 +154,7 @@ This file is the constitutional owner of definitions on **institutional certific
   - [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification),
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record),
   - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), and
   - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map).

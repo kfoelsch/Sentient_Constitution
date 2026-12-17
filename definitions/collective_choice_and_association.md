@@ -302,7 +302,7 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
   - [Competency Clearance](standing.md#defa33-competency-clearance),
   - [Risk](safety_resilience_emergency.md#defc-s65-risk),
   - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
@@ -473,7 +473,7 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
   - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight);
   - [Governance](governance_architecture.md#defa-s43-governance);
   - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer);
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability);
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 </details>
 
@@ -505,13 +505,13 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether stakeholder status tracks who is materially touched — not unilateral operator lists that shut sentients out without contestability.
 
     **Primary assessment:** Use transparent, reasonable criteria.
-    - Do not let the system itself decide who is not a stakeholder and shut them out with no outside [Contestability](accountability_and_redress.md#defa-s16-contestability), when Chapter Four or governance safeguards require that contest.
+    - Do not let the system itself decide who is not a stakeholder and shut them out with no outside [Contestability](accountability_and_redress.md#defa-s17-contestability), when Chapter Four or governance safeguards require that contest.
 <a id="stakeholder-c"></a>
 - **What must hold**
   - **Primary failure:** denying stakeholder standing or associated protections to an entity that satisfies the ontological scope, where:
     - rights attach; and
     - the denial lacks justification under applicable articles and definitions, including:
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability);
       - [Constitutional Community](community_and_fairness.md#defp-i2-constitutional-community); and
       - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact).
 
@@ -536,7 +536,7 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
   - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight);
   - [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice);
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 </details>
 
 <br>
@@ -592,7 +592,7 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
     - Required justification tests:
       - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
       - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
       - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation).
 <a id="stakeholder-participation-weight-c"></a>
 <a id="stakeholder-weight-c"></a>
@@ -745,7 +745,7 @@ See **Anti-Segmentation Principle**.
       verify plural and appropriately independent evaluation rather than:
       - sole-authority lock-in; or
       - unchallengeable interpretation lock-in.
-    - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](accountability_and_redress.md#defa-s16-contestability) when any of the following arises:
+    - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](accountability_and_redress.md#defa-s17-contestability) when any of the following arises:
       - results turned out meaningfully different from what was expected;
       - important new evidence comes to light; or
       - the process itself is shown to have been defective.

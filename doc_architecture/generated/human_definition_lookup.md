@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **337** registry terms carry a source gloss.
+Coverage: **0** of **338** registry terms carry a source gloss.
 
 ## Start here
 
@@ -25,7 +25,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | standing | *(open the source; no heading gloss)* | [standing](../../definitions/standing.md#defa312-standing-record) |
 | sentience | *(open the source; no heading gloss)* | [sentience](../../definitions/sentience_and_personhood.md#defp17-sentient) |
 | certification | *(open the source; no heading gloss)* | [certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) |
-| Contestability | *(open the source; no heading gloss)* | [Contestability](../../definitions/accountability_and_redress.md#defa-s16-contestability) |
+| Contestability | *(open the source; no heading gloss)* | [Contestability](../../definitions/accountability_and_redress.md#defa-s17-contestability) |
 | Auditability | *(open the source; no heading gloss)* | [Auditability](../../definitions/transparency_and_audit.md#defo11-auditability) |
 | independent review | *(open the source; no heading gloss)* | [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) |
 
@@ -57,6 +57,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Autonomous Lethal System | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa42-autonomous-lethal-system) |
 | Avoidable Burden | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) |
 | Best-Interest Standard | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp31-best-interest-standard) |
+| Binding Order | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s14-binding-order) |
 | Binding Stakeholder Choice — Decision-Resolution Requirements | *(no plain-terms gloss in source)* | [Source](../../definitions/collective_choice_and_association.md#defp21-binding-stakeholder-choice--decision-resolution-requirements) |
 | Bodily-Maintenance Access | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defc-s71-bodily-maintenance-access) |
 | Burden-Reduction Duty | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) |
@@ -73,11 +74,11 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Charter Role Map | *(no plain-terms gloss in source)* | [Source](../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) |
 | Chartered Party | *(no plain-terms gloss in source)* | [Source](../../definitions/systems_institutions_charters.md#defc-s93-chartered-party) |
 | Cited System | *(no plain-terms gloss in source)* | [Source](../../definitions/systems_institutions_charters.md#defc-i11-cited-system) |
-| Class Repair Window | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s14-class-repair-window) |
+| Class Repair Window | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s15-class-repair-window) |
 | Classification-Scaled Governance | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) |
 | Clean Recertification | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i12-clean-recertification) |
 | Coercion and Manipulation | *(no plain-terms gloss in source)* | [Source](../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) |
-| Collective Accountability Failure | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s15-collective-accountability-failure) |
+| Collective Accountability Failure | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) |
 | Collective Harm Boundary | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa12-collective-harm-boundary) |
 | Collective Organization | *(no plain-terms gloss in source)* | [Source](../../definitions/collective_choice_and_association.md#defp-s23-collective-organization) |
 | Combatant / Non-Combatant Distinction | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa43-combatant--non-combatant-distinction) |
@@ -100,7 +101,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Constitutional Library | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa22-constitutional-library) |
 | Constitutional Tetrad | *(no plain-terms gloss in source)* | [Source](../../core_00.000_preamble.md#constitutional-tetrad) |
 | Contest Seat | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s31-contest-seat) |
-| Contestability | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s16-contestability) |
+| Contestability | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s17-contestability) |
 | Contested-Sentient Life | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp12-contested-sentient-life) |
 | Contingent Claim | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defa-s61-contingent-claim) |
 | Continuity | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#continuity) |
@@ -121,7 +122,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Distributed Understanding | *(no plain-terms gloss in source)* | [Source](../../definitions/stewardship_and_trust.md#defc31-distributed-understanding) |
 | Documented Legitimacy Mechanism | *(no plain-terms gloss in source)* | [Source](../../definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) |
 | Domain-Specific Materiality | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
-| Due Process | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s17-due-process) |
+| Due Process | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s18-due-process) |
 | Duty to Resist | *(no plain-terms gloss in source)* | [Source](../../definitions/capture_and_resistance.md#defa-i2-duty-to-resist) |
 | Ecological Footprint | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) |
 | Ecological Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity) |
@@ -130,7 +131,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Elevated Communicative Life | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) |
 | Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency) |
 | Emergency Pre-Deliberation Action (Binding Collective Choice) | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) |
-| Enforcement Record | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s18-enforcement-record) |
+| Enforcement Record | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s19-enforcement-record) |
 | Environmental Preconditions | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) |
 | Epistemic Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo21-epistemic-integrity) |
 | Essential Record | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa24-essential-record) |
@@ -144,9 +145,9 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Family and Care Relationships | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp-s42-family-and-care-relationships) |
 | Feasibility | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa-i3-feasibility) |
 | Flourishing (principle layer) | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#flourishing) |
-| Force Majeure | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s19-force-majeure) |
+| Force Majeure | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s110-force-majeure) |
 | Foreseeability | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo22-foreseeability) |
-| Formation Check | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s110-formation-check) |
+| Formation Check | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s111-formation-check) |
 | Forum Case Record | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa25-forum-case-record) |
 | Forum Family, Constitutional | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa26-forum-family-constitutional) |
 | Forum Family, Environment | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa27-forum-family-environment) |
@@ -156,7 +157,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Forum Family, Technical | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa211-forum-family-technical) |
 | Foundational Constitutional Choice | *(no plain-terms gloss in source)* | [Source](../../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) |
 | Freedom (Bounded Agency) | *(no plain-terms gloss in source)* | [Source](../../definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency) |
-| Freeze | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s111-freeze) |
+| Freeze | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s112-freeze) |
 | Fresh Review | *(no plain-terms gloss in source)* | [Source](../../definitions/reopening_and_review.md#defc-i15-fresh-review) |
 | Full Certification | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i16-full-certification) |
 | Fullest Protective Effect | *(no plain-terms gloss in source)* | [Source](../../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) |
@@ -200,7 +201,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Integrity Trigger | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s45-integrity-trigger) |
 | Interested Party | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s46-interested-party) |
 | Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) |
-| Interim Hold | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s112-interim-hold) |
+| Interim Hold | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s113-interim-hold) |
 | Interim Protection | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-i25-interim-protection) |
 | Irreversible Deprivation Measure | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure) |
 | Irreversible Harm | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa16-irreversible-harm) |
@@ -226,14 +227,14 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Materially Binding Act | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s33-materially-binding-act) |
 | Materially Binding Act Record | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s34-materially-binding-act-record) |
 | Meaningful Agency | *(no plain-terms gloss in source)* | [Source](../../definitions/agency_consent_expression.md#defp-s14-meaningful-agency) |
-| Merits Determination | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s113-merits-determination) |
+| Merits Determination | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s114-merits-determination) |
 | Minority | *(no plain-terms gloss in source)* | [Source](../../definitions/community_and_fairness.md#defp-i7-minority) |
 | Misaligned Reward Correction | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction) |
 | Misalignment Detection | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection) |
 | Movement and Relocation | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation) |
 | Natural Systems Standing | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) |
 | Necessity | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa-i6-necessity) |
-| Negligence | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s114-negligence) |
+| Negligence | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s115-negligence) |
 | New Material Authority | *(no plain-terms gloss in source)* | [Source](../../definitions/reopening_and_review.md#defc-i28-new-material-authority) |
 | No-Bypass | *(no plain-terms gloss in source)* | [Source](../../definitions/interpretation_and_compliance.md#defi-i10-no-bypass) |
 | Non-Compliance | *(no plain-terms gloss in source)* | [Source](../../definitions/interpretation_and_compliance.md#defi-i11-non-compliance) |
@@ -242,7 +243,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Non-Separation | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp-s44-non-separation) |
 | Non-Statelessness | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) |
 | Notification Urgency | *(no plain-terms gloss in source)* | [Source](../../definitions/timing_and_urgency.md#defc-i29-notification-urgency) |
-| Obstruction | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s115-obstruction) |
+| Obstruction | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s116-obstruction) |
 | Occupancy Continuity | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) |
 | One-System Evaluation | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i30-one-system-evaluation) |
 | One-Way Statistics Rule | *(no plain-terms gloss in source)* | [Source](../../definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) |
@@ -268,7 +269,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Promptly | *(no plain-terms gloss in source)* | [Source](../../definitions/timing_and_urgency.md#defc-i34-promptly) |
 | Proportionality | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa-i7-proportionality) |
 | Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) |
-| Proposal Publication Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity) |
+| Proposal Publication Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) |
 | Protected Characteristic Proxying and Disparate Impact | *(no plain-terms gloss in source)* | [Source](../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) |
 | Protected Characteristics | *(no plain-terms gloss in source)* | [Source](../../definitions/community_and_fairness.md#defp-s33-protected-characteristics) |
 | Protected Data and Internal-State Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) |
@@ -286,19 +287,19 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Recertification | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i36-recertification) |
 | Recognized Sentient | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) |
 | Record Custodian | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s36-record-custodian) |
-| Record Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s117-record-integrity) |
+| Record Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s118-record-integrity) |
 | Record Seat | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s37-record-seat) |
 | Record-Opening Authority | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s38-record-opening-authority) |
-| Redress and Remediation | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) |
+| Redress and Remediation | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) |
 | Refuge from Non-Compliance | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) |
 | Reliance Limits | *(no plain-terms gloss in source)* | [Source](../../definitions/reopening_and_review.md#defc-i37-reliance-limits) |
-| Remediation Readiness | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s119-remediation-readiness) |
-| Remedy System | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s120-remedy-system) |
+| Remediation Readiness | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s120-remediation-readiness) |
+| Remedy System | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s121-remedy-system) |
 | Reopened Review | *(no plain-terms gloss in source)* | [Source](../../definitions/reopening_and_review.md#defc-i38-reopened-review) |
 | Reopening Trigger | *(no plain-terms gloss in source)* | [Source](../../definitions/reopening_and_review.md#defc-i39-reopening-trigger) |
 | Reproductive Autonomy | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp-s46-reproductive-autonomy) |
 | Residual Risk / Misalignment | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment) |
-| Restorative Justice | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s121-restorative-justice) |
+| Restorative Justice | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s122-restorative-justice) |
 | Reversibility | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s64-reversibility) |
 | Review and Correction Duty | *(no plain-terms gloss in source)* | [Source](../../definitions/stewardship_and_trust.md#defc34-review-and-correction-duty) |
 | Review Case | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa215-review-case) |
@@ -349,7 +350,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Systemic Lock-In | *(no plain-terms gloss in source)* | [Source](../../definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) |
 | Systemic Materiality | *(no plain-terms gloss in source)* | [Source](../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality) |
 | Tier Window | *(no plain-terms gloss in source)* | [Source](../../definitions/timing_and_urgency.md#defc-i41-tier-window) |
-| Timely Resolution | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) |
+| Timely Resolution | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s123-timely-resolution) |
 | Training-Data Use | *(no plain-terms gloss in source)* | [Source](../../definitions/labor_and_economic_floor.md#defc17-training-data-use) |
 | Transparency | *(no plain-terms gloss in source)* | [Source](../../definitions/transparency_and_audit.md#defo17-transparency) |
 | Trust | *(no plain-terms gloss in source)* | [Source](../../definitions/stewardship_and_trust.md#defc41-trust) |
@@ -357,7 +358,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Trustworthiness | *(no plain-terms gloss in source)* | [Source](../../definitions/stewardship_and_trust.md#defc43-trustworthiness) |
 | Truth (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) |
 | Two Constitutional Aims | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#two-constitutional-aims) |
-| Under Challenge | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s123-under-challenge) |
+| Under Challenge | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s124-under-challenge) |
 | Unified Incident | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa314-unified-incident) |
 | Unified Incident Record | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa315-unified-incident-record) |
 | Urgent Protection | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-i42-urgent-protection) |

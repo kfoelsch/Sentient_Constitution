@@ -35,35 +35,36 @@ This file is the constitutional owner of definitions on **accountability and red
 - **Core accountability and process:** <!-- structure-density: keep -->
   - [Accountability](apex_accountability_leg.md#accountability) — attribution of responsibility.
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) — formal dispute-resolution pathways.
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability) — ability to challenge and seek remedy.
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process) — fair and reviewable process for materially rights-affecting decisions and outcomes.
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability) — ability to challenge and seek remedy.
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process) — fair and reviewable process for materially rights-affecting decisions and outcomes.
+  - [Formation Check](accountability_and_redress.md#defa-s111-formation-check) — verified standing and authenticity checks for covered office-holders.
 - **Attribution and record integrity:**
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action) — materially relevant action traceable to identifiable responsible actors.
   - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — attribution chains resistant to obscuring, ambiguity, tampering, and repudiation.
-  - [Proposal Publication Integrity](accountability_and_redress.md#defa-s116-proposal-publication-integrity) — a proposal for a binding act published complete, specific, on the official record path, and in time for those affected to answer before the decision.
-  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) — official records that stay attributable, versioned, preserved, reconstructable, reachable, and independent of the sentient or system whose act they record.
+  - [Proposal Publication Integrity](accountability_and_redress.md#defa-s117-proposal-publication-integrity) — a proposal for a binding act published complete, specific, on the official record path, and in time for those affected to answer before the decision.
+  - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) — official records that stay attributable, versioned, preserved, reconstructable, reachable, and independent of the sentient or system whose act they record.
 - **Decisions, interim controls, and enforcement:**
-  - [Enforcement Record](accountability_and_redress.md#defa-s18-enforcement-record) — a forum's written authorization for a special-enforcement step, naming the material facts it rests on.
-  - [Formation Check](accountability_and_redress.md#defa-s110-formation-check) — verified standing and authenticity checks for covered office-holders.
-  - [Freeze](accountability_and_redress.md#defa-s111-freeze) — temporary pause or reliance-limit orders pending further review.
-  - [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold) — a narrow, time-bound limit on one named sentient's use of one named authority, on specific verified facts.
-  - [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination) — binding substantive dispositions in those dispute-resolution pathways.
-  - [Under Challenge](accountability_and_redress.md#defa-s123-under-challenge) — the status an official record carries while a challenge to it is open; it keeps the official record in view and pauses nothing without an order.
+  - [Binding Order](accountability_and_redress.md#defa-s14-binding-order) — a formal, binding directive requiring a named sentient, system, or institution to act or stop acting.
+  - [Enforcement Record](accountability_and_redress.md#defa-s19-enforcement-record) — a forum's written authorization for a special-enforcement step, naming the material facts it rests on.
+  - [Freeze](accountability_and_redress.md#defa-s112-freeze) — temporary pause or reliance-limit orders pending further review.
+  - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold) — a narrow, time-bound limit on one named sentient's use of one named authority, on specific verified facts.
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) — binding substantive dispositions in those dispute-resolution pathways.
+  - [Under Challenge](accountability_and_redress.md#defa-s124-under-challenge) — the status an official record carries while a challenge to it is open; it keeps the official record in view and pauses nothing without an order.
 - **Failure modes and disruption:**
   - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) — named form of System Capture addressing outcome-determination mechanisms.
-  - [Collective Accountability Failure](accountability_and_redress.md#defa-s15-collective-accountability-failure) — care failures under diffused or collective responsibility.
-  - [Force Majeure](accountability_and_redress.md#defa-s19-force-majeure) — exceptional external disruptions.
-  - [Negligence](accountability_and_redress.md#defa-s114-negligence) — reasonably avoidable failures of care that produce material harm.
-  - [Obstruction](accountability_and_redress.md#defa-s115-obstruction) — verifiable, knowing sabotage of due diligence or interference with safeguards, evidence, audit, review, or enforcement.
+  - [Collective Accountability Failure](accountability_and_redress.md#defa-s16-collective-accountability-failure) — care failures under diffused or collective responsibility.
+  - [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure) — exceptional external disruptions.
+  - [Negligence](accountability_and_redress.md#defa-s115-negligence) — reasonably avoidable failures of care that produce material harm.
+  - [Obstruction](accountability_and_redress.md#defa-s116-obstruction) — verifiable, knowing sabotage of due diligence or interference with safeguards, evidence, audit, review, or enforcement.
 - **Redress and remedy systems:**
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) — acknowledgment and proportionate correction.
-  - [Remediation Readiness](accountability_and_redress.md#defa-s119-remediation-readiness) — evidence-based finding on willingness and capacity to correct.
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) — acknowledgment and proportionate correction.
+  - [Remediation Readiness](accountability_and_redress.md#defa-s120-remediation-readiness) — evidence-based finding on willingness and capacity to correct.
   - [Remedy System](accountability_and_redress.md#remedy-system) — the lasting capacity that makes those dispute-resolution pathways work.
-  - [Restorative Justice](accountability_and_redress.md#defa-s121-restorative-justice) — restorative priority where required.
+  - [Restorative Justice](accountability_and_redress.md#defa-s122-restorative-justice) — restorative priority where required.
 - **Timeliness and repair clocks:**
-  - [Class Repair Window](accountability_and_redress.md#defa-s14-class-repair-window) — answering and fixing a broken constitutional process on the clock of the responsible party's class.
+  - [Class Repair Window](accountability_and_redress.md#defa-s15-class-repair-window) — answering and fixing a broken constitutional process on the clock of the responsible party's class.
   - [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) — principle-layer responsiveness across the coordination lifecycle.
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — resolution within materiality-scaled windows.
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — resolution within materiality-scaled windows.
 
 *Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on the member definitions listed above.
 
@@ -86,11 +87,11 @@ This file is the constitutional owner of definitions on **accountability and red
 - Read with:
   - [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways) where remediation, restorative posture, remedy-system capacity, or negligence-linked correction are materially implicated; the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process),
-  - [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process),
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 - Read with: owner layers in [core_16.000_forum.md](../core_16.000_forum.md), [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*), [CI-16.205](../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*), and [CI-19.210](../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 
 </details>
@@ -104,12 +105,12 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Covers:** Impartial, accessible dispute-resolution pathways for reviewing and resolving claims that systems or actors violated rights or constitutional requirements.
     - **Rule:** Dispute-resolution pathways for constitutional or rights claims must:
       - be impartial and practically accessible;
-      - produce timely, reasoned outcomes consistent with [Due Process](accountability_and_redress.md#defa-s17-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); and
-      - provide remedies proportionate to the findings under [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+      - produce timely, reasoned outcomes consistent with [Due Process](accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); and
+      - provide remedies proportionate to the findings under [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
     - **Not a defense:** Informal negotiation does not by itself constitute adjudication.
   - **Adjudicator:** <a id="adjudicator"></a> An `adjudicator` is a sentient, panel member, judicial officer, or equivalent authorized decision-maker with lawful authority to:
     - decide contested claims;
-    - issue [Merits Determinations](accountability_and_redress.md#defa-s113-merits-determination);
+    - issue [Merits Determinations](accountability_and_redress.md#defa-s114-merits-determination);
     - grant or deny relief; or
     - make binding procedural decisions in an adjudicative matter.
 
@@ -120,8 +121,8 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to assess whether dispute-resolution pathways are answerable and timely.
 
     **Primary assessment:**
-    - Apply [Due Process](accountability_and_redress.md#defa-s17-due-process), [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination), [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and resistance to [System Capture](capture_and_resistance.md#defc-s102-system-capture).
-    - Requirements for access, review, restoration, and timely resolution are governed here, in [Due Process](#defa-s17-due-process), [Timely Resolution](#defa-s122-timely-resolution), **Article XVII-B** (*Right to Redress and Remedy*), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
+    - Apply [Due Process](accountability_and_redress.md#defa-s18-due-process), [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination), [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and resistance to [System Capture](capture_and_resistance.md#defc-s102-system-capture).
+    - Requirements for access, review, restoration, and timely resolution are governed here, in [Due Process](#defa-s18-due-process), [Timely Resolution](#defa-s123-timely-resolution), **Article XVII-B** (*Right to Redress and Remedy*), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
     - Designated incorporated governance, institutional, and forum texts may set owner-layer procedures, but they must not narrow this definition.
 <a id="adjudication-and-dispute-resolution-constitutional-c"></a>
 - **What must hold**
@@ -153,9 +154,9 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 - Read with: [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) (2.040 §15.4) (*the principle that the act makes its own Act Record*).
 - Read with: [CS-20.305 §10 inspectable attributable action](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed crews; not a Standing-Record substitute*).
 
@@ -183,7 +184,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Survives handoffs:** check whether attribution holds across delegation, layered architectures, proxy operation, vendor chains, and time-separated workflows;
     - **Complete Act Record:** check whether the Act Record identifies who acted, under what authority, and with what materially relevant effect; and
     - **Usable in practice:** check whether the trace works for review, challenge, and remedy rather than merely existing on paper.
-  - **Secondary measure:** [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Transparency](transparency_and_audit.md#defo17-transparency), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — related checks showing when an action still cannot be traced in practice, even if a basic log or name field exists on paper.
+  - **Secondary measure:** [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Transparency](transparency_and_audit.md#defo17-transparency), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — related checks showing when an action still cannot be traced in practice, even if a basic log or name field exists on paper.
 
     **Secondary assessment:** While checking the main trail, look for whether missing or hard-to-reach logs, hidden handoffs, or vague ownership make it impossible to tell who was actually responsible.
 <a id="attributable-action-constitutional-c"></a>
@@ -211,9 +212,9 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action),
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity),
+  - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 - Read with: [CS-20.305 §10 inspectable attributable action](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed crews; internals are not a standing-measurement exemption*).
 
@@ -234,7 +235,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether the attribution chain remains answerable and reviewable in practice.
 
     **Primary assessment:** Evaluate whether responsibility can be obscured by role fragmentation, handoffs, proxy actors, undocumented overrides, layered ownership, or inaccessible records; whether the chain can be audited without dependence on self-serving operator claims alone; and whether tampering, repudiation, or retained ambiguity would defeat reliable attribution.
-  - **Secondary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s16-contestability) — co-measures that expose symbolic attribution that does not function under review.
+  - **Secondary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures that expose symbolic attribution that does not function under review.
 
     **Secondary assessment:** When operators rely on nominal identity fields, nominal logs, or contractual role labels, distinguish real attribution integrity from paper-only traceability.
 <a id="attribution-integrity-constitutional-c"></a>
@@ -245,9 +246,61 @@ This file is the constitutional owner of definitions on **accountability and red
 ---
 
 
+<a id="binding-order"></a>
+
+#### Def.A-S1.4 Binding Order
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Chapter Nineteen §3 What Must Be Carried Out, and From When](../core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when) (19.000 §3) (*what counts as a binding order and when it takes effect*).
+- Cluster component: [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Read with:
+  - [Enforcement Record](accountability_and_redress.md#defa-s19-enforcement-record),
+  - [Freeze](accountability_and_redress.md#defa-s112-freeze),
+  - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold),
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution).
+
+</details>
+
+<br>
+
+*In plain terms: a formal, binding instruction from a forum, the standing pipeline, or a certification process that requires a specific sentient, system, or institution to act or stop acting — such as a final standing effect, a remedy order, a standing lock, a forum interim or emergency order, or a binding certification requirement. Recommendations, advisory opinions, and informal requests are not binding orders.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** Any formal, binding directive issued under lawful constitutional authority that requires a named sentient, system, or institution to act or stop acting:
+      - **Standing and violation directives:**
+        - a final standing effect ([Chapter Thirteen §3 Final Standing Effect](../core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
+        - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction)); or
+        - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement)); and
+      - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
+    - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Nineteen](../core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*), and takes effect from its stated or final date unless paused by a [Freeze](accountability_and_redress.md#defa-s112-freeze).
+    - **Not a defense:** Filing a challenge, appeal, or secondary review does not suspend a binding order without a forum-ordered [Freeze](accountability_and_redress.md#defa-s112-freeze), and a missing enforcement-body assignment does not excuse compliance in the meantime.
+  - **Out of scope:** advisory opinions, non-binding recommendations, informal requests, or purely internal case-management notes that do not direct a sentient, system, or institution to act or stop acting.
+<a id="binding-order-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to test whether binding directives are lawfully issued, clearly assigned, and carried out on time without exceeding their terms.
+
+    **Primary assessment:**
+    - **Lawful issuance and clarity:** check that the issuing body held lawful authority and that the binding order names the bound party, the required action or restraint, the responsible enforcement body, and the time limit;
+    - **Timely delivery:** verify that the binding order was carried out within its window under [Chapter Nineteen §5 Time Limits and Missed Deadlines](../core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) and was not stalled or evaded; and
+    - **Bounded execution:** verify that enforcement stopped at the terms of the binding order and ended when the order completed or lifted ([Chapter Nineteen §7 Delivered as Found, and No Further](../core_19.000_enforcement.md#7-delivered-as-found-and-no-further)).
+<a id="binding-order-c"></a>
+- **What must hold**
+  - **Primary failure:** It is non-compliant to:
+    - ignore, stall, or evade a binding order;
+    - issue or enforce a directive as a binding order without lawful constitutional authority; or
+    - carry out a binding order wider, longer, or more harshly than its terms allow.
+
+---
+
+
 <a id="class-repair-window"></a>
 
-#### Def.A-S1.4 Class Repair Window
+#### Def.A-S1.5 Class Repair Window
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -256,7 +309,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - Upstream: [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) (*applies the timeliness leg to the repair of constitutional processes*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 - Cluster component: none.
 - Read with:
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution),
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier),
   - [Intake Target](timing_and_urgency.md#defc-i24-intake-target), and
   - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map).
@@ -282,7 +335,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - any breakdown for which a more specific rule sets its own time limit; and
     - the specific day or hour time limits themselves (the actual numbers for each tier are set in [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), not in this definition).
   - **Depends on:**
-    - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution)
+    - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution)
     - [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier)
   - The rule is stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.
 <a id="class-repair-window-a"></a>
@@ -303,7 +356,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="collective-accountability-failure"></a>
 
-#### Def.A-S1.5 Collective Accountability Failure
+#### Def.A-S1.6 Collective Accountability Failure
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -315,9 +368,9 @@ This file is the constitutional owner of definitions on **accountability and red
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](apex_accountability_leg.md#accountability),
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -347,18 +400,18 @@ This file is the constitutional owner of definitions on **accountability and red
     - command and dependency structure; and
     - documented response pathways.
 
-    Check whether actors reasonably used [Contestability](accountability_and_redress.md#defa-s16-contestability), protected reporting, challenge rights, and [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) when they faced unlawful or unconstitutional directives.
+    Check whether actors reasonably used [Contestability](accountability_and_redress.md#defa-s17-contestability), protected reporting, challenge rights, and [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) when they faced unlawful or unconstitutional directives.
 <a id="collective-accountability-failure-c"></a>
 - **What must hold**
   - **Primary failure:** Using hierarchy, collective process, or divided responsibility to excuse materially enabling or failing to resist a constitutional violation. A collective-failure label with no real effect in the situation being evaluated is also non-compliant.
-  - **Secondary failure:** Actors with meaningful capacity fail to proportionately resist, contest, document, or escalate unlawful directives when [Accountability](apex_accountability_leg.md#accountability) and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) are materially implicated.
+  - **Secondary failure:** Actors with meaningful capacity fail to proportionately resist, contest, document, or escalate unlawful directives when [Accountability](apex_accountability_leg.md#accountability) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) are materially implicated.
 
 ---
 
 
 <a id="contestability"></a>
 
-#### Def.A-S1.6 Contestability
+#### Def.A-S1.7 Contestability
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -373,8 +426,8 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
-  - [Proposal Publication Integrity](accountability_and_redress.md#defa-s116-proposal-publication-integrity) (*being able to answer a proposal before it is decided*), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Proposal Publication Integrity](accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*being able to answer a proposal before it is decided*), and
   - [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](../subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A §4.1).
 - Downstream: [Chapter Twenty-Two §8 Procedural Test 4](../core_22.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (22.000 §8) (*a proposed amendment*).
 
@@ -386,7 +439,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The practical ability of affected parties to challenge system behavior or decisions, obtain review, seek correction, and use working remedy pathways to [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation). It includes:
+    - **Covers:** The practical ability of affected parties to challenge system behavior or decisions, obtain review, seek correction, and use working remedy pathways to [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation). It includes:
       - **No waiver as the price of taking part:** access to a process, service, or participation is never conditioned on giving up a right to challenge, to audit, or to standing that this Constitution protects;
       - **Independent review where required:** where a rule requires review by someone independent of the decision-maker, that review takes place and is not skipped, suppressed, or reduced to a formality.
     - **Rule:** Provide practical challenge, review, correction, and remedy pathways for affected parties.
@@ -397,15 +450,15 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — checks whether affected parties have a practical way to challenge a system or decision, obtain review, and seek correction.
 
     **Primary assessment:** Check that challenge mechanisms work, are accessible, can be [audited](transparency_and_audit.md#defo11-auditability), and are [trustworthy](stewardship_and_trust.md#defc43-trustworthiness).
-  - **Secondary measure:** [Accountability](apex_accountability_leg.md#accountability), [Auditability](transparency_and_audit.md#defo11-auditability), [Transparency](transparency_and_audit.md#defo17-transparency), and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) — related checks showing when the right to challenge fails in practice, even if appeal buttons or forms exist on paper.
+  - **Secondary measure:** [Accountability](apex_accountability_leg.md#accountability), [Auditability](transparency_and_audit.md#defo11-auditability), [Transparency](transparency_and_audit.md#defo17-transparency), and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) — related checks showing when the right to challenge fails in practice, even if appeal buttons or forms exist on paper.
 
-    **Secondary assessment:** While checking the challenge process, look for whether weak [Accountability](apex_accountability_leg.md#accountability) or missing [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) leaves a challenge with no real effect.
+    **Secondary assessment:** While checking the challenge process, look for whether weak [Accountability](apex_accountability_leg.md#accountability) or missing [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) leaves a challenge with no real effect.
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where nominal access, utilization, or completion metrics substitute for functional review and correction.
 
     **Tertiary assessment:** When operators rely on challenge or review counts, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence). Separate lasting Contestability from symbolic participation.
 <a id="contestability-c"></a>
 - **What must hold**
-  - **Primary failure:** The system lacks working ways to challenge, review, and correct decisions that are strong enough to support [Accountability](apex_accountability_leg.md#accountability) and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation). A challenge or review option that exists only as a label or paperwork and has no real effect in the situation being evaluated is also non-compliant.
+  - **Primary failure:** The system lacks working ways to challenge, review, and correct decisions that are strong enough to support [Accountability](apex_accountability_leg.md#accountability) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation). A challenge or review option that exists only as a label or paperwork and has no real effect in the situation being evaluated is also non-compliant.
   - **Secondary failure:** any of these conditions applies
     - Challenge pathways exist on paper, but [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), capture, or access interference makes them unusable
     - taking part is conditioned on waiving a protected right to challenge, audit, or standing
@@ -418,7 +471,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="due-process"></a>
 <a id="due-process-constitutional"></a>
 
-#### Def.A-S1.7 Due Process
+#### Def.A-S1.8 Due Process
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -428,12 +481,12 @@ This file is the constitutional owner of definitions on **accountability and red
 - Cluster component: [the dependent cluster *Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](apex_accountability_leg.md#accountability).
 - Read with:
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution),
-  - [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination),
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
   - [Accountability](apex_accountability_leg.md#accountability), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -454,7 +507,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to assess whether rights-affecting decisions follow a fair process and avoid harmful delay.
 
-    **Primary assessment:** Read with [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), and [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination). Judge whether the process works, not whether it merely has the right form. The following are not Due Process:
+    **Primary assessment:** Read with [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), and [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination). Judge whether the process works, not whether it merely has the right form. The following are not Due Process:
     - symbolic consultation;
     - inaccessible records; or
     - delay that defeats review.
@@ -477,7 +530,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="enforcement-record"></a>
 
-#### Def.A-S1.8 Enforcement Record
+#### Def.A-S1.9 Enforcement Record
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -487,10 +540,10 @@ This file is the constitutional owner of definitions on **accountability and red
 - Cluster component: none.
 - Read with:
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
-  - [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold),
+  - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -515,7 +568,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Not a defense:** An unwritten authorization does not establish an Enforcement Record.
   - **Out of scope:**
     - the outcome and findings it carries out, which the merits decision sets;
-    - an [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold), which limits an authority while facts are still being verified; and
+    - an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which limits an authority while facts are still being verified; and
     - the floors for each step, which [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states —
     those sit under their own homes, not under this entry.
   - A challenge goes to the Standing Record it rests on, under [Chapter Sixteen §5.5 Contests of Standing Records](../core_16.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step.
@@ -542,7 +595,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="force-majeure"></a>
 <a id="force-majeure-constitutional"></a>
 
-#### Def.A-S1.9 Force Majeure
+#### Def.A-S1.10 Force Majeure
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -556,9 +609,9 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](apex_accountability_leg.md#accountability),
   - [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency),
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -584,14 +637,14 @@ This file is the constitutional owner of definitions on **accountability and red
     **Primary assessment:** Satisfy every requirement in [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency) and the [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](apex_accountability_leg.md#accountability). During acute uncertainty, some duties may be temporarily limited, but the following must resume when conditions stabilize:
     - [Truth](truth_and_publication.md#defo28-truth-constitutional-constraint)-related reporting;
     - attribution;
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - later audit.
 
     Procedural emergency controls remain in [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="force-majeure-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - treat Force Majeure as a permanent waiver of [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Contestability](accountability_and_redress.md#defa-s16-contestability), or audit;
+    - treat Force Majeure as a permanent waiver of [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Contestability](accountability_and_redress.md#defa-s17-contestability), or audit;
     - apply a Force Majeure label to a self-caused, reasonably controllable, or insufficiently prepared-for condition;
     - use a Force Majeure label with no real effect in the situation being evaluated; or
     - call foreseeable risks unforeseeable without the [Foreseeability](truth_and_publication.md#defo22-foreseeability) analysis.
@@ -601,14 +654,14 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="formation-check"></a>
 
-#### Def.A-S1.10 Formation Check
+#### Def.A-S1.11 Formation Check
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7) (*covered offices, standing and authenticity checks, and staff safeguards*).
 - Forum test: [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 7).
-- Read with: [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*), [Material Control Line](governance_architecture.md#defa-s48-material-control-line), and [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold).
+- Read with: [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*), [Material Control Line](governance_architecture.md#defa-s48-material-control-line), and [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold).
 
 </details>
 
@@ -639,7 +692,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="freeze"></a>
 
-#### Def.A-S1.11 Freeze
+#### Def.A-S1.12 Freeze
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -650,10 +703,10 @@ This file is the constitutional owner of definitions on **accountability and red
   - [**CF-16.420**](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) and
   - **CF-16.465** (*Standard records, forms, and evidence artifacts*).
 - Read with:
-  - [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution),
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
@@ -673,12 +726,12 @@ This file is the constitutional owner of definitions on **accountability and red
       - hold a component question for later referral; or
       - postpone a certification or similar final outcome.
 
-      A Freeze targets a process or outcome and controls timing or sequence until its named condition is met (unlike an [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold), which targets a sentient's role or authority on a hard lapse clock). Its underlying review remains subject to **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) so a condition cannot stall indefinitely. A Freeze never decides the main issue; any binding decision on the main issue must be issued separately as a [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination) by a sentient or body with lawful authority to make it.
+      A Freeze targets a process or outcome and controls timing or sequence until its named condition is met (unlike an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which targets a sentient's role or authority on a hard lapse clock). Its underlying review remains subject to **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) so a condition cannot stall indefinitely. A Freeze never decides the main issue; any binding decision on the main issue must be issued separately as a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) by a sentient or body with lawful authority to make it.
     - **Rule:** Use a documented, condition-bound order naming the review, referral, or required finding that ends it to pause or limit a specific process, action, reliance, or outcome.
     - **Not a defense:** Silence or an ordinary calendar pause does not constitute a Freeze.
   - **Out of scope:**
     - ordinary scheduling breaks, routine waiting periods, or informal delays that are not a formal, written Freeze order; and
-    - an [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold), which limits a named sentient's role, authority, gated pathway, or matter on a clock-limited lapse date.
+    - an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which limits a named sentient's role, authority, gated pathway, or matter on a clock-limited lapse date.
 <a id="freeze-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
@@ -694,15 +747,15 @@ This file is the constitutional owner of definitions on **accountability and red
     - prevent irreversible dependence; or
     - allow required component review.
 
-    Separate a Freeze from a final decision, informal delay, or silence treated as approval. When substantive issues are ready, issue a separate [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination); do not hide merits outcomes inside the Freeze. Read [Contestability](accountability_and_redress.md#defa-s16-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) for challenge and review timing.
+    Separate a Freeze from a final decision, informal delay, or silence treated as approval. When substantive issues are ready, issue a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination); do not hide merits outcomes inside the Freeze. Read [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) for challenge and review timing.
 <a id="freeze-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - use informal delay or silence instead of a documented Freeze when one is required;
     - keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
-    - block [Contestability](accountability_and_redress.md#defa-s16-contestability) or required component review;
+    - block [Contestability](accountability_and_redress.md#defa-s17-contestability) or required component review;
     - treat a Freeze as final approval or a merits decision;
-    - label a [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination) as a Freeze;
+    - label a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) as a Freeze;
     - include merits outcomes without a separate merits ruling; or
     - refuse to lift or narrow a Freeze after review is complete or the stated grounds for the Freeze no longer hold.
 
@@ -713,7 +766,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="interim-hold"></a>
 
-#### Def.A-S1.12 Interim Hold
+#### Def.A-S1.13 Interim Hold
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -728,16 +781,16 @@ This file is the constitutional owner of definitions on **accountability and red
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
   - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
-  - [Freeze](accountability_and_redress.md#defa-s111-freeze),
+  - [Freeze](accountability_and_redress.md#defa-s112-freeze),
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Standing Record](standing.md#defa312-standing-record),
-  - [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination),
+  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -754,12 +807,12 @@ This file is the constitutional owner of definitions on **accountability and red
       - require escrow or separate holding of the contested weight, funds, or keys; or
       - restrain the exercise of the named role or authority.
 
-      An Interim Hold targets a named sentient's role, authority, or gated pathway and is **clock-bound by design** — it expires automatically on its lapse date unless actively renewed on fresh review (unlike a [Freeze](accountability_and_redress.md#defa-s111-freeze), which is condition-bound and pauses a process or outcome). It never decides the merits.
+      An Interim Hold targets a named sentient's role, authority, or gated pathway and is **clock-bound by design** — it expires automatically on its lapse date unless actively renewed on fresh review (unlike a [Freeze](accountability_and_redress.md#defa-s112-freeze), which is condition-bound and pauses a process or outcome). It never decides the merits.
     - **Rule:** A forum with jurisdiction may limit a named sentient’s named role, authority, gated pathway, or matter only under the Interim Hold criteria listed here.
     - **Not a defense:** A general restriction does not establish a properly bounded Interim Hold.
   - **Out of scope:**
     - A [Standing Lock](standing.md#defa311-standing-lock), which attaches only to a verified violation finding.
-    - A [Freeze](accountability_and_redress.md#defa-s111-freeze), which is condition-bound and pauses a process, action, reliance, or outcome until a named review or finding finishes rather than limiting a sentient's role or authority on a hard clock.
+    - A [Freeze](accountability_and_redress.md#defa-s112-freeze), which is condition-bound and pauses a process, action, reliance, or outcome until a named review or finding finishes rather than limiting a sentient's role or authority on a hard clock.
     - An emergency measure under Chapter Twenty-Two §5.1 Emergency measures and continuation burden, taken by a containment seat.
     - Liberty restriction, separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole body, and seizure of general property.
 <a id="interim-hold-a"></a>
@@ -796,7 +849,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="merits-determination"></a>
 
-#### Def.A-S1.13 Merits Determination
+#### Def.A-S1.14 Merits Determination
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -804,7 +857,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - Downstream: [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*primary-stakes routing and lawfully constituted merits panels*); **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*).
 - Read with:
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), the
   - [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*numeric Violation Axis slot assignment from verified impact*),
   - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
@@ -829,12 +882,12 @@ This file is the constitutional owner of definitions on **accountability and red
   - It does not include decisions that govern only:
     - **Intake and forum setup:** dispute-resolution pathway integrity, panel formation, or routing;
     - **Oversight and evidence:** monitoring or evidence preservation; and
-    - **Case management:** coordination, sequencing, or other procedural housekeeping — including [Freezes](accountability_and_redress.md#defa-s111-freeze).
+    - **Case management:** coordination, sequencing, or other procedural housekeeping — including [Freezes](accountability_and_redress.md#defa-s112-freeze).
   - **How a Merits Determination relates to Violation Axis slots and anti-constitutional-misconduct designations:**
     - **Violation Axis slot (impact measurement):** assigning a numeric Violation Axis slot (1–9) under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) measures verified impact; it does not replace the forum's authority to decide the merits.
     - **Anti-constitutional-misconduct designation (slots 7–9):** [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*) decides only whether a qualifying slot 7, 8, or 9 Standing Record carries that anti-constitutional-misconduct designation.
     - **Boundary:** neither step replaces ordinary forum authority to decide the merits, and neither is merely a procedural or routing order.
-  - **Out of scope:** procedural housekeeping, routing, scheduling, monitoring, evidence preservation, or a [Freeze](accountability_and_redress.md#defa-s111-freeze) — none of which settle liability, entitlement, validity, mandate, remedy, or a comparable rights-affecting disposition.
+  - **Out of scope:** procedural housekeeping, routing, scheduling, monitoring, evidence preservation, or a [Freeze](accountability_and_redress.md#defa-s112-freeze) — none of which settle liability, entitlement, validity, mandate, remedy, or a comparable rights-affecting disposition.
 <a id="merits-determination-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
@@ -846,7 +899,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - preserves the current position; or
     - coordinates review.
 
-    A [Freeze](accountability_and_redress.md#defa-s111-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s113-merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
+    A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
 <a id="merits-determination-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -861,7 +914,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="negligence"></a>
 
-#### Def.A-S1.14 Negligence
+#### Def.A-S1.15 Negligence
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -873,7 +926,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Foreseeability](truth_and_publication.md#defo22-foreseeability),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
   - [Harm](harm_and_proportionality.md#defa15-harm), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -924,7 +977,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="obstruction"></a>
 
-#### Def.A-S1.15 Obstruction
+#### Def.A-S1.16 Obstruction
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -936,10 +989,10 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - Read with:
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Negligence](accountability_and_redress.md#defa-s114-negligence),
+  - [Negligence](accountability_and_redress.md#defa-s115-negligence),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Protected Reporting Retaliation and Access Interference](accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
@@ -960,13 +1013,13 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Not a defense:** Calling active interference a process disagreement, routing sabotage through subordinates or automated tools, or claiming that no harm has surfaced yet does not excuse Obstruction.
   - **Out of scope:**
     - good-faith error, ordinary disagreement, or lawful assertion of privacy, security, or procedural rights;
-    - passive or reasonably avoidable failures of care without active interference, which sit under [Negligence](accountability_and_redress.md#defa-s114-negligence); and
+    - passive or reasonably avoidable failures of care without active interference, which sit under [Negligence](accountability_and_redress.md#defa-s115-negligence); and
     - structural bias in resolution pathways without active interference conduct, which sits under [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways).
 <a id="obstruction-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — checks whether actors actively interfered with due diligence, safeguards, evidence, review, or enforcement.
 
-    **Primary assessment:** Examine verifiable audit logs, tampered or withheld official records, disabled controls, blocked access, or documented interference; separate active sabotage or concealment from [Negligence](accountability_and_redress.md#defa-s114-negligence) or good-faith error; and evaluate whether the actor used an assigned role or authority to defeat oversight.
+    **Primary assessment:** Examine verifiable audit logs, tampered or withheld official records, disabled controls, blocked access, or documented interference; separate active sabotage or concealment from [Negligence](accountability_and_redress.md#defa-s115-negligence) or good-faith error; and evaluate whether the actor used an assigned role or authority to defeat oversight.
 <a id="obstruction-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -981,7 +1034,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="proposal-publication-integrity"></a>
 <a id="proposal-publication-integrity-constitutional"></a>
 
-#### Def.A-S1.16 Proposal Publication Integrity
+#### Def.A-S1.17 Proposal Publication Integrity
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -991,9 +1044,9 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*an evaluation published before the decision*); and
   - any other process that decides a proposed [materially binding act](governance_architecture.md#defa-s33-materially-binding-act) after a public response.
 - Read with:
-  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) (*the official record after the decision*),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process),
+  - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) (*the official record after the decision*),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Subcore 3-C](../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) traceability, and
   - [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
@@ -1013,7 +1066,7 @@ This file is the constitutional owner of definitions on **accountability and red
         - **Process-specific additions:** any extra elements the owning process requires (for an amendment, the justification in [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
       - **Specific:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
       - **Timely:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality; the window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
-      - **On the official record path:** it is published on the [official record path](accountability_and_redress.md#defa-s117-record-integrity) the decision will rest on, and kept under [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
+      - **On the official record path:** it is published on the [official record path](accountability_and_redress.md#defa-s118-record-integrity) the decision will rest on, and kept under [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
       - **Current:** every later change to the proposal is published as a dated, recorded change. A material change restarts the response window from its date, unless the owning process sets a shorter window for the change that still allows a real answer.
     - **Rule:** Where the deciding process is open to public or affected-party response, publish materially binding proposals so those parties can understand and respond before decision.
     - **Not a defense:** A short notice cannot omit the exact text, recorded changes, or response route.
@@ -1021,13 +1074,13 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Out of scope:**
     - **Merits and deciding authority:** whether the proposal is right on the merits, who may decide it, and how responses are weighed — those stay with the owning process;
     - **Initial emergency measures:** emergency measures follow their own rules ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), though Proposal Publication Integrity applies in full to any decision to continue them or make them permanent; and
-    - **Protected withheld material:** material withheld under privacy, safety, or security rules is described rather than shown, as [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) provides for the view of an official record.
+    - **Protected withheld material:** material withheld under privacy, safety, or security rules is described rather than shown, as [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) provides for the view of an official record.
 <a id="proposal-publication-integrity-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — used together to test whether those affected could know and answer the proposal before it was decided.
 
     **Primary assessment:** Compare what was decided with what was published, and when. Check that every element was published, that the text decided matches a published version, that each change was recorded with its date, and that the response window ran in full from the last material change. Ask whether an affected reader could have told from the publication alone what would change for them.
-  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s16-contestability), [Transparency](transparency_and_audit.md#defo17-transparency), and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — co-measures that expose notice that exists on paper only.
+  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s17-contestability), [Transparency](transparency_and_audit.md#defo17-transparency), and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — co-measures that expose notice that exists on paper only.
 
     **Secondary assessment:** Tell real notice from paper notice: a publication buried where those affected cannot find it, a summary that hides the operative text, a window that runs over a period when response is impractical, or a stream of small changes that together change the proposal without restarting the window.
 <a id="proposal-publication-integrity-constitutional-c"></a>
@@ -1041,7 +1094,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="record-integrity"></a>
 <a id="record-integrity-constitutional"></a>
 
-#### Def.A-S1.17 Record Integrity
+#### Def.A-S1.18 Record Integrity
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1063,8 +1116,8 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
-  - [Proposal Publication Integrity](accountability_and_redress.md#defa-s116-proposal-publication-integrity) (*the proposal before the decision*), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Proposal Publication Integrity](accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*the proposal before the decision*), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -1118,7 +1171,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Independent reconstruction:** ask whether a reviewer who is not the operator can rebuild, from the official record and its links alone, what was decided, by whom, on what evidence, and what changed between versions;
     - **Custody, trace, and version checks:** check who can enter or change the official record, whether a change leaves a visible trace, whether prior versions are kept and reachable, whether custody is clear, and whether the official record is tamper-evident where feasible; and
     - **Materiality and class scaling:** read the answer against the materiality of the act and, for a System, its class.
-  - **Secondary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s16-contestability) — co-measures that expose integrity that exists on paper only.
+  - **Secondary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures that expose integrity that exists on paper only.
 
     **Secondary assessment:** Tell real integrity from paper-only integrity — look for:
     - **Untraced edits:** a log that can be edited without leaving a visible trace;
@@ -1136,7 +1189,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="redress-and-remediation"></a>
 <a id="redress-and-remediation-constitutional"></a>
 
-#### Def.A-S1.18 Redress and Remediation
+#### Def.A-S1.19 Redress and Remediation
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1144,7 +1197,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - Cluster component: [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)
 - Read with:
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
@@ -1167,7 +1220,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Apply [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). Check whether remediation is:
+    **Primary assessment:** Apply [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). Check whether remediation is:
     - fake;
     - inaccessible;
     - underfunded;
@@ -1177,7 +1230,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What must hold**
   - **Primary failure:** It is non-compliant to withhold functional redress when Chapter Four or binding norms require it. Symbolic responses, punishment-only outcomes, inaccessible remedy channels, or a redress, remediation, or resolution label that leaves the problem unsolved cannot replace effective remediation, especially when they defeat:
     - [Accountability](apex_accountability_leg.md#accountability);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); or
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); or
     - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
 
 ---
@@ -1185,7 +1238,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="remediation-readiness"></a>
 
-#### Def.A-S1.19 Remediation Readiness
+#### Def.A-S1.20 Remediation Readiness
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1193,9 +1246,9 @@ This file is the constitutional owner of definitions on **accountability and red
 - Canonical owner: [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) (systems); [Subcore 9-D §4.4](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) (institutions).
 - Forum routing: [Chapter Seventeen §3.5 Constitutional alignment certification and validation](../core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) and [Chapter Seventeen §4 Escalation and Questions for Ruling](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
 - Read with:
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation)
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation)
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution)
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution)
 
 </details>
 
@@ -1224,7 +1277,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="remedy-system"></a>
 <a id="remedy-system-constitutional"></a>
 
-#### Def.A-S1.20 Remedy System
+#### Def.A-S1.21 Remedy System
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1233,9 +1286,9 @@ This file is the constitutional owner of definitions on **accountability and red
 - Implementation owner: [CI-19.210](../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - Cluster component: [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)
 - Read with:
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm),
   - [Accountability](apex_accountability_leg.md#accountability), **Article XVII-B** (*Right to Redress and Remedy*),
   - [Subcore 7-L — Public Remedy and Restoration Office](../subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*public baseline and fallback coordinator for post-order remedy delivery, restoration intake, and parity reporting*), and
@@ -1253,7 +1306,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - **Case intake and review:** intake, evidence preservation, and review;
       - **Repair and recovery:** repair, compensation, trauma resolution, and physical trauma recovery;
       - **Ongoing enforcement and prevention:** monitoring, safeguard enforcement, lock review, and prevention of repeat harm;
-      - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) ([Subcore 7-L — Public Remedy and Restoration Office](../subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) — serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those bodies must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) executable; and
+      - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) ([Subcore 7-L — Public Remedy and Restoration Office](../subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) — serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those bodies must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) executable; and
       - **What it is not:** a dignity rank, a reputation score, a forum family, or a replacement for primary-stakes jurisdiction.
     - **Rule:** Maintain the lasting capacity for practical challenge and remedy described here.
     - **Not a defense:** An isolated remedy does not by itself establish lasting capacity.
@@ -1265,7 +1318,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Apply [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems), [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), and [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm) where trauma is materially implicated. Look for:
+    **Primary assessment:** Apply [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems), [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), and [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm) where trauma is materially implicated. Look for:
     - paper-only remedy pathways;
     - deliberately created backlog;
     - inaccessible intake;
@@ -1281,7 +1334,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary failure:** It is non-compliant to:
     - run challenge or redress pathways that work only on paper;
     - leave trauma unresolved or physical trauma unrecovered where remedy capacity is required and feasible;
-    - defeat [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) or **Article XVII-B** (*Right to Redress and Remedy*) through inadequate capacity, delay, capture, or cost-shifting; or
+    - defeat [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) or **Article XVII-B** (*Right to Redress and Remedy*) through inadequate capacity, delay, capture, or cost-shifting; or
     - treat ownership of technical-forum standards as command authority over remedy systems.
 
 ---
@@ -1289,14 +1342,14 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="restorative-justice"></a>
 
-#### Def.A-S1.21 Restorative Justice
+#### Def.A-S1.22 Restorative Justice
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)
 - Read with:
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation)
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation)
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness)
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)
   - [Subcore 7-L — Public Remedy and Restoration Office](../subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*public administration of restitution, restoration-readiness verification, and staged re-entry coordination*)
@@ -1325,7 +1378,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
     **Primary assessment:** Apply:
-    - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation);
+    - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation);
     - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
     - [Necessity](harm_and_proportionality.md#defa-i6-necessity); and
     - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
@@ -1339,7 +1392,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - replace them with retaliation-centered processes that block proportionate restoration; or
     - use a restorative label that does not produce a real restorative response in the matter this Constitution governs
 
-    ([Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation); [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness)).
+    ([Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation); [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness)).
 
 ---
 
@@ -1347,7 +1400,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="timely-resolution"></a>
 <a id="timely-resolution-constitutional"></a>
 
-#### Def.A-S1.22 Timely Resolution
+#### Def.A-S1.23 Timely Resolution
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1385,7 +1438,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — checks whether a matter moves toward resolution and is decided within the time its importance and urgency require.
 
     **Primary assessment:** Apply the materiality tiers and pipeline-stage milestones in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Measure timely access and verification, not just the number of matters processed.
-  - **Secondary measure:** [Timeliness](apex_timeliness_leg.md#timeliness-constitutional), [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), and [Contestability](accountability_and_redress.md#defa-s16-contestability) — co-measures that can defeat timely resolution even when pipeline metrics appear on track.
+  - **Secondary measure:** [Timeliness](apex_timeliness_leg.md#timeliness-constitutional), [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures that can defeat timely resolution even when pipeline metrics appear on track.
 
     **Secondary assessment:** When evaluating the primary trace, read with [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency), [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden), and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness). Speed does not excuse skipping checked facts under [Subcores 3-A to 3-C](../subcore_03.010_definition_structure.md), the joint requirements of **Article XXIX-B** (*Restriction Floors*), or core challenge and appeal rights.
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where throughput, milestone, or deadline metrics substitute for remedy while harm persists.
@@ -1408,7 +1461,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <a id="under-challenge"></a>
 
-#### Def.A-S1.23 Under Challenge
+#### Def.A-S1.24 Under Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1416,10 +1469,10 @@ This file is the constitutional owner of definitions on **accountability and red
 - Canonical owner: [Subcore 10-B §8.3 Challenge Received on the Standing Record](../subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (S10-B §8.3) (*the status, what it keeps, and what only an order changes*); read with [Subcore 10-B §6.1 Minimum Record Contents](../subcore_10.020_standing_assessment.md#61-minimum-record-contents) (S10-B §6.1) (*review status*).
 - Downstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*a challenge raised on a Standing Record before any filing*).
 - Read with:
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Contest Seat](governance_architecture.md#defa-s31-contest-seat),
-  - [Freeze](accountability_and_redress.md#defa-s111-freeze),
-  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity),
+  - [Freeze](accountability_and_redress.md#defa-s112-freeze),
+  - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity),
   - [Standing Record](standing.md#defa312-standing-record), and
   - [Challenge Path](forums_and_routing.md#defc-i10-challenge-path).
 
@@ -1438,14 +1491,14 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Rule:** Mark the official record as under challenge from receipt until decision on the challenge.
     - **Not a defense:** An informal objection outside the official version does not establish this status.
   - **Out of scope:**
-    - a [Freeze](accountability_and_redress.md#defa-s111-freeze), which is the documented order that pauses or limits a next step, where the status pauses nothing by itself;
-    - the [Challenge Path](forums_and_routing.md#defc-i10-challenge-path), which is the published route a challenge travels, or the challenge itself, which [Contestability](accountability_and_redress.md#defa-s16-contestability) governs; or
+    - a [Freeze](accountability_and_redress.md#defa-s112-freeze), which is the documented order that pauses or limits a next step, where the status pauses nothing by itself;
+    - the [Challenge Path](forums_and_routing.md#defc-i10-challenge-path), which is the published route a challenge travels, or the challenge itself, which [Contestability](accountability_and_redress.md#defa-s17-contestability) governs; or
     - a finding that the official record is wrong, which only a decision on the challenge can reach —
     those sit under their own homes, not under this entry.
   - **Depends on:**
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Contest Seat](governance_architecture.md#defa-s31-contest-seat)
-    - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity)
+    - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity)
   - How a challenge is logged, marked, and routed is stated in [Subcore 10-B §8.3 Challenge Received on the Standing Record](../subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record); this entry is the Chapter Three meaning only.
 <a id="under-challenge-a"></a>
 - **How to measure and assess**
@@ -1476,7 +1529,7 @@ This file is the constitutional owner of definitions on **accountability and red
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
 - **Joint invocation:** where protected reporting, whistleblowing, retaliation against reporters, or interference with reporting access is material.
-- **Scope:** When protected reporting is at issue, this group is the Accountability home for speaking up safely about constitutional violations, safety failures, and system-wide harms: [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) covers reports protected from punishment, and [Protected Reporting Retaliation and Access Interference](accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) covers banned payback and tactics that block sentients from reporting. Together, they keep open the reporting channels that [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Auditability](transparency_and_audit.md#defo11-auditability) depend on.
+- **Scope:** When protected reporting is at issue, this group is the Accountability home for speaking up safely about constitutional violations, safety failures, and system-wide harms: [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) covers reports protected from punishment, and [Protected Reporting Retaliation and Access Interference](accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) covers banned payback and tactics that block sentients from reporting. Together, they keep open the reporting channels that [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Auditability](transparency_and_audit.md#defo11-auditability) depend on.
 
 **Topic group members.** This group comprises:
 - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
@@ -1498,11 +1551,11 @@ This file is the constitutional owner of definitions on **accountability and red
 - Cluster component: [the dependent cluster *Protected Reporting and Anti-Retaliation*](accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Read with:
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation),
   - [Transparency](transparency_and_audit.md#defo17-transparency),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
   - [Protected Reporting Retaliation and Access Interference](accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
@@ -1522,7 +1575,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — checks whether sentients can safely report serious concerns and whether those reports are received, preserved, and reviewed.
 
     **Primary assessment:** Look at what the report does, not just what it is called. Protected Reporting includes internal escalation, external reporting through authorized oversight or forum pathways, [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and Good Faith participation in an audit or review.
-  - **Secondary measure:** [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Auditability](transparency_and_audit.md#defo11-auditability) — co-measures that can defeat reporting even when formal channels exist.
+  - **Secondary measure:** [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Auditability](transparency_and_audit.md#defo11-auditability) — co-measures that can defeat reporting even when formal channels exist.
 
     **Secondary assessment:** A reporter does not need to state the legal issue perfectly. Protection applies when the reporter had a reasonable basis and used a channel proportionate to the circumstances.
 <a id="protected-reporting-whistleblowing-c"></a>
@@ -1547,11 +1600,11 @@ This file is the constitutional owner of definitions on **accountability and red
 - Cluster component: [the dependent cluster *Protected Reporting and Anti-Retaliation*](accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Read with:
   - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
@@ -1578,7 +1631,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - using dependency as pressure;
     - misusing confidentiality; and
     - delaying procedure to exhaust the reporter or claimant.
-  - **Secondary measure:** [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and [System Capture](capture_and_resistance.md#defc-s102-system-capture) — co-measures that can defeat anti-retaliation discipline even when policies exist on paper.
+  - **Secondary measure:** [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and [System Capture](capture_and_resistance.md#defc-s102-system-capture) — co-measures that can defeat anti-retaliation discipline even when policies exist on paper.
 
     **Secondary assessment:** Treat interference with access as closely related to retaliation when it actually prevents reporting, review, or remedy.
 <a id="protected-reporting-retaliation-and-access-interference-c"></a>

@@ -55,7 +55,7 @@ This file is the constitutional owner of definitions on **harm and proportionali
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Require evidence that real alternatives were actually considered. Operator convenience, cost alone, or barriers the operator built for its own benefit do not prove that a constitutionally required measure is infeasible — especially where that claim would wipe out [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), [Consent](agency_consent_expression.md#defp-s12-consent), or [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    **Primary assessment:** Require evidence that real alternatives were actually considered. Operator convenience, cost alone, or barriers the operator built for its own benefit do not prove that a constitutionally required measure is infeasible — especially where that claim would wipe out [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), [Consent](agency_consent_expression.md#defp-s12-consent), or [Contestability](accountability_and_redress.md#defa-s17-contestability).
 <a id="feasibility-c"></a>
 - **What must hold**
   - **Primary failure:** Claims that something is infeasible without adequate justification — or analyses that skip materially relevant alternatives — invalidate related compliance findings under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) where those tests apply. A feasible or infeasible label or paperwork with no real effect in the situation being evaluated is also non-compliant.
@@ -203,7 +203,7 @@ This file is the constitutional owner of definitions on **harm and proportionali
   - [Risk](safety_resilience_emergency.md#defc-s65-risk),
   - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction),
   - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation), and
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
   - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection), where materially implicated. Those definitions support this cluster but are not themselves cluster members unless another cluster or owner provision independently requires their joint invocation.
 
 - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
@@ -377,7 +377,7 @@ The following limits also apply:
     **Primary assessment:** Verify the harm and its system-wide scope using [Harm](harm_and_proportionality.md#defa15-harm), [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction).
 <a id="collective-harm-boundary-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to cause material harm beyond this boundary and then refuse proportionate containment or [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - **Primary failure:** It is non-compliant to cause material harm beyond this boundary and then refuse proportionate containment or [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 ---
 
@@ -401,7 +401,7 @@ The following limits also apply:
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Animal Life](sentience_and_personhood.md#defp11-animal-life),
   - [Animal Cruelty](harm_and_proportionality.md#defa11-animal-cruelty),
   - [Violation Nature](standing.md#defa317-violation-nature),

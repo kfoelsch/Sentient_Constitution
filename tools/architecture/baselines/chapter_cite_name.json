@@ -103,6 +103,10 @@
       "snippet": "Chapter Three | Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the fi"
     },
     {
+      "key": "core_01.000_constitutional_map.md::3ec597f7e811",
+      "snippet": "Chapters Ten | - **What it produces:** Outcomes that are actually delivered, not left on paper. It adds no new kind of consequence; it "
+    },
+    {
       "key": "core_01.000_constitutional_map.md::46115f71b70e",
       "snippet": "Chapter Three | - **What it produces:** Precise constitutional vocabulary for interpretation, audit, and adjudication. It is the **defin"
     },
@@ -127,6 +131,10 @@
       "snippet": "Chapter Seven | - [Chapter Five's System Charter or Institutional Charter requirement, Chapter Six's separation-of-duties requirement, a"
     },
     {
+      "key": "core_01.000_constitutional_map.md::6e0b9a12d53d",
+      "snippet": "Chapters Two | *In plain terms: Chapters Two through Four own the values, the dictionary (with the subcore rules on how definitions are"
+    },
+    {
       "key": "core_01.000_constitutional_map.md::6e8ea31c840d",
       "snippet": "Chapter Ten | - **What it owns:** Handles only the most serious verified violations — conduct that may have captured or hollowed out c"
     },
@@ -149,6 +157,14 @@
     {
       "key": "core_01.000_constitutional_map.md::89283785af9c",
       "snippet": "Chapter Nine | - **What it produces:** An **Institutional Certification Record** for each institution pass — a bounded, contestable fin"
+    },
+    {
+      "key": "core_01.000_constitutional_map.md::8aaddc8afd06",
+      "snippet": "Chapters Five | - **What it produces:** Non-negotiable rights protections and remedy hooks that Chapters Five through Nineteen, forums, "
+    },
+    {
+      "key": "core_01.000_constitutional_map.md::8bca5112a7aa",
+      "snippet": "Chapters Eight | *In plain terms: Chapters Eight through Twenty-One apply Chapter Six's separation-of-duties requirement in one chain: ce"
     },
     {
       "key": "core_01.000_constitutional_map.md::8cef9b5c6f5a",
@@ -203,6 +219,10 @@
       "snippet": "Chapter Fourteen | 5. **Conduct anti-constitutional designation review** ([Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-"
     },
     {
+      "key": "core_01.000_constitutional_map.md::b98226619414",
+      "snippet": "Chapters Twenty | *In plain terms: Chapters Twenty through Twenty-Four close this Constitution: who may govern, how the text may change wi"
+    },
+    {
       "key": "core_01.000_constitutional_map.md::bc633320b8f6",
       "snippet": "Chapter Three | Chapter Three owns and produces the following:"
     },
@@ -253,6 +273,10 @@
     {
       "key": "core_01.000_constitutional_map.md::ed14a894e1c4",
       "snippet": "Chapter Six | - **Functional independence and separation of duties** ([Chapter Six](core_06.000_functional_independence_separation_of_"
+    },
+    {
+      "key": "core_01.000_constitutional_map.md::f15d04d88b55",
+      "snippet": "Chapters Sixteen | - **Forum supervision** supports review and correction under Chapters Sixteen and Seventeen."
     },
     {
       "key": "core_01.000_constitutional_map.md::f2c117e42e51",
@@ -609,6 +633,10 @@
     {
       "key": "core_02.030_constitutional_interpretation.md::ae0d383d1ace",
       "snippet": "Chapter Two | - **Chapter Four** rights may not be contracted except where **Chapter Two** interaction rules and applicable definition"
+    },
+    {
+      "key": "core_02.030_constitutional_interpretation.md::b365c89ae475",
+      "snippet": "Chapters Twenty-One | - the **clearly adopted baseline** with the [Fullest Protective Effect](definitions/interpretation_and_compliance.md#def"
     },
     {
       "key": "core_02.030_constitutional_interpretation.md::b496da1a3175",
@@ -1019,6 +1047,10 @@
       "snippet": "Chapter Eight | - **What certification checks:** Chapter Eight states what certification must verify and record."
     },
     {
+      "key": "core_04.000_rights_part_a.md::38f3ca499bde",
+      "snippet": "Chapters Eight | - **Sentients can push back on certification decisions:** Chapters Eight to Ten also provide ways to contest the System "
+    },
+    {
       "key": "core_04.000_rights_part_a.md::3b76cf1ada50",
       "snippet": "Chapter Two | *In plain terms: systems that lean heavily on shared foundations must put enough back to keep them running, in real and "
     },
@@ -1035,8 +1067,16 @@
       "snippet": "Chapter Four | Chapter Four is the constitutional owner of **Rights Floors** and rights-level interpretation."
     },
     {
+      "key": "core_04.000_rights_part_a.md::43b3ae2bcdd0",
+      "snippet": "Chapters Eight | - **Chapters Eight through Twenty-One form the practical pipeline:** Together they supply the key processes for contesta"
+    },
+    {
       "key": "core_04.000_rights_part_a.md::5eeea0f00eb8",
       "snippet": "Chapter Three | - Read with: Chapter Three [*Occupancy Continuity*](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-co"
+    },
+    {
+      "key": "core_04.000_rights_part_a.md::605b8a13f799",
+      "snippet": "Chapters Two | - It is read together with Chapters Two and Three: the principles, the definition rules, and the definitions, as set out"
     },
     {
       "key": "core_04.000_rights_part_a.md::616d39f0e4a2",
@@ -1193,6 +1233,10 @@
     {
       "key": "core_04.000_rights_part_a.md::efb0d2199810",
       "snippet": "Chapter Twenty-Four | **Left to implementation text:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers"
+    },
+    {
+      "key": "core_04.000_rights_part_a.md::f2474912d4cb",
+      "snippet": "Chapters Two | **Interpretive Boundaries:** The rest of the Constitution sets the chapter-wide rules for reading Rights Floors together"
     },
     {
       "key": "core_04.000_rights_part_a.md::f40f54a2829d",
@@ -1605,6 +1649,10 @@
     {
       "key": "core_04.020_rights_part_c.md::04562e952496#9",
       "snippet": "Chapter Two | - Upstream: Principles: Chapter Two"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::06b8b1387aa9",
+      "snippet": "Chapters Eight | - Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** "
     },
     {
       "key": "core_04.020_rights_part_c.md::0fc772274da6",
@@ -2159,6 +2207,10 @@
       "snippet": "Chapter Four | **Role:** Part F is the sixth of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a."
     },
     {
+      "key": "core_04.050_rights_part_f.md::088837d7bfa7",
+      "snippet": "Chapters Fourteen | - **Forum and pipeline supervision:** The following for disputes routed through **Chapters Fourteen through Twenty-One**"
+    },
+    {
       "key": "core_04.050_rights_part_f.md::08a271f5a751",
       "snippet": "Chapter Two | - Upstream: Principles: Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-pro"
     },
@@ -2255,6 +2307,10 @@
       "snippet": "Chapter Two | - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),"
     },
     {
+      "key": "core_04.050_rights_part_f.md::d026e07cf250",
+      "snippet": "Chapters Ten | Participant standing, Standing Records, competency bars, competency clearances, and standing locks serve bounded constit"
+    },
+    {
       "key": "core_04.050_rights_part_f.md::dd5a3319cc4c",
       "snippet": "Chapter Three | Standing locks must not operate as a durable-political-voice disqualification vector in **Foundational Constitutional Ch"
     },
@@ -2311,16 +2367,32 @@
       "snippet": "Chapter Two | - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 "
     },
     {
+      "key": "core_04.060_rights_part_g.md::44be7070d2d5",
+      "snippet": "Chapters Ten | - Read with: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-cert"
+    },
+    {
       "key": "core_04.060_rights_part_g.md::4c1d3d1ad65c",
       "snippet": "Chapter Two | - **Chapter Fourteen**, and **Chapter Two**, including §6 rights-collision procedure."
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::56f5bd8a50da",
+      "snippet": "Chapters Twenty-One | - amendment and ratification rules under **Chapters Twenty-One through Twenty-Three** where applicable."
     },
     {
       "key": "core_04.060_rights_part_g.md::59d1533b15d5",
       "snippet": "Chapter Four | **Role:** Part G is the seventh of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_"
     },
     {
+      "key": "core_04.060_rights_part_g.md::5b6f94f8e976",
+      "snippet": "Chapters One | - conflict resolution under **Chapters One through Fourteen**, including Foundational Rights in **Chapter Four**."
+    },
+    {
       "key": "core_04.060_rights_part_g.md::6079284ac0c2",
       "snippet": "Chapter Two | - [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification) ("
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::67c683cf43e9",
+      "snippet": "Chapters Twenty-One | - compatibility with **Chapters Twenty-One through Twenty-Three** where applicable."
     },
     {
       "key": "core_04.060_rights_part_g.md::707e9bf45779",
@@ -2329,6 +2401,10 @@
     {
       "key": "core_04.060_rights_part_g.md::7e07c9e91638",
       "snippet": "Chapter Two | - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) "
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::8a4455d7bb4f",
+      "snippet": "Chapters Fourteen | - the standing pipeline under [Chapters Fourteen through Twenty-One](core_01.000_constitutional_map.md#82-how-the-full-c"
     },
     {
       "key": "core_04.060_rights_part_g.md::8cc6a2c76ea7",
@@ -2631,6 +2707,10 @@
       "snippet": "Chapter Ten | Chapter Ten is the constitutional owner of **standing assessment**: verified event records, contribution and violation m"
     },
     {
+      "key": "core_11.000_contribution_consequences.md::31fc54aafb30",
+      "snippet": "Chapters Ten | > - **Constitutional owner (joint with Chapters Ten, Twelve, and Thirteen):** the effect, if any, of verified contributi"
+    },
+    {
       "key": "core_11.000_contribution_consequences.md::39336d4d1045",
       "snippet": "Chapter Ten | - the decision order to Chapter Ten;"
     },
@@ -2791,6 +2871,10 @@
       "snippet": "Chapter Thirteen | - It hands its result to the final standing effect in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcemen"
     },
     {
+      "key": "core_12.000_violation_consequences.md::ca45bae83477",
+      "snippet": "Chapters Ten | > - **Constitutional owner (joint with Chapters Ten, Eleven, and Thirteen):** what follows from a verified violation Sta"
+    },
+    {
       "key": "core_12.000_violation_consequences.md::d01f82c2114d",
       "snippet": "Chapter Fourteen | For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-"
     },
@@ -2899,12 +2983,20 @@
       "snippet": "Chapter Ten | Chapter Ten remains the owner of general remedy, lock design and enforcement, and the **Anti-Constitutional Trust Lock**"
     },
     {
+      "key": "core_14.000_misconduct_designation.md::0f13e601b7c7",
+      "snippet": "Chapters Twenty-One | Chapter Fourteen is the constitutional owner of **final anti-constitutional-misconduct designation (ACMD) for Violation "
+    },
+    {
       "key": "core_14.000_misconduct_designation.md::0f9b5aa717c2",
       "snippet": "Chapter Twenty | > - **Chapter Twenty:** supplies governance legitimacy consequences tied to a final Chapter Fourteen designation."
     },
     {
       "key": "core_14.000_misconduct_designation.md::115be4634d7c",
       "snippet": "Chapter Twenty-Two | - whether a constitutional change, or the process that made it, is valid to [Chapter Twenty-One](core_21.000_non_regress"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::136ff6f0ad7c",
+      "snippet": "Chapters Twenty-One | > Anti-constitutional misconduct (ACM) at **slot 7, 8, or 9** is **tetrad capture** at scale — read with the [Continuity"
     },
     {
       "key": "core_14.000_misconduct_designation.md::1465186226e9",
@@ -2921,6 +3013,14 @@
     {
       "key": "core_14.000_misconduct_designation.md::1c894a9a125b",
       "snippet": "Chapter Ten | - Hand the final ACMD to Chapter Ten for the Trust Lock and standing-effect integration."
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::1ef592667a64",
+      "snippet": "Chapters Twenty-One | - This file: purpose and role; final ACMD for Violation Axis slot 7–9; decision sequence; ACMD criteria; due-process saf"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::22fecd2ca747",
+      "snippet": "Chapters Twenty-One | > - **Anti-relocation rule:** Chapter Fourteen does not restate Subcore 14-A pattern catalogs, Chapter Ten standing lock"
     },
     {
       "key": "core_14.000_misconduct_designation.md::2997302d166d",
@@ -2943,6 +3043,10 @@
       "snippet": "Chapter Ten | Exclusive authority to issue a final ACMD is stated in [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive"
     },
     {
+      "key": "core_14.000_misconduct_designation.md::4bc7b383e97f",
+      "snippet": "Chapters Ten | Good-faith administration that fails, even at scale, does not meet this test through its size or its consequences alone."
+    },
+    {
       "key": "core_14.000_misconduct_designation.md::4f5dc013a433",
       "snippet": "Chapter Fourteen | **Purpose:** Chapter Fourteen answers the one question the standing pipeline leaves open for the most serious violations"
     },
@@ -2951,8 +3055,24 @@
       "snippet": "Chapter Ten | > **After final ACMD:** apply **sections 7.1 to 7.3**, then hand the ACMD to Chapter Ten for standing-lock and final-sta"
     },
     {
+      "key": "core_14.000_misconduct_designation.md::5347e9559af9",
+      "snippet": "Chapters Twenty-One | - Read with: [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-"
+    },
+    {
       "key": "core_14.000_misconduct_designation.md::54e4f59d2707",
       "snippet": "Chapter Sixteen | - After a final ACMD, [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::581cbcb97aeb",
+      "snippet": "Chapters Twenty-One | > - **Chapters Twenty-One through Twenty-Three:** supply change-path validity, referral, procedural, and custody rules; "
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::5be4c8d86536",
+      "snippet": "Chapters Twenty-One | - Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::5be4c8d86536#2",
+      "snippet": "Chapters Twenty-One | - Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain"
     },
     {
       "key": "core_14.000_misconduct_designation.md::5bf208ac12e5",
@@ -2969,6 +3089,10 @@
     {
       "key": "core_14.000_misconduct_designation.md::67e792164f7e",
       "snippet": "Chapter Fourteen | Chapter Fourteen is the constitutional owner of **final anti-constitutional-misconduct designation (ACMD) for Violation "
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::69e45ee62a06",
+      "snippet": "Chapters Twenty-One | - The underlying conduct may arise during **constitutional change** under **Chapters Twenty-One through Twenty-Three**, "
     },
     {
       "key": "core_14.000_misconduct_designation.md::6a86e16bf83e",
@@ -3023,6 +3147,10 @@
       "snippet": "Chapter Four | > - **Chapter Four:** supplies the Rights Floor, **Article XXIX-B** (*Restriction Floors*) joint requirements, **Restrai"
     },
     {
+      "key": "core_14.000_misconduct_designation.md::a323913db8bb",
+      "snippet": "Chapters Twenty-One | - No adopting document, process note, or subsidiary body, and none of **Chapters Twenty-One through Twenty-Three**, may "
+    },
+    {
       "key": "core_14.000_misconduct_designation.md::a41c29281b32",
       "snippet": "Chapter Fourteen | > - **Constitutional owner (joint with Subcore 14-A):** final ACMD for Violation Axis slot 7, 8, or 9 findings. Chapter "
     },
@@ -3045,6 +3173,10 @@
     {
       "key": "core_14.000_misconduct_designation.md::ad307f0a4cef",
       "snippet": "Chapter Ten | - the seriousness label (Severe, Grave, or Catastrophic) follows the impact score Chapter Ten already assigned, and only"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::aed22f56eac5",
+      "snippet": "Chapters Sixteen | - **Mandatory special lock:** Subcore 10-F must attach the **Anti-Constitutional Trust Lock** under [Chapter Twelve §4.5"
     },
     {
       "key": "core_14.000_misconduct_designation.md::afa22af5f2b1",
@@ -3151,6 +3283,10 @@
       "snippet": "Chapter Ten | > - **Constitutional owner:** **section 1** (*purpose*, *role*, and *chapter scope*); **primary adjudicative application"
     },
     {
+      "key": "core_16.000_forum.md::3262c472ccab",
+      "snippet": "Chapters Two | 2. **Standing pipeline** (Chapters Ten–Fourteen, applying Chapters Two through Four and designated [corpus](definitions/"
+    },
+    {
       "key": "core_16.000_forum.md::34a9ae1bab6a",
       "snippet": "Chapter Ten | - Standing Records, effects, and anti-constitutional-misconduct designation (ACMD) stay under Chapters Ten and Fourteen."
     },
@@ -3177,6 +3313,10 @@
     {
       "key": "core_16.000_forum.md::5224fbb90b3d",
       "snippet": "Chapter Fourteen | > - **Chapters Ten–Thirteen standing and consequence pipeline:** Chapter Ten **sections 4–6** answer Question 1 (*what h"
+    },
+    {
+      "key": "core_16.000_forum.md::547001b0bf7d",
+      "snippet": "Chapters Ten | - Standing Records, effects, and anti-constitutional-misconduct designation (ACMD) stay under Chapters Ten and Fourteen."
     },
     {
       "key": "core_16.000_forum.md::5dfeecc8b496",
@@ -3407,6 +3547,10 @@
       "snippet": "Chapter Ten | - Boundary: that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration."
     },
     {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::601915343b0f",
+      "snippet": "Chapters Ten | - measurement or Chapters Ten or Nine dependency;"
+    },
+    {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::670c16acc270",
       "snippet": "Chapter Twenty-One | > - **Companion chapter:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) hol"
     },
@@ -3451,6 +3595,10 @@
       "snippet": "Chapter Seventeen | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
     },
     {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::946a9d0b3787",
+      "snippet": "Chapters Ten | This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) for forum supervision of the **Chap"
+    },
+    {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::97d7cad9303c",
       "snippet": "Chapter Fourteen | - **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adver"
     },
@@ -3493,6 +3641,10 @@
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::bc27da7f1ef6",
       "snippet": "Chapter Seventeen | Chapter Seventeen is the constitutional owner of **forum family definitions, escalation and questions for ruling, timely"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::c0a81d4a0702",
+      "snippet": "Chapters Fourteen | - **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty-One**, adopters must publish sentien"
     },
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::c353a43e0bc9",
@@ -3575,40 +3727,12 @@
       "snippet": "Chapter Four | - **The Rights Floor:** no act may cut the Rights Floor of Chapter Four, or any payment that keeps a sentient at the sur"
     },
     {
-      "key": "core_19.000_enforcement.md::11c4e4455e0c",
-      "snippet": "Chapter Nineteen | Chapter Nineteen is the constitutional owner of **how outcomes are carried out**: who may do it, within what time, and t"
+      "key": "core_19.000_enforcement.md::3006b01d8407",
+      "snippet": "Chapter Nineteen | Chapter Nineteen is the constitutional owner of **how [binding orders](definitions/accountability_and_redress.md#defa-s1"
     },
     {
-      "key": "core_19.000_enforcement.md::189972de7647",
-      "snippet": "Chapter Sixteen | - Refusal, delay, and evasion are matters the forums can hear under [Chapter Sixteen](core_16.000_forum.md#chapter-sixte"
-    },
-    {
-      "key": "core_19.000_enforcement.md::2a330b6b19cd",
-      "snippet": "Chapter Six | - Carrying an outcome out is not a second judgment. Whoever carries it out acts within the outcome and is bound by the s"
-    },
-    {
-      "key": "core_19.000_enforcement.md::6cf43267a81d",
-      "snippet": "Chapter Sixteen | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
-    },
-    {
-      "key": "core_19.000_enforcement.md::743209e6465c",
-      "snippet": "Chapter Two | - Chapter Two principles:"
-    },
-    {
-      "key": "core_19.000_enforcement.md::91da4a34f395",
-      "snippet": "Chapter Seventeen | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
-    },
-    {
-      "key": "core_19.000_enforcement.md::b00014936a2a",
-      "snippet": "Chapter Twenty | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
-    },
-    {
-      "key": "core_19.000_enforcement.md::bd4e2c202b7f",
-      "snippet": "Chapter Nineteen | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
-    },
-    {
-      "key": "core_19.000_enforcement.md::e8755240b986",
-      "snippet": "Chapter Nineteen | **Purpose:** Chapter Nineteen states how the outcomes of the standing pipeline and of forum review are carried out, so t"
+      "key": "core_19.000_enforcement.md::3b6efa5d0b0d",
+      "snippet": "Chapter Nineteen | **Purpose:** Chapter Nineteen states how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding"
     },
     {
       "key": "core_20.000_governance.md::03269332f71f",
@@ -3663,6 +3787,10 @@
       "snippet": "Chapter Four | Direction must remain outcome-oriented rather than institution-preserving for its own sake. It must demonstrate constitu"
     },
     {
+      "key": "core_20.000_governance.md::4ecb4b71904f",
+      "snippet": "Chapters Twenty-One | - Amendment and adoption validity continue in [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#c"
+    },
+    {
       "key": "core_20.000_governance.md::5288150e7128",
       "snippet": "Chapter Ten | Direction must remain outcome-oriented rather than institution-preserving for its own sake. It must demonstrate constitu"
     },
@@ -3715,6 +3843,10 @@
       "snippet": "Chapter Fourteen | - **final anti-constitutional-misconduct designation (ACMD)** for qualifying **Violation Axis slot 7, 8, or 9** findings"
     },
     {
+      "key": "core_20.000_governance.md::9b25a7594841",
+      "snippet": "Chapters Twenty-One | - Downstream: Subsections [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-"
+    },
+    {
       "key": "core_20.000_governance.md::a69c744f6fba",
       "snippet": "Chapter Twenty | - Downstream: Subsections [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-"
     },
@@ -3745,6 +3877,10 @@
     {
       "key": "core_20.000_governance.md::e373d907cf14",
       "snippet": "Chapter Four | - **Pluralism:** This Constitution does **not** mandate a single global polity structure. Multiple mechanisms may coexis"
+    },
+    {
+      "key": "core_20.000_governance.md::fae7c3b42b9d",
+      "snippet": "Chapters Twenty-One | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
     },
     {
       "key": "core_20.000_governance.md::fbca1b17485e",
@@ -3789,6 +3925,10 @@
     {
       "key": "core_21.000_non_regression.md::504e8b68c9f7",
       "snippet": "Chapter Three | - [Chapter Three definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000))."
+    },
+    {
+      "key": "core_21.000_non_regression.md::545c308caae5",
+      "snippet": "Chapters Sixteen | - Read with: [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) no"
     },
     {
       "key": "core_21.000_non_regression.md::73de213c25eb",
@@ -3947,6 +4087,10 @@
       "snippet": "Chapter Twenty-One | **Purpose:** This Constitution, including its [subcore](definitions/corpus_and_authority.md#subcore), and the implementa"
     },
     {
+      "key": "core_23.000_expansion_supremacy.md::085d5f5d33f8",
+      "snippet": "Chapters Two | Constitutional change may add new rights, safeguards, accountability mechanisms, representational guarantees, or protect"
+    },
+    {
       "key": "core_23.000_expansion_supremacy.md::119af83bc284",
       "snippet": "Chapter Two | - does not authorize shrinking **Chapter Twenty-One** non-regression floors, **Chapter Four** Rights Floors, or **Chapte"
     },
@@ -4027,6 +4171,10 @@
       "snippet": "Chapter Twenty-One | For adopting entities, [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-sta"
     },
     {
+      "key": "core_23.000_expansion_supremacy.md::bb6bf717ddc0",
+      "snippet": "Chapters Two | - Downstream: [Chapter Twenty-Two §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_22.000_amend"
+    },
+    {
       "key": "core_23.000_expansion_supremacy.md::bdde336742f8",
       "snippet": "Chapter Two | Where valid external law, regulation, or treaty obligation applicable to the adopter imposes stricter protections, the s"
     },
@@ -4061,6 +4209,10 @@
     {
       "key": "core_24.000_incorporation.md::12ff144b86e8",
       "snippet": "Chapter Two | - Those files provide detail for carrying out this Constitution. They are read under **Chapter Two** and do not replace "
+    },
+    {
+      "key": "core_24.000_incorporation.md::18ef4930f5a6",
+      "snippet": "Chapters Twenty-One | - [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substan"
     },
     {
       "key": "core_24.000_incorporation.md::1e5af192eac5",
@@ -4127,8 +4279,20 @@
       "snippet": "Chapter Two | - Chapter Two principles:"
     },
     {
+      "key": "core_24.000_incorporation.md::82838fd7f219",
+      "snippet": "Chapters One | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
+    },
+    {
+      "key": "core_24.000_incorporation.md::87634a809627",
+      "snippet": "Chapters Twenty-One | - Read with: [Chapters Twenty-One and Twenty-Two](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-su"
+    },
+    {
       "key": "core_24.000_incorporation.md::9dd0e186d39a",
       "snippet": "Chapter Two | > - **Constitutional owner:** the incorporation bridge: which **implementation text** files bind when adopted, **edition"
+    },
+    {
+      "key": "core_24.000_incorporation.md::c18e2270e371",
+      "snippet": "Chapters Twenty-One | The anti-evasion **rule** in **[Chapter Twenty-One, section 5](core_21.000_non_regression.md#5-anti-evasion-clause)** ap"
     },
     {
       "key": "core_24.000_incorporation.md::c4c32e9a78e9",
@@ -4147,8 +4311,16 @@
       "snippet": "Chapter Three | > - **Constitutional owner:** the incorporation bridge: which **implementation text** files bind when adopted, **edition"
     },
     {
+      "key": "core_24.000_incorporation.md::fae7c3b42b9d",
+      "snippet": "Chapters Twenty-One | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
+    },
+    {
       "key": "corpus_forum.md::1085e3e53acd",
       "snippet": "Chapter Twenty-Four | > **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_forum.md` is incorp"
+    },
+    {
+      "key": "corpus_forum.md::16bfd6fb64a1",
+      "snippet": "Chapters Eight | - [The certification and standing tracks](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): Chapte"
     },
     {
       "key": "corpus_forum.md::50d8b9a900d0",
@@ -4169,6 +4341,10 @@
     {
       "key": "corpus_forum.md::731bc7c303d0",
       "snippet": "Chapter Twenty-Four | **Binding:** When an adopter incorporates this layer under [Chapter Twenty-Four](core_24.000_incorporation.md), these ru"
+    },
+    {
+      "key": "corpus_forum.md::8bbe80223c32",
+      "snippet": "Chapters Ten | - [The certification and standing tracks](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): Chapte"
     },
     {
       "key": "corpus_forum.md::91eaa1fd77b9",
@@ -4389,6 +4565,10 @@
     {
       "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::dd8e5b431fa1",
       "snippet": "Chapter Sixteen | - whether backup routing is mandatory under [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-"
+    },
+    {
+      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::e809480bf40d",
+      "snippet": "Chapters Eleven | Where a forum with jurisdiction or an adopting process verifies such an omission, CF must produce and preserve the verif"
     },
     {
       "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::f7f9c217c538",
@@ -5211,6 +5391,10 @@
       "snippet": "Chapter Sixteen | | **CJS-R03** | Lawful panel formation, disclosure, recusal, substitution, inability-to-form | [**CF-16.410**](../corpus"
     },
     {
+      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::88100a9e8981",
+      "snippet": "Chapter Seventeen | | **Hold lapse date** | bound | The day an [Interim Hold](../definitions/accountability_and_redress.md#defa-s113-interim"
+    },
+    {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::a41c298ca6cb",
       "snippet": "Chapter One | > - **Layer homes:** [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-def"
     },
@@ -5249,10 +5433,6 @@
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::df3f7593a36d",
       "snippet": "Chapter Sixteen | | **CJS-R11** | Forum continuity | [**CF-16.450**](../corpus_forum/cf_16.450_forum_continuity.md) | [**CS-4.345**](../co"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::f2f23d5f12f1",
-      "snippet": "Chapter Seventeen | | **Hold lapse date** | bound | The day an [Interim Hold](../definitions/accountability_and_redress.md#defa-s112-interim"
     },
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::faa2a78d5954",
@@ -5575,6 +5755,10 @@
       "snippet": "Chapter Fourteen | | High-impact designation guard | If verified impact reaches Subcore 10-D slot 7, 8, or 9 and conduct scales to institut"
     },
     {
+      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::498987a82fff",
+      "snippet": "Chapters Ten | *In plain terms: these are worked examples of the standing pipeline in named situations. They illustrate Chapters Ten th"
+    },
+    {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::4df8c69ac245",
       "snippet": "Chapter Twenty-Four | > This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structur"
     },
@@ -5609,6 +5793,10 @@
     {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::bdbb61a73f31",
       "snippet": "Chapter Fourteen | - **Example:** A qualifying Violation Axis slot 7–9 record raises a possible ACMD, which Chapter Fourteen has not yet de"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::c4754879abb2",
+      "snippet": "Chapters Fourteen | > This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structur"
     },
     {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::c72701420562",
@@ -5789,6 +5977,10 @@
     {
       "key": "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md::28cac8fad55a",
       "snippet": "Chapter Twenty-Four | > This file is **binding incorporated implementation text** where [`corpus_systems.md`](../corpus_systems.md) is incorpo"
+    },
+    {
+      "key": "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md::4e087dd9e0c3",
+      "snippet": "Chapters Sixteen | - Forum operations under Chapters Sixteen and Seventeen — those belong to **CF**."
     },
     {
       "key": "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md::6799f11b4b3f",
@@ -5975,6 +6167,14 @@
       "snippet": "Chapter Three | Where this file is silent, Sentient Constitution Chapter Three, including its subcore, governs. Where this file and the "
     },
     {
+      "key": "corpus_systems/cs_04.340_system_requirements.md::9d447e4d09a3",
+      "snippet": "Chapters Eight | **Constitutional-operating surfaces** — Standing Records, forum intake and standard records, collective choice, seat cat"
+    },
+    {
+      "key": "corpus_systems/cs_04.340_system_requirements.md::ac61b429ee14",
+      "snippet": "Chapters Eight | - Standing Records, forum dockets, collective choice, and remedy offices — those remain in Chapters Eight through Twenty"
+    },
+    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::1009af6258e6",
       "snippet": "Chapter Eight | - process certification mechanics in **CF-16.425 §4** (*Constitutional Alignment Certification and Review*) and Chapter "
     },
@@ -6095,6 +6295,10 @@
       "snippet": "Chapter Twenty-Four | > This file is **binding incorporated implementation text** where [`corpus_systems.md`](../corpus_systems.md) is incorpo"
     },
     {
+      "key": "corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md::cc8d663db4d1",
+      "snippet": "Chapters Eight | Where this file is silent, the governing sources are **Chapters Eight and Nine** with Subcores 8-A to 8-F and 9-A to 9-F"
+    },
+    {
       "key": "corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md::d3de240d6127",
       "snippet": "Chapter Three | Where this file is silent, the governing sources are **Chapters Eight and Nine** with Subcores 8-A to 8-F and 9-A to 9-F"
     },
@@ -6125,6 +6329,10 @@
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::6fcc79d6f551",
       "snippet": "Chapter Three | **Reading across system classes.** The same **Article VI-C** (*Nondiscrimination*) and Chapter Three nondiscrimination d"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::73baa3286d66",
+      "snippet": "Chapters Eleven | *In plain terms: three invented Institutions, each shown at one point in the process in Chapters Eleven through Thirteen"
     },
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::93b0d2eaea6c",
@@ -6195,8 +6403,8 @@
       "snippet": "Chapter Four | - **Primary failure:** It is non-compliant to withhold functional redress when Chapter Four or binding norms require it."
     },
     {
-      "key": "definitions/accountability_and_redress.md::e9b1d526756f",
-      "snippet": "Chapter Sixteen | A [Freeze](accountability_and_redress.md#defa-s111-freeze) only pauses or limits action; it never settles the merits. Se"
+      "key": "definitions/accountability_and_redress.md::ebb4d248caa6",
+      "snippet": "Chapter Sixteen | A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Se"
     },
     {
       "key": "definitions/accountability_and_redress.md::f955691ee2f7",
@@ -6679,6 +6887,10 @@
       "snippet": "Chapter Twenty-One | - adopted implementation text applies only within the scope that was actually adopted, and cannot walk back [Chapter Twe"
     },
     {
+      "key": "definitions/corpus_and_authority.md::a5080a3857de",
+      "snippet": "Chapters Fourteen | - treat trigger, referral, or escalation language in validity or governance chapters as final classification or sanction"
+    },
+    {
       "key": "definitions/corpus_and_authority.md::a6c004056a5f",
       "snippet": "Chapter Twenty-One | - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as re"
     },
@@ -6987,6 +7199,10 @@
       "snippet": "Chapter Six | - Which seats exist, who may hold them, and how a map places them are Chapter Six questions, not part of this definition"
     },
     {
+      "key": "definitions/governance_architecture.md::530ab93ff5ae",
+      "snippet": "Chapters Eight | - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-t"
+    },
+    {
       "key": "definitions/governance_architecture.md::755b814957ef",
       "snippet": "Chapter Sixteen | - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-o"
     },
@@ -7013,6 +7229,10 @@
     {
       "key": "definitions/governance_architecture.md::c0a7894a3485",
       "snippet": "Chapter Six | - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause wi"
+    },
+    {
+      "key": "definitions/governance_architecture.md::d79c189f4cb9",
+      "snippet": "Chapters Eight | - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-record"
     },
     {
       "key": "definitions/harm_and_proportionality.md::087ccce93c51",
@@ -7451,6 +7671,10 @@
       "snippet": "Chapter Fourteen | - Include verified impact and resulting slot, applicable character descriptors or supplements, scope, review status, and"
     },
     {
+      "key": "definitions/standing.md::27847a70d1e4",
+      "snippet": "Chapters Ten | Where admission scope is met, this cluster is the shared home for the Chapter Three definitions that feed the Chapters T"
+    },
+    {
       "key": "definitions/standing.md::2badc046105d",
       "snippet": "Chapter Nineteen | - [Subcore 10-F §3 Records Do Not Change](../subcore_10.060_standing_integration.md#3-chapter-ten-records-do-not-change)"
     },
@@ -7465,6 +7689,10 @@
     {
       "key": "definitions/standing.md::359c36d0b17a",
       "snippet": "Chapter Fourteen | **Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating the"
+    },
+    {
+      "key": "definitions/standing.md::35a36689c6a6",
+      "snippet": "Chapters Fourteen | - Downstream: [Chapter One §8.2 How the Full Chain Fits Together](../core_01.000_constitutional_map.md#82-how-the-full-c"
     },
     {
       "key": "definitions/standing.md::38ccb8d5197b",
@@ -7627,6 +7855,10 @@
       "snippet": "Chapter Sixteen | - use Chapter Fourteen criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label,"
     },
     {
+      "key": "definitions/standing.md::bc45cfb6c765",
+      "snippet": "Chapters Fourteen | **Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating the"
+    },
+    {
       "key": "definitions/standing.md::bc5d7911f1a5",
       "snippet": "Chapter Fourteen | - **Rule:** Assess the unified incident as a whole against the Grave or Catastrophic Constitutional Impact criteria. Cha"
     },
@@ -7653,6 +7885,10 @@
     {
       "key": "definitions/standing.md::eab010bc63ee#2",
       "snippet": "Chapter Fourteen | *In plain terms: Anti-Constitutional Misconduct Review asks whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 "
+    },
+    {
+      "key": "definitions/standing.md::eb76e4b302dd",
+      "snippet": "Chapters Eleven | - It is the unit Subcore 10-F and Chapters Eleven through Thirteen work in. A [Competency Bar](standing.md#defa32-compet"
     },
     {
       "key": "definitions/standing.md::f6356b66c31e",
@@ -7859,8 +8095,8 @@
       "snippet": "Chapter Five | *In plain terms: a **Chartered Party** is a system or an institution that has published a System Charter or Institutiona"
     },
     {
-      "key": "definitions/systems_institutions_charters.md::8d85aba54e1c",
-      "snippet": "Chapter Sixteen | - Distinguish: [Due Process](accountability_and_redress.md#defa-s17-due-process) and [Procedural Fairness](community_and"
+      "key": "definitions/systems_institutions_charters.md::897659335f46",
+      "snippet": "Chapter Sixteen | - Distinguish: [Due Process](accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](community_and"
     },
     {
       "key": "definitions/systems_institutions_charters.md::8ded594a5d6f",
@@ -8167,6 +8403,10 @@
       "snippet": "Chapter Four | > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is "
     },
     {
+      "key": "subcore_04.070_data_types.md::9aa69e168fa6",
+      "snippet": "Chapters Two | - Those dependencies must not bypass, defer, or dilute the protections and constraints established in Sentient Constitut"
+    },
+    {
       "key": "subcore_04.070_data_types.md::d34ac017b807",
       "snippet": "Chapter Four | **Sentient Constitution Chapter Four** (Articles **I**–**XXXIII**, presented in **Chapter Four Parts A–F**) states Found"
     },
@@ -8379,6 +8619,10 @@
       "snippet": "Chapter Seven | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
+      "key": "subcore_07.020_public_policy_office.md::9a3ca4a1851a",
+      "snippet": "Chapters Twenty-One | - **Not a ruling on validity:** whether an amendment is valid under Chapters Twenty-One or Twenty-Three is decided as th"
+    },
+    {
       "key": "subcore_07.020_public_policy_office.md::af15ad33776f",
       "snippet": "Chapter Twenty-One | - **What it adds:** besides the contents in §5.1 (*Contents*), the evaluation states the office's view of the evidence f"
     },
@@ -8499,24 +8743,12 @@
       "snippet": "Chapter Seventeen | - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintai"
     },
     {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::074d14a5598f",
-      "snippet": "Chapter Nineteen | - **Separation from enforcement and benches:** it shares no decision-makers, line supervision, or operational budget wit"
-    },
-    {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::0f77f4022166",
-      "snippet": "Chapter Nineteen | - **The Public Safety Office and Chapter Nineteen enforcement:** [Subcore 7-F](subcore_07.060_public_safety_office.md#su"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::0f77f4022166#2",
       "snippet": "Chapter Nineteen | - **The Public Safety Office and Chapter Nineteen enforcement:** [Subcore 7-F](subcore_07.060_public_safety_office.md#su"
     },
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::39f901d034cf",
       "snippet": "Chapter Seven | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::560ced994229",
-      "snippet": "Chapter Nineteen | - **No coercive enforcement:** it cannot detain sentients, enter premises by force, seize assets, or impose fines or pen"
     },
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::743209e6465c",
@@ -8525,10 +8757,6 @@
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::8ef66310051c",
       "snippet": "Chapter Seventeen | - **Chapter Seventeen forums:** forums issue remedy and lock orders and decide every restoration petition. This office a"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::93cd530bd1ca",
-      "snippet": "Chapter Nineteen | - **Kept apart from coercive enforcement:** it has no police, detention, seizure, or coercive-compliance powers. When a "
     },
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::a0ce3b7aa7cf",
@@ -8731,6 +8959,10 @@
       "snippet": "Chapter Two | - **Chapter Two principles:**"
     },
     {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::2c43c62f5ec2",
+      "snippet": "Chapters Nine | > - **Constitutional owner (joint with Chapters Nine and Ten):** forum-supervised **system alignment certification and r"
+    },
+    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::3ed92796b86a",
       "snippet": "Chapter Three | - Read with: Chapter Three [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_in"
     },
@@ -8923,6 +9155,10 @@
       "snippet": "Chapter Sixteen | - It rests on [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independe"
     },
     {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::31fef3046715",
+      "snippet": "Chapters Eight | > - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and "
+    },
+    {
       "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::334fa98ebed9",
       "snippet": "Chapter Three | > - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and "
     },
@@ -9107,6 +9343,10 @@
       "snippet": "Chapter One | This section applies [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and [Auditability](defini"
     },
     {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::9dc2d50e4a23",
+      "snippet": "Chapters Eleven | *In plain terms: certification can inform standing, but it does not decide standing. A System Certification Record may p"
+    },
+    {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::aee08acb79a4",
       "snippet": "Chapter Ten | > **Downstream:** Chapter Ten Standing Records and verified inputs; Chapter Ten standing effects."
     },
@@ -9149,6 +9389,10 @@
     {
       "key": "subcore_09.010_institution_class_evaluation_items.md::743209e6465c",
       "snippet": "Chapter Two | - Chapter Two principles:"
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::1a48f5462f04",
+      "snippet": "Chapters Eight | > - **Constitutional owner (joint with Chapters Eight and Nine):** forum-supervised alignment certification and related "
     },
     {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::3191d1f5fd32",
@@ -9351,6 +9595,10 @@
       "snippet": "Chapter Sixteen | - **Forums:** Forums act as record-opening authorities on the terms in **section 4.7**; a forum that verified a Standing"
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::b9fe63130f61",
+      "snippet": "Chapters Eight | - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) "
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::de0b8777a044",
       "snippet": "Chapter Sixteen | - forum supervision of Standing Records to [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-"
     },
@@ -9429,6 +9677,10 @@
     {
       "key": "subcore_10.040_standing_measurement.md::a554bce0a30b",
       "snippet": "Chapter Four | Standards may not override **section 8**, **Chapter Two**, or the **Chapter Four** Rights Floor. A reference method and "
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::b9fe63130f61",
+      "snippet": "Chapters Eight | - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) "
     },
     {
       "key": "subcore_10.040_standing_measurement.md::e6a04eb8437d",
@@ -9559,6 +9811,10 @@
       "snippet": "Chapter Twelve | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
     },
     {
+      "key": "subcore_10.060_standing_integration.md::8dbf1e352732",
+      "snippet": "Chapters Ten | - Chapters Ten through Thirteen together own standing integration and standing effects:"
+    },
+    {
       "key": "subcore_10.060_standing_integration.md::8e1f77047f68",
       "snippet": "Chapter Thirteen | - Continues in: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*co"
     },
@@ -9581,6 +9837,10 @@
     {
       "key": "subcore_10.060_standing_integration.md::b6cbcdbc28ea",
       "snippet": "Chapter Fourteen | - Neither descriptors nor attachments supply a Chapter Fourteen designation."
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::e6678395f352",
+      "snippet": "Chapters Eleven | Subcore 10-F, read with Chapters Eleven to Thirteen, is the constitutional owner of **standing integration and standing "
     },
     {
       "key": "subcore_10.060_standing_integration.md::e862c77196c0",
@@ -9617,6 +9877,10 @@
     {
       "key": "subcore_11.010_recency_competency_clearance.md::e0b0a2f45913",
       "snippet": "Chapter Eleven | *In plain terms: Chapter Eleven says what good work can and cannot do for a sentient. This file has the arithmetic and t"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::eff89b39b242",
+      "snippet": "Chapters Three | - remain necessary, proportionate, open to review, and consistent with accessibility and anti-discrimination floors unde"
     },
     {
       "key": "subcore_12.010_special_locks.md::058b0d7a44d7",
@@ -9787,10 +10051,6 @@
       "snippet": "Chapter Thirteen | Two adopters that trust each other are tempted to share more than they should, and an adopter short of money is tempted "
     },
     {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::0076f2039180",
-      "snippet": "Chapter Three | - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) and [Transparency](defi"
-    },
-    {
       "key": "subcore_14.010_misconduct_pattern_applications.md::02f2c1f0a8ef",
       "snippet": "Chapter Twelve | - **Consequences stay in Chapter Twelve:** The one pattern-specific lock hook is the **Forum-Service Standing Lock** for"
     },
@@ -9907,6 +10167,10 @@
       "snippet": "Chapter Fourteen | This does not itself make a final ACMD. That is decided only under Chapter Fourteen ([§6 Violation Axis Slot 7–9 Anti-Co"
     },
     {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::62c5e7427482",
+      "snippet": "Chapters Twenty-One | - **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen se"
+    },
+    {
       "key": "subcore_14.010_misconduct_pattern_applications.md::66467b6a552a",
       "snippet": "Chapter Twenty-Two | - Not covered: the adoption documents themselves. **Chapter Twenty-Two** sets the validity rules for those."
     },
@@ -9989,6 +10253,10 @@
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::ae9ea511a4eb",
       "snippet": "Chapter Three | - **Chapter Three**."
+    },
+    {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::b2db2fa61c21",
+      "snippet": "Chapter Three | - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) and [Transparency](defi"
     },
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::bbdc57548f18",
@@ -10527,6 +10795,10 @@
       "snippet": "Chapter Twenty-One | <summary><strong><span style=\"color: #2563eb;\">Reader guidance (non-operative): Chapter Twenty-One layer routing index</"
     },
     {
+      "key": "subcore_21.010_non_regression_determinations.md::794ffc21e330",
+      "snippet": "Chapters Twenty-One | > Owner layers must not be read as relocating constitutional validity standards out of **Chapters Twenty-One and Twenty-"
+    },
+    {
       "key": "subcore_21.010_non_regression_determinations.md::7c64d877e52e",
       "snippet": "Chapter Twenty-Two | - **What cross-layer drift is:** importing adjudicative workflow, sanction mechanics, or classification substance from a"
     },
@@ -10557,6 +10829,10 @@
     {
       "key": "subcore_21.010_non_regression_determinations.md::9ad173681a04",
       "snippet": "Chapter Four | A change that narrows a Chapter Four protection is not a weakening where the **Constitutional Forum** finds it to be a c"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::a5a497d02ede",
+      "snippet": "Chapters Ten | - **Sanction taxonomy:** Chapters Ten to Thirteen;"
     },
     {
       "key": "subcore_21.010_non_regression_determinations.md::ba6b4b8b9cf7",

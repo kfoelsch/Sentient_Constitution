@@ -32,7 +32,7 @@
 - Read with:
   - the definitions this leg depends on, listed under **Depends on** below;
   - [*Materiality, Impact, Risk, and Proxy Integrity*](materiality_and_scrutiny.md#defo-s1-materiality-impact-risk-and-proxy-integrity) and [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance);
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability) and [System Capture](capture_and_resistance.md#defc-s102-system-capture); and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [System Capture](capture_and_resistance.md#defc-s102-system-capture); and
   - [*Governance Architecture, Decentralization, and Concentration*](governance_architecture.md#governance-architecture-decentralization-and-concentration), which reads this leg with how authority is organized.
 
 </details>

@@ -81,7 +81,7 @@ This file is the constitutional owner of definitions on **capture and resistance
 - Rights-Floor read-with: **[Article XII-A](../core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
 - Read with:
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture),
   - [Anti-Constitutional Misconduct Review](standing.md#defa31-anti-constitutional-misconduct-review),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
@@ -99,7 +99,7 @@ This file is the constitutional owner of definitions on **capture and resistance
       - **force**;
       - [coercion](agency_consent_expression.md#defp-s11-coercion-and-manipulation);
       - **usurpation** — exercising constitutional authority that was never lawfully assigned to the actor; or
-      - making constitutional process or remedies unusable in practice, so that they remain only on paper (see [Contestability](accountability_and_redress.md#defa-s16-contestability)).
+      - making constitutional process or remedies unusable in practice, so that they remain only on paper (see [Contestability](accountability_and_redress.md#defa-s17-contestability)).
     - **Rule:** Treat material conduct or attempts aimed at defeating constitutional authority, process, or remedies as subversion.
       - **Additional scope:** An attempt counts even if it fails, where it is material.
     - **Not a defense:** A failed material attempt does not escape the definition.
@@ -116,7 +116,7 @@ This file is the constitutional owner of definitions on **capture and resistance
     - Ask what the conduct does, not what it is called. Look at its purpose and its effect on constitutional authority, process, and remedies.
     - Separate force, coercion, or usurpation from the second route (making process or remedies unusable). Each needs its own proof.
     - Disruption, inconvenience, offense, unpopularity, or pressure on authority is not subversion by itself.
-  - **Secondary measure:** [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [System Capture](capture_and_resistance.md#defc-s102-system-capture) — co-measures that show whether pressure, lost challenge pathways, or captured control are doing the subverting.
+  - **Secondary measure:** [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [System Capture](capture_and_resistance.md#defc-s102-system-capture) — co-measures that show whether pressure, lost challenge pathways, or captured control are doing the subverting.
 
     **Secondary assessment:** When evaluating the primary trace, test whether a formally lawful step is being used to reach one of the four routes above. Test whether the actor is also claiming protected dissent for conduct that is separable and independently subversive.
 <a id="subversion-c"></a>
@@ -141,7 +141,7 @@ This file is the constitutional owner of definitions on **capture and resistance
 **Topic group members.** This group comprises:
 - [Systemic](capture_and_resistance.md#defc-s103-systemic) — effects that arise from interaction and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), not from one component alone;
 - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) — the threshold where interaction makes total [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact) exceed the sum of separable parts;
-- [System Capture](capture_and_resistance.md#defc-s102-system-capture) — the integrity overlay: concentrated incentives or power that distort [Governance](governance_architecture.md#defa-s43-governance), [Oversight](apex_oversight_leg.md#oversight-constitutional), or [Contestability](accountability_and_redress.md#defa-s16-contestability);
+- [System Capture](capture_and_resistance.md#defc-s102-system-capture) — the integrity overlay: concentrated incentives or power that distort [Governance](governance_architecture.md#defa-s43-governance), [Oversight](apex_oversight_leg.md#oversight-constitutional), or [Contestability](accountability_and_redress.md#defa-s17-contestability);
 - [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture) — the prevention overlay: foreseeable safeguards, scaled to [material stake](../core_00.000_preamble.md#material-stake), that keep that distortion from taking hold.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
@@ -171,7 +171,7 @@ This file is the constitutional owner of definitions on **capture and resistance
   - [Foreseeability](truth_and_publication.md#defo22-foreseeability),
   - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions),
   - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Oversight](apex_oversight_leg.md#oversight-constitutional),
   - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), and
@@ -188,7 +188,7 @@ This file is the constitutional owner of definitions on **capture and resistance
     - **Covers:** The duty to install and keep in force foreseeable structural safeguards that prevent [System Capture](capture_and_resistance.md#defc-s102-system-capture) of:
       - [Governance](governance_architecture.md#defa-s43-governance);
       - [Oversight](apex_oversight_leg.md#oversight-constitutional); or
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
       Safeguards are foreseeable when [Foreseeability](truth_and_publication.md#defo22-foreseeability) would identify the capture pathway under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), scaled to [material stake](../core_00.000_preamble.md#material-stake). Where that duty is met, Anti-Capture includes:
       - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
@@ -216,7 +216,7 @@ This file is the constitutional owner of definitions on **capture and resistance
   - **Secondary measure:** co-measures that show whether prevention is real or only claimed:
     - [Foreseeability](truth_and_publication.md#defo22-foreseeability);
     - [System Capture](capture_and_resistance.md#defc-s102-system-capture);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
     - [Auditability](transparency_and_audit.md#defo11-auditability); and
     - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment).
 
@@ -255,7 +255,7 @@ This file is the constitutional owner of definitions on **capture and resistance
   - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
   - [Oversight](apex_oversight_leg.md#oversight-constitutional),
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Systemic](capture_and_resistance.md#defc-s103-systemic),
   - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality), and
   - [Trust Degradation and Misleading Reliance](stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance).
@@ -273,7 +273,7 @@ This file is the constitutional owner of definitions on **capture and resistance
     - **Covers:** Control or bias from concentrated incentives or power that distorts:
       - [Governance](governance_architecture.md#defa-s43-governance);
       - [Oversight](apex_oversight_leg.md#oversight-constitutional); or
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - **Rule:** Assess whether concentrated power or incentives distort the functions listed here.
     - **Not a defense:** Disclosed legitimate authority without distortion does not establish capture.
   - **Named form — Capture of Resolution Pathways:** Concentrated incentives, control, or privileged information bias the actors, processes, data feeds, or authorities that decide Contingent Claim settlements or similar rights-relevant outcomes. These decision-makers are called “outcome-resolution sources” in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Ordinary market competition, disclosed advocacy, or non-controlling participation without such bias is out of scope.
@@ -294,7 +294,7 @@ This file is the constitutional owner of definitions on **capture and resistance
     - [Systemic](capture_and_resistance.md#defc-s103-systemic);
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality); and
     - [Trust Degradation and Misleading Reliance](stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance);
-    - for the named form, [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Oversight](apex_oversight_leg.md#oversight-constitutional), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), which tests whether settlement prices, odds, or resolution metrics substitute for independent outcome-resolution discipline.
+    - for the named form, [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Oversight](apex_oversight_leg.md#oversight-constitutional), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), which tests whether settlement prices, odds, or resolution metrics substitute for independent outcome-resolution discipline.
 
     **Secondary assessment:** When evaluating the primary trace, read with [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture) for whether foreseeable safeguards were missing, and with [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) where outcome-resolution pathways are [materially implicated](materiality_and_scrutiny.md#materially-implicated) (where those outcome-resolution pathways are materially in play), and test whether distortion persists behind formally compliant governance structures.
 <a id="system-capture-c"></a>

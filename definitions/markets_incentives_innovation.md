@@ -53,7 +53,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
   - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure),
   - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -153,7 +153,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Secondary measure:** Use these co-measures:
     - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure);
     - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity).
 
     These co-measures can defeat threshold discipline even when nominal tests appear satisfied.
@@ -196,7 +196,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - [Chapter Two §11.3 Consolidation Ceiling](../core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (2.010 §11.3); **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (banned conduct and remedies); **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** (how to set the ceiling).
 - Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](governance_architecture.md#governance-architecture-decentralization-and-concentration); [Stewardship, Governance Discipline, and Shared-System Capacity](stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
   - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity),
   - [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
@@ -241,9 +241,9 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
 
     **Primary assessment:** Assess real concentration, domination, and consolidation risk, not just the formal number of entities or whether a market appears open on paper.
-  - **Secondary measure:** [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) — co-measures that can defeat contestability even when formal market openness exists.
+  - **Secondary measure:** [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) — co-measures that can defeat contestability even when formal market openness exists.
 
-    **Secondary assessment:** When evaluating the primary trace, apply [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), the anti-domination rules in [Chapter Two §11.2 Pro-Competition and Anti-Domination](../core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Do so whenever livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depends on the arrangement.
+    **Secondary assessment:** When evaluating the primary trace, apply [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), the anti-domination rules in [Chapter Two §11.2 Pro-Competition and Anti-Domination](../core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Do so whenever livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depends on the arrangement.
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where entity count, competitiveness indices, or efficiency claims substitute for substantive contestability.
 
     **Tertiary assessment:** When operators rely on measures of competitiveness or efficiency, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence). Separate lasting Contestability from market openness that exists only on paper.
@@ -431,7 +431,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment),
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
   - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), and
   - [Oversight](apex_oversight_leg.md#oversight-constitutional).
 
@@ -457,7 +457,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - timing leverage such as timed pressure or selective disclosure; and
     - closeness to the source that decides the outcome.
 
-    Check whether disclosure, cooling-off periods, trading restrictions, blind procedures, or resolution by multiple sources reduce the advantage. Separate lawful skill and public information from an edge based on non-public power. Read with [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) evaluation discipline, [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), and [Contestability](accountability_and_redress.md#defa-s16-contestability) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+    Check whether disclosure, cooling-off periods, trading restrictions, blind procedures, or resolution by multiple sources reduce the advantage. Separate lawful skill and public information from an edge based on non-public power. Read with [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) evaluation discipline, [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), and [Contestability](accountability_and_redress.md#defa-s17-contestability) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
 <a id="insider-advantage-c"></a>
 - **What must hold**
   - **Primary failure:** A structure is non-compliant if it allows [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) based on non-public power without proportionate safeguards. An insider-advantage label or paperwork when no such advantage actually affects the matter this Constitution governs is also non-compliant.
@@ -478,7 +478,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim),
   - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways),
   - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -976,7 +976,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment);
   - [Chapter Two §17.3 Separation of Duties](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3) (*the other half of the pair*);
   - [Auditability](transparency_and_audit.md#defo11-auditability);
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -990,7 +990,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - **Rule:**
       - **no monopoly:** no single actor, forum, institution, operator, auditor, information mediator, appointing authority, or stakeholder bloc may control the practical ability to detect, review, correct, or interpret material constitutional failure;
       - **independent paths stay open:** several structurally independent oversight paths stay available where [material stake](../core_00.000_preamble.md#material-stake) requires them; and
-      - **limits:** lawful security and confidentiality limits still apply, but they must keep as much [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability) as is feasible.
+      - **limits:** lawful security and confidentiality limits still apply, but they must keep as much [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability) as is feasible.
   - **Out of scope:** this entry does not govern:
     - capture that has already taken hold, which [System Capture](capture_and_resistance.md#defc-s102-system-capture) and [Chapter Two §19.3.1 Capture Escalation Triggers](../core_02.050_governance_incentive_application.md#1931-capture-escalation-triggers) cover; and
     - correction once a failure is verified, which [Chapter Two §19.4 Misalignment Correction and Capture Response](../core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) covers.
@@ -1004,7 +1004,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Primary failure:**
     - any single actor, forum, institution, operator, auditor, information mediator, appointing authority, or stakeholder bloc monopolizing the practical ability to detect, review, correct, or interpret material constitutional failure; or
     - removing or failing to keep plural, structurally independent oversight pathways where [material stake](../core_00.000_preamble.md#material-stake) requires them.
-  - **Secondary failure:** invoking security or confidentiality limits without preserving maximum feasible [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - **Secondary failure:** invoking security or confidentiality limits without preserving maximum feasible [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 ---
 

@@ -148,7 +148,7 @@ Every such change follows this chapter in full, including heightened review unde
 
 - Upstream:
   - [§4](#4-heightened-review-for-rights-affecting-changes) heightened review;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 and [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 and [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (stewards' duty to those the system affects);
   - [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (21.000 §4)Substantive Test 1 and who decides it.
 - Downstream: [§10](#10-provisional-effect-rule) provisional effect; [§3.3](#33-recorded-effectiveness) recorded effectiveness.
@@ -269,14 +269,14 @@ The proposer's claims are tested independently, not taken on trust:
 
 - Upstream: [§1](#validity-floor) validity-floor rule; [§5](#5-burden-of-justification-and-public-traceability) justification content.
 - Downstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) Procedural Test 3 custody; [§3.2](#32-proposal-hearing-and-comment-window) proposal and comment window.
-- Read with: [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity) (*the general test this section applies*); [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) burden and traceability requirements cited in operative text.
+- Read with: [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*the general test this section applies*); [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) burden and traceability requirements cited in operative text.
 </details>
 
 <br>
 
 *In plain terms: Procedural Test 2 is the "did you actually publish a real proposal with enough detail and time for **affected** **parties** to respond" test — shadow drafts and last-second rewrites that nobody can review do not pass.*
 
-A proposed amendment is invalid unless its publication meets [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s116-proposal-publication-integrity). For an amendment:
+A proposed amendment is invalid unless its publication meets [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity). For an amendment:
 
 - **Elements:** the publication includes the exact proposed text, the scope of the amendment, the provisions it affects, its expected impacts, the justification required by **section 5**, and the contest pathways.
 - **Response window:** the window is the amendment comment window in **section 3.2**, and a change to the wording restarts it as that subsection provides.
@@ -290,7 +290,7 @@ A proposed amendment is invalid unless its publication meets [Proposal Publicati
 - Upstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 proposal publication integrity.
 - Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L).
 - Read with:
-  - [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity) and [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
+  - [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity) and [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
   - the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L) and [README.md](README.md) for edition identifiers.
   - [Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 cluster).
 </details>
@@ -299,7 +299,7 @@ A proposed amendment is invalid unless its publication meets [Proposal Publicati
 
 *In plain terms: Procedural Test 3 is the chain-of-custody test — if nobody can tell which text is authoritative, who approved it, or when it took effect, the amendment does not constitutionally exist as binding.*
 
-A proposed amendment is invalid unless the amendment records meet [Record Integrity](definitions/accountability_and_redress.md#defa-s117-record-integrity) and its chain of authority meets [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity). For an amendment:
+A proposed amendment is invalid unless the amendment records meet [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity) and its chain of authority meets [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity). For an amendment:
 
 - **Records:** the adoption document, edition identifier, effective date, and custodian chain are present, consistent, and reliable, measured against **section 12** (*Ratification and Adoption*) and **Corpus** custody controls;
 - **Authority:** anyone can tell which text is authoritative, who approved it, under what authority, and when it took effect.
@@ -311,14 +311,14 @@ A proposed amendment is invalid unless the amendment records meet [Record Integr
 
 - Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) independent review expectation; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody baseline.
 - Downstream: [§9](#9-review-triggers) automatic heightened review; [§10](#10-provisional-effect-rule) irreversible effect timing.
-- Read with: [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) (*the general test this section applies*); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
+- Read with: [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) (*the general test this section applies*); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
 </details>
 
 <br>
 
 *In plain terms: Procedural Test 4 blocks amendments that kill meaningful pushback — no fake consultation, no bullying **stakeholders** into waiving audit or standing, and no skipping independent review where the chapter demands it.*
 
-A proposed amendment is invalid unless the process that makes it meets [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability). For an amendment, that means the process does not:
+A proposed amendment is invalid unless the process that makes it meets [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability). For an amendment, that means the process does not:
 
 - foreclose meaningful contest of the proposal;
 - skip or suppress the independent review that **section 4** requires for heightened review; or
@@ -413,7 +413,7 @@ Decision records must identify scope, affected acts, remediation obligations, an
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§11.1](#111-effect-of-an-invalidity-finding) effect of the finding.
-- Downstream: [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation); [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) remedy pathways.
+- Downstream: [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation); [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) remedy pathways.
 </details>
 
 <br>
@@ -573,7 +573,7 @@ The Adoption Charter is published at the final gate:
 The following rules apply to both documents:
 
 - **Changes:** A change to either document takes effect as a new dated version, published, and the earlier versions stay available.
-- **An unplanned vacancy:** If the record custodian or the office-level contact becomes vacant or cannot act, that is a seat vacancy under [Chapter Six §6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule). The adopter publishes a new dated version naming the replacement within its [Class Repair Window](definitions/accountability_and_redress.md#defa-s14-class-repair-window), and meanwhile the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) answers gatekeeper checks for that adopter.
+- **An unplanned vacancy:** If the record custodian or the office-level contact becomes vacant or cannot act, that is a seat vacancy under [Chapter Six §6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule). The adopter publishes a new dated version naming the replacement within its [Class Repair Window](definitions/accountability_and_redress.md#defa-s15-class-repair-window), and meanwhile the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) answers gatekeeper checks for that adopter.
 - **Review:** Once the Adoption Charter is published, the adopter confirms it, with its record custodian and office-level contact, at least once in each **Adoption Charter review interval**, which is twelve months, and publishes the confirmation as a new dated version.
 
 ---

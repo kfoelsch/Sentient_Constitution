@@ -34,7 +34,7 @@
 - Read with:
   - [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) (2.040 §15.4) (*the act makes its own Act Record, so the chain of answerability exists when review is needed*);
   - the definitions this leg depends on:
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
     - [Auditability](transparency_and_audit.md#defo11-auditability);
     - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action); and
     - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
@@ -88,13 +88,13 @@ Every system that affects sentients holds some power over them. Accountability i
 
 - **What it is**
   - Hold actors answerable — the Tetrad leg this entry names.
-  - **In scope:** Material decisions, failures, and behaviors can be attributed to identifiable actors, roles, or system components, who can be answered for through review, [redress](accountability_and_redress.md#defa-s118-redress-and-remediation), or correction proportional to impact.
+  - **In scope:** Material decisions, failures, and behaviors can be attributed to identifiable actors, roles, or system components, who can be answered for through review, [redress](accountability_and_redress.md#defa-s119-redress-and-remediation), or correction proportional to impact.
   - **Depends on:** Accountability needs the following conditions and channels. Each definition states what the term covers and how to measure it. See [Tetrad Leg Decomposition](#accountability-tetrad-leg-decomposition).
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action)
     - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity)
-    - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation)
+    - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation)
   - **Out of scope:** what the other Accountability definitions set for themselves, namely the scope of each term and its measures, and how the leg is put into practice, which the implementation files set.
 <a id="accountability-m"></a>
 <a id="accountability-a"></a>
@@ -109,7 +109,7 @@ Every system that affects sentients holds some power over them. Accountability i
       - accountability rests on labels or ceremonies that do not actually change the governed behavior;
     - **there is no real way to hold anyone to account:**
       - the ways to hold someone to account exist only on paper, or do not work, where accountability matters; or
-      - it is clear on paper who is responsible, but affected sentients have no working way to challenge it ([Contestability](accountability_and_redress.md#defa-s16-contestability)) and get it reviewed, corrected, or put right; or
+      - it is clear on paper who is responsible, but affected sentients have no working way to challenge it ([Contestability](accountability_and_redress.md#defa-s17-contestability)) and get it reviewed, corrected, or put right; or
     - **reorganizing makes duties disappear:**
       - a verified duty is wiped out only because the party went into receivership, restructured, moved its assets, dissolved, or changed its legal form in some similar way; or
       - when a party ends, its successors or estate leave important obligations with no one to carry them, or with no practical way to enforce them, even though a fair transfer or settlement was possible.
@@ -161,7 +161,7 @@ Subcore 3-D is the home of the Accountability measurement family. [Preamble §2 
 |---|---|---|
 | Incentive alignment and proxy integrity | Do rewards and metrics track real constitutional outcomes? | Detects perverse incentives, capture, and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence); the measurement form of the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions) |
 | Market structure and contestability | Can entry, exit, bargaining, and alternatives remain real? | Applies anti-concentration and anti-domination discipline where capacity claims depend on open markets |
-| Attribution and recourse | Can harm be traced to someone who must answer, and can affected sentients make them answer? | Tests the [Primary failure](#accountability-c) of this leg through [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) |
+| Attribution and recourse | Can harm be traced to someone who must answer, and can affected sentients make them answer? | Tests the [Primary failure](#accountability-c) of this leg through [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) |
 
 The detailed how-to-measure rules live on each definition:
 
@@ -175,8 +175,8 @@ The detailed how-to-measure rules live on each definition:
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action)
   - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity)
 - **Recourse:**
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability)
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation)
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability)
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation)
   - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)
 
 ---

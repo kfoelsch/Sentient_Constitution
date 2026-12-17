@@ -33,8 +33,8 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - Canonical owner: [Chapter Seventeen Interim Protection](../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
 - Cluster component: none.
 - Read with:
-  - [Freeze](accountability_and_redress.md#defa-s111-freeze), and
-  - [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold).
+  - [Freeze](accountability_and_redress.md#defa-s112-freeze), and
+  - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold).
 
 </details>
 
@@ -44,16 +44,16 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Relief that a family with jurisdiction over a matter issues while the matter is pending. An [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold) is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter, on less than a verified violation finding; it is not a violation finding, a lock, or a penalty.
+    - **Covers:** Relief that a family with jurisdiction over a matter issues while the matter is pending. An [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold) is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter, on less than a verified violation finding; it is not a violation finding, a lock, or a penalty.
     - **Rule:** Use relief issued by a family with jurisdiction while the matter is pending under the conditions listed here.
     - **Not a defense:** An informal pause does not constitute interim protection.
   - **Out of scope:**
     - a final outcome or a determination of the merits; or
-    - a [Freeze](accountability_and_redress.md#defa-s111-freeze), which postpones or blocks an action or outcome and is a separate measure —
+    - a [Freeze](accountability_and_redress.md#defa-s112-freeze), which postpones or blocks an action or outcome and is a separate measure —
     those sit under their own homes, not under this entry.
   - **Depends on:**
-    - [Freeze](accountability_and_redress.md#defa-s111-freeze)
-    - [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold)
+    - [Freeze](accountability_and_redress.md#defa-s112-freeze)
+    - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold)
   - The grounds for interim protection, the review, and the coordination of simultaneous orders are stated in [Chapter Seventeen Interim Protection](../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection); its use in a certification pass is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
 <a id="interim-protection-a"></a>
 - **How to measure and assess**
@@ -81,7 +81,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Seventeen Interim Protection](../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000) (*interim protection while a matter is pending*).
 - Cluster component: none.
 - Read with:
-  - [Freeze](accountability_and_redress.md#defa-s111-freeze), and
+  - [Freeze](accountability_and_redress.md#defa-s112-freeze), and
   - [Reliance Limits](reopening_and_review.md#defc-i37-reliance-limits).
 
 </details>
@@ -92,7 +92,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A [Freeze](accountability_and_redress.md#defa-s111-freeze), [Interim Protection](safety_resilience_emergency.md#defc-i25-interim-protection), or [Reliance Limits](reopening_and_review.md#defc-i37-reliance-limits) measure ordered before the supervisory sequence finishes, to protect affected sentients while a certification matter is pending.
+    - **Covers:** A [Freeze](accountability_and_redress.md#defa-s112-freeze), [Interim Protection](safety_resilience_emergency.md#defc-i25-interim-protection), or [Reliance Limits](reopening_and_review.md#defc-i37-reliance-limits) measure ordered before the supervisory sequence finishes, to protect affected sentients while a certification matter is pending.
     - **Rule:** Apply the available Freeze, Interim Protection, or Reliance Limits under the applicable authority.
     - **Not a defense:** An informal pause does not establish a documented protective order.
   - **Out of scope:**
@@ -100,7 +100,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - the reopening of an Institution's Systems, which stops neither the Institution nor any System —
     those sit under their own homes, not under this entry.
   - **Depends on:**
-    - [Freeze](accountability_and_redress.md#defa-s111-freeze)
+    - [Freeze](accountability_and_redress.md#defa-s112-freeze)
     - [Reliance Limits](reopening_and_review.md#defc-i37-reliance-limits)
   - The rule is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
 <a id="urgent-protection-a"></a>
@@ -128,7 +128,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **Joint invocation:** where emergency frameworks, constitutional or stakeholder emergency routing, or pre-deliberation binding action is material.
 - **Triggers:** invocation requires:
   - **Grave conditions:** imminent or manifest grave harm or systemic failure; or
-  - **Other qualifying events:** comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s19-force-majeure).
+  - **Other qualifying events:** comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure).
 - **Scope:** where joint invocation is met, temporary deviation from ordinary rules during exigent conditions.
 - **Invocation discipline:** every emergency measure must be:
   - time-limited;
@@ -140,7 +140,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Safety and review:**
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); and
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability) and audit.
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability) and audit.
   - **Authorization:**
     - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice); and
     - the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
@@ -177,7 +177,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - [System Capture](capture_and_resistance.md#defc-s102-system-capture); and
   - **Oversight and recovery:**
     - [Oversight](apex_oversight_leg.md#oversight-constitutional),
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
     - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
 - Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
@@ -233,10 +233,10 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency),
   - [Governance](governance_architecture.md#defa-s43-governance),
   - [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice),
-  - [Force Majeure](accountability_and_redress.md#defa-s19-force-majeure),
+  - [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure),
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
   - [Oversight](apex_oversight_leg.md#oversight-constitutional), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 - Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
 </details>
@@ -248,7 +248,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - **Covers:** Temporary deviation from ordinary operating or governance rules in response to grave exigent conditions.
     - **Triggers:**
       - imminent or manifest grave harm or systemic failure; or
-      - comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s19-force-majeure).
+      - comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure).
     - **Layers:**
       - use [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where the emergency affects authorization of governing authority itself; and
       - use [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) where it affects materially rights-affecting procedure within an already-authorized system, institution, or bounded decision domain.
@@ -267,14 +267,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 
     **Primary assessment:** Evaluate each emergency invocation as follows:
     - apply [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Necessity](harm_and_proportionality.md#defa-i6-necessity);
-    - preserve [Contestability](accountability_and_redress.md#defa-s16-contestability) and retrospective [Auditability](transparency_and_audit.md#defo11-auditability);
-    - treat force-majeure claims under [Force Majeure](accountability_and_redress.md#defa-s19-force-majeure);
+    - preserve [Contestability](accountability_and_redress.md#defa-s17-contestability) and retrospective [Auditability](transparency_and_audit.md#defo11-auditability);
+    - treat force-majeure claims under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure);
     - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*);
     - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Twenty owner requirements; and
     - owner-layer governance implementation appears in designated implementation text and must not narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="emergency-and-contingency-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** pretextual or indefinite emergency or contingency invocation to bypass [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), required [Contestability](accountability_and_redress.md#defa-s16-contestability), audit, [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), or the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
+  - **Primary failure:** pretextual or indefinite emergency or contingency invocation to bypass [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), required [Contestability](accountability_and_redress.md#defa-s17-contestability), audit, [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), or the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
 ---
 
@@ -363,7 +363,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice); and
   - **Oversight and process:**
     - [Governance](governance_architecture.md#defa-s43-governance) and
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 - Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
 </details>
@@ -942,7 +942,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Evaluation covers:**
     - **Detection and containment:** detection latency; containment scope; and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure) propagation.
     - **Safe operation and restoration:** graceful-degradation paths; safe-failure preference; and [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) of recovery actions.
-    - **Visibility and accountable authority:** observability of recovery attempts (including suppressed attempts); [Accountability](apex_accountability_leg.md#accountability) for recovery decisions; and autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - **Visibility and accountable authority:** observability of recovery attempts (including suppressed attempts); [Accountability](apex_accountability_leg.md#accountability) for recovery decisions; and autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
   - Incorporated implementation text must not narrow this constitutional requirement.
 <a id="self-healing-constitutional-c"></a>
 - **What must hold**
@@ -951,7 +951,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - suppresses evidence;
     - silently narrows the Chapter Four Rights Floor;
     - expands authority beyond the pre-fault envelope;
-    - bypasses [Contestability](accountability_and_redress.md#defa-s16-contestability) or audit channels; or
+    - bypasses [Contestability](accountability_and_redress.md#defa-s17-contestability) or audit channels; or
     - operationally closes a defective condition without an open root-cause obligation under **Article XXI** (*Root Cause Analysis and Adaptive Response*).
   - **Secondary failure:** treating Self-Healing as:
     - a substitute for governance; or

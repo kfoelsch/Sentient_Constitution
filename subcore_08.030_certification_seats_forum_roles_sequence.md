@@ -229,7 +229,7 @@ The **supervisory sequence** is the step-by-step order in which forums supervise
      - **Sentient Forums** supply community-governance findings where the system materially affects how a community governs itself, and the Rights Floor component for community-level stakes, with Institutional Forums having the final say where the two conflict ([§4.2 Sentient Forums](#42-sentient-forums)); and
    - **Constitutional and others:**
      - **Constitutional** and other assigned forum families supply component findings for stakes that Chapter Sixteen assigns to them.
-3. **Referral, sending for ruling, and freeze:** The lead forum must refer, send for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s111-freeze) any component question that belongs mainly to another forum family. Until the required component work behind an authorization is finished, the lead forum cannot authorize the affected scope, and it cannot remove or significantly loosen the certification conditions of the affected scope. Required component work includes:
+3. **Referral, sending for ruling, and freeze:** The lead forum must refer, send for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) any component question that belongs mainly to another forum family. Until the required component work behind an authorization is finished, the lead forum cannot authorize the affected scope, and it cannot remove or significantly loosen the certification conditions of the affected scope. Required component work includes:
    - any finding a component forum is required to give;
    - a decision on any material objection (one that could affect the outcome);
    - verification that any certification condition required before authorization has been met; and

@@ -63,7 +63,7 @@
       "snippet": "- Shared systems should **aspire** — consistent with [§15.1 Distributed Understanding](#151-distributed-understanding) and [§15.2 Institutional Development](#15"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::4df22c05d607",
+      "key": "core_02.040_stewardship_capacity_principles.md::4e90f0218ddc",
       "snippet": "- Records and review pathways others can verify and challenge — [**Auditability**](definitions/transparency_and_audit.md#defo11-auditability), [**Contestability"
     },
     {
@@ -237,10 +237,6 @@
     {
       "key": "core_19.000_enforcement.md::a4fc74b1c351",
       "snippet": "- **The clocks:** remedy commencement, correction milestones, lock review, and reassessment follow [Chapter Thirteen §5.5 Timely Implementation](core_13.000_fin"
-    },
-    {
-      "key": "core_19.000_enforcement.md::e543809b60b7",
-      "snippet": "- **No reach into body or mind:** no outcome is carried out by intruding into a body or a mind, the limit [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_vio"
     },
     {
       "key": "core_20.000_governance.md::09c7dca65bb6",
@@ -631,12 +627,12 @@
       "snippet": "**Classification assumptions** — system class, stewardship level, or equivalent burden assumptions relied on, with a [Charter Pointer](../definitions/systems_in"
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::51ebc3dc7b12",
-      "snippet": "- **For each covered office, the standing check:** the lock check, including any Institutional Authority Standing Lock, and the check for an [Interim Hold](../d"
-    },
-    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::5b7de1972c22",
       "snippet": "**Alignment and contest hooks** — how a mismatch between the System Charter or Institutional Charter and behavior, overdue review, or operation outside chartere"
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::6ef6be4f551e",
+      "snippet": "- **For each covered office, the standing check:** the lock check, including any Institutional Authority Standing Lock, and the check for an [Interim Hold](../d"
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::7d38f95beab4",
@@ -1211,10 +1207,6 @@
       "snippet": "Step-up floors — transparent, timely move toward **Article XIX-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345** (*System lifecycle*) **N"
     },
     {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::55b292396379",
-      "snippet": "Recovery authority must not be used to bypass [Contestability](../definitions/accountability_and_redress.md#defa-s16-contestability), challenge under **Article "
-    },
-    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::6ac56a591a57",
       "snippet": "For self-healing tie-breaking under uncertainty, safe failure, quarantine, or controlled handoff preference and [Reversibility](../definitions/safety_resilience"
     },
@@ -1225,6 +1217,10 @@
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::6fed9f39241a",
       "snippet": "For **Class A** and **Class B** systems, recovery-path testing must include at least one scenario under each of **CJS-3.130 §19** (*Continuity: Graceful Degrada"
+    },
+    {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::851d45da1b46",
+      "snippet": "Recovery authority must not be used to bypass [Contestability](../definitions/accountability_and_redress.md#defa-s17-contestability), challenge under **Article "
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::9604954b1c3f",

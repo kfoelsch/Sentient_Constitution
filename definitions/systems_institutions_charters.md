@@ -129,7 +129,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 - **Joint invocation:** where what counts as the system, where its edges are drawn, what published scope documents claim authority for, or whether exit or corrective action has been cut off, is material.
 - **Scope:** where joint invocation is met, how the Constitution judges and limits systems — by looking at everything a system actually does (full functional scope), and whether sentients still have real ways to change it or leave it.
-- **Floor protection:** drawing boundaries or framing a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) must not shrink that full-scope look, or defeat [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) or [Contestability](accountability_and_redress.md#defa-s16-contestability).
+- **Floor protection:** drawing boundaries or framing a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) must not shrink that full-scope look, or defeat [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) or [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 **Topic group members.** This group comprises:
 - **Core systems, processes, and boundaries:**
@@ -247,7 +247,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record),
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action),
   - [Auditability](transparency_and_audit.md#defo11-auditability), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 - Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries), not in this entry. The mechanics of keeping the map current live in [CI-20.205](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
 
 </details>
@@ -557,12 +557,12 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [System](systems_institutions_charters.md#defc-s98-system),
   - [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries),
   - [Governance](governance_architecture.md#defa-s43-governance),
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process),
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution),
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), and
   - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification).
-- Distinguish: [Due Process](accountability_and_redress.md#defa-s17-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Sixteen is a routing act, not a Process in this sense.
+- Distinguish: [Due Process](accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Sixteen is a routing act, not a Process in this sense.
 
 </details>
 
@@ -580,7 +580,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - **Not a defense:** A sequence that fails the tests does not establish a Process under this definition.
   - **Out of scope:**
     - one-off or ad-hoc action with no repeatable sequence;
-    - a standard or value that a Process must meet, such as [Due Process](accountability_and_redress.md#defa-s17-due-process) or [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness);
+    - a standard or value that a Process must meet, such as [Due Process](accountability_and_redress.md#defa-s18-due-process) or [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness);
     - a bounded set of components in operation, which is a [System](systems_institutions_charters.md#defc-s98-system); and
     - a durable holder of authority, such as an office or organization, which is not defined here.
 <a id="process-a"></a>
@@ -591,7 +591,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     1. each step is performed by an identifiable actor and leaves a process record;
     2. the clocks and handoffs match those that are published; and
     3. relabeling, rerouting, splitting, or moving the sequence to another owner leaves every requirement that applied to it in place.
-  - **Secondary measure:** [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — co-measures that place the Process inside the system it serves and test its clocks.
+  - **Secondary measure:** [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — co-measures that place the Process inside the system it serves and test its clocks.
 
     **Secondary assessment:** When evaluating the primary trace, evaluate the Process in the full functional scope of the [System](systems_institutions_charters.md#defc-s98-system) it runs in. A Process is held to that system's class and is not classified or certified separately.
 <a id="process-c"></a>
@@ -816,7 +816,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact),
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
   - [Consent](agency_consent_expression.md#defp-s12-consent),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where incorporated implementation assigns exit-integrity duties.
 
 </details>
@@ -828,7 +828,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - **Covers:** A condition in which exit, switching, or corrective action is practically foreclosed or disproportionately costly relative to [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), such that any of the following is materially negated:
       - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
       - informed [Consent](agency_consent_expression.md#defp-s12-consent); or
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - **Rule:** Assess practical barriers to exit, switching, or correction relative to dependency and material impact.
     - **Not a defense:** Ordinary switching costs alone do not establish material lock-in.
   - **Out of scope:**
@@ -847,7 +847,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - distinguish structural barriers from ordinary transaction costs;
     - apply interoperability, portability, and exit-integrity requirements as specified in incorporated implementation text; and
     - apply Burden of Justification and Constraint requirements to any justified limitation.
-  - **Secondary measure:** [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), [Consent](agency_consent_expression.md#defp-s12-consent), and [Contestability](accountability_and_redress.md#defa-s16-contestability) — co-measures that show whether foreclosure has become material.
+  - **Secondary measure:** [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), [Consent](agency_consent_expression.md#defp-s12-consent), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures that show whether foreclosure has become material.
 
     **Secondary assessment:** When evaluating the primary trace, apply [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where incorporated implementation assigns exit-integrity duties.
 <a id="systemic-lock-in-c"></a>

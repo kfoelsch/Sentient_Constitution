@@ -81,7 +81,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Can disputes, corrections, and repairs finish in time for the remedy to help, rather than delay serving as denial?
 
-**Named homes (start here):** [Timeliness measurement family](../../definitions/apex_timeliness_leg.md#measuring-timeliness); [Timely Resolution](../../definitions/accountability_and_redress.md#defa-s122-timely-resolution).
+**Named homes (start here):** [Timeliness measurement family](../../definitions/apex_timeliness_leg.md#measuring-timeliness); [Timely Resolution](../../definitions/accountability_and_redress.md#defa-s123-timely-resolution).
 
 ---
 
@@ -115,7 +115,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Can this steward’s own claims be checked by someone else — contest, audit, independent forums — rather than the steward being the sole final judge of its own integrity?
 
-**Named homes (start here):** [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (transfer, anti-self-judging); [Contestability](../../definitions/accountability_and_redress.md#defa-s16-contestability); [Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (self-organized work does not by itself confer authority or validity).
+**Named homes (start here):** [Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (transfer, anti-self-judging); [Contestability](../../definitions/accountability_and_redress.md#defa-s17-contestability); [Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (self-organized work does not by itself confer authority or validity).
 
 ---
 

@@ -65,7 +65,7 @@ FEATURED_QUERIES: tuple[tuple[str, str, str], ...] = (
     ("standing", "definitions/standing.md", "defa312-standing-record"),
     ("sentience", "definitions/sentience_and_personhood.md", "defp17-sentient"),
     ("certification", "definitions/system_certification.md", "defc-s81-system-alignment-certification"),
-    ("Contestability", "definitions/accountability_and_redress.md", "defa-s16-contestability"),
+    ("Contestability", "definitions/accountability_and_redress.md", "defa-s17-contestability"),
     ("Auditability", "definitions/transparency_and_audit.md", "defo11-auditability"),
     ("independent review", "core_16.000_forum.md", "chapter-sixteen-standards-routing-and-forum-cases"),
 )

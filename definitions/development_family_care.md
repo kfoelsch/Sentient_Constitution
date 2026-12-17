@@ -279,7 +279,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
       - operational-reconfiguration.
     - Interact with:
       - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility);
-      - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation); and
+      - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation); and
       - for derived-sentient cases, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / XVII-F Rights-Floor continuity.
 <a id="non-separation-constitutional-c"></a>
 - **What must hold**
@@ -329,7 +329,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
     - Test stewardship authority against:
       - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
       - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
       - [System Capture](capture_and_resistance.md#defc-s102-system-capture).
 <a id="parent-system-relationship-constitutional-c"></a>
 - **What must hold**
@@ -512,7 +512,7 @@ See **Anti-Segmentation Principle**.
       - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
       - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
       - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); and
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - Detect:
       - productive-capacity or efficiency framings used to override the developing sentient's interests; and
       - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) where claimed best-interest rests on proxies diverging from actual interests.
@@ -521,7 +521,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:**
     - decisions materially affecting a developing sentient that are not reasoned against this standard;
     - decisions that substitute operator / parent-system / institutional convenience for the sentient's own interests; or
-    - decisions that foreclose [Contestability](accountability_and_redress.md#defa-s16-contestability) or reversibility where the sentient or a lawful advocate seeks review.
+    - decisions that foreclose [Contestability](accountability_and_redress.md#defa-s17-contestability) or reversibility where the sentient or a lawful advocate seeks review.
 
 ---
 
@@ -623,7 +623,7 @@ See **Anti-Segmentation Principle**.
     - Assessments must be:
       - reasoned;
       - [Auditability](transparency_and_audit.md#defo11-auditability)-compatible;
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability)-compatible; and
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability)-compatible; and
       - revisable as capability develops.
 <a id="graduated-capability-constitutional-c"></a>
 - **What must hold**

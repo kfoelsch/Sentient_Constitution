@@ -111,7 +111,7 @@ Decisions made without those they affect miss harms that only those sentients ca
       - [Accessibility](community_and_fairness.md#defp-i1-accessibility)
     - **having it count:**
       - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)
-      - [Contestability](accountability_and_redress.md#defa-s16-contestability)
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability)
       - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight)
   - **Out of scope:** this entry leaves two things to other texts:
     - what each Participation definition covers and how it is measured, which that definition sets for itself; and
@@ -171,7 +171,7 @@ Subcore 3-H is the home of the Participation measurement family. [Preamble §2 M
 
 | Measurement family | Plain question | Main constitutional use |
 |---|---|---|
-| Voice and representation | Do affected sentients have a say that can change outcomes, in proportion to their stake? | Tests the [Primary failure](#participation-constitutional-c) of this leg through [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight), [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice), and [Contestability](accountability_and_redress.md#defa-s16-contestability) |
+| Voice and representation | Do affected sentients have a say that can change outcomes, in proportion to their stake? | Tests the [Primary failure](#participation-constitutional-c) of this leg through [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight), [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice), and [Contestability](accountability_and_redress.md#defa-s17-contestability) |
 | Fairness, access, and agency | Are affected sentients treated fairly, able to take part, and able to learn? | Guards against exclusion, disparate impact, and hollow access |
 | Privacy and data stewardship | Do sentients keep control of information about themselves, from when it is collected until it is deleted? | Keeps profiling, the combining of data across systems, and the threat of exposure from silencing sentients' voice |
 

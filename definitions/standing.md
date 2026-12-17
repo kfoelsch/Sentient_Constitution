@@ -33,7 +33,7 @@ This file is the constitutional owner of definitions on **standing** under [Chap
 - Chapter Two basis: §17.1, §17.3, §17.4, §19.1, §14 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
   - [Subcore 10-D §6](../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6),
@@ -121,7 +121,7 @@ See **Anti-Segmentation Principle**.
   - [Sustained High-Gravity Pattern](standing.md#defa313-sustained-high-gravity-pattern),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
   - [Auditability](transparency_and_audit.md#defo11-auditability), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -177,7 +177,7 @@ See **Anti-Segmentation Principle**.
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Participant Standing](standing.md#defa38-participant-standing),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and
   - [Transparency](transparency_and_audit.md#defo17-transparency).
 
@@ -237,7 +237,7 @@ See **Anti-Segmentation Principle**.
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Participant Standing](standing.md#defa38-participant-standing),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and
   - [Transparency](transparency_and_audit.md#defo17-transparency).
 
@@ -304,7 +304,7 @@ See **Anti-Segmentation Principle**.
   - [Violation Nature](standing.md#defa317-violation-nature);
   - [Lifespan Equivalent Unit (LEQU)](sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) (*shorthand for full-life-equivalent calibration*);
   - [Auditability](transparency_and_audit.md#defo11-auditability);
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability);
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 
 </details>
@@ -333,7 +333,7 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
     **Primary assessment:**
-    - Measure **contribution nature** only from verified contribution records under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - Measure **contribution nature** only from verified contribution records under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - Identify the Standing Record basis, affected subject and scope, applicable contribution-nature classification, evidence, contest path, and whether the Standing Record is current, under review, superseded, or withdrawn for standing.
     - Use [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) for material disputes about thresholds, scope, or records.
     - Apply Chapter Fourteen's no-offset rule and keep Contribution Axis inputs separate from [Violation Nature](standing.md#defa317-violation-nature).
@@ -477,7 +477,7 @@ See **Anti-Segmentation Principle**.
 
 - Canonical owner: [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
 - Formation and institutional certification interfaces: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 9-D §4.4 Denial and Revocation for an Institution](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
-- Read with: [Standing Lock](standing.md#defa311-standing-lock), [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold), and [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
+- Read with: [Standing Lock](standing.md#defa311-standing-lock), [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), and [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
 
 </details>
 
@@ -522,10 +522,10 @@ See **Anti-Segmentation Principle**.
   - [Competency Clearance](standing.md#defa33-competency-clearance),
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Violation Nature](standing.md#defa317-violation-nature),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Transparency](transparency_and_audit.md#defo17-transparency), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -569,7 +569,7 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
     **Primary assessment:**
-    - Provide [Contestability](accountability_and_redress.md#defa-s16-contestability), [Auditability](transparency_and_audit.md#defo11-auditability), and [Transparency](transparency_and_audit.md#defo17-transparency) in proportion to impact.
+    - Provide [Contestability](accountability_and_redress.md#defa-s17-contestability), [Auditability](transparency_and_audit.md#defo11-auditability), and [Transparency](transparency_and_audit.md#defo17-transparency) in proportion to impact.
     - Check for arbitrary, opaque, monopolistic, or reputation-based control of participant-standing signals.
     - Apply [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity) when communicating standing claims.
     - When Chapter Fourteen inputs are used, apply its standing-effect mechanics directly.
@@ -683,7 +683,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.md) **§2** (*Question 1 — What Happened?*) through **§3** (*Verification and Record Requirements*) and [Subcore 10-F](../subcore_10.060_standing_integration.md) **§1** (*Chapter Ten Records Do Not Change*) through **§11** (*Pattern applications and Question 3 routing*).
-    - Evaluate it under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - Evaluate it under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - Identify the source contribution and violation Standing Records, subject, scope, record span, review status, separate axis inputs, required cross-references, verification basis, and actual consequence for each gated pathway.
     - Follow Chapter Sixteen **§3** (*Automatic Integration, Review, and Continuity*) decision order:
       - validate records;
@@ -731,7 +731,7 @@ See **Anti-Segmentation Principle**.
   - [Competency Clearance](standing.md#defa33-competency-clearance),
   - [Violation Nature](standing.md#defa317-violation-nature),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation).
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
 </details>
 
@@ -764,7 +764,7 @@ See **Anti-Segmentation Principle**.
     - **Rule:** Apply a verified Violation Axis constraint only to the affected gated pathway while the verified violation finding remains unresolved or materially unremedied.
     - **Not a defense:** A lock does not remove ordinary participation or unrelated rights.
   - **Out of scope:**
-    - A lock from unverified allegations. The interim measure on specific verified facts, short of a violation finding, is an [Interim Hold](accountability_and_redress.md#defa-s112-interim-hold), which is not a lock.
+    - A lock from unverified allegations. The interim measure on specific verified facts, short of a violation finding, is an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which is not a lock.
     - A permanent lock without review or remediation path.
     - A dignity cut or a reduction of the Rights-Floor minimums.
     - Automatic retaliation framed as a standing lock.
@@ -816,7 +816,7 @@ See **Anti-Segmentation Principle**.
   - [Violation Nature](standing.md#defa317-violation-nature),
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and
   - [Participant Standing](standing.md#defa38-participant-standing).
 
@@ -1089,7 +1089,7 @@ See **Anti-Segmentation Principle**.
   - [Standing Record](standing.md#defa312-standing-record),
   - [Standing Effect](standing.md#defa310-standing-effect),
   - [Auditability](transparency_and_audit.md#defo11-auditability), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
 </details>
 
@@ -1162,7 +1162,7 @@ See **Anti-Segmentation Principle**.
   - [Standing Effect](standing.md#defa310-standing-effect),
   - [Cruelty](harm_and_proportionality.md#defa13-cruelty),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution). For a Subcore 10-D Violation Axis slot 7, 8, or 9,
   - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) may add the corresponding anti-constitutional-misconduct designation but does not assign the numeric slot.
 

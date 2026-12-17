@@ -94,9 +94,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat),
   - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat),
   - [Record Seat](governance_architecture.md#defa-s37-record-seat),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
-  - [Due Process](accountability_and_redress.md#defa-s17-due-process),
-  - [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
+  - [Due Process](accountability_and_redress.md#defa-s18-due-process),
+  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), and
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](../core_00.000_preamble.md#32-governance-layers).
 
@@ -117,7 +117,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to test whether challenge produces independent review, correction, limits, or routing inside the **intake target** of the matching tier ([Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) rather than a procedural dead end.
 
     **Primary assessment:** Identify the published challenge path, holder, authority, clock, available corrective or limiting action, and required routing. Test whether the holder is independent of the challenged verification and outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of any materially interested party.
-  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s16-contestability), [Due Process](accountability_and_redress.md#defa-s17-due-process), [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures for access, fairness, evidence integrity, and reconstructability.
+  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s17-contestability), [Due Process](accountability_and_redress.md#defa-s18-due-process), [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures for access, fairness, evidence integrity, and reconstructability.
 
     **Secondary assessment:** Check whether a challenge is received and preserved as made, the official record is marked when required, interim limits are available where authorized, and questions outside the seat's authority are routed without resetting or hiding the challenge.
 <a id="contest-seat-c"></a>
@@ -259,10 +259,10 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat),
   - [Record Seat](governance_architecture.md#defa-s37-record-seat),
   - [Contest Seat](governance_architecture.md#defa-s31-contest-seat),
-  - [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity),
+  - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity),
   - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation),
   - [Auditability](transparency_and_audit.md#defo11-auditability), and
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -285,7 +285,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether the act and its authority, seats, determination, custody, routing, and challenge posture remain reconstructable and independently reviewable.
 
     **Primary assessment:** Apply the minimum-content requirements in [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). Check stable identity, attribution, version integrity, preservation, material timestamps and clocks, the governing standard and determination, each required seat and authority, every material handoff or departure, current challenge status, and links to evidence and any process-specific record that carries part of the official trail.
-  - **Secondary measure:** [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Timely Resolution](accountability_and_redress.md#defa-s122-timely-resolution) — co-measures for reliable identity, custody, reconstruction, challenge, and clocks.
+  - **Secondary measure:** [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — co-measures for reliable identity, custody, reconstruction, challenge, and clocks.
 
     **Secondary assessment:** Test whether linked official records resolve to the same act without contradiction or silent gaps, whether superseded versions and corrections remain traceable, and whether an outsider with lawful access can follow the act from initiation through determination, record entry, challenge, and correction without treating a log or recorder statement as proof of the merits.
 <a id="materially-binding-act-record-c"></a>
@@ -400,7 +400,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether each Standing Record is held by a named body that is independent of its subject, claimants, and challengers, with the full audit trail.
 
     **Primary assessment:** Identify who holds each official record and each version. Check that the custodian was named before it acted, sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, claimant, and challenger, is not the authority for the same official record, and keeps version history and the published challenge path.
-  - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s16-contestability) — co-measures for integrity, reconstruction, and correction.
+  - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures for integrity, reconstruction, and correction.
 
     **Secondary assessment:** Test whether a challenge was logged on receipt, whether custody passed with its full trail when a conflict or gap arose, and whether the custodian applied no effect and withheld no path.
 <a id="record-custodian-c"></a>
@@ -453,7 +453,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether an official determination remains attributable, intact, accessible, and independently recorded.
 
     **Primary assessment:** Identify who has authority to enter and alter the official record. Check attribution, version history, preservation, publication where required, challenge status, and the link to the Verify-or-Authorize Seat's actual determination.
-  - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s16-contestability) — co-measures for integrity, reconstruction, and correction.
+  - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures for integrity, reconstruction, and correction.
 
     **Secondary assessment:** Test whether the official record can be reconstructed without treating the recorder's statement as proof of the underlying merits, and whether a challenge can be marked and routed without alteration or suppression.
 <a id="record-seat-c"></a>
@@ -513,7 +513,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used together to test whether each change to a Standing Record was authorized by a named body that is independent of the official record's subject, claimant, and challenger.
 
     **Primary assessment:** Identify who authorized each opening, correction, expiry, or supersession. Check that the authority was named before it acted, that it sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, the claimant, and the challenger, that the facts were verified to the standard the governing process sets, and that it gave reasons.
-  - **Secondary measure:** [Auditability](transparency_and_audit.md#defo11-auditability), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) — co-measures for traceability and correction.
+  - **Secondary measure:** [Auditability](transparency_and_audit.md#defo11-auditability), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) — co-measures for traceability and correction.
 
     **Secondary assessment:** Test whether the official record names the authority, its reason, and the version of the System Charter or Institutional Charter in force; whether an authority with an interest in the official record declined and routed it; and whether delay or refusal by the authority was treated as a defect to log and correct, not as a gate on anyone's right to form or operate.
 <a id="record-opening-authority-c"></a>
@@ -727,7 +727,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance),
   - [Oversight](apex_oversight_leg.md#oversight-constitutional),
   - [Accountability](apex_accountability_leg.md#accountability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture).
@@ -755,13 +755,13 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Apply [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [Oversight](apex_oversight_leg.md#oversight-constitutional), [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s16-contestability), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [System Capture](capture_and_resistance.md#defc-s102-system-capture). Check whether authority is distributed, bounded, and reviewable in proportion to the [material stake](../core_00.000_preamble.md#material-stake). Identify [Short-Horizon Governance Failure](stewardship_and_trust.md#defc35-short-horizon-governance-failure) when Governance optimizes immediate results without checking them again against medium- and long-term constitutional outcomes. Designated incorporated Governance implementation may add detail but must not narrow this definition.
+    **Primary assessment:** Apply [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [Oversight](apex_oversight_leg.md#oversight-constitutional), [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [System Capture](capture_and_resistance.md#defc-s102-system-capture). Check whether authority is distributed, bounded, and reviewable in proportion to the [material stake](../core_00.000_preamble.md#material-stake). Identify [Short-Horizon Governance Failure](stewardship_and_trust.md#defc35-short-horizon-governance-failure) when Governance optimizes immediate results without checking them again against medium- and long-term constitutional outcomes. Designated incorporated Governance implementation may add detail but must not narrow this definition.
 <a id="governance-c"></a>
 - **What must hold**
   - A claimed Governance arrangement remains in scope for evaluation when it seeks to seize, displace, bypass, or materially obstruct authority assigned through a valid constitutional authorization pathway. This rule does not prohibit challenge, review, amendment, replacement, or emergency action carried out through constitutionally authorized challenge, review, amendment, replacement, or emergency pathways.
   - **Primary failure:**
     - Governance arrangements that materially:
-      - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](accountability_and_redress.md#defa-s16-contestability), or [Accountability](apex_accountability_leg.md#accountability);
+      - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](accountability_and_redress.md#defa-s17-contestability), or [Accountability](apex_accountability_leg.md#accountability);
       - produce or entrench [System Capture](capture_and_resistance.md#defc-s102-system-capture) without mitigation when such capture is materially prohibited;
       - normalize permanent emergency;
       - suppress correction; or
@@ -794,7 +794,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat),
   - [Record Seat](governance_architecture.md#defa-s37-record-seat),
   - [Contest Seat](governance_architecture.md#defa-s31-contest-seat),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Verifiability](transparency_and_audit.md#defo18-verifiability) (independence from operator self-assertion).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](../core_00.000_preamble.md#32-governance-layers).
 
@@ -912,7 +912,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line),
   - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat),
   - [Governance](governance_architecture.md#defa-s43-governance),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture),
   - [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and
@@ -1021,7 +1021,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Governance](governance_architecture.md#defa-s43-governance),
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Oversight](apex_oversight_leg.md#oversight-constitutional),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -1053,7 +1053,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether formally separate seats are functionally independent in practice.
 
     **Primary assessment:** Map actual power for the particular act rather than relying on titles, legal entities, reporting charts, or nominal recusal. Identify who can exercise the powers listed above, including through indirect, emergency, economic, informational, or technical leverage. Assess the combined practical effect where no single lever is conclusive by itself.
-  - **Secondary measure:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), [System Capture](capture_and_resistance.md#defc-s102-system-capture), [Contestability](accountability_and_redress.md#defa-s16-contestability), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures that reveal control hidden by formal separation or dispersed across several actors.
+  - **Secondary measure:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), [System Capture](capture_and_resistance.md#defc-s102-system-capture), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures that reveal control hidden by formal separation or dispersed across several actors.
 
     **Secondary assessment:** Distinguish ordinary coordination from practical control. Ask whether the seat can access and preserve evidence, apply the governing standard, decline or condition the act, route a challenge, and seek correction without permission, suppression, or retaliation by an interested party.
 <a id="material-control-line-c"></a>
@@ -1127,7 +1127,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Decentralization](governance_architecture.md#defa-s42-decentralization),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture), and
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency).
@@ -1147,14 +1147,14 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
       - treatment of like cases and like stakeholders.
     - **Rule:** Use a common, published, openly available form where no binding reason supports variation.
     - **Not a defense:** Common form does not require uniform lawful ends or choices.
-  - **Standard quality:** A standard satisfies this definition only when it is published, versioned, open to inspection and review, [contestable](accountability_and_redress.md#defa-s16-contestability), and implementable without a license, fee, or dependency that would give its owner control over others.
+  - **Standard quality:** A standard satisfies this definition only when it is published, versioned, open to inspection and review, [contestable](accountability_and_redress.md#defa-s17-contestability), and implementable without a license, fee, or dependency that would give its owner control over others.
   - **Out of scope:** Uniformity of substance, ends, values, or lawful choices. This definition standardizes form and treatment. It does not standardize what stakeholders may pursue, believe, or create.
 <a id="standardization-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used alongside any other relevant measures to assess whether like cases are treated alike and whether the standard in use can be inspected and checked.
 
     **Primary assessment:** Identify each material variation in terms, interfaces, records, procedures, criteria, or treatment of like cases. For each, check whether a published common standard exists and whether the variation is supported by [Necessity](harm_and_proportionality.md#defa-i6-necessity), a binding safety, truth, or rights requirement, or a documented [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) reason. Where [Decentralization](governance_architecture.md#defa-s42-decentralization) places authority locally, check that local choices stay interoperable with the common standard unless a documented reason says otherwise.
-  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s16-contestability), [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures for who controls the standard, whether it can be challenged and revised, and whether it leaves real room for choice.
+  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s17-contestability), [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures for who controls the standard, whether it can be challenged and revised, and whether it leaves real room for choice.
 
     **Secondary assessment:** Test who writes, owns, and amends the standard; whether a dominant actor can use it to lock in dependents or exclude competitors; whether affected stakeholders can challenge it and propose revisions; and whether exit or substitution remains workable.
 <a id="standardization-c"></a>

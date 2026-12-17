@@ -450,14 +450,14 @@ Each step below states what the chapter owns and what it produces, filling in th
   - how forum cases are opened and kept;
   - how matters transfer or consolidate; and
   - how anti-self-judging rules prevent captured forums from being the sole final home.
-- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s122-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten standing measurement.
+- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten standing measurement.
 
 **[Chapter Seventeen — Forum families, escalation, timely resolution, and support](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)**
 
 - **What it owns:** Who the forums are and how a matter keeps moving once a forum has it.
   - the forum families and their shared standards;
   - escalation and questions for ruling;
-  - how interim protection, including a narrow [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) on a named sentient's pathway, is routed, reviewed, and kept distinct from findings and standing locks;
+  - how interim protection, including a narrow [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) on a named sentient's pathway, is routed, reviewed, and kept distinct from findings and standing locks;
   - how windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) prevent matters from remaining unresolved until remedy no longer matters; and
   - how evidence and the sentients taking part are supported before, during, and after review.
 - **What it produces:** Forum families able to hear each class of matter, and resolution within the time that keeps remedy meaningful.
@@ -465,7 +465,7 @@ Each step below states what the chapter owns and what it produces, filling in th
 **[Chapter Nineteen — Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)**
 
 - **What it owns:** How outcomes are carried out: who carries out an outcome the standing pipeline or a forum has produced, within what time, and what stops it from being dodged, delayed, or quietly dropped.
-- **What it produces:** Outcomes that are actually delivered, not left on paper. It adds no new kind of consequence; it governs how the consequences set in Chapters Fourteen through Twenty-Two are carried out.
+- **What it produces:** Outcomes that are actually delivered, not left on paper. It adds no new kind of consequence; it governs how the consequences set in Chapters Ten through Seventeen (*Standing, Misconduct, and Forums*) are carried out.
 
 **[Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)**
 
@@ -476,7 +476,7 @@ Each step below states what the chapter owns and what it produces, filling in th
 
 *In plain terms: Chapters Twenty through Twenty-Four close this Constitution: who may govern, how the text may change without rolling back protections, how it relates to other law, and how adopted how-to files stay bound to this source.*
 
-Chapters **Twenty-Seven through Thirty-One** close this Constitution. Together they complete the [constitutional owner register](#6-principles-definitions-and-rights) for governance, change validity, and incorporation: who may govern legitimately, how the Constitution may lawfully change, and how adopted implementation text stays bound to constitutional source without silent drift.
+Chapters **Twenty through Twenty-Four** (*Governance, Change, and Incorporation*) close this Constitution. Together they complete the [constitutional owner register](#6-principles-definitions-and-rights) for governance, change validity, and incorporation: who may govern legitimately, how the Constitution may lawfully change, and how adopted implementation text stays bound to constitutional source without silent drift.
 
 Each summary below states what the chapter owns and what it produces.
 

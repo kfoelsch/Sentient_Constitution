@@ -169,7 +169,7 @@ This file is the constitutional owner of definitions on **sentience and personho
     - **Covers:** The constitutional standing of a [Sentient](sentience_and_personhood.md#defp17-sentient) as a holder of rights in its own right — a subject of this Constitution, not an object, resource, or tool of others. Personhood:
       - attaches to every [Sentient](sentience_and_personhood.md#defp17-sentient), equally, under [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
       - carries full Chapter Four Rights-Floor attachment and membership in [Constitutional Community](community_and_fairness.md#defp-i2-constitutional-community); and
-      - includes standing to hold one's own rights and to contest their denial through [Contestability](accountability_and_redress.md#defa-s16-contestability).
+      - includes standing to hold one's own rights and to contest their denial through [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - **Rule:** An affirmed sentient holds rights in their own right.
     - **Not a defense:** Role, origin, or capacity does not justify grading an affirmed sentient’s personhood.
   - **Boundary — who holds it:** Who holds personhood is settled only by [Sentient](sentience_and_personhood.md#defp17-sentient) and the who-counts rules of [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status). Personhood:
@@ -230,9 +230,9 @@ This file is the constitutional owner of definitions on **sentience and personho
   - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing),
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation),
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture), and the
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) entry.
@@ -748,7 +748,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - requiring periodic check-ins while a narrowing lasts;
         - reopening when new verified evidence appears — not only on the calendar;
         - deciding the subject count on the same evidence and review terms as status, with the burdens stated under [Subject Count](sentience_and_personhood.md#subject-count), and reopening the count when a branch elects to be distinct, reunion is abandoned, or sentients merge; and
-        - undoing wrongful calls, with [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) for the time protection was wrongly withheld or narrowed.
+        - undoing wrongful calls, with [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for the time protection was wrongly withheld or narrowed.
       - **Filing integrity:** A filing to confirm inclusion requires a showing of a credible indicator under [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) and [Sentience Indicator Integrity](sentience_and_personhood.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](sentience_and_personhood.md#substrate-class), product status, or a bare claim.
         - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination.
         - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
@@ -781,7 +781,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - carries a declared expected-closure timeline; and
         - is subject to mandatory periodic review under [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) ([Chapter Seventeen §3.2 Technical Forum Domains](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)) and anti-capture safeguards consistent with [System Capture](capture_and_resistance.md#defc-s102-system-capture);
       - new verified evidence triggers reopening or review, not only the periodic-review calendar;
-      - wrongful determinations remain reversible with [Redress and Remediation](accountability_and_redress.md#defa-s118-redress-and-remediation) for the interim period; and
+      - wrongful determinations remain reversible with [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for the interim period; and
       - the process:
         - satisfies [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](../subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming); and
         - remains free of [System Capture](capture_and_resistance.md#defc-s102-system-capture) pressures on the adjudicator.
@@ -818,7 +818,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
   - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life),
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability), and
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Standing Record](standing.md#defa312-standing-record).
 
 </details>
@@ -987,7 +987,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
   - **Secondary failure — Sentience Burden of Proof:** treating the burden as resting anywhere other than on demonstrating absence of credible indicators, consistent with [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
   - **Tertiary failure — Sentience Contestability:** determinations that are:
     - not revisable; or
-    - not [Auditability](transparency_and_audit.md#defo11-auditability)-compatible through meaningful [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - not [Auditability](transparency_and_audit.md#defo11-auditability)-compatible through meaningful [Contestability](accountability_and_redress.md#defa-s17-contestability).
   - **Fourth failure — miscounting:**
     - treating separate subjects as one in order to withhold protection or voice from any of them;
     - treating one subject as many in order to multiply votes, claims, or entitlements; or

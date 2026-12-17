@@ -94,7 +94,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
   - **Primary failure:**
     - treating stakeholder consultation, operational participation, system use, branding, market presence, or impact-weighted stakeholder process as a substitute for documented constitutional authorization;
     - using impact-weighted stakeholder voting to constitute or durably restructure governing authority where [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) requires the political-equality floor; or
-    - treating constitutional authorization as eliminating stakeholder participation, representation, [Contestability](accountability_and_redress.md#defa-s16-contestability), or [Due Process](accountability_and_redress.md#defa-s17-due-process) duties within already-authorized systems or bounded decision domains ([Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers)).
+    - treating constitutional authorization as eliminating stakeholder participation, representation, [Contestability](accountability_and_redress.md#defa-s17-contestability), or [Due Process](accountability_and_redress.md#defa-s18-due-process) duties within already-authorized systems or bounded decision domains ([Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers)).
 
 ---
 
@@ -119,7 +119,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
   - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer),
   - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
   - [Governance](governance_architecture.md#defa-s43-governance),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 - Layer: **Constitutional Contract Layer (CCL)**. Distinct from **Stakeholder System Participation (SSP)** inside already-authorized systems.
 
 </details>
@@ -152,7 +152,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - Check that it belongs to a recognized family in [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism), or is a hybrid that passes the **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates.
     - **Can it be audited and challenged?**
       - Check auditability: records show how far the authority reaches, how often it is renewed or reauthorized, and the material limits on delegated power, in proportion to system classification and [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact).
-      - Check that there are [contestable](accountability_and_redress.md#defa-s16-contestability) challenge routes when authorization is disputed, drifts, or is captured and, where feasible, a path to peaceful succession or reauthorization.
+      - Check that there are [contestable](accountability_and_redress.md#defa-s17-contestability) challenge routes when authorization is disputed, drifts, or is captured and, where feasible, a path to peaceful succession or reauthorization.
     - **Special cases:**
       - Where the mechanism decides [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), check that it gives each entitled sentient an equal vote under the political-equality floor ([Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)).
       - Where it uses sortition, apply the sortition integrity floor in **Chapter Twenty §3.1** (*Mechanism Families, Auditability, and Pluralism*).
@@ -251,7 +251,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
 - Chapter Two basis: Chapter Two §14.1, §6, Chapter Two §12.2, §19.2, §16 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Auditability](transparency_and_audit.md#defo11-auditability),
-  - [Contestability](accountability_and_redress.md#defa-s16-contestability),
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and Chapter Twenty-One / Chapter Twenty-Two mechanics where materially implicated.
 
@@ -273,7 +273,7 @@ Where admission scope is met, this cluster is the place those questions must be 
 - **which texts count as the official Constitution** — the adopted, versioned corpus, not drafts, notes, or unofficial copies;
 - **how authority ranks inside that corpus** — which chapters and layers control when topics overlap, including owner non-relocation and supremacy effect under [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
 - **which source wins after a valid adoption** — binding obligations prevail within the scope that was actually adopted; and
-- **whether claimed duties can be checked and enforced in practice** — through [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability), not claimed on paper alone.
+- **whether claimed duties can be checked and enforced in practice** — through [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability), not claimed on paper alone.
 
 When any of those questions is in play, read the cluster members together rather than treating one as enough on its own.
 
@@ -282,7 +282,7 @@ When any of those questions is in play, read the cluster members together rather
 - [Corpus](corpus_and_authority.md#defi13-corpus); and
 - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 
-[Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) lives in this section as a supporting definition read with the cluster; it is not an additional joint-invocation member unless independently required. The positive owner register of which chapter owns which substantive domain lives in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11). Owner non-relocation and supremacy effect are stated under [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy). Practical enforceability of binding claims routes under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
+[Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) lives in this section as a supporting definition read with the cluster; it is not an additional joint-invocation member unless independently required. The positive owner register of which chapter owns which substantive domain lives in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11). Owner non-relocation and supremacy effect are stated under [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy). Practical enforceability of binding claims routes under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
 **Anti-bypass.** A question about which text binds may not be broken into separate pieces so that no one answers it as a whole. The pieces include how a text is labeled, what a process record says, which edition is displayed, and how an explanatory note reads it. Breaking the question up this way is non-compliant where it:
 
@@ -321,7 +321,7 @@ See **Anti-Segmentation Principle**.
     - [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint);
   - making binding claims enforceable in practice:
     - [Auditability](transparency_and_audit.md#defo11-auditability);
-    - [Contestability](accountability_and_redress.md#defa-s16-contestability);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
   - keeping governance layers apart:
     - [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers);
     - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
@@ -380,7 +380,7 @@ See **Anti-Segmentation Principle**.
         - [Chapter Twenty-Three §7 Relation to Applicable External Law](../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law), which leaves applicable external law in place; and
       - **what cannot narrow it:** implementation text, support text, private arrangements, a declared emergency, or operational practice may not narrow those binding obligations within their valid limits.
 
-    Practical enforceability of binding claims — observable, contestable compliance rather than paper promises — is assessed under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
+    Practical enforceability of binding claims — observable, contestable compliance rather than paper promises — is assessed under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
     For adopters, [Internal Hierarchy for Adopters](../core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Three** applies this same paired rule at the line between the binding Constitution and adopted implementation text:
     - this Constitution and its integrated definitions control how the text is read and what counts as compliance; and
@@ -410,7 +410,7 @@ See **Anti-Segmentation Principle**.
       - Confirm that binding obligations prevail within the limits of valid adoption and of their governance layer, and that calling something implementation, support, private, or an emergency does not narrow them.
       - For practical enforceability, apply:
         - [Auditability](transparency_and_audit.md#defo11-auditability); and
-        - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+        - [Contestability](accountability_and_redress.md#defa-s17-contestability).
       - For whether a question belongs to the Constitutional Contract Layer or to stakeholder participation, apply [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers).
       - Apply the Subcore 3-C burden, traceability, and verification requirements to any claim that layers collide, that an owner boundary was crossed, or that the supremacy effect was defeated.
 <a id="authority-stack-c"></a>
@@ -484,7 +484,7 @@ See **Anti-Segmentation Principle**.
       - which outside texts have been incorporated, and who holds the official copy of each; and
       - how much authority each source carries.
     - Classified obligations remain owned by their canonical owner homes under the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
-    - Practical enforceability of binding constraint claims routes under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - Practical enforceability of binding constraint claims routes under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
   - **Out of scope:** Optional guidance, aspirational norms, or policy preferences that do not determine validity of a constitutional claim, system action, or governance act.
 <a id="constitutional-constraint-a"></a>
 - **How to measure and assess**

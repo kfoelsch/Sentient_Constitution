@@ -50,7 +50,7 @@ CHAPTER_WORD = (
     r"Nineteen|Eighteen|Seventeen|Sixteen|Fifteen|Fourteen|Thirteen|Twelve|Eleven|Ten|"
     r"Nine|Eight|Seven|Six|Five|Four|Three|Two|One"
 )
-CHAPTER_RE = re.compile(rf"\bChapter\s+(?:{CHAPTER_WORD})\b")
+CHAPTER_RE = re.compile(rf"\bChapters?\s+(?:{CHAPTER_WORD})\b")
 SKIP_LINE_RE = re.compile(r"^\s*(\*\*(Previous|Next) file:\*\*|#{1,6} )")
 CODE_SPAN_RE = re.compile(r"`[^`]*`")
 LINK_URL_RE = re.compile(r"\]\([^)\s]+\)")

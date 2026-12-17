@@ -795,7 +795,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-XXIV-C-DELAY-001
 - **Class:** adversarial / anti-delay
 - **Summary:** Designed backlog and exhaustion delay defeat **Article XVII-B** and **Article XXX-C**; chronic underfunding of remedy organ under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) is non-compliance; allegations must not substitute for verified standing during delay.
-- **Read with:** [Subcore 3-I — Timeliness](../definitions/apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-K — Timely Resolution](../definitions/accountability_and_redress.md#defa-s122-timely-resolution); **CF-16.445 §6**; **CF-16.445 §7**.
+- **Read with:** [Subcore 3-I — Timeliness](../definitions/apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-K — Timely Resolution](../definitions/accountability_and_redress.md#defa-s123-timely-resolution); **CF-16.445 §6**; **CF-16.445 §7**.
 
 ### Scenario ID: RS-XXIV-C-REPEAT-001
 - **Class:** adversarial / repeated filings and enforcement
