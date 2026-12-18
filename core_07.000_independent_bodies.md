@@ -376,6 +376,7 @@ Each entry below names an Independent Body that this Constitution requires of ev
   - no body chooses who leads the independent analysis of its own failure, and every lead names their conflicts before work starts;
   - any sentient affected by a failure may ask the office for an independent lead, and gets a public answer with reasons;
   - the lead controls the findings, which the body may answer in public but may not edit or delay;
+  - a correction that meets the audit bar is declared fixed only by an independent auditor, never by the body that made it;
   - lessons from one body's failure are published where every other body can learn from them, and each body says in public how it responds; and
   - the office punishes no one, decides no misconduct case, and orders no correction itself: it finds causes and hands what it finds to the bodies and forums that can act.
 

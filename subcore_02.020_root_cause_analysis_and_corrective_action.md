@@ -215,13 +215,38 @@ A conflicted sentient may still give evidence and help reconstruct events.
 
 <br>
 
-*In plain terms: each correction needs someone able to make it, a deadline, and a way to tell whether it worked.*
+*In plain terms: each correction needs someone able to make it, a deadline, and a way to tell whether it worked. Corrections at larger or riskier bodies, and a random sample of the rest, are checked by an independent auditor, and only that auditor can declare them fixed.*
 
 The Operating Party must document a corrective and preventive action plan and carry out the measures within its authority.
 
 - **Match action to cause:** explain what each change addresses, what resources it needs, who is responsible, when it is due, and how effectiveness will be tested. Refer decisions beyond the operator's authority to the body that can make them.
 - **Prevent recurrence:** examine other operations exposed to the same cause and extend applicable safeguards to them. If the cause is uncertain, assign further investigation, maintain interim protection, and specify the next review.
 - **Deadlines:** observe every applicable deadline for protection, reporting, investigation, correction, and review. The plan cannot extend those deadlines or replace a binding order.
+
+**Audit bar:** an independent auditor checks a correction where any of these holds:
+
+- **Class C and above:** the correction comes from an analysis at a Class C or higher System or Institution;
+- **Serious harm:** it addresses a cause of serious harm under §7 (*Independence and Conflicts of Interest*);
+- **Replacement:** it replaces a correction that failed;
+- **Ordered or challenged:** a forum ordered it, or upheld a challenge to it; or
+- **Spot check:** the [Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*) draws it by lot in its published sample of at least one in ten of the other Class P and L corrections closed per year.
+
+**Who audits:** the auditor is drawn by lot from the roster under [Subcore 7-T §4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). The auditor is never the lead who recommended the correction, and never a sentient conflicted under §7 (*Independence and Conflicts of Interest*). At Class A and B, the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) also verifies the figures the verdict rests on. The Operating Party repays the cost through the office, as it does for an independent lead.
+
+**What the auditor checks:**
+
+- **Plan check:** before work starts, the auditor confirms that each correction has an owner, a deadline, and an effectiveness test that could show the correction failed. A test that could not show failure goes back to be rewritten;
+- **Completion check:** the auditor confirms the work was done as planned, from documents, site visits, and interviews with staff;
+- **Effectiveness check:** at the planned test date, the auditor re-measures against the baseline under §10 (*Verification of Effectiveness*) and looks for harm shifted elsewhere; and
+- **Durability check:** at Class A and B, the auditor checks again that the improvement held, within a review interval of eighteen months to two years after the correction is verified. A correction that did not hold is failed.
+
+**Audit verdict:** only the auditor may mark an audited correction verified. The verdict is one of these:
+
+- **Verified:** the correction worked and is closed;
+- **Not yet shown:** the correction stays open, with a new test date that the auditor sets; or
+- **Failed:** the analysis reopens under §10 (*Verification of Effectiveness*), and its next lead is independent under §7 (*Independence and Conflicts of Interest*).
+
+The verdict binds the Operating Party. It may challenge the verdict before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under §12 (*Oversight, Challenge, and Escalation*), and the verdict stands unless the forum sets it aside. Every verdict is published in the summary under §11 (*Publication, Institutional Learning, and Recurrence*) and in the lessons register under [Subcore 7-T §6 Lessons Across Bodies](subcore_07.200_public_root_cause_evaluation_office.md#6-lessons-across-bodies).
 
 <a id="9-training-and-competence-evaluation"></a>
 ### 9. Training and Competence Evaluation
@@ -262,7 +287,7 @@ The evaluator must check the effect of each change against the planned test and 
 
 - **Compare like cases:** establish the baseline, affected population, period, and measure of harm. Mark when each change took effect. Where comparable observations support it, apply [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) at the applicable monitoring class.
 - **Check for lasting improvement:** compare later results with the baseline and look for harm shifted elsewhere. Where data are sparse, examine cases, near misses, and realistic tests directly. State what remains uncertain.
-- **Act on the result:** distinguish completed work from verified improvement. Keep unverified actions open for follow-up. If a correction fails, reopen the analysis, revise the plan, and test again.
+- **Act on the result:** distinguish completed work from verified improvement. Keep unverified actions open for follow-up. A correction under the audit bar in §8 (*Corrective and Preventive Action*) is verified only by its auditor. If a correction fails, reopen the analysis, revise the plan, and test again.
 
 <a id="11-publication-institutional-learning-and-recurrence"></a>
 ### 11. Publication, Institutional Learning, and Recurrence

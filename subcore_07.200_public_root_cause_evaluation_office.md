@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 7-T is the constitutional owner of the **independent evaluator roster**, the **assignment of independent leads**, and the **public lessons register**.
+Subcore 7-T is the constitutional owner of the **independent evaluator roster**, the **assignment of independent leads and correction auditors**, and the **public lessons register**.
 
 ---
 
@@ -43,7 +43,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 **Subcore scope:** The office:
 
 - **Its work:**
-  - keeps the evaluator roster and assigns independent leads (§4 *The Evaluator Roster*);
+  - keeps the evaluator roster and assigns independent leads and correction auditors (§4 *The Evaluator Roster*);
   - leads some analyses itself (§5 *Analyses It Leads Itself*); and
   - keeps the public lessons register and makes recommendations (§6 *Lessons Across Bodies*);
 - **Its bounds:**
@@ -128,6 +128,10 @@ The office keeps the roster on these terms:
   - **Screened, then drawn:** the office screens qualified evaluators in the right field for the conflicts that Subcore 2-B §7 (*Independence and Conflicts of Interest*) lists, then draws one by lot, publishes the draw, and names a drawn alternate;
   - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one body's work;
   - **Sized to demand:** because every analysis at a Class C or higher System or Institution needs an independent lead, the office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
+- **How a correction auditor is assigned:**
+  - **Audit bar:** the office assigns an auditor to every correction that meets the audit bar in [Subcore 2-B §8 Corrective and Preventive Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#8-corrective-and-preventive-action);
+  - **Spot checks:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L corrections closed per year, and audits each one drawn;
+  - **Separate from the lead:** it screens auditors as it screens leads and never assigns the lead who recommended a correction to audit it. The Operating Party repays the auditor's cost on the same terms as a lead's.
 - **How the lead is supported:**
   - **Paid by the office:** the office pays the lead at its published rate and recovers its cost from the Operating Party, which may not withhold or vary it because of the findings;
   - **Help where needed:** the office provides method support, specialist advice, and safe-participation support for affected sentients. It never edits the findings.
@@ -196,7 +200,7 @@ The office shares what analyses find on these terms:
 The office's power is limited as follows:
 
 - **No blame:** its root-cause findings are not violation findings or misconduct findings and are not entries in anyone's Standing Record. Whether anyone is at fault is for a forum.
-- **No orders:** a recommendation binds no one. A forum may order a correction on the evidence the office publishes.
+- **No orders:** a recommendation binds no one. A forum may order a correction on the evidence the office publishes. An auditor's verdict has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there.
 - **No compulsion beyond access:** it has the access to information that Chapter Seven §3 (*Access to information*) gives an Independent Body, and no other power to compel.
 - **Accounts protected:** an account given to it in good faith is not used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest) (*Independence and Conflicts of Interest*).
 - **Misconduct goes elsewhere:** where an analysis turns up evidence of misconduct, the office refers it to the investigative service or a forum and keeps looking only for causes.
@@ -261,7 +265,8 @@ The office works with other bodies as follows:
 The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
 
 - **Assignment time:** time from a request to an assigned lead, and requests it could not fill;
-- **Analysis time:** time from assignment to published findings, by kind of analysis; and
+- **Analysis time:** time from assignment to published findings, by kind of analysis;
+- **Audit verdicts:** the share of audited corrections found verified, not yet shown, or failed, and of spot checks that find a correction failed; and
 - **Lessons that hold:** recurrence of a cause after the recommendation addressing it was accepted and carried out.
 
 ---

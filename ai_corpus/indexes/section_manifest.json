@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T14:58:38+00:00",
+  "generated_at": "2026-12-18T15:10:52+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -585,13 +585,13 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 386,
+      "total_lines": 387,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":386,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":387,"anchor":"#chapter-seven-independent-bodies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":52,"line_end":66,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Independent Bodies Exist","level":3,"line_start":67,"line_end":94,"anchor":"#2-why-independent-bodies-exist"},
         {"header":"3. What Makes a Body Independent","level":3,"line_start":95,"line_end":235,"anchor":"#3-what-makes-a-body-independent"},
-        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":236,"line_end":386,"anchor":"#4-the-bodies-this-constitution-creates"}
+        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":236,"line_end":387,"anchor":"#4-the-bodies-this-constitution-creates"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
@@ -1001,9 +1001,9 @@
       ]
     },
     "subcore_02.020_root_cause_analysis_and_corrective_action.md": {
-      "total_lines": 309,
+      "total_lines": 334,
       "sections": [
-        {"header":"SUBCORE 2-B: ROOT-CAUSE ANALYSIS AND CORRECTIVE ACTION","level":1,"line_start":2,"line_end":309,"anchor":"#subcore-2-b-root-cause-analysis-and-corrective-action"},
+        {"header":"SUBCORE 2-B: ROOT-CAUSE ANALYSIS AND CORRECTIVE ACTION","level":1,"line_start":2,"line_end":334,"anchor":"#subcore-2-b-root-cause-analysis-and-corrective-action"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Root Causes Must Be Identified","level":3,"line_start":40,"line_end":61,"anchor":"#2-why-root-causes-must-be-identified"},
         {"header":"3. Applicability and Responsibility","level":3,"line_start":62,"line_end":85,"anchor":"#3-applicability-and-responsibility"},
@@ -1011,11 +1011,11 @@
         {"header":"5. Immediate Containment and Evidence Preservation","level":3,"line_start":117,"line_end":136,"anchor":"#5-immediate-containment-and-evidence-preservation"},
         {"header":"6. Investigation and Causal Analysis","level":3,"line_start":137,"line_end":160,"anchor":"#6-investigation-and-causal-analysis"},
         {"header":"7. Independence and Conflicts of Interest","level":3,"line_start":161,"line_end":206,"anchor":"#7-independence-and-conflicts-of-interest"},
-        {"header":"8. Corrective and Preventive Action","level":3,"line_start":207,"line_end":226,"anchor":"#8-corrective-and-preventive-action"},
-        {"header":"9. Training and Competence Evaluation","level":3,"line_start":227,"line_end":247,"anchor":"#9-training-and-competence-evaluation"},
-        {"header":"10. Verification of Effectiveness","level":3,"line_start":248,"line_end":267,"anchor":"#10-verification-of-effectiveness"},
-        {"header":"11. Publication, Institutional Learning, and Recurrence","level":3,"line_start":268,"line_end":285,"anchor":"#11-publication-institutional-learning-and-recurrence"},
-        {"header":"12. Oversight, Challenge, and Escalation","level":3,"line_start":286,"line_end":309,"anchor":"#12-oversight-challenge-and-escalation"}
+        {"header":"8. Corrective and Preventive Action","level":3,"line_start":207,"line_end":251,"anchor":"#8-corrective-and-preventive-action"},
+        {"header":"9. Training and Competence Evaluation","level":3,"line_start":252,"line_end":272,"anchor":"#9-training-and-competence-evaluation"},
+        {"header":"10. Verification of Effectiveness","level":3,"line_start":273,"line_end":292,"anchor":"#10-verification-of-effectiveness"},
+        {"header":"11. Publication, Institutional Learning, and Recurrence","level":3,"line_start":293,"line_end":310,"anchor":"#11-publication-institutional-learning-and-recurrence"},
+        {"header":"12. Oversight, Challenge, and Escalation","level":3,"line_start":311,"line_end":334,"anchor":"#12-oversight-challenge-and-escalation"}
       ]
     },
     "subcore_03.010_definition_structure.md": {
@@ -1635,19 +1635,19 @@
       ]
     },
     "subcore_07.200_public_root_cause_evaluation_office.md": {
-      "total_lines": 271,
+      "total_lines": 276,
       "sections": [
-        {"header":"SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE","level":1,"line_start":2,"line_end":271,"anchor":"#subcore-7-t-public-root-cause-evaluation-office"},
+        {"header":"SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE","level":1,"line_start":2,"line_end":276,"anchor":"#subcore-7-t-public-root-cause-evaluation-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":60,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Root-Cause Evaluation Office Exists","level":3,"line_start":61,"line_end":83,"anchor":"#2-why-the-public-root-cause-evaluation-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":84,"line_end":106,"anchor":"#3-independence-and-placement"},
-        {"header":"4. The Evaluator Roster","level":3,"line_start":107,"line_end":135,"anchor":"#4-the-evaluator-roster"},
-        {"header":"5. Analyses It Leads Itself","level":3,"line_start":136,"line_end":159,"anchor":"#5-analyses-it-leads-itself"},
-        {"header":"6. Lessons Across Bodies","level":3,"line_start":160,"line_end":181,"anchor":"#6-lessons-across-bodies"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":182,"line_end":204,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with Other Bodies","level":3,"line_start":205,"line_end":226,"anchor":"#8-working-with-other-bodies"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":227,"line_end":247,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":248,"line_end":271,"anchor":"#10-statistical-process-control"}
+        {"header":"4. The Evaluator Roster","level":3,"line_start":107,"line_end":139,"anchor":"#4-the-evaluator-roster"},
+        {"header":"5. Analyses It Leads Itself","level":3,"line_start":140,"line_end":163,"anchor":"#5-analyses-it-leads-itself"},
+        {"header":"6. Lessons Across Bodies","level":3,"line_start":164,"line_end":185,"anchor":"#6-lessons-across-bodies"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":186,"line_end":208,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with Other Bodies","level":3,"line_start":209,"line_end":230,"anchor":"#8-working-with-other-bodies"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":231,"line_end":251,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":252,"line_end":276,"anchor":"#10-statistical-process-control"}
       ]
     },
     "subcore_08.010_system_classification.md": {
