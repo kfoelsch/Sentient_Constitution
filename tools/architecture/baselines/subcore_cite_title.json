@@ -51,14 +51,6 @@
       "snippet": "[Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail) | - [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-loc"
     },
     {
-      "key": "core_04.000_rights_part_a.md::3c784e579f16",
-      "snippet": "[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) | > - [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types), attached to this ch"
-    },
-    {
-      "key": "core_04.000_rights_part_a.md::4d02ea5b3d7d",
-      "snippet": "[Subcore 4-C](subcore_04.090_adoption_transition_architecture.md#subcore-4-c-adoption-transition-architecture-and-operational-pushes) | > - [Subcore 4-C](subcor"
-    },
-    {
       "key": "core_04.000_rights_part_a.md::8ab8ab8db508",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **When certification appli"
     },
@@ -89,10 +81,6 @@
     {
       "key": "core_04.000_rights_part_a.md::e03170200478",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **Dependent systems:** Som"
-    },
-    {
-      "key": "core_04.000_rights_part_a.md::eab48ec5a84c",
-      "snippet": "[Subcore 4-B](subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) | > - [Subcore 4-B](subcore_04.080_integrity_trig"
     },
     {
       "key": "core_04.000_rights_part_a.md::fe45f46928c5",
@@ -157,10 +145,6 @@
     {
       "key": "core_05.000_charters.md::664a486ee741",
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - **[Subcore 8-B](subcore_08"
-    },
-    {
-      "key": "core_05.000_charters.md::a75db15e3164",
-      "snippet": "[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) | 13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](de"
     },
     {
       "key": "core_05.000_charters.md::b98c7b0aa661",
@@ -615,14 +599,6 @@
       "snippet": "[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) | - [Subcore 8-B](subcore_08.0"
     },
     {
-      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::1574f09c1f84",
-      "snippet": "[Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) | This file is the systems implementation home for **CS-4.305** (*Information types and ha"
-    },
-    {
-      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::cf9729a44d64",
-      "snippet": "[Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) | > This file contains **CS-4.305** (*Information types and handling*): System Data Types "
-    },
-    {
       "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::0223c0099522",
       "snippet": "[Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - [Subcore 10-B](../subcore_10.020_standing_a"
     },
@@ -871,15 +847,15 @@
       "snippet": "[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recerti"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::1b1203ae52ac",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::1b1203ae52ac",
       "snippet": "[Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) | - the"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::3bf569281396",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::3bf569281396",
       "snippet": "[Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) | | Tri"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::6e9db487c050",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::6e9db487c050",
       "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - **Standing Record:** a violation Standing Reco"
     },
     {

@@ -548,14 +548,14 @@
     {
       "old_id": "CS-2",
       "original_file": "corpus_systems/cs_02_b_data_classifications.md",
-      "machine_id": "SUB-04070",
+      "machine_id": "SUB-04010",
       "display_id": "S4-A",
       "layer": "SUBCORE",
       "core_home": "04",
       "title": "S4-A",
-      "destination_file": "subcore_04.070_data_types.md",
+      "destination_file": "subcore_04.010_data_types.md",
       "status": "active",
-      "machine_number": "04070",
+      "machine_number": "04010",
       "layer_digit": "0",
       "ordinal_name": "S4-A",
       "legacy_file_label": "CS-2 Part B",
@@ -567,84 +567,112 @@
         "CS-2"
       ],
       "pre_reorganization_2026_11_20": "CS-06310",
-      "pre_subcore_2026_11_20": "CS-04310"
+      "pre_subcore_2026_11_20": "CS-04310",
+      "pre_ch4_relabel_2026_12_18": {
+        "machine_id": "SUB-04070",
+        "display_id": "S4-A"
+      }
     },
     {
-      "machine_id": "SUB-04072",
-      "display_id": "S4-A",
-      "layer": "SUBCORE",
-      "core_home": "04",
-      "title": "S4-A",
-      "destination_file": "subcore_04.072_data_governance_and_control.md",
-      "status": "active",
-      "machine_number": "04072",
-      "layer_digit": "0",
-      "ordinal_name": "S4-A"
-    },
-    {
-      "machine_id": "SUB-04074",
-      "display_id": "S4-A",
-      "layer": "SUBCORE",
-      "core_home": "04",
-      "title": "S4-A",
-      "destination_file": "subcore_04.074_data_types_open_and_audit.md",
-      "status": "active",
-      "machine_number": "04074",
-      "layer_digit": "0",
-      "ordinal_name": "S4-A"
-    },
-    {
-      "machine_id": "SUB-04076",
-      "display_id": "S4-A",
-      "layer": "SUBCORE",
-      "core_home": "04",
-      "title": "S4-A",
-      "destination_file": "subcore_04.076_data_types_restricted_and_non_accessible.md",
-      "status": "active",
-      "machine_number": "04076",
-      "layer_digit": "0",
-      "ordinal_name": "S4-A"
-    },
-    {
-      "machine_id": "SUB-04078",
-      "display_id": "S4-A",
-      "layer": "SUBCORE",
-      "core_home": "04",
-      "title": "S4-A",
-      "destination_file": "subcore_04.078_data_types_creative_works_and_grants.md",
-      "status": "active",
-      "machine_number": "04078",
-      "layer_digit": "0",
-      "ordinal_name": "S4-A"
-    },
-    {
-      "old_id": "CI-6.210 §§3-4",
-      "original_file": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md",
-      "machine_id": "SUB-04080",
+      "machine_id": "SUB-04020",
       "display_id": "S4-B",
       "layer": "SUBCORE",
       "core_home": "04",
       "title": "S4-B",
-      "destination_file": "subcore_04.080_integrity_triggers_enforcement.md",
+      "destination_file": "subcore_04.020_data_governance_and_control.md",
       "status": "active",
-      "machine_number": "04080",
+      "machine_number": "04020",
       "layer_digit": "0",
       "ordinal_name": "S4-B",
-      "pre_subcore_2026_11_20": "CI-06210"
+      "pre_ch4_relabel_2026_12_18": {
+        "machine_id": "SUB-04072",
+        "display_id": "S4-A"
+      }
     },
     {
-      "old_id": null,
-      "original_file": null,
-      "machine_id": "SUB-04090",
+      "machine_id": "SUB-04030",
       "display_id": "S4-C",
       "layer": "SUBCORE",
       "core_home": "04",
       "title": "S4-C",
-      "destination_file": "subcore_04.090_adoption_transition_architecture.md",
+      "destination_file": "subcore_04.030_data_types_open_and_audit.md",
       "status": "active",
-      "machine_number": "04090",
+      "machine_number": "04030",
       "layer_digit": "0",
-      "ordinal_name": "S4-C"
+      "ordinal_name": "S4-C",
+      "pre_ch4_relabel_2026_12_18": {
+        "machine_id": "SUB-04074",
+        "display_id": "S4-A"
+      }
+    },
+    {
+      "machine_id": "SUB-04040",
+      "display_id": "S4-D",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-D",
+      "destination_file": "subcore_04.040_data_types_restricted_and_non_accessible.md",
+      "status": "active",
+      "machine_number": "04040",
+      "layer_digit": "0",
+      "ordinal_name": "S4-D",
+      "pre_ch4_relabel_2026_12_18": {
+        "machine_id": "SUB-04076",
+        "display_id": "S4-A"
+      }
+    },
+    {
+      "machine_id": "SUB-04050",
+      "display_id": "S4-E",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-E",
+      "destination_file": "subcore_04.050_data_types_creative_works_and_grants.md",
+      "status": "active",
+      "machine_number": "04050",
+      "layer_digit": "0",
+      "ordinal_name": "S4-E",
+      "pre_ch4_relabel_2026_12_18": {
+        "machine_id": "SUB-04078",
+        "display_id": "S4-A"
+      }
+    },
+    {
+      "old_id": "CI-6.210 §§3-4",
+      "original_file": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md",
+      "machine_id": "SUB-04060",
+      "display_id": "S4-F",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-F",
+      "destination_file": "subcore_04.060_integrity_triggers_enforcement.md",
+      "status": "active",
+      "machine_number": "04060",
+      "layer_digit": "0",
+      "ordinal_name": "S4-F",
+      "pre_subcore_2026_11_20": "CI-06210",
+      "pre_ch4_relabel_2026_12_18": {
+        "machine_id": "SUB-04080",
+        "display_id": "S4-B"
+      }
+    },
+    {
+      "old_id": null,
+      "original_file": null,
+      "machine_id": "SUB-04070",
+      "display_id": "S4-G",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-G",
+      "destination_file": "subcore_04.070_adoption_transition_architecture.md",
+      "status": "active",
+      "machine_number": "04070",
+      "layer_digit": "0",
+      "ordinal_name": "S4-G",
+      "pre_ch4_relabel_2026_12_18": {
+        "machine_id": "SUB-04090",
+        "display_id": "S4-C"
+      }
     },
     {
       "old_id": "Chapter 7",

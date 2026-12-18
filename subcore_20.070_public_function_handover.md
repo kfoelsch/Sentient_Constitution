@@ -172,7 +172,7 @@ Each public institution publishes a **handover line** for each function it holds
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- Read with: [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
 
 </details>
 
@@ -191,7 +191,7 @@ Each public institution publishes a **handover line** for each function it holds
 
 **How data moves:**
 
-- **Same protections:** each data type keeps the handling that [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) sets for it, and personal data moves only as far as the matter needs.
+- **Same protections:** each data type keeps the handling that [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) sets for it, and personal data moves only as far as the matter needs.
 - **Logged:** each transfer is logged, and the sentient named is told unless a forum orders otherwise for a stated time.
 - **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data, and stays under the protections of the adopter it came from.
 

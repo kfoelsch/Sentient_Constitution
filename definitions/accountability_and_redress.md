@@ -207,7 +207,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
   - [Subcore 8-B §4.4](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4);
   - [Subcore 8-F §3](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3); and **
-  - [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where attributable action or audit-level responsibility is materially implicated.
+  - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where attributable action or audit-level responsibility is materially implicated.
 - Read with:
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action),
   - [Accountability](apex_accountability_leg.md#accountability),
@@ -561,9 +561,9 @@ This file is the constitutional owner of definitions on **accountability and red
       - the material facts on which it rests.
 
       While those facts hold, the enforcement body acts on it, and negotiates within normal limits, without going back to the forum. A step is paused or abandoned only when a named material fact changes materially, in a way that would have led the forum to issue a different Enforcement Record or none.
-    - **Rule:** Enter the forum’s written authorization for a special-enforcement step on the Forum Case Record, and classify its contents under [Subcore 4-A §12 Data Classifications](../subcore_04.074_data_types_open_and_audit.md#12-data-classifications):
-      - **Type O by default once open or completed:** the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O** ([Subcore 4-A §12.3 Type O](../subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data));
-      - **Type S while operational secrecy is needed:** parts whose advance or immediate disclosure would defeat the step or put a sentient, witness, or responder in danger are held as **Type S** ([Subcore 4-A §12.9 Type S](../subcore_04.076_data_types_restricted_and_non_accessible.md#129-type-s-safety-security-and-restricted-investigation-data)) on a reviewable clock, moving to **Type O** (or a **Type O** summary) as soon as that risk ends; and
+    - **Rule:** Enter the forum’s written authorization for a special-enforcement step on the Forum Case Record, and classify its contents under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
+      - **Type O by default once open or completed:** the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O** ([Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data));
+      - **Type S while operational secrecy is needed:** parts whose advance or immediate disclosure would defeat the step or put a sentient, witness, or responder in danger are held as **Type S** ([Subcore 4-D §8 Type S](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)) on a reviewable clock, moving to **Type O** (or a **Type O** summary) as soon as that risk ends; and
       - **Type I / Type N preserved:** victim, witness, contact, location, and private Standing Record details (slots 1–4) keep their **Type I** or **Type N** protections and are never exposed by **Type O** release or **Type S** expiry.
     - **Not a defense:** An unwritten authorization does not establish an Enforcement Record.
   - **Out of scope:**

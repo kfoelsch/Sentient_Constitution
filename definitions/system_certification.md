@@ -606,7 +606,7 @@ This file is the constitutional owner of definitions on **system certification**
   - **Out of scope:**
     - the first [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) of a system;
     - reopening — review that does not wait for the schedule because a trigger has fired (material change, concealed behavior, dependency growth, incident, or credible challenge), which is stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers);
-    - reclassification under **Subcore 8-A §3.5** (*Reclassification requirement*) or scheduled data-type re-evaluation under **Subcore 4-A §8.1** (*Reclassification and lifecycle governance*) taken alone — each recertification must verify those, and neither substitutes for it; or
+    - reclassification under **Subcore 8-A §3.5** (*Reclassification requirement*) or scheduled data-type re-evaluation under **Subcore 4-B §4.1** (*Reclassification and lifecycle governance*) taken alone — each recertification must verify those, and neither substitutes for it; or
     - periodic revalidation of other things, such as stewardship claims under [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty) or governance mechanisms under **Article XXXII-B** (*Periodic Revalidation and Transparent Change*) —
     those sit under their own homes, not under this entry.
   - **Depends on:**
@@ -711,7 +711,7 @@ This file is the constitutional owner of definitions on **system certification**
 - **Canonical owner:**
   - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) states the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge;
   - **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification)** own System Classification Record dual-axis contents, disclosure, challenge, and reclassification; and
-  - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** own System Data Types Record contents, disclosure, challenge, and retyping. These entries provide the Chapter Three meanings only.
+  - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** own System Data Types Record contents, disclosure, challenge, and retyping. These entries provide the Chapter Three meanings only.
 - **Cluster boundary:** [Dependency and Cross-System Support](efficiency_capacity_dependency.md#defc-s3-dependency-and-cross-system-support) remains outside this group — certification may check **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) duties when shared-infrastructure reliance is in scope, but it is not a member of that **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
 
 **Topic group members.** This group comprises:
@@ -1068,7 +1068,7 @@ This file is the constitutional owner of definitions on **system certification**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical content owners: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** govern the type inventory, handling posture, disclosure, challenge, and retyping.
+- Canonical content owners: **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** govern the type inventory, handling posture, disclosure, challenge, and retyping.
 - Read with [Authority Stack and Internal Hierarchy](corpus_and_authority.md#owner-non-relocation) and the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 - Canonical incorporation owner: [Subcore 8-B — §4.4 — Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) and [Subcore 8-F §3.1](../subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*when System Alignment Certification runs*).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
@@ -1104,7 +1104,7 @@ This file is the constitutional owner of definitions on **system certification**
     - The System Data Types Record is **material audited information**: data that auditing processes require.
     - **Rule:** the System Data Types Record states:
       - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
-      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](../subcore_04.072_data_governance_and_control.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
+      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-B §7.3](../subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
                     - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**; and
                     - classification rationale for ambiguous or multi-type data.
                   - **Access and lifecycle controls:**

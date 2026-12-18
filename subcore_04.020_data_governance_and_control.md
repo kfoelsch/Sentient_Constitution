@@ -1,24 +1,75 @@
-<a id="subcore-4-a-part-2-data-governance-and-control"></a>
-# SUBCORE 4-A (PART 2): DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL
+<a id="subcore-4-b-data-governance-and-control"></a>
+# SUBCORE 4-B: DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-A (Part 2 of 5)**, split from `subcore_04.070_data_types.md` on 2026-12-16 for reading clarity without changing section numbers or duties.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§7–11. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A (Part 1)](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types — Rules and Access-Posture Bands*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
 > **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
 
 <br>
 
-This file holds **Part 2** of Subcore 4-A: proportional access and handling, cross-domain governance principles, data separation and attribution, the Type O public baseline for Class A/B/C systems and institutions, and sentients' control over their own data.
+**Subcore 4-B** is the constitutional owner of **data governance**: proportional access and handling, cross-domain governance (reclassification and lifecycle, transparency levels and audit access, integrity of handling, accountability and attribution, proportional retention), separation of data domains, the **Type O** public baseline for Class A/B/C systems and institutions and for System Certification Records and Institutional Certification Records, and sentients' control over their own data (identity self-ownership, continuity-critical exportability, collection notice, and deletion). What each data type is, and how data is typed, stays in [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+
+### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*); [Article VII](core_04.010_rights_part_b.md#article-vii-self-ownership) (*Self-Ownership*); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*); [Subcore 4-C](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o) (*Open and Audit-Accessible Data Types*); [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) (*Restricted and Non-Accessible Data Types*).
+
+</details>
+
+<br>
+
+*In plain terms: once data has a type, this Subcore says how it must be handled: the more a system affects others, the stricter its access, audit, and record-keeping; data domains stay apart; high-impact systems publish a public baseline; and sentients keep control of the data about themselves, including the right to see what is collected, take it with them, and have it deleted.*
+
+**Purpose:** **Subcore 4-B** sets the handling rules that apply across all data types, so that typing data has real effect on how systems use it.
+
+**Role:** [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) says how data is typed and which band each type sits in; [Subcore 4-C](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o) (*Open and Audit-Accessible Data Types*), [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) (*Restricted and Non-Accessible Data Types*), and [Subcore 4-E](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t) (*Creative Works and Commercial Grants*) set the duties of each type. **Subcore 4-B** sets what every type shares: proportional access, lifecycle and audit governance, separation and attribution, the **Type O** public baseline, and sentients' control over their own data.
+
+**Subcore scope:** Every system and institution that holds or processes data about sentients, the environment, or the info-sphere, with duties scaled to its class under **Subcore 8-A** (*System Classification*). The procedures for recording, disclosing, auditing, and challenging a system's handling stay in the systems corpus.
+
+### 2. Why Data Governance Is Shared
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*).
+- Read with: [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands).
+
+</details>
+
+<br>
+
+*In plain terms: typing data protects no one if a system can still move it freely, merge it with other data, or keep it forever. Shared handling rules close those gaps for every type at once.*
+
+A type says what data is; governance says what a system may do with it. Without shared rules, a system could type data correctly and still leak it through linkage, keep it after its purpose ends, hide who acted on it, or withhold the public baseline sentients need to check high-impact systems. Sentients also need the same means everywhere to see, take, correct, and delete data about themselves, whatever system holds it.
+
+**Grounded in:**
+
+- Preamble:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
+    - [Participation](definitions/apex_participation_leg.md#participation): sentients see, export, and delete data about themselves;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): every use of data is attributable to a named actor;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): high-impact systems publish a **Type O** baseline that anyone can check;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
+    - [Flourishing](core_00.000_preamble.md#flourishing): sentients keep control of their own identity and data;
+    - [Continuity](core_00.000_preamble.md#continuity): continuity-critical data survives the end or change of a service;
+- [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination);
+- Chapter Four Articles:
+  - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
+  - [Article VII](core_04.010_rights_part_b.md#article-vii-self-ownership) (*Self-Ownership*);
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*).
 
 ---
 
-<a id="7-proportional-access-and-handling"></a>
+<a id="3-proportional-access-and-handling"></a>
 
-### 7. Proportional access and handling
+### 3. Proportional access and handling
 
 *In plain terms: bigger impact means stricter access, more transparency, deeper audit, and stronger justification — you cannot claim light rules while causing heavy outside effects. When access is allowed or required, it must arrive in time to be useful.*
 
@@ -45,17 +96,17 @@ Where a type requires accessibility, disclosure, or audit access, systems must a
 **No** system may claim reduced requirements while exerting **material external** effects under [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 
-### 8. Cross-Domain Governance Principles
+### 4. Cross-Domain Governance Principles
 
-*In plain terms: these are the shared rules for how typed data is accessed, transformed, retyped, attributed, and retained across systems — stricter where impact is higher. Typing integrity and anti-evasion live in [§3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification)–[§6 Anti-Circumvention and Integrity of Classification](subcore_04.070_data_types.md#6-anti-circumvention-and-integrity-of-classification).*
+*In plain terms: these are the shared rules for how typed data is accessed, transformed, retyped, attributed, and retained across systems — stricter where impact is higher. Typing integrity and anti-evasion live in [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)–[Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification).*
 
 All data, regardless of classification, must be handled in accordance with the following cross-domain principles. These principles govern how classifications are applied, enforced, and interacted with across systems, and ensure alignment with **Chapter Four, Articles I through X** and the operational clusters of the joint-structure family (cross-implementation terms, oversight, audit, participation, accountability, continuity, and integrative operations). Survival-, environment-, and substrate-critical data handling remains grounded in **Articles I–III** and **VI** (*Equal Basic Rights*); participation, oversight, and protected-boundary duties run through **Articles VI through X**.
 
-The type sections in [§12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications) state type-specific defaults, definitions, and handling rules. They do **not** restate this cross-domain alignment unless a type needs an additional, type-specific pointer.
+The type sections in [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) state type-specific defaults, definitions, and handling rules. They do **not** restate this cross-domain alignment unless a type needs an additional, type-specific pointer.
 
-<a id="81-reclassification-and-lifecycle-governance"></a>
+<a id="41-reclassification-and-lifecycle-governance"></a>
 
-**8.1. Reclassification and lifecycle governance.**
+**4.1. Reclassification and lifecycle governance.**
 
 *In plain terms: types are not forever — reassess them when impact, use, or risk changes, keep the strongest protections unless justified, and do not hide behind an outdated label.*
 
@@ -82,9 +133,9 @@ Reclassification must:
 
 This subsection owns **retype mechanics**. [§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance) owns **when** operators must update the System Data Types Record after those retypes.
 
-<a id="82-transparency-levels-and-audit-access"></a>
+<a id="42-transparency-levels-and-audit-access"></a>
 
-**8.2. Transparency levels and audit access.**
+**4.2. Transparency levels and audit access.**
 
 *In plain terms: sentients need enough visibility to understand risk; auditors need deeper access when needed; and hiding system behavior behind access controls is not allowed.*
 
@@ -93,14 +144,14 @@ Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-acces
 It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md). Where applicable based on [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), systems must support:
 
 - **Identity and baseline visibility:**
-  - **Identity Data Protection:** [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§9.1 Separation of data domains](#91-separation-of-data-domains) for the domain-separation mechanics.
+  - **Identity Data Protection:** [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§5.1 Separation of data domains](#51-separation-of-data-domains) for the domain-separation mechanics.
   - **baseline accessibility** — sufficient visibility into behavior and effects for informed participation and risk evaluation
 - **Audit and access controls:**
   - **qualified audit access** — structured audit-access pathways for independent auditors to deeper data where verification requires it
   - **forensic access** — full reconstruction in cases of harm, dispute, or credible risk, consistent with [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
   - **access-control integrity** — access controls must **not** conceal systemic behavior, prevent accountability, or obstruct legitimate audit and verification
 
-For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) defined in **[§12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data)** is **public by default**, subject to the substitute and holding-back rules in [§10 Type O Baseline for Class A/B/C Systems and Institutions](#10-type-o-baseline-for-class-abc-systems-and-institutions).
+For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** is **public by default**, subject to the substitute and holding-back rules in [§6 Type O Baseline for Class A/B/C Systems and Institutions](#6-type-o-baseline-for-class-abc-systems-and-institutions).
 
 **Audit-process outputs.** Findings, reports, eligibility rules for deeper access, and related artifacts from material audit, verification, or independent review follow the **[CJS-3.115 §3 audit process home](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** and the disclosure preference in **[CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure)** (*transparency levels and audit-access terms*): **Type O** where feasible, then qualified **Type G** (or other non-public source) access, then forensic or more-restricted levels only as justified. This subsection owns the this Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 
@@ -116,7 +167,7 @@ Where the limit withholds information that would otherwise be accessible or disc
 - shown to **reduce net harm** relative to fuller disclosure under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality)
 - shaped to preserve **maximum feasible** visibility into the **existence and character** of the risk, where public or baseline visibility applies
 
-Where data mixes **Type E** coordination-relevant elements with **Type S** exploit-sensitive elements, systems must **disclose** the coordination-relevant components and **restrict only** exploit-enabling components unless separation is **not technically feasible**. If separation is not feasible, restriction must be **explicitly justified**, **minimized** in scope and duration, and **subject to post-release disclosure and audit**. Type-specific interaction rules are in [§10.7 Type S · Interaction with Type E](subcore_04.076_data_types_restricted_and_non_accessible.md#type-s-interaction-with-type-e).
+Where data mixes **Type E** coordination-relevant elements with **Type S** exploit-sensitive elements, systems must **disclose** the coordination-relevant components and **restrict only** exploit-enabling components unless separation is **not technically feasible**. If separation is not feasible, restriction must be **explicitly justified**, **minimized** in scope and duration, and **subject to post-release disclosure and audit**. Type-specific interaction rules are in [Subcore 4-D §8.1 Type S · Interaction with Type E](subcore_04.040_data_types_restricted_and_non_accessible.md#type-s-interaction-with-type-e).
 
 Where **Type S** restricts disclosure for safety, security, or protected investigation, the restriction must:
 
@@ -126,9 +177,9 @@ Where **Type S** restricts disclosure for safety, security, or protected investi
 
 A dispute about who may see the restricted item goes first to the restricted information authority (**CF-16.415 §10** (*Restricted Information Authority*)), and any other challenge goes under **CJS-3.125 §13** (*procedural integrity and adjudication terms*).
 
-<a id="83-integrity-of-data-handling-and-transformation"></a>
+<a id="43-integrity-of-data-handling-and-transformation"></a>
 
-**8.3. Integrity of data handling and transformation.**
+**4.3. Integrity of data handling and transformation.**
 
 *In plain terms: keep a usable trail of where data came from and what changed, so impact and dependencies can still be checked and material transformations can be reconstructed.*
 
@@ -140,13 +191,13 @@ All material handling, processing, and transformation must preserve:
   - **CJS-3.120 §10** (*disclosure sufficiency and observability terms*)
   - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)
 
-If a material transform changes what the data enables, how it can be used, or its sensitivity — including by rebuild, combination, or aggregation — the resulting data must be **re-evaluated and retyped** under [§3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification) and [§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance), and that type change must remain on the same transparent, auditable trail.
+If a material transform changes what the data enables, how it can be used, or its sensitivity — including by rebuild, combination, or aggregation — the resulting data must be **re-evaluated and retyped** under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification) and [§4.1 Reclassification and lifecycle governance](#41-reclassification-and-lifecycle-governance), and that type change must remain on the same transparent, auditable trail.
 
-Anti-degradation and anti-obscurity duties for classification integrity are stated in [§3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification)–[§6 Anti-Circumvention and Integrity of Classification](subcore_04.070_data_types.md#6-anti-circumvention-and-integrity-of-classification).
+Anti-degradation and anti-obscurity duties for classification integrity are stated in [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)–[Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification).
 
-<a id="84-accountability-and-attribution-in-data-use"></a>
+<a id="44-accountability-and-attribution-in-data-use"></a>
 
-**8.4. Accountability and attribution in data use.**
+**4.4. Accountability and attribution in data use.**
 
 *In plain terms: someone identifiable must be responsible for material data actions — handing the work off does not erase accountability.*
 
@@ -164,9 +215,9 @@ Systems must ensure:
 - **clear responsibility** for actions taken on data
 - **traceability** of decisions and outcomes
 
-<a id="85-proportional-attribution-and-retention"></a>
+<a id="45-proportional-attribution-and-retention"></a>
 
-**8.5. Proportional attribution and retention.**
+**4.5. Proportional attribution and retention.**
 
 *In plain terms: you do not need forever-logs for everything, but you must keep enough attribution to investigate serious harm, dispute, or abuse.*
 
@@ -191,15 +242,15 @@ Systems must **not**:
 - **eliminate attribution capability** where material harm, dispute, or abuse cannot be investigated
 - **design retention policies** that prevent reasonable reconstruction of significant events when required
 
-### 9. Data Separation and Attribution
+### 5. Data Separation and Attribution
 
-*In plain terms: keep sensitive data domains from leaking into each other, and keep actions attributable. Identity self-ownership and continuity-critical export are foundational and live in [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability)–[§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability).*
+*In plain terms: keep sensitive data domains from leaking into each other, and keep actions attributable. Identity self-ownership and continuity-critical export are foundational and live in [§7.1 Identity self-ownership and recoverability](#71-identity-self-ownership-and-recoverability)–[§7.2 Continuity-critical collection and exportability](#72-continuity-critical-collection-and-exportability).*
 
-All systems must maintain clear separation between data classifications and ensure accountable attribution of actions. Identity self-ownership and continuity-critical export obligations are stated in [§11.1 Identity self-ownership and recoverability](#111-identity-self-ownership-and-recoverability) and [§11.2 Continuity-critical collection and exportability](#112-continuity-critical-collection-and-exportability).
+All systems must maintain clear separation between data classifications and ensure accountable attribution of actions. Identity self-ownership and continuity-critical export obligations are stated in [§7.1 Identity self-ownership and recoverability](#71-identity-self-ownership-and-recoverability) and [§7.2 Continuity-critical collection and exportability](#72-continuity-critical-collection-and-exportability).
 
-<a id="91-separation-of-data-domains"></a>
+<a id="51-separation-of-data-domains"></a>
 
-**9.1. Separation of data domains.**
+**5.1. Separation of data domains.**
 
 *In plain terms: do not combine or correlate datasets in ways that weaken protections or reconstruct more sensitive data — especially do not use identity data to infer inner thoughts without consent or justified override.*
 
@@ -210,15 +261,15 @@ Across domain boundaries, systems must preserve separation such that:
 - combining, correlation, aggregation, or reconstruction does **not** bypass more sensitive handling requirements
 
 General anti-circumvention and retyping rules for reconstruction, aggregation, and functional-equivalence outcomes are governed by:
-- [§3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification)
-- [§6 Anti-Circumvention and Integrity of Classification](subcore_04.070_data_types.md#6-anti-circumvention-and-integrity-of-classification)
-- [§8.3 Integrity of data handling and transformation](#83-integrity-of-data-handling-and-transformation)
+- [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)
+- [Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification)
+- [§4.3 Integrity of data handling and transformation](#43-integrity-of-data-handling-and-transformation)
 
 **Restricted linkages** are governed by [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection); this subsection applies the domain-separation mechanics above.
 
-<a id="92-constraint-on-cross-domain-linkage"></a>
+<a id="52-constraint-on-cross-domain-linkage"></a>
 
-**9.2. Constraint on cross-domain linkage.**
+**5.2. Constraint on cross-domain linkage.**
 
 *In plain terms: links between identity and other data domains must be open, limited, and reviewable — no hidden cross-domain stitching that undercuts type protections.*
 
@@ -236,9 +287,9 @@ All linkage mechanisms must remain:
 - **auditable** (CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*))
 - **subject to revalidation** (CJS-3.130 §18 (*data-retention and lifecycle-integrity terms*))
 
-<a id="93-attribution-and-accountability-requirements"></a>
+<a id="53-attribution-and-accountability-requirements"></a>
 
-**9.3. Attribution and accountability requirements.**
+**5.3. Attribution and accountability requirements.**
 
 *In plain terms: actions that affect sentients or shared systems must be traceable to someone or something responsible. If impact grows — or value, identity, or resources start moving outside the system — reduced attribution must end and full attribution must take over.*
 
@@ -260,11 +311,11 @@ For personnel/agents exercising **Critical System Stewardship** or **material** 
 - **introduce persistent value, identity, or resource transfer**
 - **affect external systems**
 
-**No** system may continue under **reduced attribution** once it **exceeds low-impact thresholds**. Narrow reduced-attribution permission for creative and low-risk contexts is stated in [§9.4 Creative, expressive, and low-risk attribution exception](#94-creative-expressive-and-low-risk-attribution-exception).
+**No** system may continue under **reduced attribution** once it **exceeds low-impact thresholds**. Narrow reduced-attribution permission for creative and low-risk contexts is stated in [§5.4 Creative, expressive, and low-risk attribution exception](#54-creative-expressive-and-low-risk-attribution-exception).
 
-<a id="94-creative-expressive-and-low-risk-attribution-exception"></a>
+<a id="54-creative-expressive-and-low-risk-attribution-exception"></a>
 
-**9.4. Creative, expressive, and low-risk attribution exception.**
+**5.4. Creative, expressive, and low-risk attribution exception.**
 
 *In plain terms: low-risk creative spaces may hide who you are from other users — but only while audit-level accountability stays intact and impact stays low.*
 
@@ -296,13 +347,13 @@ It is permitted **only if** all of the following are true:
       - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)
   - participants are **not** exposed to **non-consensual** harm, coercion, or manipulation
 
-### 10. Type O Baseline for Class A/B/C Systems and Institutions
+### 6. Type O Baseline for Class A/B/C Systems and Institutions
 
 *In plain terms: high-impact systems and institutions must publish [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) as Type O by default — scoped to what the System Charter or Institutional Charter claims, what class the system or institution is, and what it actually does; checked each certification cycle. Where Type G, Type E, or other raw protected or non-baseline data cannot be released as that disclosure, publish the strongest feasible public substitute; and holding data back must be narrow and challengeable.*
 
-For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the **Type O** public-baseline content defined in **[§12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data)** — is **public by default** and must be released as **Type O**, subject to the substitute and holding-back rules below.
+For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the **Type O** public-baseline content defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** — is **public by default** and must be released as **Type O**, subject to the substitute and holding-back rules below.
 
-**Certification data, all classes.** The published content of every [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) and [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) is **Type O**, whatever the system class or institution class, as [§12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems or institutions.
+**Certification data, all classes.** The published content of every [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) and [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) is **Type O**, whatever the system class or institution class, as [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems or institutions.
 
 **Scope of the baseline.** What Public Oversight Baseline Disclosure must cover is **mapped from**:
 
@@ -344,13 +395,13 @@ Security or investigation limits must also be time-bound and review-bound under 
   - failure
   - externalized cost
 
-### 11. Sentients' Control over Their Own Data
+### 7. Sentients' Control over Their Own Data
 
 *In plain terms: your identity data stays yours to control, your continuity-critical data goes with you when a service ends, and you are told what is collected about you and can have it deleted.*
 
-<a id="111-identity-self-ownership-and-recoverability"></a>
+<a id="71-identity-self-ownership-and-recoverability"></a>
 
-**11.1. Identity self-ownership and recoverability.**
+**7.1. Identity self-ownership and recoverability.**
 
 *In plain terms: your identity data is yours to control — systems must let you revoke, replace, and correct credentials, and must not trap you forever in a broken or compromised identity.*
 
@@ -368,9 +419,9 @@ Systems must **not**:
 
 Identity systems must preserve **continuity** where desired, **separation** where required, and **recoverability** in cases of compromise or error.
 
-<a id="112-continuity-critical-collection-and-exportability"></a>
+<a id="72-continuity-critical-collection-and-exportability"></a>
 
-**11.2. Continuity-critical collection and exportability.**
+**7.2. Continuity-critical collection and exportability.**
 
 *In plain terms: for Class A/B/C systems, do not lock sentients' continuity-critical data in a form they cannot take with them when the service ends or changes hands — and disclose any lawful limits up front.*
 
@@ -394,9 +445,9 @@ Shutdown, migration, operator exit, and service-end paths must:
 - preserve usable **export or handoff** of continuity-critical data under those disclosed paths
 - **not** rely on a discretionary promise to try later
 
-<a id="113-collection-notice-and-deletion"></a>
+<a id="73-collection-notice-and-deletion"></a>
 
-**11.3. Collection notice and deletion.**
+**7.3. Collection notice and deletion.**
 
 *In plain terms: every system that collects data about sentients must say what it collects, why, who gets it, and how long it is kept — and must actually delete that data when asked, except for narrow, disclosed reasons to keep it.*
 
@@ -405,12 +456,12 @@ This subsection implements:
 - **Article IX-B** (*Experiential and Derived Data Rights*)
 - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*)
 
-It applies to **every** system that collects, infers, or transmits data about sentients, regardless of system class. Depth scales with **system impact** and the access-posture band of the data ([§4 Access-posture bands](subcore_04.070_data_types.md#4-access-posture-bands)).
+It applies to **every** system that collects, infers, or transmits data about sentients, regardless of system class. Depth scales with **system impact** and the access-posture band of the data ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)).
 
 **Collection notice:** Before collection begins, operators must tell affected sentients, in a form reachable without expert tools:
 - **Data and purpose:**
-  - the **data types** collected or inferred, using the types in **[§12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications)** and consistent with the [System Data Types Record](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance) where one is required
-  - the **purpose** of each type, and that the data will not be used beyond it ([§8.1 Reclassification and lifecycle governance](#81-reclassification-and-lifecycle-governance))
+  - the **data types** collected or inferred, using the types in **[Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)** and consistent with the [System Data Types Record](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance) where one is required
+  - the **purpose** of each type, and that the data will not be used beyond it ([§4.1 Reclassification and lifecycle governance](#41-reclassification-and-lifecycle-governance))
 - **Recipients, retention, and access:**
   - **recipients**, including processors and other systems the data is linked to
   - the **retention period** or the rule that sets it
@@ -434,7 +485,7 @@ Hiding, flagging, suspending, or re-labeling data while it stays usable is **not
   - evidence preservation, audit, or a lawful hold — including **Type S** data under an authorized investigation
   - another sentient's rights in the same data under **Article IX-B** (*Experiential and Derived Data Rights*)
 - **Required preservation and desired functionality:**
-  - official records the Constitution requires, including Act Records, Standing Records, attribution records under [§9.3 Attribution and accountability requirements](#93-attribution-and-accountability-requirements), and **Type O** public oversight data where [§10 Type O Baseline for Class A/B/C Systems](#10-type-o-baseline-for-class-abc-systems-and-institutions) requires it
+  - official records the Constitution requires, including Act Records, Standing Records, attribution records under [§5.3 Attribution and accountability requirements](#53-attribution-and-accountability-requirements), and **Type O** public oversight data where [§6 Type O Baseline for Class A/B/C Systems](#6-type-o-baseline-for-class-abc-systems-and-institutions) requires it
   - preservation duties under **Article XXXIII-A** (*preservation over deletion for possible sentients*)
   - functionality the sentient still wants, kept only with their ongoing consent — a deletion request withdraws that consent for the data it covers
 
@@ -442,6 +493,6 @@ Each refusal must state its basis, what is kept, and for how long. Kept data mus
 
 ---
 
-**Previous file:** [subcore_04.070_data_types.md](subcore_04.070_data_types.md)
+**Previous file:** [subcore_04.010_data_types.md](subcore_04.010_data_types.md)
 
-**Next file:** [subcore_04.074_data_types_open_and_audit.md](subcore_04.074_data_types_open_and_audit.md)
+**Next file:** [subcore_04.030_data_types_open_and_audit.md](subcore_04.030_data_types_open_and_audit.md)

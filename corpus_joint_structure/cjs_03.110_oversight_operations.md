@@ -55,7 +55,7 @@ This family operationalizes the **Oversight** leg of the [Constitutional Tetrad]
 - Read with:
   - **Constitution:**
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor
-    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
+    - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
   - **Oversight and audit:**
     - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
@@ -264,7 +264,7 @@ Transparency, audit, and verification-integrity duties
   - **Constitution:**
     - **Article VII-B** (*Self-Ownership of Mind*)
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor
-    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
+    - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
     - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
   - **Oversight and audit:**
     - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
@@ -398,10 +398,10 @@ Operational transparency and structured logging requirements
     - **[Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)**
     - **Article VII-B** (*Self-Ownership of Mind*)
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*)
-    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, for:
+    - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, for:
       - **Type O**, **Type G**, and access-posture bands;
-      - [Subcore 4-A §8.2 Transparency levels and audit access](../subcore_04.072_data_governance_and_control.md#82-transparency-levels-and-audit-access); and
-      - [Subcore 4-A §10](../subcore_04.072_data_governance_and_control.md#10-type-o-baseline-for-class-abc-systems-and-institutions).
+      - [Subcore 4-B §4.2 Transparency levels and audit access](../subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access); and
+      - [Subcore 4-B §6](../subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions).
   - **Oversight:**
     - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
@@ -531,7 +531,7 @@ Class A/B/C public-interest visibility
 *In plain terms: for Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must give a usable public view of the system's purpose, class, dependencies, status, material risks, performance, failures, governance, audit outcomes, effects, and constitutional compliance.*
 
 - **What it is**
-  - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must cover the system purpose, classification, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance — including, at public-baseline fidelity, a usable public view of the governing System Charter, [System Classification Record](../definitions/system_certification.md#defc-s83-system-classification-record), [System Data Types Record](../definitions/system_certification.md#defc-s84-system-data-types-record), and [System Certification Record](../definitions/system_certification.md#defc-s82-system-certification-record) — subject to [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data handling. **Type O** is the publication posture for that floor; **Type E** and **Type G** are source domains, not substitutes for it.
+  - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must cover the system purpose, classification, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance — including, at public-baseline fidelity, a usable public view of the governing System Charter, [System Classification Record](../definitions/system_certification.md#defc-s83-system-classification-record), [System Data Types Record](../definitions/system_certification.md#defc-s84-system-data-types-record), and [System Certification Record](../definitions/system_certification.md#defc-s82-system-certification-record) — subject to [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data handling. **Type O** is the publication posture for that floor; **Type E** and **Type G** are source domains, not substitutes for it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in class A/B/C public-interest visibility.
 <a id="class-a-b-c-public-interest-visibility-a"></a>
 - **How to measure and assess**
@@ -621,7 +621,7 @@ Restriction scope and justification discipline
 - Read with:
   - **Constitution:**
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor, where material claims shape rights-relevant decisions
-    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
+    - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
   - **Joint Structure:**
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
     - **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*)
@@ -1027,7 +1027,7 @@ Integrity-trigger routing chain
 *In plain terms: when a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
 
 - **What it is**
-  - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo. The chain carries out the floors of [Subcore 4-B §4 What a Trigger Sets Off](../subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-B §5 When a Trigger Becomes Misconduct](../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and does not narrow them.
+  - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo. The chain carries out the floors of [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-F §5 When a Trigger Becomes Misconduct](../subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and does not narrow them.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in integrity-trigger routing chain.
 <a id="integrity-trigger-routing-chain-a"></a>
 - **How to measure and assess**

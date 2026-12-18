@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T02:23:17+00:00",
+  "generated_at": "2026-12-18T03:37:50+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1039,10 +1039,10 @@
         {"header":"7. Compliance Evidence Standard","level":3,"line_start":251,"line_end":312,"anchor":null}
       ]
     },
-    "subcore_04.070_data_types.md": {
-      "total_lines": 434,
+    "subcore_04.010_data_types.md": {
+      "total_lines": 480,
       "sections": [
-        {"header":"SUBCORE 4-A: DATA TYPES","level":1,"line_start":2,"line_end":434,"anchor":"#subcore-4-a-data-types"},
+        {"header":"SUBCORE 4-A: DATA TYPES","level":1,"line_start":2,"line_end":480,"anchor":"#subcore-4-a-data-types"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":97,"anchor":null},
         {"header":"1.1 How Data Is Typed","level":4,"line_start":44,"line_end":52,"anchor":"#privacy-owner-link"},
         {"header":"1.2 Who May See Each Type","level":4,"line_start":53,"line_end":60,"anchor":null},
@@ -1074,100 +1074,108 @@
         {"header":"4.6.3 What the rule reaches","level":5,"line_start":350,"line_end":361,"anchor":null},
         {"header":"4.6.4 Biography and historical use","level":5,"line_start":362,"line_end":383,"anchor":null},
         {"header":"5. Temporal, Systemic, and Dependency Scope of Rights","level":3,"line_start":384,"line_end":394,"anchor":null},
-        {"header":"6. Anti-Circumvention and Integrity of Classification","level":3,"line_start":395,"line_end":434,"anchor":null},
+        {"header":"6. Anti-Circumvention and Integrity of Classification","level":3,"line_start":395,"line_end":431,"anchor":null},
         {"header":"6.1 Classification and Transformation","level":4,"line_start":401,"line_end":407,"anchor":null},
         {"header":"6.2 Pipelines and Indirect Action","level":4,"line_start":408,"line_end":415,"anchor":null},
         {"header":"6.3 De-Anonymization and Commercial Grants","level":4,"line_start":416,"line_end":422,"anchor":null},
-        {"header":"6.4 Misuse of Classification and Type O","level":4,"line_start":423,"line_end":434,"anchor":null}
+        {"header":"6.4 Misuse of Classification and Type O","level":4,"line_start":423,"line_end":431,"anchor":null},
+        {"header":"7. Data Classifications","level":3,"line_start":432,"line_end":480,"anchor":null}
       ]
     },
-    "subcore_04.072_data_governance_and_control.md": {
-      "total_lines": 447,
+    "subcore_04.020_data_governance_and_control.md": {
+      "total_lines": 498,
       "sections": [
-        {"header":"SUBCORE 4-A (PART 2): DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL","level":1,"line_start":2,"line_end":447,"anchor":"#subcore-4-a-part-2-data-governance-and-control"},
-        {"header":"7. Proportional access and handling","level":3,"line_start":21,"line_end":47,"anchor":"#7-proportional-access-and-handling"},
-        {"header":"8. Cross-Domain Governance Principles","level":3,"line_start":48,"line_end":193,"anchor":null},
-        {"header":"9. Data Separation and Attribution","level":3,"line_start":194,"line_end":298,"anchor":"#85-proportional-attribution-and-retention"},
-        {"header":"10. Type O Baseline for Class A/B/C Systems and Institutions","level":3,"line_start":299,"line_end":346,"anchor":"#94-creative-expressive-and-low-risk-attribution-exception"},
-        {"header":"11. Sentients' Control over Their Own Data","level":3,"line_start":347,"line_end":447,"anchor":null}
+        {"header":"SUBCORE 4-B: DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL","level":1,"line_start":2,"line_end":498,"anchor":"#subcore-4-b-data-governance-and-control"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":35,"anchor":null},
+        {"header":"2. Why Data Governance Is Shared","level":3,"line_start":36,"line_end":71,"anchor":null},
+        {"header":"3. Proportional access and handling","level":3,"line_start":72,"line_end":98,"anchor":"#3-proportional-access-and-handling"},
+        {"header":"4. Cross-Domain Governance Principles","level":3,"line_start":99,"line_end":244,"anchor":null},
+        {"header":"5. Data Separation and Attribution","level":3,"line_start":245,"line_end":349,"anchor":"#45-proportional-attribution-and-retention"},
+        {"header":"6. Type O Baseline for Class A/B/C Systems and Institutions","level":3,"line_start":350,"line_end":397,"anchor":"#54-creative-expressive-and-low-risk-attribution-exception"},
+        {"header":"7. Sentients' Control over Their Own Data","level":3,"line_start":398,"line_end":498,"anchor":null}
       ]
     },
-    "subcore_04.074_data_types_open_and_audit.md": {
-      "total_lines": 296,
+    "subcore_04.030_data_types_open_and_audit.md": {
+      "total_lines": 302,
       "sections": [
-        {"header":"SUBCORE 4-A (PART 3): OPEN AND AUDIT-ACCESSIBLE DATA TYPES (E, G, O)","level":1,"line_start":2,"line_end":296,"anchor":"#subcore-4-a-part-3-open-and-audit-accessible-data-types"},
-        {"header":"12. Data Classifications","level":3,"line_start":19,"line_end":296,"anchor":null},
-        {"header":"12.1 Type E: Environmental, Emergency, and Survival-Coordination Data","level":4,"line_start":63,"line_end":118,"anchor":"#privacy-link"},
-        {"header":"12.1.1 Type E Access and Handling Duties","level":5,"line_start":87,"line_end":118,"anchor":null},
-        {"header":"12.2 Type G: Governance and Operational Source Data","level":4,"line_start":119,"line_end":180,"anchor":null},
-        {"header":"12.2.1 Type G Access and Handling Duties","level":5,"line_start":144,"line_end":180,"anchor":null},
-        {"header":"12.3 Type O: Open Public Oversight Baseline Disclosure Data","level":4,"line_start":181,"line_end":296,"anchor":null},
-        {"header":"12.3.1 Type O Access and Handling Duties","level":5,"line_start":241,"line_end":296,"anchor":null}
+        {"header":"SUBCORE 4-C: OPEN AND AUDIT-ACCESSIBLE DATA TYPES (E, G, O)","level":1,"line_start":2,"line_end":302,"anchor":"#subcore-4-c-open-and-audit-accessible-data-types"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":35,"anchor":null},
+        {"header":"2. Why Some Data Stays Open","level":3,"line_start":36,"line_end":68,"anchor":null},
+        {"header":"3. Type E: Environmental, Emergency, and Survival-Coordination Data","level":3,"line_start":69,"line_end":124,"anchor":null},
+        {"header":"3.1 Type E Access and Handling Duties","level":4,"line_start":93,"line_end":124,"anchor":null},
+        {"header":"4. Type G: Governance and Operational Source Data","level":3,"line_start":125,"line_end":186,"anchor":null},
+        {"header":"4.1 Type G Access and Handling Duties","level":4,"line_start":150,"line_end":186,"anchor":null},
+        {"header":"5. Type O: Open Public Oversight Baseline Disclosure Data","level":3,"line_start":187,"line_end":302,"anchor":null},
+        {"header":"5.1 Type O Access and Handling Duties","level":4,"line_start":247,"line_end":302,"anchor":null}
       ]
     },
-    "subcore_04.076_data_types_restricted_and_non_accessible.md": {
-      "total_lines": 407,
+    "subcore_04.040_data_types_restricted_and_non_accessible.md": {
+      "total_lines": 458,
       "sections": [
-        {"header":"SUBCORE 4-A (PART 4): RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)","level":1,"line_start":2,"line_end":407,"anchor":"#subcore-4-a-part-4-restricted-and-non-accessible-data-types"},
-        {"header":"12.4 Type F: Confidential Business and Functional Information","level":4,"line_start":19,"line_end":49,"anchor":null},
-        {"header":"12.4.1 Type F Access and Handling Duties","level":5,"line_start":27,"line_end":49,"anchor":null},
-        {"header":"12.5 Type H: Non-Personal System and Operational History","level":4,"line_start":50,"line_end":107,"anchor":null},
-        {"header":"12.5.1 Type H Access and Handling Duties","level":5,"line_start":73,"line_end":107,"anchor":null},
-        {"header":"12.6 Type I: Personal Data","level":4,"line_start":108,"line_end":193,"anchor":null},
-        {"header":"12.6.1 Type I Access and Handling Duties","level":5,"line_start":166,"line_end":193,"anchor":null},
-        {"header":"12.7 Type K: Key — Identity and Verification Data","level":4,"line_start":194,"line_end":240,"anchor":null},
-        {"header":"12.7.1 Type K Access and Handling Duties","level":5,"line_start":214,"line_end":240,"anchor":null},
-        {"header":"12.8 Type N: Neurocognitive and Internal Data","level":4,"line_start":241,"line_end":309,"anchor":null},
-        {"header":"12.8.1 Type N Access and Handling Duties","level":5,"line_start":265,"line_end":309,"anchor":null},
-        {"header":"12.9 Type S: Safety, Security, and Restricted Investigation Data","level":4,"line_start":310,"line_end":407,"anchor":null},
-        {"header":"12.9.1 Type S Access and Handling Duties","level":5,"line_start":354,"line_end":407,"anchor":null}
+        {"header":"SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)","level":1,"line_start":2,"line_end":458,"anchor":"#subcore-4-d-restricted-and-non-accessible-data-types"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":35,"anchor":null},
+        {"header":"2. Why Some Data Stays Closed","level":3,"line_start":36,"line_end":69,"anchor":null},
+        {"header":"3. Type F: Confidential Business and Functional Information","level":3,"line_start":70,"line_end":100,"anchor":null},
+        {"header":"3.1 Type F Access and Handling Duties","level":4,"line_start":78,"line_end":100,"anchor":null},
+        {"header":"4. Type H: Non-Personal System and Operational History","level":3,"line_start":101,"line_end":158,"anchor":null},
+        {"header":"4.1 Type H Access and Handling Duties","level":4,"line_start":124,"line_end":158,"anchor":null},
+        {"header":"5. Type I: Personal Data","level":3,"line_start":159,"line_end":244,"anchor":null},
+        {"header":"5.1 Type I Access and Handling Duties","level":4,"line_start":217,"line_end":244,"anchor":null},
+        {"header":"6. Type K: Key — Identity and Verification Data","level":3,"line_start":245,"line_end":291,"anchor":null},
+        {"header":"6.1 Type K Access and Handling Duties","level":4,"line_start":265,"line_end":291,"anchor":null},
+        {"header":"7. Type N: Neurocognitive and Internal Data","level":3,"line_start":292,"line_end":360,"anchor":null},
+        {"header":"7.1 Type N Access and Handling Duties","level":4,"line_start":316,"line_end":360,"anchor":null},
+        {"header":"8. Type S: Safety, Security, and Restricted Investigation Data","level":3,"line_start":361,"line_end":458,"anchor":null},
+        {"header":"8.1 Type S Access and Handling Duties","level":4,"line_start":405,"line_end":458,"anchor":null}
       ]
     },
-    "subcore_04.078_data_types_creative_works_and_grants.md": {
-      "total_lines": 525,
+    "subcore_04.050_data_types_creative_works_and_grants.md": {
+      "total_lines": 576,
       "sections": [
-        {"header":"SUBCORE 4-A (PART 5): CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)","level":1,"line_start":2,"line_end":525,"anchor":"#subcore-4-a-part-5-creative-works-and-commercial-grants"},
-        {"header":"12.10 Type Y: Yours","level":4,"line_start":19,"line_end":118,"anchor":null},
-        {"header":"12.10.1 Type Y Access and Handling Duties","level":5,"line_start":63,"line_end":118,"anchor":null},
-        {"header":"12.11 Type W: Works, Published","level":4,"line_start":119,"line_end":191,"anchor":null},
-        {"header":"12.11.1 Type W Access and Handling Duties","level":5,"line_start":142,"line_end":191,"anchor":null},
-        {"header":"12.12 Shared Works","level":4,"line_start":192,"line_end":270,"anchor":null},
-        {"header":"12.12.1 Kinds of Shared Work","level":5,"line_start":206,"line_end":225,"anchor":null},
-        {"header":"12.12.2 Publication Choices for Blended Works","level":5,"line_start":226,"line_end":234,"anchor":null},
-        {"header":"12.12.3 Permanent Contributions to Collective Projects","level":5,"line_start":235,"line_end":248,"anchor":null},
-        {"header":"12.12.4 Copies Held by Recipients","level":5,"line_start":249,"line_end":261,"anchor":null},
-        {"header":"12.12.5 Unreachable and Deceased Contributors, and Disputes","level":5,"line_start":262,"line_end":270,"anchor":null},
-        {"header":"12.13 Type U: Use-Licensed","level":4,"line_start":271,"line_end":347,"anchor":null},
-        {"header":"12.13.1 Type U Access and Handling Duties","level":5,"line_start":302,"line_end":347,"anchor":null},
-        {"header":"12.14 Type T: Transferred","level":4,"line_start":348,"line_end":436,"anchor":null},
-        {"header":"12.14.1 Type T Access and Handling Duties","level":5,"line_start":381,"line_end":436,"anchor":null},
-        {"header":"12.15 Commercial Grants","level":4,"line_start":437,"line_end":525,"anchor":null},
-        {"header":"12.15.1 What Can Be Granted","level":5,"line_start":446,"line_end":458,"anchor":null},
-        {"header":"12.15.2 Making a Grant","level":5,"line_start":459,"line_end":472,"anchor":null},
-        {"header":"12.15.3 Reserved Rights","level":5,"line_start":473,"line_end":487,"anchor":null},
-        {"header":"12.15.4 The Grant Record","level":5,"line_start":488,"line_end":505,"anchor":null},
-        {"header":"12.15.5 Purchasers' Copies","level":5,"line_start":506,"line_end":513,"anchor":null},
-        {"header":"12.15.6 Disputes and Succession","level":5,"line_start":514,"line_end":525,"anchor":null}
+        {"header":"SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)","level":1,"line_start":2,"line_end":576,"anchor":"#subcore-4-e-creative-works-and-commercial-grants"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":35,"anchor":null},
+        {"header":"2. Why Creators Keep Control","level":3,"line_start":36,"line_end":69,"anchor":null},
+        {"header":"3. Type Y: Yours","level":3,"line_start":70,"line_end":169,"anchor":null},
+        {"header":"3.1 Type Y Access and Handling Duties","level":4,"line_start":114,"line_end":169,"anchor":null},
+        {"header":"4. Type W: Works, Published","level":3,"line_start":170,"line_end":242,"anchor":null},
+        {"header":"4.1 Type W Access and Handling Duties","level":4,"line_start":193,"line_end":242,"anchor":null},
+        {"header":"5. Shared Works","level":3,"line_start":243,"line_end":321,"anchor":null},
+        {"header":"5.1 Kinds of Shared Work","level":4,"line_start":257,"line_end":276,"anchor":null},
+        {"header":"5.2 Publication Choices for Blended Works","level":4,"line_start":277,"line_end":285,"anchor":null},
+        {"header":"5.3 Permanent Contributions to Collective Projects","level":4,"line_start":286,"line_end":299,"anchor":null},
+        {"header":"5.4 Copies Held by Recipients","level":4,"line_start":300,"line_end":312,"anchor":null},
+        {"header":"5.5 Unreachable and Deceased Contributors, and Disputes","level":4,"line_start":313,"line_end":321,"anchor":null},
+        {"header":"6. Type U: Use-Licensed","level":3,"line_start":322,"line_end":398,"anchor":null},
+        {"header":"6.1 Type U Access and Handling Duties","level":4,"line_start":353,"line_end":398,"anchor":null},
+        {"header":"7. Type T: Transferred","level":3,"line_start":399,"line_end":487,"anchor":null},
+        {"header":"7.1 Type T Access and Handling Duties","level":4,"line_start":432,"line_end":487,"anchor":null},
+        {"header":"8. Commercial Grants","level":3,"line_start":488,"line_end":576,"anchor":null},
+        {"header":"8.1 What Can Be Granted","level":4,"line_start":497,"line_end":509,"anchor":null},
+        {"header":"8.2 Making a Grant","level":4,"line_start":510,"line_end":523,"anchor":null},
+        {"header":"8.3 Reserved Rights","level":4,"line_start":524,"line_end":538,"anchor":null},
+        {"header":"8.4 The Grant Record","level":4,"line_start":539,"line_end":556,"anchor":null},
+        {"header":"8.5 Purchasers' Copies","level":4,"line_start":557,"line_end":564,"anchor":null},
+        {"header":"8.6 Disputes and Succession","level":4,"line_start":565,"line_end":576,"anchor":null}
       ]
     },
-    "subcore_04.080_integrity_triggers_enforcement.md": {
-      "total_lines": 357,
+    "subcore_04.060_integrity_triggers_enforcement.md": {
+      "total_lines": 356,
       "sections": [
-        {"header":"SUBCORE 4-B: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":3,"line_end":357,"anchor":"#subcore-4-b-integrity-triggers-gifts-and-funding"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":18,"line_end":44,"anchor":null},
-        {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":45,"line_end":84,"anchor":null},
-        {"header":"3. Integrity Trigger Categories","level":3,"line_start":85,"line_end":126,"anchor":"#3-integrity-trigger-categories"},
-        {"header":"4. What a Trigger Sets Off","level":3,"line_start":127,"line_end":191,"anchor":"#4-what-a-trigger-sets-off"},
-        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":192,"line_end":231,"anchor":"#5-when-a-trigger-becomes-misconduct"},
-        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":232,"line_end":285,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":286,"line_end":317,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":318,"line_end":357,"anchor":"#8-disclosure-audits"}
+        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":356,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":43,"anchor":null},
+        {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":44,"line_end":83,"anchor":null},
+        {"header":"3. Integrity Trigger Categories","level":3,"line_start":84,"line_end":125,"anchor":"#3-integrity-trigger-categories"},
+        {"header":"4. What a Trigger Sets Off","level":3,"line_start":126,"line_end":190,"anchor":"#4-what-a-trigger-sets-off"},
+        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":191,"line_end":230,"anchor":"#5-when-a-trigger-becomes-misconduct"},
+        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":231,"line_end":284,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":285,"line_end":316,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":317,"line_end":356,"anchor":"#8-disclosure-audits"}
       ]
     },
-    "subcore_04.090_adoption_transition_architecture.md": {
+    "subcore_04.070_adoption_transition_architecture.md": {
       "total_lines": 488,
       "sections": [
-        {"header":"SUBCORE 4-C: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":488,"anchor":"#subcore-4-c-adoption-transition-architecture-and-operational-pushes"},
+        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":488,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":32,"line_end":65,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":66,"line_end":99,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
         {"header":"3. Overview: The Five Pushes and the Gate Loop","level":3,"line_start":100,"line_end":157,"anchor":"#3-overview-the-five-pushes-and-the-gate-loop"},

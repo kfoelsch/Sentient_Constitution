@@ -30,7 +30,7 @@ This file is the constitutional owner of definitions on **governance architectur
   - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
 - **Covered bodies, influence, and integrity:**
   - [Covered Body](governance_architecture.md#defa-s41-covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
-  - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-B has occurred in or around a covered body; it starts an independent investigation and is not a finding.
+  - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-F has occurred in or around a covered body; it starts an independent investigation and is not a finding.
   - [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
   - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
@@ -614,7 +614,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - Downstream:
   - [Article XV-A](../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) through [Article XV-C](../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*);
   - [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) through [Article XVI-D](../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*); and
-  - [Subcore 4-B](../subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*).
+  - [Subcore 4-F](../subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Interested Party](governance_architecture.md#defa-s46-interested-party),
@@ -847,9 +847,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - [Subcore 4-B §3 Integrity Trigger Categories](../subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) (S4-B §3), the categories and the floor each carries;
-  - [Subcore 4-B §4 What a Trigger Sets Off](../subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) (S4-B §4);
-  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
+  - [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) (S4-F §3), the categories and the floor each carries;
+  - [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) (S4-F §4);
+  - [Subcore 4-F §5 When a Trigger Becomes Misconduct](../subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-F §5);
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*); and
   - **CJS-3.110 §6** (*integrity assurance and resilience operations*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
@@ -868,8 +868,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A report or sign, stating its basis, that a category named in [Subcore 4-B §3 Integrity Trigger Categories](../subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
-    - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-B trigger category.
+    - **Covers:** A report or sign, stating its basis, that a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
+    - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-F trigger category.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
   - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
   - **Depends on:**

@@ -699,7 +699,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can sentients actually participate, contribute, and reach remedy without arbitrary geographic or territorial barriers?*
   - **Primary assessment:** Verify that the recognizing community provides real — not merely formal — access to:
-    1. baseline Rights-Floor protection and [Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) privacy and identity protection;
+    1. baseline Rights-Floor protection and [Subcore 4-A](../subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) privacy and identity protection;
     2. geography-independent participation, contribution standing, and competency clearances under **Article XXVIII** (*Standing and Participation Status*); and
     3. reachable forum adjudication and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), without conditioning recognition on physical residence or outside-state citizenship.
 <a id="recognized-sentient-c"></a>

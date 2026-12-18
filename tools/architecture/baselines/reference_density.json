@@ -79,16 +79,16 @@
       "snippet": "- Routine, determinate stewardship steps done by the system, and independent steps run side by side where no one is unduly burdened — [**Constitutional Efficien"
     },
     {
-      "key": "core_02.050_governance_incentive_application.md::124fc302a52a",
-      "snippet": "- It stays subject to [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and **[Subcore 4-"
-    },
-    {
       "key": "core_02.050_governance_incentive_application.md::d0e5a1d814a5",
       "snippet": "Governance must give way to **Stewardship** ([§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)) when any of the"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::dccb65c5075c",
       "snippet": "Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence"
+    },
+    {
+      "key": "core_02.050_governance_incentive_application.md::e9a6e24667e3",
+      "snippet": "- It stays subject to [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and **[Subcore 4-"
     },
     {
       "key": "core_04.060_rights_part_g.md::1d332a51201d",
@@ -339,8 +339,8 @@
       "snippet": "The ruling's force runs through a **shared technical or expert-evidence standard** maintained or recognized under **CF-16.440** (*Technical specialist forums an"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::56019151708e",
-      "snippet": "They are not CJS-3.105 (*operational cluster library (oDef)*) operational cluster labels, not **[Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-t"
+      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::7308bdea0d97",
+      "snippet": "They are not CJS-3.105 (*operational cluster library (oDef)*) operational cluster labels, not **[Subcore 4-A](../subcore_04.010_data_types.md#subcore-4-a-data-t"
     },
     {
       "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::ab3944218cd3",
@@ -383,7 +383,7 @@
       "snippet": "When such a pattern is material, the Forum Case Record must identify whether immediate backup routing, panel reconstitution, external assurance, **CI-16.210** ("
     },
     {
-      "key": "corpus_forum/cf_16.430_forum_forensic_analytical_support.md::b96d319f8e90",
+      "key": "corpus_forum/cf_16.430_forum_forensic_analytical_support.md::120668d0381e",
       "snippet": "Access to restricted evidence must also satisfy **Chapter Three** (*Auditability*, *Verifiability*, *Transparency*),   **Subcores 3-A to 3-C** security-constrai"
     },
     {
@@ -659,15 +659,15 @@
       "snippet": "The lane map does not place the verify-or-authorize seat, which belongs to the forums assigned under [Subcore 8-D §3.2 Supervisory Sequence](../subcore_08.040_s"
     },
     {
-      "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::29a54c982c15",
-      "snippet": "- **CI-6.210 §4** — moved to [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](../subcore_04.080_integrity_triggers_enforcement.md#6-gifts-appar"
-    },
-    {
       "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::2a1e1e39991a",
       "snippet": "- who publishes each disclosure category, who keeps the resolution-window file, and where sanctions cases escalate (**CI-4.215** (*Resource stewardship and ince"
     },
     {
-      "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::16e1908f0cad",
+      "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::974e49c4eeb7",
+      "snippet": "- **CI-6.210 §4** — moved to [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](../subcore_04.060_integrity_triggers_enforcement.md#6-gifts-appar"
+    },
+    {
+      "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::50ba907795af",
       "snippet": "Read **CJS-3.125 §15** (*structural review, correction urgency, and disclosure terms*) and Chapter Three [Correction Urgency](../definitions/timing_and_urgency."
     },
     {
@@ -999,7 +999,11 @@
       "snippet": "When [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) runs for a materially impactful system, **"
     },
     {
-      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::991a071b5d5b",
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::24a575b739af",
+      "snippet": "Subcore 4-A (*Data Types*) keeps the strongest applicable protections under [Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-d"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::7c1f0ec6ea6c",
       "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance in [Chapter Sevent"
     },
     {
@@ -1007,12 +1011,8 @@
       "snippet": "*System Data Types Record duty:* let affected sentients contest the file so type findings feeding System Alignment Certification stay challengeable under **Arti"
     },
     {
-      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::d5895399c784",
-      "snippet": "Subcore 4-A (*Data Types*) keeps the strongest applicable protections under [Subcore 4-A §3 Determination of Classification](../subcore_04.070_data_types.md#3-d"
-    },
-    {
-      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::eebbe36a7710",
-      "snippet": "Failure to update the System Data Types Record after material change is non-compliance and a **certification defect** under [Subcore 4-A §8.1 Reclassification a"
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::f2aded77a3d3",
+      "snippet": "Failure to update the System Data Types Record after material change is non-compliance and a **certification defect** under [Subcore 4-B §4.1 Reclassification a"
     },
     {
       "key": "corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md::069352301cf6",
@@ -1147,10 +1147,6 @@
       "snippet": "- be resolved through participatory processes (**Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); [Chapter Twenty §6 Voting "
     },
     {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::4b11a7062f98",
-      "snippet": "That documentation is subject to **privacy** and **security** limits under **Sentient Constitution Chapter Four** (including **Articles II-B** (*Repair, Mainten"
-    },
-    {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::60879c88d269",
       "snippet": "Funding processes should reward contribution, sustain systems, and fund long-term resilience without permanent extraction or unaccountable concentration, consis"
     },
@@ -1165,6 +1161,10 @@
     {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::9cb8e60b0b0d",
       "snippet": "Those safeguards must be proportional to **system class** (CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*)) and **steward"
+    },
+    {
+      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::b02017e5e215",
+      "snippet": "That documentation is subject to **privacy** and **security** limits under **Sentient Constitution Chapter Four** (including **Articles II-B** (*Repair, Mainten"
     },
     {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::c77f30a72db8",
@@ -1503,8 +1503,8 @@
       "snippet": "Operational mechanics — registration, [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institution"
     },
     {
-      "key": "definitions/community_and_fairness.md::424dcb166a80",
-      "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [**Type I**](../subcore_04.076_data_types_restricted_and_non_access"
+      "key": "definitions/community_and_fairness.md::93c8211dcf17",
+      "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [Subcore 4-D **Type I**](../subcore_04.040_data_types_restricted_an"
     },
     {
       "key": "definitions/development_family_care.md::0ef447c616db",
@@ -1531,16 +1531,16 @@
       "snippet": "- The institutional evaluation, recording, and reevaluation requirements are stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09"
     },
     {
-      "key": "definitions/labor_and_economic_floor.md::5cdd6ab7fa61",
-      "snippet": "- **Data types:** Recognizably identifiable likeness and voice are [**Type I**](../subcore_04.076_data_types_restricted_and_non_accessible.md#126-type-i-persona"
-    },
-    {
-      "key": "definitions/labor_and_economic_floor.md::70d9d3df8b66",
-      "snippet": "- **Data types:** Covered interaction-derived information is [**Type I**](../subcore_04.076_data_types_restricted_and_non_accessible.md#126-type-i-personal-data"
+      "key": "definitions/labor_and_economic_floor.md::866c48d4ea15",
+      "snippet": "- **Data types:** Covered interaction-derived information is [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) "
     },
     {
       "key": "definitions/labor_and_economic_floor.md::ad5f627bbae4",
       "snippet": "- **Anti-bypass:** these compartments must not be separated in a way that satisfies one component while defeating materially interdependent duties under **Artic"
+    },
+    {
+      "key": "definitions/labor_and_economic_floor.md::dde72fbc3291",
+      "snippet": "- **Data types:** Recognizably identifiable likeness and voice are [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-"
     },
     {
       "key": "definitions/living_conditions_and_belonging.md::7578a4bbe1a2",
@@ -1559,8 +1559,8 @@
       "snippet": "- **Heightened scrutiny:** When concentration materially touches **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), **Article XVII-A** (*Rel"
     },
     {
-      "key": "definitions/privacy_and_information.md::742848ecd3c0",
-      "snippet": "- **Data types:** Logs, measurements, and monitoring information are [**Type I**](../subcore_04.076_data_types_restricted_and_non_accessible.md#126-type-i-perso"
+      "key": "definitions/privacy_and_information.md::7234fad0668c",
+      "snippet": "- **Data types:** Logs, measurements, and monitoring information are [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-persona"
     },
     {
       "key": "definitions/reopening_and_review.md::a3e39154d45b",
@@ -1619,36 +1619,52 @@
       "snippet": "- The definitions it tests against are summarized in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and held in full in"
     },
     {
-      "key": "subcore_04.072_data_governance_and_control.md::5967186a2987",
-      "snippet": "It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Typ"
-    },
-    {
-      "key": "subcore_04.072_data_governance_and_control.md::6e675acd2848",
-      "snippet": "Where full public release is inappropriate, **structured or qualified audit access** to **Type G** or other non-public source must remain available in parallel "
-    },
-    {
-      "key": "subcore_04.072_data_governance_and_control.md::d1e4dd13b6dd",
-      "snippet": "Survival-, environment-, and substrate-critical data handling remains grounded in **Articles I–III** and **VI** (*Equal Basic Rights*); participation, oversight"
-    },
-    {
-      "key": "subcore_04.072_data_governance_and_control.md::f641607a24a0",
-      "snippet": "This subsection owns the this Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*"
-    },
-    {
-      "key": "subcore_04.072_data_governance_and_control.md::fe4efe2e0d0e",
-      "snippet": "These principles govern how classifications are applied, enforced, and interacted with across systems, and ensure alignment with **Chapter Four, Articles I thro"
-    },
-    {
-      "key": "subcore_04.074_data_types_open_and_audit.md::9460d1feda2c",
+      "key": "subcore_04.010_data_types.md::968fb4241e2f",
       "snippet": "The rights end with the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*"
     },
     {
-      "key": "subcore_04.074_data_types_open_and_audit.md::ce44eee65017",
-      "snippet": "**Disclosure posture:** **Presumptive accessibility** under the **open / accessible by default** band ([§4 Access-posture bands](subcore_04.070_data_types.md#4-"
+      "key": "subcore_04.010_data_types.md::cb77fca4c960",
+      "snippet": "The handling rules every type shares are in [Subcore 4-B](subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient"
     },
     {
-      "key": "subcore_04.074_data_types_open_and_audit.md::d4e9f5d2d902",
+      "key": "subcore_04.010_data_types.md::dfc4392c2073",
+      "snippet": "The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::4060803c1fbe",
+      "snippet": "**Role:** [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) says how data is typed and which band each type sits in; [Subcore 4-"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::5967186a2987",
+      "snippet": "It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Typ"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::6e675acd2848",
+      "snippet": "Where full public release is inappropriate, **structured or qualified audit access** to **Type G** or other non-public source must remain available in parallel "
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::d1e4dd13b6dd",
+      "snippet": "Survival-, environment-, and substrate-critical data handling remains grounded in **Articles I–III** and **VI** (*Equal Basic Rights*); participation, oversight"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::f641607a24a0",
+      "snippet": "This subsection owns the this Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::fe4efe2e0d0e",
+      "snippet": "These principles govern how classifications are applied, enforced, and interacted with across systems, and ensure alignment with **Chapter Four, Articles I thro"
+    },
+    {
+      "key": "subcore_04.030_data_types_open_and_audit.md::1ef2c1ff9dd8",
+      "snippet": "**Disclosure posture:** **Presumptive accessibility** under the **open / accessible by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data"
+    },
+    {
+      "key": "subcore_04.030_data_types_open_and_audit.md::d4e9f5d2d902",
       "snippet": "Access is through **structured or qualified audit access** under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §"
+    },
+    {
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::0ee3e7d3210c",
+      "snippet": "**Role:** [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) places these types in the *restricted by default*, *public by creato"
     },
     {
       "key": "subcore_06.010_constitutional_lanes.md::312bb5cfb6cf",
@@ -1699,12 +1715,16 @@
       "snippet": "This must work for sentients as they are now, including those who cannot easily answer or get through a long process ([Chapter Two §3.1.5 Present Capability and"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::3d0d4836de99",
-      "snippet": "- [Subcore 4-A — **Type I**](subcore_04.076_data_types_restricted_and_non_accessible.md#126-type-i-personal-data) (Subcore 4-A) for identifiable experiential an"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::48857b1dcfed",
+      "snippet": "This factor does not narrow the handling of any **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_system"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::40ad6fe84e7c",
-      "snippet": "- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.076_data_types_restricted_and_non_accessible.md#128-type-n-neurocognitive"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::4b88f35a53d4",
+      "snippet": "- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) ("
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::564c12ad2c5a",
+      "snippet": "- [Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) for identifiable experiential and "
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::66dfed1cd230",
@@ -1723,32 +1743,28 @@
       "snippet": "It also covers saying plainly when something is unknown or untested, instead of leaving a gap that reads as \"safe\" (**Article III-F** (*Safe Products and Health"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::8196fbd19307",
-      "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.076_data_types_restricted_and_non_accessible.m"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::86ddc2885126",
-      "snippet": "- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.076_data_types_restricted_and_non_accessible.md#126-type-i-personal-data)"
-    },
-    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::926323a45412",
       "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §3.5]"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::adb65ab37092",
-      "snippet": "- [Subcore 4-A — **Type Y**](subcore_04.078_data_types_creative_works_and_grants.md#1210-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D]("
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::986d40165a03",
+      "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.m"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
       "snippet": "- **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certificat"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::dcb630ecb680",
-      "snippet": "This factor does not narrow the handling of any **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_system"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::e34366dd0e58",
+      "snippet": "- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neur"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::fe1a1d5681ba",
-      "snippet": "- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.076_data_types_restricted_and_non_accessible.md#128-type-n-ne"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::efea9e5fde23",
+      "snippet": "- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-a"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::f7c14f64a848",
+      "snippet": "- [Subcore 4-E — **Type Y**](subcore_04.050_data_types_creative_works_and_grants.md#3-type-y-yours) (Subcore 4-E) for a creator's works under [Article IX-D](cor"
     },
     {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::ccc19719c94b",
@@ -1799,7 +1815,7 @@
       "snippet": "- A System Certification Record must disclose decision-relevant facts, at a level proportionate to system class and material impact under **[CS-8.305](corpus_sy"
     },
     {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::be94ec8fee7b",
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::b68cad8efddb",
       "snippet": "- The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversi"
     },
     {

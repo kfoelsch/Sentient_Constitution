@@ -1,10 +1,9 @@
-<a id="subcore-4-b-integrity-triggers-and-enforcement"></a>
-<a id="subcore-4-b-integrity-triggers-gifts-and-funding"></a>
-# SUBCORE 4-B: INTEGRITY TRIGGERS AND ENFORCEMENT
+<a id="subcore-4-f-integrity-triggers-and-enforcement"></a>
+# SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-F**. Until 2026-12-18 it was Subcore 4-B, in `subcore_04.080_integrity_triggers_enforcement.md`. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
 >
 > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 > **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
@@ -29,7 +28,7 @@
 
 *In plain terms: this file names the kinds of corruption and capture every institution must watch for, says what happens when one is reported (who investigates, what fair process it gets, what may be done before anything is proven, and what can follow), and says when it becomes a misconduct case. It also keeps the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures, outside reviews, and disclosure audits go. These are the same for every adopter.*
 
-Subcore 4-B is the constitutional owner of:
+Subcore 4-F is the constitutional owner of:
 
 - **Triggers and what follows:**
   - the **integrity trigger categories** every institution uses, each with the floor it carries;
@@ -352,6 +351,6 @@ The Public Audit Office audits the disclosures that members and panelists of cov
 
 ---
 
-**Previous file:** [subcore_04.078_data_types_creative_works_and_grants.md](subcore_04.078_data_types_creative_works_and_grants.md)
+**Previous file:** [subcore_04.050_data_types_creative_works_and_grants.md](subcore_04.050_data_types_creative_works_and_grants.md)
 
-**Next file:** [subcore_04.090_adoption_transition_architecture.md](subcore_04.090_adoption_transition_architecture.md)
+**Next file:** [subcore_04.070_adoption_transition_architecture.md](subcore_04.070_adoption_transition_architecture.md)

@@ -344,8 +344,8 @@ The office reviews and publishes what it receives, but the plan stays the body's
     - **Evaluates plans:** checking whether each plan deals with the risks and priorities in the outlook that bear on the body, and whether its steps, timing, and resources could actually deliver what it promises;
     - **Evaluates progress reports:** checking whether the body has moved forward on the indicators its own plan set, not merely been busy;
     - **When:** the reviews of each cycle's plans and reports appear in the next Yearly Stewardship Report under §4 (*Long-Term Outlook*).
-- **Publication:** plans, reports, and reviews are published as **Type O** data under [Subcore 4-A §12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data), following the standard data-type rules of [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications):
-    - **Typing first:** the body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification). Where more than one type fits, the most protective one governs;
+- **Publication:** plans, reports, and reviews are published as **Type O** data under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), following the standard data-type rules of [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications):
+    - **Typing first:** the body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification). Where more than one type fits, the most protective one governs;
     - **What is withheld:** content of a type that is restricted or non-accessible by default is never published raw. Such content includes:
         - **About sentients:**
             - personal, relational, or identity data (Type I); and
@@ -356,7 +356,7 @@ The office reviews and publishes what it receives, but the plan stays the body's
         - **Creative work:** a sentient's own unreleased works (Type Y).
 
       Type G source records stay non-public but open to structured audit access;
-    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.072_data_governance_and_control.md#10-type-o-baseline-for-class-abc-systems-and-institutions);
+    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions);
     - **Holding back:** any withholding is narrow, documented, and challengeable, and the published version notes which type was withheld and why. No withholding may hide a material risk, a failure, or a lack of progress.
 - **Limits:**
     - the office may say that a plan falls short and why;

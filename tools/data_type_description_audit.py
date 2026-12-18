@@ -14,7 +14,7 @@ from collections import Counter
 from corpus_paths import binding_corpus_scope
 
 RULE = 'DATA-TYPE-DESCRIPTION-01'
-TYPE_HEADING = re.compile(r'^#{1,6}\s+12\.\d+\s+Type\s+([A-Z])\s*:', re.M)
+TYPE_HEADING = re.compile(r'^#{1,6}\s+\d+(?:\.\d+)*\.?\s+Type\s+([A-Z])\s*:', re.M)
 NUMBERS = {name: i for i, name in enumerate((
     'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight',
     'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen',
@@ -136,9 +136,13 @@ def main() -> int:
     root = parser.parse_args().root.resolve()
     count = 0
     try:
-        dt_files = sorted(root.glob('subcore_04.07*_data_*.md'))
-        if not dt_files:
-            dt_files = [root / 'subcore_04.070_data_types.md']
+        # Subcore 4-A lists the types and their bands; Subcores 4-C to 4-E hold each type.
+        dt_files = [root / name for name in (
+            'subcore_04.010_data_types.md',
+            'subcore_04.030_data_types_open_and_audit.md',
+            'subcore_04.040_data_types_restricted_and_non_accessible.md',
+            'subcore_04.050_data_types_creative_works_and_grants.md',
+        ) if (root / name).is_file()]
         canonical = '\n\n'.join(p.read_text(encoding='utf-8') for p in dt_files)
         expected = canonical_types(canonical)
         subtypes = canonical_subtypes(canonical)

@@ -150,7 +150,7 @@ The office verifies these figures:
   - **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Subcore 7-N §4 Public Pay Schedule](subcore_07.140_public_compensation_office.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
 - **Certification and disclosures:**
   - **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
-  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
+  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
 
 Implementation text may add figures to the list. It may not remove one.
 
@@ -271,7 +271,7 @@ The office works with the other bodies as follows:
 - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
 - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and funding floors, where a consequence turns on them, and publishes what it finds.
-- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
+- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
 
 <a id="10-records-audit-of-the-auditor-and-challenge"></a>
 ### 10. Records, Audit of the Auditor, and Challenge

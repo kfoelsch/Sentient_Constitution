@@ -149,7 +149,7 @@ The Public Creation and Invention Office is an Independent Body and meets [Chapt
 To support [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), the office maintains an open, machine-readable Expressive Works Registry:
 
 - **Voluntary registration:** registration is never a condition for holding copyright-like rights, attribution, provenance, or training-data choices.
-  - **What it gives:** a verifiable public timestamp of publication or initial appearance, authorship, and any Type U or Type T commercial grant under [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+  - **What it gives:** a verifiable public timestamp of publication or initial appearance, authorship, and any Type U or Type T commercial grant under [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
 - **Transparent expiry tracking:** each registered entry records:
   - the publication or initial-appearance date;
   - the creator's identity, or institutional or non-mortal status; and

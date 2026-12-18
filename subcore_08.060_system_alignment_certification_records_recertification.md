@@ -152,7 +152,7 @@ Systems change after they are certified: new versions ship, owners change, and r
     - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
     - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
   - **Data, classification, and lifecycle:**
-    - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and
+    - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and
     - **CS-4.345** (*System lifecycle*);
   - **Audit access:**
     - **CJS-3.110 §4** (*transparency levels and audit-access terms*).
@@ -275,12 +275,12 @@ This section applies [Transparency](definitions/transparency_and_audit.md#defo17
     - **Outcomes and limits:**
       - outcomes; and
       - reliance limits;
-  - A System Certification Record is **Type O** certification data for every system class. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-A §12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data);
+  - A System Certification Record is **Type O** certification data for every system class. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data);
 - **Limits and clarity:**
   - Limits on disclosure justified by safety or security are permitted only where they are consistent with [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) and Chapter Two disclosure constraints;
   - Volume, formatting, or technical obscurity must not stand in for decision-relevant clarity; and
 - **Publication baseline:**
-  - The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and the maximum-feasible public-substitute discipline are governed by [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and Public Oversight Baseline Disclosure, and implemented as **Type O** data under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, read with **CJS-3.110 §4** (*transparency levels and audit-access terms*).
+  - The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and the maximum-feasible public-substitute discipline are governed by [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and Public Oversight Baseline Disclosure, and implemented as **Type O** data under **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, read with **CJS-3.110 §4** (*transparency levels and audit-access terms*).
 
 **Auditability** — sentients must be able to reconstruct and check the System Certification Record:
 
@@ -319,7 +319,7 @@ This section applies [Transparency](definitions/transparency_and_audit.md#defo17
   - [§6.3](#63-verified-input-gate) and [§6.5](#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*reopened forum supervision*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- Read with: **[Subcore 4-A §8.1](subcore_04.072_data_governance_and_control.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*).
+- Read with: **[Subcore 4-B §4.1](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §3.5](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement*).
 - Subsections:
   - [§4.1 Recertification Schedule and the New System Certification Record](#41-recertification-schedule-and-the-new-system-certification-record);
   - [§4.2 Reopening Triggers](#42-reopening-triggers);
@@ -398,7 +398,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
 - **Classification and governance:**
   - **Classification and data-type misalignment:**
     - system-class misalignment, or overdue reassessment, under **[Subcore 8-A §3 Criticality, Concentration, Temporal, and Adversarial Factors](subcore_08.010_system_classification.md#3-criticality-concentration-temporal-and-adversarial-factors)**, specifically its [Subcore 8-A §3.5 reclassification requirement](subcore_08.010_system_classification.md#35-reclassification-requirement);
-    - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-A §8 Cross-Domain Governance Principles](subcore_04.072_data_governance_and_control.md#8-cross-domain-governance-principles)**, specifically its [Subcore 4-A §8.1 reclassification and lifecycle governance](subcore_04.072_data_governance_and_control.md#81-reclassification-and-lifecycle-governance);
+    - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-B §4 Cross-Domain Governance Principles](subcore_04.020_data_governance_and_control.md#4-cross-domain-governance-principles)**, specifically its [Subcore 4-B §4.1 reclassification and lifecycle governance](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance);
     - classification misalignment.
   - **System Charter and operator governance:**
     - a [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;

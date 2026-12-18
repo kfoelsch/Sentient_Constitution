@@ -258,7 +258,7 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - it is carried out by examiners independent of the operator and of the party seeking it;
   - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
-  The order states its question, scope, and end date, is recorded, and can be challenged. The results are **Type N** data under **Subcore 4-A** (*Data Types*): they are used only for the stated question, given to the entity's representative, and sealed when the case closes. If the entity is found not to be a sentient, these limits end, but results already sealed stay sealed unless a forum orders otherwise.
+  The order states its question, scope, and end date, is recorded, and can be challenged. The results are **Type N** data under **Subcore 4-D** (*Restricted and Non-Accessible Data Types*): they are used only for the stated question, given to the entity's representative, and sealed when the case closes. If the entity is found not to be a sentient, these limits end, but results already sealed stay sealed unless a forum orders otherwise.
 
 #### Article VI-C: Nondiscrimination
 <details>
@@ -455,7 +455,7 @@ This Article protects each sentient's ownership of their own body and their gene
   - This protection works together with:
     - **Privacy (Informational)**;
     - **Article VII-B** (*Self-Ownership of Mind*), where it applies; and
-    - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
+    - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
   - If this information is used to pressure, block, or force choices about having or creating children, **Article VIII-B** (*Reproductive and Lineage Autonomy*) applies as well.
 - **Public-health requirements:** A vaccination requirement, or a similar requirement to get preventive treatment or testing, limits the right to refuse care. Such a requirement is allowed only if it passes [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and meets every one of these conditions:
   - **The harm balance favors it:** the harm to other sentients that the requirement is expected to prevent, measured in [Lifespan Equivalent Units (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ), clearly outweighs the harm it is expected to cause the sentients who must comply, also measured in LEQU. That second figure counts both the health risk of the measure and the loss of control over one's own body, under the limits in [Subcore 10-D §3.2](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (*Limits on Using LEQU*). Risk that falls only on the sentient themselves does not count toward the requirement.
@@ -501,7 +501,7 @@ This Article protects each sentient's ownership of their own body and their gene
 
 *In plain terms: every sentient's thoughts, feelings, and attention belong to them. Everyday sensing of how others feel, and reading someone with their consent (as in therapy), are fine — but no one may monitor or analyze a sentient, including by piecing together what they do, say, or click, to work out their inner states, expose what they have kept private, or hijack their attention. Any analysis results that do reveal inner states get the same strict protection as the thoughts and feelings themselves.*
 
-This Article protects each sentient's inner life — their thoughts, feelings, and other internal states — and their attention. Chapter Three defines the line around inner states under [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary). The detailed rules for labeling and handling this kind of information are in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
+This Article protects each sentient's inner life — their thoughts, feelings, and other internal states — and their attention. Chapter Three defines the line around inner states under [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary). The detailed rules for labeling and handling this kind of information are in **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
 
 - **Self-ownership of mind:** Every sentient has the right to keep their thoughts, feelings, and inner mental life private and secure.
   - **Allowed under this Article:** ordinary, everyday sensing of how others seem to feel, and reading someone with their consent — as a therapist, doctor, or coach does.
@@ -515,7 +515,7 @@ This Article protects each sentient's inner life — their thoughts, feelings, a
   - producing a reliable estimate of them;
   - calling the method something else, or measuring stand-ins, to get the same result.
 - **Results that reveal inner states are protected too:** When analysis of what a sentient experiences or does produces results that effectively estimate their thoughts or feelings, those results:
-  - count as **Type N** data under **Subcore 4-A** (*Data Types*) — information types and handling, feelings, and other inner states, which is off-limits by default;
+  - count as **Type N** data under **Subcore 4-D** (*Restricted and Non-Accessible Data Types*) — information types and handling, feelings, and other inner states, which is off-limits by default;
   - must follow every classification, access, consent, and handling rule that applies to Type N data.
 
 #### Article VII-C: Health Crisis and Involuntary-Intervention Floor
@@ -576,7 +576,7 @@ This Article sets out the floor for anything done without a sentient's consent d
 - **No crisis-framing substitute:** Calling something a "crisis" does not relax the ordinary limits on restricting rights in **Chapter Two §7.1** (*Limitation Discipline*).
   - An ongoing restriction presented as a continuing crisis is not allowed unless the facts behind the crisis claim can be independently reviewed, it has an end date, and it is regularly re-reviewed.
 - **No backdoor into the mind:** A crisis does not permit anyone to reconstruct or reliably estimate a sentient's protected inner states from their behavior, interactions, or circumstances, contrary to **Article VII-B** (*Self-Ownership of Mind*).
-  - Where analysis of such data produces results that effectively estimate inner states, those results remain Type N data under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and keep all of their handling restrictions.
+  - Where analysis of such data produces results that effectively estimate inner states, those results remain Type N data under **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and keep all of their handling restrictions.
 
 **Developing sentients, review, and limits:**
 
@@ -1101,7 +1101,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Read with: [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) (S4-A) and its implementation text, for how likeness and reputation information is sorted, labeled, and handled day to day.
+- Read with: [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) (S4-A) and its implementation text, for how likeness and reputation information is sorted, labeled, and handled day to day.
 </details>
 
 <details>
@@ -1165,7 +1165,7 @@ This Article sets out ownership of experience and derived data:
   - their observations of interactions;
   - data derived from their own perception, participation, and internal processes.
   
-  This ownership remains subject to the constraints of this Article, **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and **Sentient Constitution Chapter Three, including its subcore** where definitional or verification standards apply.
+  This ownership remains subject to the constraints of this Article, **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and **Sentient Constitution Chapter Three, including its subcore** where definitional or verification standards apply.
 
 In interactions involving multiple sentients:
 - each participant retains ownership over their own experience of the interaction;
@@ -1175,8 +1175,8 @@ In interactions involving multiple sentients:
 That ownership does not authorize any participant to erase, monopolize, or falsely preempt another participant's good-faith account of shared observable events.
 
 Ownership of experiential or interaction-derived data does not grant the right to:
-- bypass data-classification constraints defined in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
-- access, infer, reconstruct, or approximate another sentient's internal states (Type N data as defined in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**);
+- bypass data-classification constraints defined in **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+- access, infer, reconstruct, or approximate another sentient's internal states (Type N data as defined in **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**);
 - misattribute shared events or portray inferred internal states as observed fact;
 - violate consent, privacy, or informational-integrity protections under any of:
   - **Article VII-A** (*Self-Ownership of Body*);
@@ -1187,7 +1187,7 @@ Ownership of experiential or interaction-derived data does not grant the right t
   - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
 
 All use, storage, transformation, and disclosure of such data must remain subject to:
-- the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+- the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
 - proportionality (**Chapter Two**, *Constitutional Collision Resolution Process*; and adopted governance implementation);
 - publication truthfulness, attribution, and context-preservation duties under **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) where the data enters the info-sphere;
 - auditability and accountability constraints in adopted implementation text and [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation rules.
@@ -1241,7 +1241,7 @@ This Article sets out the freedom to publish in good faith and its limits:
   High-impact distribution channels, and **Class A** or **Class B** systems where **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** applies, trigger heightened proportional constraints on distribution mechanics and safeguards.
   - These limits operate jointly with:
     - **Privacy (Informational)**;
-    - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+    - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where referenced there; and
     - the **interpretive hubs** at the opening of this chapter.
 

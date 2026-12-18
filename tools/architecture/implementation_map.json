@@ -428,7 +428,7 @@
       "why": "Due-process procedure (Chapter Sixteen) and role, appointment, and accountability-chain rules (Chapter Twenty) carry out these floors."
     },
     {
-      "file": "subcore_04.080_integrity_triggers_enforcement.md",
+      "file": "subcore_04.060_integrity_triggers_enforcement.md",
       "heading": "4. What a Trigger Sets Off",
       "owners": [
         "CI-6.210",
@@ -684,7 +684,7 @@
       "why": "The joint implementation corpus sets the constrained-secrecy and protected-investigation terms that govern deferred disclosure of security-sensitive detail."
     },
     {
-      "file": "subcore_04.090_adoption_transition_architecture.md",
+      "file": "subcore_04.070_adoption_transition_architecture.md",
       "heading": "1. Purpose, Role, and Scope",
       "owners": [
         "CI-4.275",
@@ -693,7 +693,7 @@
       "why": "Subcore files have no Core home of their own; institutional custody of the Adoption Transition and system migration governance are carried out in the institutions and systems implementation files."
     },
     {
-      "file": "subcore_04.090_adoption_transition_architecture.md",
+      "file": "subcore_04.070_adoption_transition_architecture.md",
       "heading": "11. Rights-Floor Attainment Ledger",
       "owners": [
         "CI-4.275"

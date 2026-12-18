@@ -193,7 +193,7 @@ Every sentient can inspect its own roll entry, ask for corrections, and contest 
 Before each vote, the office applies three roll safeguards — fair registration cutoffs, personal privacy, and reporting suspected attempts to pad the roll:
 
 - **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
-- **Privacy:** the roll is **Type I** (*Personal Data*) under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications). The office publishes aggregate counts by tier, area, and kind of sentient as **Type O** (*Open Public Oversight Baseline Disclosure Data*), never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
+- **Privacy:** the roll is **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications). The office publishes aggregate counts by tier, area, and kind of sentient as **Type O** (*Open Public Oversight Baseline Disclosure Data*), never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
 - **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 20-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
 
 <a id="5-running-and-counting-votes"></a>
@@ -245,7 +245,7 @@ Before certifying any outcome, the office verifies the count through statistical
 - **Machines:** any software or device used to record or count votes must meet strict hardware and verification safeguards:
   - **Open, durable, and independently tested:** its design and code are published for inspection, it leaves a paper or other durable trail that any sentient can inspect, and an outside reviewer tests it before each use;
   - **Non-networked and verified before and after every vote:** voting and counting machines must be non-networked (air-gapped, with no wireless or external network hardware) and run verified software installations whose cryptographic hashes are verified before polls open and re-verified after polls close; and
-  - **Long-term ROM-only architecture:** adopters must move toward read-only (ROM-only) ballot-marking and counting hardware whose ROM image, source code, and hardware design are public and fully auditable as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications), carrying only enough volatile memory (RAM) to hold a single ballot until it is printed, with no persistent writable storage.
+  - **Long-term ROM-only architecture:** adopters must move toward read-only (ROM-only) ballot-marking and counting hardware whose ROM image, source code, and hardware design are public and fully auditable as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), carrying only enough volatile memory (RAM) to hold a single ballot until it is printed, with no persistent writable storage.
 
 <a id="54-emergencies"></a>
 #### 5.4 Emergencies

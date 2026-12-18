@@ -10,8 +10,8 @@ SUBCORE-CITE-01 (label):
   A Markdown link whose target is a subcore file outside Chapter Three passes
   when its link text starts with "Subcore N-X" (or "Subcores"), optionally in
   bold, or when the same line names "Subcore N-X" for that file elsewhere, so
-  that term links such as ``[Subcore 4-A — **Type I**](subcore_04.050_data_types.md#…)``
-  pass beside a "(Subcore 4-A)" label.
+  that term links such as ``[Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#…)``
+  pass beside a "(Subcore 4-D)" label.
 
 SUBCORE-CITE-02 (title, aligned with SECTION-CITE-NAME-01 for chapter citing):
   A bare file-level subcore link whose link text is only ``Subcore N-X``

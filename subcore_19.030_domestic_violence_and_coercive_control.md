@@ -26,7 +26,7 @@
     - [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*);
     - [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*);
   - **Data:**
-    - [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+    - [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
 - Downstream: [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*) and [CJS-3.130 §17](corpus_joint_structure/cjs_03.130_continuity_operations.md#dependency-based-coercion-and-reputation-lock-pathway-integrity) (*Dependency-based coercion and reputation-lock pathway integrity*).
 
 </details>
@@ -156,9 +156,9 @@ When credible risk of domestic violence or coercive control is shown, protective
 - **No forced mediation or reconciliation:** No forum, institution, or enforcer may require a sentient alleging domestic violence or coercive control to enter mediation, joint counseling, or direct confrontation with the party posing the risk.
 - **Safe exit and dependency unblocking:** Protective enforcement must protect:
   - the harmed sentient's survival essentials (**Article III-A** (*Survival*)) and occupancy continuity;
-  - independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data ([Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*)); and
+  - independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data ([Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*)); and
   - household essentials during any asset freeze under [Subcore 19-A §4](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure) (*Money, Assets, and Seizure*).
-- **Evidence preservation:** Extenuating-circumstance deletion or shared-account controls must never be used to destroy evidence of domestic violence, threats, or coercive control, consistent with [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- **Evidence preservation:** Extenuating-circumstance deletion or shared-account controls must never be used to destroy evidence of domestic violence, threats, or coercive control, consistent with [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
 
 #### 4.4 Data Safety During and After Protection
 
@@ -171,7 +171,7 @@ Protection data includes anything that could reveal a request, identify a sentie
 **Classification and protection of domestic enforcement data:**
 
 - **Type I and Type K:** every holder must treat domestic enforcement protection data as both **Type I** (personal data) and **Type K** (identity and verification data). Apply the **Private K** safeguards to the link between a sentient and a request, case, or safety plan, even when the identifier itself is public.
-- **Highest applicable protection:** apply the strongest safeguards required by either type and by any other applicable classification. Access is restricted by default. Systems must encrypt the data in storage and in transit and limit key access under [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.070_data_types.md#42-protective-storage-transmission-and-key-custody).
+- **Highest applicable protection:** apply the strongest safeguards required by either type and by any other applicable classification. Access is restricted by default. Systems must encrypt the data in storage and in transit and limit key access under [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
 
 ##### 4.4.1 Safe Communication and Account Recovery
 
@@ -180,7 +180,7 @@ The responder must establish how the sentient can safely receive help without al
 - **Safe contact:** confirm which devices, accounts, channels, and times are safe before replying or sending a notice. If none is safe, arrange another way to communicate without delaying help. A previously safe channel may become unsafe.
 - **Shared access:** check with the sentient for shared accounts, linked devices, location sharing, and recovery contacts. Offer an independent way to communicate and recover access without approval from anyone posing a threat.
 - **Temporary communication devices:** with the sentient's consent, the DEO may provide a temporary (“burner”) device for secure communication independent of shared devices and accounts. The sentient may choose a device disguised as an everyday object. Providing the device gives the DEO no authority to monitor communications or track the sentient.
-- **Safe changes:** before changing credentials, ending shared access, or disabling tracking, explain what alerts or visible changes could result and plan the timing with the sentient. Support independent recovery under [Subcore 4-A §11.1 Identity self-ownership and recoverability](subcore_04.072_data_governance_and_control.md#111-identity-self-ownership-and-recoverability). Never require these changes before providing an escort.
+- **Safe changes:** before changing credentials, ending shared access, or disabling tracking, explain what alerts or visible changes could result and plan the timing with the sentient. Support independent recovery under [Subcore 4-B §7.1 Identity self-ownership and recoverability](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability). Never require these changes before providing an escort.
 
 ##### 4.4.2 Access, Disclosure, and Retention
 

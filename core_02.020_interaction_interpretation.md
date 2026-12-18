@@ -893,7 +893,7 @@ Trust must not be preserved through deception or suppression of truth. Where ten
 
 Availability, observability, prior publication, platform possession, or technical accessibility does not extinguish privacy interests or satisfy the disciplines above.
 
-**Data-classification integration.** The operational layer for these disciplines is the data type system in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)**. That system assigns information to one or more of thirteen types, with access defaults and handling constraints; Type K has separate public and private access subtypes:
+**Data-classification integration.** The operational layer for these disciplines is the data type system in **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)**. That system assigns information to one or more of thirteen types, with access defaults and handling constraints; Type K has separate public and private access subtypes:
 
 - Environmental and survival-coordination (**Type E**).
 - Confidential business and functional information (**Type F**).

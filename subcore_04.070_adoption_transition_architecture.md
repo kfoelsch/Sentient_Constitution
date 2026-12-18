@@ -1,9 +1,9 @@
-<a id="subcore-4-c-adoption-transition-architecture-and-operational-pushes"></a>
-# SUBCORE 4-C: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES
+<a id="subcore-4-g-adoption-transition-architecture-and-operational-pushes"></a>
+# SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-C**.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-G**. Until 2026-12-18 it was Subcore 4-C, in `subcore_04.090_adoption_transition_architecture.md`.
 >
 > **Upstream:** [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its subarticles **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) through **Article XXXIII-H** (*Anti-Constitutional Use of Property and Resources*), plus [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*) and [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 > **Downstream:** [CI-4.275](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); [CS-4.350](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*); [CF-16.450](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*).
@@ -50,7 +50,7 @@
 
 *In plain terms: moving a real community — virtual or territorial — onto this Constitution is a multi-track build, not a single switch flip. This file lays out the five parallel pushes that turn the guardrails in **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) into a working handoff: mapping what already exists, mapping and bridging qualifications so roles can be staffed without guild capture, building constitutional public institutions, migrating legacy institutions and systems in priority order, and keeping every new institution and system aligned from day one.*
 
-Subcore 4-C is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition):
+Subcore 4-G is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition):
 
 - **The pushes and how they scale:**
   - **The five parallel pushes:** how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
@@ -483,6 +483,6 @@ The ledger feeds the following processes.
 
 ---
 
-**Previous file:** [subcore_04.080_integrity_triggers_enforcement.md](subcore_04.080_integrity_triggers_enforcement.md)
+**Previous file:** [subcore_04.060_integrity_triggers_enforcement.md](subcore_04.060_integrity_triggers_enforcement.md)
 
 **Next file:** [core_05.000_charters.md](core_05.000_charters.md)

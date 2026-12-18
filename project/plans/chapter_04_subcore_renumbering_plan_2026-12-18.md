@@ -1,6 +1,6 @@
 # Chapter Four subcore renumbering plan (2026-12-18)
 
-**Status:** planning only. Nothing has been renamed. Scheme chosen by the custodian on 2026-12-18: **each Subcore 4-A part becomes its own lettered subcore**. Two follow-up decisions are open (§4).
+**Status:** carried out on 2026-12-18 in move 1951 (evidence: `evidence/2026-12-18/ch4_subcore_relabel_reference_audit.md`). Legacy anchors were not kept (Decision 2), because the old title anchors would name the wrong subcore once letters B and C were reused. Scheme chosen by the custodian on 2026-12-18: **each Subcore 4-A part becomes its own lettered subcore**. Two follow-up decisions are open (§4).
 
 ## 1. The problem
 

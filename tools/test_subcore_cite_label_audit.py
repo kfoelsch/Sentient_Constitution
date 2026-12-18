@@ -80,13 +80,13 @@ class SubcoreCiteLabelTests(unittest.TestCase):
     def test_skips_links_between_parts_of_same_multifile_subcore(self) -> None:
         labels = {
             **LABELS,
-            "subcore_04.070_data_types.md": "Subcore 4-A",
-            "subcore_04.074_data_types_open_and_audit.md": "Subcore 4-A",
+            "subcore_04.010_data_types.md": "Subcore 4-A",
+            "subcore_04.030_data_types_open_and_audit.md": "Subcore 4-A",
         }
         self.assertEqual(
             scan_text(
-                "subcore_04.070_data_types.md",
-                "See [§12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).",
+                "subcore_04.010_data_types.md",
+                "See [§12 Data Classifications](subcore_04.030_data_types_open_and_audit.md#12-data-classifications).",
                 labels,
             ),
             [],
