@@ -126,7 +126,8 @@ The office keeps the roster on these terms:
 - **How a lead is assigned:**
   - **On request:** an Operating Party, a forum, or the office itself may ask for an independent lead under [Subcore 2-B §7](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest) (*Independence and Conflicts of Interest*). An affected sentient or protected reporter may ask too, where the Operating Party has not;
   - **Screened, then drawn:** the office screens qualified evaluators in the right field for the conflicts that Subcore 2-B §7 (*Independence and Conflicts of Interest*) lists, then draws one by lot, publishes the draw, and names a drawn alternate;
-  - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one body's work.
+  - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one body's work;
+  - **Sized to demand:** because every analysis at a Class C or higher System or Institution needs an independent lead, the office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
 - **How the lead is supported:**
   - **Paid by the office:** the office pays the lead at its published rate and recovers its cost from the Operating Party, which may not withhold or vary it because of the findings;
   - **Help where needed:** the office provides method support, specialist advice, and safe-participation support for affected sentients. It never edits the findings.

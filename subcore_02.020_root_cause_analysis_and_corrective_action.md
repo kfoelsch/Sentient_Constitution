@@ -169,9 +169,12 @@ The evaluator reconstructs the sequence of events, hears affected sentients and 
 
 <br>
 
-*In plain terms: whoever made, ran, or approved what failed cannot lead the inquiry into why it failed. The most serious cases always get a lead from outside the body, assigned by lot by an independent office, never chosen by the body itself.*
+*In plain terms: whoever made, ran, or approved what failed cannot lead the inquiry into why it failed. Only the smallest operations, Class P and L, may choose their own lead, and even they lose that choice when the failure is serious. From Class C up, every analysis is led from outside the body, by a lead an independent office assigns by lot.*
 
-**Lead evaluator:** the Operating Party names one lead evaluator for each analysis before the analysis begins. It publishes the lead's role, qualifications, and a signed declaration of conflicts, and updates the declaration if anything in it changes.
+**Lead evaluator:** every analysis has one lead evaluator, named before the analysis begins. The lead's role, qualifications, and a signed declaration of conflicts are published, and the declaration is updated if anything in it changes. Who names the lead depends on the class of the System or Institution under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*) or [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items) (*Institution Class and Evaluation Items*):
+
+- **Class C and above:** the lead is always independent and is assigned as this section sets out below. The Operating Party never names it; and
+- **Class P and L:** the Operating Party may name an unconflicted lead from within its own Material Control Line, unless one of the conditions below requires an independent lead.
 
 **Who is conflicted:** a sentient is conflicted, and may not lead, direct, or approve the findings of an analysis, where they:
 
@@ -182,16 +185,15 @@ The evaluator reconstructs the sequence of events, hears affected sentients and 
 
 A conflicted sentient may still give evidence and help reconstruct events.
 
-**When the lead must be independent:** the lead must be outside the Operating Party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
+**When a Class P or L lead must be independent:** the lead must be outside the Operating Party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
 
 - **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;
-- **High class:** the System or Institution is Class A or B, or the process concerned has a monitoring class of A or B under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class);
 - **Failed correction:** an earlier internal analysis of the same problem was followed by recurrence or a failed correction;
 - **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation);
 - **No one unconflicted inside:** no unconflicted lead is available within the Operating Party; or
 - **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted.
 
-**How an independent lead is chosen:** the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
+**How an independent lead is chosen:** whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
 
 - **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*);
 - **Is paid at arm's length:** is paid by the office at its published rate. The Operating Party repays the office's cost and may not withhold or vary it because of the findings; and
