@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T03:37:50+00:00",
+  "generated_at": "2026-12-18T04:08:13+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2168,13 +2168,13 @@
       ]
     },
     "subcore_13.010_cross_adopter_checks_remedy_durability.md": {
-      "total_lines": 200,
+      "total_lines": 201,
       "sections": [
-        {"header":"SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY","level":1,"line_start":2,"line_end":200,"anchor":"#subcore-13-a-cross-adopter-checks-and-remedy-system-durability"},
+        {"header":"SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-13-a-cross-adopter-checks-and-remedy-system-durability"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
         {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":64,"anchor":null},
-        {"header":"3. Gatekeeper Checks Across Adopters","level":3,"line_start":65,"line_end":118,"anchor":"#3-gatekeeper-checks-across-adopters"},
-        {"header":"4. Remedy-System Durability and Parity","level":3,"line_start":119,"line_end":200,"anchor":"#4-remedy-system-durability-and-parity"}
+        {"header":"3. Gatekeeper Checks Across Adopters","level":3,"line_start":65,"line_end":119,"anchor":"#3-gatekeeper-checks-across-adopters"},
+        {"header":"4. Remedy-System Durability and Parity","level":3,"line_start":120,"line_end":201,"anchor":"#4-remedy-system-durability-and-parity"}
       ]
     },
     "subcore_14.010_misconduct_pattern_applications.md": {

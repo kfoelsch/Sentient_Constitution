@@ -55,7 +55,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 - **What it is**
   - **In scope:**
     - **Covers:** The published document of an adopter whose Adoption Transition has ended and whose final gate has been passed. It states:
-      - the forum authority assignment: which forum decides the adopter's questions about the trust it extends to other adopters, and the route by which technical advice on privacy and security reaches that forum;
+      - the forum authority assignment: the adopter's Institutional Forum, named by seat or chamber, that decides the levels of trust the adopter extends to other adopters under [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust); the Technical Forum Domain whose advice on privacy and security reaches that forum; and the adopter's Integrity Forum that reviews a decision departing from that advice. Every forum it names belongs to the adopter;
       - the adopter's [Record Custodian](governance_architecture.md#defa-s36-record-custodian) for Standing Records and the office-level contact to which a gatekeeper check is sent;
       - the level of trust the adopter extends to each other adopter for sharing across adopters, with the reasons and the technical advice each rests on, and the reasons for any departure from that advice;
       - standards the adopter has agreed with other adopters; and
@@ -77,7 +77,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 
     **Primary assessment:** Evaluate whether:
     1. an Adoption Charter is published and findable as Public Oversight Baseline Disclosure once the adopter's final gate is passed, and names offices and roles only;
-    2. the forum authority assignment names a forum that is separate from the custodian seat for records that forum decides about, and names the route for technical advice;
+    2. the forum authority assignment names an Institutional Forum that is separate from the custodian seat for records that forum decides about, the Technical Forum Domain that advises it, and the Integrity Forum that reviews a departure from that advice, all belonging to the adopter;
     3. a gatekeeper check sent to the named office reaches a working custodian and receives an answer inside the check-answer window of [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), so that a [Record Custodian](governance_architecture.md#defa-s36-record-custodian) named on paper is also reachable in practice;
     4. each level of trust extended is published with its reasons and the technical advice it rests on, and any departure from that advice gives written reasons; and
     5. the entries match the [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) that apply and confirm or replace the provisional entries the adopter carried in its Adoption Transition Record.
