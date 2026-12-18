@@ -145,7 +145,7 @@ The DEO arranges the following with the sentient's consent:
 - **Safe passage:** provide an escort and transport to a safe place the sentient chooses where available. If that place is unavailable or unsafe, help them choose an accessible alternative. For a digital sentient, arrange safe relocation with continuity preserved under [Article XXV-A Movement and Relocation](core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation).
 - **Dependents:** help dependent sentients reach safety, respecting their own rights and applicable custody safeguards. Seek an emergency forum decision if a custody dispute prevents safe departure.
 - **Essentials:** help retrieve medication, identification, communication devices, credentials, and other essentials when safe. If retrieval would delay escape or expose anyone to danger, arrange safe retrieval later or help obtain replacements.
-- **Continued support:** connect the sentient to shelter, emergency resources, representation, and care, including throughout any investigation. Protect the request, communications, route, and destination under [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety).
+- **Continued support:** connect the sentient to shelter, emergency resources, representation, and care, including throughout any investigation. Apply [§4.4 Data Safety During and After Protection](#44-data-safety-during-and-after-protection) throughout.
 
 #### 4.3 Protective Orders and Other Safeguards
 
@@ -153,7 +153,7 @@ When credible risk of domestic violence or coercive control is shown, protective
 
 - **Interim protective separation:** Where credible evidence shows imminent risk of domestic violence or coercive control, a forum may issue an immediate protective separation order or interim separation lock under [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*) barring contact, proximity, or shared-account access.
   - Any interim restriction remains subject to prompt review under **Article XXIX-B** (*Restriction Floors*) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
-- **No forced mediation or reconciliation:** No forum, institution, or enforcer may require a sentient alleging domestic violence or coercive control to enter mediation, joint counseling, or direct confrontation with the party posing the risk.
+- **Participation:** the bar on forced mediation, reconciliation, joint counseling, and confrontation in [Subcore 19-E §3 Trauma-Informed Treatment and Participation](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation) applies from the first request for help.
 - **Safe exit and dependency unblocking:** Protective enforcement must protect:
   - the harmed sentient's survival essentials (**Article III-A** (*Survival*)) and occupancy continuity;
   - independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data ([Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*)); and
@@ -162,43 +162,11 @@ When credible risk of domestic violence or coercive control is shown, protective
 
 #### 4.4 Data Safety During and After Protection
 
-*In plain terms: a receipt, a password reset, or a message on a shared device can reveal that you asked for help or where you went. Everyone handling your information must protect those clues too.*
+The Domestic Enforcement Office (DEO), its external backup, and every holder of protection data must apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) from first contact for as long as any copy remains.
 
-The [Domestic Enforcement Office (DEO)](#51-domestic-enforcement-office) and every institution or service handling protection data must apply these safeguards from first contact, including after a request is withdrawn or a case closes. They apply wherever the data remains, including with contractors and in archives and backups.
-
-Protection data includes anything that could reveal a request, identify a sentient seeking or providing protection, or expose a dependent, safe contact, route, location, or safety plan, alone or in combination. These duties add to [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety).
-
-**Classification and protection of domestic enforcement data:**
-
-- **Type I and Type K:** every holder must treat domestic enforcement protection data as both **Type I** (personal data) and **Type K** (identity and verification data). Apply the **Private K** safeguards to the link between a sentient and a request, case, or safety plan, even when the identifier itself is public.
-- **Highest applicable protection:** apply the strongest safeguards required by either type and by any other applicable classification. Access is restricted by default. Systems must encrypt the data in storage and in transit and limit key access under [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
-
-##### 4.4.1 Safe Communication and Account Recovery
-
-The responder must establish how the sentient can safely receive help without alerting the sentient posing the threat.
-
-- **Safe contact:** confirm which devices, accounts, channels, and times are safe before replying or sending a notice. If none is safe, arrange another way to communicate without delaying help. A previously safe channel may become unsafe.
-- **Shared access:** check with the sentient for shared accounts, linked devices, location sharing, and recovery contacts. Offer an independent way to communicate and recover access without approval from anyone posing a threat.
-- **Temporary communication devices:** with the sentient's consent, the DEO may provide a temporary (“burner”) device for secure communication independent of shared devices and accounts. The sentient may choose a device disguised as an everyday object. Providing the device gives the DEO no authority to monitor communications or track the sentient.
-- **Safe changes:** before changing credentials, ending shared access, or disabling tracking, explain what alerts or visible changes could result and plan the timing with the sentient. Support independent recovery under [Subcore 4-B §7.1 Identity self-ownership and recoverability](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability). Never require these changes before providing an escort.
-
-##### 4.4.2 Access, Disclosure, and Retention
-
-Each holder must protect both the contents of a communication and the traces it leaves.
-
-- **Indirect disclosure:** prevent exposure through notifications, bills, benefit statements, calendars, travel histories, search results, and file details such as timestamps or location tags. Use a safe alternative for required notices.
-- **Insider access:** restrict access to unconflicted staff who need it for an assigned task. Log who viewed, changed, exported, or shared the data and why. Protect those logs, review unusual access, and withdraw permissions when the task ends. Apply [§6 Enforcement Personnel as Subjects of Allegations](#6-enforcement-personnel-as-subjects-of-allegations) whenever enforcement personnel are implicated.
-- **Safe handoffs:** before sharing, verify the recipient, their authority, and the safety of the delivery channel. Send only what the task requires. Confirm receipt securely. The recipient must maintain the same safeguards and apply them to any further transfer.
-- **Copies and disposal:** collect only what is necessary. Preserve evidence and all data that the applicable retention rules require the holder to keep. Securely remove unnecessary copies when lawful. Restoring a backup must never restore unsafe access, contact settings, or disclosures.
-
-##### 4.4.3 Response to Suspected Exposure
-
-If protection data may have reached an unauthorized recipient or exposed a sentient to danger, the holder must act without waiting for proof of harm.
-
-- **Contain:** stop further disclosure, secure affected accounts and copies, and preserve evidence and access logs without cutting off the sentient's access to help.
-- **Warn safely:** as soon as a safe channel is verified, tell the affected sentient what may have been exposed and what help is available. If no channel is safe, arrange protected contact through an unconflicted responder. Never send the warning through a channel that may be compromised.
-- **Restore safety:** reassess the danger with the affected sentient. Arrange renewed protection, safe relocation, or credential recovery as needed and with their consent.
-- **Review and correct:** document the exposure and response securely, refer suspected misconduct for independent review, and verify that corrections prevent further disclosure. Include the incident or near miss in [§5.3 Ongoing Evaluation of Domestic Enforcement](#53-ongoing-evaluation-of-domestic-enforcement) without revealing protected details.
+- <a id="441-safe-communication-and-account-recovery"></a>**Safe communication and account recovery:** agree on a safe contact method under [Subcore 19-E §4 Safe Contact and Communication](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#4-safe-contact-and-communication). The DEO may offer temporary devices, including disguised devices, under [Subcore 19-E §5 Secure Devices and Account Recovery](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#5-secure-devices-and-account-recovery).
+- <a id="442-access-disclosure-and-retention"></a>**Access, disclosure, and retention:** apply [Subcore 19-E §6 Data Classification, Privacy, and Confidentiality](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#6-data-classification-privacy-and-confidentiality) and [Subcore 19-E §7 Access, Disclosure, and Retention](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#7-access-disclosure-and-retention) to all protection data.
+- <a id="443-response-to-suspected-exposure"></a>**Response to suspected exposure:** follow [Subcore 19-E §9 Response to Suspected Exposure](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#9-response-to-suspected-exposure) and include incidents and near misses in [§5.3 Ongoing Evaluation of Domestic Enforcement](#53-ongoing-evaluation-of-domestic-enforcement).
 
 ### 5. Enforcement, Escalation, and Institutional Routing
 <details>
@@ -217,7 +185,7 @@ If protection data may have reached an unauthorized recipient or exposed a senti
 
 Each adopter must provide a **Domestic Enforcement Office (DEO)** to respond to domestic violence and coercive control, arrange voluntary protection under [§4.2 Protective Escort and Safe Relocation](#42-protective-escort-and-safe-relocation), and carry out domestic protective orders.
 
-- **Direct access:** publish confidential ways to reach the DEO and its external backup at all times, including without contacting ordinary enforcement. Agree on a safe way to communicate before sending messages or making return calls.
+- **Direct access:** publish confidential ways to reach the DEO and its external backup at all times, including without contacting ordinary enforcement. Follow [§4.4 Data Safety During and After Protection](#44-data-safety-during-and-after-protection) before contacting the sentient.
 - **Independent operation:** the DEO controls its own dispatch and case information under [Subcore 6-A §6.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#63-separation-of-enforcement-offices). A qualified regional DEO may serve several adopters under the same safeguards.
 - **Authority:** the DEO retains responsibility for domestic cases even when special enforcement rules apply. Only bodies lawfully authorized and trained to use force may do so under [Subcore 19-B §4.1 Who May Use Force](subcore_19.020_special_enforcement_procedure.md#41-who-may-use-force). Where outside assistance is needed, arrange it through an unconflicted body.
 
@@ -260,10 +228,7 @@ The DEO compares results over time and checks whether changes address the causes
 
 ##### 5.3.4 Safe Follow-Up and Independent Checks
 
-The DEO must protect sentients throughout evaluation, including after services end.
-
-- **Safe contact:** follow-up for evaluation is voluntary. Contact a sentient only with their informed, revocable consent, at a time and through a channel they identify as safe. Declining or ending follow-up never affects access to protection or support.
-- **Confidentiality:** use only lawfully available, necessary information. Apply [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety). Combine or withhold small groups and other details that could identify a sentient or reveal a location.
+The DEO must follow [Subcore 19-E §10 Continuing Protection and Safe Follow-Up](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#10-continuing-protection-and-safe-follow-up) and [Subcore 19-E §11 Training, Evaluation, and Accountability](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#11-training-evaluation-and-accountability) throughout evaluation, including after services end.
 - **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them. The [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) retains its independent investigative duties.
 
 ### 6. Enforcement Personnel as Subjects of Allegations

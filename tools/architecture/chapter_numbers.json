@@ -1736,6 +1736,20 @@
       "ordinal_name": "S19-D"
     },
     {
+      "old_id": "Subcore 19-E (new)",
+      "original_file": "subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md",
+      "machine_id": "SUB-19050",
+      "display_id": "S19-E",
+      "layer": "SUBCORE",
+      "core_home": "19",
+      "title": "S19-E",
+      "destination_file": "subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md",
+      "status": "active",
+      "machine_number": "19050",
+      "layer_digit": "0",
+      "ordinal_name": "S19-E"
+    },
+    {
       "old_id": "Chapter 26 (new)",
       "original_file": "core_26.000_special_enforcement.md",
       "machine_id": "SUB-19010",

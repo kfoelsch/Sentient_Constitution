@@ -41,6 +41,8 @@ See: [Subcore 19-C §4](../../../subcore_19.030_domestic_violence_and_coercive_c
 - **Today:** Case filings, public notices, or shared accounts leak a survivor's new address, workplace, or phone number.
 - **With this Constitution:** Your address, shelter location, workplace, and contact details are sealed. Gatekeeper checks, access logs for official records of verified help or harm, and public notices of severe violations may never leak your location or name you without your informed, pressure-free, revocable consent.
 
+For safe contact, protected devices, and what happens if your information is exposed, see [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](../../../subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection).
+
 See: [Subcore 19-D §4](../../../subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety) and [Chapter Thirteen §3.3](../../../core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings).
 
 **Leaving does not mean losing survival essentials or evidence.**

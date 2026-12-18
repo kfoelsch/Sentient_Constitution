@@ -104,7 +104,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.2 Enforcing an outcome
 
-- **Where:** [Chapter Nineteen](../core_19.000_enforcement.md), [Subcores 19-A](../subcore_19.010_special_enforcement.md), [19-B](../subcore_19.020_special_enforcement_procedure.md), [19-C](../subcore_19.030_domestic_violence_and_coercive_control.md), [19-D](../subcore_19.040_violence_risk_and_survivor_safeguards.md).
+- **Where:** [Chapter Nineteen](../core_19.000_enforcement.md), [Subcores 19-A](../subcore_19.010_special_enforcement.md), [19-B](../subcore_19.020_special_enforcement_procedure.md), [19-C](../subcore_19.030_domestic_violence_and_coercive_control.md), [19-D](../subcore_19.040_violence_risk_and_survivor_safeguards.md), [19-E](../subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md).
 - **What happens:** An outcome is served, carried out by the least restrictive step that works, and reviewed. Special enforcement covers capture and resistance.
 - **Principles that bear most:**
   - [Chapter Two §7.1](../core_02.000_values_principles.md#71-limitation-discipline) (a restriction must be needed, proved, proportionate, and overseen);

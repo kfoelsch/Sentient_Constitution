@@ -151,6 +151,8 @@ Two further rules govern assets that are hidden or moved, and assets held by ins
 
 This section governs any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable.
 
+Responders must apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) when communicating with affected sentients and arranging support.
+
 <a id="41-who-may-use-force"></a>
 #### 4.1 Who May Use Force
 

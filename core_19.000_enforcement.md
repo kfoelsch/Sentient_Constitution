@@ -27,6 +27,7 @@
     - [Subcore 19-B — Special Enforcement Procedure](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) (S19-B);
     - [Subcore 19-C — Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control);
     - [Subcore 19-D — Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+  - **Shared safeguards:** [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection).
   - **Anti-evasion:** [Chapter Twenty-One §5](core_21.000_non_regression.md#5-anti-evasion-clause) (21.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
 - Read with:
   - **Separation and Rights Floors:**
@@ -215,7 +216,7 @@ This section sets the limits on carrying a binding order out.
 <a id="8-routing-to-special-enforcement"></a>
 ### 8. Routing to Special Enforcement
 
-*In plain terms: freezing or seizing money or property, anything that could turn violent, domestic violence or coercive-control disputes, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcores 19-A through 19-D. This section says which matters go there.*
+*In plain terms: freezing or seizing money or property, anything that could turn violent, domestic violence or coercive-control disputes, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcores 19-A through 19-E. This section says which matters go there.*
 
 This section says which steps go to special enforcement under [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) and the domestic-violence and survivor-safeguard subcores.
 
@@ -234,6 +235,7 @@ This section says which steps go to special enforcement under [Subcore 19-A — 
   - **Shared floors:** a step routed to [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) is taken under its [§3 Shared Floors](subcore_19.010_special_enforcement.md#3-shared-floors) and the section for its kind of step;
   - **Detailed procedures:** full procedures for asset seizure, potential violence and force, and root-cause evaluation live in [Subcore 19-B — Special Enforcement Procedure](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure); and
   - **Domestic violence, coercive control, and survivor safeguards:** binding orders involving domestic violence, coercive control, or sentients at risk of violence also follow [Subcore 19-C — Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) and [Subcore 19-D — Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+  - **Safe participation and contact:** apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) across these procedures, including when protection is requested before a binding order.
 
 ---
 

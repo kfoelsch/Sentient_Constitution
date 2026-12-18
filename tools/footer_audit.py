@@ -148,6 +148,7 @@ CORE_CHAIN = (
     "subcore_19.020_special_enforcement_procedure.md",
     "subcore_19.030_domestic_violence_and_coercive_control.md",
     "subcore_19.040_violence_risk_and_survivor_safeguards.md",
+    "subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md",
     "core_20.000_governance.md",
     "subcore_20.010_governance_disclosure.md",
     "subcore_20.020_selection_funding.md",

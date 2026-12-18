@@ -208,6 +208,8 @@ A step is shaped around everyone it touches, may be negotiated, and leaves as li
   - **Least lasting harm:** every step is designed, carried out, and reviewed to minimize lasting harm to each sentient while still fulfilling the binding order. This protection extends to those who enforce the order, those it is enforced against, and everyone else affected.
   - **No degradation:** no step may be carried out as degradation, humiliation, spectacle, or retaliation ([Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)).
 
+Enforcement bodies must apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) when contacting sentients, handling protection data, and arranging participation.
+
 <a id="33-checks-and-care"></a>
 #### 3.3 Checks and Care
 

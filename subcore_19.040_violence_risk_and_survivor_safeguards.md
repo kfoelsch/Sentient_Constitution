@@ -38,7 +38,7 @@
 
 <br>
 
-**Subcore 19-D** is the constitutional owner of **the right to request protection and the safety, privacy, and participation safeguards for sentients at risk of violence and survivors of violence**.
+**Subcore 19-D** is the constitutional owner of **the general right to request protection, interim safety measures, and restorative support for sentients at risk of violence and survivors of violence**.
 
 ### 1. Purpose, Role, and Scope
 <details>
@@ -110,7 +110,7 @@ Any sentient who believes they face violence may request immediate, voluntary he
 From the moment a credible risk of violence is reported, these safety floors govern:
 
 - **Safety before final merits:** Where credible evidence indicates an imminent or escalating risk of violence, forums and enforcers must provide timely interim protection — including separation orders, emergency shelter or relocation support, and temporary access restrictions — without waiting for final merits adjudication, subject to prompt review under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
-- **No forced confrontation or mediation:** No at-risk sentient or survivor may be required to participate in informal mediation, reconciliation, or unbuffered face-to-face confrontation with the party posing the threat.
+- **Participation:** the safeguards against forced confrontation and mediation in [Subcore 19-E §3 Trauma-Informed Treatment and Participation](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation) apply from first contact.
 - **Anti-retaliation and non-penalization:** Seeking protection, reporting violence, or missing ordinary administrative deadlines because of flight or safety disruption must never be treated as an adverse fact or result in loss of survival essentials, standing, or housing.
 
 ### 4. Privacy, Non-Disclosure, and Record Safety
@@ -126,28 +126,14 @@ From the moment a credible risk of violence is reported, these safety floors gov
 
 *In plain terms: no standing check, public notice, or case filing may leak where a survivor lives, works, or can be reached.*
 
-Every record custodian, forum, and enforcer must enforce these non-disclosure boundaries:
-
-- **Confidential requests:** from first contact, protect the request, messages, pickup point, travel arrangements, and destination. Limit access to unconflicted personnel who need it to provide or oversee protection. Keep these details out of shared dispatch systems, household accounts, notifications, and logs accessible to the sentient posing the threat.
-- **Sealed location and contact data:** A survivor's or at-risk sentient's residential address, shelter location, workplace, routing endpoints, and contact details are protected under **Subcore 4-A** (*Data Types*) and must be sealed from the party posing the threat and from public filings.
-- **Standing Record and public-notice safety:** Under **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) and [Chapter Thirteen §§3.1–3.3](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation, Plain Statement, and Public Notice*):
-  - gatekeeper checks and Standing Record access logs must never disclose a survivor's location, contact details, or protective-proceeding details;
-  - public notices of severe verified violations never name the harmed sentient, protected reporter, or witness without informed, pressure-free, revocable consent; and
-  - developing sentients' identities are always withheld from public notices.
-- **Safe service and representation:** Forums must provide safe service of notices through an independent representative or designated address proxy so participation in a case never reveals a survivor's location.
+Every record custodian, forum, and enforcer must apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) from first contact. Safe service of notices, sealed addresses, and limits on Standing Record access and public notices remain mandatory even after relocation or case closure.
 
 #### 4.1 Data Safety During and After Protection
 
-Every holder of protection data must apply all safeguards in [Subcore 19-C §4.4 Data Safety During and After Protection](subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection) to every sentient seeking or receiving protection under this Subcore, regardless of the source of the threat or the relationship between the parties.
+Every holder must protect requests, contacts, locations, and safety plans under [Subcore 19-E §6 Data Classification, Privacy, and Confidentiality](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#6-data-classification-privacy-and-confidentiality) for as long as any copy remains.
 
-- **Data classification:** treat protection data as both **Type I** and **Type K** and apply the strongest applicable safeguards. Protect the link between a sentient and a request, case, or safety plan under **Private K** even when the identifier itself is public.
-- **Duration:** protection begins at first contact and continues after withdrawal, relocation, or case closure for as long as any holder retains the data, including copies in archives and backups.
-
-**Outside domestic cases:**
-
-- **Responsible service:** the protection service designated under [§3.1 Right to Request Protection](#31-right-to-request-protection) and its independent backup assume the protective duties assigned to the Domestic Enforcement Office (DEO) in [Subcore 19-C §4.4](subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection).
-- **Secure communication:** with the sentient's consent, the responding service may provide a temporary device for secure communication, including one disguised as an everyday object. Providing it grants no authority to monitor communications or track the sentient.
-- **Incident review:** the responsible service must include each exposure or near miss in its own ongoing evaluation under the same safeguards as [Subcore 19-C §5.3 Ongoing Evaluation of Domestic Enforcement](subcore_19.030_domestic_violence_and_coercive_control.md#53-ongoing-evaluation-of-domestic-enforcement). It must verify corrections and refer suspected misconduct for independent review. No case files go to the DEO for this evaluation.
+- **Outside domestic cases:** the service designated under [§3.1 Right to Request Protection](#31-right-to-request-protection) and its independent backup carry out these protective duties. They may provide temporary or disguised devices under [Subcore 19-E §5 Secure Devices and Account Recovery](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#5-secure-devices-and-account-recovery).
+- **Incident review:** that service handles suspected exposures under [Subcore 19-E §9 Response to Suspected Exposure](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#9-response-to-suspected-exposure) and evaluates incidents and near misses under [Subcore 19-E §11 Training, Evaluation, and Accountability](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#11-training-evaluation-and-accountability) without sending case files to the Domestic Enforcement Office.
 
 ### 5. Trauma-Informed Participation, Evidence, and Restorative Support
 <details>
@@ -164,8 +150,7 @@ Every holder of protection data must apply all safeguards in [Subcore 19-C §4.4
 
 Participation, evidence handling, and recovery after violence follow these rules:
 
-- **Safe participation modes:** Forums and enforcers must provide remote, written, or representative-assisted participation options and accommodations consistent with [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
-- **Evidence preservation:** Verified or preserved evidence of violence, stalking, threats, or coercion must be held under restricted custody and must not be erased through routine deletion requests by the party alleged to have caused harm.
+- **Participation and evidence:** forums and enforcers must follow [Subcore 19-E §3 Trauma-Informed Treatment and Participation](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation) and [Subcore 19-E §8 Evidence Preservation and Safe Participation in Proceedings](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#8-evidence-preservation-and-safe-participation-in-proceedings).
 - **Priority survival and restitution:** Continuity of survival essentials under **Article III-A** (*Survival*), medical and psychological care, safe housing, and enforceable restitution under [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) take priority over administrative convenience.
   - Enforcement steps must also follow the minimal-trauma standard of [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*).
 
@@ -173,4 +158,4 @@ Participation, evidence handling, and recovery after violence follow these rules
 
 **Previous file:** [subcore_19.030_domestic_violence_and_coercive_control.md](subcore_19.030_domestic_violence_and_coercive_control.md)
 
-**Next file:** [core_20.000_governance.md](core_20.000_governance.md)
+**Next file:** [subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md)

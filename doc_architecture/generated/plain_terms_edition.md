@@ -4188,7 +4188,7 @@ a binding order is carried out exactly as decided. Carrying it out harder, wider
 
 #### 8. Routing to Special Enforcement
 
-freezing or seizing money or property, anything that could turn violent, domestic violence or coercive-control disputes, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcores 19-A through 19-D. This section says which matters go there.
+freezing or seizing money or property, anything that could turn violent, domestic violence or coercive-control disputes, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcores 19-A through 19-E. This section says which matters go there.
 
 [Source](../../core_19.000_enforcement.md#8-routing-to-special-enforcement)
 
