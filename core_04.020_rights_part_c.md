@@ -208,7 +208,7 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity), and
   - [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
 - Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*) conscience and worldview, **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XXII** (*Info-Sphere Integrity*) info-sphere / epistemic integrity, and **Article XVIII-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
-- Read with: Chapter Three *Expression*, [Chapter Three §3.8 *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity*](definitions/agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity) (S3-N §3.8) (where materially implicated), *Coercion and Manipulation*, *Protected Characteristics*.
+- Read with: Chapter Three *Expression*, [Chapter Three §3.8 *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity*](definitions/agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity) (where materially implicated), *Coercion and Manipulation*, *Protected Characteristics*.
 </details>
 
 <details>
@@ -525,7 +525,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
 - Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXVII-E** (*Safeguards on Covert Measures*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXVIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
-- Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) (S3-N) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
+- Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
 </details>
 
 <details>

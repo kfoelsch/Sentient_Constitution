@@ -965,17 +965,7 @@
       "scope": "corpus-except",
       "except": [
         "core_03.000_definitions_home.md",
-        "subcore_03.070_band_accountability.md",
-        "subcore_03.070_band_accountability_2.md",
-        "subcore_03.070_band_accountability_3.md",
-        "subcore_03.075_band_continuity.md",
-        "subcore_03.075_band_continuity_2.md",
-        "subcore_03.075_band_continuity_3.md",
-        "subcore_03.075_band_continuity_4.md",
-        "subcore_03.080_band_integrative.md",
-        "subcore_03.085_band_oversight.md",
-        "subcore_03.090_band_participation.md",
-        "subcore_03.090_band_participation_2.md"
+        "definitions/*.md"
       ],
       "reason": "These Chapter Three files are the owners of the O/E/C definition blocks; the audit checks that no other file holds one."
     },

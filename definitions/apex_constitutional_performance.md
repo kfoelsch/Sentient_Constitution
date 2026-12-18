@@ -8,7 +8,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-J**; until 2026-11-20 it was the Constitutional Performance band file in the core, and until 2026-12-11 it was Subcore 3-O, *Constitutional Performance Definitions*, placed after the band files. It is the **Chapter Three** home of the **Constitutional Performance** measurement family, which serves both constitutional aims and is not a Tetrad leg. Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-> **Downstream:** the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) in Subcore 3-L.
+> **Downstream:** the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty).
 
 </details>
 

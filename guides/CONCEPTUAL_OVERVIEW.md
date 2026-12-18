@@ -590,7 +590,7 @@ flowchart TB
         direction TB
         subgraph Drow1["Constitutional aims"]
             direction LR
-            F["Flourishing aim<br/><br/>• Life, safety, and access to essentials<br/>• Aim hierarchy and outcome measures<br/>• Leaf definitions live across band files"]
+            F["Flourishing aim<br/><br/>• Life, safety, and access to essentials<br/>• Aim hierarchy and outcome measures<br/>• Leaf definitions live across topic files"]
             C["Continuity aim<br/><br/>• Ecological, dependable, and cross-failure endurance<br/>• Aim hierarchy and continuity measures<br/>• Leaf definitions live chiefly in the Continuity band"]
         end
         subgraph Drow2["Tetrad legs"]
@@ -601,7 +601,7 @@ flowchart TB
         subgraph Drow3["Tetrad legs and source routing"]
             direction LR
             A["Accountability leg<br/><br/>• Attribution, harm, dispute resolution, and force<br/>• Contestability and answerability<br/>• Def.A1–Def.A4 in the Accountability band"]
-            T["Timeliness leg<br/><br/>• Timely resolution, correction, and repair<br/>• No separate band file<br/>• Current leaf definitions live in Accountability"]
+            T["Timeliness leg<br/><br/>• Timely resolution, correction, and repair<br/>• No band letter of its own<br/>• Current leaf definitions live in Accountability"]
         end
         subgraph Drow4["Cross-cutting homes"]
             direction LR

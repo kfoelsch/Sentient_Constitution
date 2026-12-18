@@ -38,10 +38,10 @@ This file is the constitutional owner of definitions on **corpus and authority**
   - [Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, and Stewardship](../core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); and
   - [Article X-B: Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Read with:
-  - within this Subcore:
+  - in this file:
     - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
     - [Documented Legitimacy Mechanism](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism);
-  - in other band files:
+  - in other topic files:
     - [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice);
     - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight);
     - [Governance](governance_architecture.md#defa-s43-governance).

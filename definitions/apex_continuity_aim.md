@@ -5,10 +5,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-E**; until 2026-11-20 it was the apex file of the Continuity aim in the core. It is the **Chapter Three** canonical home and hierarchy map for the **Continuity** constitutional aim. Read the definition below first (**What it is** / **How to measure and assess** / **What must hold**). Detailed definitions for Continuity topics and measurement families live in the Tetrad **band files** linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-E**; until 2026-11-20 it was the apex file of the Continuity aim in the core. It is the **Chapter Three** canonical home and hierarchy map for the **Continuity** constitutional aim. Read the definition below first (**What it is** / **How to measure and assess** / **What must hold**). Detailed definitions for Continuity topics and measurement families live in the **topic files** linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-> **Downstream:** [Subcore 3-L — Continuity Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+> **Downstream:** [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 </details>
 
@@ -25,7 +25,7 @@
   - Chapter Two governance application:
     - [Chapter Two §18 Systemic Evaluation Requirement](../core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18);
     - [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](../core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5);
-  - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and [Subcore 3-L — Continuity Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+  - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 - Read with:
   - the definitions this aim leans on most:
     - stewardship: [Stewardship](stewardship_and_trust.md#defc36-stewardship), [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence);
@@ -47,7 +47,7 @@
 
 **Purpose:** Subcore 3-E defines **Continuity**, the constitutional aim of keeping sentients and the systems they depend on going for the long run, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Continuity head definition (O/M/A/C), its map of building blocks and clusters, and the Continuity measurement family. The definitions under the aim are in [Subcore 3-L — Continuity Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** It is the constitutional owner of the Continuity head definition (O/M/A/C), its map of building blocks and clusters, and the Continuity measurement family. The definitions under the aim are in [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

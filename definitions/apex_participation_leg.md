@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-H**; until 2026-11-20 it was the apex file of the Participation Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Participation** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Participation-band clusters, live in [Subcore 3-O — Participation Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-H**; until 2026-11-20 it was the apex file of the Participation Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Participation** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Participation-band clusters, live in [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-> **Downstream:** [Subcore 3-O — Participation Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+> **Downstream:** [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 </details>
 
@@ -31,7 +31,7 @@
     - [Chapter Two §12.2 Epistemic Disclosure Constraints](../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020 §12.2);
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
     - [Chapter Two §14.1.2 Derived-Information Principle](../core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2);
-  - the definitions under this leg: [Tetrad Leg Decomposition](#participation-tetrad-leg-decomposition) and [Subcore 3-O — Participation Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+  - the definitions under this leg: [Tetrad Leg Decomposition](#participation-tetrad-leg-decomposition) and [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 - Sibling Tetrad legs: [Accountability](apex_accountability_leg.md#accountability), [Oversight](apex_oversight_leg.md#oversight-constitutional), and [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) (*participation has to come in time to matter*).
 - Read with:
   - the definitions this leg depends on, listed under **Depends on** below;
@@ -51,7 +51,7 @@
 
 **Purpose:** Subcore 3-H defines **Participation**, the Tetrad leg that gives affected sentients a real say in systems that affect them, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Participation head definition (O/M/A/C), its map of clusters and terms, and the Participation measurement family. The definitions under the leg are in [Subcore 3-O — Participation Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** It is the constitutional owner of the Participation head definition (O/M/A/C), its map of clusters and terms, and the Participation measurement family. The definitions under the leg are in [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

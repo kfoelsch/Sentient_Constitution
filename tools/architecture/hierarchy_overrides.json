@@ -20,7 +20,7 @@
       "tetrad_leg": "Participation",
       "ch00_measurement": ["3.4 Participation"]
     },
-    "Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity": {
+    "Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity": {
       "primary_aim": "Flourishing",
       "tetrad_leg": "Participation",
       "ch00_measurement": ["3.4 Participation"]
@@ -50,12 +50,12 @@
       "tetrad_leg": "Continuity",
       "ch00_measurement": ["3.2 Flourishing", "3.3 Continuity"]
     },
-    "Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity": {
+    "Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity": {
       "primary_aim": "Continuity",
       "tetrad_leg": "Continuity",
       "ch00_measurement": ["3.3 Continuity", "3.8 Constitutional performance"]
     },
-    "Def.C3 Privacy (Informational) — Peer-Level Cluster Head": {
+    "Def.C2 Privacy (Informational) — Peer-Level Cluster Head": {
       "primary_aim": "Flourishing",
       "tetrad_leg": "Continuity",
       "ch00_measurement": ["3.4 Participation"]

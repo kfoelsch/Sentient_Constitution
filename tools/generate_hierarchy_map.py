@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -17,23 +18,51 @@ if str(_TOOLS) not in sys.path:
 from ch5_paths import (  # noqa: E402
     CH5_AIM_F,
     CH5_AIM_G,
-    CH5_BAND_A,
-    CH5_BAND_C,
-    CH5_BAND_I,
-    CH5_BAND_O,
-    CH5_BAND_P,
     CH5_LEG_A,
     CH5_LEG_O,
     CH5_LEG_P,
     CH5_LEG_T,
 )
 
+# Topic files in definitions/ can hold definitions from several bands, so a
+# definition's band comes from the letter in its heading ID (Def.A-I4, Def.C2.1, ...),
+# not from the file it sits in. The file maps below cover the apex files only.
+BAND_TETRAD_LEG: dict[str, str] = {
+    "O": "Oversight",
+    "P": "Participation",
+    "A": "Accountability",
+    "C": "Continuity",
+    "I": "Integrative",
+}
+
+BAND_CH00: dict[str, list[str]] = {
+    "O": ["3.5 Oversight"],
+    "P": ["3.4 Participation"],
+    "A": ["3.6 Accountability", "3.7 Timeliness"],
+    "C": ["3.3 Continuity"],
+    "I": ["3.6 Accountability"],
+}
+
+HEADING_ID_RE = re.compile(r"^#{3,6}\s+Def\.([A-Z])(?:-[IS])?\d")
+_LINES: dict[str, list[str]] = {}
+
+
+def band_of(root: Path, defn: dict) -> str | None:
+    """Band letter from the ID on the definition's heading line, if it has one."""
+    rel = defn["source_file"]
+    if rel not in _LINES:
+        path = root / rel
+        _LINES[rel] = path.read_text(encoding="utf-8").splitlines() if path.is_file() else []
+    lines = _LINES[rel]
+    idx = defn["line_start"] - 1
+    if 0 <= idx < len(lines):
+        m = HEADING_ID_RE.match(lines[idx].strip())
+        if m:
+            return m.group(1)
+    return None
+
+
 FILE_TETRAD_LEG: dict[str, str] = {
-    CH5_BAND_O: "Oversight",
-    CH5_BAND_P: "Participation",
-    CH5_BAND_A: "Accountability",
-    CH5_BAND_C: "Continuity",
-    CH5_BAND_I: "Integrative",
     CH5_LEG_O: "Oversight",
     CH5_LEG_P: "Participation",
     CH5_LEG_A: "Accountability",
@@ -43,11 +72,6 @@ FILE_TETRAD_LEG: dict[str, str] = {
 }
 
 DEFAULT_CH00_BY_FILE: dict[str, list[str]] = {
-    CH5_BAND_O: ["3.5 Oversight"],
-    CH5_BAND_P: ["3.4 Participation"],
-    CH5_BAND_A: ["3.6 Accountability", "3.7 Timeliness"],
-    CH5_BAND_C: ["3.3 Continuity"],
-    CH5_BAND_I: ["3.6 Accountability"],
     CH5_LEG_O: ["3.5 Oversight"],
     CH5_LEG_P: ["3.4 Participation"],
     CH5_LEG_A: ["3.6 Accountability"],
@@ -118,10 +142,11 @@ def default_aim_role(category: str) -> str:
     return "cluster_member"
 
 
-def build_entry(defn: dict, overrides: dict) -> dict:
+def build_entry(defn: dict, overrides: dict, root: Path) -> dict:
     term = defn["term"]
     source_file = defn["source_file"]
     term_override = overrides.get("terms", {}).get(term, {})
+    band = band_of(root, defn)
     cluster_name = None
     cluster_tags_data: dict = {}
     if defn.get("cluster_membership"):
@@ -130,7 +155,10 @@ def build_entry(defn: dict, overrides: dict) -> dict:
 
     tetrad_leg = term_override.get(
         "tetrad_leg",
-        cluster_tags_data.get("tetrad_leg", FILE_TETRAD_LEG.get(source_file, "cross-leg")),
+        cluster_tags_data.get(
+            "tetrad_leg",
+            BAND_TETRAD_LEG.get(band) or FILE_TETRAD_LEG.get(source_file, "cross-leg"),
+        ),
     )
     primary_aim = term_override.get(
         "primary_aim",
@@ -144,7 +172,7 @@ def build_entry(defn: dict, overrides: dict) -> dict:
         "ch00_measurement",
         cluster_tags_data.get(
             "ch00_measurement",
-            DEFAULT_CH00_BY_FILE.get(source_file, []),
+            BAND_CH00.get(band) or DEFAULT_CH00_BY_FILE.get(source_file, []),
         ),
     )
     if isinstance(ch00, str):
@@ -202,7 +230,7 @@ def main() -> int:
     ch5_entries = [
         d for d in registry["definitions"] if d["category"] != "principle_layer"
     ]
-    entries = [build_entry(defn, overrides) for defn in ch5_entries]
+    entries = [build_entry(defn, overrides, root) for defn in ch5_entries]
     present = {row["term"] for row in entries}
     # Aim / Tetrad-leg apex heads are file heads (letter or guidepost O/M/A/C),
     # not #### leaves — inject them from hierarchy overrides when absent from
