@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T04:08:13+00:00",
+  "generated_at": "2026-12-18T05:02:57+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2580,15 +2580,15 @@
       ]
     },
     "definitions/adoption_and_transition.md": {
-      "total_lines": 374,
+      "total_lines": 377,
       "sections": [
-        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":374,"anchor":"#definitions-adoption-and-transition"},
+        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":377,"anchor":"#definitions-adoption-and-transition"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":29,"line_end":101,"anchor":"#adoption-charter"},
-        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":102,"line_end":160,"anchor":"#adoption-transition"},
-        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":161,"line_end":233,"anchor":"#adoption-transition-record"},
-        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":234,"line_end":300,"anchor":"#adoption-transition-gate"},
-        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":301,"line_end":374,"anchor":"#adoption-transition-gate-criteria"}
+        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":29,"line_end":104,"anchor":"#adoption-charter"},
+        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":105,"line_end":163,"anchor":"#adoption-transition"},
+        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":164,"line_end":236,"anchor":"#adoption-transition-record"},
+        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":237,"line_end":303,"anchor":"#adoption-transition-gate"},
+        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":304,"line_end":377,"anchor":"#adoption-transition-gate-criteria"}
       ]
     },
     "definitions/agency_consent_expression.md": {
