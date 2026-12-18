@@ -168,6 +168,11 @@ The [Domestic Enforcement Office (DEO)](#51-domestic-enforcement-office) and eve
 
 Protection data includes anything that could reveal a request, identify a sentient seeking or providing protection, or expose a dependent, safe contact, route, location, or safety plan, alone or in combination. These duties add to [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety).
 
+**Classification and protection of domestic enforcement data:**
+
+- **Type I and Type K:** every holder must treat domestic enforcement protection data as both **Type I** (personal data) and **Type K** (identity and verification data). Apply the **Private K** safeguards to the link between a sentient and a request, case, or safety plan, even when the identifier itself is public.
+- **Highest applicable protection:** apply the strongest safeguards required by either type and by any other applicable classification. Access is restricted by default. Systems must encrypt the data in storage and in transit and limit key access under [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.070_data_types.md#42-protective-storage-transmission-and-key-custody).
+
 ##### 4.4.1 Safe Communication and Account Recovery
 
 The responder must establish how the sentient can safely receive help without alerting the sentient posing the threat.
