@@ -149,7 +149,7 @@ The Public Creation and Invention Office is an Independent Body and meets [Chapt
 To support [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), the office maintains an open, machine-readable Expressive Works Registry:
 
 - **Voluntary registration:** registration is never a condition for holding copyright-like rights, attribution, provenance, or training-data choices.
-  - **What it gives:** a verifiable public timestamp of publication or initial appearance, authorship, and any Type U or Type T commercial grant under [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+  - **What it gives:** a verifiable public timestamp of publication or initial appearance, authorship, and any Type U or Type T commercial grant under [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
 - **Transparent expiry tracking:** each registered entry records:
   - the publication or initial-appearance date;
   - the creator's identity, or institutional or non-mortal status; and
@@ -306,6 +306,26 @@ The office keeps its work open, scores its own accuracy, and answers to independ
     - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
 - **Small adopters:**
   - **Scaling:** a small adopter may share or use a Public Creation and Invention Office under Chapter Seven §3 (*Scaling*), without reducing its independence from filing fees, its open prior-art channel, or a sentient's route to challenge.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how long examination takes and how often what it registered or granted turns out to have been a mistake.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Examination time:** time from filing to a decision, by kind of work.
+- **Grant errors:** claims later found invalid over prior art or insufficient disclosure, and rejections later reversed.
+- **Registry accuracy:** registry entries corrected, and fee schedules changed after a successful challenge.
 
 ---
 

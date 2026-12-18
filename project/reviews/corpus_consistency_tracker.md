@@ -69,7 +69,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 49 | [ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md](../../corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md) | Done |  |
 | 50 | [ci_04.265_innovation_reward_disclosure_anti_enclosure.md](../../corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md) | Done | Default fee curve kept in CI-4.265 (custodian, 2026-12-14) |
 | 51 | [ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md](../../corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md) | Done |  |
-| 52 | [ci_04.275_adoption_transition_governance_institutional_evolution.md](../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md) | Done | Attainment-ledger rules moved to Subcore 4-C §11 (custodian, 2026-12-14) |
+| 52 | [ci_04.275_adoption_transition_governance_institutional_evolution.md](../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md) | Done | Attainment-ledger rules moved to Subcore 4-G §11 (custodian, 2026-12-14) |
 | 53 | [ci_06.205_institutional_design_separation_of_powers.md](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) | Not checked |  |
 | 54 | [ci_06.210_conflict_integrity_anti_capture_anti_corruption.md](../../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md) | Done |  |
 | 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Done |  |

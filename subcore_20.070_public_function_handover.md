@@ -172,7 +172,7 @@ Each public institution publishes a **handover line** for each function it holds
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- Read with: [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
 
 </details>
 
@@ -191,7 +191,7 @@ Each public institution publishes a **handover line** for each function it holds
 
 **How data moves:**
 
-- **Same protections:** each data type keeps the handling that [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) sets for it, and personal data moves only as far as the matter needs.
+- **Same protections:** each data type keeps the handling that [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) sets for it, and personal data moves only as far as the matter needs.
 - **Logged:** each transfer is logged, and the sentient named is told unless a forum orders otherwise for a stated time.
 - **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data, and stays under the protections of the adopter it came from.
 
@@ -302,7 +302,7 @@ The receiving body works on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2); [Subcore 2-A](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) (*Process Monitoring and Statistical Process Control*).
 - Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
 
 </details>
@@ -311,7 +311,7 @@ The receiving body works on these terms:
 
 *In plain terms: one handover is routine. To tell when handovers have become a habit, each public institution's handovers are tracked with measures that show, with statistical confidence, whether the way it works is steady and within tolerance. Ordinary ups and downs are left alone. A clear signal is looked into by the institution itself. An Integrity Forum steps in only when handovers stay out of tolerance, keep coming back, or are left unexplained. Over time the tolerances tighten, toward six sigma.*
 
-This section applies **statistical process control** to handovers. [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) names it as one well-known way to watch variation over time, not a requirement everywhere. It is required here because every public institution counts handovers the same way, and the count shows whether a function is carried as it is meant to be. This section sets the frame. The methods, limits, and figures are published by those named below and may change as the practice matures. The frame separates two kinds of variation:
+This section applies **statistical process control** to handovers, under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), which [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) points to. It is required here for every public institution, whatever the monitoring class of its other processes, because every public institution counts handovers the same way, and the count shows whether a function is carried as it is meant to be. This section sets the frame. The methods, limits, and figures are published by those named below and may change as the practice matures. The frame separates two kinds of variation:
 
 - **Common-cause variation:** the ordinary ups and downs that any steady way of working produces. Only those who set the way of working can change it.
 - **Special-cause variation:** a change that stands out from that pattern and has a specific cause that can be found and fixed.

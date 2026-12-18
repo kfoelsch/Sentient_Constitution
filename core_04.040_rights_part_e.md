@@ -297,7 +297,7 @@ When a sentient's recognition is at stake or a regime changes, the origin regime
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Recognition Responsibility, Interim Continuity, and Restricted Status*) for primary/backup recognition and restricted status; [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*) for franchise rules; [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*) for contribution standing and competency clearances; [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) for privacy and identity protection.
+- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Recognition Responsibility, Interim Continuity, and Restricted Status*) for primary/backup recognition and restricted status; [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*) for franchise rules; [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*) for contribution standing and competency clearances; [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) for privacy and identity protection.
 </details>
 
 <details>
@@ -740,7 +740,7 @@ This Article sets out the core limits on security, intelligence, and covert powe
     - this chapter;
     - **Chapter Two**;
     - **Chapter Three**;
-    - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; and
+    - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; and
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where applicable.
 
 #### Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols

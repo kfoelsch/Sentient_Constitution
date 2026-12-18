@@ -236,7 +236,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 *In plain terms: collecting information for public statistics does not give anyone permission to expose it or use it against the sentient who gave it.*
 
-The office applies [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including *Information handling and privacy*, to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
+The office applies [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including *Information handling and privacy*, to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
 
 The office publishes no information that identifies a sentient directly or indirectly. Before releasing a breakdown or dataset, it checks for identification through small groups or combination with other available information, and withholds or adjusts the release where needed. It records transfers and reports unauthorized access or release as Chapter Seven §3 (*What Makes a Body Independent*) requires. The census is not the electorate roll, and census responses are not used to make or amend a roll entry.
 
@@ -284,6 +284,29 @@ The Office of the Census plans and conducts the adopter's census on a published 
 The office keeps its programs, methods, releases, revisions, and reasons for material decisions accessible as a public record, subject to §5 (*Information Handling and Privacy*). It reports each year on releases, census coverage work, material errors and corrections, and the results of independent audits. It identifies releases withheld or delayed and explains why without exposing protected information.
 
 Independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). The office publishes how to report an error or challenge its conduct, considers reports, and records the outcome. A challenge goes to a forum that is not the office and has no stake in the act challenged. A small adopter may share or use an office under Chapter Seven §3 (*Scaling*), without reducing its protections or a sentient's route to challenge.
+
+<a id="8-statistical-process-control"></a>
+### 8. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office that publishes official statistics watches its own figures over time, including how often and how much they have to be corrected.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Revisions:** how often published figures are corrected, and by how much.
+- **Release timeliness:** figures published late against their published calendar.
+- **Census coverage:** estimated undercount and overcount, by place and by group.
+- **Data protection:** incidents that exposed or could have exposed identifiable data.
+
+**Methods kept apart:** the office applies to its own figures the same statistical methods it publishes for others, and does not certify its own monitoring.
 
 ---
 

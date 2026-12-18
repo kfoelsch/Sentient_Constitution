@@ -67,12 +67,12 @@
       "snippet": "- Read with: [Article XXIII-D](#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the s"
     },
     {
-      "key": "core_04.040_rights_part_e.md::6a2f20ab4190",
-      "snippet": "[Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)(6.00"
+      "key": "core_04.040_rights_part_e.md::410a515bed1f",
+      "snippet": "- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-re"
     },
     {
-      "key": "core_04.040_rights_part_e.md::91c7eb4391eb",
-      "snippet": "- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-re"
+      "key": "core_04.040_rights_part_e.md::6a2f20ab4190",
+      "snippet": "[Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)(6.00"
     },
     {
       "key": "core_04.040_rights_part_e.md::c691217ded73",
@@ -147,8 +147,8 @@
       "snippet": "- Read with: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*); [Article VII-B](core_04.010_rights_p"
     },
     {
-      "key": "core_04.060_rights_part_g.md::78cc5b2529a4",
-      "snippet": "- Downstream: [Subcore 4-C §11 Rights-Floor Attainment Ledger](subcore_04.090_adoption_transition_architecture.md#11-rights-floor-attainment-ledger); [CI-4.275 "
+      "key": "core_04.060_rights_part_g.md::11eefcfc46dc",
+      "snippet": "- Downstream: [Subcore 4-G §11 Rights-Floor Attainment Ledger](subcore_04.070_adoption_transition_architecture.md#11-rights-floor-attainment-ledger); [CI-4.275 "
     },
     {
       "key": "core_04.060_rights_part_g.md::8f061a966c4f",
@@ -251,39 +251,39 @@
       "snippet": "[Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions)(3.000)"
     },
     {
-      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::8db11b514cd3",
-      "snippet": "- Read with: [§12.8 Type N](#128-type-n-neurocognitive-and-internal-data); [§12.6 Type I](#126-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lif"
+      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::9b811683e9a6",
+      "snippet": "- Read with: [§7 Type N](#7-type-n-neurocognitive-and-internal-data); [§5 Type I](#5-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lifecycle-int"
     },
     {
-      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::a1a6d7d587d7",
+      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::a1a6d7d587d7",
       "snippet": "[Chapter Twenty-Four](core_24.000_incorporation.md)(24.000)"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::14995b11d5b1",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::14995b11d5b1",
       "snippet": "[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)(12.000 §3)"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::24b6ff0ec1ce",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::24b6ff0ec1ce",
       "snippet": "[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)(16.000 §6)"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::25b9cc456636",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::25b9cc456636",
       "snippet": "[Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-consti"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::52e8a160ae0f",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::52e8a160ae0f",
       "snippet": "[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)(17.000 §3.5)"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::895876e72864",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::895876e72864",
       "snippet": "[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)(6.000)"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::b333eccbab50",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::b333eccbab50",
       "snippet": "[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)(2.050 §19)"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::706d0eca9a03",
+      "key": "subcore_04.070_adoption_transition_architecture.md::706d0eca9a03",
       "snippet": "[Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)(7.000)"
     },
     {
@@ -1821,10 +1821,6 @@
     {
       "key": "subcore_20.070_public_function_handover.md::e7c4821f175f",
       "snippet": "[Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster)(2.040 §15.8)"
-    },
-    {
-      "key": "subcore_20.070_public_function_handover.md::e9cd01ff2b09",
-      "snippet": "[Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development)(2.040 §15.2)"
     },
     {
       "key": "subcore_21.010_non_regression_determinations.md::02947243fe5e",

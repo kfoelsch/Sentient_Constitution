@@ -151,6 +151,8 @@ Two further rules govern assets that are hidden or moved, and assets held by ins
 
 This section governs any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable.
 
+Responders must apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) when communicating with affected sentients and arranging support.
+
 <a id="41-who-may-use-force"></a>
 #### 4.1 Who May Use Force
 
@@ -318,7 +320,7 @@ This section governs referrals under [Chapter Nineteen §8 Routing to Special En
 <a id="51-statistical-process-control"></a>
 #### 5.1 Statistical Process Control
 
-The evaluator uses **statistical process control** wherever comparable observations over time support it, consistent with [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
+The evaluator uses **statistical process control** under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), at the monitoring class each enforcement process earns there and wherever comparable observations over time support it. The following apply that Subcore to enforcement:
 
 - **Establish a baseline:** group comparable cases by the kind of enforcement and the risks involved. Record the period, case counts, and measures used, such as injuries per use of force or missed deadlines per binding order due.
 - **Check variation:** plot the measures over time on a control chart. State how the control limits were calculated and which signals warrant investigation, such as a point outside the limits or a sustained shift. Examine both persistent causes in ordinary practice and specific changes that could explain a signal.

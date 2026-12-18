@@ -252,7 +252,7 @@ The office works with other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
-- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).
+- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
 
@@ -260,13 +260,33 @@ The office works with other bodies as follows:
 
 *In plain terms: ecological baselines, restoration plans, survival results, reserve balances, and every contract or grant are public; only narrow poaching-sensitive locations and personal data stay protected; and anyone affected can challenge the office.*
 
-**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications), the ecological baseline register, restoration shelf queue, consultation records, countercyclical throttle inputs, reserve balance and draws, grants and contracts, and multi-year ecological survival audits are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow location details whose publication would expose endangered species or fragile sites to poaching or destruction are restricted as time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*), and any personal data of restoration workers or affected sentients stays **Type I** (*Personal Data*).
+**Records and data types:** under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), the ecological baseline register, restoration shelf queue, consultation records, countercyclical throttle inputs, reserve balance and draws, grants and contracts, and multi-year ecological survival audits are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow location details whose publication would expose endangered species or fragile sites to poaching or destruction are restricted as time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*), and any personal data of restoration workers or affected sentients stays **Type I** (*Personal Data*).
 
 **Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions* and [Subcore 20-A §3.1](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section)) covering ecosystem baseline trends and threshold alerts, the readiness and local consultation status of the restoration shelf, projects started, maintained, or completed, how the countercyclical throttle responded to verified economic slack, harm-tax inflows and Countercyclical Ecology Reserve draws, measured ecological survival outcomes against published benchmarks, and the results of independent audits.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A community, indigenous-continuity steward, assembly, bidder, or affected sentient may challenge a restoration-shelf decision, consultation failure, ecological rating, or reserve draw before an [Environment Forum](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (for ecological merits) or an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (for procedural, procurement, or capture failures).
 
 **Scaling:** a small adopter may share a Public Ecology Office or pool its countercyclical reserve across shared watersheds or bioregions with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), keeping each adopter's consultation rights, reserve accounting, and challenge routes intact.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office watches its own monitoring and response over time, so that gaps in watching nature, or slow responses, are found early.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Monitoring coverage:** gaps in ecological monitoring data, by place.
+- **Response time:** time from a threshold signal to protective action.
+- **Restoration results:** restored sites that hold, and those that fail, over time.
 
 ---
 

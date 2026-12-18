@@ -297,7 +297,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - Upstream: Principles: Chapter Two
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and
   - [§7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
-- Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types).
+- Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 </details>
 
 <details>
@@ -329,10 +329,10 @@ This Article sets out when sexual, violent, and disturbing expression is protect
       - **Article XI-E** (*Press and Journalistic Activity*); and
       - the bar in **Article IX-A** (*Self-Ownership of Likeness and Reputation*) on gratuitous intimate or irrelevant personal exposure.
     - **Withdrawn consent:** Withdrawing consent, and what happens to hard content already shared, follow **Subcore 4-A** (*Data Types*):
-      - [Subcore 4-A §4](subcore_04.070_data_types.md#4-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
-      - [Subcore 4-A §12.10](subcore_04.078_data_types_creative_works_and_grants.md#1210-type-y-yours) (*Type Y: Yours*), under which a work that identifies a sentient must also meet **Type I** requirements and **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
-      - [Subcore 4-A §12.11.1](subcore_04.078_data_types_creative_works_and_grants.md#12111-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*), on withdrawing or deleting a published work and stopping consented reuse going forward; and
-      - [Subcore 4-A §12.12](subcore_04.078_data_types_creative_works_and_grants.md#1212-shared-works) (*Shared Works*), which allows deletion in extenuating circumstances, such as an intimate image shared without ongoing consent, and bars using deletion to destroy evidence of harm, coercion, or abuse.
+      - [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
+      - [Subcore 4-E §3](subcore_04.050_data_types_creative_works_and_grants.md#3-type-y-yours) (*Type Y: Yours*), under which a work that identifies a sentient must also meet **Type I** requirements and **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
+      - [Subcore 4-E §4.1](subcore_04.050_data_types_creative_works_and_grants.md#41-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*), on withdrawing or deleting a published work and stopping consented reuse going forward; and
+      - [Subcore 4-E §5](subcore_04.050_data_types_creative_works_and_grants.md#5-shared-works) (*Shared Works*), which allows deletion in extenuating circumstances, such as an intimate image shared without ongoing consent, and bars using deletion to destroy evidence of harm, coercion, or abuse.
   - **Consent of those who receive it:** Hard content may be published openly with labeling or routing, but it must not be sent or pushed directly to a sentient who has not chosen to receive it. Unsolicited hard content is not protected as hard content.
   - **Purpose of harm:** Protection ends where hard content is made, sent, or used for the express purpose of harming a sentient — for example to threaten, terrorize, humiliate, coerce, or take revenge — and the act is assessed as conduct under [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), and [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
     - That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern. It must not be inferred from how disturbing the content is.
@@ -1358,7 +1358,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
   - Articles XI (*Conscience, Expression, Silence, and Press*), XII (*Assembly, Association, and Cooperative Interaction*), XXII (*Info-Sphere Integrity*), XXVI (*Use of Force, Military Power, and Autonomous Coercive Systems*), and XXVII (*Security, Intelligence, Covert Power, and Counter-Espionage*), which concentrated influence implicates;
   - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
-  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing);
+  - [Subcore 4-F §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing);
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [**CI-20.205**](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), and, for forum panels, **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), which govern appointment pathways, rotation controls, and conflict and recusal procedures.
 </details>
@@ -1416,7 +1416,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 - Read with:
   - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
-  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
+  - [Subcore 4-F §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
 </details>
 
 <br>
@@ -1435,7 +1435,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - **Reviewer independence:** The reviewer:
     - must be structurally separate from the body under review; and
     - must not include overlapping decision-makers from its recent panels, and no reviewer may hold a Primary Role in the body under review, under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role).
-  - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, the review is routed as [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) provides, without narrowing this obligation.
+  - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, the review is routed as [Subcore 4-F §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) provides, without narrowing this obligation.
   - **The review must assess:**
     - capture indicators;
     - decision quality;
@@ -1620,9 +1620,9 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
   - [Chapter Twenty §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (20.000 §3.2)(*Eligibility, Contested Selection, and Democratic Minimums*).
 - Read with, for enforcement (concealed influence contact, offers of benefit, and fabricated voices are integrity triggers):
-  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
-  - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), including no self-judging;
-  - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
+  - [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
+  - [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), including no self-judging;
+  - [Subcore 4-F §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
 - Aims, as framed for the whole of [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*):
   - Flourishing — an open way to be heard for those without money, staff, or tools; decisions rest on the open Forum Case Record, not private access.
   - Continuity — resistance to quiet influence through private access, offers of benefit, later jobs, faked support, or automation at scale.
@@ -1689,7 +1689,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 - Upstream: Principles: Chapter Two [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 - Read with:
-  - [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), for the gift register, threshold, and exceptions;
+  - [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), for the gift register, threshold, and exceptions;
   - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for post-service rules and clearance steps;
   - [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*); and
   - [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), for offers made during influence contact and for post-service roles.
@@ -1710,7 +1710,7 @@ The rules below apply that floor where impartiality is most often doubted:
 - **From an interested party:** nothing of value from an [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
 - **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the published **gift threshold**. Until an adopter publishes its threshold, the default is the median local daily wage;
 - **Handling:** a benefit that may not be accepted is declined, returned, or surrendered to the public, and the fact is recorded; and
-- **Register:** every accepted benefit above a nominal value is entered in the public gift register of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
+- **Register:** every accepted benefit above a nominal value is entered in the public gift register of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
 
 **Later roles and the revolving door:**
 
@@ -1730,7 +1730,7 @@ The rules below apply that floor where impartiality is most often doubted:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-- Read with: [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2)(*Remedy-System Durability*); [Chapter Sixteen §3.2.2](core_16.000_forum.md#322-incentives-and-non-substitution) (16.000 §3.2.2)(*Incentives and Non-Substitution*).
+- Read with: [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2)(*Remedy-System Durability*); [Chapter Sixteen §3.2.2](core_16.000_forum.md#322-incentives-and-non-substitution) (16.000 §3.2.2)(*Incentives and Non-Substitution*).
 </details>
 
 <br>
@@ -1745,7 +1745,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
   - fund the body per case in a way that rewards a kind of disposition, speed over merits, or one party over another; or
   - let fee or sanction revenue from a matter flow to the body that decides it.
   A funding change that follows a decision adverse to the funder is evidence of steering, and the funder must show a lawful, published reason unrelated to that decision.
-- **Records and routing:** Funding changes are logged under [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), and steering is an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
+- **Records and routing:** Funding changes are logged under [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), and steering is an integrity trigger under [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
 
 #### Article XVI-D: Authentic Voices and System-Mediated Influence
 
@@ -1761,9 +1761,9 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
   - [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*);
   - [Subcore 14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (S14-A §4.2) (*Flooding the Zone and Contest-Pathway Denial*) and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*); and
   - for enforcement, fabricated voices and flooding being integrity triggers:
-    - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
-    - [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off); and
-    - [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
+    - [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
+    - [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off); and
+    - [Subcore 4-F §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
 </details>
 
 <br>

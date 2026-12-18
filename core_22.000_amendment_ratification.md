@@ -526,7 +526,7 @@ Adopters must maintain an identifiable adoption document. Examples include **joi
 
 *In plain terms: new adopters can come aboard under published rules — but expanding the club cannot be a back door to dilute rights or challenge rights for those already **covered** without their genuine, procedurally valid consent.*
 
-Additional parties may **join** as adopters under rules published by existing adopters. **Joining** must not reduce Rights Floors or challenge rights for already-covered sentients without procedurally valid, informed participation. That participation must be consistent with **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*) where participation weight applies.
+Additional parties may **join** as adopters under rules published by existing adopters in their [Adoption Charters](definitions/adoption_and_transition.md#defc-i1-adoption-charter) (§12.4.2 *Adoption Charter*). **Joining** must not reduce Rights Floors or challenge rights for already-covered sentients without procedurally valid, informed participation. That participation must be consistent with **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*) where participation weight applies.
 
 #### 12.4 Adoption Transition Record and Adoption Charter
 <details>
@@ -559,11 +559,20 @@ The Adoption Charter is published at the final gate:
 
 - **The final gate:** When the adopter passes the final gate into the steady-state phase, it publishes an [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) that confirms or replaces the provisional entries, and the Adoption Transition Record is closed and archived. The steady-state phase does not begin until the Adoption Charter is published.
 - **Contents:** the Adoption Charter states:
-  - the forum authority assignment;
-  - the record custodian for Standing Records and the office-level contact for gatekeeper checks;
-  - the level of trust extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
-  - standards agreed with other adopters; and
-  - a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions.
+  - **Who the adopter is and what it runs:**
+    - a pointer to the adopter's adoption document under [§12.2 Adoption Document](#122-adoption-document), so a reader can see who adopted and what the adoption covers;
+    - the institutions roster: each Independent Body that [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
+    - a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions;
+  - **Who decides and whom other adopters contact:**
+    - the [Forum Authority Assignment](definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment);
+    - the record custodian for Standing Records and the office-level contact for a [Gatekeeper Check](definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check);
+    - the Backup Record Custodian the adopter keeps under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian);
+    - the office that receives another adopter's decision packages for recognition under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls);
+    - the cross-adopter liaison of the Public Consular and Treaty Office under [Subcore 7-O §6 Compliance Reporting and Cross-Adopter Liaison](subcore_07.150_public_consular_and_treaty_office.md#6-compliance-reporting-and-cross-adopter-liaison), and a pointer to its public register under [Subcore 7-O §5 Public Treaty and External-Obligations Register](subcore_07.150_public_consular_and_treaty_office.md#5-public-treaty-and-external-obligations-register);
+  - **Terms with other adopters:**
+    - the [Level of Trust](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
+    - each [Inter-Adopter Standard](definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) agreed with other adopters;
+    - the rules on which the adopter admits additional parties under [§12.3 Joining by Additional Parties](#123-joining-by-additional-parties), where it admits any.
 - **The gatekeeper contact:** The office-level contact for gatekeeper checks is a routing contact. It either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that apply and, where a map names no custodian for stakeholder Standing Records, the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian); [Chapter Five §6.6.2 Stakeholder Standing Records](core_05.000_charters.md#662-stakeholder-standing-records)). Its answer times are set by the check-answer window in [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 - **How it is published:** It is published as [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) and names offices and roles only. A named sentient's address, phone number, or other contact details are never published in it.
 

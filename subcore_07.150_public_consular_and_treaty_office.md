@@ -119,7 +119,7 @@ The Public Consular and Treaty Office is an Independent Body and meets [Chapter 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Eighteen §11.3 Consular Protection Abroad](core_18.000_assemblies.md#113-consular-protection-abroad).
-- Read with: [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation); [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.070_data_types.md#42-protective-storage-transmission-and-key-custody).
+- Read with: [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation); [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
 
 </details>
 
@@ -131,8 +131,8 @@ The office administers neutral consular services and travel or identity credenti
 
 - **Equal travel and identity credentials:** the office issues, renews, and verifies travel and identity credentials on published, uniform eligibility rules. It may withhold or restrict a credential only on a lawful forum order or a narrow, published identity-verification failure, never on an executive directive or political ground.
 - **Assistance abroad:** the office provides neutral consular assistance to covered sentients who are detained, injured, displaced, or threatened in foreign jurisdictions, including access to independent counsel, contact with trusted contacts, and emergency return support on equal terms.
-- **External-prohibition protection:** where a foreign legal order prohibits or penalizes a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, the office applies the non-assistance and exposure-risk data protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) and [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.070_data_types.md#42-protective-storage-transmission-and-key-custody).
-- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under Chapter Seven §3 (*Information handling and privacy*) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Three.
+- **External-prohibition protection:** where a foreign legal order prohibits or penalizes a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, the office applies the non-assistance and exposure-risk data protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) and [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
+- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under Chapter Seven §3 (*Information handling and privacy*) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Three.
 
 <a id="5-public-treaty-and-external-obligations-register"></a>
 ### 5. Public Treaty and External-Obligations Register
@@ -240,6 +240,26 @@ The office works with other bodies as follows:
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). Any sentient denied a travel or identity credential, refused consular assistance, or affected by an omission or error in the register may challenge the office's act or delay before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (or a [Sentient Forum](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) where urgent individual protection is at stake).
 
 **Scaling:** a small polity adopter may share a Public Consular and Treaty Office with other adopters, or use another adopter's office by published agreement, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing consular neutrality, privacy protections, or challenge routes.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how quickly and accurately it issues credentials and helps sentients abroad.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Credentials:** time to issue travel and identity credentials, and credentials issued wrongly or refused wrongly.
+- **Help abroad:** time from a request for consular help to a response, especially in emergencies.
+- **Treaty register:** time from a change in an obligation to its entry in the register.
 
 ---
 

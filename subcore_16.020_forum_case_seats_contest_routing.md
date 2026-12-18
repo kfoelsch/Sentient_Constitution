@@ -254,7 +254,7 @@ A contest of an [Adoption Transition Record](definitions/adoption_and_transition
 Who hears the contest:
 
 - A contest of an enforcement-readiness declaration is decided by a party independent of the ledger owner ([**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*)).
-- Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [Subcore 4-C §11.4 Interim Enforcement of Restraint Duties](subcore_04.090_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties) decides the contest, and this section applies from the time a forum is ready.
+- Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [Subcore 4-G §11.4 Interim Enforcement of Restraint Duties](subcore_04.070_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties) decides the contest, and this section applies from the time a forum is ready.
 - The forum is chosen under **section 4**, so no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision or declaration holds a seat on the review.
 
 Routing follows the real issue in the contest:

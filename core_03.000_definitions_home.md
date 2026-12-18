@@ -254,6 +254,7 @@ The letter after `Def.` identifies the band. An apex ID ends in `^`. Within each
 | [Efficiency capacity dependency](definitions/efficiency_capacity_dependency.md) | Def.C-I17, Def.C-I33, Def.C-S2, Def.C-S3 |
 | [Forums and routing](definitions/forums_and_routing.md) | Def.C-I10, Def.C-I26 |
 | [Institutional certification](definitions/institutional_certification.md) | Def.C-I20, Def.C-I21, Def.C-I22, Def.C-I23 |
+| [Inter-adopter relations](definitions/inter_adopter_relations.md) | Def.C-S11 |
 | [Labor and economic floor](definitions/labor_and_economic_floor.md) | Def.C1 |
 | [Living conditions and belonging](definitions/living_conditions_and_belonging.md) | Def.C-I14, Def.C-S1, Def.C-S7 |
 | [Materiality and scrutiny](definitions/materiality_and_scrutiny.md) | Def.C-I27, Def.C-I40 |
@@ -432,6 +433,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Force Majeure](definitions/accountability_and_redress.md#defa-s110-force-majeure)
 - [Foreseeability](definitions/truth_and_publication.md#defo22-foreseeability)
 - [Formation Check](definitions/accountability_and_redress.md#defa-s111-formation-check)
+- [Forum Authority Assignment](definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment)
 - [Forum Case Record](definitions/forums_and_routing.md#defa25-forum-case-record)
 - [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional)
 - [Forum Family, Environment](definitions/forums_and_routing.md#defa27-forum-family-environment)
@@ -448,6 +450,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Funding Cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)
 - [Game of Chance](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance)
 - [Gated Pathway](definitions/standing.md#defa35-gated-pathway)
+- [Gatekeeper Check](definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check)
 - [Go-Live](definitions/system_certification.md#defc-i18-go-live)
 - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)
 - [Governance](definitions/governance_architecture.md#defa-s43-governance)
@@ -483,6 +486,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Institutional Development](definitions/stewardship_and_trust.md#defc32-institutional-development)
 - [Intake Target](definitions/timing_and_urgency.md#defc-i24-intake-target)
 - [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger)
+- [Inter-Adopter Standard](definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard)
 - [Interested Party](definitions/governance_architecture.md#defa-s46-interested-party)
 - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility)
 - [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)
@@ -493,6 +497,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Language, Culture, and Heritage](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage)
 - [Lead Forum](definitions/forums_and_routing.md#defc-i26-lead-forum)
 - [Leisure and Rest](definitions/labor_and_economic_floor.md#defc14-leisure-and-rest)
+- [Level of Trust](definitions/inter_adopter_relations.md#defc-s114-level-of-trust)
 - [Lifespan Equivalent Unit (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)
 - [Likeness and Documentary Depiction Interface](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface)
 - [Major Influencer](definitions/governance_architecture.md#defa-s47-major-influencer)
@@ -1002,6 +1007,6 @@ See **Anti-Segmentation Principle**.
 
 ---
 
-**Previous file:** [core_02.050_governance_incentive_application.md](core_02.050_governance_incentive_application.md)
+**Previous file:** [subcore_02.010_process_monitoring_statistical_process_control.md](subcore_02.010_process_monitoring_statistical_process_control.md)
 
 **Next file:** [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md)

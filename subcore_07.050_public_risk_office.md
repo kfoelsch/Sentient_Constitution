@@ -150,6 +150,7 @@ Each assessment follows these rules:
   - **What counts:** it assesses risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it;
   - **Who bears it:** it names who would bear the risk and whether they accepted it; and
   - **How large:** wherever the shared standards allow, it states the size of the risk in Lifespan Equivalent Units, as [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) measures it.
+- **Process risk and class:** it may review the yearly LEQU at risk and monitoring class that an Operating Party publishes for a process under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk), and challenge one it finds too low, including where it would raise the class under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line).
 - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under §6 (*Referral*).
 - **Both sides:** each assessment weighs the risks of restricting, delaying, and not acting with the risks of acting, as [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Weighing both sides*) requires, and names the lightest measure it knows of that would answer the risk.
 - **How sure it is:** each finding carries a rung of the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), applied under its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), with the published criteria and independent review those rules require.
@@ -295,6 +296,26 @@ The office refers a risk to the body whose duty it is to act on it:
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A body named in a warning or a register entry, and any sentient affected by one, may challenge it there. A challenge goes to a forum that is not the office and has no stake in the act challenged. A successful challenge leads to a published correction, and the original stays visible beside it.
 
 **Scaling:** a small adopter may share or use a Public Risk Office under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections, its separation from the Public Information Office under §3 (*Independence and Placement*), or a sentient's route to challenge.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office scores its own warnings against what actually happened, so that its stated confidence can be trusted and its blind spots found.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Warnings scored:** its findings and warnings compared, over time, with the outcome data of the Public Safety Office, as §8 (*Working with the Other Offices*) allows.
+- **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
+- **Timeliness:** time from a report or referral to a published finding, and findings overturned on challenge.
 
 ---
 

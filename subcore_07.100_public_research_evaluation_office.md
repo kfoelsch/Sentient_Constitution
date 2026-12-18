@@ -294,6 +294,26 @@ The office keeps its work open, scores its own past ratings, and answers to inde
 - **Small adopters:**
   - **Scaling:** a small adopter may share or use a Public Research Evaluation Office under Chapter Seven §3 (*Scaling*), without reducing its separation from research funders, its non-gatekeeping limits, or a sentient's route to challenge.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office checks over time how its evaluations hold up against later replications and corrections.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Evaluations that hold up:** its evaluations later contradicted by replication or correction.
+- **Turnaround:** time from a request to a published evaluation.
+- **Replications completed:** funded replications completed, abandoned, or late, and time to register null results and corrections.
+
 ---
 
 **Previous file:** [subcore_07.090_public_disclosure_office.md](subcore_07.090_public_disclosure_office.md)

@@ -274,6 +274,28 @@ The office works with other bodies as follows:
 
 **Scaling:** a small adopter may share a Public Compensation Office with other adopters, or use another adopter's office, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections or a sentient's route to challenge.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the pay office tracks its own errors and delays in paying public roles.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Pay accuracy:** pay calculated wrongly, in each direction, and time to correct it.
+- **Deferred rewards:** deferred rewards settled late or wrongly.
+- **Formula results:** whether outcomes tied to pay move as the formula expected, charted over time.
+
+**Not a ranking:** these measures describe the office's processes. They never rank individual role holders, under [Subcore 2-A §7](subcore_02.010_process_monitoring_statistical_process_control.md#7-comparable-measures-and-guardrails) (*Comparable Measures and Guardrails*).
+
 ---
 
 **Previous file:** [subcore_07.130_public_backup_office.md](subcore_07.130_public_backup_office.md)

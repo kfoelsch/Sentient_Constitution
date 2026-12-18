@@ -1,0 +1,356 @@
+<a id="subcore-4-f-integrity-triggers-and-enforcement"></a>
+# SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-F**. Until 2026-12-18 it was Subcore 4-B, in `subcore_04.080_integrity_triggers_enforcement.md`. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
+>
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
+> **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
+
+</details>
+
+<br>
+
+---
+
+### 1. Purpose, Role, and Scope
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+- Read with: [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger).
+
+</details>
+
+<br>
+
+*In plain terms: this file names the kinds of corruption and capture every institution must watch for, says what happens when one is reported (who investigates, what fair process it gets, what may be done before anything is proven, and what can follow), and says when it becomes a misconduct case. It also keeps the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures, outside reviews, and disclosure audits go. These are the same for every adopter.*
+
+Subcore 4-F is the constitutional owner of:
+
+- **Triggers and what follows:**
+  - the **integrity trigger categories** every institution uses, each with the floor it carries;
+  - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
+  - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
+- **Gifts, funding, recusal, and audits:**
+  - the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
+  - the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
+  - the **disclosure audits** that verify [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures.
+
+Each institution's control map, named owners, and escalation routes stay in the institutions corpus. Standing Records, measurement, Question 3 consequences, and the separate misconduct designation keep their own owners; this file only routes to them.
+
+### 2. Why Integrity Rules Are the Same Everywhere
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Read with: [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture).
+
+</details>
+
+<br>
+
+*In plain terms: if each adopter could define corruption its own way, or keep gift records its own way, the rules against buying influence would be only as strong as the weakest adopter.*
+
+Capture rarely announces itself. It arrives as a gift, a funding cut after an unwelcome ruling, a conflict nobody recorded, or a crowd of supporters who do not exist. Shared trigger categories mean the same failure is recognized and routed the same way everywhere. One shared enforcement path means the sentient or body accused gets the same fair process everywhere, and no body judges its own. Shared registers and logs mean anyone can see whether a decision-maker was offered something or a body was punished through its budget.
+
+**Grounded in:**
+
+- Preamble:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): offers, conflicts, and funding changes are recorded against named sentients and bodies, and a verified trigger has consequences;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): public registers and logs let anyone see whether influence was bought;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
+    - [Flourishing](core_00.000_preamble.md#flourishing): decisions about sentients are made on the merits, not for the giver;
+    - [Continuity](core_00.000_preamble.md#continuity): institutions resist slow capture over time;
+- Chapter Two principles:
+  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), which authentic voices protect;
+  - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
+  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture), including [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do);
+- Chapter Four Articles:
+  - **capture and money:**
+    - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+    - [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
+  - **influence and voice:**
+    - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+    - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+    - [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
+
+<a id="3-integrity-trigger-categories"></a>
+
+### 3. Integrity Trigger Categories
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Read with:
+  - [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger); and
+  - [Interested Party](definitions/governance_architecture.md#defa-s46-interested-party).
+- Downstream: [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags).
+
+</details>
+
+<br>
+
+*In plain terms: institutions use a common set of trigger labels — corruption, fraud, self-dealing, capture, hidden conflicts, offers of benefit, faked voices, and the rest — so training, control maps, and routing stay consistent. Each label says which rule it protects.*
+
+An [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger) is a report or sign, stating its basis, that one of the categories below has occurred in or around a covered body. Every institution uses these categories in its control maps and training under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+
+**Trigger categories, with the floor each carries:**
+
+- **Office:**
+  - **Corruption:** use of a seat or office for private gain ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*));
+  - **Self-dealing:** deciding or acting on a matter in which the actor holds an undisclosed stake ([Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
+- **Money:**
+  - **Offers or acceptance of benefit:** offering, giving, accepting, or routing a gift, benefit, or future role tied to a matter ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
+  - **Funding steering:** using funding, budget, or payment to steer a covered body ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*));
+  - **Selection-funding circumvention:** getting around the selection-funding boundaries ([Chapter Twenty §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries) (*Selection-Funding Boundaries*)).
+- **Capture of process:**
+  - **Procurement capture:** steering a procurement toward a party ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
+  - **Assurance capture:** capture of an audit, review, or certification ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
+  - **Fraud:** falsifying an Act Record, a register entry, a filing, a count, or a result ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
+  - **Reporting suppression:** blocking, delaying, or punishing a report of any trigger ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor).
+- **Hidden influence:**
+  - **Conflict concealment:** failing to disclose a conflict, or failing to recuse ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
+  - **Influence-contact concealment:** influence contact left unrecorded or undisclosed ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
+  - **Fabricated or inauthentic voices:** a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*));
+  - **Disclosure mismatch or pattern:** a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)).
+
+A violation of the gift and funding rules of [§6 Gifts, Apparent Conflicts, and Funding Integrity](#6-gifts-apparent-conflicts-and-funding-integrity) is an integrity trigger in the category it fits.
+
+<a id="4-what-a-trigger-sets-off"></a>
+
+### 4. What a Trigger Sets Off
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*); and
+  - [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- Downstream:
+  - [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention); and
+  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Oversight, Assurance, Controls, and Evidence](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence)
+- [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
+- [Cross-Institution Coordination and Escalation](corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md#ci-16210-cross-institution-coordination-and-escalation)
+- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
+- [Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)
+
+</details>
+<br>
+
+*In plain terms: when a trigger is reported, someone independent looks into it. The sentient or body accused is told what is alleged, can answer, and can contest the result. Until something is proven, the only step allowed is stepping aside from that one matter. A proven trigger leads to correction, ordinary consequences, a violation Standing Record, or a referral.*
+
+These floors apply to every integrity trigger, whoever reports it and whichever body it concerns.
+
+**Investigation:**
+
+- **Independent seat by default:** The covered body's integrity seat investigates. That seat is outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+- **Integrity Forum:** The matter goes to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the body has no seat independent of those the trigger concerns.
+- **Notice to the public:** The investigating seat assigns a **Notification Urgency** (**NU**) category under **CJS-3.110 §6** (*integrity assurance and resilience operations*) and publishes notice through **CI-6.215 §1** (*Controls Declaration*) without waiting for routine attestation.
+
+**Process floors:**
+
+- **A fair hearing:**
+  - **Notice and answer:** The sentient or body concerned is told the facts alleged and the evidence relied on, and may answer, before any finding.
+  - **Delayed notice to protect evidence:** The investigating seat may delay notice and the chance to answer only where giving notice would risk the destruction of, or tampering with, evidence.
+    - **how:** the seat sets a short delay and states its reasons, and the Integrity Forum can review it; and
+    - **never past a finding:** the delay ends before any finding. Notice and a chance to answer always come before a finding.
+  - **Evidence:** A violation finding rests on evidence that:
+    - is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate); and
+    - meets the verification standards of **Subcores 3-A to 3-C**.
+
+    An allegation, a report, or volume of complaint is not a violation finding.
+- **No self-judging, and review:**
+  - **No self-judging:** No body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
+  - **Contest and review:** A finding can be contested under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).
+
+**Before a verified finding:** The only interim measure is recusal from the specific matter the trigger concerns. Any broader hold on a member or panelist needs the process of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*).
+
+**Outcomes of a verified finding:** One or more of:
+
+- **Correction:** the affected decision, Act Record, or register entry is corrected or reopened;
+- **Consequences:** remedy, correction, and prevention under [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention);
+- **Standing Record:** a violation Standing Record under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened); and
+- **Referral:** referral to the forum family whose primary stake it is, or for misconduct designation under [§5 When a Trigger Becomes Misconduct](#5-when-a-trigger-becomes-misconduct).
+
+<a id="5-when-a-trigger-becomes-misconduct"></a>
+
+### 5. When a Trigger Becomes Misconduct
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale).
+- Downstream: [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*Pattern Applications and Criteria Routing*).
+
+</details>
+
+<br>
+
+*In plain terms: most integrity failures are dealt with as ordinary violations. Some are serious enough to be anti-constitutional misconduct. A verified trigger finding that may be that serious is sent to the misconduct process, which decides it separately.*
+
+**Referral:**
+
+- **When:** A verified trigger finding that may meet the [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) is referred for anti-constitutional-misconduct assessment under Chapter Fourteen.
+- **Separate decision:** The trigger finding is not itself an anti-constitutional-misconduct designation, and the outcomes of [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off) do not wait for it.
+
+**Named floors:** These may be alleged as **anti-constitutional misconduct**:
+
+- **Recusal failure:** a verified failure to recuse while impartiality was materially compromised;
+- **Flooding:** purposeful or reckless flooding with inauthentic voices; and
+- **Bribery:** bribery or improper benefit exchange.
+
+**Map from trigger category to misconduct pattern:**
+
+| Trigger category | Starting pattern in [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) |
+|---|---|
+| Corruption; self-dealing; offers or acceptance of benefit | [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) |
+| Fabricated or inauthentic voices | [Subcore 14-A §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial); [Subcore 14-A §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) |
+| Conflict concealment (recusal failure) | [Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) |
+| Reporting suppression | [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) |
+| Procurement capture; assurance capture; funding steering; selection-funding circumvention | [Subcore 14-A §7.1 Concentration-Based Subversion: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) |
+| Fraud; influence-contact concealment | [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) |
+
+The map says where to start reading. A trigger finding meets a pattern only if the pattern's own elements are verified.
+
+<a id="6-gifts-apparent-conflicts-and-funding-integrity"></a>
+
+### 6. Gifts, Apparent Conflicts, and Funding Integrity
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
+  - [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*).
+- Downstream: [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects).
+
+</details>
+
+<br>
+
+*In plain terms: **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) and **Article XVI-C** (*Funding Integrity*) say decision-makers turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and are never steered by money. This subsection says how an institution keeps the registers and logs that make those rules checkable.*
+
+**Gift register:** Each covered body keeps a public gift register. For each benefit offered to a member, panelist, staff member, or officer above a nominal value, it records:
+
+- who received the offer, who made it, and when;
+- what was offered and its estimated value;
+- whether the source had a pending or foreseeable matter before the recipient; and
+- whether the benefit was accepted, declined, returned, or surrendered to the public.
+
+Entries are made within the 30-day **gift-register entry window**, counted from the offer.
+
+**Gift threshold:** The adopting institution publishes a gift threshold in its own currency and reviews it at least once in each three-year **gift-threshold review period**.
+
+- **Default:** until a threshold is published, it is the median local daily wage.
+- **Adding up:** benefits from one source, and from sources acting together or through intermediaries, are added up over the twelve-month **gift-aggregation period** set by [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+- **Nominal value:** the adopting institution also publishes a nominal value below which no register entry is needed. It must be well below the gift threshold.
+
+**What is not a gift:** The following could not reasonably be seen as given to influence, so they are not barred benefits under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*). That holds only while they could not reasonably be seen that way in the case at hand, and each is still recorded where this subsection or another rule requires it:
+
+- ordinary pay, expenses, and benefits from the body itself;
+- gifts from family or close personal friends, given for personal reasons and not connected to any matter. Such gifts are still barred where the giver is an interested party with a pending matter;
+- refreshments and materials offered on equal terms to every participant in a meeting or event; and
+- public awards made openly by a body with no matter before the recipient.
+
+**Apparent-conflict clearance:** A member or panelist who discloses an apparent conflict under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) recuses unless an independent seat clears the matter.
+
+- **The decision:** the clearance decision is published, names the facts disclosed, and gives reasons.
+- **Challenge:** any party may challenge a cleared member, and a seat other than the one that cleared the member decides the challenge.
+
+**Funding-change log:** Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. The log must let a reader see whether a change followed a decision adverse to the funder.
+
+**Filed with the Public Disclosure Office:** Each gift-register entry and funding-change-log entry is also filed with the Public Disclosure Office within the gift-register entry window, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects).
+
+**Routing:** A violation of these rules:
+
+- is an integrity trigger under [§3 Integrity Trigger Categories](#3-integrity-trigger-categories);
+- is handled under [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off); and
+- reaches misconduct designation only under [§5 When a Trigger Becomes Misconduct](#5-when-a-trigger-becomes-misconduct).
+
+<a id="7-recusal-failures-and-review-routing"></a>
+### 7. Recusal Failures and Review Routing
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*); and
+  - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
+- Read with: [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
+
+</details>
+
+<br>
+
+*In plain terms: when a member should have stepped aside and did not, the case goes first to an Integrity Forum, never only to the member's own body. When an Integrity Forum's own integrity is in question, its outside review goes elsewhere.*
+
+These rules carry:
+
+- [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+- [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
+- the no-self-judging floor of [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off).
+
+The rules are as follows:
+
+- **Integrity-first routing:** If the dispute is mainly about a recusal failure, or about a final serious misconduct finding that comes from it, it goes to **Integrity** forums first:
+  - under [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (*Default Venue and Primary Stakes*); and
+  - using the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*).
+- **Misconduct route:** A recusal failure reaches misconduct designation only under [§5 When a Trigger Becomes Misconduct](#5-when-a-trigger-becomes-misconduct).
+- **Improper approach:** The integrity-first routing above and the backup routing below also apply when the dispute is mainly about whether members or staff of a covered body were improperly approached under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+- **Backup routing for external review:** Where the integrity of an **Integrity** forum is itself materially at issue, its required external review follows the backup routing of Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*), without narrowing the duty to review.
+
+<a id="8-disclosure-audits"></a>
+### 8. Disclosure Audits
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
+- Downstream: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: members and panelists say what ties and stakes they have, and bodies and interested parties file what influence was sought. The Public Audit Office checks some of these at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
+
+The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members. The audits work as follows:
+
+- **How audits are chosen:**
+  - **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
+  - **Pinpointed audits:** only on a published trigger, such as:
+    - one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories);
+    - a pattern in the gift register or the funding-change log;
+    - a report from any sentient that states its basis; or
+    - a referral from a forum.
+
+    A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger when it publishes the result.
+- **What is checked:**
+  - **What is verified:** whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*).
+  - **Reconciliation audits:** the office also audits whether the influence filings of covered bodies and the declarations of interested parties match the facts:
+    - **by lot:** a sample drawn each year, at a published rate that rises with material stake;
+    - **pinpointed:** on a mismatch or pattern flag referred by the Public Disclosure Office under [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags); and
+    - **checking the checker:** the same audits check the Public Disclosure Office's reconciliations.
+- **Who does the work, and what follows:**
+  - **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the body audited.
+  - **Outcome:** the office publishes each result and refers an undisclosed conflict to an **Integrity** forum under [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing). The forum decides recusal and its consequences. The office decides nothing and sanctions no one.
+
+---
+
+**Previous file:** [subcore_04.050_data_types_creative_works_and_grants.md](subcore_04.050_data_types_creative_works_and_grants.md)
+
+**Next file:** [subcore_04.070_adoption_transition_architecture.md](subcore_04.070_adoption_transition_architecture.md)

@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-I**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-> **Read with:** [Subcore 4-B](subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*), [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+> **Read with:** [Subcore 4-F](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*), [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
 > **Downstream:** adopted implementation text that sets the filing forms, the register's published format, and the adopter's major-influencer thresholds.
 
 </details>
@@ -33,7 +33,7 @@
 **Role:** Subcore 7-I is the constitutional owner of **the influence register**, **the reconciliation of influence filings**, and **the major-influencer records**. Where it sits:
 
 - **The independent seat for influence records:** it is the seat independent of the member, panelist, or staff member contacted that [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) requires for the influence-contact record. Each covered body keeps its own copy.
-- **Collects, does not judge:** it collects, publishes, reconciles, and flags. Whether an integrity trigger is proven is decided under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), never by this office.
+- **Collects, does not judge:** it collects, publishes, reconciles, and flags. Whether an integrity trigger is proven is decided under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), never by this office.
 - **Influence from outside, not members' own ties:**
   - **What it covers:** the approach to covered bodies from outside, under **Article XVI** (*Influence and Anti-Corruption Safeguards*).
   - **What it leaves alone:** the disclosures that members and panelists make of their own ties under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*). These stay with their bodies and the disclosure audits of the Public Audit Office.
@@ -132,7 +132,7 @@ The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
-- Read with: [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
+- Read with: [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
 
 </details>
 
@@ -140,7 +140,7 @@ The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3
 
 *In plain terms: the bodies send in what they recorded, and the parties who lobby for pay, for someone else, or for a large organization say what they did. A sentient speaking for their own stake never has to file anything, and neither does a small organization speaking for itself.*
 
-Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
+Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
 
 **Close to a decision:** the **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the seven-day **closing window** before the matter is decided, so that every contact is published before the decision.
 
@@ -148,7 +148,7 @@ Each filing is made within the 30-day **gift-register entry window** of [Subcore
 
 - each influence-contact record of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
 - each campaign record of [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*), with its sponsor, funding, method, volume, and number of distinct sentients verified;
-- each gift-register entry and funding-change-log entry of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
+- each gift-register entry and funding-change-log entry of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
 - each later role, employment, contract, or benefit that a member, panelist, officer, or staff member takes with an interested party within the cooling-off period of **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and each clearance given for one.
 
 **Filed by the Electoral Office:** the entries of the [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register) that concern an [interested party](definitions/governance_architecture.md#defa-s46-interested-party), under the protected-identity route that register keeps.
@@ -206,7 +206,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
+- Read with: [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
 
 </details>
 
@@ -228,9 +228,9 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 - **Revolving door:** later roles going to former members, panelists, officers, or staff who handled the party's matters; and
 - **Money after a decision:** gifts, funding changes, or selection funding that follow decisions favorable or adverse to the party.
 
-**Referral:** Each mismatch and each pattern flag is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+**Referral:** Each mismatch and each pattern flag is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
 
-**Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-B §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
+**Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-F §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
 
 <a id="7-major-influencers"></a>
 ### 7. Major Influencers
@@ -311,7 +311,7 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
+- Read with: [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
 
 </details>
 
@@ -326,7 +326,7 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 
 **What it cannot do:**
 
-- **No sanction:** it does not order, fine, bar, sanction, or punish anyone, and a listing is not a penalty. Consequences follow only under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-B §5 When a Trigger Becomes Misconduct](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
+- **No sanction:** it does not order, fine, bar, sanction, or punish anyone, and a listing is not a penalty. Consequences follow only under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-F §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
 - **No cases:** it does not decide whether a violation or misconduct took place.
 - **No rules:** it does not set the rules for influence contact, gifts, funding, or selection funding.
 - **No chill on open advocacy:** it may not use filings or flags to deter open advocacy, petition, or public comment on the Forum Case Record, or the access of affected sentients to any body that must hear them, under the *Open advocacy* item of **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
@@ -353,9 +353,9 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 The office works with the other bodies as follows:
 
 - **The Electoral Office:** it keeps the selection-funding register, and files with this office the entries that concern interested parties.
-- **The Public Audit Office:** it audits reconciliations under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits), and audits this office as §11 (*Records, Audit, and Challenge*) provides.
+- **The Public Audit Office:** it audits reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and audits this office as §11 (*Records, Audit, and Challenge*) provides.
 - **The Public Information Office:** it may use the register's published figures in its measures of constitutional results. It does not direct the register.
-- **Covered bodies and their integrity seats:** they keep their own copies of their influence records, and investigate the triggers this office refers, under Subcore 4-B §4 (*What a Trigger Sets Off*).
+- **Covered bodies and their integrity seats:** they keep their own copies of their influence records, and investigate the triggers this office refers, under Subcore 4-F §4 (*What a Trigger Sets Off*).
 
 <a id="11-records-audit-and-challenge"></a>
 ### 11. Records, Audit, and Challenge
@@ -382,6 +382,26 @@ The office works with the other bodies as follows:
 **Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it under Chapter Seven §3 (*Audit and challenge*), before an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum that is not the office. A successful challenge leads to a published correction, and the original stays visible beside it, except for private details that §8 (*Privacy and What It Keeps*) forbids publishing.
 
 **Scaling:** a small adopter may share or use a Public Disclosure Office under Chapter Seven §3 (*Scaling*), without reducing its independence from those who file with it, the reach of the register across every covered body, or a sentient's route to challenge.
+
+<a id="12-statistical-process-control"></a>
+### 12. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office watches how complete and timely the influence register is, and how often its parts fail to match.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Filing timeliness:** influence records received late from each body.
+- **Reconciliation:** mismatches found between the records of different bodies, and time to resolve them.
+- **Publication:** time from receipt to publication, and privacy incidents.
 
 ---
 

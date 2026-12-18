@@ -163,15 +163,15 @@ Where a life is in immediate danger, a step may be taken first and the Enforceme
 
 Different parts of the Enforcement Record have different disclosure rules.
 
-- **Default public baseline (Type O):** once an enforcement step is open or completed, the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O** ([Subcore 4-A §12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data)) so that freezes, seizures, and uses of force stay publicly answerable.
+- **Default public baseline (Type O):** once an enforcement step is open or completed, the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O** ([Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)) so that freezes, seizures, and uses of force stay publicly answerable.
 - **Temporary operational secrecy (Type S):**
-  - **When it applies:** the sensitive parts of the Enforcement Record are held as **Type S** ([Subcore 4-A §12.9 Type S](subcore_04.076_data_types_restricted_and_non_accessible.md#129-type-s-safety-security-and-restricted-investigation-data)) if advance or immediate disclosure would either:
+  - **When it applies:** the sensitive parts of the Enforcement Record are held as **Type S** ([Subcore 4-D §8 Type S](subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)) if advance or immediate disclosure would either:
     - defeat the enforcement step, for example by enabling asset flight or evidence destruction; or
     - put a sentient, witness, or responder in danger.
   - **Limits and review:** the restriction is explicitly time-bound and review-bound.
   - **Audit access:** the sensitive parts of the Enforcement Record remain auditable by independent oversight.
   - **When the risk ends:** as soon as that risk ends, the sensitive parts move to **Type O**, or a **Type O** summary is published where overlapping protections apply.
-- **Protected personal and private-standing details (Type I / Type N):** victim, witness, contact, location, and private Standing Record details (Violation Axis slots 1–4 under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)) keep their **Type I** or **Type N** protections under [Subcore 4-A §3 Determination of Classification](subcore_04.070_data_types.md#3-determination-of-classification); **Type O** publication or **Type S** expiry never exposes them without lawful authority.
+- **Protected personal and private-standing details (Type I / Type N):** victim, witness, contact, location, and private Standing Record details (Violation Axis slots 1–4 under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)) keep their **Type I** or **Type N** protections under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification); **Type O** publication or **Type S** expiry never exposes them without lawful authority.
 
 <a id="315-authority-and-written-reasons"></a>
 ##### 3.1.5 Authority and Written Reasons
@@ -207,6 +207,8 @@ A step is shaped around everyone it touches, may be negotiated, and leaves as li
 - **Minimal trauma:**
   - **Least lasting harm:** every step is designed, carried out, and reviewed to minimize lasting harm to each sentient while still fulfilling the binding order. This protection extends to those who enforce the order, those it is enforced against, and everyone else affected.
   - **No degradation:** no step may be carried out as degradation, humiliation, spectacle, or retaliation ([Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)).
+
+Enforcement bodies must apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) when contacting sentients, handling protection data, and arranging participation.
 
 <a id="33-checks-and-care"></a>
 #### 3.3 Checks and Care

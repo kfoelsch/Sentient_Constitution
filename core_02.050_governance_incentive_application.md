@@ -31,7 +31,7 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
 - Read with:
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action) and
   - [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity) — mechanism lemmas that keep authority-scaled answerability real where material action must remain traceable; operative detail in **
-  - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)** and
+  - [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)** and
   - **Chapter Eight**.
 - Upstream: [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (*substrate-agnostic duties bind human and AI stewards alike*).
 - Downstream:
@@ -498,7 +498,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 - Downstream:
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), which applies this principle to the bodies it covers;
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
-  - [Subcore 4-B §7 Recusal Failures and Review Routing](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) and [§8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits);
+  - [Subcore 4-F §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) and [§8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits);
   - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
 </details>
 
@@ -510,10 +510,10 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 - **Ongoing disclosure:** they disclose their material affiliations, dependencies, and conflicts, and keep the disclosure current.
 - **Recusal:** recusal is available, and is used, where their impartiality is materially compromised.
-- **Disclosures audited:** disclosures are checked by random audit and by pinpointed audit on a published trigger. For the bodies covered by [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), the Public Audit Office carries out the audits under Subcore 4-B §8 (*Disclosure Audits*), and an **Integrity** forum decides recusal and its consequences. For every other role, the institution's own independent auditor checks disclosures; where none exists, or the usual auditor is conflicted, the Public Audit Office audits as auditor of last resort.
+- **Disclosures audited:** disclosures are checked by random audit and by pinpointed audit on a published trigger. For the bodies covered by [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), the Public Audit Office carries out the audits under Subcore 4-F §8 (*Disclosure Audits*), and an **Integrity** forum decides recusal and its consequences. For every other role, the institution's own independent auditor checks disclosures; where none exists, or the usual auditor is conflicted, the Public Audit Office audits as auditor of last resort.
 - **Apparent conflicts, gifts, and approach:** where a fair-minded observer would doubt impartiality, the same discipline applies, and gifts and approach by interested parties are limited, under the conflict, gift, and influence-contact sub-Articles named in the Trace above.
 - **No self-judging:** no body is the only final judge of whether its own member should have stepped aside.
-- **Recusal failures:** a verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct** under Subcore 4-B §5 (*When a Trigger Becomes Misconduct*), and is routed to **Integrity** forums first under Subcore 4-B §7 (*Recusal Failures and Review Routing*).
+- **Recusal failures:** a verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct** under Subcore 4-F §5 (*When a Trigger Becomes Misconduct*), and is routed to **Integrity** forums first under Subcore 4-F §7 (*Recusal Failures and Review Routing*).
 
 **Scaling.** The depth of disclosure and audit scales with [material stake](core_00.000_preamble.md#material-stake). Lower-stake roles follow the principle as far as is proportionate.
 
@@ -1039,7 +1039,7 @@ Reward paths must not favor the listed targets where those targets predictably c
 
 - Where [material stake](core_00.000_preamble.md#material-stake) calls for it and information-type rules permit it, governance-relevant data, audit paths, and review tools must stay available to materially affected sentients. They must not be locked inside a single operator, vendor, or oversight bloc.
 - The default favors inspectable processes, contestable official records, and independent verification, consistent with [§15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration).
-- It stays subject to [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, including Type N and other classification limits on what may be collected, published, retained, or reconstructed.
+- It stays subject to [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, including Type N and other classification limits on what may be collected, published, retained, or reconstructed.
 
 <a id="1931-capture-escalation-triggers"></a>
 ##### 19.3.1 Capture Escalation Triggers
@@ -1474,4 +1474,4 @@ All foundational principles in this chapter must:
 
 **Previous file:** [core_02.040_stewardship_capacity_principles.md](core_02.040_stewardship_capacity_principles.md)
 
-**Next file:** [core_03.000_definitions_home.md](core_03.000_definitions_home.md)
+**Next file:** [subcore_02.010_process_monitoring_statistical_process_control.md](subcore_02.010_process_monitoring_statistical_process_control.md)

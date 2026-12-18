@@ -17,9 +17,9 @@
 > - **Part E** covers **Articles XXV–XXVII**: physical and state boundaries — movement, refuge, and non-statelessness; use of force, military power, and autonomous coercive systems; and security, intelligence, covert power, and counter-espionage.
 > - **Part F** covers **Articles XXVIII–XXX**: standing, justice after verified violation, and timely retrospective review and restorative alignment.
 > - **Part G** covers **Articles XXXI–XXXIII**: constitutional interpretation, constitutional evolution, Adoption Transition, and re-baselining.
-> - [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types), attached to this chapter, holds the data types (**Type E** to **Type T**) and the data-handling rules that **Articles VII** (*Self-Ownership*), **XXII** (*Info-Sphere Integrity*), **XVIII** (*Audit, Transparency, and Independent Verification*), and **XX** (*Comprehensibility and Complexity Stewardship*) rely on.
-> - [Subcore 4-B](subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement), attached to this chapter, holds the integrity trigger categories, what a trigger sets off and when it becomes misconduct, and the gift register, gift threshold, apparent-conflict clearance, and funding-change log that carry Articles XVI-B (*Conflicts of Interest, Gifts, and Benefits*) and XVI-C (*Funding Integrity*).
-> - [Subcore 4-C](subcore_04.090_adoption_transition_architecture.md#subcore-4-c-adoption-transition-architecture-and-operational-pushes), attached to this chapter, holds the five-push operational architecture, qualification-bridging floors, virtual-first vs. territorial scaling, and civic-readiness floor for [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+> - [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*), attached to this chapter, holds the data types (**Type E** to **Type T**) and how data is typed. With [Subcore 4-B](subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control) (*Data Governance, Type O Baseline, and Sentient Control*), [Subcore 4-C](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o) (*Open and Audit-Accessible Data Types*), [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) (*Restricted and Non-Accessible Data Types*), and [Subcore 4-E](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t) (*Creative Works and Commercial Grants*), it holds the data-handling rules that **Articles VII** (*Self-Ownership*), **XXII** (*Info-Sphere Integrity*), **XVIII** (*Audit, Transparency, and Independent Verification*), and **XX** (*Comprehensibility and Complexity Stewardship*) rely on.
+> - [Subcore 4-F](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*), attached to this chapter, holds the integrity trigger categories, what a trigger sets off and when it becomes misconduct, and the gift register, gift threshold, apparent-conflict clearance, and funding-change log that carry Articles XVI-B (*Conflicts of Interest, Gifts, and Benefits*) and XVI-C (*Funding Integrity*).
+> - [Subcore 4-G](subcore_04.070_adoption_transition_architecture.md#subcore-4-g-adoption-transition-architecture-and-operational-pushes) (*Adoption Transition Architecture and Operational Pushes*), attached to this chapter, holds the five-push operational architecture, qualification-bridging floors, virtual-first vs. territorial scaling, and civic-readiness floor for [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 >
 > That presentation order does not change execution priorities. Rights fulfillment still depends on systems-first work: substrate, environment, lifecycle, infrastructure, and governance must be sound enough for personal and cooperative rights to survive.
 
@@ -740,7 +740,7 @@ Operators must not use software or firmware updates, authentication or account-a
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Read with: [Article XXIV-A](core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) (*Portability Rights*).
-- Read with: **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)**, especially [Subcore 4-A §11.2](subcore_04.072_data_governance_and_control.md#112-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*); the System Data Types Record is kept under [CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
+- Read with: **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)**, especially [Subcore 4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*); the System Data Types Record is kept under [CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 - Read with: **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) and **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*).
 - Read with: [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — data ownership and other sentients' shares in the same data.
 - Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) — records that deletion must not defeat.
@@ -764,9 +764,9 @@ Operators must not use software or firmware updates, authentication or account-a
 
 This Article sets out the floors for product data handling, collection notice, deletion, and network dependency:
 
-- **Data handling:** Operators must classify and handle data under this Article as [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) requires, including:
-  - the notice and deletion rules in [Subcore 4-A §11.3 collection notice and deletion](subcore_04.072_data_governance_and_control.md#113-collection-notice-and-deletion); and
-  - the continuity-critical export rules in [Subcore 4-A §11.2 continuity-critical collection and exportability](subcore_04.072_data_governance_and_control.md#112-continuity-critical-collection-and-exportability).
+- **Data handling:** Operators must classify and handle data under this Article as [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) requires, including:
+  - the notice and deletion rules in [Subcore 4-B §7.3 collection notice and deletion](subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion); and
+  - the continuity-critical export rules in [Subcore 4-B §7.2 continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability).
 - **Data collection notice:** Producers and operators of any product, device, or service that collects, infers, or transmits data about sentients must tell them, before collection begins and in a form they can find and understand:
   - what data is collected or inferred;
   - the purpose of each kind of data;
@@ -1287,7 +1287,7 @@ This Article sets out the safe-products floor, the information floor, the duty t
 
 This Article states **constitutional floors** for equal educational access and sentient-centered education capability under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-- **Flourishing:** sentients retain equal, practical access to learning that develops meaningful agency, self-determination, and dignified participation — including problem-solving, risk minimization, epistemic discernment, cooperative reasoning, and system literacy — not formal credentialing alone.
+- **Flourishing:** sentients retain equal, practical access to learning that develops meaningful agency, self-determination, and dignified participation — including problem-solving, risk minimization, reading variation over time, epistemic discernment, cooperative reasoning, and system literacy — not formal credentialing alone.
 - **Continuity:** equal access and capability-building protections remain durable across changing systems and competencies, with lifelong and adaptive learning paths that prevent imposed obsolescence, lock-in, or quiet nullification of agency.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
@@ -1387,6 +1387,7 @@ This Article sets out the right to capability-building education:
   Those capabilities include:
   - problem-solving capacity;
   - risk minimization, which means recognizing foreseeable harm to oneself and others, weighing it, preventing and containing it, and taking responsibility for risks placed on others;
+  - reading variation over time, which means telling the ordinary ups and downs of a process from a real change in it, as statistical process control does, so that a sentient can improve their own work and judge the measures used about them;
   - epistemic discernment;
   - cooperative reasoning; and
   - system literacy.
@@ -1594,6 +1595,6 @@ This Article sets the minimum rules for sharing the load fairly between systems.
 
 ---
 
-**Previous file:** [adoption_and_transition.md](definitions/adoption_and_transition.md)
+**Previous file:** [inter_adopter_relations.md](definitions/inter_adopter_relations.md)
 
 **Next file:** [core_04.010_rights_part_b.md](core_04.010_rights_part_b.md)

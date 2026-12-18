@@ -166,7 +166,7 @@ These three divisions set open technical baselines for physical works, energy an
 
 These three divisions set open technical baselines for networks, autonomous systems, and equal access across substrates:
 
-- **Cybersecurity, Open Protocols, and Info-Sphere Integrity:** publishes cryptographic and security baselines supporting [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*), open interoperable protocols and formats preventing lock-in under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), and cryptographic provenance and anti-spoofing standards for the info-sphere.
+- **Cybersecurity, Open Protocols, and Info-Sphere Integrity:** publishes cryptographic and security baselines supporting [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*), open interoperable protocols and formats preventing lock-in under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), and cryptographic provenance and anti-spoofing standards for the info-sphere.
 - **AI, Autonomous Systems, and Critical-System Interfaces:** publishes open test harnesses, audit-log interfaces, and fail-safe shutdown standards supporting [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (*System Alignment Certification*) without acting as the certifier.
 - **Accessibility and Multi-Substrate Inclusion:** publishes open physical, digital, and multi-substrate accessibility standards so public services, buildings, and records remain usable by every sentient without proprietary barriers.
 
@@ -246,7 +246,7 @@ The office works with other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
-- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).
+- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
 
@@ -254,13 +254,33 @@ The office works with other bodies as follows:
 
 *In plain terms: every standard, reference design, equivalency test, hazard, and chemical-fate entry is free and public; only verified proprietary formulas and personal data stay confidential; and anyone affected can challenge a biased or flawed standard.*
 
-**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications), all published standards, open reference designs, test protocols, equivalency rulings, raw pharmaceutical trial summaries, Chemical Safety and Ecological Fate Registry entries, public comments, and post-build durability inspections are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Verified proprietary manufacturing or formula details submitted for independent check under [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) are held as **Type F** (*Confidential Business and Functional Information*) without ever concealing hazards, active ingredients, persistence, or untested gaps; narrow exploit-sensitive cybersecurity details are time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*); and any personal data stays **Type I** (*Personal Data*).
+**Records and data types:** under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), all published standards, open reference designs, test protocols, equivalency rulings, raw pharmaceutical trial summaries, Chemical Safety and Ecological Fate Registry entries, public comments, and post-build durability inspections are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Verified proprietary manufacturing or formula details submitted for independent check under [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) are held as **Type F** (*Confidential Business and Functional Information*) without ever concealing hazards, active ingredients, persistence, or untested gaps; narrow exploit-sensitive cybersecurity details are time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*); and any personal data stays **Type I** (*Personal Data*).
 
 **Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions* and [Subcore 20-A §3.1](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section)) covering standards issued, updated, or retired across all divisions, equivalency applications approved or denied with turnaround times, open reference designs adopted, pharmaceutical and chemical registry additions and untested-item counts, assembly overrides of public-works baselines, forum challenges and outcomes, and independent audit results.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). Any sentient, innovator, builder, community, or public body may challenge a standard or equivalency refusal as captured, non-neutral, or scientifically unsound before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), an [Environment Forum](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (for ecological merits), or an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (for capture or procedural failure).
 
 **Scaling:** small adopters may share a Public Standards Office, share specialist division panels, or adopt published standards and open reference designs from another compliant adopter's office under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing open access, neutrality, or challenge routes.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how its standards perform in use, and how quickly it fixes them.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Standards in use:** field failures traced to a standard or reference design.
+- **Corrections:** errors found in published standards, and time to correct them.
+- **Timeliness:** time to publish or update a standard after a request.
 
 ---
 

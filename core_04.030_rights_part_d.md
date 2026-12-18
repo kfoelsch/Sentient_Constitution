@@ -1846,7 +1846,7 @@ During the open-licensing phase under **Article XXIII-F** (*Inventions, Processe
 
 Sentients and dependent systems have the right to meaningful, usable exit, migration between systems, and interoperability without coercive lock-in.
 
-- The right does not require disclosures or transfers that would create unjustified risk to safety, security, or the rights of others. What must be released follows each dataset's type and handling posture under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and where more than one type applies, the most protective applicable type governs:
+- The right does not require disclosures or transfers that would create unjustified risk to safety, security, or the rights of others. What must be released follows each dataset's type and handling posture under **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and where more than one type applies, the most protective applicable type governs:
   - **Works and participation data:** Portable to the sentient:
     - **Type Y** (*yours — works the sentient created or provided*) and **Type W** (*works, published — once the sentient has made them public*);
     - **Type I** (*personal data*), including historical, relational, transactional, and participation information about the sentient;
@@ -1988,7 +1988,7 @@ The rule applies beyond proportionate transaction costs and applies where [Syste
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*Portability Rights*);
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 </details>
 
@@ -2018,7 +2018,7 @@ This Article sets out the open-formats floor for systems:
   - **Exit:** Export and migration paths under **Article XXIV-A** (*Portability Rights*) must offer at least one open format wherever an open format can carry the data without material loss of structure, metadata, relationships, or fidelity.
   - **Interoperability:** Integration boundaries under **Article XXIV-B** (*Reciprocal Interoperability Boundaries*) must use open standards and protocols by default, and closed ones only where justified under this sub-article.
   - **Internal and native formats:** Systems should prefer open formats for storage and native working formats. A closed format needs a justification that grows stronger with material impact and dependency.
-  - **Public-facing data:** Data published for public access — including Type O, Type E, and Type W under **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** — must be published in open formats by default.
+  - **Public-facing data:** Data published for public access — including Type O, Type E, and Type W under **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** — must be published in open formats by default.
 - **Justified closed formats:** A closed format, interface, or protocol is justified only where no open alternative meets a material requirement, such as fidelity, performance, safety, security, accessibility, or a specialized function. Where one is used, the system must:
   - record the justification in auditable form;
   - still offer the best available open export, and disclose what that export loses;

@@ -1038,7 +1038,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
       - **what the default favors:** processes that can be inspected, official records that can be challenged, and independent verification, in line with [Chapter Two §15.3 Openness Aspiration](../core_02.040_stewardship_capacity_principles.md#153-openness-aspiration); and
       - **limits:** openness is subject to the rules on what may be collected, published, kept, or reconstructed, including Type N (data that is closed by default), in:
         - [Chapter Two §12.2 Epistemic Disclosure Constraints](../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
-        - [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types); and
+        - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types); and
         - implementation handling rules, as detailed in the Implementation line.
   - **Out of scope:** disclosure that the rules for that type of information forbid. Openness is a default that gives way to those limits, not a way around them.
 <a id="open-systems-data-and-auditing-a"></a>

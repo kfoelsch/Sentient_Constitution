@@ -145,7 +145,7 @@ Where an official's decision can be overturned by a phone call, the public gets 
     - is held in safe and readily available form, never in assets issued by anyone the body funds, checks, measures, or decides about;
     - is restored after a draw before any increase above the floor; and
     - has its balance, target, and every draw published.
-    Taking money from the reserve for any other purpose is interference under *Pattern evidence* below and an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
+    Taking money from the reserve for any other purpose is interference under *Pattern evidence* below and an integrity trigger under [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories);
   - **Shortfalls:** where the money for its floor falls short, whoever pays it must:
     - publish the shortfall and its cause;
     - draw on the body's reserve before reducing its floor;
@@ -207,6 +207,8 @@ Where an official's decision can be overturned by a phone call, the public gets 
   - **No holdings in what it moves:** its decision-makers and senior staff may not hold or trade individual assets whose price its decisions or releases directly move. They may hold broad funds cleared in advance, and their holdings and trades are disclosed and published.
 - **Gifts and apparent conflicts:** its decision-makers and staff follow the gifts-and-benefits and apparent-conflict floors of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
+**Monitoring its own work:** each Independent Body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own processes. Its governing text has a section that says which processes it watches, and the Public Audit Office verifies its monitoring under Subcore 2-A, except its own, which an independent auditor verifies.
+
 **Forums:** where an Independent Body is a forum family, it judges cases, and this section applies to it as follows:
 
 - **Rulings are reviewed on appeal:** a ruling in a forum case is reviewed through appeal and secondary review under [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*), not through *Challenge* above. *Challenge* covers its other materially binding acts, such as a refusal of entry to its pool, a draw, its seat map, and how it spends its funding;
@@ -219,7 +221,7 @@ Where an official's decision can be overturned by a phone call, the public gets 
 
 **Scaling:** [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) applies. A small adopter may place an Independent Body's seats in fewer hands, share buildings, clerks, and systems with other bodies, share an Independent Body with other adopters, or use another adopter's Independent Body, or its published work, by published agreement if that body meets this section. Even where hosting is merged or shared:
 
-- where adopters share an Independent Body or use another adopter's body, its applicable duties and protections remain in force for each adopter and its sentients, including access to records, challenge routes, and required audits;
+- where adopters share an Independent Body or use another adopter's body, its applicable duties and protections remain in force for each adopter and its sentients, including access to records, challenge routes, and required audits, and each adopter lists the body, with a pointer to the published agreement, in the institutions roster of its [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) under [Chapter Twenty-Two §12.4.2 Adoption Charter](core_22.000_amendment_ratification.md#1242-adoption-charter);
 - the verify-or-authorize seat for the body's binding acts stays outside the body;
 - its decision-makers stay separate from the bodies it serves, funds, checks, or measures, and from any Independent Body that funds, checks, or measures it;
 - *Protected funding*, including the reserve, applies in full;

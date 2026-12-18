@@ -320,6 +320,28 @@ A polity adopter owes covered sentients abroad neutral, non-discriminatory consu
 - **Insulated from executive retaliation:** consular protection, travel and identity credentials, assistance to detained or displaced sentients abroad, and external-law conflict documentation are administered by the independent Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) so that no executive may withhold protection or credentials from political opponents, dissenters, or disfavored groups.
 - **External-prohibition safeguards:** where a foreign legal order threatens a covered sentient for a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, both the diplomatic service and the Public Consular and Treaty Office apply the exposure-risk and non-assistance protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
 
+<a id="12-statistical-process-control-in-assemblies"></a>
+### 12. Statistical Process Control in Assemblies
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: each assembly tracks over time whether it does what this Constitution requires of it on time, without ranking its members.*
+
+Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Duties on time:** duties with a deadline that this Constitution gives an assembly, met late or missed;
+- **Emergencies:** how often emergencies are declared and renewed, and how long they last, under §8 (*Emergencies*); and
+- **Members' pay:** errors in members' pay under §10 (*Members' Pay*).
+
+**Not a ranking of members:** no measure under this section ranks, rewards, or blames an individual member, and how members vote is never a measure.
+
 ---
 
 **Previous file:** [subcore_17.040_forum_record_retention_custody.md](subcore_17.040_forum_record_retention_custody.md)

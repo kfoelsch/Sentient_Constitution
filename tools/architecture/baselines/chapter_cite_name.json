@@ -1359,6 +1359,10 @@
       "snippet": "Chapter Fourteen | - **Sexual exploitation (fully proscribed):** The following conduct remains fully subject to **criminal** and **correcti"
     },
     {
+      "key": "core_04.010_rights_part_b.md::3cc4333a550f",
+      "snippet": "Chapter Three | This ownership remains subject to the constraints of this Article, **[Subcore 4-A — Data Types](subcore_04.010_data_type"
+    },
+    {
       "key": "core_04.010_rights_part_b.md::43084bca11d3",
       "snippet": "Chapter Twenty-Four | - Clinical and operational procedure is left to adopted implementation text under [Chapter Twenty-Four](core_24.000_inco"
     },
@@ -1513,10 +1517,6 @@
     {
       "key": "core_04.010_rights_part_b.md::bfc00b1cf53c",
       "snippet": "Chapter Four | - any other Chapter Four protection."
-    },
-    {
-      "key": "core_04.010_rights_part_b.md::bfcccc93dffd",
-      "snippet": "Chapter Three | This ownership remains subject to the constraints of this Article, **[Subcore 4-A — Data Types](subcore_04.070_data_type"
     },
     {
       "key": "core_04.010_rights_part_b.md::c483a20d2ce9",
@@ -7931,10 +7931,6 @@
       "snippet": "Chapter Three | - The order of the work is stated in [Subcore 8-D §3.2 Supervisory Sequence](../subcore_08.040_system_alignment_certific"
     },
     {
-      "key": "definitions/system_certification.md::2de886c6499f",
-      "snippet": "Chapter Three | - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/"
-    },
-    {
       "key": "definitions/system_certification.md::37dd4c35256e",
       "snippet": "Chapter Three | - The one-System case is stated in [Subcore 9-B §2.1 Who Is Certified](../subcore_09.020_institutional_alignment_certifi"
     },
@@ -8021,6 +8017,10 @@
     {
       "key": "definitions/system_certification.md::e0d95c0542af",
       "snippet": "Chapter Three | - The gate that must be satisfied before a go-live, the notice interval, and the verification of certification condition"
+    },
+    {
+      "key": "definitions/system_certification.md::e5b756f8aaf5",
+      "snippet": "Chapter Three | - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/"
     },
     {
       "key": "definitions/system_certification.md::ede834567fb7",
@@ -8367,143 +8367,135 @@
       "snippet": "Chapter Eight | - It hands those rules to Chapter Eight and Chapter Nine, where System Alignment Certification and Institutional Alignme"
     },
     {
-      "key": "subcore_04.070_data_types.md::08fbde037a70",
+      "key": "subcore_04.010_data_types.md::08fbde037a70",
       "snippet": "Chapter Two | - Chapter Two principles: [§12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation."
     },
     {
-      "key": "subcore_04.070_data_types.md::2384686f13f4",
+      "key": "subcore_04.010_data_types.md::2384686f13f4",
       "snippet": "Chapter Four | > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is "
     },
     {
-      "key": "subcore_04.070_data_types.md::9aa69e168fa6",
+      "key": "subcore_04.010_data_types.md::9aa69e168fa6",
       "snippet": "Chapters Two | - Those dependencies must not bypass, defer, or dilute the protections and constraints established in Sentient Constitut"
     },
     {
-      "key": "subcore_04.070_data_types.md::d34ac017b807",
+      "key": "subcore_04.010_data_types.md::d34ac017b807",
       "snippet": "Chapter Four | **Sentient Constitution Chapter Four** (Articles **I**–**XXXIII**, presented in **Chapter Four Parts A–F**) states Found"
     },
     {
-      "key": "subcore_04.070_data_types.md::feb949538871",
+      "key": "subcore_04.010_data_types.md::feb949538871",
       "snippet": "Chapter Four | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
-      "key": "subcore_04.072_data_governance_and_control.md::2384686f13f4",
+      "key": "subcore_04.020_data_governance_and_control.md::2384686f13f4",
       "snippet": "Chapter Four | > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is "
     },
     {
-      "key": "subcore_04.072_data_governance_and_control.md::26304782393e",
+      "key": "subcore_04.020_data_governance_and_control.md::26304782393e",
       "snippet": "Chapter Twenty-Four | It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article V"
     },
     {
-      "key": "subcore_04.072_data_governance_and_control.md::8c457815c076",
+      "key": "subcore_04.020_data_governance_and_control.md::8c457815c076",
       "snippet": "Chapter Four | - **attributable** to identifiable systems, agents, or sentients (**Chapter Four, **Article VII** (*Self-Ownership*)** —"
     },
     {
-      "key": "subcore_04.072_data_governance_and_control.md::f54c322ed40c",
+      "key": "subcore_04.020_data_governance_and_control.md::f54c322ed40c",
       "snippet": "Chapter Four | It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article V"
     },
     {
-      "key": "subcore_04.072_data_governance_and_control.md::feb949538871",
+      "key": "subcore_04.020_data_governance_and_control.md::feb949538871",
       "snippet": "Chapter Four | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
-      "key": "subcore_04.074_data_types_open_and_audit.md::1343feb95e64",
-      "snippet": "Chapter Eight | - Topic routing (mandatory read-with): [§10](subcore_04.072_data_governance_and_control.md#10-type-o-baseline-for-class-"
-    },
-    {
-      "key": "subcore_04.074_data_types_open_and_audit.md::2384686f13f4",
+      "key": "subcore_04.030_data_types_open_and_audit.md::2384686f13f4",
       "snippet": "Chapter Four | > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is "
     },
     {
-      "key": "subcore_04.074_data_types_open_and_audit.md::28f75a21c90b",
-      "snippet": "Chapter Four | **Privacy link.** The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-le"
-    },
-    {
-      "key": "subcore_04.074_data_types_open_and_audit.md::cce49caef32d",
-      "snippet": "Chapter Three | **Privacy link.** The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-le"
-    },
-    {
-      "key": "subcore_04.074_data_types_open_and_audit.md::dd16599c8639",
+      "key": "subcore_04.030_data_types_open_and_audit.md::dd16599c8639",
       "snippet": "Chapter Three | **Definition:** Data released or required to be released as [Public Oversight Baseline Disclosure](definitions/transpare"
     },
     {
-      "key": "subcore_04.074_data_types_open_and_audit.md::feb949538871",
+      "key": "subcore_04.030_data_types_open_and_audit.md::e12b157f7d74",
+      "snippet": "Chapter Eight | - Topic routing (mandatory read-with): [Subcore 4-B §6](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-"
+    },
+    {
+      "key": "subcore_04.030_data_types_open_and_audit.md::feb949538871",
       "snippet": "Chapter Four | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
-      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::1e2e51412d00",
+      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::1e2e51412d00",
       "snippet": "Chapter Twenty-Four | - Read with: **Article VII-B** (*Self-Ownership of Mind*); **CJS-3.125 §12** (*burden-of-justification and constraint te"
     },
     {
-      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::2384686f13f4",
+      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::2384686f13f4",
       "snippet": "Chapter Four | > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is "
     },
     {
-      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::feb949538871",
+      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::feb949538871",
       "snippet": "Chapter Four | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
-      "key": "subcore_04.078_data_types_creative_works_and_grants.md::2384686f13f4",
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::2384686f13f4",
       "snippet": "Chapter Four | > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is "
     },
     {
-      "key": "subcore_04.078_data_types_creative_works_and_grants.md::bb4e24615e4f",
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::bb4e24615e4f",
       "snippet": "Chapter Twenty-Four | **Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made"
     },
     {
-      "key": "subcore_04.078_data_types_creative_works_and_grants.md::feb949538871",
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::feb949538871",
       "snippet": "Chapter Four | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::09c201b190c8",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::09c201b190c8",
       "snippet": "Chapter Fourteen | - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::2384686f13f4",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::2384686f13f4",
       "snippet": "Chapter Four | > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is "
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::330fc08fbb6b",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::330fc08fbb6b",
       "snippet": "Chapter Fourteen | - **When:** A verified trigger finding that may meet the [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_desig"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::743209e6465c",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::743209e6465c",
       "snippet": "Chapter Two | - Chapter Two principles:"
     },
     {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::feb949538871",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::feb949538871",
       "snippet": "Chapter Four | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::1724718d0dba",
+      "key": "subcore_04.070_adoption_transition_architecture.md::1724718d0dba",
       "snippet": "Chapter Six | - **Constitutional design from inception:** newly built public institutions must meet Chapter Six separation-of-duties f"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::4b06e9667d98",
+      "key": "subcore_04.070_adoption_transition_architecture.md::4b06e9667d98",
       "snippet": "Chapter Seven | - **Constitutional design from inception:** newly built public institutions must meet Chapter Six separation-of-duties f"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::69ffe486f9f6",
+      "key": "subcore_04.070_adoption_transition_architecture.md::69ffe486f9f6",
       "snippet": "Chapter Nine | - **institutions:** each migrating institution adopts a compliant Institutional Charter and enters certification review "
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::743209e6465c",
+      "key": "subcore_04.070_adoption_transition_architecture.md::743209e6465c",
       "snippet": "Chapter Two | - Chapter Two principles:"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::81e498d78b59",
+      "key": "subcore_04.070_adoption_transition_architecture.md::81e498d78b59",
       "snippet": "Chapter Eight | - **systems:** each migrating system enters compliance review and System Alignment Certification under Chapter Eight."
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::d2a93e52d636",
+      "key": "subcore_04.070_adoption_transition_architecture.md::d2a93e52d636",
       "snippet": "Chapter Fourteen | - Each complaint is recorded with its date, subject, and outcome, and counted in the ledger. Complaints the existing cha"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::d9a83ac516d2",
+      "key": "subcore_04.070_adoption_transition_architecture.md::d9a83ac516d2",
       "snippet": "Chapter Seven | - forum panelists and Chapter Seven office staff;"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::feb949538871",
+      "key": "subcore_04.070_adoption_transition_architecture.md::feb949538871",
       "snippet": "Chapter Four | > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file atta"
     },
     {
@@ -10147,6 +10139,10 @@
       "snippet": "Chapter Twenty-Two | - Not covered: the adoption documents themselves. **Chapter Twenty-Two** sets the validity rules for those."
     },
     {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::6bc43e71bba6",
+      "snippet": "Chapter Twenty-Four | - Implementation context: adopted **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and "
+    },
+    {
       "key": "subcore_14.010_misconduct_pattern_applications.md::6c14860cf770",
       "snippet": "Chapter Four | - Rights-Floor implementation under **Chapter Four**;"
     },
@@ -10217,10 +10213,6 @@
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::a654c9f7b1e6#3",
       "snippet": "Chapter Fourteen | **Purpose:** Subcore 14-A answers a practical question that follows from [Chapter Fourteen](core_14.000_misconduct_desig"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::a89c1db46952",
-      "snippet": "Chapter Twenty-Four | - Implementation context: adopted **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and "
     },
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::ae9ea511a4eb",

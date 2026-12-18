@@ -33,7 +33,7 @@ class DataTypeDescriptionTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'core_01.000_constitutional_map.md').write_text('Type I: Identity and Attribution Data\n')
-            (root / 'subcore_04.070_data_types.md').write_text('#### 12.1 Type I: Personal Data\n')
+            (root / 'subcore_04.010_data_types.md').write_text('#### 12.1 Type I: Personal Data\n')
             (root / 'corpus_systems').mkdir()
             (root / 'corpus_systems' / 'cs_04.305_information_types_and_handling.md').write_text('Personal content is typed H, I, or N.\n')
             result = subprocess.run([sys.executable, str(Path(__file__).with_name('data_type_description_audit.py')), '--root', str(root)], capture_output=True, text=True)
@@ -86,7 +86,7 @@ class DataTypeDescriptionTests(unittest.TestCase):
     def test_guide_diagram_is_scanned_by_command(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / 'subcore_04.070_data_types.md').write_text('#### 12.1 Type E: Emergency\n#### 12.2 Type K: Key\n- **Public K** — open\n- **Private K** — restricted\n')
+            (root / 'subcore_04.010_data_types.md').write_text('#### 12.1 Type E: Emergency\n#### 12.2 Type K: Key\n- **Public K** — open\n- **Private K** — restricted\n')
             (root / 'guides').mkdir()
             (root / 'guides' / 'overview.md').write_text('```mermaid\nsubgraph TypeGrid[" "]\nE["Type E"]\nKP["Public K"]\nend\n```\n')
             result = subprocess.run([sys.executable, str(Path(__file__).with_name('data_type_description_audit.py')), '--root', str(root)], capture_output=True, text=True)

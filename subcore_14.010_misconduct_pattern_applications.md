@@ -406,7 +406,7 @@ Evaluators assess these patterns as follows:
       - **Chapter Three**.
 - **Rights and implementation context:**
   - Rights and verification: [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) and [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) in **Chapter Four**. These supply Rights Floors and verification discipline without relocating designation review.
-  - Implementation context: adopted **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and institutional implementation under **Chapter Twenty-Four** where materially relevant.
+  - Implementation context: adopted **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and institutional implementation under **Chapter Twenty-Four** where materially relevant.
 
 </details>
 
@@ -472,7 +472,7 @@ The following are non-exhaustive examples of in-scope means:
 **Operational response** remains governed by those documents and adopted owner layers, including:
 - Rights-Floor implementation under **Chapter Four**;
 - **Article XVIII** (*Audit, Transparency, and Independent Verification*) verification and auditability discipline;
-- **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** handling where designated; and
+- **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** handling where designated; and
 - institutional governance under **Chapter Twenty-Four**.
 
 This subsection states when such conduct may implicate final ACMD under this file; it does not relocate operational rules to this file.

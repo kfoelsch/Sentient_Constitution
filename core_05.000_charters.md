@@ -503,7 +503,7 @@ A System Charter states, in plain language that affected sentients and auditors 
     - **Never a gate on forming:** a missing or weak plan is a missing item to log and correct, and it does not stop the Chartered Party from forming or publishing.
     - **In place before operations:** an Institution has its plan in place before it begins to exercise material authority over others, and in Class A, B, or C waits for a finding of readiness. A plan found missing or not reasonable, after notice and a hearing, must be fixed by a deadline, and a plan left unfixed is grounds for dissolution ([Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)).
 
-13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to its current [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record) or the current public view of that System Data Types Record. The System Data Types Record remains independently maintained and auditable under [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types). Disclosure and protected information follow **CS-4.305 §8.2** (*Disclose the System Data Types Record*); a public view does not replace the underlying System Data Types Record.
+13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to its current [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record) or the current public view of that System Data Types Record. The System Data Types Record remains independently maintained and auditable under [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*). Disclosure and protected information follow **CS-4.305 §8.2** (*Disclose the System Data Types Record*); a public view does not replace the underlying System Data Types Record.
 
 <a id="52-charter-pointers"></a>
 #### 5.2 Charter Pointers
@@ -517,7 +517,7 @@ An Institutional Charter states items 1 to 12 of [§5.1 What a System Charter St
 
 - **The System Charters:** Every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a Charter Pointer that resolves to the current published version.
 - **The portfolio rationale:** Why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share. A System with no stated reason is a missing item.
-- **Beneficial owners and controlling entities:** The real sentients who own or control the Institution above a published materiality threshold, every parent, subsidiary, or affiliate inside its [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line), and its key principals, kept current whenever control changes. Shell layers, nominees, or intermediaries never excuse omitting who actually owns or controls the Institution; omitting them is a missing item and, where deliberate, an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
+- **Beneficial owners and controlling entities:** The real sentients who own or control the Institution above a published materiality threshold, every parent, subsidiary, or affiliate inside its [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line), and its key principals, kept current whenever control changes. Shell layers, nominees, or intermediaries never excuse omitting who actually owns or controls the Institution; omitting them is a missing item and, where deliberate, an integrity trigger under [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
 
 **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) may require more and sets the formation template, but it may not drop an item above.
 
@@ -1154,6 +1154,6 @@ Every version of a System Charter or Institutional Charter is dated and kept. Th
 
 ---
 
-**Previous file:** [subcore_04.090_adoption_transition_architecture.md](subcore_04.090_adoption_transition_architecture.md)
+**Previous file:** [subcore_04.070_adoption_transition_architecture.md](subcore_04.070_adoption_transition_architecture.md)
 
 **Next file:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md)

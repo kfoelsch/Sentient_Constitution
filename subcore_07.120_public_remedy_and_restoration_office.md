@@ -157,7 +157,7 @@ To carry out [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.0
     - **Bridge:** the office may advance urgent bridge redress from a published public remediation reserve; and
     - **Recovery:** it refers recovery claims against successors, estates, receivers, or transferees under **Chapter Thirteen §5.1** (*Remediation Capacity and Funding*).
 - **Keeping it safe and on time:**
-  - **Survivor-safe delivery:** in cases involving domestic violence, coercive control, or violence risk, delivery and contact follow [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*), keeping survivor locations, accounts, and protective details strictly shielded from the liable party.
+  - **Survivor-safe delivery:** apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) during intake, contact, and remedy delivery. In cases involving domestic violence, coercive control, or violence risk, keep survivor locations, accounts, and protective details strictly shielded from the liable party under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
   - **Default escalation:** where a liable party misses a milestone, conceals assets, or attempts evasion through restructuring, the office documents the default and refers it to the supervising forum and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) processes.
 
 <a id="5-restoration-reassessment-intake-and-staged-re-entry-administration"></a>
@@ -267,7 +267,7 @@ The offices are equals, and none is under another:
 - **Chapter Seventeen forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
 - **The Public Safety Office and Chapter Nineteen enforcement:** [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) and [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) bodies handle protective and coercive compliance. This office refers verified defaults to them and shares no budget or decision-makers with them.
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) audits this office's escrow accounts, insolvency-bridge reserves, parity calculations, and backlog reports, without directing individual case files.
-- **Reports of evasion, capture, or underfunding:** a report of hidden evasion or capture of a remedy system is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger), and goes to the investigating seat under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off). Underfunding goes through the parity alert of §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
+- **Reports of evasion, capture, or underfunding:** a report of hidden evasion or capture of a remedy system is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger), and goes to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off). Underfunding goes through the parity alert of §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
 
 <a id="9-records-track-record-audit-and-challenge"></a>
 ### 9. Records, Track Record, Audit, and Challenge
@@ -289,7 +289,7 @@ The office keeps its performance open, guards personal and survivor privacy, and
 - **Open to the public:**
   - **Public reporting with privacy floors:**
     - **Open:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable.
-    - **Protected:** individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
+    - **Protected:** individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
   - **Track record:** in each yearly report, the office publishes:
     - its milestone compliance against [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
     - the share of ordered remedies verified delivered on time, and reassessment intake wait times; and
@@ -301,6 +301,28 @@ The office keeps its performance open, guards personal and survivor privacy, and
     - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 - **Small adopters:**
   - **Scaling:** a small adopter may share or use a federated Public Remedy and Restoration Office under Chapter Seven §3 (*Scaling*), without reducing its parity-funding floor, survivor-privacy safeguards, or a sentient's route to challenge.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks over time whether ordered remedies actually reach harmed sentients, and how long that takes.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Remedy delivered:** time from an order to a remedy delivered in full, and remedies delivered short or not at all.
+- **Restoration support:** time to verify completion for restoration and staged re-entry.
+- **Backlog:** matters waiting, by kind and age, read with the reporting under §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
+
+**Survivor privacy:** measures about survivors are published only as non-identifying totals.
 
 ---
 

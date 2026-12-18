@@ -88,7 +88,7 @@ git mv core_04.015_rights_part_c.md core_04.020_rights_part_c.md
 - **`core_04.010_rights_part_b.md`:** Update `six parts` → `seven parts`; footer `**Next file:** [core_04.020_rights_part_c.md](core_04.020_rights_part_c.md)`.
 - **`core_04.020_rights_part_c.md`:** Update `six parts` → `seven parts`; footer `**Next file:** [core_04.030_rights_part_d.md](core_04.030_rights_part_d.md)`.
 - **`core_04.050_rights_part_f.md`:** Re-letter all Part headers/metadata from **Part E** to **Part F** (`sixth of the seven parts of Chapter Four`); footer `**Next file:** [core_04.060_rights_part_g.md](core_04.060_rights_part_g.md)`.
-- **`core_04.060_rights_part_g.md`:** Re-letter all Part headers/metadata from **Part F** to **Part G** (`seventh of the seven parts of Chapter Four`); footer `**Next file:** [subcore_04.070_data_types.md](subcore_04.070_data_types.md)` (verify exact next-file chain in `tools/footer_audit.py`).
+- **`core_04.060_rights_part_g.md`:** Re-letter all Part headers/metadata from **Part F** to **Part G** (`seventh of the seven parts of Chapter Four`); footer `**Next file:** [subcore_04.070_data_types.md](subcore_04.010_data_types.md)` (verify exact next-file chain in `tools/footer_audit.py`).
 - **`subcore_04.070_data_types.md` & `subcore_04.080_integrity_triggers_enforcement.md`:** Verify `**Next file:**` footers match `tools/footer_audit.py`.
 
 ### Step 4 — Corpus-wide link & filename rewrite (single-pass simultaneous replacement)

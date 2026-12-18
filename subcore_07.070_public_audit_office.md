@@ -149,8 +149,9 @@ The office verifies these figures:
   - **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay);
   - **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Subcore 7-N §4 Public Pay Schedule](subcore_07.140_public_compensation_office.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
 - **Certification and disclosures:**
-  - **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
-  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
+  - **Certification and readiness figures,** where a forum or an affected sentient challenges them;
+  - **Process monitoring:** the statistical method of each Class B process, and the method and figures of each Class A process, under [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires); and
+  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
 
 Implementation text may add figures to the list. It may not remove one.
 
@@ -271,7 +272,7 @@ The office works with the other bodies as follows:
 - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
 - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and funding floors, where a consequence turns on them, and publishes what it finds.
-- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
+- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
 
 <a id="10-records-audit-of-the-auditor-and-challenge"></a>
 ### 10. Records, Audit of the Auditor, and Challenge
@@ -302,6 +303,28 @@ The office works with the other bodies as follows:
 **Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it under Chapter Seven §3 (*Audit and challenge*), before a forum that is not the office and has no stake in the figure. A successful challenge leads to a published correction, and the original stays visible beside it.
 
 **Scaling:** a small adopter may share or use a Public Audit Office under Chapter Seven §3 (*Scaling*), without reducing its independence from the bodies whose figures it checks or a sentient's route to challenge.
+
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the auditor watches its own work over time too, and someone outside it checks the result.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Verification time:** time to verify a figure that triggers a consequence, against the bound in §4 (*What It Verifies*).
+- **Verification errors:** verified figures later found wrong, and the size of the error.
+- **Backlog:** figures waiting for verification, by kind.
+
+**Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §10 (*Records, Audit of the Auditor, and Challenge*) does.
 
 ---
 

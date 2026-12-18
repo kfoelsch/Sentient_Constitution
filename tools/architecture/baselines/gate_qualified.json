@@ -219,10 +219,6 @@
       "snippet": "- Make succession mandatory for roles that gate intervention or audit."
     },
     {
-      "key": "definitions/adoption_and_transition.md::00dc90a6c005",
-      "snippet": "1. an Adoption Charter is published and findable as Public Oversight Baseline Disclosure once the adopter's final gate is passed, and names offices and roles on"
-    },
-    {
       "key": "definitions/adoption_and_transition.md::034cf4c86d55",
       "snippet": "1. the Adoption Transition runs on a published, phased plan whose gates open on published gate criteria met on verified evidence, and not on elapsed time, conve"
     },
@@ -245,14 +241,6 @@
     {
       "key": "definitions/adoption_and_transition.md::8c5c75f194ff",
       "snippet": "- A gate passes with no evidence recorded."
-    },
-    {
-      "key": "definitions/adoption_and_transition.md::f53944c41b30",
-      "snippet": "- **Covers:** The published document of an adopter whose Adoption Transition has ended and whose final gate has been passed. It states:"
-    },
-    {
-      "key": "definitions/adoption_and_transition.md::fe3b4e5e26e8",
-      "snippet": "- **Rule:** Publish the adopter’s post-transition document after the final gate has passed."
     },
     {
       "key": "definitions/community_and_fairness.md::48683507e7d9",
@@ -287,15 +275,15 @@
       "snippet": "- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the Syste"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::46bb273a913a",
+      "key": "subcore_04.070_adoption_transition_architecture.md::46bb273a913a",
       "snippet": "### 3. Overview: The Five Pushes and the Gate Loop"
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::759b4ea999e7",
+      "key": "subcore_04.070_adoption_transition_architecture.md::759b4ea999e7",
       "snippet": "*In plain terms: the five pushes do not run forever. Every phase is checked at a public gate backed by verified ledger data; if something stalls, the plan uses "
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::a39fe3ce4aaf",
+      "key": "subcore_04.070_adoption_transition_architecture.md::a39fe3ce4aaf",
       "snippet": "*In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopte"
     },
     {

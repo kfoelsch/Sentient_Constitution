@@ -429,7 +429,7 @@ The office treats every sponsor and every aim alike:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).
+- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
 
@@ -442,7 +442,7 @@ The office creates and publishes **open decision-making models**: the models, da
 - **What is published and how:**
   - **What is published:**
       - every model the office uses to estimate a policy's effects, costs, and distribution, with its code, documentation, and assumptions;
-      - the input data, as Type O data under [Subcore 4-A §12.3 Type O](subcore_04.074_data_types_open_and_audit.md#123-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications); and
+      - the input data, as Type O data under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); and
       - plain-language guides, and a simple public way to run the main models without programming skills.
   - **Open to all:**
       - everything is published under an open license that lets anyone use, copy, change, and share it, for any lawful purpose, without fee;
@@ -507,6 +507,28 @@ The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](core_07.
 - **Combining:** a small adopter may combine this office with its Public Stewardship Office, as [Subcore 7-C §13](subcore_07.030_public_stewardship_office.md#13-proportional-scaling) allows.
 - **Lighter forms:** a small adopter may use the short-form evaluation for every proposal.
 - **Never scaled down:** every evaluation and review is still published, and the governing authority's duty to respond or explain applies in full.
+
+<a id="12-statistical-process-control"></a>
+### 12. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office checks over time how close its forecasts came to what policies actually did, so that its stated confidence can be trusted.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Forecast accuracy:** the gap between what each evaluation forecast and what the policy measurably did once reviewed.
+- **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
+- **Timeliness:** time from a request to a published evaluation, and from a policy taking effect to its review.
+
+**Bias watched:** forecast errors are also charted by kind of policy and by who is affected, so that errors that always lean one way are found and corrected.
 
 ---
 

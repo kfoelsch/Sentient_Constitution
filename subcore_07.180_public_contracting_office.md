@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-R**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
-> **Read with:** [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*), [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), and [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
+> **Read with:** [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*), [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), and [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
 > **Downstream:** adopted implementation text that sets materiality thresholds, bidding portal rules, scoring templates, beneficial-ownership disclosures, and emergency standby rosters.
 
 </details>
@@ -20,7 +20,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+- Read with: [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 
 </details>
 
@@ -33,7 +33,7 @@
 **Role:** Subcore 7-R is the constitutional owner of **open public bidding rules**, the **public contractor beneficial-ownership and past-performance ledger**, and **standard outcome-based performance incentive templates** for public contracts. Where it sits:
 
 - **The duties it serves:**
-  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) flags procurement capture as a core integrity trigger;
+  - [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) flags procurement capture as a core integrity trigger;
   - [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) requires rewards to track real long-term outcomes rather than short-term proxies; and
   - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) prevents durable vendor concentration and lock-in.
 - **What stays elsewhere:**
@@ -228,7 +228,7 @@ The office works with other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
-- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications).
+- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
 
@@ -236,13 +236,33 @@ The office works with other bodies as follows:
 
 *In plain terms: every solicitation, scoring formula, winning bid, change order, beneficial owner, and quality rating is public; only narrow trade secrets and personal data stay protected; and any bidder or sentient can challenge an unfair award or score.*
 
-**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.074_data_types_open_and_audit.md#12-data-classifications), solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow verified proprietary technical methods submitted in a bid are protected as **Type F** (*Confidential Business and Functional Information*) without ever hiding price, ownership, hazards, or performance outcomes, and any personal data of individual sentients stays **Type I** (*Personal Data*).
+**Records and data types:** under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow verified proprietary technical methods submitted in a bid are protected as **Type F** (*Confidential Business and Functional Information*) without ever hiding price, ownership, hazards, or performance outcomes, and any personal data of individual sentients stays **Type I** (*Personal Data*).
 
 **Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions* and [Subcore 20-A §3.1](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section)) covering total public contracting volume by materiality tier, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, integrity referrals, and the results of independent audits.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, or past-performance rating before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 
 **Scaling:** a small adopter may share a Public Contracting Office and shared contractor performance ledger with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), keeping each adopter's budgets, local participation, and challenge routes intact.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how its contracts actually turn out, so that repeated overruns and unfair bidding show up as patterns.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Contract results:** cost and schedule overruns, and change orders, by contract and contractor.
+- **Bidding:** number of bidders, protests upheld, and time to award.
+- **Ledger accuracy:** entries in the ownership and past-performance ledger later corrected.
 
 ---
 

@@ -3,27 +3,11 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_04.072_data_governance_and_control.md::3975784ea923",
-      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
-    },
-    {
-      "key": "subcore_04.074_data_types_open_and_audit.md::3975784ea923",
-      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
-    },
-    {
-      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::3975784ea923",
-      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
-    },
-    {
-      "key": "subcore_04.078_data_types_creative_works_and_grants.md::3975784ea923",
-      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
-    },
-    {
-      "key": "subcore_04.080_integrity_triggers_enforcement.md::17934328cd2b",
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_04.090_adoption_transition_architecture.md::17934328cd2b",
+      "key": "subcore_04.070_adoption_transition_architecture.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {

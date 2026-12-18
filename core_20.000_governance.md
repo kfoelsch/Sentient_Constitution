@@ -693,6 +693,6 @@ A public function never lapses because the institution that holds it cannot carr
 
 ---
 
-**Previous file:** [subcore_19.040_violence_risk_and_survivor_safeguards.md](subcore_19.040_violence_risk_and_survivor_safeguards.md)
+**Previous file:** [subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md)
 
 **Next file:** [subcore_20.010_governance_disclosure.md](subcore_20.010_governance_disclosure.md)

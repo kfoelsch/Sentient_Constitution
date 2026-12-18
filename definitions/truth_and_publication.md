@@ -398,7 +398,7 @@ See **Anti-Segmentation Principle**.
     - **use it here to ask:** whether publication respects restricted-data rules and the boundary around protected internal states, without reconstructing or exposing protected cognitive or emotional states.
 
     **Primary assessment:** publication must not bypass:
-    - [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including **Type N** handling;
+    - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including **Type N** handling;
     - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational); or
     - the [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary).
 <a id="protected-data-and-internal-state-publication-constraint-c"></a>
@@ -508,7 +508,7 @@ See **Anti-Segmentation Principle**.
 
     **Secondary assessment:** assess whether:
     - low-risk findings can be published through a usable route; and
-    - detail that enables an exploit waits until the fix is complete, consistent with **Type S** deferred disclosure under [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*).
+    - detail that enables an exploit waits until the fix is complete, consistent with **Type S** deferred disclosure under [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*).
 <a id="security-sensitive-disclosure-balance-c"></a>
 - **What must hold**
   - **Primary failure:** consistent with Subcores 3-A to 3-C, Chapter Two, [Risk](safety_resilience_emergency.md#defc-s65-risk), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions):

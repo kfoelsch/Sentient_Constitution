@@ -167,7 +167,7 @@ See **Anti-Segmentation Principle**.
         - comprehensibility stewardship.
 
         The obligation stands whether or not every sentient uses every path.
-      - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
+      - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A](../subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
       - **What the access supports:**
         - the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
         - the **oversight** leg — auditing under [Auditability](transparency_and_audit.md#defo11-auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) is one especially large process among sibling audit modes.
@@ -252,9 +252,9 @@ See **Anti-Segmentation Principle**.
         - retention of competence.
       - **Tetrad:** Carries the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs through institutional learning that keeps competence, feedback, and scrutiny pathways live rather than static.
       - **Measured monitoring:** Where materially relevant behavior supports **repeated, comparable measurement** under [Verifiability](transparency_and_audit.md#defo18-verifiability) read with [Auditability](transparency_and_audit.md#defo11-auditability):
-        - **structured monitoring of variation over time** is one proportionate way to implement those feedback loops;
-        - that monitoring must be paired with **documented investigation and correction** when indicators warrant; and
-        - **statistical process control** is a well-known implementation pattern for that discipline, not a universal requirement.
+        - **statistical process control** implements those feedback loops by watching variation over time;
+        - that monitoring is paired with **documented investigation and correction** when indicators warrant; and
+        - its depth scales with the risk the process puts on others, under [Subcore 2-A](../subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) (*Process Monitoring and Statistical Process Control*).
       - **Scale and presentation:** The discipline is scaled to:
         - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
         - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
@@ -263,11 +263,11 @@ See **Anti-Segmentation Principle**.
         - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden) —
 
         and is presented in **sentient-understandable** form where this chapter and **Chapter Four** assign comprehension or transparency duties, read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
-    - **Not a defense:** A single monitoring method, including statistical process control, is not universally required.
+    - **Not a defense:** Monitoring at a lower depth than the process's class requires under **Subcore 2-A**, or monitoring that flags indicators without investigation and correction.
   - **Out of scope:**
     - community understanding of how shared systems operate — that sits under [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding);
     - the duty of materially influential actors to govern strategy, incentives, and long-horizon consequences — that sits under [Strategic Stewardship Obligation](stewardship_and_trust.md#defc38-strategic-stewardship-obligation); or
-    - any single monitoring method, including **statistical process control**, as a universal requirement —
+    - the choice of statistical method within a monitoring class, which **Subcore 2-A** leaves to the Operating Party's published method —
     those sit under their own homes or as proportionate implementation choices.
 <a id="institutional-development-constitutional-a"></a>
 - **How to measure and assess**
