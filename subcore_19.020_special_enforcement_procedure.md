@@ -105,7 +105,9 @@ Except against a sentient that is an active safety threat in a standoff under [Â
 - **Protected kinds:** a home, basic food and water, medical needs, the tools a sentient needs to earn a living, and the care of dependents; and
 - **A protected amount:** a floor amount of money, published by the adopter, that is never frozen or seized.
 
-The issuing forum may raise either part for a particular case, but never lower it, except as force level 2 of the force ladder allows in a standoff. Even then, what dependents and other occupants need stays protected. For an institution, the protected minimum is what keeps essential services running for those who rely on them.
+The issuing forum may raise either part for a particular case, but never lower it, except as force level 2 of the force ladder allows in a standoff. Even then, what dependents and other occupants need stays protected.
+
+For any system or institution that provides essential services, the protected minimum is what it needs to keep those services running for everyone who relies on them.
 
 <a id="33-seizure-third-parties-and-return"></a>
 #### 3.3 Seizure, Third Parties, and Return

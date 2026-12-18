@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-17T17:34:33+00:00",
+  "generated_at": "2026-12-18T00:37:37+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2357,27 +2357,27 @@
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {
-      "total_lines": 308,
+      "total_lines": 310,
       "sections": [
-        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":308,"anchor":"#subcore-19-b-special-enforcement-procedure"},
+        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":310,"anchor":"#subcore-19-b-special-enforcement-procedure"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":43,"line_end":76,"anchor":null},
-        {"header":"3. Money, Assets, and Seizure","level":3,"line_start":77,"line_end":136,"anchor":"#3-money-assets-and-seizure"},
+        {"header":"3. Money, Assets, and Seizure","level":3,"line_start":77,"line_end":138,"anchor":"#3-money-assets-and-seizure"},
         {"header":"3.1 Freezes","level":4,"line_start":93,"line_end":100,"anchor":"#31-freezes"},
-        {"header":"3.2 The Protected Minimum","level":4,"line_start":101,"line_end":110,"anchor":"#32-the-protected-minimum"},
-        {"header":"3.3 Seizure, Third Parties, and Return","level":4,"line_start":111,"line_end":128,"anchor":"#33-seizure-third-parties-and-return"},
-        {"header":"3.4 Hidden Assets and Institutions","level":4,"line_start":129,"line_end":136,"anchor":"#34-hidden-assets-and-institutions"},
-        {"header":"4. Potential Violence and Force","level":3,"line_start":137,"line_end":273,"anchor":"#4-potential-violence-and-force"},
-        {"header":"4.1 Who May Use Force","level":4,"line_start":153,"line_end":162,"anchor":"#41-who-may-use-force"},
-        {"header":"4.2 Before Force","level":4,"line_start":163,"line_end":181,"anchor":"#42-before-force"},
-        {"header":"4.3 Limits on Force","level":4,"line_start":182,"line_end":189,"anchor":"#43-limits-on-force"},
-        {"header":"4.4 The Force Ladder","level":4,"line_start":190,"line_end":213,"anchor":"#44-the-force-ladder"},
-        {"header":"4.5 Pace: Active Attack and Standoff","level":4,"line_start":214,"line_end":227,"anchor":"#45-pace-active-attack-and-standoff"},
-        {"header":"4.6 Protecting Life and Others","level":4,"line_start":228,"line_end":237,"anchor":"#46-protecting-life-and-others"},
-        {"header":"4.7 How It Ends","level":4,"line_start":238,"line_end":251,"anchor":"#47-how-it-ends"},
-        {"header":"4.8 When Someone Dies","level":4,"line_start":252,"line_end":265,"anchor":"#48-when-someone-dies"},
-        {"header":"4.9 Record, Review, and Care","level":4,"line_start":266,"line_end":273,"anchor":"#49-record-review-and-care"},
-        {"header":"5. Root-Cause Evaluation","level":3,"line_start":274,"line_end":308,"anchor":"#5-root-cause-evaluation"}
+        {"header":"3.2 The Protected Minimum","level":4,"line_start":101,"line_end":112,"anchor":"#32-the-protected-minimum"},
+        {"header":"3.3 Seizure, Third Parties, and Return","level":4,"line_start":113,"line_end":130,"anchor":"#33-seizure-third-parties-and-return"},
+        {"header":"3.4 Hidden Assets and Institutions","level":4,"line_start":131,"line_end":138,"anchor":"#34-hidden-assets-and-institutions"},
+        {"header":"4. Potential Violence and Force","level":3,"line_start":139,"line_end":275,"anchor":"#4-potential-violence-and-force"},
+        {"header":"4.1 Who May Use Force","level":4,"line_start":155,"line_end":164,"anchor":"#41-who-may-use-force"},
+        {"header":"4.2 Before Force","level":4,"line_start":165,"line_end":183,"anchor":"#42-before-force"},
+        {"header":"4.3 Limits on Force","level":4,"line_start":184,"line_end":191,"anchor":"#43-limits-on-force"},
+        {"header":"4.4 The Force Ladder","level":4,"line_start":192,"line_end":215,"anchor":"#44-the-force-ladder"},
+        {"header":"4.5 Pace: Active Attack and Standoff","level":4,"line_start":216,"line_end":229,"anchor":"#45-pace-active-attack-and-standoff"},
+        {"header":"4.6 Protecting Life and Others","level":4,"line_start":230,"line_end":239,"anchor":"#46-protecting-life-and-others"},
+        {"header":"4.7 How It Ends","level":4,"line_start":240,"line_end":253,"anchor":"#47-how-it-ends"},
+        {"header":"4.8 When Someone Dies","level":4,"line_start":254,"line_end":267,"anchor":"#48-when-someone-dies"},
+        {"header":"4.9 Record, Review, and Care","level":4,"line_start":268,"line_end":275,"anchor":"#49-record-review-and-care"},
+        {"header":"5. Root-Cause Evaluation","level":3,"line_start":276,"line_end":310,"anchor":"#5-root-cause-evaluation"}
       ]
     },
     "subcore_19.030_domestic_violence_and_coercive_control.md": {
