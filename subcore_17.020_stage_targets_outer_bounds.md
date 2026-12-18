@@ -136,6 +136,31 @@ For such matters, systems must separately track:
 - who asserted the restriction (party, holder, forum, or another authority);
 - whether delay from restricted-access process is materially impairing remedy or review.
 
+<a id="5-statistical-process-control-in-forums"></a>
+### 5. Statistical Process Control in Forums
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) (16.000 §6.3); **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
+
+</details>
+
+<br>
+
+*In plain terms: each forum family tracks over time how long matters take against these clocks and how often its decisions hold up, and a problem in a forum family is heard outside it.*
+
+Each forum family applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Time against the clocks:** stage times and whole-matter times against the stage targets and outer bounds of §3 (*Stage Targets and Outer Bounds*), by tier;
+- **Decisions that hold:** decisions reversed or sent back on appeal or secondary review;
+- **Backlog and access:** matters waiting, by tier and age, and sentients who could not file or were wrongly turned away; and
+- **Integrity:** missed disclosures and recusals found after a decision.
+
+**Heard outside the family:** where [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) sends a forum family's results to a forum, that forum is outside the family, under Chapter Sixteen §6.3 (*Cross-Forum Anti-Self-Judging Rule*).
+
+**Reporting:** how results are reported stays in **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
+
 ---
 
 **Previous file:** [subcore_17.010_shared_technical_standards.md](subcore_17.010_shared_technical_standards.md)

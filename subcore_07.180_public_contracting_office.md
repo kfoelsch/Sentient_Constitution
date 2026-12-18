@@ -244,6 +244,26 @@ The office works with other bodies as follows:
 
 **Scaling:** a small adopter may share a Public Contracting Office and shared contractor performance ledger with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), keeping each adopter's budgets, local participation, and challenge routes intact.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how its contracts actually turn out, so that repeated overruns and unfair bidding show up as patterns.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Contract results:** cost and schedule overruns, and change orders, by contract and contractor.
+- **Bidding:** number of bidders, protests upheld, and time to award.
+- **Ledger accuracy:** entries in the ownership and past-performance ledger later corrected.
+
 ---
 
 **Previous file:** [subcore_07.170_public_ecology_office.md](subcore_07.170_public_ecology_office.md)

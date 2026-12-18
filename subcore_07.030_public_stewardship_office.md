@@ -683,6 +683,26 @@ The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](core_07.
 - **Lighter forms:** a small adopter may publish a shorter outlook and use short-form plans and reports.
 - **Never scaled down:** the risk register, the plans and reports required under §7 (*Stewardship Plans and Progress Reports*), the alignment ratings, and the governing authority's duty to respond apply in full.
 
+<a id="14-statistical-process-control"></a>
+### 14. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office scores its own long-range warnings as they come due, and watches whether its reports and fund decisions arrive on time.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Warnings scored as they come due:** how often its warnings and outlooks proved right, early, late, or wrong.
+- **Reports on time:** required plans, reports, and alignment ratings published late against their published dates.
+- **Fund decisions:** time to decide on Stewardship Fund applications, and awards later found to have been made in error.
+
 ---
 
 **Previous file:** [subcore_07.020_public_policy_office.md](subcore_07.020_public_policy_office.md)

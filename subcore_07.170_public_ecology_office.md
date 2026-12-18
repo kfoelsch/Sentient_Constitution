@@ -268,6 +268,26 @@ The office works with other bodies as follows:
 
 **Scaling:** a small adopter may share a Public Ecology Office or pool its countercyclical reserve across shared watersheds or bioregions with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), keeping each adopter's consultation rights, reserve accounting, and challenge routes intact.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office watches its own monitoring and response over time, so that gaps in watching nature, or slow responses, are found early.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Monitoring coverage:** gaps in ecological monitoring data, by place.
+- **Response time:** time from a threshold signal to protective action.
+- **Restoration results:** restored sites that hold, and those that fail, over time.
+
 ---
 
 **Previous file:** [subcore_07.160_public_infrastructure_office.md](subcore_07.160_public_infrastructure_office.md)

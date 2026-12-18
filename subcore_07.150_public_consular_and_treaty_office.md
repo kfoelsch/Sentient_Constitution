@@ -241,6 +241,26 @@ The office works with other bodies as follows:
 
 **Scaling:** a small polity adopter may share a Public Consular and Treaty Office with other adopters, or use another adopter's office by published agreement, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing consular neutrality, privacy protections, or challenge routes.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how quickly and accurately it issues credentials and helps sentients abroad.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Credentials:** time to issue travel and identity credentials, and credentials issued wrongly or refused wrongly.
+- **Help abroad:** time from a request for consular help to a response, especially in emergencies.
+- **Treaty register:** time from a change in an obligation to its entry in the register.
+
 ---
 
 **Previous file:** [subcore_07.140_public_compensation_office.md](subcore_07.140_public_compensation_office.md)

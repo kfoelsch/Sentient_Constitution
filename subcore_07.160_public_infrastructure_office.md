@@ -271,6 +271,28 @@ The office works with other bodies as follows:
 
 **Scaling:** a small adopter may share a Public Infrastructure Office or pool its countercyclical reserve with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), keeping each adopter's project pipeline, reserve accounting, and challenge routes separate.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office watches the condition of public assets and its own projects over time, so that slow decay and repeated overruns are seen early.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Asset condition:** failures and unplanned outages, by kind of asset.
+- **Maintenance backlog:** maintenance due but not done, by kind and age.
+- **Projects:** cost and schedule variance of each project against its approved plan.
+
+**Safety first:** where an asset's failure could cause irreversible or catastrophic harm, the rule on rare and catastrophic events in [Subcore 2-A §5](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) (*What Each Class Requires*) applies to it.
+
 ---
 
 **Previous file:** [subcore_07.150_public_consular_and_treaty_office.md](subcore_07.150_public_consular_and_treaty_office.md)

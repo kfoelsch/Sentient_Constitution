@@ -247,6 +247,28 @@ The office works with each of the other bodies as follows:
 
 **Scaling:** a small adopter may share or use a Public Safety Office under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections, its separation from the other offices under §3 (*Independence and Placement*), or a sentient's route to challenge.
 
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office that counts what goes wrong everywhere also counts what goes wrong in its own handling of reports.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Report handling:** time from a report to its recording and publication, and reports lost, incomplete, or entered wrongly.
+- **Protecting reporters:** retaliation reported by those who reported a danger, and confidentiality failures.
+- **Data quality:** missing or late data from each field, shown separately.
+
+**Its statistics serve others:** the safety statistics it publishes under §7 (*Safety Statistics*) are among the data other bodies use for their own monitoring under Subcore 2-A.
+
 ---
 
 **Previous file:** [subcore_07.050_public_risk_office.md](subcore_07.050_public_risk_office.md)

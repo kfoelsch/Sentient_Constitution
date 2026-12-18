@@ -344,6 +344,28 @@ The office answers for its own accuracy, and its acts can be contested:
 
 *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies. A small adopter may share an electoral office with other adopters, or use another adopter's office, by published agreement. Even then, each roll is kept separately for each adopter's electorate, every sentient keeps its access to its own entry and its routes to contest, and the post-vote audit is never skipped.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks its own mistakes over time — who was wrongly left off or put on the register, who could not vote easily, and where counts had to be corrected — so that it fixes causes, not just cases.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Register accuracy:** eligible sentients wrongly left off the register and ineligible entries wrongly added, per thousand registrations, and how long each correction takes.
+- **Access to the vote:** sentients who could not vote, or faced long waits, unreachable sites, or inaccessible ballots, per election and place.
+- **Counts and draws:** discrepancies found on recount or audit of a count, and irregularities found in a public draw.
+
+**Reported with its accuracy report:** these results are published with the report under §8 (*Records, Accuracy, and Challenge*).
+
 ---
 
 **Previous file:** [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md)

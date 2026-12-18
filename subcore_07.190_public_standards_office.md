@@ -262,6 +262,26 @@ The office works with other bodies as follows:
 
 **Scaling:** small adopters may share a Public Standards Office, share specialist division panels, or adopt published standards and open reference designs from another compliant adopter's office under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing open access, neutrality, or challenge routes.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how its standards perform in use, and how quickly it fixes them.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Standards in use:** field failures traced to a standard or reference design.
+- **Corrections:** errors found in published standards, and time to correct them.
+- **Timeliness:** time to publish or update a standard after a request.
+
 ---
 
 **Previous file:** [subcore_07.180_public_contracting_office.md](subcore_07.180_public_contracting_office.md)

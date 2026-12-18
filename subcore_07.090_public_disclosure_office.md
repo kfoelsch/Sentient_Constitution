@@ -383,6 +383,26 @@ The office works with the other bodies as follows:
 
 **Scaling:** a small adopter may share or use a Public Disclosure Office under Chapter Seven §3 (*Scaling*), without reducing its independence from those who file with it, the reach of the register across every covered body, or a sentient's route to challenge.
 
+<a id="12-statistical-process-control"></a>
+### 12. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office watches how complete and timely the influence register is, and how often its parts fail to match.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Filing timeliness:** influence records received late from each body.
+- **Reconciliation:** mismatches found between the records of different bodies, and time to resolve them.
+- **Publication:** time from receipt to publication, and privacy incidents.
+
 ---
 
 **Previous file:** [subcore_07.080_public_tax_office.md](subcore_07.080_public_tax_office.md)

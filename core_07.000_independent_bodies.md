@@ -207,6 +207,8 @@ Where an official's decision can be overturned by a phone call, the public gets 
   - **No holdings in what it moves:** its decision-makers and senior staff may not hold or trade individual assets whose price its decisions or releases directly move. They may hold broad funds cleared in advance, and their holdings and trades are disclosed and published.
 - **Gifts and apparent conflicts:** its decision-makers and staff follow the gifts-and-benefits and apparent-conflict floors of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
+**Monitoring its own work:** each Independent Body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own processes. Its governing text has a section that says which processes it watches, and the Public Audit Office verifies its monitoring under Subcore 2-A, except its own, which an independent auditor verifies.
+
 **Forums:** where an Independent Body is a forum family, it judges cases, and this section applies to it as follows:
 
 - **Rulings are reviewed on appeal:** a ruling in a forum case is reviewed through appeal and secondary review under [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*), not through *Challenge* above. *Challenge* covers its other materially binding acts, such as a refusal of entry to its pool, a draw, its seat map, and how it spends its funding;

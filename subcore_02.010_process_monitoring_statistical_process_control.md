@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 2-A** under Chapter Two (*Values and Principles*).
 >
 > **Upstream:** [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
-> **Downstream:** [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity); [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control); [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns).
+> **Downstream:** [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
 
 </details>
 
@@ -14,7 +14,7 @@
 
 ---
 
-Subcore 2-A is the constitutional owner of the **general rules for process monitoring and statistical process control**. Other parts of this Constitution apply these rules to their own processes and may add to them, never subtract from them.
+Subcore 2-A is the constitutional owner of the **general rules for process monitoring and statistical process control**. Each institution this Constitution creates applies them in a section of its own.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -33,6 +33,15 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 **Purpose:** This Subcore makes the learning that [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) requires measurable. It says which processes must be watched over time, how closely, and what follows when their results change.
 
 **Role:** This Subcore sets the floor for every Operating Party. It creates no new power to restrict, inspect, or punish anyone. A monitoring result is a reason to look and to fix, not a finding against anyone.
+
+**Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
+
+- **Independent Bodies:** each Subcore 7-A through 7-S, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*);
+- **Forums:** [Subcore 17-B §5 Statistical Process Control in Forums](subcore_17.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
+- **Assemblies:** [Chapter Eighteen §12 Statistical Process Control in Assemblies](core_18.000_assemblies.md#12-statistical-process-control-in-assemblies); and
+- **Enforcement:** [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.
+
+An institution's section may require more than this Subcore and may set its own measures, tolerances, and clocks. It may not require less.
 
 **Subcore scope:** These rules apply to every **process**, meaning a repeated way of doing a task whose results can be counted or measured over time, run by a System or Institution of Class L or higher under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*) or [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items) (*Institution Class and Evaluation Items*). A Class P Operating Party keeps only the records of its own operations that ordinary care needs, and every Constitutional Constraint still binds it.
 
@@ -171,7 +180,7 @@ The duties are cumulative. Each class carries every duty of the classes below it
 Each reading leads to one of these responses:
 
 - **Ordinary variation:** results within the control limits, with no signal, need no action on their own. Reacting to each as if it were a signal makes the process worse.
-- **Special-cause signal:** the Operating Party investigates, finds the cause, fixes it, and publishes the cause and fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle, or sooner where the domain rule or the harm requires.
+- **Special-cause signal:** the Operating Party investigates, finds the cause, fixes it, and publishes the cause and fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle, or sooner where the institution's own section or the harm requires.
 - **In control but out of tolerance:** the process is steady, but it causes too much harm or too many failures. Nothing went wrong in any one period: the way the process is staffed, funded, designed, or run produces the result. The fix goes to the Operating Party's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 
 **When it becomes a forum matter:** monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:
@@ -219,29 +228,25 @@ The forum finds where the problem lies, whether in staffing, funding, methods, c
   - **Privacy:** measures are published as non-identifying totals. Detail that could identify a sentient or reveal a protected location is combined or withheld.
   - **Understandable:** published results are presented in a form affected sentients can understand, under [**Article XX**](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 
-<a id="8-domain-applications"></a>
-### 8. Domain Applications
+<a id="8-learning-and-competence"></a>
+### 8. Learning and Competence
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: §1 (*Purpose, Role, and Scope*).
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2) (*retention of competence*).
+- Read with: [**Article IV-B**](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
 
 </details>
 
 <br>
 
-*In plain terms: some parts of this Constitution apply these rules to particular work and add rules of their own.*
+*In plain terms: a chart helps only if those who keep it, those who work in the process, and those affected by it can read it. So statistical process control is taught at work and in education.*
 
-These provisions apply this Subcore to particular processes and add to it:
+Statistical process control is learned at every point where it is used:
 
-- **Enforcement:**
-  - **Procedure:** [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control);
-  - **Special enforcement:** [Subcore 19-A §3.5.3](subcore_19.010_special_enforcement.md#353-statistical-process-control-and-independent-checks) (*Statistical Process Control and Independent Checks*), which applies it; and
-  - **Domestic enforcement:** [Subcore 19-C §5.3.3](subcore_19.030_domestic_violence_and_coercive_control.md#533-statistical-process-control-and-correction) (*Statistical Process Control and Correction*), which applies it.
-- **Handovers of public functions:** [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns).
-- **Safety statistics:** [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics).
-
-A domain rule may require more than this Subcore and may set its own measures, tolerances, and clocks. It may not require less.
+- **Those who keep and read the charts:** staff who keep or read control charts for a Class B or Class A process are trained and assessed in statistical process control, including telling common-cause from special-cause variation and not reacting to ordinary variation. Competence is shown by performance in realistic exercises and in the work, not by attendance alone.
+- **Those who work in a process:** staff in a monitored process learn enough to read its charts and to raise a suspected special cause. Raising one in good faith is never held against them.
+- **Everyone:** reading variation over time is a capability that education must build under [**Article IV-B**](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*), so that every sentient can improve their own work and judge the measures used about them.
 
 ---
 

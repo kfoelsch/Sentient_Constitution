@@ -302,6 +302,28 @@ The office keeps its performance open, guards personal and survivor privacy, and
 - **Small adopters:**
   - **Scaling:** a small adopter may share or use a federated Public Remedy and Restoration Office under Chapter Seven §3 (*Scaling*), without reducing its parity-funding floor, survivor-privacy safeguards, or a sentient's route to challenge.
 
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks over time whether ordered remedies actually reach harmed sentients, and how long that takes.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Remedy delivered:** time from an order to a remedy delivered in full, and remedies delivered short or not at all.
+- **Restoration support:** time to verify completion for restoration and staged re-entry.
+- **Backlog:** matters waiting, by kind and age, read with the reporting under §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
+
+**Survivor privacy:** measures about survivors are published only as non-identifying totals.
+
 ---
 
 **Previous file:** [subcore_07.110_public_creation_and_invention_office.md](subcore_07.110_public_creation_and_invention_office.md)

@@ -237,6 +237,32 @@ This section says which steps go to special enforcement under [Subcore 19-A — 
   - **Domestic violence, coercive control, and survivor safeguards:** binding orders involving domestic violence, coercive control, or sentients at risk of violence also follow [Subcore 19-C — Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) and [Subcore 19-D — Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
   - **Safe participation and contact:** apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) across these procedures, including when protection is requested before a binding order.
 
+<a id="9-statistical-process-control-in-enforcement"></a>
+### 9. Statistical Process Control in Enforcement
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control).
+
+</details>
+
+<br>
+
+*In plain terms: every body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.*
+
+Every body named to carry out binding orders under §4 (*Who Carries Out Binding Orders*) applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Completion:** time from a binding order taking effect to its completion, against the clocks of §5 (*Time Limits and Missed Deadlines*), and orders not carried out;
+- **Delivered as found:** steps that went beyond the order under §7 (*Delivered as Found, and No Further*), and steps taken against the wrong party or asset; and
+- **Harm:** injuries, damage, and complaints per step taken, by kind of step.
+
+**Special enforcement adds:**
+
+- **Procedure:** [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control);
+- **Special Enforcement Office:** [Subcore 19-A §3.5.3](subcore_19.010_special_enforcement.md#353-statistical-process-control-and-independent-checks) (*Statistical Process Control and Independent Checks*); and
+- **Domestic Enforcement Office:** [Subcore 19-C §5.3.3](subcore_19.030_domestic_violence_and_coercive_control.md#533-statistical-process-control-and-correction) (*Statistical Process Control and Correction*).
+
 ---
 
 **Previous file:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)

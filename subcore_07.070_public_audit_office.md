@@ -304,6 +304,28 @@ The office works with the other bodies as follows:
 
 **Scaling:** a small adopter may share or use a Public Audit Office under Chapter Seven §3 (*Scaling*), without reducing its independence from the bodies whose figures it checks or a sentient's route to challenge.
 
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the auditor watches its own work over time too, and someone outside it checks the result.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Verification time:** time to verify a figure that triggers a consequence, against the bound in §4 (*What It Verifies*).
+- **Verification errors:** verified figures later found wrong, and the size of the error.
+- **Backlog:** figures waiting for verification, by kind.
+
+**Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §10 (*Records, Audit of the Auditor, and Challenge*) does.
+
 ---
 
 **Previous file:** [subcore_07.060_public_safety_office.md](subcore_07.060_public_safety_office.md)

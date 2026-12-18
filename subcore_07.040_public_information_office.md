@@ -285,6 +285,29 @@ The office keeps its programs, methods, releases, revisions, and reasons for mat
 
 Independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). The office publishes how to report an error or challenge its conduct, considers reports, and records the outcome. A challenge goes to a forum that is not the office and has no stake in the act challenged. A small adopter may share or use an office under Chapter Seven §3 (*Scaling*), without reducing its protections or a sentient's route to challenge.
 
+<a id="8-statistical-process-control"></a>
+### 8. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office that publishes official statistics watches its own figures over time, including how often and how much they have to be corrected.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Revisions:** how often published figures are corrected, and by how much.
+- **Release timeliness:** figures published late against their published calendar.
+- **Census coverage:** estimated undercount and overcount, by place and by group.
+- **Data protection:** incidents that exposed or could have exposed identifiable data.
+
+**Methods kept apart:** the office applies to its own figures the same statistical methods it publishes for others, and does not certify its own monitoring.
+
 ---
 
 **Previous file:** [subcore_07.030_public_stewardship_office.md](subcore_07.030_public_stewardship_office.md)
