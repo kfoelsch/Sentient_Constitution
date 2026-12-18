@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T11:10:14+00:00",
+  "generated_at": "2026-12-18T11:44:57+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -907,9 +907,9 @@
       ]
     },
     "core_22.000_amendment_ratification.md": {
-      "total_lines": 583,
+      "total_lines": 592,
       "sections": [
-        {"header":"CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY","level":1,"line_start":1,"line_end":583,"anchor":null},
+        {"header":"CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY","level":1,"line_start":1,"line_end":592,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":39,"line_end":78,"anchor":null},
         {"header":"2. Why Amendment Procedure Exists","level":3,"line_start":79,"line_end":105,"anchor":"#2-why-amendment-procedure-exists"},
         {"header":"3. Amendment Procedure Requirements","level":3,"line_start":106,"line_end":227,"anchor":"#3-amendment-procedure-requirements"},
@@ -935,14 +935,14 @@
         {"header":"11.1 Effect of an Invalidity Finding","level":4,"line_start":394,"line_end":410,"anchor":"#111-effect-of-an-invalidity-finding"},
         {"header":"11.2 Remediation Plan","level":4,"line_start":411,"line_end":428,"anchor":"#112-remediation-plan"},
         {"header":"11.3 Serious-Misconduct Referral","level":4,"line_start":429,"line_end":453,"anchor":"#113-serious-misconduct-referral"},
-        {"header":"12. Ratification and Adoption","level":3,"line_start":454,"line_end":583,"anchor":null},
+        {"header":"12. Ratification and Adoption","level":3,"line_start":454,"line_end":592,"anchor":null},
         {"header":"12.1 Deliberate Adoption","level":4,"line_start":468,"line_end":494,"anchor":null},
         {"header":"12.2 Adoption Document","level":4,"line_start":495,"line_end":515,"anchor":null},
         {"header":"12.3 Joining by Additional Parties","level":4,"line_start":516,"line_end":530,"anchor":null},
-        {"header":"12.4 Adoption Transition Record and Adoption Charter","level":4,"line_start":531,"line_end":583,"anchor":null},
+        {"header":"12.4 Adoption Transition Record and Adoption Charter","level":4,"line_start":531,"line_end":592,"anchor":null},
         {"header":"12.4.1 Adoption Transition Record","level":5,"line_start":547,"line_end":555,"anchor":"#1241-adoption-transition-record"},
-        {"header":"12.4.2 Adoption Charter","level":5,"line_start":556,"line_end":570,"anchor":"#1242-adoption-charter"},
-        {"header":"12.4.3 Changes, Vacancies, and Review","level":5,"line_start":571,"line_end":583,"anchor":"#1243-changes-vacancies-and-review"}
+        {"header":"12.4.2 Adoption Charter","level":5,"line_start":556,"line_end":579,"anchor":"#1242-adoption-charter"},
+        {"header":"12.4.3 Changes, Vacancies, and Review","level":5,"line_start":580,"line_end":592,"anchor":"#1243-changes-vacancies-and-review"}
       ]
     },
     "core_23.000_expansion_supremacy.md": {
@@ -2594,15 +2594,15 @@
       ]
     },
     "definitions/adoption_and_transition.md": {
-      "total_lines": 372,
+      "total_lines": 382,
       "sections": [
-        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":372,"anchor":"#definitions-adoption-and-transition"},
+        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":382,"anchor":"#definitions-adoption-and-transition"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":29,"line_end":99,"anchor":"#adoption-charter"},
-        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":100,"line_end":158,"anchor":"#adoption-transition"},
-        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":159,"line_end":231,"anchor":"#adoption-transition-record"},
-        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":232,"line_end":298,"anchor":"#adoption-transition-gate"},
-        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":299,"line_end":372,"anchor":"#adoption-transition-gate-criteria"}
+        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":29,"line_end":109,"anchor":"#adoption-charter"},
+        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":110,"line_end":168,"anchor":"#adoption-transition"},
+        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":169,"line_end":241,"anchor":"#adoption-transition-record"},
+        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":242,"line_end":308,"anchor":"#adoption-transition-gate"},
+        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":309,"line_end":382,"anchor":"#adoption-transition-gate-criteria"}
       ]
     },
     "definitions/agency_consent_expression.md": {
@@ -2915,15 +2915,15 @@
       ]
     },
     "definitions/inter_adopter_relations.md": {
-      "total_lines": 284,
+      "total_lines": 287,
       "sections": [
-        {"header":"DEFINITIONS: INTER-ADOPTER RELATIONS","level":1,"line_start":2,"line_end":284,"anchor":"#definitions-inter-adopter-relations"},
+        {"header":"DEFINITIONS: INTER-ADOPTER RELATIONS","level":1,"line_start":2,"line_end":287,"anchor":"#definitions-inter-adopter-relations"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.C-S11 Inter-Adopter Relations","level":3,"line_start":29,"line_end":284,"anchor":"#inter-adopter-relations"},
-        {"header":"Def.C-S11.1 Forum Authority Assignment","level":4,"line_start":55,"line_end":114,"anchor":"#forum-authority-assignment"},
-        {"header":"Def.C-S11.2 Gatekeeper Check","level":4,"line_start":115,"line_end":177,"anchor":"#gatekeeper-check"},
-        {"header":"Def.C-S11.3 Inter-Adopter Standard","level":4,"line_start":178,"line_end":226,"anchor":"#inter-adopter-standard"},
-        {"header":"Def.C-S11.4 Level of Trust","level":4,"line_start":227,"line_end":284,"anchor":"#level-of-trust"}
+        {"header":"Def.C-S11 Inter-Adopter Relations","level":3,"line_start":29,"line_end":287,"anchor":"#inter-adopter-relations"},
+        {"header":"Def.C-S11.1 Forum Authority Assignment","level":4,"line_start":55,"line_end":117,"anchor":"#forum-authority-assignment"},
+        {"header":"Def.C-S11.2 Gatekeeper Check","level":4,"line_start":118,"line_end":180,"anchor":"#gatekeeper-check"},
+        {"header":"Def.C-S11.3 Inter-Adopter Standard","level":4,"line_start":181,"line_end":229,"anchor":"#inter-adopter-standard"},
+        {"header":"Def.C-S11.4 Level of Trust","level":4,"line_start":230,"line_end":287,"anchor":"#level-of-trust"}
       ]
     },
     "definitions/interpretation_and_compliance.md": {

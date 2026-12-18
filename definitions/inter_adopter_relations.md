@@ -83,10 +83,12 @@ This file is the constitutional owner of definitions on **inter-adopter relation
       - the adopter's Technical Forum Domain whose advice on privacy and security, including custody practice, key handling, and audit, reaches that Institutional Forum; and
       - the adopter's Integrity Forum that reviews a decision that departs from that advice.
     - **Rule:** Every forum named belongs to the adopter. The deciding Institutional Forum is never the same seat as the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) for the Standing Records it decides about.
+    - **Shared forums:** A forum the adopter shares with other adopters under [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*) belongs to the adopter only where the published sharing agreement says so. It never decides, advises on, or reviews the level of trust toward an adopter it also serves.
   - **Out of scope:**
     - the routing of other disputes, which [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing) governs;
     - the levels of trust themselves, which are [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust); and
-    - any forum of another adopter, or any forum shared between adopters.
+    - any forum of another adopter; and
+    - a shared forum acting on the level of trust toward an adopter it also serves.
   - This entry gives the Chapter Three (*Foundational Definitions*) meaning only. The duty to name a forum authority assignment, and the rules for deciding and reviewing a level of trust, are in [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) and [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
 <a id="forum-authority-assignment-a"></a>
 - **How to measure and assess**
@@ -97,13 +99,14 @@ This file is the constitutional owner of definitions on **inter-adopter relation
        - the Institutional Forum that decides;
        - the Technical Forum Domain that advises it; and
        - the Integrity Forum that reviews a departure from that advice;
-    2. each forum named belongs to the adopter and actually sits;
+    2. each forum named belongs to the adopter and actually sits, and any shared forum named is the adopter's own under its published sharing agreement;
     3. the deciding Institutional Forum is separate from the record custodian seat for the Standing Records it decides about; and
     4. while the adopter is in its Adoption Transition, the entry is marked provisional, and the Adoption Charter confirms or replaces it at the final Adoption Transition gate.
 <a id="forum-authority-assignment-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - naming a forum of another adopter, or any forum outside the adopter, to decide or review a level of trust; or
+    - naming a forum of another adopter, or any forum outside the adopter, to decide or review a level of trust;
+    - a shared forum deciding, advising on, or reviewing the level of trust toward an adopter it also serves; or
     - naming the record custodian seat as the deciding forum for the Standing Records it keeps.
   - **Secondary failure:** a forum authority assignment that is missing, unpublished, stale, or incomplete, or that names a forum that does not sit.
 
