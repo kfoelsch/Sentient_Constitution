@@ -95,7 +95,9 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - Entries contradict a Charter Role Map.
     - The level of trust extended lacks published reasons.
     - A departure from technical advice lacks written reasons.
-  - **Tertiary failure:** using the level of trust extended to refuse a lawful gatekeeper check, or to widen disclosure beyond [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+  - **Tertiary failure:** misusing a level of trust in either direction:
+    - refusing a gatekeeper check that the level of trust already extended allows, such as a gatekeeper check from an adopter trusted at the query level or above; or
+    - treating a high level of trust as permission to disclose more than [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) allows. A level of trust decides who may ask and what kind of answer is given. It never widens what a gatekeeper check may answer.
 
 ---
 
