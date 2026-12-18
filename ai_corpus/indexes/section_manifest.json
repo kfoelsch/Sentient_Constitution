@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T00:57:41+00:00",
+  "generated_at": "2026-12-18T01:21:34+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1192,9 +1192,9 @@
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
-      "total_lines": 471,
+      "total_lines": 486,
       "sections": [
-        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":471,"anchor":"#subcore-6-a-constitutional-lanes"},
+        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":486,"anchor":"#subcore-6-a-constitutional-lanes"},
         {"header":"1. Constitutional Lanes and Functional Separation","level":3,"line_start":19,"line_end":97,"anchor":null},
         {"header":"1.1 Required Lanes","level":4,"line_start":40,"line_end":53,"anchor":null},
         {"header":"1.2 Separation of Duties on Each Act","level":4,"line_start":54,"line_end":68,"anchor":null},
@@ -1215,10 +1215,11 @@
         {"header":"4.3 Quorum and Exclusion of Compromised Nodes","level":4,"line_start":239,"line_end":251,"anchor":null},
         {"header":"4.4 No Lasting Power","level":4,"line_start":252,"line_end":257,"anchor":null},
         {"header":"5. Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":3,"line_start":258,"line_end":401,"anchor":"#5-seat-catalog--process-role-archetypes-and-operational-boundaries"},
-        {"header":"6. Investigation Roles and Required Separations","level":3,"line_start":402,"line_end":445,"anchor":"#ci-46-seat-advisory"},
+        {"header":"6. Investigation Roles and Required Separations","level":3,"line_start":402,"line_end":460,"anchor":"#ci-46-seat-advisory"},
         {"header":"6.1 Non-Forum Investigative, Security-Support, and Enforcement Roles","level":4,"line_start":423,"line_end":438,"anchor":null},
         {"header":"6.2 Forum and Forum-Adjacent Roles","level":4,"line_start":439,"line_end":445,"anchor":null},
-        {"header":"7. No Self-Investigation","level":3,"line_start":446,"line_end":471,"anchor":null}
+        {"header":"6.3 Separation of Enforcement Offices","level":4,"line_start":446,"line_end":460,"anchor":null},
+        {"header":"7. No Self-Investigation","level":3,"line_start":461,"line_end":486,"anchor":null}
       ]
     },
     "subcore_07.010_electoral_office.md": {
@@ -2335,12 +2336,12 @@
       ]
     },
     "subcore_19.010_special_enforcement.md": {
-      "total_lines": 334,
+      "total_lines": 342,
       "sections": [
-        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":334,"anchor":null},
+        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":342,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Special Enforcement Exists","level":3,"line_start":72,"line_end":111,"anchor":"#2-why-special-enforcement-exists"},
-        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":230,"anchor":"#3-shared-floors"},
+        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":238,"anchor":"#3-shared-floors"},
         {"header":"3.1 Whether to Act","level":4,"line_start":128,"line_end":195,"anchor":"#31-whether-to-act"},
         {"header":"3.1.1 Issuing the Enforcement Record","level":5,"line_start":133,"line_end":142,"anchor":"#311-issuing-the-enforcement-record"},
         {"header":"3.1.2 Acting on the Enforcement Record and Pausing a Step","level":5,"line_start":143,"line_end":156,"anchor":"#312-acting-on-the-enforcement-record-and-pausing-a-step"},
@@ -2350,11 +2351,12 @@
         {"header":"3.1.6 Necessity, Proportion, and the Least Intrusive Step","level":5,"line_start":184,"line_end":190,"anchor":"#316-necessity-proportion-and-the-least-intrusive-step"},
         {"header":"3.1.7 Using Enforcement and Emergency Contacts First","level":5,"line_start":191,"line_end":195,"anchor":"#317-using-enforcement-and-emergency-contacts-first"},
         {"header":"3.2 How to Act","level":4,"line_start":196,"line_end":211,"anchor":"#32-how-to-act"},
-        {"header":"3.3 Checks and Care","level":4,"line_start":212,"line_end":230,"anchor":"#33-checks-and-care"},
-        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":231,"line_end":260,"anchor":"#4-money-assets-and-seizure"},
-        {"header":"5. Potential Violence and Force","level":3,"line_start":261,"line_end":309,"anchor":"#5-potential-violence-and-force"},
-        {"header":"5.1 Enforcement Review Office","level":4,"line_start":300,"line_end":309,"anchor":"#51-enforcement-review-office"},
-        {"header":"6. Root-Cause Evaluation","level":3,"line_start":310,"line_end":334,"anchor":"#6-root-cause-evaluation"}
+        {"header":"3.3 Checks and Care","level":4,"line_start":212,"line_end":229,"anchor":"#33-checks-and-care"},
+        {"header":"3.4 Special Enforcement Office","level":4,"line_start":230,"line_end":238,"anchor":null},
+        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":239,"line_end":268,"anchor":"#4-money-assets-and-seizure"},
+        {"header":"5. Potential Violence and Force","level":3,"line_start":269,"line_end":317,"anchor":"#5-potential-violence-and-force"},
+        {"header":"5.1 Enforcement Review Office","level":4,"line_start":308,"line_end":317,"anchor":"#51-enforcement-review-office"},
+        {"header":"6. Root-Cause Evaluation","level":3,"line_start":318,"line_end":342,"anchor":"#6-root-cause-evaluation"}
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {
@@ -2384,25 +2386,33 @@
       ]
     },
     "subcore_19.030_domestic_violence_and_coercive_control.md": {
-      "total_lines": 167,
+      "total_lines": 216,
       "sections": [
-        {"header":"SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL","level":1,"line_start":1,"line_end":167,"anchor":null},
+        {"header":"SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL","level":1,"line_start":1,"line_end":216,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":74,"anchor":null},
         {"header":"2. Why Domestic Violence and Coercive Control Need a Dedicated Floor","level":3,"line_start":75,"line_end":98,"anchor":null},
         {"header":"3. Pattern Recognition and Bounded Cross-Pathway Review","level":3,"line_start":99,"line_end":119,"anchor":null},
-        {"header":"4. Emergency Protection, Separation Locks, and Safe Exit","level":3,"line_start":120,"line_end":143,"anchor":null},
-        {"header":"5. Enforcement, Escalation, and Institutional Routing","level":3,"line_start":144,"line_end":167,"anchor":null}
+        {"header":"4. Emergency Protection, Separation Locks, and Safe Exit","level":3,"line_start":120,"line_end":162,"anchor":null},
+        {"header":"4.1 Right to Request Protection","level":4,"line_start":133,"line_end":140,"anchor":null},
+        {"header":"4.2 Protective Escort and Safe Relocation","level":4,"line_start":141,"line_end":149,"anchor":null},
+        {"header":"4.3 Protective Orders and Other Safeguards","level":4,"line_start":150,"line_end":162,"anchor":null},
+        {"header":"5. Enforcement, Escalation, and Institutional Routing","level":3,"line_start":163,"line_end":191,"anchor":null},
+        {"header":"5.1 Domestic Enforcement Office","level":4,"line_start":176,"line_end":183,"anchor":null},
+        {"header":"5.2 Carrying Out Protective Orders","level":4,"line_start":184,"line_end":191,"anchor":null},
+        {"header":"6. Enforcement Personnel as Subjects of Allegations","level":3,"line_start":192,"line_end":216,"anchor":null}
       ]
     },
     "subcore_19.040_violence_risk_and_survivor_safeguards.md": {
-      "total_lines": 151,
+      "total_lines": 163,
       "sections": [
-        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":151,"anchor":null},
+        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":163,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":43,"line_end":61,"anchor":null},
         {"header":"2. Why At-Risk Sentients and Survivors Need Explicit Safeguards","level":3,"line_start":62,"line_end":85,"anchor":null},
-        {"header":"3. Immediate Safety and Interim Protection","level":3,"line_start":86,"line_end":104,"anchor":null},
-        {"header":"4. Privacy, Non-Disclosure, and Record Safety","level":3,"line_start":105,"line_end":126,"anchor":null},
-        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":127,"line_end":151,"anchor":null}
+        {"header":"3. Immediate Safety and Interim Protection","level":3,"line_start":86,"line_end":115,"anchor":null},
+        {"header":"3.1 Right to Request Protection","level":4,"line_start":99,"line_end":107,"anchor":null},
+        {"header":"3.2 Interim Protection on Credible Risk","level":4,"line_start":108,"line_end":115,"anchor":null},
+        {"header":"4. Privacy, Non-Disclosure, and Record Safety","level":3,"line_start":116,"line_end":138,"anchor":null},
+        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":139,"line_end":163,"anchor":null}
       ]
     },
     "subcore_20.010_governance_disclosure.md": {
@@ -3776,12 +3786,12 @@
       ]
     },
     "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md": {
-      "total_lines": 107,
+      "total_lines": 113,
       "sections": [
-        {"header":"CI-4.245: Relational Coercive Control, Intimate Power, and Anti-Domination Routing","level":1,"line_start":1,"line_end":107,"anchor":null},
+        {"header":"CI-4.245: Relational Coercive Control, Intimate Power, and Anti-Domination Routing","level":1,"line_start":1,"line_end":113,"anchor":null},
         {"header":"CI-4.245 §1: Purpose, Role, and Scope","level":2,"line_start":48,"line_end":63,"anchor":null},
         {"header":"CI-4.245 §2: Why Coercive-Control Routes Exist","level":2,"line_start":64,"line_end":76,"anchor":null},
-        {"header":"CI-4.245 §3: Institutional Interfaces and Local Duties","level":2,"line_start":77,"line_end":107,"anchor":null}
+        {"header":"CI-4.245 §3: Institutional Interfaces and Local Duties","level":2,"line_start":77,"line_end":113,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md": {

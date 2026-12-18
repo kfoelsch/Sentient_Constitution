@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 19-D** under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) — binding constitutional safeguards for any sentient at credible risk of violence or surviving violence, including domestic abuse, stalking, targeted threats, violent crime, trafficking, and retaliation. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 19-D** under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) — binding constitutional safeguards for any sentient seeking protection from violence, at credible risk of violence, or surviving violence, including domestic abuse, stalking, targeted threats, violent crime, trafficking, and retaliation. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Downstream:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
@@ -38,7 +38,7 @@
 
 <br>
 
-**Subcore 19-D** is the constitutional owner of **binding safety, privacy, and participation safeguards for sentients at credible risk of violence and survivors of violence**.
+**Subcore 19-D** is the constitutional owner of **the right to request protection and the safety, privacy, and participation safeguards for sentients at risk of violence and survivors of violence**.
 
 ### 1. Purpose, Role, and Scope
 <details>
@@ -51,13 +51,13 @@
 
 <br>
 
-*In plain terms: if you are at credible risk of violence or recovering from violence — whether from a partner, a stalker, a criminal threat, trafficking, or retaliation — your safety and privacy come first. Forums and enforcers must act fast to protect you, seal your location and contact details so records never give you away, never force you into face-to-face confrontation, and keep survival essentials and fair remedies reachable.*
+*In plain terms: if you fear violence or are recovering from it — whether from a partner, a stalker, a criminal threat, trafficking, or retaliation — your safety and privacy come first. Forums and enforcers must act fast to protect you, seal your location and contact details so records never give you away, never force you into face-to-face confrontation, and keep survival essentials and fair remedies reachable.*
 
-**Purpose:** **Subcore 19-D** establishes the binding constitutional safeguards for every sentient who faces a credible risk of violence or who is a survivor of violence.
+**Purpose:** **Subcore 19-D** protects every sentient who seeks safety from threatened violence, faces a credible risk of violence, or has survived violence.
 
 **Role:** Where [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*) addresses intimate and household coercive-control dynamics, **Subcore 19-D** covers the broader class of sentients at risk of violence or surviving violence across any setting — including domestic violence, stalking, targeted threats, violent crime, trafficking, and retaliation against protected reporters or witnesses.
 
-**Scope:** Every forum, record custodian, institution, and enforcer acting under **Chapter Nineteen** (*Enforcement*) and **Subcore 19-A** (*Special Enforcement*) is bound by these floors from the moment a credible risk or violent harm is reported through post-proceeding safety and recovery.
+**Subcore scope:** Every forum, record custodian, institution, and enforcer acting under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*) must protect requests from first contact. The safeguards below apply through post-proceeding safety and recovery.
 
 ### 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards
 <details>
@@ -96,6 +96,17 @@ Standard enforcement and Standing Record rules assume two parties who can safely
 
 *In plain terms: immediate safety measures cannot wait for a final ruling, and no one may force a threatened sentient into informal mediation with the party threatening them.*
 
+#### 3.1 Right to Request Protection
+
+Any sentient who believes they face violence may request immediate, voluntary help reaching safety in any setting, regardless of their relationship to the sentient posing the threat.
+
+- **Who responds:** each adopter must provide a confidential route to a qualified protection service and an independent backup. A forum, enforcer, or crisis service receiving a request must connect the sentient safely and immediately. Domestic violence and coercive control go directly to the [Subcore 19-C §5.1 Domestic Enforcement Office](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office).
+- **What is available:** the service must provide voluntary assistance on the terms in [Subcore 19-C §4.1 Right to Request Protection](subcore_19.030_domestic_violence_and_coercive_control.md#41-right-to-request-protection). Escort, relocation, and continued support follow [Subcore 19-C §4.2 Protective Escort and Safe Relocation](subcore_19.030_domestic_violence_and_coercive_control.md#42-protective-escort-and-safe-relocation). No proof or finding of credible risk is required.
+- **Protection from first contact:** privacy, protection against retaliation and penalties, and the bars on forced confrontation and mediation apply immediately. When enforcement personnel are implicated, the service must bypass their office. Outside domestic cases, the service and its independent backup perform the protective duties assigned to the domestic offices in [Subcore 19-C §6 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#6-enforcement-personnel-as-subjects-of-allegations).
+- **Limits:** a request alone establishes no wrongdoing and gives no authority to restrict another sentient.
+
+#### 3.2 Interim Protection on Credible Risk
+
 From the moment a credible risk of violence is reported, these safety floors govern:
 
 - **Safety before final merits:** Where credible evidence indicates an imminent or escalating risk of violence, forums and enforcers must provide timely interim protection — including separation orders, emergency shelter or relocation support, and temporary access restrictions — without waiting for final merits adjudication, subject to prompt review under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
@@ -117,6 +128,7 @@ From the moment a credible risk of violence is reported, these safety floors gov
 
 Every record custodian, forum, and enforcer must enforce these non-disclosure boundaries:
 
+- **Confidential requests:** from first contact, protect the request, messages, pickup point, travel arrangements, and destination. Limit access to unconflicted personnel who need it to provide or oversee protection. Keep these details out of shared dispatch systems, household accounts, notifications, and logs accessible to the sentient posing the threat.
 - **Sealed location and contact data:** A survivor's or at-risk sentient's residential address, shelter location, workplace, routing endpoints, and contact details are protected under **Subcore 4-A** (*Data Types*) and must be sealed from the party posing the threat and from public filings.
 - **Standing Record and public-notice safety:** Under **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) and [Chapter Thirteen §§3.1–3.3](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation, Plain Statement, and Public Notice*):
   - gatekeeper checks and Standing Record access logs must never disclose a survivor's location, contact details, or protective-proceeding details;

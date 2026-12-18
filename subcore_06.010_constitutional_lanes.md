@@ -443,6 +443,21 @@ This subsection sets out the roles of forums and forum-adjacent bodies:
 - **Technical Forums** may set, revise, and review investigative and security standards, including forensic quality, evidentiary sufficiency, expert qualifications, security protocols, testing methods, chain of custody, uncertainty treatment, and standards conformance. They may answer technical questions for ruling, but they must not displace primary-stakes routing or become the merits forum merely because investigative or security standards are involved.
 - **Integrity or independent assurance bodies** monitor independence, conflicts, capture, retaliation, disclosure completeness, provider misconduct, and backup-route activation. They do not become case prosecutors or final merits panels unless another lawful rule independently gives them that role.
 
+#### 6.3 Separation of Enforcement Offices
+
+Each of the following offices must remain outside the other two offices' Material Control Lines:
+
+- [Subcore 19-A §3.4 Special Enforcement Office](subcore_19.010_special_enforcement.md#34-special-enforcement-office) (SEO)
+- [Subcore 19-C §5.1 Domestic Enforcement Office](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office) (DEO)
+- [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) (ERO)
+
+**Required safeguards:**
+
+- **Command and funding:** each office has independent leadership, reporting lines, and protected funding. No office controls another's appointments, resources, or assignments.
+- **Personnel:** the DEO recruits, selects, trains, and supervises its own personnel. It shares no operational staff or dispatch with ordinary enforcement or the SEO. Routine rotation between the DEO and the SEO is prohibited.
+- **Information:** the DEO maintains separate systems, credentials, access controls, and access logs. Ordinary enforcement and SEO personnel cannot search DEO files. Any necessary lawful referral discloses only what an unconflicted recipient needs for the assigned task.
+- **Review and backup:** the ERO investigates conduct independently of both operational offices. Shared regional services must preserve every separation and provide an outside substitute whenever local independence fails.
+
 ### 7. No Self-Investigation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

@@ -227,6 +227,14 @@ Every step is open to notice, challenge, and review, and harm it causes is cared
   - **Review:** the issuing forum may review any step on its own motion, and must review every use of force under [§5 Potential Violence and Force](#5-potential-violence-and-force).
 - **Aftercare:** where a step causes harm, physical, financial, or otherwise, the enforcement body that took it makes sure the harmed sentient is offered care and support, and records what was done.
 
+#### 3.4 Special Enforcement Office
+
+Each adopter must provide a **Special Enforcement Office (SEO)** to carry out or coordinate authorized asset freezes, seizures, and other high-risk enforcement steps, including those involving foreseeable violence. Adopters may share a qualified regional SEO under [Subcore 6-A §6.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#63-separation-of-enforcement-offices).
+
+- **Authority:** the forum names the enforcement body for each binding order. The SEO may act only within its lawful authority and the limits of the order. The rules for immediate danger in [§3.1.3 Immediate Danger](#313-immediate-danger) still apply.
+- **Domestic cases:** the [Subcore 19-C §5.1 Domestic Enforcement Office](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office) retains responsibility. Applying special enforcement safeguards does not transfer command or give the SEO access to protection requests.
+- **Voluntary help:** assistance under [Subcore 19-D §3.1 Right to Request Protection](subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection) is available without a binding order or Enforcement Record. Any coercive step still requires its own lawful basis.
+
 <a id="4-money-assets-and-seizure"></a>
 ### 4. Money, Assets, and Seizure
 <details>
@@ -302,7 +310,7 @@ This section governs any use or threat of physical force, and any carrying out o
 Each adopter must provide an **Enforcement Review Office (ERO)** within the independent investigative service under the Integrity or independent assurance line. Adopters may share a qualified service if it meets the same safeguards for each of them.
 
 - **Independence:** the ERO sits outside the enforcement body's Material Control Line and is separate from charging authorities and the forum deciding the case. If the ERO is implicated or conflicted, an independent substitute takes over under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
-- **Case review:** the ERO reviews every use or threat of force. It investigates every death during enforcement and any death or serious bodily injury caused by enforcement. It also investigates complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement.
+- **Case review:** the ERO reviews every use or threat of force. It investigates every death during enforcement and any death or serious bodily injury caused by enforcement. It also investigates complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement. Its duties extend to allegations under [Subcore 19-C §6 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#6-enforcement-personnel-as-subjects-of-allegations), including conduct outside official duties.
 - **Authority:** the ERO preserves and examines evidence and reports what it found to the appropriate forum. It cannot impose sanctions or decide whether a violation occurred. The issuing forum keeps its own review duties under [§3.3 Checks and Care](#33-checks-and-care).
 - **Prevention:** the ERO publishes findings with privacy protections and refers recurring failures for [§6 Root-Cause Evaluation](#6-root-cause-evaluation).
 
