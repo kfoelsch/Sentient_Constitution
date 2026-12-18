@@ -179,6 +179,7 @@ The responder must establish how the sentient can safely receive help without al
 
 - **Safe contact:** confirm which devices, accounts, channels, and times are safe before replying or sending a notice. If none is safe, arrange another way to communicate without delaying help. A previously safe channel may become unsafe.
 - **Shared access:** check with the sentient for shared accounts, linked devices, location sharing, and recovery contacts. Offer an independent way to communicate and recover access without approval from anyone posing a threat.
+- **Temporary communication devices:** with the sentient's consent, the DEO may provide a temporary (“burner”) device for secure communication independent of shared devices and accounts. The sentient may choose a device disguised as an everyday object. Providing the device gives the DEO no authority to monitor communications or track the sentient.
 - **Safe changes:** before changing credentials, ending shared access, or disabling tracking, explain what alerts or visible changes could result and plan the timing with the sentient. Support independent recovery under [Subcore 4-A §11.1 Identity self-ownership and recoverability](subcore_04.072_data_governance_and_control.md#111-identity-self-ownership-and-recoverability). Never require these changes before providing an escort.
 
 ##### 4.4.2 Access, Disclosure, and Retention
