@@ -83,7 +83,9 @@ class AuditTests(unittest.TestCase):
             (root / EXAMPLE).write_text(f"[back](../{CORE})\n", encoding="utf-8")
             (root / CORE).write_text(core(), encoding="utf-8")
             (root / "core_19.000_other.md").write_text(core(closing=""), encoding="utf-8")
+            (root / "subcore_19.020_other.md").write_text(core(closing=""), encoding="utf-8")
             findings = ela.audit(root, REGISTRY)
+        self.assertTrue(any(f.startswith("subcore_19.020_other.md") and "no closing" in f for f in findings))
         self.assertTrue(any(f.startswith("core_19.000_other.md") and "no closing" in f for f in findings))
 
     def test_dead_anchor_into_example_file_fails(self):

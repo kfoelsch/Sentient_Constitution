@@ -18,6 +18,12 @@ def fix(line: str, heading: bool = False) -> str:
 
 
 class RewriteTests(unittest.TestCase):
+    def test_registry_includes_both_layers_for_system_class(self):
+        files = tool.system_class_files(tool.ROOT)
+        self.assertIn("core_08.000_system_alignment_certification_evaluation.md", files)
+        self.assertIn("subcore_08.020_system_alignment_certification_evaluation.md", files)
+        self.assertNotIn("core_09.000_institutional_alignment_certification_evaluation.md", files)
+
     def test_bare_class_gains_system(self) -> None:
         self.assertEqual(fix("A class decides how deep."), "A system class decides how deep.")
         self.assertEqual(fix("Higher classes need more."), "Higher system classes need more.")

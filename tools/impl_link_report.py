@@ -2,7 +2,7 @@
 """Report which implementation files their core chapter links (report only, never fails).
 
 Each ``corpus_*`` subfile carries ``Core home: NN``. ``tools/architecture/chapter_numbers.json``
-maps that home to its ``core_*`` files, so the report never derives a chapter number from a
+maps that home to its core and subcore files, so the report never derives a chapter number from a
 file name. For every implementation file it records the best status among the core files of
 its home chapter:
 
@@ -88,7 +88,7 @@ def build(root: Path) -> dict:
     chapters = json.loads((root / "tools/architecture/chapter_numbers.json").read_text(encoding="utf-8"))["chapters"]
     core_by_home: dict[str, list[str]] = defaultdict(list)
     for entry in chapters:
-        if entry.get("layer") == "CORE" and entry.get("status") == "active":
+        if entry.get("layer") in {"CORE", "SUBCORE"} and entry.get("status") == "active" and entry["destination_file"].startswith(("core_", "subcore_")):
             core_by_home[entry["core_home"]].append(entry["destination_file"])
     core_info: dict[str, dict] = {}
     for files in core_by_home.values():
@@ -105,7 +105,7 @@ def build(root: Path) -> dict:
                 "text": "\n".join(lines),
             }
     all_core: dict[str, dict] = {}
-    for path in sorted(root.glob("core_*.md")):
+    for path in sorted([*root.glob("core_*.md"), *root.glob("subcore_*.md")]):
         lines = path.read_text(encoding="utf-8").split("\n")
         all_core[path.name] = {"links": links_in(lines), "text": "\n".join(lines)}
     rows = []
@@ -154,11 +154,11 @@ def build(root: Path) -> dict:
 
 def render(data: dict) -> str:
     rows = data["rows"]
-    out = ["# Implementation-file links from core chapters (report only)", ""]
+    out = ["# Implementation-file links from core chapters and subcores (report only)", ""]
     by_home: dict[str, list[dict]] = defaultdict(list)
     for row in rows:
         by_home[row["home"] or "-"].append(row)
-    out += ["| Core home | Files | widget | trace | body only | ID only | none in home chapter | of which named by no core file |", "|---|---|---|---|---|---|---|---|"]
+    out += ["| Core home | Files | widget | trace | body only | ID only | none in home chapter | of which named by no core or subcore file |", "|---|---|---|---|---|---|---|---|"]
     for home in sorted(by_home):
         group = by_home[home]
         count = lambda s: sum(1 for r in group if r["status"] == s)
@@ -166,11 +166,11 @@ def render(data: dict) -> str:
         out.append(f"| {home} | {len(group)} | {count('widget')} | {count('trace')} | {count('body')} | {count('id-only')} | {count('none')} | {orphans} |")
     total = lambda s: sum(1 for r in rows if r["status"] == s)
     orphan_total = sum(1 for r in rows if r["status"] == "none" and not r["elsewhere"])
-    out += ["", f"Totals: {len(rows)} files; widget {total('widget')}, trace {total('trace')}, body only {total('body')}, ID only {total('id-only')}, none in home chapter {total('none')} ({orphan_total} named by no core file).", ""]
+    out += ["", f"Totals: {len(rows)} files; widget {total('widget')}, trace {total('trace')}, body only {total('body')}, ID only {total('id-only')}, none in home chapter {total('none')} ({orphan_total} named by no core or subcore file).", ""]
     sections = (
         ("Named by ID but never linked", lambda r: r["status"] == "id-only"),
-        ("Named by no core file at all", lambda r: r["status"] == "none" and not r["elsewhere"]),
-        ("Not named in the home chapter, but named in other core chapters", lambda r: r["status"] == "none" and r["elsewhere"]),
+        ("Named by no core or subcore file at all", lambda r: r["status"] == "none" and not r["elsewhere"]),
+        ("Not named in the home chapter, but named in other core chapters and subcores", lambda r: r["status"] == "none" and r["elsewhere"]),
         ("Linked, but not in a Trace widget", lambda r: r["status"] == "body"),
     )
     for label, keep in sections:

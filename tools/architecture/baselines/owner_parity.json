@@ -1,0 +1,362 @@
+{
+  "rule": "OWNER-OPENING-01",
+  "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
+  "entries": [
+    {
+      "key": "subcore_04.072_data_governance_and_control.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_04.074_data_types_open_and_audit.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_04.078_data_types_creative_works_and_grants.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_04.090_adoption_transition_architecture.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::5a2c646d7692",
+      "snippet": "the line must start 'Subcore 7-A' for subcore_07.010_electoral_office.md"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::347473f27e75",
+      "snippet": "the line must start 'Subcore 7-B' for subcore_07.020_public_policy_office.md"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::7e4eac50740b",
+      "snippet": "the line must start 'Subcore 7-C' for subcore_07.030_public_stewardship_office.md"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::f63990a8bafa",
+      "snippet": "the line must start 'Subcore 7-D' for subcore_07.040_public_information_office.md"
+    },
+    {
+      "key": "subcore_07.050_public_risk_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.050_public_risk_office.md::2b4dd7536f5e",
+      "snippet": "the line must start 'Subcore 7-E' for subcore_07.050_public_risk_office.md"
+    },
+    {
+      "key": "subcore_07.060_public_safety_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.060_public_safety_office.md::878b080b83be",
+      "snippet": "the line must start 'Subcore 7-F' for subcore_07.060_public_safety_office.md"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::d78fd654d9a4",
+      "snippet": "the line must start 'Subcore 7-G' for subcore_07.070_public_audit_office.md"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::35c63fecfa76",
+      "snippet": "the line must start 'Subcore 7-H' for subcore_07.080_public_tax_office.md"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::f23e584c0242",
+      "snippet": "the line must start 'Subcore 7-I' for subcore_07.090_public_disclosure_office.md"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::332b970b4b30",
+      "snippet": "the line must start 'Subcore 7-J' for subcore_07.100_public_research_evaluation_office.md"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::5f33510c038d",
+      "snippet": "the line must start 'Subcore 7-K' for subcore_07.110_public_creation_and_invention_office.md"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::1df0ea6e5987",
+      "snippet": "the line must start 'Subcore 7-L' for subcore_07.120_public_remedy_and_restoration_office.md"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::a7a23aa7d8e9",
+      "snippet": "the line must start 'Subcore 7-M' for subcore_07.130_public_backup_office.md"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::b03a8326fcf0",
+      "snippet": "the line must start 'Subcore 7-N' for subcore_07.140_public_compensation_office.md"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::02f4e4372076",
+      "snippet": "the line must start 'Subcore 7-O' for subcore_07.150_public_consular_and_treaty_office.md"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::d58dde8392e0",
+      "snippet": "the line must start 'Subcore 7-P' for subcore_07.160_public_infrastructure_office.md"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::cfb5285b2ecf",
+      "snippet": "the line must start 'Subcore 7-Q' for subcore_07.170_public_ecology_office.md"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::c5f60062580e",
+      "snippet": "the line must start 'Subcore 7-R' for subcore_07.180_public_contracting_office.md"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::08b287aa76a3",
+      "snippet": "the line must start 'Subcore 7-S' for subcore_07.190_public_standards_office.md"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::03eac52a1a87",
+      "snippet": "> - **System classification owner:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification), attached to this chapter, owns th"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::13d1cf8ebd93",
+      "snippet": "  - This chapter covers Phase I (Frame) and Phase II (Evaluate), and every evaluation that applies is carried out again at each certification pass."
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::2ab521cb99ee",
+      "snippet": "> **How the two certifications relate.** System Alignment Certification (this chapter) is the certification of a System. Institutional alignment certification ("
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::2b9eed15592d",
+      "snippet": "> For an Institution, the same six phases run through [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::34da5614cc73",
+      "snippet": "System class sets how deeply every evaluation in this chapter is carried out — the whole-system factors in [§4 Whole-System Certification Evaluation](#4-whole-s"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::4c35ae778ada",
+      "snippet": "    S2[[\"Chapter Ten — Standing<br/>records<br/><br/>Outside this chapter\"]]"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::6137ea36b035",
+      "snippet": "The certification interval, and the financial, resource, or special audit that falls at its midpoint, are set by system class in [Chapter Seventeen §5 Timely Re"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::7b7cbdea75cf",
+      "snippet": "  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::cc18bb487224",
+      "snippet": "    S[[\"Chapter Ten — Standing<br/>records<br/><br/>Outside this chapter\"]]"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::cffade43d0dd",
+      "snippet": "> Illustrative **Class A**, **Class B**, and **Class C** profiles — and how system class scales certification depth across this chapter — are in [CS-8.320 §2 Il"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::d66a51570ae4",
+      "snippet": "*In plain terms: this chapter does not set inclusion quotas. It does not pick a fairness formula. Other documents may cover those. So may later additions to the"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::da7b92ceb329",
+      "snippet": "> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 8-B** —"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::fc11afec5bfd",
+      "snippet": "  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_12.020_protective_containment_and_stasis.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::94689946b164",
+      "snippet": "put the owner domain in bold"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_17.010_shared_technical_standards.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_17.030_forum_continuity.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_17.040_forum_record_retention_custody.md::3975784ea923",
+      "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_18.010_taxation.md::24f1308b16ea",
+      "snippet": "the line must start 'Subcore 18-A' for subcore_18.010_taxation.md"
+    },
+    {
+      "key": "subcore_20.010_governance_disclosure.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::86a84c5ba44d",
+      "snippet": "the line must start 'Subcore 20-G' for subcore_20.070_public_function_handover.md"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::163150504482",
+      "snippet": "the line must start 'Subcore 21-A' for subcore_21.010_non_regression_determinations.md"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::17934328cd2b",
+      "snippet": "the owner line must come before the first gloss or section heading "
+    }
+  ]
+}

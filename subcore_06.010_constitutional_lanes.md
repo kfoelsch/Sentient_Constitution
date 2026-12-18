@@ -423,8 +423,14 @@ Where investigative, security-support, or enforcement-adjacent bodies exercise m
 #### 6.1 Non-Forum Investigative, Security-Support, and Enforcement Roles
 This subsection sets out the non-forum investigative, security-support, and enforcement roles:
 
+**Investigation and protection:**
+
 - **Investigators** develop, preserve, analyze, and explain facts. They may recommend referral, closure, remediation, or further lawful process, but they do not decide charges, sanctions, final liability, final constitutional meaning, or final standing effects.
+- **Enforcement Review Office (ERO):** this specialized part of the independent investigative service investigates enforcement conduct under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office). It has the same limits as other investigators.
 - **Independent security-support providers** may protect sentients, evidence, records, facilities, or forum access; assess security risk; advise on stabilization; and support lawful protective measures. They must not become ordinary local enforcement, constitutional enforcement command, detention command, private coercive enforcement, or a way to bypass public authorization and review.
+
+**Enforcement and charging:**
+
 - **Local enforcement** may secure scenes, stabilize emergencies, execute lawful custody or access-control steps, serve process, carry out immediate protection, execute forum orders within local scope, or provide comparable local operational support. It must not have exclusive control over the investigation, especially when local enforcement personnel, detention personnel, security services, charging authorities, alignment enforcement authorities, forums, or closely aligned actors may be subjects, witnesses, or materially interested participants.
 - **Constitutional enforcement** may execute forum orders, preservation duties, Rights-Floor safeguards, system-alignment conditions, institutional-compliance measures, anti-capture remedies, and cross-jurisdiction enforcement steps within lawful scope. Because constitutional enforcement often depends on technical records, audit trails, forensic methods, system controls, and compliance architecture, it must remain especially tied to Technical standards, Integrity oversight, and forum-review safeguards.
 - **Charging authorities** may decide, within lawful scope, whether to bring charges, file civil or public-law claims, take settlement positions, or choose litigation strategy. They must not monopolize the underlying fact-development, suppress independent preservation, or make continued investigation depend on a desired litigation outcome.

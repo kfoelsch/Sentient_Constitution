@@ -73,9 +73,10 @@ class CoreTests(unittest.TestCase):
         self.assertTrue(any("in bold" in f for f in self.check("core_05.000_charters.md", core(b))))
 
     def test_bold_in_list_under_the_line_counts(self):
-        body = "Chapter Nine is the constitutional owner of these parts:\n\n- **Phase III:** review\n\n*In plain terms: x*\n"
+        body = "Subcore 8-D is the constitutional owner of these parts:\n\n- **Phase III:** review\n\n*In plain terms: x*\n"
         name = "subcore_08.040_system_alignment_certification_forum_process_outcomes.md"
         self.assertEqual(self.check(name, core(body)), [])
+        self.assertTrue(self.check(name, core(body.replace("Subcore 8-D", "Chapter Nine"))))
 
     def test_stray_bold_marker_after_chapter_name_fails(self):
         # Leftover from a removed "**Part X**" label: "Chapter Nine**, is the ..."
@@ -218,6 +219,20 @@ class ImplTests(unittest.TestCase):
 
 
 class CorpusTests(unittest.TestCase):
+    def test_subcore_owner_and_self_reference(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "subcore_19.020_demo.md"
+            text = core("Subcore 19-B is the constitutional owner of **special procedure**.\n\n### 1. A\nThis Subcore applies.")
+            path.write_text(text, encoding="utf-8")
+            self.assertEqual(ola.audit(root), [])
+            self.assertTrue(ola.check_core(path.name, text, "19-A"))
+            path.write_text(core("### 1. A\nThis chapter applies."), encoding="utf-8")
+            findings = ola.audit(root)
+            self.assertTrue(any("self-reference" in f for f in findings))
+            self.assertTrue(any("needs a visible" in f for f in findings))
+            self.assertTrue(ola.audit(root, shrink=True))
+
     def test_two_files_claiming_one_id_fail(self):
         root = Path(tempfile.mkdtemp())
         (root / "corpus_systems").mkdir()

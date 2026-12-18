@@ -33,6 +33,9 @@ added versus HEAD. Spots the tool will not decide alone (``class-wide``,
 from __future__ import annotations
 
 import argparse
+import audit_baseline
+import json
+from corpus_paths import binding_corpus_scope
 import pathlib
 import re
 import sys
@@ -42,7 +45,13 @@ from local_markdown_fragment_audit import github_slug
 from fossil_anchor_audit import live_text_files, resolve_link_file
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-DEFAULT_GLOB = "core_09*.md"  # Chapter Eight stack (was core_08*.md before the chapter renumbering)
+def system_class_files(root: pathlib.Path) -> list[str]:
+    """Chapter Eight and its subcores, including all registered parts."""
+    rows = json.loads((root / "tools/architecture/chapter_numbers.json").read_text())["chapters"]
+    return [row["destination_file"] for row in rows
+            if row.get("layer") in {"CORE", "SUBCORE"} and row.get("core_home") == "08"
+            and row.get("status") == "active"]
+
 
 CLASS_RE = re.compile(r"(?<![\w/-])([Cc]lass(?:es)?)(?!\w)")
 HEADING_RE = re.compile(r"^(#{1,6})(\s+)(.*?)\s*$")
@@ -278,27 +287,37 @@ def rename_anchor_ids(text: str, mapping: dict[str, str]) -> tuple[str, int]:
     return ANCHOR_ID_RE.sub(repl, text), count
 
 
-def run_check(root: pathlib.Path, patterns: list[str], changed_only: bool) -> int:
-    files = scope_files(root, patterns)
+def run_check(root: pathlib.Path, patterns: list[str] | None, changed_only: bool,
+              *, shrink: bool = False) -> int:
+    default = patterns is None
+    selected = set(system_class_files(root)) if default else None
+    files = binding_corpus_scope(root) if default else scope_files(root, patterns)
+    added = []
     changed = added_line_numbers(root, set(files)) if changed_only else None
-    total = 0
     for rel in files:
         if changed is not None and rel not in changed:
             continue
         lines = (root / rel).read_text(encoding="utf-8").splitlines()
+        if default and rel not in selected:
+            continue
         for index, old, new, _review in process_lines(lines):
             if new == old:
                 continue
             if changed is not None and (index + 1) not in changed.get(rel, set()):
                 continue
-            print(f"  {rel}:{index + 1}: TERM-SYSTEM-CLASS-01: bare 'class'; say 'system class' "
-                  "(run tools/apply_system_class_term.py to fix)")
-            total += 1
+            added.append((rel, old, f"{rel}:{index + 1}: TERM-SYSTEM-CLASS-01: bare 'class'; say 'system class'"))
+    if default and not changed_only:
+        problems = audit_baseline.check_messages(root, "system_class_term", added, rule="TERM-SYSTEM-CLASS-01", shrink=shrink)
+    else:
+        problems = [msg for _, _, msg in added]
+    for message in problems:
+        print(message)
+    total = len(problems)
     mode = "changed-only" if changed_only else "full"
     if total:
         print(f"FAIL: TERM-SYSTEM-CLASS-01 ({mode}) — {total} line(s) use a bare 'class'.")
         return 1
-    print(f"PASS: TERM-SYSTEM-CLASS-01 ({mode}) — system class is named in full.")
+    print(f"PASS: TERM-SYSTEM-CLASS-01 ({mode}) — no new findings ({len(added)} legacy).")
     return 0
 
 
@@ -379,17 +398,19 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=".", help="Workspace root. Defaults to current directory.")
     parser.add_argument("--files", action="append", default=None,
-                        help=f"Glob under root (repeatable). Defaults to {DEFAULT_GLOB}.")
+                        help="Glob under root (repeatable). Defaults to Chapter Eight and its subcores.")
     parser.add_argument("--check", action="store_true", help="Audit: list bare 'class', write nothing, exit 1 if any.")
     parser.add_argument("--changed-only", action="store_true", help="With --check: only lines added versus HEAD.")
     parser.add_argument("--dry-run", action="store_true", help="Report changes without writing files.")
     parser.add_argument("--show", type=int, default=0, help="With a fix run: print this many before/after samples.")
+    parser.add_argument("--write-baseline", action="store_true")
     args = parser.parse_args()
     root = pathlib.Path(args.root).resolve()
-    patterns = args.files or [DEFAULT_GLOB]
+    if args.write_baseline and (not args.check or args.files or args.changed_only):
+        parser.error("--write-baseline requires an unfiltered --check")
     if args.check:
-        return run_check(root, patterns, args.changed_only)
-    return run_fix(root, patterns, args.dry_run, args.show)
+        return run_check(root, args.files, args.changed_only, shrink=args.write_baseline)
+    return run_fix(root, args.files or system_class_files(root), args.dry_run, args.show)
 
 
 if __name__ == "__main__":

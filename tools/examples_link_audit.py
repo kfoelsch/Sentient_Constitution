@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Audit links from core chapters to their worked-example files (EXAMPLES-LINK-01).
+"""Audit links from core chapters and subcores to their worked-example files (EXAMPLES-LINK-01).
 
 The registry ``tools/architecture/example_files.json`` names each example file and
-the core files it illustrates. For every ``core_*`` file the audit requires:
+the files it illustrates. For every core and subcore file the audit requires:
 
-* a core file the registry lists links to the example file in its Trace widget
+* a file the registry lists links to the example file in its Trace widget
   and in a closing ``*Worked examples`` line placed directly under the footer rule,
   above Previous/Next (a file with no footer keeps the line at the end of the file);
-* the two places agree for every core file, listed or not (a Trace link with no
+* the two places agree for every core or subcore file, listed or not (a Trace link with no
   closing line, or a closing line with no Trace link, fails);
-* each example file links back to every core file it is registered to illustrate;
+* each example file links back to every core or subcore file it is registered to illustrate;
 * every link from any corpus file into an example file lands on a real heading or
   anchor of that file.
 
@@ -164,7 +164,7 @@ def audit(root: Path, registry: dict) -> list[str]:
             required.setdefault(core_name, set()).add(example)
             if core_name not in linked:
                 findings.append(f"{example}: no link back to {core_name}, which it is registered to illustrate")
-    for path in sorted(root.glob("core_*.md")):
+    for path in sorted([*root.glob("core_*.md"), *root.glob("subcore_*.md")]):
         name = path.name
         lines = path.read_text(encoding="utf-8").split("\n")
         trace, outside = split_widgets(lines)

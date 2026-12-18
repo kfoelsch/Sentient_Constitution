@@ -1,18 +1,9 @@
 #!/usr/bin/env python3
-"""Check that every chapter lead file opens with a standard section 1.
+"""Check the standard first section of chapter leads and subcores.
 
-Each core chapter lead file (``core_NN.000_*.md``) except the Preamble must carry,
-as its first numbered section:
-
-- the exact heading ``### 1. Purpose, Role, and Scope``; and
-- inside that section, the three lead-ins ``**Purpose:**``, ``**Role:**`` and
-  ``**Chapter scope:**``, each opening its own line (an anchor tag may come
-  first), in that order.
-
-Exempt: the Preamble, which is not a numbered chapter. Subcore files use their
-own opening and are not checked here.
-
-Rule ID: CHAPTER-S1-PURPOSE-01 (blocking; part of ``make regression``).
+CHAPTER-S1-PURPOSE-01 requires the exact heading followed by visible
+Purpose, Role and Chapter scope (Subcore scope for subcores) in order.
+The Preamble is not a numbered chapter.
 """
 
 from __future__ import annotations
@@ -20,6 +11,7 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -27,17 +19,19 @@ _TOOLS = Path(__file__).resolve().parent
 if str(_TOOLS) not in sys.path:
     sys.path.insert(0, str(_TOOLS))
 
+import audit_baseline  # noqa: E402
+from chapter_s2_why_audit import subcore_continuation_files  # noqa: E402
 from corpus_paths import binding_corpus_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "CHAPTER-S1-PURPOSE-01"
 HEADING = "### 1. Purpose, Role, and Scope"
-LEAD_INS = ("**Purpose:**", "**Role:**", "**Chapter scope:**")
+BASELINE = "chapter_s1_purpose"
 
 EXEMPT = {"core_00.000_preamble.md"}
 LEAD_RE = re.compile(r"^core_\d\d\.000_.+\.md$")
 TOP_RE = re.compile(r"^###\s+(\d+)\.\s+(.+?)\s*$")
-FENCE_RE = re.compile(r"^(```|~~~)")
+FENCE_RE = re.compile(r"^(`{3,}|~{3,})")
 ANCHOR_PREFIX_RE = re.compile(r"^(?:<a id=\"[^\"]*\"></a>)+")
 
 
@@ -48,34 +42,46 @@ class Finding:
     message: str
 
 
-def in_scope(rel_path: str) -> bool:
+def in_scope(rel_path: str, continuations: set[str] | None = None) -> bool:
     name = Path(rel_path).name
-    if name != rel_path or name in EXEMPT:
+    if name != rel_path or name in EXEMPT or (continuations and name in continuations):
         return False
-    return bool(LEAD_RE.match(name))
+    return bool(LEAD_RE.match(name)) or (name.startswith("subcore_") and name.endswith(".md"))
 
 
 def scan_text(rel_path: str, text: str) -> list[Finding]:
+    scope_label = "Subcore scope" if rel_path.startswith("subcore_") else "Chapter scope"
+    labels = ("**Purpose:**", "**Role:**", f"**{scope_label}:**")
     lines = text.splitlines()
-    in_fence = False
     start = None
-    end = len(lines)
+    positions: dict[str, int] = {}
+    fence = None
+    depth = 0
     for i, line in enumerate(lines):
-        if FENCE_RE.match(line.strip()):
-            in_fence = not in_fence
+        stripped = line.strip()
+        if fence:
+            if stripped.startswith(fence) and not stripped.strip(fence[0]):
+                fence = None
             continue
-        if in_fence:
+        marker = FENCE_RE.match(stripped)
+        if marker:
+            fence = marker.group()
+            continue
+        if depth or stripped.startswith("<details"):
+            depth += stripped.count("<details") - stripped.count("</details>")
             continue
         m = TOP_RE.match(line)
-        if not m:
-            continue
-        if start is None:
+        if m:
+            if start is not None:
+                break
             if m.group(1) != "1":
-                return [Finding(rel_path, i + 1, f"first numbered section is not §1: '{line.strip()}'")]
+                return [Finding(rel_path, i + 1, f"first numbered section is not §1: '{stripped}'")]
             start = i
-        else:
-            end = i
-            break
+        elif start is not None:
+            body = ANCHOR_PREFIX_RE.sub("", stripped).lstrip()
+            for label in labels:
+                if body.startswith(label):
+                    positions.setdefault(label, i)
     if start is None:
         return [Finding(rel_path, 1, "no `### 1.` section")]
     findings: list[Finding] = []
@@ -83,52 +89,53 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         findings.append(
             Finding(rel_path, start + 1, f"§1 heading is not `{HEADING}`: '{lines[start].strip()}'")
         )
-    positions: list[int] = []
-    for label in LEAD_INS:
-        hit = None
-        for j in range(start + 1, end):
-            body = ANCHOR_PREFIX_RE.sub("", lines[j].strip())
-            if body.startswith(label):
-                hit = j
-                break
-        if hit is None:
+    for label in labels:
+        if label not in positions:
             findings.append(Finding(rel_path, start + 1, f"§1 has no `{label}` lead-in"))
-        else:
-            positions.append(hit)
-    if len(positions) == len(LEAD_INS) and positions != sorted(positions):
+    if len(positions) == len(labels) and tuple(positions) != labels:
         findings.append(
-            Finding(rel_path, start + 1, "§1 lead-ins are not in the order Purpose, Role, Chapter scope")
+            Finding(rel_path, start + 1, f"§1 lead-ins are not in the order Purpose, Role, {scope_label}")
         )
     return findings
 
 
-def scan_file(root: Path, rel_path: str) -> list[Finding]:
+def scan_file(root: Path, rel_path: str, continuations: set[str] | None = None) -> list[Finding]:
     path = root / rel_path
     if not path.is_file():
         return []
-    return scan_text(rel_path, path.read_text(encoding="utf-8"))
+    text = path.read_text(encoding="utf-8")
+    return scan_text(rel_path, text) if in_scope(rel_path, continuations) else []
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--write-baseline", action="store_true", help="Remove resolved legacy findings")
     return parser.parse_args()
 
 
 def main() -> int:
     args = parse_args()
     root = args.root.resolve()
-    scope = [rel for rel in binding_corpus_scope(root) if in_scope(rel)]
-    findings = [f for rel in scope for f in scan_file(root, rel)]
-    if not findings:
-        print(
-            f"PASS: {RULE} — {len(scope)} chapter lead files open with "
-            f"'{HEADING}' and its Purpose, Role, and Chapter scope lead-ins."
-        )
+    scope = binding_corpus_scope(root)
+    continuations = subcore_continuation_files(root)
+    findings = [f for rel in scope for f in scan_file(root, rel, continuations)]
+    seen = Counter()
+    keyed = [(audit_baseline.make_key(f.file, f.message, seen), f.message, f) for f in findings]
+    new, stale = audit_baseline.split(root, BASELINE, keyed)
+    if args.write_baseline and not new:
+        audit_baseline.write(root, BASELINE, RULE, [(key, msg) for key, msg, _ in keyed])
+        stale = []
+    if not new and not stale:
+        leads = sum(in_scope(rel, continuations) for rel in scope)
+        print(f"PASS: {RULE} — checked {leads} chapter leads and subcores "
+              f"across {len(scope)} files ({len(findings)} legacy findings).")
         return 0
-    print(f"FAIL: {RULE} — {len(findings)} finding(s) in the section 1 standard.")
-    for f in findings:
+    print(f"FAIL: {RULE} — {len(new)} new finding(s), {len(stale)} stale baseline entry(ies).")
+    for f in new:
         print(f"  {f.file}:{f.line}: {RULE}: {f.message}")
+    for key in stale:
+        print(f"  {key}: resolved, run --write-baseline to shrink")
     return 1
 
 

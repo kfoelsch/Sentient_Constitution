@@ -1,0 +1,458 @@
+{
+  "rule": "CHAPTER-S1-PURPOSE-01",
+  "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
+  "entries": [
+    {
+      "key": "subcore_04.070_data_types.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_04.070_data_types.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_04.070_data_types.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_04.090_adoption_transition_architecture.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_04.090_adoption_transition_architecture.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_04.090_adoption_transition_architecture.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::80968879fcf9",
+      "snippet": "§1 heading is not `### 1. Purpose, Role, and Scope`: '### 1. Constitutional Lanes and Functional Separation'"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::34bd26dc6bc4",
+      "snippet": "§1 heading is not `### 1. Purpose, Role, and Scope`: '### 1. Classification Dimensions and Real-World Application'"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_12.020_protective_containment_and_stasis.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_17.010_shared_technical_standards.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_17.030_forum_continuity.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_17.040_forum_record_retention_custody.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_20.010_governance_disclosure.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_20.010_governance_disclosure.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_20.010_governance_disclosure.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::3e752a2430ab",
+      "snippet": "§1 has no `**Purpose:**` lead-in"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::5dc8d4efcebd",
+      "snippet": "§1 has no `**Role:**` lead-in"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::40251780eb80",
+      "snippet": "§1 has no `**Subcore scope:**` lead-in"
+    }
+  ]
+}

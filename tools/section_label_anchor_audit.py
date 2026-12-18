@@ -9,7 +9,7 @@ related, the heading must carry a current-numbering id whose prefix
 matches that heading's current number (dots stripped, e.g. ``54-...``,
 or dots as hyphens, e.g. ``4-3-...``).
 
-Numbered ATX headings in ``core_*.md`` files must not duplicate a sibling
+Numbered ATX headings in core and subcore files must not duplicate a sibling
 number and must use consecutive last components under the same parent
 prefix (so ``#### 3.16`` twice under ``### 3.`` fails; a file may start
 at §6 or §11). Cite-match skips ``implementation/`` and ``evaluation/``
@@ -354,7 +354,7 @@ def audit(root: Path) -> list[str]:
         text = source.read_text(encoding="utf-8")
         source_lines = text.splitlines()
         rel = source.relative_to(root).as_posix()
-        if source.name.startswith("core_") and source.suffix == ".md":
+        if source.name.startswith(("core_", "subcore_")) and source.suffix == ".md":
             if source not in sequenced:
                 _, numbered = cluster_cache_for(source, cache)
                 errors.extend(heading_sequence_errors(rel, numbered))
@@ -435,7 +435,7 @@ def main() -> int:
         return 1
     print(
         "PASS: section labels match target headings, fragments exist, "
-        "and core_* numbered sibling headings are consecutive."
+        "and core and subcore numbered sibling headings are consecutive."
     )
     return 0
 

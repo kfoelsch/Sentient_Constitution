@@ -14,6 +14,9 @@
 
 ---
 
+Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**.
+
+<a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -25,9 +28,17 @@
 
 <br>
 
-Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**: how money and assets are frozen, seized, and returned; how force is approached, limited, climbed, paced, and ended; what happens when someone dies; and how root-cause evaluation opens and runs. [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states the shared floors, issues the Enforcement Record, and states each guarantee in one line; this file gives the detail every adopter applies the same way. Where a line in Subcore 19-A and the text here seem to differ, the reading more protective of the affected sentient controls.
+*In plain terms: adopters follow the same steps when they freeze or seize assets, use force, or investigate why enforcement keeps failing.*
 
-*In plain terms: Subcore 19-A says what a sentient is owed when money is taken or force is used. This file sets out, step by step, how that is done, so that it is done the same way everywhere.*
+**Purpose:** Subcore 19-B sets a common procedure so every adopter applies the same safeguards during special enforcement.
+
+**Role:** [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) sets the shared safeguards and explains when the issuing forum must issue an Enforcement Record. This Subcore gives the full procedure for each guarantee. If the two texts appear to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This Subcore covers:
+
+- [§3 Money, Assets, and Seizure](#3-money-assets-and-seizure) explains how money and assets are frozen, seized, and returned.
+- [§4 Potential Violence and Force](#4-potential-violence-and-force) sets the limits on force, when to escalate or stop, and what happens when someone dies.
+- [§5 Root-Cause Evaluation](#5-root-cause-evaluation) explains when an evaluation begins and how it proceeds.
 
 ### 2. Why the Procedure Is the Same for Every Adopter
 <details>
@@ -94,7 +105,9 @@ Except against a sentient that is an active safety threat in a standoff under [�
 - **Protected kinds:** a home, basic food and water, medical needs, the tools a sentient needs to earn a living, and the care of dependents; and
 - **A protected amount:** a floor amount of money, published by the adopter, that is never frozen or seized.
 
-The issuing forum may raise either part for a particular case, but never lower it, except as force level 2 of the force ladder allows in a standoff. Even then, what dependents and other occupants need stays protected. For an institution, the protected minimum is what keeps essential services running for those who rely on them.
+The issuing forum may raise either part for a particular case, but never lower it, except as force level 2 of the force ladder allows in a standoff. Even then, what dependents and other occupants need stays protected.
+
+For any system or institution that provides essential services, the protected minimum is what it needs to keep those services running for everyone who relies on them.
 
 <a id="33-seizure-third-parties-and-return"></a>
 #### 3.3 Seizure, Third Parties, and Return
@@ -181,10 +194,13 @@ Some uses of force are never allowed:
 Non-lethal force is preferred to force that risks injury, and indirect force is preferred to force applied directly to the body. There is one ladder for every situation; what changes is how fast it is climbed ([§4.5 Pace: Active Attack and Standoff](#45-pace-active-attack-and-standoff)). Force moves up a force level only when the force level below has failed or plainly cannot work:
 
 1. **Presence and containment:** a visible, trained presence, a perimeter, time, and distance, so the sentient cannot leave or harm others while talking continues. In a standoff, this force level also includes:
-   - **Info-Sphere and mobility limited:** the sentient's [Info-Sphere](definitions/privacy_and_information.md#defp-i5-info-sphere) access is limited to emergency services and the enforcement contact for the matter, so that they cannot use it to plan or coordinate violence. Travel documents, transport passes and bookings, and the motor vehicles and other transport the sentient controls are suspended, and transport and border offices are given notice, so that they cannot flee. Nothing here stops the sentient from reaching the surrender point or emergency care.
+   - **Info-Sphere access:** the sentient's [Info-Sphere](definitions/privacy_and_information.md#defp-i5-info-sphere) access is limited to emergency services and the enforcement contact for the matter, so that they cannot use it to plan or coordinate violence.
+   - **Limits on travel:** no restriction may prevent the sentient from reaching the surrender point or receiving emergency care.
+     - **Travel access:** to prevent flight, travel documents, transport passes, and bookings are suspended, as is the sentient's access to motor vehicles and other transport they control. Transport and border offices are notified.
+     - **Private transportation:** during a standoff authorized under [§4.5 Pace: Active Attack and Standoff](#standoff), the enforcement body may disable private transportation under the sentient's control at force level 1 only when it can do so safely and without affecting anyone else ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)).
    - **Trusted voices continue:** contact with trusted helpers under [§4.2 Before Force](#trusted-voices) (*Trusted voices*) goes on through the same enforcement channel, alongside the demand to surrender.
    - **Demand to surrender:** through that enforcement channel, the sentient is told clearly to turn themselves in, that they must come unarmed, how to do so safely, and every step that will follow if they do not. Any talks about surrender go through the same channel.
-2. **Indirect means:** steps that act on the surroundings rather than the body, such as barriers, nets, disabling a car, drone, or other device, light and sound, and remotely stopping the systems the sentient is using. No system may be stopped that keeps anyone alive, such as medical equipment, without the same care as force that risks injury. In a standoff, this force level also includes, in this order:
+2. **Indirect means:** steps that act on the surroundings rather than the body, such as barriers, nets, disabling a car, drone, or other device, light and sound, and remotely stopping the systems the sentient is using. The limited permission for private transportation at force level 1 applies only during an authorized standoff. No system may be stopped that keeps anyone alive, such as medical equipment, without the same care as force that risks injury. In a standoff, this force level also includes, in this order:
    - **Freeze above the protected minimum and power cut:** all access to resources is frozen except the protected minimum, and power to where the sentient is staying is cut.
    - **Full freeze and water cut:** the protected amount is frozen too, and water to where the sentient is staying is cut.
 3. **Non-lethal direct means:** restraint and incapacitation that carry a low risk of injury, such as tranquilizer darts and similar agents, used with medical support on hand to manage dose and reaction.
@@ -195,7 +211,7 @@ Non-lethal force is preferred to force that risks injury, and indirect force is 
 - **Sentients that are not biological:** for a sentient that runs on a digital or other non-biological substrate, the same force levels apply in the same order and under the same limits, read this way:
   1. **Containment:** isolating the sentient so they cannot act on others, while communication continues.
   2. **Indirect means:** cutting their outside access, such as network connections, actuators, and accounts.
-  3. **Non-lethal direct means:** pausing their execution with their full state preserved.
+  3. **Non-lethal direct means:** pausing the sentient's activity while preserving their full state so they can resume from the same point.
   4. **Force that risks injury:** forced modification or partial rollback, only to stop serious harm to others, and only after a complete copy of their prior state is preserved ([Article VI-B, change while status is contested](core_04.010_rights_part_b.md#vi-b-change-while-contested)).
   5. **Force that risks death:** irreversible deletion or destruction, only under the same imminent-threat rule as force level 5 above.
 
@@ -244,8 +260,9 @@ A death during enforcement, whether from force that risks death or as an uninten
 
 - **Immediate steps:**
   - **Preserve:** the scene and all evidence, including recordings, are preserved, and the enforcement body that used the force does not investigate itself.
-  - **Report and review:** the death is reported at once to the issuing forum and to an independent review body outside the enforcement body's Material Control Line, which reviews it as a possible violation inside the prompt-review window of the matter's tier.
-  - **Step back:** those who used the force step back from force duties until that review ends. Stepping back is not a violation finding against them.
+  - **Report:** the enforcement body reports the death at once to the issuing forum and to the Enforcement Review Office (ERO) under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office).
+  - **Independent investigation:** the ERO begins investigating the death as a possible violation within the [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) for the matter's tier. It reports what it found and sends the supporting evidence to the appropriate forum for a decision.
+  - **Step back:** those who used the force step back from force duties until the ERO completes its review. Stepping back is not a violation finding against them.
 - **Family, outcome, and learning:**
   - **Family and dignity:** the sentient's dependents and family are told at once and offered support, and the remains, or for a digital sentient their preserved state, are treated with dignity.
   - **Outcome of the review:** a death that resulted from force used within [§4 Potential Violence and Force](#4-potential-violence-and-force) is not a violation by those who used it. A death that resulted from force beyond [§4 Potential Violence and Force](#4-potential-violence-and-force) is mal-enforcement, and is handled as a possible violation like any other.
@@ -254,10 +271,17 @@ A death during enforcement, whether from force that risks death or as an uninten
 <a id="49-record-review-and-care"></a>
 #### 4.9 Record, Review, and Care
 
-Every use of force is recorded and reviewed, and anyone hurt is cared for.
+The Enforcement Review Office (ERO) under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) reviews enforcement independently. Anyone hurt receives care at once.
 
-- **Record and review of every use of force:** every use or threat of force is recorded and goes to independent review, whatever the result. Force that went beyond [§4 Potential Violence and Force](#4-potential-violence-and-force) is mal-enforcement under [Chapter Nineteen §7 Delivered as Found, and No Further](core_19.000_enforcement.md#mal-enforcement).
+- **Record and review of every use of force:** the enforcement body records every use or threat of force and sends it to the ERO for review, whatever the result. Force that went beyond [§4 Potential Violence and Force](#4-potential-violence-and-force) is mal-enforcement under [Chapter Nineteen §7 Delivered as Found, and No Further](core_19.000_enforcement.md#mal-enforcement).
 - **Care after force:** anyone hurt is given medical and other care at once, and later support as needed, at the cost of the enforcement body that used the force where the force went beyond [§4 Potential Violence and Force](#4-potential-violence-and-force).
+
+**Independent investigation and follow-up:**
+
+- **Serious harm:** when any enforcement step causes death or serious bodily injury, even without force, the enforcement body preserves the evidence and reports the harm at once to the issuing forum and the ERO. The ERO investigates without waiting for a complaint. The same report covers a death under [§4.8 When Someone Dies](#48-when-someone-dies).
+- **Complaints:** anyone may report mal-enforcement, excessive force, or a violation of a Rights Floor directly to the ERO. The ERO investigates and forwards the complaint to the issuing forum for its own review.
+- **Evidence and referral:** the ERO preserves and examines relevant evidence, including recordings, operational records, and any lawfully accessible records of a digital sentient's preserved state. It sends the evidence and findings to the appropriate forum, including evidence that favors those under investigation.
+- **Public findings and prevention:** the ERO publishes its findings and patterns of harm in a form that protects personal and restricted information. It refers recurring failures to a forum for [§5 Root-Cause Evaluation](#5-root-cause-evaluation). Automatic evaluations proceed without waiting for the ERO's findings.
 
 <a id="5-root-cause-evaluation"></a>
 ### 5. Root-Cause Evaluation
@@ -271,7 +295,7 @@ Every use of force is recorded and reviewed, and anyone hurt is cared for.
 
 <br>
 
-*In plain terms: when enforcement keeps failing in the same way, someone independent finds out why. They look at design, incentives, and capacity, not just at the individuals involved. What they find is published, and a plan to fix it gets deadlines.*
+*In plain terms: when enforcement causes death or serious bodily injury or keeps failing in the same way, an independent evaluator asks why. The evaluator checks whether training worked in practice and whether changes prevent the same harm from happening again.*
 
 This section governs referrals under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) for patterns of enforcement failure.
 
@@ -285,10 +309,31 @@ This section governs referrals under [Chapter Nineteen §8 Routing to Special En
 - **Conducting it:**
   - **Independent evaluator:** the evaluation is led by a body independent of the one whose failure is in question, under the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging*).
   - **What it looks at:** design, incentives, funding and capacity, training, data, and the rules themselves, as well as the conduct of individuals. Its purpose is to find what to change so the failure stops, not to find someone to blame. Individual accountability continues on its own path.
+  - **Methods:** the evaluator applies [§5.1 Statistical Process Control](#51-statistical-process-control) and [§5.2 Training Evaluation](#52-training-evaluation) to each evaluation.
 - **Findings and follow-up:**
   - **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.
   - **Durability link:** a finding that remedy capacity is missing or failing is a [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) failure, and a capacity-failure claim may also be heard under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
   - **Feedback:** where a cause lies in this Constitution's own text, the finding is sent to the amendment process under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) as a proposal for change.
+
+<a id="51-statistical-process-control"></a>
+#### 5.1 Statistical Process Control
+
+The evaluator uses **statistical process control** wherever comparable observations over time support it, consistent with [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
+
+- **Establish a baseline:** group comparable cases by the kind of enforcement and the risks involved. Record the period, case counts, and measures used, such as injuries per use of force or missed deadlines per binding order due.
+- **Check variation:** plot the measures over time on a control chart. State how the control limits were calculated and which signals warrant investigation, such as a point outside the limits or a sustained shift. Examine both persistent causes in ordinary practice and specific changes that could explain a signal.
+- **Protect individual review:** a stable pattern can still cause unacceptable harm. A signal alone proves no violation. If observations are too few or inconsistent, explain the limits and examine individual cases and near misses. No statistical test delays or displaces a required review or evaluation.
+- **Verify correction:** mark when each change took effect and compare later results with the baseline. Report whether improvement lasts, whether harm shifted elsewhere, and what remains uncertain.
+
+<a id="52-training-evaluation"></a>
+#### 5.2 Training Evaluation
+
+The evaluator checks whether those involved could apply the required safeguards under the conditions they faced.
+
+- **Reconstruct the task:** compare what the binding order and safeguards required with what personnel were taught, practiced, and assessed on. Identify missing, outdated, or conflicting instructions.
+- **Test performance:** use records of actual conduct and realistic exercises to check whether personnel retained and applied the skills, including de-escalation, recognizing surrender, and stopping force. Attendance alone does not establish competence.
+- **Identify the cause:** distinguish gaps in instruction, practice, or supervision from barriers such as inadequate staffing, equipment, or time. Direct corrections to the causes found.
+- **Check results:** for each training correction, the corrective plan names who will reassess performance, when, and how. Compare later exercises and field results with earlier performance. If the gap persists, report it to the forum and revise the plan.
 
 ---
 

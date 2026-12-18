@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-17T17:23:04+00:00",
+  "generated_at": "2026-12-18T00:57:41+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1192,9 +1192,9 @@
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
-      "total_lines": 465,
+      "total_lines": 471,
       "sections": [
-        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":465,"anchor":"#subcore-6-a-constitutional-lanes"},
+        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":471,"anchor":"#subcore-6-a-constitutional-lanes"},
         {"header":"1. Constitutional Lanes and Functional Separation","level":3,"line_start":19,"line_end":97,"anchor":null},
         {"header":"1.1 Required Lanes","level":4,"line_start":40,"line_end":53,"anchor":null},
         {"header":"1.2 Separation of Duties on Each Act","level":4,"line_start":54,"line_end":68,"anchor":null},
@@ -1215,10 +1215,10 @@
         {"header":"4.3 Quorum and Exclusion of Compromised Nodes","level":4,"line_start":239,"line_end":251,"anchor":null},
         {"header":"4.4 No Lasting Power","level":4,"line_start":252,"line_end":257,"anchor":null},
         {"header":"5. Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":3,"line_start":258,"line_end":401,"anchor":"#5-seat-catalog--process-role-archetypes-and-operational-boundaries"},
-        {"header":"6. Investigation Roles and Required Separations","level":3,"line_start":402,"line_end":439,"anchor":"#ci-46-seat-advisory"},
-        {"header":"6.1 Non-Forum Investigative, Security-Support, and Enforcement Roles","level":4,"line_start":423,"line_end":432,"anchor":null},
-        {"header":"6.2 Forum and Forum-Adjacent Roles","level":4,"line_start":433,"line_end":439,"anchor":null},
-        {"header":"7. No Self-Investigation","level":3,"line_start":440,"line_end":465,"anchor":null}
+        {"header":"6. Investigation Roles and Required Separations","level":3,"line_start":402,"line_end":445,"anchor":"#ci-46-seat-advisory"},
+        {"header":"6.1 Non-Forum Investigative, Security-Support, and Enforcement Roles","level":4,"line_start":423,"line_end":438,"anchor":null},
+        {"header":"6.2 Forum and Forum-Adjacent Roles","level":4,"line_start":439,"line_end":445,"anchor":null},
+        {"header":"7. No Self-Investigation","level":3,"line_start":446,"line_end":471,"anchor":null}
       ]
     },
     "subcore_07.010_electoral_office.md": {
@@ -2335,12 +2335,12 @@
       ]
     },
     "subcore_19.010_special_enforcement.md": {
-      "total_lines": 323,
+      "total_lines": 334,
       "sections": [
-        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":323,"anchor":null},
+        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":334,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Special Enforcement Exists","level":3,"line_start":72,"line_end":111,"anchor":"#2-why-special-enforcement-exists"},
-        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":229,"anchor":"#3-shared-floors"},
+        {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":230,"anchor":"#3-shared-floors"},
         {"header":"3.1 Whether to Act","level":4,"line_start":128,"line_end":195,"anchor":"#31-whether-to-act"},
         {"header":"3.1.1 Issuing the Enforcement Record","level":5,"line_start":133,"line_end":142,"anchor":"#311-issuing-the-enforcement-record"},
         {"header":"3.1.2 Acting on the Enforcement Record and Pausing a Step","level":5,"line_start":143,"line_end":156,"anchor":"#312-acting-on-the-enforcement-record-and-pausing-a-step"},
@@ -2350,34 +2350,37 @@
         {"header":"3.1.6 Necessity, Proportion, and the Least Intrusive Step","level":5,"line_start":184,"line_end":190,"anchor":"#316-necessity-proportion-and-the-least-intrusive-step"},
         {"header":"3.1.7 Using Enforcement and Emergency Contacts First","level":5,"line_start":191,"line_end":195,"anchor":"#317-using-enforcement-and-emergency-contacts-first"},
         {"header":"3.2 How to Act","level":4,"line_start":196,"line_end":211,"anchor":"#32-how-to-act"},
-        {"header":"3.3 Checks and Care","level":4,"line_start":212,"line_end":229,"anchor":"#33-checks-and-care"},
-        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":230,"line_end":259,"anchor":"#4-money-assets-and-seizure"},
-        {"header":"5. Potential Violence and Force","level":3,"line_start":260,"line_end":298,"anchor":"#5-potential-violence-and-force"},
-        {"header":"6. Root-Cause Evaluation","level":3,"line_start":299,"line_end":323,"anchor":"#6-root-cause-evaluation"}
+        {"header":"3.3 Checks and Care","level":4,"line_start":212,"line_end":230,"anchor":"#33-checks-and-care"},
+        {"header":"4. Money, Assets, and Seizure","level":3,"line_start":231,"line_end":260,"anchor":"#4-money-assets-and-seizure"},
+        {"header":"5. Potential Violence and Force","level":3,"line_start":261,"line_end":309,"anchor":"#5-potential-violence-and-force"},
+        {"header":"5.1 Enforcement Review Office","level":4,"line_start":300,"line_end":309,"anchor":"#51-enforcement-review-office"},
+        {"header":"6. Root-Cause Evaluation","level":3,"line_start":310,"line_end":334,"anchor":"#6-root-cause-evaluation"}
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {
-      "total_lines": 297,
+      "total_lines": 342,
       "sections": [
-        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":297,"anchor":"#subcore-19-b-special-enforcement-procedure"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
-        {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":32,"line_end":65,"anchor":null},
-        {"header":"3. Money, Assets, and Seizure","level":3,"line_start":66,"line_end":125,"anchor":"#3-money-assets-and-seizure"},
-        {"header":"3.1 Freezes","level":4,"line_start":82,"line_end":89,"anchor":"#31-freezes"},
-        {"header":"3.2 The Protected Minimum","level":4,"line_start":90,"line_end":99,"anchor":"#32-the-protected-minimum"},
-        {"header":"3.3 Seizure, Third Parties, and Return","level":4,"line_start":100,"line_end":117,"anchor":"#33-seizure-third-parties-and-return"},
-        {"header":"3.4 Hidden Assets and Institutions","level":4,"line_start":118,"line_end":125,"anchor":"#34-hidden-assets-and-institutions"},
-        {"header":"4. Potential Violence and Force","level":3,"line_start":126,"line_end":262,"anchor":"#4-potential-violence-and-force"},
-        {"header":"4.1 Who May Use Force","level":4,"line_start":142,"line_end":151,"anchor":"#41-who-may-use-force"},
-        {"header":"4.2 Before Force","level":4,"line_start":152,"line_end":170,"anchor":"#42-before-force"},
-        {"header":"4.3 Limits on Force","level":4,"line_start":171,"line_end":178,"anchor":"#43-limits-on-force"},
-        {"header":"4.4 The Force Ladder","level":4,"line_start":179,"line_end":202,"anchor":"#44-the-force-ladder"},
-        {"header":"4.5 Pace: Active Attack and Standoff","level":4,"line_start":203,"line_end":216,"anchor":"#45-pace-active-attack-and-standoff"},
-        {"header":"4.6 Protecting Life and Others","level":4,"line_start":217,"line_end":226,"anchor":"#46-protecting-life-and-others"},
-        {"header":"4.7 How It Ends","level":4,"line_start":227,"line_end":240,"anchor":"#47-how-it-ends"},
-        {"header":"4.8 When Someone Dies","level":4,"line_start":241,"line_end":254,"anchor":"#48-when-someone-dies"},
-        {"header":"4.9 Record, Review, and Care","level":4,"line_start":255,"line_end":262,"anchor":"#49-record-review-and-care"},
-        {"header":"5. Root-Cause Evaluation","level":3,"line_start":263,"line_end":297,"anchor":"#5-root-cause-evaluation"}
+        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":342,"anchor":"#subcore-19-b-special-enforcement-procedure"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":43,"line_end":76,"anchor":null},
+        {"header":"3. Money, Assets, and Seizure","level":3,"line_start":77,"line_end":138,"anchor":"#3-money-assets-and-seizure"},
+        {"header":"3.1 Freezes","level":4,"line_start":93,"line_end":100,"anchor":"#31-freezes"},
+        {"header":"3.2 The Protected Minimum","level":4,"line_start":101,"line_end":112,"anchor":"#32-the-protected-minimum"},
+        {"header":"3.3 Seizure, Third Parties, and Return","level":4,"line_start":113,"line_end":130,"anchor":"#33-seizure-third-parties-and-return"},
+        {"header":"3.4 Hidden Assets and Institutions","level":4,"line_start":131,"line_end":138,"anchor":"#34-hidden-assets-and-institutions"},
+        {"header":"4. Potential Violence and Force","level":3,"line_start":139,"line_end":286,"anchor":"#4-potential-violence-and-force"},
+        {"header":"4.1 Who May Use Force","level":4,"line_start":155,"line_end":164,"anchor":"#41-who-may-use-force"},
+        {"header":"4.2 Before Force","level":4,"line_start":165,"line_end":183,"anchor":"#42-before-force"},
+        {"header":"4.3 Limits on Force","level":4,"line_start":184,"line_end":191,"anchor":"#43-limits-on-force"},
+        {"header":"4.4 The Force Ladder","level":4,"line_start":192,"line_end":218,"anchor":"#44-the-force-ladder"},
+        {"header":"4.5 Pace: Active Attack and Standoff","level":4,"line_start":219,"line_end":232,"anchor":"#45-pace-active-attack-and-standoff"},
+        {"header":"4.6 Protecting Life and Others","level":4,"line_start":233,"line_end":242,"anchor":"#46-protecting-life-and-others"},
+        {"header":"4.7 How It Ends","level":4,"line_start":243,"line_end":256,"anchor":"#47-how-it-ends"},
+        {"header":"4.8 When Someone Dies","level":4,"line_start":257,"line_end":271,"anchor":"#48-when-someone-dies"},
+        {"header":"4.9 Record, Review, and Care","level":4,"line_start":272,"line_end":286,"anchor":"#49-record-review-and-care"},
+        {"header":"5. Root-Cause Evaluation","level":3,"line_start":287,"line_end":342,"anchor":"#5-root-cause-evaluation"},
+        {"header":"5.1 Statistical Process Control","level":4,"line_start":319,"line_end":328,"anchor":"#51-statistical-process-control"},
+        {"header":"5.2 Training Evaluation","level":4,"line_start":329,"line_end":342,"anchor":"#52-training-evaluation"}
       ]
     },
     "subcore_19.030_domestic_violence_and_coercive_control.md": {
@@ -4133,18 +4136,18 @@
       ]
     },
     "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md": {
-      "total_lines": 287,
+      "total_lines": 298,
       "sections": [
-        {"header":"CF-16.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":287,"anchor":null},
+        {"header":"CF-16.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":298,"anchor":null},
         {"header":"CF-16.435 §1 Purpose, Role, and Scope","level":2,"line_start":85,"line_end":90,"anchor":null},
         {"header":"CF-16.435 §2 Why Independence Matters","level":2,"line_start":91,"line_end":118,"anchor":null},
         {"header":"CF-16.435 §3 Basic Rule","level":2,"line_start":119,"line_end":143,"anchor":null},
-        {"header":"CF-16.435 §4 Where the Investigative Service Belongs","level":2,"line_start":144,"line_end":178,"anchor":null},
-        {"header":"CF-16.435 §5 What Investigators May Do","level":2,"line_start":179,"line_end":212,"anchor":null},
-        {"header":"CF-16.435 §6 Required Separations","level":2,"line_start":213,"line_end":218,"anchor":null},
-        {"header":"CF-16.435 §7 No Self-Investigation","level":2,"line_start":219,"line_end":224,"anchor":null},
-        {"header":"CF-16.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":225,"line_end":251,"anchor":null},
-        {"header":"CF-16.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":252,"line_end":287,"anchor":null}
+        {"header":"CF-16.435 §4 Where the Investigative Service Belongs","level":2,"line_start":144,"line_end":189,"anchor":null},
+        {"header":"CF-16.435 §5 What Investigators May Do","level":2,"line_start":190,"line_end":223,"anchor":null},
+        {"header":"CF-16.435 §6 Required Separations","level":2,"line_start":224,"line_end":229,"anchor":null},
+        {"header":"CF-16.435 §7 No Self-Investigation","level":2,"line_start":230,"line_end":235,"anchor":null},
+        {"header":"CF-16.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":236,"line_end":262,"anchor":null},
+        {"header":"CF-16.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":263,"line_end":298,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md": {

@@ -24,7 +24,7 @@ REFERENCE_RE = re.compile(
 
 
 def source_files(root: Path) -> list[Path]:
-    paths = list(root.glob("core_*.md"))
+    paths = [*root.glob("core_*.md"), *root.glob("subcore_*.md")]
     for folder in ("corpus_joint_structure", "corpus_systems", "corpus_institutions", "corpus_forum"):
         paths.extend((root / folder).glob("*.md"))
     return sorted(p for p in paths if p.is_file())

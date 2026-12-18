@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Report possible missing Chapter Two principle references in selected core files.
+"""Report possible missing Chapter Two principle references in selected core and subcore files.
 
 This is an advisory keyword search, not a compliance audit. It extracts the
 numbered section headings in Chapter Two as the initial principle inventory,
@@ -18,6 +18,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -30,7 +31,6 @@ CH1_FILES = (
     "core_02.040_stewardship_capacity_principles.md",
     "core_02.050_governance_incentive_application.md",
 )
-CORE_FILE_RE = re.compile(r"^core_(\d{2})\.")
 HEADING_RE = re.compile(r"^#{3,5}\s+(\d+(?:\.\d+)*)(?:\.)?\s+(.+?)\s*$")
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 HTML_TAG_RE = re.compile(r"<[^>]+>")
@@ -201,29 +201,32 @@ def sections_with_ch1_references(text: str) -> set[str]:
 
 
 def selected_files(root: Path, args: argparse.Namespace) -> list[Path]:
-    core_files = sorted(
-        path for path in root.glob("core_*.md") if CORE_FILE_RE.match(path.name)
-    )
     if args.file:
         missing = [name for name in args.file if not (root / name).is_file()]
         if missing:
             raise ValueError("file(s) not found: " + ", ".join(missing))
         return [root / name for name in args.file]
 
-    if args.chapter_range:
-        first, last = args.chapter_range
-        selected = [
-            path for path in core_files
-            if first <= int(CORE_FILE_RE.match(path.name).group(1)) <= last
-        ]
-    else:
-        selected = [path for path in core_files if int(CORE_FILE_RE.match(path.name).group(1)) != 1]
-
+    registry = root / "tools/architecture/chapter_numbers.json"
+    rows = json.loads(registry.read_text(encoding="utf-8"))["chapters"]
+    ordered = sorted((int(row["core_home"]), row["machine_id"], row["destination_file"])
+                     for row in rows if row.get("status") == "active"
+                     and row.get("layer") in {"CORE", "SUBCORE"}
+                     and row["destination_file"].startswith(("core_", "subcore_")))
     if args.through_file:
-        through = root / args.through_file
-        if through not in core_files:
-            raise ValueError(f"--through-file is not a numbered core file: {args.through_file}")
-        selected = [path for path in selected if path.name <= through.name]
+        names = [name for _, _, name in ordered]
+        if args.through_file not in names:
+            raise ValueError(f"--through-file is not a registered core or subcore file: {args.through_file}")
+        ordered = ordered[:names.index(args.through_file) + 1]
+    selected = []
+    for home, _, name in ordered:
+        if args.chapter_range:
+            first, last = args.chapter_range
+            if not first <= home <= last:
+                continue
+        elif home == 1:
+            continue
+        selected.append(root / name)
     return selected
 
 
@@ -242,7 +245,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--chapter-range", type=parse_range, help="inclusive chapter range, e.g. 2-9")
-    parser.add_argument("--file", action="append", help="specific core filename; repeat to select several")
+    parser.add_argument("--file", action="append", help="specific core or subcore filename; repeat to select several")
     parser.add_argument("--through-file", help="with --chapter-range, stop at this file, inclusive")
     parser.add_argument("--list-principles", action="store_true", help="print the extracted Chapter Two inventory")
     args = parser.parse_args()

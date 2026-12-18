@@ -147,6 +147,16 @@ class SectionLabelAnchorTests(unittest.TestCase):
                 msg="\n".join(errors),
             )
 
+    def test_core_and_subcore_duplicate_numbers_fail_the_gate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            names = ["core_19.000_enforcement.md", "subcore_19.020_test.md"]
+            for name in names:
+                (root / name).write_text("### 1. First\n### 1. Repeated\n", encoding="utf-8")
+            errors = audit(root)
+            for name in names:
+                self.assertTrue(any(name in e and RULE_SEQ in e for e in errors), errors)
+
     def test_duplicate_sibling_headings_are_reported(self) -> None:
         _, numbered = parse_heading_index(
             "### 3. Supremacy\n"

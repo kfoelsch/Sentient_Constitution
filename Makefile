@@ -911,6 +911,7 @@ regression:
 		cs4-inspectable-action-log-validate-test \
 		sentience-status-adjudication-record-validate \
 		sentience-status-adjudication-record-validate-test \
+		chapter-number-audit \
 		section-label-anchor-audit \
 		section-label-anchor-audit-test \
 		section-cite-name-audit \
@@ -952,6 +953,7 @@ regression:
 		part-cite-chapter-audit-test \
 		article-cite-gloss-audit \
 		article-cite-gloss-audit-test \
+		system-class-term-audit \
 		system-class-term-audit-test \
 		data-type-description-audit \
 		data-type-description-audit-test \

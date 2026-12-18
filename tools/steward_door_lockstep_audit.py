@@ -43,6 +43,7 @@ if str(_TOOLS) not in sys.path:
 
 from local_markdown_fragment_audit import anchors_in, links_in, resolve_link
 from heading_anchor_href import link_fragment
+from corpus_paths import binding_corpus_scope
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -835,6 +836,14 @@ def audit(root: Path) -> list[str]:
             "#worked-refusal-log (STEWARD-DOOR-LOCKSTEP-01)"
         )
 
+    # Check links in both directions, including new references to a steward door.
+    for rel in binding_corpus_scope(root):
+        source = root / rel
+        if not source.is_file():
+            continue
+        text = source.read_text(encoding="utf-8")
+        if Path(CARDS_REL).name in text or Path(ROUTING_REL).name in text:
+            errors.extend(check_card_links(root, source, text, rel))
     errors.extend(check_card_links(root, root / CARDS_REL, cards))
     errors.extend(
         check_card_links(
