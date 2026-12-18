@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T12:39:41+00:00",
+  "generated_at": "2026-12-18T12:52:14+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -985,17 +985,17 @@
       ]
     },
     "subcore_02.010_process_monitoring_statistical_process_control.md": {
-      "total_lines": 247,
+      "total_lines": 250,
       "sections": [
-        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":247,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
+        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":250,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Variation Is Watched","level":3,"line_start":40,"line_end":66,"anchor":"#2-why-variation-is-watched"},
-        {"header":"3. Measuring a Process's Risk","level":3,"line_start":67,"line_end":89,"anchor":"#3-measuring-a-processs-risk"},
-        {"header":"4. Monitoring Class","level":3,"line_start":90,"line_end":111,"anchor":"#4-monitoring-class"},
-        {"header":"5. What Each Class Requires","level":3,"line_start":112,"line_end":154,"anchor":"#5-what-each-class-requires"},
-        {"header":"6. Reading the Measures","level":3,"line_start":155,"line_end":183,"anchor":"#6-reading-the-measures"},
-        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":184,"line_end":219,"anchor":"#7-comparable-measures-and-guardrails"},
-        {"header":"8. Domain Applications","level":3,"line_start":220,"line_end":247,"anchor":"#8-domain-applications"}
+        {"header":"3. Measuring a Process's Risk","level":3,"line_start":67,"line_end":92,"anchor":"#3-measuring-a-processs-risk"},
+        {"header":"4. Monitoring Class","level":3,"line_start":93,"line_end":114,"anchor":"#4-monitoring-class"},
+        {"header":"5. What Each Class Requires","level":3,"line_start":115,"line_end":157,"anchor":"#5-what-each-class-requires"},
+        {"header":"6. Reading the Measures","level":3,"line_start":158,"line_end":186,"anchor":"#6-reading-the-measures"},
+        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":187,"line_end":222,"anchor":"#7-comparable-measures-and-guardrails"},
+        {"header":"8. Domain Applications","level":3,"line_start":223,"line_end":250,"anchor":"#8-domain-applications"}
       ]
     },
     "subcore_03.010_definition_structure.md": {
