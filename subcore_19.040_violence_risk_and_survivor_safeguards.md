@@ -136,6 +136,19 @@ Every record custodian, forum, and enforcer must enforce these non-disclosure bo
   - developing sentients' identities are always withheld from public notices.
 - **Safe service and representation:** Forums must provide safe service of notices through an independent representative or designated address proxy so participation in a case never reveals a survivor's location.
 
+#### 4.1 Data Safety During and After Protection
+
+Every holder of protection data must apply all safeguards in [Subcore 19-C §4.4 Data Safety During and After Protection](subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection) to every sentient seeking or receiving protection under this Subcore, regardless of the source of the threat or the relationship between the parties.
+
+- **Data classification:** treat protection data as both **Type I** and **Type K** and apply the strongest applicable safeguards. Protect the link between a sentient and a request, case, or safety plan under **Private K** even when the identifier itself is public.
+- **Duration:** protection begins at first contact and continues after withdrawal, relocation, or case closure for as long as any holder retains the data, including copies in archives and backups.
+
+**Outside domestic cases:**
+
+- **Responsible service:** the protection service designated under [§3.1 Right to Request Protection](#31-right-to-request-protection) and its independent backup assume the protective duties assigned to the Domestic Enforcement Office (DEO) in [Subcore 19-C §4.4](subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection).
+- **Secure communication:** with the sentient's consent, the responding service may provide a temporary device for secure communication, including one disguised as an everyday object. Providing it grants no authority to monitor communications or track the sentient.
+- **Incident review:** the responsible service must include each exposure or near miss in its own ongoing evaluation under the same safeguards as [Subcore 19-C §5.3 Ongoing Evaluation of Domestic Enforcement](subcore_19.030_domestic_violence_and_coercive_control.md#53-ongoing-evaluation-of-domestic-enforcement). It must verify corrections and refer suspected misconduct for independent review. No case files go to the DEO for this evaluation.
+
 ### 5. Trauma-Informed Participation, Evidence, and Restorative Support
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
