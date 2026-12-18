@@ -169,11 +169,37 @@ The evaluator reconstructs the sequence of events, hears affected sentients and 
 
 <br>
 
-*In plain terms: those whose decisions are under scrutiny cannot control the inquiry into their own possible misconduct.*
+*In plain terms: whoever made, ran, or approved what failed cannot lead the inquiry into why it failed. The most serious cases always get a lead from outside the body, assigned by lot by an independent office, never chosen by the body itself.*
 
-The Operating Party must name the lead evaluator and document relevant conflicts. Where the stakes or risk of capture warrant it, bring in evaluators with different perspectives or arrange independent evaluation. Where an evaluator is conflicted, use an unconflicted substitute. Apply [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation) when the body itself may be implicated.
+**Lead evaluator:** the Operating Party names one lead evaluator for each analysis before the analysis begins. It publishes the lead's role, qualifications, and a signed declaration of conflicts, and updates the declaration if anything in it changes.
 
-An evaluator identifies causes and recommends changes. A separate lawful process determines individual accountability. Enforcement evaluations always require an independent lead under [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation).
+**Who is conflicted:** a sentient is conflicted, and may not lead, direct, or approve the findings of an analysis, where they:
+
+- **Took part:** designed, ran, supervised, or approved the operation, decision, or safeguard under review, or set its budget or staffing;
+- **Answer to someone who took part:** report to, or are paid, appraised, or promoted by, a sentient who took part;
+- **Have a stake:** hold a financial, career, or personal interest in the outcome, or are a party to a related forum case; or
+- **Are implicated:** are named in a report, complaint, or allegation connected to the matter.
+
+A conflicted sentient may still give evidence and help reconstruct events.
+
+**When the lead must be independent:** the lead must be outside the Operating Party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
+
+- **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;
+- **High class:** the System or Institution is Class A or B, or the process concerned has a monitoring class of A or B under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class);
+- **Failed correction:** an earlier internal analysis of the same problem was followed by recurrence or a failed correction;
+- **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation);
+- **No one unconflicted inside:** no unconflicted lead is available within the Operating Party; or
+- **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted.
+
+**How an independent lead is chosen:** the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
+
+- **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*);
+- **Is paid at arm's length:** is paid by the office at its published rate. The Operating Party repays the office's cost and may not withhold or vary it because of the findings; and
+- **Controls the findings:** writes and publishes the findings. The Operating Party may answer, and its answer is published beside them, but it may not edit or delay them.
+
+**Separate from blame:** an evaluator identifies causes and recommends changes. Individual accountability is decided by a separate lawful process. An account given to an evaluator in good faith is not used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, and the facts it describes may still be proved by other evidence.
+
+**Enforcement:** enforcement evaluations always have an independent lead under [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation).
 
 <a id="8-corrective-and-preventive-action"></a>
 ### 8. Corrective and Preventive Action

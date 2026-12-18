@@ -286,4 +286,4 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Previous file:** [subcore_07.180_public_contracting_office.md](subcore_07.180_public_contracting_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.200_public_root_cause_evaluation_office.md](subcore_07.200_public_root_cause_evaluation_office.md)

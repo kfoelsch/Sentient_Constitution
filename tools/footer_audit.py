@@ -104,6 +104,7 @@ CORE_CHAIN = (
     "subcore_07.170_public_ecology_office.md",
     "subcore_07.180_public_contracting_office.md",
     "subcore_07.190_public_standards_office.md",
+    "subcore_07.200_public_root_cause_evaluation_office.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",
