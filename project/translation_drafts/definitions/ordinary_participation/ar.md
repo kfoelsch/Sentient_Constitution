@@ -9,12 +9,12 @@
 
 - أرضية الملكية: [المادة XXVIII-E](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*المساهمة ومتطلبات الكفاءة والأهلية للمسارات المقيّدة*).
 - يُقرأ مع:
-  - [أهلية المشارك](../../../../definitions/../../../../definitions/standing.md#defa38-participant-standing)،
-  - [متطلب الكفاءة](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar)،
-  - [استيفاء الكفاءة](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance)،
-  - [قيد الأهلية](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock)،
-  - [صاحب المصلحة](../../../../definitions/../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder)،
-  - [الكائن الواعي المعترف به](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)، و
+  - [أهلية المشارك](../../../../definitions/standing.md#defa38-participant-standing)،
+  - [متطلب الكفاءة](../../../../definitions/standing.md#defa32-competency-bar)،
+  - [استيفاء الكفاءة](../../../../definitions/standing.md#defa33-competency-clearance)،
+  - [قيد الأهلية](../../../../definitions/standing.md#defa311-standing-lock)،
+  - [صاحب المصلحة](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder)،
+  - [الكائن الواعي المعترف به](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)، و
   - [الفصل العشرون §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*الاستحقاق والأهلية*).
 
 </details>
@@ -25,7 +25,7 @@
 
 - **ماهيتها**
   - **داخل النطاق:**
-    - **تشمل:** المشاركة الدستورية والمجتمعية اليومية المتاحة افتراضيًا لكل كائن واعٍ مؤهل، من دون اشتراط [متطلب كفاءة](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar) أو [استيفاء الكفاءة](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance) أو سجل سابق لأهلية المساهمة ([المجموعة الفرعية 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*الصمت هو الأصل*)). وتشمل:
+    - **تشمل:** المشاركة الدستورية والمجتمعية اليومية المتاحة افتراضيًا لكل كائن واعٍ مؤهل، من دون اشتراط [متطلب كفاءة](../../../../definitions/standing.md#defa32-competency-bar) أو [استيفاء الكفاءة](../../../../definitions/standing.md#defa33-competency-clearance) أو سجل سابق لأهلية المساهمة ([المجموعة الفرعية 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*الصمت هو الأصل*)). وتشمل:
       - الحياة المجتمعية العامة، والتعبير العلني، والمداولة، والتجمع السلمي والمعارضة، والارتباط الطوعي، والتجارة أو استخدام الخدمات في الحياة اليومية؛
       - **التصويت في الحوكمة** وفق قواعد أهلية عامة منشورة ([الفصل العشرون §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*الاستحقاق والأهلية*));
       - **مشاركة أصحاب المصلحة** بصفتهم طرفًا متأثرًا في قرارات النظام ([المادة XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*مشاركة أصحاب المصلحة في النظام وتمثيلهم والإجراءات القانونية الواجبة*)); و
@@ -38,11 +38,11 @@
     ولا يجوز لأي تقييد للمشاركة العادية أن يقطع أساسيات [المادة III-A](../../../../../../../core_04.020_rights_part_c.md#article-iii-a-survival) (*البقاء*) أو الوصول المحمي دستوريًا إلى الاعتراض وسبل الانتصاف.
   - **خارج النطاق:**
     - **الأدوار الحساسة للثقة أو المقيّدة** — السلطة المفوضة المؤسسية أو الحاكمة، أو مقاعد الرقابة أو لجان المنتدى، أو رعاية الفئات عالية المخاطر، أو الوظائف التخصصية التي يجوز قانونًا أن تشترط متطلب كفاءة منشورًا واستيفاءً له بموجب [الفصل الحادي عشر §3.2](../../../../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*متطلبات الكفاءة واستيفاؤها*)؛
-    - صفة [الطرف المعني](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) — فالمشاركة العادية لا تجعل الكائن الواعي بذاتها طرفًا معنيًا لأغراض التنحي أو تضارب المصالح؛ و
-    - **الإقامة الإقليمية المادية أو الاستضافة على نطاق واسع** — فالمشاركة العادية في مجتمع افتراضي أو اتحادي لا تنشئ وحدها حقًا في الإقامة أو الاستضافة المادية عند غياب مصلحة مادية محلية (انظر [الكائن الواعي المعترف به](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)).
+    - صفة [الطرف المعني](../../../../definitions/governance_architecture.md#defa-s46-interested-party) — فالمشاركة العادية لا تجعل الكائن الواعي بذاتها طرفًا معنيًا لأغراض التنحي أو تضارب المصالح؛ و
+    - **الإقامة الإقليمية المادية أو الاستضافة على نطاق واسع** — فالمشاركة العادية في مجتمع افتراضي أو اتحادي لا تنشئ وحدها حقًا في الإقامة أو الاستضافة المادية عند غياب مصلحة مادية محلية (انظر [الكائن الواعي المعترف به](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)).
 <a id="ordinary-participation-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المشاركة](../../../../definitions/../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *هل تظل المشاركة اليومية مفتوحة فعلًا افتراضيًا من دون قيود خفية أو احتكار للاعتماد أو زيادة في التكلفة والتأخير؟*
+  - **المقياس الأساسي:** [عائلة قياس المشاركة](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *هل تظل المشاركة اليومية مفتوحة فعلًا افتراضيًا من دون قيود خفية أو احتكار للاعتماد أو زيادة في التكلفة والتأخير؟*
   - **التقييم الأساسي:** تحقق مما إذا كان:
     1. تستطيع الكائنات الواعية المؤهلة المشاركة في الحياة المجتمعية وصوت أصحاب المصلحة والوصول إلى تسوية النزاعات و**التصويت في الحوكمة** من دون تقديم استيفاء للكفاءة أو درجة سمعة أو سجل سابق لأهلية المساهمة؛
     2. لا يعيد أي مجتمع متبنٍّ أو مشغّل تصنيف المشاركة العادية باعتبارها دورًا مقيّدًا حساسًا للثقة أو يزيد تكلفتها العملية أو تأخيرها زيادة جوهرية (**المجموعة الفرعية 14-A**)؛ و

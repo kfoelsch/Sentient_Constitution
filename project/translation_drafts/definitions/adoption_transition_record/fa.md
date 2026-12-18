@@ -14,38 +14,38 @@
   - [**CS-4.350**](../../../../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*قانون اساسی و حکمرانی مهاجرتِ گذار پذیرش*)؛
   - [**CI-4.275**](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*حکمرانی گذار پذیرش و تحول نهادی*)؛ و
   - [فصل شانزدهم §5.6 اعتراض به سوابق گذار پذیرش](../../../../../../../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*شیوهٔ رسیدگی مجمع به اعتراض به سابقهٔ گذار پذیرش*).
-- همراه با این موارد خوانده شود: [گذار پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)، [منشور پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)، [دروازهٔ گذار پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)، [معیارهای دروازهٔ گذار پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) و [آغاز به کار](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live).
-- تمایز: سابقهٔ گذار پذیرش سندی نیست که نهادی به‌موجب آن این قانون اساسی را بپذیرد (سند پذیرش)، و [منشور پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) نیز نیست که پس از پایان گذار، ترتیبات تثبیت‌شده را بیان می‌کند.
+- همراه با این موارد خوانده شود: [گذار پذیرش](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)، [منشور پذیرش](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)، [دروازهٔ گذار پذیرش](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)، [معیارهای دروازهٔ گذار پذیرش](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) و [آغاز به کار](../../../../definitions/system_certification.md#defc-i18-go-live).
+- تمایز: سابقهٔ گذار پذیرش سندی نیست که نهادی به‌موجب آن این قانون اساسی را بپذیرد (سند پذیرش)، و [منشور پذیرش](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) نیز نیست که پس از پایان گذار، ترتیبات تثبیت‌شده را بیان می‌کند.
 
 </details>
 
 <br>
 
-*به زبان ساده: **سابقهٔ گذار پذیرش** سابقهٔ منتشرشده و جاریِ [گذار پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) پذیرنده است: برنامهٔ مرحله‌ای، دروازه‌هایی که گذرانده یا نگذرانده، دفتر ثبت تحقق کف حقوق، مسئولان پاسخ‌گو، اختیار موقت و محدودیت‌های آن، و هر مسیر خروج از شکست یا بازتنظیم خط‌پایه. همچنین ورودی‌های جست‌وجویی را که منشور پذیرش بعداً نهایی می‌کند با برچسب موقت نگه می‌دارد. وقتی پذیرنده به وضعیت پایدار می‌رسد، منشور پذیرش جای آن را می‌گیرد و سابقهٔ گذار پذیرش با حفظ کامل تاریخچه بسته و بایگانی می‌شود.*
+*به زبان ساده: **سابقهٔ گذار پذیرش** سابقهٔ منتشرشده و جاریِ [گذار پذیرش](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) پذیرنده است: برنامهٔ مرحله‌ای، دروازه‌هایی که گذرانده یا نگذرانده، دفتر ثبت تحقق کف حقوق، مسئولان پاسخ‌گو، اختیار موقت و محدودیت‌های آن، و هر مسیر خروج از شکست یا بازتنظیم خط‌پایه. همچنین ورودی‌های جست‌وجویی را که منشور پذیرش بعداً نهایی می‌کند با برچسب موقت نگه می‌دارد. وقتی پذیرنده به وضعیت پایدار می‌رسد، منشور پذیرش جای آن را می‌گیرد و سابقهٔ گذار پذیرش با حفظ کامل تاریخچه بسته و بایگانی می‌شود.*
 
 - **چیستی**
   - **در محدوده:**
-    - **شامل می‌شود:** سند منتشرشده‌ای که پذیرنده سابقهٔ [گذار پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) خود را از روز لازم‌الاجراشدن سند پذیرش تا آغاز مرحلهٔ پایدار در آن نگه می‌دارد. این سند شامل:
-      - برنامهٔ مرحله‌ای و [معیارهای دروازهٔ گذار پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)، همراه با نتیجهٔ هر دروازه و شواهد تأییدشدهٔ مبنای آن؛
+    - **شامل می‌شود:** سند منتشرشده‌ای که پذیرنده سابقهٔ [گذار پذیرش](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) خود را از روز لازم‌الاجراشدن سند پذیرش تا آغاز مرحلهٔ پایدار در آن نگه می‌دارد. این سند شامل:
+      - برنامهٔ مرحله‌ای و [معیارهای دروازهٔ گذار پذیرش](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)، همراه با نتیجهٔ هر دروازه و شواهد تأییدشدهٔ مبنای آن؛
       - دفتر تحقق کف حقوق: هر سنجهٔ آغازین، شکاف تحققِ باز و مسیر تاریخ‌دار؛
       - مالکان پاسخ‌گوی گذار پذیرش و نهادهای بازبینی؛
       - اختیار موقت، محدودیت‌های آن و هر تمدید اختیار یا بازتنظیم خط‌پایه؛
       - مسیرهای خروج از شکست که اجرا شده‌اند؛ و
-      - ورودی‌های موقتی که [منشور پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) نهایی خواهد کرد، هرکدام با برچسب موقت: تخصیص اختیار مجمع، امین سابقهٔ اهلیت و راه تماس برای استعلام دروازه‌بان، و سطوح اعتماد اعطاشده.
+      - ورودی‌های موقتی که [منشور پذیرش](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) نهایی خواهد کرد، هرکدام با برچسب موقت: تخصیص اختیار مجمع، امین سابقهٔ اهلیت و راه تماس برای استعلام دروازه‌بان، و سطوح اعتماد اعطاشده.
 
       در دروازهٔ نهایی، ورودی‌های موقت در منشور پذیرش تأیید یا جایگزین می‌شوند و سابقهٔ گذار پذیرش بسته و بایگانی می‌شود.
     - **قاعده:** سابقهٔ گذار پذیرنده را از تاریخ لازم‌الاجراشدن سند پذیرش منتشر کنید.
     - **دفاع محسوب نمی‌شود:** منشور پذیرش به‌تنهایی جای سابقهٔ گذار پذیرش را نمی‌گیرد.
   - **خارج از محدوده:**
     - سند پذیرشی که نهادی به‌موجب آن این قانون اساسی را می‌پذیرد؛
-    - [منشور پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)، که با پایان گذار آغاز می‌شود؛
-    - سابقهٔ [آغاز به کار](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live) برای نظام جدید یا گسترش بااهمیت؛ یا
+    - [منشور پذیرش](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)، که با پایان گذار آغاز می‌شود؛
+    - سابقهٔ [آغاز به کار](../../../../definitions/system_certification.md#defc-i18-go-live) برای نظام جدید یا گسترش بااهمیت؛ یا
     - اعلامیهٔ خودکاربردیِ سرپرستی که نه ورود به مرحله است، نه شاهد عبور از دروازه و نه پذیرش معتبر.
-  - **وابسته به:** [گذار پذیرش](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+  - **وابسته به:** [گذار پذیرش](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
   - قواعد اجرایی برنامه، دروازه‌ها، دفتر ثبت و اختیار موقت در [مادهٔ XXXIII](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*حکمرانی گذار پذیرش، تداوم و بازتنظیم خط‌پایه*) و مواد فرعی آن آمده‌اند؛ این مدخل فقط معنای فصل سوم را بیان می‌کند و تکلیف تازه‌ای ایجاد نمی‌کند.
 <a id="adoption-transition-record-a"></a>
 - **روش سنجش و ارزیابی**
-  - **سنجهٔ اصلی:** [خانوادهٔ سنجش تداوم](../../../../definitions/../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات دارای احساس و نظام‌ها می‌توانند از نظر بوم‌شناختی، قابل‌اتکا و در برابر شکست دوام آورند؟*
+  - **سنجهٔ اصلی:** [خانوادهٔ سنجش تداوم](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات دارای احساس و نظام‌ها می‌توانند از نظر بوم‌شناختی، قابل‌اتکا و در برابر شکست دوام آورند؟*
 
     **ارزیابی اصلی:** بررسی کنید که آیا:
     1. سابقهٔ گذار پذیرش از روز لازم‌الاجراشدن سند پذیرش منتشر و به‌روز است و نتیجه و شواهد هر دروازه در آن ثبت شده؛

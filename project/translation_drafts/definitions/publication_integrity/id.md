@@ -10,12 +10,12 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 - Sumber hilir:
   - [Bab Dua Puluh Dua §6 Uji Prosedural 2](../../../../../../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*usulan amandemen*) dan [§3.2 Usulan, Sidang, dan Jendela Komentar](../../../../../../../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Waktu, Respons, dan Tanpa Veto](../../../../../../../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*evaluasi yang diterbitkan sebelum keputusan*); dan
-  - proses lain apa pun yang memutus usulan [tindakan yang mengikat secara material](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) setelah tanggapan publik.
+  - proses lain apa pun yang memutus usulan [tindakan yang mengikat secara material](../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) setelah tanggapan publik.
 - Baca bersama:
-  - [Integritas Catatan](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*catatan resmi setelah keputusan*),
-  - [Daya Tanding](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [Proses Hukum yang Semestinya](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s17-due-process),
-  - [Transparansi](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency),
+  - [Integritas Catatan](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*catatan resmi setelah keputusan*),
+  - [Daya Tanding](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [Proses Hukum yang Semestinya](../../../../definitions/accountability_and_redress.md#defa-s17-due-process),
+  - [Transparansi](../../../../definitions/transparency_and_audit.md#defo17-transparency),
   - ketertelusuran [Subcore 3-C](../../../../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C), dan
   - [CJS-0.105 §4 Nama Jangka Waktu](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
 
@@ -34,7 +34,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
         - **Tambahan khusus proses:** unsur tambahan yang diwajibkan proses pemilik (untuk amandemen, justifikasi menurut [Bab Dua Puluh Dua §5 Beban Justifikasi dan Ketertelusuran Publik](../../../../../../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
       - **Spesifik:** cukup terperinci agar pembaca terdampak dapat mengetahui apa yang berubah baginya dan mengajukan keberatan konkret.
       - **Tepat waktu:** diterbitkan setidaknya selama jangka waktu respons yang ditetapkan sebelum keputusan. Proses pemilik menentukan jangka waktu itu dan menyesuaikannya dengan materialitas; jangka waktu tidak boleh lebih singkat dari batas minimum yang ditetapkan proses pemilik atau [CJS-0.105 §4 Nama Jangka Waktu](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
-      - **Pada jalur catatan resmi:** diterbitkan pada [jalur catatan resmi](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) yang menjadi dasar keputusan dan disimpan menurut [Integritas Catatan](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity), sehingga isi, waktu, dan redaksi usulan dapat direkonstruksi kemudian.
+      - **Pada jalur catatan resmi:** diterbitkan pada [jalur catatan resmi](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) yang menjadi dasar keputusan dan disimpan menurut [Integritas Catatan](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity), sehingga isi, waktu, dan redaksi usulan dapat direkonstruksi kemudian.
       - **Terkini:** setiap perubahan berikutnya pada usulan diterbitkan sebagai perubahan bertanggal dan tercatat. Perubahan material memulai kembali jangka waktu respons sejak tanggalnya, kecuali proses pemilik menetapkan jangka waktu lebih pendek untuk perubahan itu yang tetap memungkinkan jawaban nyata.
     - **Aturan:** Jika proses pengambilan keputusan menerima tanggapan publik atau pihak terdampak, terbitkan usulan yang mengikat secara material agar pihak tersebut dapat memahaminya dan menanggapi sebelum keputusan.
     - **Bukan pembelaan:** Pemberitahuan singkat tidak boleh menghilangkan teks persis, perubahan tercatat, atau jalur tanggapan.
@@ -42,13 +42,13 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
   - **Di luar cakupan:**
     - **Pokok perkara dan kewenangan mengambil keputusan:** apakah usulan benar secara substansi, siapa yang boleh memutuskan, dan bagaimana tanggapan ditimbang — semua itu tetap menjadi ranah proses pemilik;
     - **Langkah darurat awal:** langkah darurat mengikuti aturannya sendiri ([Bab Tujuh Belas §5.1 Langkah Darurat dan Beban untuk Melanjutkan](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), tetapi Integritas Publikasi sepenuhnya berlaku bagi keputusan untuk melanjutkannya atau menjadikannya permanen; dan
-    - **Materi terlindungi yang ditahan:** materi yang ditahan menurut aturan privasi, keselamatan, atau keamanan dijelaskan alih-alih ditampilkan, sebagaimana diatur [Integritas Catatan](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) untuk peninjauan catatan resmi.
+    - **Materi terlindungi yang ditahan:** materi yang ditahan menurut aturan privasi, keselamatan, atau keamanan dijelaskan alih-alih ditampilkan, sebagaimana diatur [Integritas Catatan](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) untuk peninjauan catatan resmi.
 <a id="publication-integrity-constitutional-a"></a>
 - **Cara mengukur dan menilai**
   - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) dan [keluarga pengukuran partisipasi](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — digunakan bersama untuk menguji apakah pihak terdampak dapat mengetahui dan menanggapi usulan sebelum diputuskan.
 
     **Penilaian utama:** Bandingkan keputusan dengan materi yang diterbitkan dan waktu penerbitannya. Periksa apakah setiap unsur telah diterbitkan, apakah teks yang diputuskan sesuai dengan versi yang dipublikasikan, apakah setiap perubahan dicatat dengan tanggalnya, dan apakah seluruh jangka waktu respons berjalan sejak perubahan material terakhir. Tanyakan apakah pembaca terdampak dapat mengetahui dari publikasi saja apa yang akan berubah baginya.
-  - **Ukuran sekunder:** [Daya Tanding](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Transparansi](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency), dan [Penyelesaian Tepat Waktu](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — ukuran tambahan untuk menemukan pemberitahuan yang hanya ada di atas kertas.
+  - **Ukuran sekunder:** [Daya Tanding](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Transparansi](../../../../definitions/transparency_and_audit.md#defo17-transparency), dan [Penyelesaian Tepat Waktu](../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — ukuran tambahan untuk menemukan pemberitahuan yang hanya ada di atas kertas.
 
     **Penilaian sekunder:** Bedakan pemberitahuan nyata dari pemberitahuan formal: publikasi tersembunyi di tempat yang sulit ditemukan pihak terdampak, ringkasan yang menyembunyikan teks operatif, jangka waktu yang bertepatan dengan masa ketika respons tidak praktis, atau rangkaian perubahan kecil yang bersama-sama mengubah usulan tanpa memulai ulang jangka waktu.
 <a id="publication-integrity-constitutional-c"></a>

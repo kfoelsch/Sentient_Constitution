@@ -9,12 +9,12 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 
 - Batas hak pemilik: [Pasal XXVIII-E](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Kontribusi, Ambang Kompetensi, dan Kelayakan Jalur Berpintu*).
 - Baca bersama:
-  - [Kedudukan Peserta](../../../../definitions/../../../../definitions/standing.md#defa38-participant-standing),
-  - [Ambang Kompetensi](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar),
-  - [Pengesahan Kompetensi](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance),
-  - [Penguncian Status](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock),
-  - [Pemangku Kepentingan](../../../../definitions/../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
-  - [Sentien yang Diakui](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), dan
+  - [Kedudukan Peserta](../../../../definitions/standing.md#defa38-participant-standing),
+  - [Ambang Kompetensi](../../../../definitions/standing.md#defa32-competency-bar),
+  - [Pengesahan Kompetensi](../../../../definitions/standing.md#defa33-competency-clearance),
+  - [Penguncian Status](../../../../definitions/standing.md#defa311-standing-lock),
+  - [Pemangku Kepentingan](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
+  - [Sentien yang Diakui](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), dan
   - [Bab Dua Puluh §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*).
 
 </details>
@@ -25,7 +25,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 
 - **Apa artinya**
   - **Termasuk dalam cakupan:**
-    - **Mencakup:** Partisipasi konstitusional dan komunitas sehari-hari yang secara bawaan tetap terbuka bagi setiap sentien yang memenuhi syarat tanpa mewajibkan [Ambang Kompetensi](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar), [Pengesahan Kompetensi](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance), atau Catatan Kedudukan Kontribusi sebelumnya ([Subcore 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Diam adalah Default*). Ini mencakup:
+    - **Mencakup:** Partisipasi konstitusional dan komunitas sehari-hari yang secara bawaan tetap terbuka bagi setiap sentien yang memenuhi syarat tanpa mewajibkan [Ambang Kompetensi](../../../../definitions/standing.md#defa32-competency-bar), [Pengesahan Kompetensi](../../../../definitions/standing.md#defa33-competency-clearance), atau Catatan Kedudukan Kontribusi sebelumnya ([Subcore 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Diam adalah Default*). Ini mencakup:
       - kehidupan komunitas umum, ekspresi publik, musyawarah, perkumpulan damai dan perbedaan pendapat, asosiasi sukarela, serta perdagangan atau penggunaan layanan sehari-hari;
       - **pemungutan suara tata kelola** menurut aturan kelayakan universal yang dipublikasikan ([Bab Dua Puluh §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*));
       - **partisipasi pemangku kepentingan** sebagai pihak terdampak dalam keputusan sistem ([Pasal XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Partisipasi, Perwakilan, dan Proses Hukum Sistem Pemangku Kepentingan*)); dan
@@ -33,13 +33,13 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
     - **Aturan:** Jaga agar partisipasi biasa tetap terbuka secara bawaan bagi sentien yang memenuhi syarat tanpa pengesahan kompetensi atau kedudukan kontribusi sebelumnya.
     - **Bukan pembelaan:** Mengganti label partisipasi biasa menjadi peran sensitif-kepercayaan tidak membenarkan pemberian gerbang akses.
   - **Batasan pembatasan:** Partisipasi biasa tidak boleh ditutup oleh Ambang Kompetensi, monopoli kredensial, pemeringkatan sosial, atau ketiadaan Catatan Kedudukan. Pembatasan atau penangguhan hanya dapat dilakukan melalui:
-    - [Penguncian Status](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock) aktif yang didasarkan pada temuan pelanggaran terverifikasi (atau penahanan final Bab Empat Belas atas hak suara tata kelola dasar karena **perbuatan tercela antikonstitusional** menurut [Bab Dua Puluh §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*)); atau
+    - [Penguncian Status](../../../../definitions/standing.md#defa311-standing-lock) aktif yang didasarkan pada temuan pelanggaran terverifikasi (atau penahanan final Bab Empat Belas atas hak suara tata kelola dasar karena **perbuatan tercela antikonstitusional** menurut [Bab Dua Puluh §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*)); atau
     - **Penangguhan Sementara** yang sempit dan berbatas waktu atau pembatasan perlindungan yang sah, tunduk pada [Pasal XXVIII-D](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Kelayakan Peninjauan Prosedural atas Pembatasan Jalur Berpintu*) dan [Pasal XXIX-B](../../../../../../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Batas Minimum Pembatasan*).
     Tidak ada pembatasan partisipasi biasa yang boleh memutus unsur esensial **Pasal III-A** (*Kelangsungan Hidup*) atau akses yang dilindungi konstitusi terhadap gugatan dan pemulihan.
   - **Di luar cakupan:**
     - **peran sensitif-kepercayaan atau berpintu** — kewenangan institusional atau tata kelola yang didelegasikan, kursi pengawasan atau panel forum, pengelolaan risiko tinggi, atau fungsi spesialis yang secara sah mensyaratkan Ambang Kompetensi dan Pengesahan Kompetensi yang dipublikasikan menurut [Bab Sebelas §3.2](../../../../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Ambang dan Pengesahan Kompetensi*);
-    - status [Pemangku Kepentingan](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) — mengikuti partisipasi biasa saja tidak menjadikan sentien sebagai Pemangku Kepentingan untuk tujuan pengunduran diri atau konflik kepentingan; dan
-    - **tempat tinggal wilayah fisik atau penampungan dalam jumlah besar** — partisipasi biasa dalam komunitas virtual atau federasi tidak dengan sendirinya menimbulkan hak atas tempat tinggal fisik atau penampungan jika tidak ada kepentingan fisik setempat (lihat [Sentien yang Diakui](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)).
+    - status [Pemangku Kepentingan](../../../../definitions/governance_architecture.md#defa-s46-interested-party) — mengikuti partisipasi biasa saja tidak menjadikan sentien sebagai Pemangku Kepentingan untuk tujuan pengunduran diri atau konflik kepentingan; dan
+    - **tempat tinggal wilayah fisik atau penampungan dalam jumlah besar** — partisipasi biasa dalam komunitas virtual atau federasi tidak dengan sendirinya menimbulkan hak atas tempat tinggal fisik atau penampungan jika tidak ada kepentingan fisik setempat (lihat [Sentien yang Diakui](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)).
 <a id="ordinary-participation-a"></a>
 - **Cara mengukur dan menilai**
   - **Ukuran utama:** [Keluarga pengukuran partisipasi](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Apakah partisipasi sehari-hari benar-benar terbuka secara bawaan tanpa gerbang tersembunyi, monopoli kredensial, atau kenaikan biaya dan penundaan?*

@@ -7,18 +7,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Связи и источники</span></strong></summary>
 
-- Компонент кластера: [Подотчетность, оспоримость и пути возмещения](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Компонент кластера: [Подотчетность, оспоримость и пути возмещения](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Источники ниже по иерархии:
   - [Подядро 10-B §5.2 Типы событий нарушения](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*тип события: препятствование подотчетности*);
   - [Подядро 10-D §4.2.2 Как записывается способ причинения вреда](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); и
   - [Подядро 14-A §8 Препятствование подотчетности: взаимодействие критериев](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - Читать вместе с:
   - [Подотчетность](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Небрежность](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [Возможность аудита](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Сохранение доказательств](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Оспоримость](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), и
-  - [Преследование за защищенное сообщение и вмешательство в доступ](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [Небрежность](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [Возможность аудита](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [Сохранение доказательств](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), и
+  - [Преследование за защищенное сообщение и вмешательство в доступ](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@
     - **Не является оправданием:** Переименование активного вмешательства в разногласие о процедуре, проведение саботажа через подчиненных или автоматизированные средства либо утверждение, что вред еще не проявился, не оправдывает Препятствование.
   - **Не входит в сферу действия:**
     - добросовестная ошибка, обычное разногласие или законное осуществление прав на неприкосновенность частной жизни, безопасность или соблюдение процедуры;
-    - пассивные либо разумно предотвратимые нарушения обязанности проявить осторожность без активного вмешательства; они относятся к [Небрежности](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence); и
-    - структурная предвзятость в путях разрешения споров без активного вмешательства; она относится к [Захвату путей разрешения споров](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
+    - пассивные либо разумно предотвратимые нарушения обязанности проявить осторожность без активного вмешательства; они относятся к [Небрежности](../../../../definitions/accountability_and_redress.md#defa-s114-negligence); и
+    - структурная предвзятость в путях разрешения споров без активного вмешательства; она относится к [Захвату путей разрешения споров](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
 <a id="obstruction-a"></a>
 - **Как измерять и оценивать**
   - **Основные меры:** [Семейство показателей подотчетности](../../../../definitions/apex_accountability_leg.md#measuring-accountability) и [семейство показателей надзора](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — проверяют, вмешивались ли участники активно в должную проверку, гарантии, доказательства, проверку или правоприменение.
 
-    **Основная оценка:** Изучить проверяемые журналы аудита, измененные или скрытые официальные записи, отключенные меры контроля, заблокированный доступ или документированное вмешательство; отличить активный саботаж или сокрытие от [Небрежности](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) либо добросовестной ошибки; и оценить, использовал ли участник предоставленную ему роль или полномочия для срыва надзора.
+    **Основная оценка:** Изучить проверяемые журналы аудита, измененные или скрытые официальные записи, отключенные меры контроля, заблокированный доступ или документированное вмешательство; отличить активный саботаж или сокрытие от [Небрежности](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) либо добросовестной ошибки; и оценить, использовал ли участник предоставленную ему роль или полномочия для срыва надзора.
 <a id="obstruction-c"></a>
 - **Что должно соблюдаться**
   - **Основное нарушение:** Не соответствуют требованиям следующие действия:

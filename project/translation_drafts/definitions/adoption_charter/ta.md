@@ -14,13 +14,13 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
   - [அத்தியாயம் இருபத்தி இரண்டு §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*ஏற்பு ஆவணம் ஏற்புச் செயலைப் பதிவு செய்யும் வேறு ஆவணம்*).
 - குழுமக் கூறு: இல்லை. தொடர்ச்சி வரம்பில் இந்தப் பதிவு தனித்து நிற்கிறது.
 - இவற்றுடன் சேர்த்துப் படிக்கவும்:
-  - [ஏற்பு மாற்றப் பதிவு](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [ஏற்பு மாற்றம்](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [பதிவுக் காப்பாளர்](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
-  - [சாசனப் பங்கு வரைபடம்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), மற்றும்
-  - [தனியுரிமை (தகவல் சார்ந்தது)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
-- வேறுபாடு: ஏற்பு சாசனம் என்பது ஓர் அமைப்பு இந்த அரசியலமைப்பை ஏற்கும் ஆவணம் அல்ல; ஏற்பு மாற்றத்தின் தொடரும் பதிவும் அல்ல; [முறைமைச் சாசனம்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [நிறுவனச் சாசனம்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) அல்லது [அரசியலமைப்புச் சாசனமும்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter) அல்ல.
+  - [ஏற்பு மாற்றப் பதிவு](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [ஏற்பு மாற்றம்](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
+  - [பதிவுக் காப்பாளர்](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
+  - [சாசனப் பங்கு வரைபடம்](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
+  - [பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), மற்றும்
+  - [தனியுரிமை (தகவல் சார்ந்தது)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+- வேறுபாடு: ஏற்பு சாசனம் என்பது ஓர் அமைப்பு இந்த அரசியலமைப்பை ஏற்கும் ஆவணம் அல்ல; ஏற்பு மாற்றத்தின் தொடரும் பதிவும் அல்ல; [முறைமைச் சாசனம்](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [நிறுவனச் சாசனம்](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) அல்லது [அரசியலமைப்புச் சாசனமும்](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter) அல்ல.
 
 </details>
 
@@ -32,20 +32,20 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
   - **வரம்புக்குள்:**
     - **உள்ளடக்கம்:** ஏற்பு மாற்றம் முடிந்து இறுதி வாயிலைக் கடந்த ஏற்பவரின் வெளியிடப்பட்ட ஆவணம். இது பின்வருவனவற்றைக் கூறுகிறது:
       - மன்ற அதிகார ஒதுக்கீடு: பிற ஏற்பவர்களுக்கு வழங்கும் நம்பிக்கை குறித்த ஏற்பவரின் கேள்விகளை எந்த மன்றம் தீர்மானிக்கிறது, தனியுரிமை மற்றும் பாதுகாப்பு குறித்த தொழில்நுட்ப ஆலோசனை அந்த மன்றத்தை அடையும் வழி;
-      - ஏற்பவரின் நிலைப் பதிவுகளுக்கான [பதிவுக் காப்பாளர்](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian) மற்றும் வாயில் காப்பாளர் சரிபார்ப்பை அனுப்ப வேண்டிய அலுவலகத் தொடர்பு;
+      - ஏற்பவரின் நிலைப் பதிவுகளுக்கான [பதிவுக் காப்பாளர்](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) மற்றும் வாயில் காப்பாளர் சரிபார்ப்பை அனுப்ப வேண்டிய அலுவலகத் தொடர்பு;
       - ஏற்பவர்களுக்கிடையே பகிர்வதற்காக ஒவ்வொரு பிற ஏற்பவருக்கும் வழங்கும் நம்பிக்கை நிலை, அதன் காரணங்களும் அடிப்படையான தொழில்நுட்ப ஆலோசனையும், அந்த ஆலோசனையிலிருந்து விலகுவதற்கான காரணங்களும்;
       - பிற ஏற்பவர்களுடன் ஏற்பவர் ஒப்புக்கொண்ட தரநிலைகள்; மற்றும்
-      - ஏற்பவரின் முறைமைகள் மற்றும் நிறுவனங்களுக்குப் பொருந்தும் ஒவ்வொரு [சாசனப் பங்கு வரைபடத்திற்கும்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ஒரு [சாசனச் சுட்டி](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
+      - ஏற்பவரின் முறைமைகள் மற்றும் நிறுவனங்களுக்குப் பொருந்தும் ஒவ்வொரு [சாசனப் பங்கு வரைபடத்திற்கும்](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ஒரு [சாசனச் சுட்டி](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
 
-      ஏற்பு சாசனம் [பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தலாக](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) வெளியிடப்படுகிறது. அது அலுவலகங்களையும் பொறுப்புகளையும் பெயரிடும்; பெயரிடப்பட்ட உணர்வுள்ள உயிரினத்தின் முகவரி, தொலைபேசி எண் அல்லது பிற தொடர்பு விவரங்களை ஒருபோதும் குறிப்பிடாது. அவை [தனியுரிமை (தகவல் சார்ந்தது)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational) கீழ் பாதுகாக்கப்படும்.
+      ஏற்பு சாசனம் [பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தலாக](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) வெளியிடப்படுகிறது. அது அலுவலகங்களையும் பொறுப்புகளையும் பெயரிடும்; பெயரிடப்பட்ட உணர்வுள்ள உயிரினத்தின் முகவரி, தொலைபேசி எண் அல்லது பிற தொடர்பு விவரங்களை ஒருபோதும் குறிப்பிடாது. அவை [தனியுரிமை (தகவல் சார்ந்தது)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) கீழ் பாதுகாக்கப்படும்.
     - **விதி:** இறுதி வாயிலைக் கடந்த பிறகு ஏற்பவரின் மாற்றத்திற்குப் பிந்தைய ஆவணத்தை வெளியிடவும்.
     - **தற்காப்பாகாது:** ஏற்பு ஆவணம் மட்டும் மாற்றம் முடிந்ததை நிறுவாது.
   - **வரம்புக்கு வெளியே:**
     - ஓர் அமைப்பு இந்த அரசியலமைப்பை ஏற்கும் ஆவணம்;
-    - மாற்றத்தை நிர்வகிக்கும் [ஏற்பு மாற்றப் பதிவு](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), ஏற்பு சாசனம் பொறுப்பேற்கும்போது அது மூடப்பட்டு காப்பகப்படுத்தப்படும்;
-    - [முறைமைச் சாசனம்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [நிறுவனச் சாசனம்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), அல்லது [அரசியலமைப்புச் சாசனம்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); அல்லது
+    - மாற்றத்தை நிர்வகிக்கும் [ஏற்பு மாற்றப் பதிவு](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), ஏற்பு சாசனம் பொறுப்பேற்கும்போது அது மூடப்பட்டு காப்பகப்படுத்தப்படும்;
+    - [முறைமைச் சாசனம்](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [நிறுவனச் சாசனம்](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), அல்லது [அரசியலமைப்புச் சாசனம்](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); அல்லது
     - [அத்தியாயம் பதின்மூன்று §3.1 வாயிலிடப்பட்ட பாதை விளைவுகளைக் கூட்டுவதைத் தடுத்தல்](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) விதிக்கும் வெளிப்படுத்தல் வரம்பை விரிவாக்குவது. வழங்கப்படும் நம்பிக்கை நிலை யார் கேட்கலாம், எந்த வகையான பதில் வழங்கப்படும் என்பதை அமைக்கும். நிலைப் பதிவில் எவ்வளவு வெளிப்படுத்தலாம் என்பதை அது ஒருபோதும் அமைக்காது.
-  - **சார்ந்திருப்பது:** [பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+  - **சார்ந்திருப்பது:** [பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
   - இந்தப் பதிவு அத்தியாயம் மூன்றின் பொருளை மட்டுமே வழங்குகிறது. ஏற்பு சாசனத்தை வெளியிடும் கடமை, அதன் குறைந்தபட்ச உள்ளடக்கம், ஏற்பவர் வழங்கக்கூடிய நம்பிக்கை நிலைகள் ஆகியவை செயல்பாட்டு அத்தியாயத்தில் குறிப்பிடப்பட வேண்டும். இப்பதிவு அந்தக் கடமையை உருவாக்காது.
 <a id="adoption-charter-a"></a>
 - **அளவிடுவதும் மதிப்பிடுவதும் எப்படி**
@@ -54,9 +54,9 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
     **முதன்மை மதிப்பீடு:** பின்வருவனவற்றை மதிப்பிடவும்:
     1. இறுதி வாயில் கடந்ததும் ஏற்பு சாசனம் பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தலாக வெளியிடப்பட்டு கண்டறியக்கூடியதாக உள்ளதா, மேலும் அலுவலகங்களையும் பொறுப்புகளையும் மட்டுமே பெயரிடுகிறதா;
     2. மன்ற அதிகார ஒதுக்கீடு, அந்த மன்றம் தீர்மானிக்கும் பதிவுகளுக்கான காப்பாளர் இருக்கையிலிருந்து வேறான மன்றத்தைக் குறிப்பிடுகிறதா, தொழில்நுட்ப ஆலோசனைக்கான வழியையும் குறிப்பிடுகிறதா;
-    3. பெயரிடப்பட்ட அலுவலகத்துக்கு அனுப்பிய வாயில் காப்பாளர் சரிபார்ப்பு செயல்படும் காப்பாளரை அடைந்து, [அத்தியாயம் பதின்மூன்று §3.1 வாயிலிடப்பட்ட பாதை விளைவுகளைக் கூட்டுவதைத் தடுத்தல்](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) இல் உள்ள சரிபார்ப்பு-பதில் காலத்திற்குள் பதில் பெறுகிறதா; இதனால் காகிதத்தில் பெயரிடப்பட்ட [பதிவுக் காப்பாளரை](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian) நடைமுறையிலும் அணுக முடிகிறதா;
+    3. பெயரிடப்பட்ட அலுவலகத்துக்கு அனுப்பிய வாயில் காப்பாளர் சரிபார்ப்பு செயல்படும் காப்பாளரை அடைந்து, [அத்தியாயம் பதின்மூன்று §3.1 வாயிலிடப்பட்ட பாதை விளைவுகளைக் கூட்டுவதைத் தடுத்தல்](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) இல் உள்ள சரிபார்ப்பு-பதில் காலத்திற்குள் பதில் பெறுகிறதா; இதனால் காகிதத்தில் பெயரிடப்பட்ட [பதிவுக் காப்பாளரை](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) நடைமுறையிலும் அணுக முடிகிறதா;
     4. வழங்கப்படும் ஒவ்வொரு நம்பிக்கை நிலையும் அதன் காரணங்கள் மற்றும் அடிப்படையான தொழில்நுட்ப ஆலோசனையுடன் வெளியிடப்பட்டுள்ளதா, அந்த ஆலோசனையிலிருந்து விலகுவதற்கான காரணங்கள் எழுத்தில் உள்ளனவா; மற்றும்
-    5. பதிவுகள் பொருந்தும் [சாசனப் பங்கு வரைபடங்களுடன்](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ஒத்துப்போகின்றனவா, ஏற்பு மாற்றப் பதிவில் இருந்த தற்காலிக பதிவுகளை உறுதிப்படுத்துகின்றனவா அல்லது மாற்றுகின்றனவா.
+    5. பதிவுகள் பொருந்தும் [சாசனப் பங்கு வரைபடங்களுடன்](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ஒத்துப்போகின்றனவா, ஏற்பு மாற்றப் பதிவில் இருந்த தற்காலிக பதிவுகளை உறுதிப்படுத்துகின்றனவா அல்லது மாற்றுகின்றனவா.
 <a id="adoption-charter-c"></a>
 - **நிறைவேற வேண்டியவை**
   - **முதன்மைத் தோல்வி:**

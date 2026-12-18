@@ -7,12 +7,12 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak sumber</span></strong></summary>
 
-- Komponen klaster: [Akuntabilitas, Daya Tanding, dan Jalur Pemulihan](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Komponen klaster: [Akuntabilitas, Daya Tanding, dan Jalur Pemulihan](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Baca bersama:
   - [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Daya Tanding](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [Keadilan Prosedural](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), dan
-  - [Proporsionalitas](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - [Daya Tanding](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [Keadilan Prosedural](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), dan
+  - [Proporsionalitas](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -23,9 +23,9 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 - **Apa artinya**
   - **Termasuk dalam cakupan:**
     - **Mencakup:** Pengakuan, jalur koreksi, dan pemulihan proporsional untuk:
-      - [Kerugian](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa15-harm) material;
+      - [Kerugian](../../../../definitions/harm_and_proportionality.md#defa15-harm) material;
       - kegagalan yang memengaruhi hak; atau
-      - perilaku yang merusak [Keandalan](../../../../definitions/../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
+      - perilaku yang merusak [Keandalan](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
 
       Ini mencakup kerugian:
       - tertunda;
@@ -48,7 +48,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 - **Cara mengukur dan menilai**
   - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) dan [keluarga pengukuran ketepatan waktu](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — digunakan bersama ukuran relevan lainnya untuk menilai tanggung jawab dan apakah tindakan dilakukan tanpa penundaan yang merugikan.
 
-    **Penilaian utama:** Terapkan [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability), [Daya Tanding](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Dampak Material](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact), dan [Proporsionalitas](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Periksa apakah remediasi:
+    **Penilaian utama:** Terapkan [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability), [Daya Tanding](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Dampak Material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact), dan [Proporsionalitas](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Periksa apakah remediasi:
     - palsu;
     - tidak dapat diakses;
     - kekurangan dana;
@@ -58,5 +58,5 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 - **Hal yang wajib dipenuhi**
   - **Kegagalan utama:** Menahan pemulihan yang berfungsi ketika diwajibkan oleh Bab Empat atau norma yang mengikat merupakan tindakan yang tidak patuh. Tanggapan simbolis, hasil yang hanya menghukum, saluran pemulihan yang tidak dapat diakses, atau label pemulihan, remediasi, maupun penyelesaian yang membiarkan masalah tak teratasi tidak dapat menggantikan remediasi efektif, terutama bila menggagalkan:
     - [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability);
-    - [Daya Tanding](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability); atau
-    - [Keadilan Prosedural](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).
+    - [Daya Tanding](../../../../definitions/accountability_and_redress.md#defa-s16-contestability); atau
+    - [Keadilan Prosedural](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).

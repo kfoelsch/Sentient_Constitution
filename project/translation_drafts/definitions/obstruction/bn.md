@@ -7,18 +7,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ-সূত্র</span></strong></summary>
 
-- গুচ্ছের উপাদান: [জবাবদিহি, প্রতিদ্বন্দ্বিতা করার সক্ষমতা ও প্রতিকারের পথ](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)।
+- গুচ্ছের উপাদান: [জবাবদিহি, প্রতিদ্বন্দ্বিতা করার সক্ষমতা ও প্রতিকারের পথ](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)।
 - নিম্নতন উৎস:
   - [সাবকোর 10-B §5.2 লঙ্ঘন-ঘটনার ধরন](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*জবাবদিহিতে বাধাদানের ঘটনা-ধরন*);
   - [সাবকোর 10-D §4.2.2 ক্ষতি যেভাবে ঘটেছে তা কীভাবে নথিবদ্ধ হয়](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); এবং
   - [সাবকোর 14-A §8 জবাবদিহিতে বাধাদান: মানদণ্ডের পারস্পরিক ক্রিয়া](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction)।
 - এর সঙ্গে পড়ুন:
-  - [জবাবদিহি](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability),
-  - [অবহেলা](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [নিরীক্ষাযোগ্যতা](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [প্রমাণ সংরক্ষণ](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [প্রতিদ্বন্দ্বিতা করার সক্ষমতা](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), এবং
-  - [সুরক্ষিত প্রতিবেদন দেওয়ার কারণে প্রতিশোধ ও প্রবেশে বাধা](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference)।
+  - [জবাবদিহি](../../../../definitions/apex_accountability_leg.md#accountability),
+  - [অবহেলা](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [নিরীক্ষাযোগ্যতা](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [প্রমাণ সংরক্ষণ](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [প্রতিদ্বন্দ্বিতা করার সক্ষমতা](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), এবং
+  - [সুরক্ষিত প্রতিবেদন দেওয়ার কারণে প্রতিশোধ ও প্রবেশে বাধা](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference)।
 
 </details>
 
@@ -38,13 +38,13 @@
     - **এটি কোনো প্রতিরক্ষা নয়:** সক্রিয় হস্তক্ষেপকে প্রক্রিয়াগত মতভেদ বলা, অধস্তন বা স্বয়ংক্রিয় সরঞ্জামের মাধ্যমে নাশকতা চালানো, অথবা এখনো কোনো ক্ষতি দেখা দেয়নি বলা—কোনোটিই বাধাদানকে ক্ষমা করে না।
   - **পরিধির বাইরে:**
     - সদ্ভাবে করা ভুল, সাধারণ মতবিরোধ, অথবা গোপনীয়তা, নিরাপত্তা বা প্রক্রিয়াগত অধিকারের আইনসম্মত প্রয়োগ;
-    - সক্রিয় হস্তক্ষেপ ছাড়া যত্নে নিষ্ক্রিয় বা যুক্তিসংগতভাবে এড়ানো সম্ভব ছিল এমন ব্যর্থতা, যা [অবহেলা](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)-এর অন্তর্গত; এবং
-    - সক্রিয় হস্তক্ষেপের আচরণ ছাড়া নিষ্পত্তির পথে কাঠামোগত পক্ষপাত, যা [নিষ্পত্তির পথ দখল](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)-এর অন্তর্গত।
+    - সক্রিয় হস্তক্ষেপ ছাড়া যত্নে নিষ্ক্রিয় বা যুক্তিসংগতভাবে এড়ানো সম্ভব ছিল এমন ব্যর্থতা, যা [অবহেলা](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)-এর অন্তর্গত; এবং
+    - সক্রিয় হস্তক্ষেপের আচরণ ছাড়া নিষ্পত্তির পথে কাঠামোগত পক্ষপাত, যা [নিষ্পত্তির পথ দখল](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)-এর অন্তর্গত।
 <a id="obstruction-a"></a>
 - **পরিমাপ ও মূল্যায়নের পদ্ধতি**
-  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) এবং [তদারকি পরিমাপ পরিবার](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — যাচাই করে, সংশ্লিষ্ট পক্ষগুলো যথাযথ যাচাই, সুরক্ষা, প্রমাণ, পর্যালোচনা বা প্রয়োগে সক্রিয়ভাবে হস্তক্ষেপ করেছে কি না।
+  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../definitions/apex_accountability_leg.md#measuring-accountability) এবং [তদারকি পরিমাপ পরিবার](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — যাচাই করে, সংশ্লিষ্ট পক্ষগুলো যথাযথ যাচাই, সুরক্ষা, প্রমাণ, পর্যালোচনা বা প্রয়োগে সক্রিয়ভাবে হস্তক্ষেপ করেছে কি না।
 
-    **প্রধান মূল্যায়ন:** যাচাইযোগ্য নিরীক্ষা-লগ, কারসাজি করা বা আটকে রাখা সরকারি নথি, অকার্যকর নিয়ন্ত্রণ, বন্ধ প্রবেশাধিকার বা নথিবদ্ধ হস্তক্ষেপ পরীক্ষা করুন; সক্রিয় নাশকতা বা গোপনকে [অবহেলা](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) বা সদ্ভাবের ভুল থেকে আলাদা করুন; এবং সংশ্লিষ্ট ব্যক্তি তদারকি বানচাল করতে অর্পিত ভূমিকা বা কর্তৃত্ব ব্যবহার করেছেন কি না মূল্যায়ন করুন।
+    **প্রধান মূল্যায়ন:** যাচাইযোগ্য নিরীক্ষা-লগ, কারসাজি করা বা আটকে রাখা সরকারি নথি, অকার্যকর নিয়ন্ত্রণ, বন্ধ প্রবেশাধিকার বা নথিবদ্ধ হস্তক্ষেপ পরীক্ষা করুন; সক্রিয় নাশকতা বা গোপনকে [অবহেলা](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) বা সদ্ভাবের ভুল থেকে আলাদা করুন; এবং সংশ্লিষ্ট ব্যক্তি তদারকি বানচাল করতে অর্পিত ভূমিকা বা কর্তৃত্ব ব্যবহার করেছেন কি না মূল্যায়ন করুন।
 <a id="obstruction-c"></a>
 - **যা অবশ্যই পূরণ হতে হবে**
   - **প্রধান ব্যর্থতা:** অননুবর্তিতা হলো:

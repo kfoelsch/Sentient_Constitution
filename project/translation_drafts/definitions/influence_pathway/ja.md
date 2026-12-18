@@ -9,12 +9,12 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/sta
 
 - 正式な所管： [第12章 §4.4](../../../../../../../core_12.000_violation_consequences.md#446-influence-pathway-locks) (12.000 §4.4)（*影響経路のロック*）。
 - 以下と併せて読む：
-  - [ゲート付き経路](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway)、
-  - [地位ロック](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock)、
-  - [利害関係者](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)、
-  - [内部者の優位性](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage)、
-  - [システム掌握](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)、
-  - [掌握防止](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)、
+  - [ゲート付き経路](../../../../definitions/standing.md#defa35-gated-pathway)、
+  - [地位ロック](../../../../definitions/standing.md#defa311-standing-lock)、
+  - [利害関係者](../../../../definitions/governance_architecture.md#defa-s46-interested-party)、
+  - [内部者の優位性](../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage)、
+  - [システム掌握](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)、
+  - [掌握防止](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)、
   - [第XVI-A条](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影響接触とロビー活動の境界*）、および
   - [サブコア14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1)（*贈賄と不適切な利益交換*）。
 
@@ -27,14 +27,14 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/sta
 - **定義**
   - **対象範囲:**
     - **含むもの:**
-      - 公開のフォーラム事件記録における公開の主張以外の方法で、決定、審査、監査、調達、選定、または決定の支援を行う機関、役職者、システムの決定を左右しようとする感覚ある存在の[ゲート付き経路](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway)。
+      - 公開のフォーラム事件記録における公開の主張以外の方法で、決定、審査、監査、調達、選定、または決定の支援を行う機関、役職者、システムの決定を左右しようとする感覚ある存在の[ゲート付き経路](../../../../definitions/standing.md#defa35-gated-pathway)。
       - 経路には5種類あります。
         - **接触:** [第XVI-A条](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影響接触とロビー活動の境界*）に定める影響接触。
         - **アクセス:** 非公開の窓口、説明会、助言・連絡役の席、内部情報、紹介、仲介された会合。
         - **利益交換:** [サブコア14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange)（*贈賄と不適切な利益交換*）の説明に従い、案件に結び付く価値あるものを申し出る、約束する、渡す、求める、受け取る、または取り次ぐこと。対価関係のほか、贈答、接待、旅行、便宜、雇用や将来の役職、契約、推薦、情報、脅威の軽減、優遇などの非金銭的価値を含み、直接、仲介者、関連組織、ペーパーカンパニーを通じて行う場合や、決定後まで延期する場合も含みます。
         - **支持の捏造:** 架空の賛同者、隠れみの団体、支持を装った大規模キャンペーン、一見独立した専門家や研究への非開示の資金提供、決定側のシステムを誘導すること。
         - **圧力:** 脅迫と報復。
-      - 接触とアクセスの主体は[利害関係者](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)です。利益交換、支持の捏造、圧力は、その利益を受け取る者や取り次ぐ者を含め、参加するすべての感覚ある存在に及びます。
+      - 接触とアクセスの主体は[利害関係者](../../../../definitions/governance_architecture.md#defa-s46-interested-party)です。利益交換、支持の捏造、圧力は、その利益を受け取る者や取り次ぐ者を含め、参加するすべての感覚ある存在に及びます。
       - 仲介者、関連組織、ペーパーカンパニー、承継者、またはその感覚ある存在に代わって行動するシステムを通じて経路を利用した場合も、その存在自身の経路です。
     - **規則:** 対象となる決定を左右しようとする行為に、列挙された経路の規則を適用します。
     - **抗弁にならないもの:** 通常の接触だけでは、ゲート付きの影響経路は成立しません。

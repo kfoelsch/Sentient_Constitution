@@ -9,11 +9,11 @@ AI支援による翻訳草案、未レビュー。英語原文: `definitions/gov
 - 下流:
   - [Subcore 7-I §7.2 主要な影響力行使者の記録](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); および
   - [Subcore 17-D §4 保存区分と物理バックアップ](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)。主要な影響力行使者の記録を必須記録として挙げる。
-- クラスター構成要素: [ガバナンス構造、分権化、集中](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
+- クラスター構成要素: [ガバナンス構造、分権化、集中](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
 - 以下と併読:
-  - [利害関係者](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)、
-  - [対象機関](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body)、および
-  - [必須記録](../../../../definitions/../../../../definitions/forums_and_routing.md#defa24-essential-record)。
+  - [利害関係者](../../../../definitions/governance_architecture.md#defa-s46-interested-party)、
+  - [対象機関](../../../../definitions/governance_architecture.md#defa-s41-covered-body)、および
+  - [必須記録](../../../../definitions/forums_and_routing.md#defa24-essential-record)。
 - 層: [前文 §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers)に基づく憲法契約層 (CCL) とステークホルダー・システム参加 (SSP) の双方に適用。
 </details>
 
@@ -25,10 +25,10 @@ AI支援による翻訳草案、未レビュー。英語原文: `definitions/gov
     - **規則:** 贈与集計期間全体にわたって、共同または仲介者経由で行動する当事者の支出を合算し、定められた基準値と照合する。
     - **抗弁にならないもの:** 自らの利害のためだけに無報酬で行う擁護活動は、単独では主要な影響力行使者の地位を成立させない。
   - **対象外:** 自らの利害についてのみ、無報酬で、他者のためではなく発言するセンティエ。完全な贈与集計期間を通じて全基準値を下回る当事者は、主要な影響力行使者の記録は保管されるものの、現行の該当者ではなくなる。
-  - **依存関係:** [利害関係者](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party); [重要な利害](../../../../../../../core_00.000_preamble.md#material-stake)。これにより採用者はより低い基準値を設定できる。
+  - **依存関係:** [利害関係者](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [重要な利害](../../../../../../../core_00.000_preamble.md#material-stake)。これにより採用者はより低い基準値を設定できる。
 <a id="major-influencer-a"></a>
 - **測定と評価**
-  - **主たる測定:** [説明責任測定ファミリー](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) — 基準を超える各当事者が特定され、記録されているかを検査する。
+  - **主たる測定:** [説明責任測定ファミリー](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — 基準を超える各当事者が特定され、記録されているかを検査する。
     **主たる評価:** 次を評価する。
     1. 支出と労力が、対象機関すべてについて、共同または仲介者経由で行動する当事者と合わせて計上されていること。
     2. 各主要な影響力行使者の記録が必須記録として保管され、別々の地域に物理的バックアップがあり、異なる保管責任者が管理していること。

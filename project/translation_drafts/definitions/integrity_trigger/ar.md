@@ -13,12 +13,12 @@
   - [الفصل الفرعي 4-B §5 متى يصبح المحفّز سوء سلوك](../../../../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5)؛
   - **CI-6.210** (*نزاهة تضارب المصالح ومكافحة الاستحواذ والفساد*)؛ و
   - **CJS-3.110 §6** (*عمليات ضمان النزاهة والمرونة*).
-- مكوّن المجموعة: [بنية الحوكمة واللامركزية والتركيز](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- مكوّن المجموعة: [بنية الحوكمة واللامركزية والتركيز](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - يُقرأ مع:
-  - [الطرف ذو المصلحة](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [الاستقلالية](../../../../definitions/../../../../definitions/governance_architecture.md#independence)،
-  - [استحواذ النظام](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)، و
-  - [مكافحة الاستحواذ](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [الطرف ذو المصلحة](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
+  - [الاستقلالية](../../../../definitions/governance_architecture.md#independence)،
+  - [استحواذ النظام](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)، و
+  - [مكافحة الاستحواذ](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
 - الطبقة: ينطبق ضمن كل من **طبقة العقد الدستوري (CCL)** و**مشاركة نظام أصحاب المصلحة (SSP)** بموجب [الديباجة §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -33,10 +33,10 @@
     - **القاعدة:** تحديد بلاغ أو علامة ذات أساس معلن ضمن فئة من فئات محفّزات الفصل الفرعي 4-B.
     - **ليس دفاعًا:** المحفّز ليس نتيجة موثقة تثبت وقوع مخالفة ولا تصنيفًا لسوء السلوك.
   - **خارج النطاق:** المحفّز ليس نتيجة موثقة تثبت وقوع مخالفة، ولا سجلًا قائمًا للمخالفة، ولا تصنيفًا لسوء السلوك المناهض للدستور. ولا يشكل الخلاف مع قرار أو الشكوى بلا أساس معلن أو كثرة الشكاوى محفّزًا بحد ذاته.
-  - **يعتمد على:** [الطرف ذو المصلحة](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)؛ [الاستقلالية](../../../../definitions/../../../../definitions/governance_architecture.md#independence).
+  - **يعتمد على:** [الطرف ذو المصلحة](../../../../definitions/governance_architecture.md#defa-s46-interested-party)؛ [الاستقلالية](../../../../definitions/governance_architecture.md#independence).
 <a id="integrity-trigger-a"></a>
 - **القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس الرقابة](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — تستخدمان معًا لاختبار ما إذا جرى الإقرار بالمحفّزات وتسجيلها والتحقيق فيها بواسطة جهة مستقلة.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس الرقابة](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — تستخدمان معًا لاختبار ما إذا جرى الإقرار بالمحفّزات وتسجيلها والتحقيق فيها بواسطة جهة مستقلة.
 
     **التقييم الأساسي:** قيّم ما إذا كان:
     1. البلاغ أو العلامة قد صُنّفا ضمن الفئة الصحيحة، مع تسجيل أساسهما المعلن؛

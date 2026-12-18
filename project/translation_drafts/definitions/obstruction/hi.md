@@ -7,18 +7,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- समूह घटक: [जवाबदेही, चुनौती-क्षमता और उपचार के मार्ग](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)।
+- समूह घटक: [जवाबदेही, चुनौती-क्षमता और उपचार के मार्ग](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)।
 - निचले स्रोत:
   - [सबकोर 10-B §5.2 उल्लंघन-घटना के प्रकार](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*जवाबदेही में बाधा का घटना-प्रकार*);
   - [सबकोर 10-D §4.2.2 हानि कैसे हुई, इसका अभिलेख कैसे बनता है](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); और
   - [सबकोर 14-A §8 जवाबदेही में बाधा: मानदंडों की परस्पर क्रिया](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction)।
 - इनके साथ पढ़ें:
-  - [जवाबदेही](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability),
-  - [लापरवाही](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [लेखापरीक्षा-योग्यता](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [साक्ष्य का संरक्षण](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [चुनौती-क्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), और
-  - [संरक्षित रिपोर्टिंग के विरुद्ध प्रतिशोध और पहुँच में हस्तक्षेप](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference)।
+  - [जवाबदेही](../../../../definitions/apex_accountability_leg.md#accountability),
+  - [लापरवाही](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [लेखापरीक्षा-योग्यता](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [साक्ष्य का संरक्षण](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [चुनौती-क्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), और
+  - [संरक्षित रिपोर्टिंग के विरुद्ध प्रतिशोध और पहुँच में हस्तक्षेप](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference)।
 
 </details>
 
@@ -38,13 +38,13 @@
     - **यह बचाव नहीं है:** सक्रिय हस्तक्षेप को प्रक्रिया-विवाद कहना, अधीनस्थों या स्वचालित साधनों से तोड़फोड़ करवाना, या यह दावा करना कि अभी तक कोई हानि सामने नहीं आई है—इनमें से कोई भी जवाबदेही में बाधा को माफ़ नहीं करता।
   - **दायरे से बाहर:**
     - सद्भावना की त्रुटि, सामान्य असहमति, या निजता, सुरक्षा अथवा प्रक्रिया के अधिकारों का वैध प्रयोग;
-    - सक्रिय हस्तक्षेप के बिना देखभाल में निष्क्रिय या उचित रूप से टाली जा सकने वाली विफलताएँ, जो [लापरवाही](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) के अंतर्गत आती हैं; और
-    - सक्रिय हस्तक्षेप के आचरण के बिना समाधान-मार्गों में संरचनात्मक पक्षपात, जो [समाधान-मार्गों पर कब्ज़े](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) के अंतर्गत आता है।
+    - सक्रिय हस्तक्षेप के बिना देखभाल में निष्क्रिय या उचित रूप से टाली जा सकने वाली विफलताएँ, जो [लापरवाही](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) के अंतर्गत आती हैं; और
+    - सक्रिय हस्तक्षेप के आचरण के बिना समाधान-मार्गों में संरचनात्मक पक्षपात, जो [समाधान-मार्गों पर कब्ज़े](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) के अंतर्गत आता है।
 <a id="obstruction-a"></a>
 - **मापन और आकलन कैसे करें**
-  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) और [निरीक्षण मापन परिवार](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — यह जाँचते हैं कि क्या कर्ताओं ने समुचित जाँच-पड़ताल, सुरक्षा-उपायों, साक्ष्य, समीक्षा या प्रवर्तन में सक्रिय हस्तक्षेप किया।
+  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/apex_accountability_leg.md#measuring-accountability) और [निरीक्षण मापन परिवार](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — यह जाँचते हैं कि क्या कर्ताओं ने समुचित जाँच-पड़ताल, सुरक्षा-उपायों, साक्ष्य, समीक्षा या प्रवर्तन में सक्रिय हस्तक्षेप किया।
 
-    **प्राथमिक आकलन:** सत्यापन योग्य लेखापरीक्षा लॉग, छेड़े गए या रोके गए आधिकारिक अभिलेख, निष्क्रिय नियंत्रण, अवरुद्ध पहुँच या दर्ज हस्तक्षेप की जाँच करें; सक्रिय तोड़फोड़ या छिपाव को [लापरवाही](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) या सद्भावना की त्रुटि से अलग करें; और आकलन करें कि क्या कर्ता ने निरीक्षण विफल करने के लिए सौंपे गए पद या अधिकार का उपयोग किया।
+    **प्राथमिक आकलन:** सत्यापन योग्य लेखापरीक्षा लॉग, छेड़े गए या रोके गए आधिकारिक अभिलेख, निष्क्रिय नियंत्रण, अवरुद्ध पहुँच या दर्ज हस्तक्षेप की जाँच करें; सक्रिय तोड़फोड़ या छिपाव को [लापरवाही](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) या सद्भावना की त्रुटि से अलग करें; और आकलन करें कि क्या कर्ता ने निरीक्षण विफल करने के लिए सौंपे गए पद या अधिकार का उपयोग किया।
 <a id="obstruction-c"></a>
 - **क्या कायम रहना चाहिए**
   - **प्राथमिक विफलता:** निम्नलिखित गैर-अनुपालन है:

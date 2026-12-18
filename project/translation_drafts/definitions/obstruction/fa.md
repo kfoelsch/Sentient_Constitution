@@ -7,18 +7,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- مؤلفهٔ خوشه: [مسیرهای پاسخ‌گویی، امکان اعتراض و جبران](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- مؤلفهٔ خوشه: [مسیرهای پاسخ‌گویی، امکان اعتراض و جبران](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - منابع پایین‌دستی:
   - [زیربخش 10-B §5.2 انواع رویدادهای نقض](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*نوع رویدادِ اخلال در پاسخ‌گویی*)؛
   - [زیربخش 10-D §4.2.2 نحوهٔ ثبت چگونگی وقوع آسیب](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)؛ و
   - [زیربخش 14-A §8 اخلال در پاسخ‌گویی: تعامل معیارها](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - همراه با این موارد خوانده شود:
-  - [پاسخ‌گویی](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability)،
-  - [سهل‌انگاری](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)،
-  - [حسابرسی‌پذیری](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability)،
-  - [حفظ شواهد](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)،
-  - [امکان اعتراض](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و
-  - [تلافی‌جویی علیه گزارش‌دهیِ حمایت‌شده و مداخله در دسترسی](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [پاسخ‌گویی](../../../../definitions/apex_accountability_leg.md#accountability)،
+  - [سهل‌انگاری](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)،
+  - [حسابرسی‌پذیری](../../../../definitions/transparency_and_audit.md#defo11-auditability)،
+  - [حفظ شواهد](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)،
+  - [امکان اعتراض](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و
+  - [تلافی‌جویی علیه گزارش‌دهیِ حمایت‌شده و مداخله در دسترسی](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@
     - **دفاع محسوب نمی‌شود:** نامیدن مداخلهٔ فعال به‌عنوان اختلاف رویه‌ای، پیش‌بردن خرابکاری از طریق زیردستان یا ابزارهای خودکار، یا ادعای اینکه هنوز آسیبی آشکار نشده، اخلال را توجیه نمی‌کند.
   - **خارج از محدوده:**
     - خطای با حسن‌نیت، اختلاف عادی یا اعمال قانونی حقوق حریم خصوصی، امنیت یا رویه؛
-    - کوتاهی منفعلانه یا قابل‌اجتناب به‌طور معقول در مراقبت، بدون مداخلهٔ فعال، که ذیل [سهل‌انگاری](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) قرار می‌گیرد؛ و
-    - سوگیری ساختاری در مسیرهای حل‌وفصل، بدون رفتارِ مداخله‌گرانهٔ فعال، که ذیل [تسخیر مسیرهای حل‌وفصل](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) قرار می‌گیرد.
+    - کوتاهی منفعلانه یا قابل‌اجتناب به‌طور معقول در مراقبت، بدون مداخلهٔ فعال، که ذیل [سهل‌انگاری](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) قرار می‌گیرد؛ و
+    - سوگیری ساختاری در مسیرهای حل‌وفصل، بدون رفتارِ مداخله‌گرانهٔ فعال، که ذیل [تسخیر مسیرهای حل‌وفصل](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) قرار می‌گیرد.
 <a id="obstruction-a"></a>
 - **روش سنجش و ارزیابی**
-  - **سنجهٔ اصلی:** [خانوادهٔ سنجش پاسخ‌گویی](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانوادهٔ سنجش نظارت](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — بررسی می‌کنند که آیا کنشگران فعالانه در بررسی مقتضی، تدابیر حفاظتی، شواهد، بازبینی یا اجرا مداخله کرده‌اند.
+  - **سنجهٔ اصلی:** [خانوادهٔ سنجش پاسخ‌گویی](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانوادهٔ سنجش نظارت](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — بررسی می‌کنند که آیا کنشگران فعالانه در بررسی مقتضی، تدابیر حفاظتی، شواهد، بازبینی یا اجرا مداخله کرده‌اند.
 
-    **ارزیابی اصلی:** گزارش‌های حسابرسی قابل‌راستی‌آزمایی، سوابق رسمیِ دست‌کاری یا پنهان‌شده، کنترل‌های ازکارافتاده، دسترسی مسدودشده یا مداخلهٔ مستند را بررسی کنید؛ خرابکاری یا پنهان‌کاری فعال را از [سهل‌انگاری](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) یا خطای با حسن‌نیت جدا کنید؛ و بسنجید که آیا کنشگر برای ناکام‌گذاشتن نظارت از نقش یا اختیار واگذارشده استفاده کرده است.
+    **ارزیابی اصلی:** گزارش‌های حسابرسی قابل‌راستی‌آزمایی، سوابق رسمیِ دست‌کاری یا پنهان‌شده، کنترل‌های ازکارافتاده، دسترسی مسدودشده یا مداخلهٔ مستند را بررسی کنید؛ خرابکاری یا پنهان‌کاری فعال را از [سهل‌انگاری](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) یا خطای با حسن‌نیت جدا کنید؛ و بسنجید که آیا کنشگر برای ناکام‌گذاشتن نظارت از نقش یا اختیار واگذارشده استفاده کرده است.
 <a id="obstruction-c"></a>
 - **الزامات**
   - **نقص اصلی:** موارد زیر عدم‌انطباق‌اند:

@@ -14,13 +14,13 @@
   - [Глава двадцать вторая §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*документ о принятии фиксирует принятие и является отдельным документом*).
 - Компонент кластера: нет. Этот пункт самостоятельно действует в сфере Непрерывности.
 - Читать вместе с:
-  - [Запись о переходе принятия](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [Переход принятия](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Хранитель записи](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
-  - [Карта ролей хартии](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [Публичное раскрытие базового уровня надзора](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), и
-  - [Конфиденциальность (информационная)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
-- Разграничение: Хартия принятия — не документ, которым орган принимает эту Конституцию; не текущая запись Перехода принятия; и не [Хартия системы](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Институциональная хартия](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) или [Конституционная хартия](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
+  - [Запись о переходе принятия](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [Переход принятия](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
+  - [Хранитель записи](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
+  - [Карта ролей хартии](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
+  - [Публичное раскрытие базового уровня надзора](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), и
+  - [Конфиденциальность (информационная)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+- Разграничение: Хартия принятия — не документ, которым орган принимает эту Конституцию; не текущая запись Перехода принятия; и не [Хартия системы](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Институциональная хартия](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) или [Конституционная хартия](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
 
 </details>
 
@@ -32,20 +32,20 @@
   - **Входит в сферу действия:**
     - **Охватывает:** Опубликованный документ принимающей стороны, чей Переход принятия завершен и которая прошла окончательный шлюз. Он устанавливает:
       - распределение полномочий Форума: какой Форум решает вопросы о доверии, оказываемом другим принимающим сторонам, и каким путем в этот Форум поступают технические рекомендации о конфиденциальности и безопасности;
-      - [Хранителя записи](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian) для Записей статуса и контакт учреждения, которому направляется проверка смотрителя ворот;
+      - [Хранителя записи](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) для Записей статуса и контакт учреждения, которому направляется проверка смотрителя ворот;
       - степень доверия, оказываемую каждой другой принимающей стороне для обмена между ними, причины и технические рекомендации, на которых она основана, а также причины любого отступления от этих рекомендаций;
       - стандарты, согласованные с другими принимающими сторонами; и
-      - [Указатель хартии](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) на каждую [Карту ролей хартии](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map), применимую к системам и учреждениям принимающей стороны.
+      - [Указатель хартии](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) на каждую [Карту ролей хартии](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map), применимую к системам и учреждениям принимающей стороны.
 
-      Хартия принятия публикуется как [Публичное раскрытие базового уровня надзора](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). В ней указываются учреждения и роли, но не адрес, телефон и иные контакты конкретного разумного существа; эти сведения защищены [Конфиденциальностью (информационной)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+      Хартия принятия публикуется как [Публичное раскрытие базового уровня надзора](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). В ней указываются учреждения и роли, но не адрес, телефон и иные контакты конкретного разумного существа; эти сведения защищены [Конфиденциальностью (информационной)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
     - **Правило:** После прохождения окончательного шлюза опубликовать документ принимающей стороны о периоде после перехода.
     - **Не является оправданием:** Один лишь документ о принятии не доказывает завершение перехода.
   - **Не входит в сферу действия:**
     - документ, которым орган принимает эту Конституцию;
-    - [Запись о переходе принятия](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), которая регулирует переход и закрывается с передачей полномочий Хартии принятия, после чего архивируется;
-    - [Хартия системы](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Институциональная хартия](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) или [Конституционная хартия](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); или
+    - [Запись о переходе принятия](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), которая регулирует переход и закрывается с передачей полномочий Хартии принятия, после чего архивируется;
+    - [Хартия системы](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Институциональная хартия](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) или [Конституционная хартия](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); или
     - расширение раскрываемых сведений за пределы [Главы тринадцатой §3.1 Запрет объединения эффектов закрытых путей](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). Степень доверия определяет, кто вправе спросить и какой тип ответа получить. Она никогда не устанавливает объем раскрытия Записи статуса.
-  - **Зависит от:** [Публичного раскрытия базового уровня надзора](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+  - **Зависит от:** [Публичного раскрытия базового уровня надзора](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
   - Этот пункт определяет только значение в Главе третьей. Обязанность публиковать Хартию принятия, ее минимальное содержание и доступные степени доверия должны быть установлены в действующей главе. Сам этот пункт такой обязанности не создает.
 <a id="adoption-charter-a"></a>
 - **Как измерять и оценивать**
@@ -54,9 +54,9 @@
     **Основная оценка:** Проверить:
     1. опубликована ли Хартия принятия и можно ли найти ее как Публичное раскрытие базового уровня надзора после прохождения окончательного шлюза, и указаны ли в ней только учреждения и роли;
     2. указывает ли распределение полномочий Форума на Форум, отдельный от места хранителя тех записей, по которым он принимает решения, и указан ли путь для технических рекомендаций;
-    3. достигает ли проверка, направленная в указанное учреждение, работающего хранителя и получает ли ответ в срок ответа на проверку, установленный [Главой тринадцатой §3.1 Запрет объединения эффектов закрытых путей](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), так что названный на бумаге [Хранитель записи](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian) доступен и на практике;
+    3. достигает ли проверка, направленная в указанное учреждение, работающего хранителя и получает ли ответ в срок ответа на проверку, установленный [Главой тринадцатой §3.1 Запрет объединения эффектов закрытых путей](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), так что названный на бумаге [Хранитель записи](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) доступен и на практике;
     4. опубликованы ли каждая предоставленная степень доверия, ее основания и технические рекомендации, на которых она зиждется, а также письменные причины отступления от этих рекомендаций; и
-    5. соответствуют ли записи применимым [Картам ролей хартии](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) и подтверждают или заменяют ли временные записи из Записи о переходе принятия.
+    5. соответствуют ли записи применимым [Картам ролей хартии](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) и подтверждают или заменяют ли временные записи из Записи о переходе принятия.
 <a id="adoption-charter-c"></a>
 - **Что должно соблюдаться**
   - **Основное нарушение:**

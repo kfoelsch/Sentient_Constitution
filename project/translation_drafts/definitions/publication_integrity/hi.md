@@ -10,12 +10,12 @@
 - निचले स्रोत:
   - [अध्याय बाईस §6 प्रक्रियात्मक कसौटी 2](../../../../../../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*प्रस्तावित संशोधन*) और [§3.2 प्रस्ताव, सुनवाई और टिप्पणी की अवधि](../../../../../../../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [सबकोर 7-B §6 समय, उत्तर और वीटो का अभाव](../../../../../../../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*निर्णय से पहले प्रकाशित मूल्यांकन*); और
-  - कोई अन्य प्रक्रिया जो सार्वजनिक उत्तर के बाद प्रस्तावित [भौतिक रूप से बाध्यकारी कार्य](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) पर निर्णय करती है।
+  - कोई अन्य प्रक्रिया जो सार्वजनिक उत्तर के बाद प्रस्तावित [भौतिक रूप से बाध्यकारी कार्य](../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) पर निर्णय करती है।
 - इनके साथ पढ़ें:
-  - [अभिलेख की अखंडता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*निर्णय के बाद का आधिकारिक अभिलेख*),
-  - [चुनौती-क्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [उचित प्रक्रिया](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s17-due-process),
-  - [पारदर्शिता](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency),
+  - [अभिलेख की अखंडता](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*निर्णय के बाद का आधिकारिक अभिलेख*),
+  - [चुनौती-क्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [उचित प्रक्रिया](../../../../definitions/accountability_and_redress.md#defa-s17-due-process),
+  - [पारदर्शिता](../../../../definitions/transparency_and_audit.md#defo17-transparency),
   - अनुरेखणीयता के लिए [सबकोर 3-C](../../../../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C), और
   - [CJS-0.105 §4 समय-अवधियों के नाम](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names)।
 
@@ -34,7 +34,7 @@
         - **प्रक्रिया-विशिष्ट अतिरिक्त बातें:** जिम्मेदार प्रक्रिया द्वारा अपेक्षित कोई अतिरिक्त तत्व (संशोधन के लिए, [अध्याय बाईस §5 औचित्य का भार और सार्वजनिक अनुरेखणीयता](../../../../../../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) में दिया औचित्य)।
       - **विशिष्ट:** इतना विवरण हो कि प्रभावित पाठक समझ सके कि उसके लिए क्या बदलेगा और ठोस आपत्ति उठा सके।
       - **समय पर:** निर्णय से कम-से-कम नामित उत्तर-अवधि पहले प्रकाशित हो। जिम्मेदार प्रक्रिया अवधि का नाम तय करती है और उसे भौतिक महत्त्व के अनुसार समायोजित करती है; यह जिम्मेदार प्रक्रिया या [CJS-0.105 §4 समय-अवधियों के नाम](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) द्वारा तय किसी न्यूनतम अवधि से छोटी नहीं हो सकती।
-      - **आधिकारिक अभिलेख-पथ पर:** इसे उसी [आधिकारिक अभिलेख-पथ](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) पर प्रकाशित किया जाए जिस पर निर्णय आधारित होगा, और [अभिलेख की अखंडता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) के तहत सुरक्षित रखा जाए, ताकि बाद में यह फिर से स्थापित किया जा सके कि क्या प्रस्तावित था, कब और किन शब्दों में।
+      - **आधिकारिक अभिलेख-पथ पर:** इसे उसी [आधिकारिक अभिलेख-पथ](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) पर प्रकाशित किया जाए जिस पर निर्णय आधारित होगा, और [अभिलेख की अखंडता](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) के तहत सुरक्षित रखा जाए, ताकि बाद में यह फिर से स्थापित किया जा सके कि क्या प्रस्तावित था, कब और किन शब्दों में।
       - **नवीनतम:** प्रस्ताव में हर बाद का बदलाव तारीख़ सहित दर्ज बदलाव के रूप में प्रकाशित हो। कोई भौतिक बदलाव अपनी तारीख़ से उत्तर-अवधि फिर से शुरू करता है, जब तक जिम्मेदार प्रक्रिया उस बदलाव के लिए छोटी अवधि तय न करे जो फिर भी वास्तविक उत्तर का अवसर देती हो।
     - **नियम:** जब निर्णय लेने की प्रक्रिया जनता या प्रभावित पक्षों के उत्तर के लिए खुली हो, तो भौतिक रूप से बाध्यकारी प्रस्ताव प्रकाशित करें ताकि वे निर्णय से पहले उसे समझकर जवाब दे सकें।
     - **यह बचाव नहीं है:** छोटा नोटिस सटीक पाठ, दर्ज बदलाव या उत्तर देने का मार्ग छोड़ नहीं सकता।
@@ -42,13 +42,13 @@
   - **दायरे से बाहर:**
     - **गुण-दोष और निर्णय का अधिकार:** प्रस्ताव गुण-दोष के आधार पर सही है या नहीं, कौन निर्णय ले सकता है, और उत्तरों को कितना महत्व दिया जाएगा—ये जिम्मेदार प्रक्रिया के विषय हैं;
     - **आरंभिक आपातकालीन उपाय:** आपातकालीन उपाय अपने नियमों का पालन करते हैं ([अध्याय सत्रह §5.1 आपातकालीन उपाय और जारी रखने का भार](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), हालांकि उन्हें जारी रखने या स्थायी बनाने के हर निर्णय पर प्रकाशन की अखंडता पूरी तरह लागू होती है; और
-    - **सुरक्षित रूप से रोकी गई सामग्री:** निजता, सुरक्षा या संरक्षण नियमों के तहत रोकी गई सामग्री दिखाने के बजाय उसका वर्णन किया जाता है, जैसा आधिकारिक अभिलेख देखने के संदर्भ में [अभिलेख की अखंडता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) में दिया गया है।
+    - **सुरक्षित रूप से रोकी गई सामग्री:** निजता, सुरक्षा या संरक्षण नियमों के तहत रोकी गई सामग्री दिखाने के बजाय उसका वर्णन किया जाता है, जैसा आधिकारिक अभिलेख देखने के संदर्भ में [अभिलेख की अखंडता](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) में दिया गया है।
 <a id="publication-integrity-constitutional-a"></a>
 - **मापन और आकलन कैसे करें**
-  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) और [भागीदारी मापन परिवार](../../../../definitions/../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — साथ में यह जाँचने के लिए कि प्रभावित लोग निर्णय से पहले प्रस्ताव जान और उसका उत्तर दे सके या नहीं।
+  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/apex_accountability_leg.md#measuring-accountability) और [भागीदारी मापन परिवार](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — साथ में यह जाँचने के लिए कि प्रभावित लोग निर्णय से पहले प्रस्ताव जान और उसका उत्तर दे सके या नहीं।
 
     **प्राथमिक आकलन:** निर्णय की तुलना प्रकाशित सामग्री और उसके प्रकाशन-समय से करें। जाँचें कि सभी तत्व प्रकाशित हुए, निर्णय का पाठ प्रकाशित संस्करण से मेल खाता है, हर बदलाव तारीख़ सहित दर्ज हुआ, और अंतिम भौतिक बदलाव से पूरी उत्तर-अवधि गुज़री। पूछें कि क्या प्रभावित पाठक केवल प्रकाशन से समझ सकता था कि उसके लिए क्या बदलेगा।
-  - **द्वितीयक माप:** [चुनौती-क्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [पारदर्शिता](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency), और [समयबद्ध समाधान](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — ये सह-माप केवल कागज़ पर मौजूद नोटिस को उजागर करते हैं।
+  - **द्वितीयक माप:** [चुनौती-क्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [पारदर्शिता](../../../../definitions/transparency_and_audit.md#defo17-transparency), और [समयबद्ध समाधान](../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — ये सह-माप केवल कागज़ पर मौजूद नोटिस को उजागर करते हैं।
 
     **द्वितीयक आकलन:** वास्तविक नोटिस और कागज़ी नोटिस में अंतर करें: ऐसी जगह छिपा प्रकाशन जिसे प्रभावित लोग न ढूँढ़ सकें; ऐसा सारांश जो लागू होने वाला पाठ छिपा दे; ऐसी अवधि जो उस समय चले जब जवाब देना व्यावहारिक न हो; या छोटे बदलावों की शृंखला जो मिलकर प्रस्ताव बदल दे लेकिन अवधि फिर से शुरू न करे।
 <a id="publication-integrity-constitutional-c"></a>

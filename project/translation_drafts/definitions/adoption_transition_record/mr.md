@@ -10,34 +10,34 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 - अधिकृत मालक: [अनुच्छेद XXXIII](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*स्वीकार संक्रमण शासन, सातत्य आणि आधाररेषा पुन्हा निश्चित करणे*).
 - समूह घटक: नाही. ही नोंद सातत्य पट्ट्यात स्वतंत्र आहे.
 - खालचे स्रोत: [अनुच्छेद XXXIII-A](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*टप्प्याटप्प्याने स्वीकार आणि हक्क-किमानमर्यादेचे सातत्य*); [CS-4.350](../../../../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*स्वीकार संक्रमण संविधान आणि स्थलांतर शासन*); [CI-4.275](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*स्वीकार संक्रमण शासन आणि संस्थात्मक उत्क्रांती*); [प्रकरण सोळा §5.6 स्वीकार संक्रमण नोंदींवरील वाद](../../../../../../../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*मंच या नोंदीवरील वाद कसा ऐकतो*).
-- यांच्यासह वाचा: [स्वीकार संक्रमण](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), [स्वीकार सनद](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter), [स्वीकार संक्रमण द्वार](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [स्वीकार संक्रमण द्वार निकष](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), आणि [कार्यप्रवेश](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live).
-- फरक: स्वीकार संक्रमण नोंद ही संस्था हे संविधान स्वीकारते तो दस्तऐवज नाही आणि संक्रमण संपल्यावर स्थिर व्यवस्था सांगणारी [स्वीकार सनद](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) नाही.
+- यांच्यासह वाचा: [स्वीकार संक्रमण](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), [स्वीकार सनद](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter), [स्वीकार संक्रमण द्वार](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [स्वीकार संक्रमण द्वार निकष](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), आणि [कार्यप्रवेश](../../../../definitions/system_certification.md#defc-i18-go-live).
+- फरक: स्वीकार संक्रमण नोंद ही संस्था हे संविधान स्वीकारते तो दस्तऐवज नाही आणि संक्रमण संपल्यावर स्थिर व्यवस्था सांगणारी [स्वीकार सनद](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) नाही.
 
 </details>
 
 <br>
 
-*सोप्या भाषेत: **स्वीकार संक्रमण नोंद** म्हणजे स्वीकारकर्त्याच्या [स्वीकार संक्रमणाची](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) प्रकाशित आणि चालू ठेवलेली नोंद: टप्प्यांची योजना, पार केलेली व न पार केलेली द्वारे, हक्क-किमानमर्यादा प्राप्ती खातेवही, कोण जबाबदार आहे, अंतरिम अधिकार व त्याच्या मर्यादा, तसेच अपयश-निर्गमन किंवा आधाररेषा पुन्हा निश्चित करणे. स्वीकार सनद नंतर निश्चित करेल अशा शोध-माहितीच्या नोंदीही त्यात अंतरिम म्हणून चिन्हांकित करून ठेवल्या जातात. स्वीकारकर्ता स्थिर स्थितीला पोहोचल्यावर स्वीकार सनद जबाबदारी घेते आणि संक्रमण नोंद तिचा इतिहास अबाधित ठेवून बंद व संग्रहित केली जाते.*
+*सोप्या भाषेत: **स्वीकार संक्रमण नोंद** म्हणजे स्वीकारकर्त्याच्या [स्वीकार संक्रमणाची](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) प्रकाशित आणि चालू ठेवलेली नोंद: टप्प्यांची योजना, पार केलेली व न पार केलेली द्वारे, हक्क-किमानमर्यादा प्राप्ती खातेवही, कोण जबाबदार आहे, अंतरिम अधिकार व त्याच्या मर्यादा, तसेच अपयश-निर्गमन किंवा आधाररेषा पुन्हा निश्चित करणे. स्वीकार सनद नंतर निश्चित करेल अशा शोध-माहितीच्या नोंदीही त्यात अंतरिम म्हणून चिन्हांकित करून ठेवल्या जातात. स्वीकारकर्ता स्थिर स्थितीला पोहोचल्यावर स्वीकार सनद जबाबदारी घेते आणि संक्रमण नोंद तिचा इतिहास अबाधित ठेवून बंद व संग्रहित केली जाते.*
 
 - **याचा अर्थ**
   - **व्याप्तीत समाविष्ट:**
-    - **यात समाविष्ट:** स्वीकार दस्तऐवज लागू झाल्याच्या दिवसापासून स्थिर अवस्था सुरू होईपर्यंत स्वीकारकर्ता त्याच्या [स्वीकार संक्रमणाची](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) नोंद ठेवतो तो प्रकाशित दस्तऐवज. त्यात पुढील बाबी असतात:
-      - टप्प्यांची योजना आणि तिचे [स्वीकार संक्रमण द्वार निकष](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), प्रत्येक द्वाराचा निकाल आणि त्याला आधार असलेला सत्यापित पुरावा;
+    - **यात समाविष्ट:** स्वीकार दस्तऐवज लागू झाल्याच्या दिवसापासून स्थिर अवस्था सुरू होईपर्यंत स्वीकारकर्ता त्याच्या [स्वीकार संक्रमणाची](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) नोंद ठेवतो तो प्रकाशित दस्तऐवज. त्यात पुढील बाबी असतात:
+      - टप्प्यांची योजना आणि तिचे [स्वीकार संक्रमण द्वार निकष](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), प्रत्येक द्वाराचा निकाल आणि त्याला आधार असलेला सत्यापित पुरावा;
       - हक्क-किमानमर्यादा प्राप्ती खातेवही: प्रत्येक प्रारंभिक मोजमाप, उघडी प्राप्ती-दरी आणि दिनांकित मार्ग;
       - जबाबदार स्वीकार संक्रमण मालक आणि पुनरावलोकन संस्था;
       - अंतरिम अधिकार, त्याच्या मर्यादा, प्रत्येक पुनर्मंजुरी किंवा आधाररेषा पुनर्निश्चिती;
       - वापरलेले अपयश-निर्गमन मार्ग; आणि
-      - [स्वीकार सनद](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) निश्चित करेल अशा अंतरिम नोंदी: मंच अधिकार-वाटप, स्थिती नोंदींचा संरक्षक आणि द्वाररक्षक तपासणी संपर्क, तसेच दिलेल्या विश्वास-पातळ्या; प्रत्येक नोंद अंतरिम म्हणून चिन्हांकित.
+      - [स्वीकार सनद](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) निश्चित करेल अशा अंतरिम नोंदी: मंच अधिकार-वाटप, स्थिती नोंदींचा संरक्षक आणि द्वाररक्षक तपासणी संपर्क, तसेच दिलेल्या विश्वास-पातळ्या; प्रत्येक नोंद अंतरिम म्हणून चिन्हांकित.
 
       अंतिम द्वारावर अंतरिम नोंदी स्वीकार सनदेत निश्चित किंवा बदलल्या जातात आणि स्वीकार संक्रमण नोंद बंद करून संग्रहित केली जाते.
     - **नियम:** स्वीकार दस्तऐवज लागू झाल्याच्या तारखेपासून स्वीकारकर्त्याची संक्रमण नोंद प्रकाशित करा.
     - **बचाव ठरत नाही:** केवळ स्वीकार सनद स्वीकार संक्रमण नोंदीची जागा घेत नाही.
   - **व्याप्तीबाहेर:**
     - संस्था हे संविधान स्वीकारते तो दस्तऐवज;
-    - संक्रमण संपल्यावर सुरू होणारी [स्वीकार सनद](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter);
-    - नवीन प्रणाली किंवा महत्त्वपूर्ण विस्ताराची [कार्यप्रवेश](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live) नोंद; किंवा
+    - संक्रमण संपल्यावर सुरू होणारी [स्वीकार सनद](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+    - नवीन प्रणाली किंवा महत्त्वपूर्ण विस्ताराची [कार्यप्रवेश](../../../../definitions/system_certification.md#defc-i18-go-live) नोंद; किंवा
     - व्यवस्थापन-पालकत्व स्व-अर्ज घोषणा, जी टप्प्यात प्रवेश, द्वाराचा पुरावा किंवा वैध स्वीकार नाही.
-  - **अवलंबून:** [स्वीकार संक्रमण](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+  - **अवलंबून:** [स्वीकार संक्रमण](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
   - योजना, द्वारे, खातेवही आणि अंतरिम अधिकार यांचे कार्यकारी नियम [अनुच्छेद XXXIII](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*स्वीकार संक्रमण शासन, सातत्य आणि आधाररेषा पुन्हा निश्चित करणे*) आणि त्याच्या उप-अनुच्छेदांत आहेत. ही नोंद फक्त प्रकरण तीनचा अर्थ देते; नवे कर्तव्य निर्माण करत नाही.
 <a id="adoption-transition-record-a"></a>
 - **मोजमाप आणि मूल्यमापन कसे करावे**

@@ -9,12 +9,12 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
 
 - Responsable canonique : [Chapitre Douze §4.4](../../../../../../../core_12.000_violation_consequences.md#446-influence-pathway-locks) (12.000 §4.4) (*verrouillages des voies d’influence*).
 - À lire avec :
-  - [Voie à accès conditionnel](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway),
-  - [Verrou de qualité pour agir](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock),
-  - [Partie intéressée](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Avantage d’initié](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage),
-  - [Captation du système](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture),
-  - [Lutte contre la captation](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture),
+  - [Voie à accès conditionnel](../../../../definitions/standing.md#defa35-gated-pathway),
+  - [Verrou de qualité pour agir](../../../../definitions/standing.md#defa311-standing-lock),
+  - [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Avantage d’initié](../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage),
+  - [Captation du système](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture),
+  - [Lutte contre la captation](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture),
   - [Article XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Limites aux contacts d’influence et au lobbying*), et
   - [Sous-core 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Corruption et échange indu d’avantages*).
 
@@ -27,14 +27,14 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
 - **Définition**
   - **Dans le champ d’application :**
     - **Comprend :**
-      - Une [voie à accès conditionnel](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway) par laquelle un être sentient cherche à façonner une décision prise par un organe, un titulaire de fonction ou un système qui décide, examine, audite, achète, sélectionne ou appuie une décision, autrement que par une défense publique du sujet dans le dossier public ouvert d’une affaire du Forum.
+      - Une [voie à accès conditionnel](../../../../definitions/standing.md#defa35-gated-pathway) par laquelle un être sentient cherche à façonner une décision prise par un organe, un titulaire de fonction ou un système qui décide, examine, audite, achète, sélectionne ou appuie une décision, autrement que par une défense publique du sujet dans le dossier public ouvert d’une affaire du Forum.
       - Elle comprend cinq types de voies :
         - **Contact :** contact d’influence au sens de l’[Article XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Limites aux contacts d’influence et au lobbying*).
         - **Accès :** canaux privés, séances d’information, sièges consultatifs ou de liaison, informations privilégiées, mises en relation et réunions organisées par des intermédiaires.
         - **Échange d’avantages :** offrir, promettre, donner, solliciter, accepter ou faire transiter tout élément de valeur lié à une affaire, comme le décrit le [Sous-core 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Corruption et échange indu d’avantages*). Cela couvre le donnant-donnant et les valeurs non financières, notamment cadeaux, hospitalité, voyages, faveurs, emplois et fonctions futures, contrats, soutiens, informations, levée de menaces et traitement favorable, que l’avantage soit fourni directement, par un intermédiaire, une entité affiliée ou une société-écran, ou différé jusqu’après la décision.
         - **Soutien fabriqué :** voix fictives, groupes-écrans, campagnes de masse présentées comme un soutien, parrainage non déclaré d’experts ou de recherches apparemment indépendants, et orientation d’un système du côté décisionnaire.
         - **Pression :** menaces et représailles.
-      - Les contacts et l’accès sont ceux d’une [Partie intéressée](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party). L’échange d’avantages, le soutien fabriqué et la pression concernent tout être sentient qui y participe, y compris toute personne qui reçoit ou fait transiter l’avantage.
+      - Les contacts et l’accès sont ceux d’une [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party). L’échange d’avantages, le soutien fabriqué et la pression concernent tout être sentient qui y participe, y compris toute personne qui reçoit ou fait transiter l’avantage.
       - Une voie mise en œuvre par un intermédiaire, une entité affiliée, une société-écran, un successeur ou un système agissant pour le compte de l’être sentient est sa propre voie.
     - **Règle :** Appliquer les règles des voies énumérées aux efforts visant à façonner les décisions couvertes.
     - **Ne constitue pas un moyen de défense :** Un contact ordinaire, à lui seul, n’établit pas l’existence d’une voie d’influence à accès conditionnel.
@@ -44,7 +44,7 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
     - les règles de conduite de l’[Article XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Limites aux contacts d’influence et au lobbying*) et du [Sous-core 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Corruption et échange indu d’avantages*), qui précisent ce qui est répréhensible. Cette entrée indique uniquement ce qu’un verrou peut fermer.
 <a id="influence-pathway-a"></a>
 - **Mesure et évaluation**
-  - **Mesures principales :** [Famille de mesures de la responsabilité](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) et [Famille de mesures de la supervision](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — utilisées conjointement pour vérifier si le verrou d’une voie d’influence a fermé les voies qu’il nomme tout en laissant la défense publique accessible.
+  - **Mesures principales :** [Famille de mesures de la responsabilité](../../../../definitions/apex_accountability_leg.md#measuring-accountability) et [Famille de mesures de la supervision](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — utilisées conjointement pour vérifier si le verrou d’une voie d’influence a fermé les voies qu’il nomme tout en laissant la défense publique accessible.
 
     **Évaluation principale :** Évaluer si :
     1. le verrou précise sa forme et les organes, titulaires de fonctions ou systèmes qu’il couvre ;

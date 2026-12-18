@@ -10,12 +10,12 @@
 - المصادر اللاحقة:
   - [الفصل الثاني والعشرون §6 الاختبار الإجرائي 2](../../../../../../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*تعديل مقترح*) و[§3.2 نافذة الاقتراح والاستماع والتعليق](../../../../../../../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)؛
   - [المجموعة الفرعية 7-B §6 التوقيت والرد وعدم النقض](../../../../../../../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*تقييم منشور قبل القرار*)؛ و
-  - أي إجراء آخر يقرر بشأن [فعل ملزم جوهريًا](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) مقترح بعد تلقي رد علني.
+  - أي إجراء آخر يقرر بشأن [فعل ملزم جوهريًا](../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) مقترح بعد تلقي رد علني.
 - يُقرأ مع:
-  - [سلامة السجل](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*السجل الرسمي بعد القرار*)،
-  - [قابلية الطعن](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)،
-  - [الإجراءات القانونية الواجبة](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s17-due-process)،
-  - [الشفافية](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency)،
+  - [سلامة السجل](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*السجل الرسمي بعد القرار*)،
+  - [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)،
+  - [الإجراءات القانونية الواجبة](../../../../definitions/accountability_and_redress.md#defa-s17-due-process)،
+  - [الشفافية](../../../../definitions/transparency_and_audit.md#defo17-transparency)،
   - [المجموعة الفرعية 3-C](../../../../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C)، للتتبّع؛ و
   - [CJS-0.105 §4 أسماء النوافذ الزمنية](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
 
@@ -34,7 +34,7 @@
         - **الإضافات الخاصة بالإجراء:** أي عناصر إضافية يشترطها الإجراء المالك (وبالنسبة إلى تعديل، المبررات الواردة في [الفصل الثاني والعشرين §5 عبء التبرير والتتبّع العلني](../../../../../../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
       - **التحديد:** يكون مفصلًا بما يكفي ليفهم القارئ المتأثر ما الذي سيتغير بالنسبة إليه وأن يثير اعتراضًا محددًا.
       - **التوقيت المناسب:** يُنشر قبل القرار بمدة لا تقل عن نافذة الرد المسماة. ويحدد الإجراء المالك النافذة ويضبطها بحسب الأهمية المادية؛ ولا يجوز أن تكون أقصر من أي حد أدنى يقرره الإجراء المالك أو [CJS-0.105 §4 أسماء النوافذ الزمنية](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
-      - **على مسار السجل الرسمي:** يُنشر على [مسار السجل الرسمي](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) الذي سيستند إليه القرار، ويُحفظ وفق [سلامة السجل](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)، كي يمكن لاحقًا إعادة بناء ما اقتُرح ومتى وبأي صياغة.
+      - **على مسار السجل الرسمي:** يُنشر على [مسار السجل الرسمي](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) الذي سيستند إليه القرار، ويُحفظ وفق [سلامة السجل](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)، كي يمكن لاحقًا إعادة بناء ما اقتُرح ومتى وبأي صياغة.
       - **التحديث:** يُنشر كل تغيير لاحق في المقترح بوصفه تغييرًا مؤرخًا ومسجلًا. ويعيد التغيير الجوهري بدء نافذة الرد من تاريخه، ما لم يحدد الإجراء المالك نافذة أقصر لذلك التغيير تتيح مع ذلك ردًا حقيقيًا.
     - **القاعدة:** عندما يتيح الإجراء المتخذ للقرار ردًا من الجمهور أو الأطراف المتأثرة، انشر المقترحات الملزمة جوهريًا بحيث يتمكن هؤلاء من فهمها والرد قبل القرار.
     - **ليس دفاعًا:** لا يجيز الإشعار المقتضب حذف النص الدقيق أو التغييرات المسجلة أو طريقة الرد.
@@ -42,13 +42,13 @@
   - **خارج النطاق:**
     - **الموضوعية وسلطة اتخاذ القرار:** ما إذا كان المقترح صائبًا من حيث الموضوع، ومن يحق له اتخاذ القرار، وكيف توزن الردود — فهذه أمور يحددها الإجراء المالك؛
     - **التدابير الطارئة الأولية:** تخضع التدابير الطارئة لقواعدها الخاصة ([الفصل السابع عشر §5.1 التدابير الطارئة وعبء استمرارها](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden))، لكن سلامة النشر تنطبق كاملةً على أي قرار باستمرارها أو جعلها دائمة؛ و
-    - **المواد المحجوبة المحمية:** تُوصف المواد المحجوبة بموجب قواعد الخصوصية أو السلامة أو الأمن بدلًا من عرضها، وفق ما تنص عليه [سلامة السجل](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) بشأن الاطلاع على سجل رسمي.
+    - **المواد المحجوبة المحمية:** تُوصف المواد المحجوبة بموجب قواعد الخصوصية أو السلامة أو الأمن بدلًا من عرضها، وفق ما تنص عليه [سلامة السجل](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) بشأن الاطلاع على سجل رسمي.
 <a id="publication-integrity-constitutional-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس المشاركة](../../../../definitions/../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — تُستخدمان معًا لاختبار ما إذا كان المتأثرون يستطيعون معرفة المقترح والرد عليه قبل البت فيه.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس المشاركة](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — تُستخدمان معًا لاختبار ما إذا كان المتأثرون يستطيعون معرفة المقترح والرد عليه قبل البت فيه.
 
     **التقييم الأساسي:** قارن ما تقرر بما نُشر وموعد نشره. تحقق من نشر كل عنصر، ومطابقة النص الذي تقرر مع نسخة منشورة، وتسجيل كل تغيير وتاريخه، واحتساب نافذة الرد كاملةً من آخر تغيير جوهري. واسأل ما إذا كان القارئ المتأثر قادرًا على معرفة ما سيتغير بالنسبة إليه من النشر وحده.
-  - **المقياس الثانوي:** [قابلية الطعن](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و[الشفافية](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency)، و[الحل في الوقت المناسب](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — مقاييس مشتركة تكشف الإشعار الموجود على الورق فقط.
+  - **المقياس الثانوي:** [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و[الشفافية](../../../../definitions/transparency_and_audit.md#defo17-transparency)، و[الحل في الوقت المناسب](../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — مقاييس مشتركة تكشف الإشعار الموجود على الورق فقط.
 
     **التقييم الثانوي:** ميّز الإشعار الحقيقي عن الشكلي: منشور مدفون في مكان لا يستطيع المتأثرون العثور عليه، أو ملخص يخفي النص التنفيذي، أو نافذة تقع خلال فترة يتعذر فيها الرد عمليًا، أو سلسلة تغييرات صغيرة تغيّر المقترح مجتمعةً من دون إعادة بدء النافذة.
 <a id="publication-integrity-constitutional-c"></a>

@@ -7,12 +7,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- مكوّن المجموعة: [مسارات المساءلة وقابلية الطعن وسبل الإنصاف](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- مكوّن المجموعة: [مسارات المساءلة وقابلية الطعن وسبل الإنصاف](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - يُقرأ مع:
-  - [المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability)،
-  - [قابلية الطعن](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)،
-  - [الإنصاف الإجرائي](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness)، و
-  - [التناسب](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - [المساءلة](../../../../definitions/apex_accountability_leg.md#accountability)،
+  - [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)،
+  - [الإنصاف الإجرائي](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness)، و
+  - [التناسب](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -23,9 +23,9 @@
 - **ماهيته**
   - **داخل النطاق:**
     - **يشمل:** الإقرار ومسارات التصحيح وسبل الإنصاف المتناسبة فيما يتعلق بـ:
-      - [ضرر](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa15-harm) جوهري؛
+      - [ضرر](../../../../definitions/harm_and_proportionality.md#defa15-harm) جوهري؛
       - إخفاقات تمس الحقوق؛ أو
-      - سلوك ينتقص من [الجدارة بالثقة](../../../../definitions/../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
+      - سلوك ينتقص من [الجدارة بالثقة](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
 
       ويشمل ذلك:
       - الضرر المتأخر؛
@@ -46,9 +46,9 @@
   - **خارج النطاق:** الاعتذار العادي أو بادرة المجاملة أو حسن النية غير الرسمي الذي لا يتجاوز الإقرار ومسارات التصحيح والإنصاف المتناسب.
 <a id="redress-and-remediation-constitutional-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس التوقيت المناسب](../../../../definitions/../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — تُستخدمان مع أي مقاييس أخرى ذات صلة لتقييم المسؤولية وما إذا كان الإجراء يحدث من دون تأخير ضار.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس التوقيت المناسب](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — تُستخدمان مع أي مقاييس أخرى ذات صلة لتقييم المسؤولية وما إذا كان الإجراء يحدث من دون تأخير ضار.
 
-    **التقييم الأساسي:** طبّق [المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability)، و[قابلية الطعن](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و[الأثر المادي](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact)، و[التناسب](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). تحقق مما إذا كانت المعالجة:
+    **التقييم الأساسي:** طبّق [المساءلة](../../../../definitions/apex_accountability_leg.md#accountability)، و[قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و[الأثر المادي](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact)، و[التناسب](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). تحقق مما إذا كانت المعالجة:
     - زائفة؛
     - متعذرة الوصول؛
     - ناقصة التمويل؛
@@ -57,6 +57,6 @@
 <a id="redress-and-remediation-constitutional-c"></a>
 - **ما يجب أن يتحقق**
   - **الإخفاق الأساسي:** يُعد عدم امتثال حجب الإنصاف الفعّال عندما يشترطه الفصل الرابع أو قواعد ملزمة. ولا يمكن للاستجابات الرمزية أو النتائج العقابية وحدها أو قنوات الإنصاف المتعذرة الوصول أو تسمية شيء إنصافًا أو معالجة أو تسوية مع ترك المشكلة بلا حل أن تحل محل المعالجة الفعّالة، ولا سيما حين تُحبط:
-    - [المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability)؛
-    - [قابلية الطعن](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)؛ أو
-    - [الإنصاف الإجرائي](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).
+    - [المساءلة](../../../../definitions/apex_accountability_leg.md#accountability)؛
+    - [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)؛ أو
+    - [الإنصاف الإجرائي](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).

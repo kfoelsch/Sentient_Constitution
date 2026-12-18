@@ -9,12 +9,12 @@
 
 - کفِ صاحب مرجع: [مادهٔ XXVIII-E](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*مشارکت، الزامات صلاحیت و واجدشرایط‌بودن برای مسیرهای مشروط*).
 - همراه با این موارد خوانده شود:
-  - [اهلیت مشارکت‌کننده](../../../../definitions/../../../../definitions/standing.md#defa38-participant-standing)،
-  - [الزام صلاحیت](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar)،
-  - [تأیید صلاحیت](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance)،
-  - [محدودیت اهلیت](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock)،
-  - [ذی‌نفع](../../../../definitions/../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder)،
-  - [موجود دارای احساسِ به‌رسمیت‌شناخته‌شده](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)، و
+  - [اهلیت مشارکت‌کننده](../../../../definitions/standing.md#defa38-participant-standing)،
+  - [الزام صلاحیت](../../../../definitions/standing.md#defa32-competency-bar)،
+  - [تأیید صلاحیت](../../../../definitions/standing.md#defa33-competency-clearance)،
+  - [محدودیت اهلیت](../../../../definitions/standing.md#defa311-standing-lock)،
+  - [ذی‌نفع](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder)،
+  - [موجود دارای احساسِ به‌رسمیت‌شناخته‌شده](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)، و
   - [فصل بیستم §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*استحقاق و واجدشرایط‌بودن*).
 
 </details>
@@ -25,7 +25,7 @@
 
 - **چیستی**
   - **در محدوده:**
-    - **شامل می‌شود:** مشارکت روزمرهٔ قانون اساسی و اجتماعی که به‌طور پیش‌فرض برای هر موجود دارای احساسِ واجدشرایط باز است و مستلزم [الزام صلاحیت](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar)، [تأیید صلاحیت](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance) یا سابقهٔ قبلیِ اهلیت مشارکت ([زیربخش 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*سکوت، قاعدهٔ پیش‌فرض است*)) نیست. این موارد را شامل می‌شود:
+    - **شامل می‌شود:** مشارکت روزمرهٔ قانون اساسی و اجتماعی که به‌طور پیش‌فرض برای هر موجود دارای احساسِ واجدشرایط باز است و مستلزم [الزام صلاحیت](../../../../definitions/standing.md#defa32-competency-bar)، [تأیید صلاحیت](../../../../definitions/standing.md#defa33-competency-clearance) یا سابقهٔ قبلیِ اهلیت مشارکت ([زیربخش 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*سکوت، قاعدهٔ پیش‌فرض است*)) نیست. این موارد را شامل می‌شود:
       - زندگی عمومی جامعه، بیان عمومی، گفت‌وگو و سنجش نظر، گردهمایی و مخالفت مسالمت‌آمیز، انجمن‌پذیری داوطلبانه و دادوستد یا استفادهٔ روزمره از خدمات؛
       - **رأی حکمرانی** طبق قواعد منتشرشده و همگانیِ واجدشرایط‌بودن ([فصل بیستم §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*استحقاق و واجدشرایط‌بودن*));
       - **مشارکت ذی‌نفعان** به‌عنوان طرف متأثر در تصمیم‌های یک نظام ([مادهٔ XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*مشارکت، نمایندگی و دادرسی منصفانهٔ ذی‌نفعان در نظام*)); و
@@ -38,11 +38,11 @@
     هیچ محدودیتی بر مشارکت عادی نمی‌تواند ضروریات [مادهٔ III-A](../../../../../../../core_04.020_rights_part_c.md#article-iii-a-survival) (*بقا*) یا دسترسیِ مورد حمایت قانون اساسی به اعتراض و جبران را قطع کند.
   - **خارج از محدوده:**
     - **نقش‌های حساس به اعتماد یا مشروط** — اختیار نهادی یا حکمرانیِ تفویض‌شده، کرسی‌های نظارت یا هیئت رسیدگی مجمع، سرپرستی پرخطر یا وظایف تخصصی که قانوناً می‌توانند طبق [فصل یازدهم §3.2](../../../../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*الزامات صلاحیت و تأییدها*) الزام صلاحیتِ منتشرشده و تأیید صلاحیت را لازم بدانند؛
-    - وضعیت [طرف ذی‌نفع](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party): مشارکت عادی به‌تنهایی موجود دارای احساس را برای اهداف کناره‌گیری یا تعارض منافع طرف ذی‌نفع نمی‌کند؛ و
-    - **اقامت سرزمینیِ فیزیکی یا میزبانی در مقیاس بزرگ** — مشارکت عادی در جامعهٔ مجازی یا فدرال، در نبود منفعت فیزیکی محلی، به‌تنهایی حقی برای اقامت یا میزبانی فیزیکی ایجاد نمی‌کند (نگاه کنید به [موجود دارای احساسِ به‌رسمیت‌شناخته‌شده](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)).
+    - وضعیت [طرف ذی‌نفع](../../../../definitions/governance_architecture.md#defa-s46-interested-party): مشارکت عادی به‌تنهایی موجود دارای احساس را برای اهداف کناره‌گیری یا تعارض منافع طرف ذی‌نفع نمی‌کند؛ و
+    - **اقامت سرزمینیِ فیزیکی یا میزبانی در مقیاس بزرگ** — مشارکت عادی در جامعهٔ مجازی یا فدرال، در نبود منفعت فیزیکی محلی، به‌تنهایی حقی برای اقامت یا میزبانی فیزیکی ایجاد نمی‌کند (نگاه کنید به [موجود دارای احساسِ به‌رسمیت‌شناخته‌شده](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)).
 <a id="ordinary-participation-a"></a>
 - **روش سنجش و ارزیابی**
-  - **سنجهٔ اصلی:** [خانوادهٔ سنجش مشارکت](../../../../definitions/../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *آیا مشارکت روزمره واقعاً به‌طور پیش‌فرض، بدون فیلتر پنهان، انحصار گواهی‌نامه یا افزایش هزینه و تأخیر، باز می‌ماند؟*
+  - **سنجهٔ اصلی:** [خانوادهٔ سنجش مشارکت](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *آیا مشارکت روزمره واقعاً به‌طور پیش‌فرض، بدون فیلتر پنهان، انحصار گواهی‌نامه یا افزایش هزینه و تأخیر، باز می‌ماند؟*
   - **ارزیابی اصلی:** بررسی کنید که آیا:
     1. موجودات دارای احساسِ واجدشرایط می‌توانند بدون ارائهٔ تأیید صلاحیت، امتیاز شهرت یا سابقهٔ قبلیِ اهلیت مشارکت، در زندگی اجتماعی، صدای ذی‌نفعان، دسترسی به حل اختلاف و **رأی حکمرانی** مشارکت کنند؛
     2. هیچ جامعهٔ پذیرنده یا گرداننده‌ای مشارکت عادی را دوباره به نقش مشروطِ حساس به اعتماد طبقه‌بندی نمی‌کند یا هزینه و تأخیر عملی آن را به‌طور اساسی افزایش نمی‌دهد (**زیربخش 14-A**)؛ و

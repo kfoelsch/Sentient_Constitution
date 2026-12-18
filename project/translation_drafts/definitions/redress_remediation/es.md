@@ -7,12 +7,12 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 <details>
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-- Componente del grupo: [Vías de rendición de cuentas, impugnabilidad y reparación](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Componente del grupo: [Vías de rendición de cuentas, impugnabilidad y reparación](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Leer junto con:
-  - [Rendición de cuentas](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Impugnabilidad](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [Equidad procesal](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), y
-  - [Proporcionalidad](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - [Rendición de cuentas](../../../../definitions/apex_accountability_leg.md#accountability),
+  - [Impugnabilidad](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [Equidad procesal](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), y
+  - [Proporcionalidad](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -23,9 +23,9 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 - **Qué es**
   - **Dentro del ámbito:**
     - **Abarca:** El reconocimiento, las vías de corrección y los remedios proporcionales para:
-      - un [Daño](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa15-harm) material;
+      - un [Daño](../../../../definitions/harm_and_proportionality.md#defa15-harm) material;
       - fallas que afectan derechos; o
-      - conductas que menoscaban la [Confiabilidad](../../../../definitions/../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
+      - conductas que menoscaban la [Confiabilidad](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
 
       Esto incluye:
       - daños tardíos;
@@ -46,9 +46,9 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
   - **Fuera del ámbito:** Una disculpa ordinaria, un gesto de cortesía o una muestra informal de buena voluntad que no constituya reconocimiento, vía de corrección ni remedio proporcional.
 <a id="redress-and-remediation-constitutional-a"></a>
 - **Cómo medir y evaluar**
-  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) y [Familia de medición de la oportunidad](../../../../definitions/../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — se usan junto con otras medidas pertinentes para evaluar la responsabilidad y si la acción ocurre sin demoras perjudiciales.
+  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) y [Familia de medición de la oportunidad](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — se usan junto con otras medidas pertinentes para evaluar la responsabilidad y si la acción ocurre sin demoras perjudiciales.
 
-    **Evaluación principal:** Aplicar [Rendición de cuentas](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability), [Impugnabilidad](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Impacto material](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) y [Proporcionalidad](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Comprobar si las medidas correctivas son:
+    **Evaluación principal:** Aplicar [Rendición de cuentas](../../../../definitions/apex_accountability_leg.md#accountability), [Impugnabilidad](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Impacto material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) y [Proporcionalidad](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Comprobar si las medidas correctivas son:
     - ficticias;
     - inaccesibles;
     - insuficientemente financiadas;
@@ -57,6 +57,6 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 <a id="redress-and-remediation-constitutional-c"></a>
 - **Qué debe cumplirse**
   - **Falla principal:** Es un incumplimiento retener una reparación efectiva cuando la exige el Capítulo Cuatro o una norma vinculante. Las respuestas simbólicas, los resultados exclusivamente punitivos, los canales de remedio inaccesibles o una etiqueta de reparación, remedio o resolución que deje el problema sin resolver no pueden sustituir una reparación efectiva, especialmente cuando frustran:
-    - [Rendición de cuentas](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability);
-    - [Impugnabilidad](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability); o
-    - [Equidad procesal](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).
+    - [Rendición de cuentas](../../../../definitions/apex_accountability_leg.md#accountability);
+    - [Impugnabilidad](../../../../definitions/accountability_and_redress.md#defa-s16-contestability); o
+    - [Equidad procesal](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).

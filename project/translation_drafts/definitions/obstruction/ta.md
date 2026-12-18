@@ -7,18 +7,18 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- குழுமக் கூறு: [பொறுப்புடைமை, போட்டியிடத்தக்க தன்மை மற்றும் நிவாரணப் பாதைகள்](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- குழுமக் கூறு: [பொறுப்புடைமை, போட்டியிடத்தக்க தன்மை மற்றும் நிவாரணப் பாதைகள்](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - கீழ்நிலை மூலங்கள்:
   - [துணைமையம் 10-B §5.2 மீறல் நிகழ்வு வகைகள்](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*பொறுப்புடைமைத் தடுத்தல் நிகழ்வு வகை*);
   - [துணைமையம் 10-D §4.2.2 தீங்கு விளைந்த விதத்தைப் பதிவு செய்வது எப்படி](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); மற்றும்
   - [துணைமையம் 14-A §8 பொறுப்புடைமைத் தடுத்தல்: அளவுகோல்களின் தொடர்பு](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - இவற்றுடன் சேர்த்துப் படிக்கவும்:
   - [பொறுப்புடைமை](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [அலட்சியம்](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [தணிக்கை செய்யத்தக்க தன்மை](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [ஆதாரப் பாதுகாப்பு](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [போட்டியிடத்தக்க தன்மை](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), மற்றும்
-  - [பாதுகாக்கப்பட்ட புகாரளிப்புக்கான பழிவாங்கலும் அணுகல் குறுக்கீடும்](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [அலட்சியம்](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [தணிக்கை செய்யத்தக்க தன்மை](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [ஆதாரப் பாதுகாப்பு](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [போட்டியிடத்தக்க தன்மை](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), மற்றும்
+  - [பாதுகாக்கப்பட்ட புகாரளிப்புக்கான பழிவாங்கலும் அணுகல் குறுக்கீடும்](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
     - **தற்காப்பாகாது:** செயலில் உள்ள குறுக்கீட்டை நடைமுறை கருத்து வேறுபாடு என்று அழைப்பது, கீழ்நிலைப் பணியாளர்கள் அல்லது தானியக்கக் கருவிகள் மூலம் சீர்குலைப்பது, அல்லது இன்னும் தீங்கு வெளிப்படவில்லை என்று கூறுவது தடுத்தலை மன்னிக்காது.
   - **வரம்புக்கு வெளியே:**
     - நன்னம்பிக்கையிலான தவறு, வழக்கமான கருத்து வேறுபாடு, அல்லது தனியுரிமை, பாதுகாப்பு அல்லது நடைமுறை உரிமைகளைச் சட்டபூர்வமாகப் பயன்படுத்துதல்;
-    - செயலில் உள்ள குறுக்கீடு இல்லாத செயலற்ற அல்லது நியாயமாகத் தவிர்க்கக்கூடிய கவனக் குறைபாடுகள், [அலட்சியம்](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) என்பதன் கீழ் வரும்; மற்றும்
-    - செயலில் உள்ள குறுக்கீடு நடத்தை இல்லாத தீர்வுப் பாதைகளின் கட்டமைப்புச் சார்பு, [தீர்வுப் பாதைகளைக் கைப்பற்றுதல்](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) என்பதன் கீழ் வரும்.
+    - செயலில் உள்ள குறுக்கீடு இல்லாத செயலற்ற அல்லது நியாயமாகத் தவிர்க்கக்கூடிய கவனக் குறைபாடுகள், [அலட்சியம்](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) என்பதன் கீழ் வரும்; மற்றும்
+    - செயலில் உள்ள குறுக்கீடு நடத்தை இல்லாத தீர்வுப் பாதைகளின் கட்டமைப்புச் சார்பு, [தீர்வுப் பாதைகளைக் கைப்பற்றுதல்](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) என்பதன் கீழ் வரும்.
 <a id="obstruction-a"></a>
 - **அளவிடுவதும் மதிப்பிடுவதும் எப்படி**
   - **முதன்மை அளவீடு:** [பொறுப்புடைமை அளவீட்டுக் குடும்பம்](../../../../definitions/apex_accountability_leg.md#measuring-accountability) மற்றும் [மேற்பார்வை அளவீட்டுக் குடும்பம்](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — உரிய பரிசோதனை, பாதுகாப்புகள், ஆதாரங்கள், மதிப்பாய்வு அல்லது அமலாக்கத்தில் தொடர்புடையவர்கள் செயலில் குறுக்கிட்டார்களா என்பதைச் சோதிக்கின்றன.
 
-    **முதன்மை மதிப்பீடு:** சரிபார்க்கக்கூடிய தணிக்கைப் பதிவுகள், சேதப்படுத்தப்பட்ட அல்லது மறைக்கப்பட்ட அதிகாரப்பூர்வப் பதிவுகள், முடக்கப்பட்ட கட்டுப்பாடுகள், தடுக்கப்பட்ட அணுகல் அல்லது ஆவணப்படுத்தப்பட்ட குறுக்கீட்டை ஆய்வு செய்யவும்; செயலில் உள்ள சீர்குலைப்பு அல்லது மறைப்பை [அலட்சியம்](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) அல்லது நன்னம்பிக்கையிலான தவறிலிருந்து வேறுபடுத்தவும்; மேற்பார்வையை முறியடிக்கச் செய்பவர் ஒதுக்கப்பட்ட பங்கு அல்லது அதிகாரத்தைப் பயன்படுத்தினாரா என மதிப்பிடவும்.
+    **முதன்மை மதிப்பீடு:** சரிபார்க்கக்கூடிய தணிக்கைப் பதிவுகள், சேதப்படுத்தப்பட்ட அல்லது மறைக்கப்பட்ட அதிகாரப்பூர்வப் பதிவுகள், முடக்கப்பட்ட கட்டுப்பாடுகள், தடுக்கப்பட்ட அணுகல் அல்லது ஆவணப்படுத்தப்பட்ட குறுக்கீட்டை ஆய்வு செய்யவும்; செயலில் உள்ள சீர்குலைப்பு அல்லது மறைப்பை [அலட்சியம்](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) அல்லது நன்னம்பிக்கையிலான தவறிலிருந்து வேறுபடுத்தவும்; மேற்பார்வையை முறியடிக்கச் செய்பவர் ஒதுக்கப்பட்ட பங்கு அல்லது அதிகாரத்தைப் பயன்படுத்தினாரா என மதிப்பிடவும்.
 <a id="obstruction-c"></a>
 - **நிறைவேற வேண்டியவை**
   - **முதன்மைத் தோல்வி:** பின்வருவன இணக்கமற்றவை:

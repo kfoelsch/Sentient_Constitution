@@ -7,12 +7,12 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
 <details>
 <summary><strong><span style="color: #2563eb;">追跡情報</span></strong></summary>
 
-- クラスター構成要素：[説明責任、争訟可能性、救済経路](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)。
+- クラスター構成要素：[説明責任、争訟可能性、救済経路](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)。
 - 以下と併せて読む：
   - [説明責任](../../../../definitions/apex_accountability_leg.md#accountability)、
-  - [争訟可能性](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)、
-  - [手続的公正](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness)、および
-  - [比例性](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality)。
+  - [争訟可能性](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)、
+  - [手続的公正](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness)、および
+  - [比例性](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality)。
 
 </details>
 
@@ -23,9 +23,9 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
 - **定義**
   - **対象範囲:**
     - **含むもの:** 次に関する認定、是正経路、均衡の取れた救済。
-      - 実質的な[害](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa15-harm)。
+      - 実質的な[害](../../../../definitions/harm_and_proportionality.md#defa15-harm)。
       - 権利に影響する不備。または
-      - [信頼性](../../../../definitions/../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness)を損なう行為。
+      - [信頼性](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness)を損なう行為。
 
       次の害も含みます。
       - 遅れて生じる害。
@@ -48,7 +48,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
 - **測定と評価**
   - **主な測定:** [説明責任の測定ファミリー](../../../../definitions/apex_accountability_leg.md#measuring-accountability)および[適時性の測定ファミリー](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness)を、他の該当する測定と併用し、責任と有害な遅延なく対応が行われるかを評価します。
 
-    **主な評価:** [説明責任](../../../../definitions/apex_accountability_leg.md#accountability)、[争訟可能性](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)、[実質的影響](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact)、[比例性](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality)を適用します。是正が次の状態かを確認します。
+    **主な評価:** [説明責任](../../../../definitions/apex_accountability_leg.md#accountability)、[争訟可能性](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)、[実質的影響](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact)、[比例性](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality)を適用します。是正が次の状態かを確認します。
     - 偽りである。
     - 利用できない。
     - 資金が不足している。
@@ -58,5 +58,5 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
 - **満たすべきこと**
   - **主な違反:** 第4章または拘束力ある規範が実効的救済を求める場合に、それを与えないことは不適合です。象徴的な対応、処罰だけの結果、利用できない救済経路、または問題を解決しない「救済」「是正」「解決」という名称は、実効的な是正に代わるものではありません。特に、次を損なう場合はなおさらです。
     - [説明責任](../../../../definitions/apex_accountability_leg.md#accountability)。
-    - [争訟可能性](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)。または
-    - [手続的公正](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness)。
+    - [争訟可能性](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)。または
+    - [手続的公正](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness)。

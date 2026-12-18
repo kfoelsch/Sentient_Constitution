@@ -13,12 +13,12 @@ AI-सहायता से किया गया अनुवाद, अप�
   - [सबकोर 4-B §5 संकेत कब दुराचार बनता है](../../../../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*हित-संघर्ष की सत्यनिष्ठा, कब्ज़े और भ्रष्टाचार का विरोध*); और
   - **CJS-3.110 §6** (*सत्यनिष्ठा आश्वासन और लचीलापन संचालन*)।
-- समूह घटक: [शासन संरचना, विकेंद्रीकरण और संकेंद्रण](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
+- समूह घटक: [शासन संरचना, विकेंद्रीकरण और संकेंद्रण](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - इनके साथ पढ़ें:
-  - [हितधारी पक्ष](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [स्वतंत्रता](../../../../definitions/../../../../definitions/governance_architecture.md#independence),
-  - [प्रणाली पर कब्ज़ा](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), और
-  - [कब्ज़ा-विरोध](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)।
+  - [हितधारी पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [स्वतंत्रता](../../../../definitions/governance_architecture.md#independence),
+  - [प्रणाली पर कब्ज़ा](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), और
+  - [कब्ज़ा-विरोध](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)।
 - स्तर: [प्रस्तावना §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers) के अंतर्गत **संवैधानिक अनुबंध स्तर (CCL)** और **हितधारक प्रणाली सहभागिता (SSP)**—दोनों में लागू।
 
 </details>
@@ -33,10 +33,10 @@ AI-सहायता से किया गया अनुवाद, अप�
     - **नियम:** सबकोर 4-B की किसी संकेत-श्रेणी के अंतर्गत आने वाले, बताए गए आधार सहित प्रतिवेदन या निशानी की पहचान करें।
     - **बचाव नहीं:** संकेत किसी सत्यापित उल्लंघन-निष्कर्ष या दुराचार निर्धारण के समान नहीं है।
   - **दायरे से बाहर:** संकेत कोई सत्यापित उल्लंघन-निष्कर्ष, उल्लंघन का स्थायी अभिलेख, या असंवैधानिक-दुराचार निर्धारण नहीं है। किसी निर्णय से असहमति, बताए गए आधार के बिना शिकायत, या शिकायतों की संख्या अपने आप में संकेत नहीं है।
-  - **निर्भर करता है:** [हितधारी पक्ष](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party); [स्वतंत्रता](../../../../definitions/../../../../definitions/governance_architecture.md#independence)।
+  - **निर्भर करता है:** [हितधारी पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [स्वतंत्रता](../../../../definitions/governance_architecture.md#independence)।
 <a id="integrity-trigger-a"></a>
 - **मापन और आकलन**
-  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) और [निरीक्षण मापन परिवार](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — यह जाँचने के लिए साथ उपयोग किए जाते हैं कि संकेतों को स्वतंत्र आसन द्वारा पहचाना, दर्ज किया और जाँचा गया या नहीं।
+  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/apex_accountability_leg.md#measuring-accountability) और [निरीक्षण मापन परिवार](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — यह जाँचने के लिए साथ उपयोग किए जाते हैं कि संकेतों को स्वतंत्र आसन द्वारा पहचाना, दर्ज किया और जाँचा गया या नहीं।
 
     **प्राथमिक आकलन:** जाँचें कि:
     1. प्रतिवेदन या निशानी को सही श्रेणी में रखा गया और उसका बताया गया आधार दर्ज किया गया;

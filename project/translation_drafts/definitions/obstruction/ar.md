@@ -7,18 +7,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- مكوّن المجموعة: [مسارات المساءلة وقابلية الطعن وسبل الانتصاف](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- مكوّن المجموعة: [مسارات المساءلة وقابلية الطعن وسبل الانتصاف](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - المصادر اللاحقة:
   - [المجموعة الفرعية 10-B §5.2 أنواع أحداث المخالفة](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*نوع حدث عرقلة المساءلة*)؛
   - [المجموعة الفرعية 10-D §4.2.2 كيفية تسجيل طريقة التسبب في الضرر](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)؛ و
   - [المجموعة الفرعية 14-A §8 عرقلة المساءلة: تفاعل المعايير](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - يُقرأ مع:
-  - [المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#accountability)،
-  - [الإهمال](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)،
-  - [قابلية التدقيق](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability)،
-  - [حفظ الأدلة](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)،
-  - [قابلية الطعن](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و
-  - [الانتقام من الإبلاغ المحمي والتدخل في الوصول](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [المساءلة](../../../../definitions/apex_accountability_leg.md#accountability)،
+  - [الإهمال](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)،
+  - [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability)،
+  - [حفظ الأدلة](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)،
+  - [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، و
+  - [الانتقام من الإبلاغ المحمي والتدخل في الوصول](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@
     - **ليس دفاعًا:** وصف التدخل الفعلي بأنه خلاف إجرائي، أو تمرير التخريب عبر مرؤوسين أو أدوات آلية، أو الادعاء بأن ضررًا لم يظهر بعد، لا يعفي من العرقلة.
   - **خارج النطاق:**
     - الخطأ حسن النية أو الخلاف العادي أو الممارسة المشروعة لحقوق الخصوصية أو الأمن أو الإجراءات؛
-    - الإخفاقات السلبية أو التي كان يمكن تجنبها على نحو معقول في توخي العناية، من دون تدخل فعلي، وهي تندرج تحت [الإهمال](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)؛ و
-    - التحيز الهيكلي في مسارات تسوية النزاعات من دون سلوك تدخل فعلي، وهو يندرج تحت [الاستحواذ على مسارات تسوية النزاعات](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
+    - الإخفاقات السلبية أو التي كان يمكن تجنبها على نحو معقول في توخي العناية، من دون تدخل فعلي، وهي تندرج تحت [الإهمال](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)؛ و
+    - التحيز الهيكلي في مسارات تسوية النزاعات من دون سلوك تدخل فعلي، وهو يندرج تحت [الاستحواذ على مسارات تسوية النزاعات](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
 <a id="obstruction-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس الرقابة](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — للتحقق مما إذا كانت الأطراف قد تدخلت فعليًا في العناية الواجبة أو الضمانات أو الأدلة أو المراجعة أو الإنفاذ.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس الرقابة](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — للتحقق مما إذا كانت الأطراف قد تدخلت فعليًا في العناية الواجبة أو الضمانات أو الأدلة أو المراجعة أو الإنفاذ.
 
-    **التقييم الأساسي:** افحص سجلات التدقيق القابلة للتحقق، والسجلات الرسمية التي عُبث بها أو حُجبت، والضوابط المعطلة، والوصول الممنوع، أو التدخل الموثق؛ وميّز التخريب أو الإخفاء الفعلي عن [الإهمال](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) أو الخطأ حسن النية؛ وقيّم ما إذا كان الفاعل قد استخدم دورًا أو سلطة مسندة لإحباط الرقابة.
+    **التقييم الأساسي:** افحص سجلات التدقيق القابلة للتحقق، والسجلات الرسمية التي عُبث بها أو حُجبت، والضوابط المعطلة، والوصول الممنوع، أو التدخل الموثق؛ وميّز التخريب أو الإخفاء الفعلي عن [الإهمال](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) أو الخطأ حسن النية؛ وقيّم ما إذا كان الفاعل قد استخدم دورًا أو سلطة مسندة لإحباط الرقابة.
 <a id="obstruction-c"></a>
 - **ما يجب أن يتحقق**
   - **الإخفاق الأساسي:** يُعد عدم امتثال:

@@ -12,12 +12,12 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/mar
   - [第2章 §11.3.2 統合上限の仕組み（採択者による調整可能）](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2)（原則レベルの指針）;
   - **CJS-3.125 §11.3 — 統合上限設定の規律（採択者による調整可能）**（トリガー一覧と作業用語）；および
   - **CJS-3.125 §11.2 — 反支配行為と是正措置のカタログ**（救済措置）。
-- クラスター構成要素：[統治アーキテクチャ、監督、依存、分散化、集中、市場構造、退出経路の完全性](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
+- クラスター構成要素：[統治アーキテクチャ、監督、依存、分散化、集中、市場構造、退出経路の完全性](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
 - 以下と併せて読む：
-  - [市場集中のしきい値](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)、
-  - [市場構造](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure)、
-  - [代理指標の乖離](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)、および
-  - [争訟可能性](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)。
+  - [市場集中のしきい値](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)、
+  - [市場構造](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure)、
+  - [代理指標の乖離](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)、および
+  - [争訟可能性](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)。
 
 </details>
 

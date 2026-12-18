@@ -7,12 +7,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Связи и источники</span></strong></summary>
 
-- Компонент кластера: [Подотчетность, оспоримость и пути возмещения](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Компонент кластера: [Подотчетность, оспоримость и пути возмещения](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Читать вместе с:
   - [Подотчетностью](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Оспоримостью](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [Процедурной справедливостью](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), и
-  - [Соразмерностью](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - [Оспоримостью](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [Процедурной справедливостью](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), и
+  - [Соразмерностью](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -23,9 +23,9 @@
 - **Что это такое**
   - **Входит в сферу действия:**
     - **Охватывает:** Признание, пути исправления и соразмерные средства защиты в связи с:
-      - существенным [вредом](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa15-harm);
+      - существенным [вредом](../../../../definitions/harm_and_proportionality.md#defa15-harm);
       - нарушениями, затрагивающими права; или
-      - поведением, снижающим [надежность](../../../../definitions/../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
+      - поведением, снижающим [надежность](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
 
       Это включает вред:
       - отсроченный;
@@ -48,7 +48,7 @@
 - **Как измерять и оценивать**
   - **Основные меры:** [Семейство показателей подотчетности](../../../../definitions/apex_accountability_leg.md#measuring-accountability) и [семейство показателей своевременности](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — применяются вместе с другими уместными показателями для оценки ответственности и того, принимаются ли меры без вредной задержки.
 
-    **Основная оценка:** Применить [Подотчетность](../../../../definitions/apex_accountability_leg.md#accountability), [Оспоримость](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Существенное воздействие](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) и [Соразмерность](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Проверить, является ли устранение последствий:
+    **Основная оценка:** Применить [Подотчетность](../../../../definitions/apex_accountability_leg.md#accountability), [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Существенное воздействие](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) и [Соразмерность](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Проверить, является ли устранение последствий:
     - фиктивным;
     - недоступным;
     - недостаточно финансируемым;
@@ -58,5 +58,5 @@
 - **Что должно соблюдаться**
   - **Основное нарушение:** Отказ предоставить действенное возмещение, когда его требуют Глава четвертая или обязательные нормы, является несоответствием требованиям. Символические меры, только карательные исходы, недоступные каналы защиты или названия «возмещение», «устранение последствий» либо «разрешение», оставляющие проблему нерешенной, не заменяют эффективного устранения последствий, особенно если они подрывают:
     - [Подотчетность](../../../../definitions/apex_accountability_leg.md#accountability);
-    - [Оспоримость](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability); или
-    - [Процедурную справедливость](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).
+    - [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s16-contestability); или
+    - [Процедурную справедливость](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).

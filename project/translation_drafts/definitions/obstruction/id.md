@@ -7,18 +7,18 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak sumber</span></strong></summary>
 
-- Komponen klaster: [Akuntabilitas, Daya Tanding, dan Jalur Pemulihan](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Komponen klaster: [Akuntabilitas, Daya Tanding, dan Jalur Pemulihan](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Sumber hilir:
   - [Subcore 10-B §5.2 Jenis Peristiwa Pelanggaran](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*jenis peristiwa penghalangan akuntabilitas*);
   - [Subcore 10-D §4.2.2 Cara Pencatatan Penyebab Suatu Kerugian](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); dan
   - [Subcore 14-A §8 Penghalangan Akuntabilitas: Interaksi Kriteria](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - Baca bersama:
   - [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Kelalaian](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [Dapat Diaudit](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Pelestarian Bukti](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Daya Tanding](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), dan
-  - [Pembalasan terhadap Pelaporan yang Dilindungi dan Interferensi Akses](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [Kelalaian](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [Dapat Diaudit](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [Pelestarian Bukti](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Daya Tanding](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), dan
+  - [Pembalasan terhadap Pelaporan yang Dilindungi dan Interferensi Akses](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
     - **Bukan pembelaan:** Menyebut campur tangan aktif sebagai perbedaan pendapat tentang proses, menyalurkan sabotase melalui bawahan atau alat otomatis, atau menyatakan bahwa belum ada kerugian yang muncul tidak membenarkan Penghalangan.
   - **Di luar cakupan:**
     - kesalahan dengan iktikad baik, perbedaan pendapat biasa, atau penggunaan hak privasi, keamanan, atau prosedural secara sah;
-    - kegagalan pasif atau kelalaian yang sewajarnya dapat dihindari tanpa campur tangan aktif, yang termasuk dalam [Kelalaian](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence); dan
-    - bias struktural dalam jalur penyelesaian tanpa perilaku campur tangan aktif, yang termasuk dalam [Penguasaan Jalur Penyelesaian](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
+    - kegagalan pasif atau kelalaian yang sewajarnya dapat dihindari tanpa campur tangan aktif, yang termasuk dalam [Kelalaian](../../../../definitions/accountability_and_redress.md#defa-s114-negligence); dan
+    - bias struktural dalam jalur penyelesaian tanpa perilaku campur tangan aktif, yang termasuk dalam [Penguasaan Jalur Penyelesaian](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
 <a id="obstruction-a"></a>
 - **Cara mengukur dan menilai**
   - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) dan [keluarga pengukuran pengawasan](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — memeriksa apakah para pihak secara aktif mengganggu uji tuntas, perlindungan, bukti, peninjauan, atau penegakan.
 
-    **Penilaian utama:** Periksa log audit yang dapat diverifikasi, catatan resmi yang dirusak atau ditahan, kendali yang dinonaktifkan, akses yang dihalangi, atau campur tangan yang terdokumentasi; bedakan sabotase atau penyembunyian aktif dari [Kelalaian](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) atau kesalahan dengan iktikad baik; dan nilai apakah pelaku menggunakan peran atau kewenangan yang ditugaskan untuk menggagalkan pengawasan.
+    **Penilaian utama:** Periksa log audit yang dapat diverifikasi, catatan resmi yang dirusak atau ditahan, kendali yang dinonaktifkan, akses yang dihalangi, atau campur tangan yang terdokumentasi; bedakan sabotase atau penyembunyian aktif dari [Kelalaian](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) atau kesalahan dengan iktikad baik; dan nilai apakah pelaku menggunakan peran atau kewenangan yang ditugaskan untuk menggagalkan pengawasan.
 <a id="obstruction-c"></a>
 - **Hal yang wajib dipenuhi**
   - **Kegagalan utama:** Perbuatan berikut tidak patuh:

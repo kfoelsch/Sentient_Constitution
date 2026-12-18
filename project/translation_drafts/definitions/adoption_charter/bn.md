@@ -14,13 +14,13 @@
   - [অধ্যায় বাইশ §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*গ্রহণ-দলিল গ্রহণের কাজটি নথিবদ্ধ করে এবং এটি আলাদা দলিল*)।
 - গুচ্ছের উপাদান: নেই। ধারাবাহিকতা পরিসরে এই এন্ট্রি স্বতন্ত্র।
 - এর সঙ্গে পড়ুন:
-  - [গ্রহণ-পরিবর্তন নথি](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [গ্রহণ-পরিবর্তন](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [নথির রক্ষক](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
-  - [সনদের ভূমিকা-মানচিত্র](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), এবং
-  - [গোপনীয়তা (তথ্যগত)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational)।
-- পার্থক্য: গ্রহণ-সনদ হলো না সেই দলিল যার মাধ্যমে কোনো সংস্থা এই সংবিধান গ্রহণ করে (গ্রহণ-দলিল); নয় গ্রহণ-পরিবর্তনের চলমান নথি ([গ্রহণ-পরিবর্তন নথি](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)); নয় [ব্যবস্থা-সনদ](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) বা [সাংবিধানিক সনদ](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter)।
+  - [গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [গ্রহণ-পরিবর্তন](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
+  - [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
+  - [সনদের ভূমিকা-মানচিত্র](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
+  - [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), এবং
+  - [গোপনীয়তা (তথ্যগত)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational)।
+- পার্থক্য: গ্রহণ-সনদ হলো না সেই দলিল যার মাধ্যমে কোনো সংস্থা এই সংবিধান গ্রহণ করে (গ্রহণ-দলিল); নয় গ্রহণ-পরিবর্তনের চলমান নথি ([গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)); নয় [ব্যবস্থা-সনদ](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) বা [সাংবিধানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter)।
 
 </details>
 
@@ -32,31 +32,31 @@
   - **পরিধির মধ্যে:**
     - **অন্তর্ভুক্ত:** যে গ্রহণকারীর গ্রহণ-পরিবর্তন শেষ হয়েছে এবং চূড়ান্ত প্রবেশদ্বার অতিক্রান্ত, তার প্রকাশিত দলিল। এতে উল্লেখ থাকবে:
       - ফোরামের কর্তৃত্ব বণ্টন: অন্য গ্রহণকারীদের প্রতি তার আস্থা নিয়ে গ্রহণকারীর প্রশ্ন কোন ফোরাম সিদ্ধান্ত নেয়, এবং গোপনীয়তা ও নিরাপত্তা বিষয়ে কারিগরি পরামর্শ কোন পথে সেই ফোরামে পৌঁছায়;
-      - অধিকার-অবস্থানের নথির জন্য গ্রহণকারীর [নথির রক্ষক](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian), এবং প্রবেশ-দ্বাররক্ষকের যাচাই যে দপ্তরে পাঠানো হয় সেই দপ্তর-স্তরের যোগাযোগ;
+      - অধিকার-অবস্থানের নথির জন্য গ্রহণকারীর [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian), এবং প্রবেশ-দ্বাররক্ষকের যাচাই যে দপ্তরে পাঠানো হয় সেই দপ্তর-স্তরের যোগাযোগ;
       - অন্য প্রতিটি গ্রহণকারীর সঙ্গে তথ্য ভাগের ক্ষেত্রে গ্রহণকারী যে আস্থার মাত্রা দেয়, তার কারণ ও সংশ্লিষ্ট কারিগরি পরামর্শসহ, এবং সেই পরামর্শ থেকে সরে আসার কারণ;
       - অন্য গ্রহণকারীদের সঙ্গে সম্মত মানদণ্ড; এবং
-      - গ্রহণকারীর ব্যবস্থা ও প্রতিষ্ঠানে প্রযোজ্য প্রতিটি [সনদের ভূমিকা-মানচিত্রে](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) একটি [সনদ-সংযোগ](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer)।
+      - গ্রহণকারীর ব্যবস্থা ও প্রতিষ্ঠানে প্রযোজ্য প্রতিটি [সনদের ভূমিকা-মানচিত্রে](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) একটি [সনদ-সংযোগ](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer)।
 
-      গ্রহণ-সনদ [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) হিসেবে প্রকাশিত হয়। এতে দপ্তর ও ভূমিকার নাম থাকবে, কোনো নামোল্লেখ করা সংবেদী সত্তার ঠিকানা, ফোন বা অন্য যোগাযোগের তথ্য নয়; সেগুলো [গোপনীয়তা (তথ্যগত)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational) অনুসারে সুরক্ষিত থাকে।
+      গ্রহণ-সনদ [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) হিসেবে প্রকাশিত হয়। এতে দপ্তর ও ভূমিকার নাম থাকবে, কোনো নামোল্লেখ করা সংবেদী সত্তার ঠিকানা, ফোন বা অন্য যোগাযোগের তথ্য নয়; সেগুলো [গোপনীয়তা (তথ্যগত)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) অনুসারে সুরক্ষিত থাকে।
     - **নিয়ম:** চূড়ান্ত প্রবেশদ্বার অতিক্রমের পর গ্রহণকারীর পরিবর্তন-পরবর্তী দলিল প্রকাশ করুন।
     - **এটি কোনো প্রতিরক্ষা নয়:** শুধু গ্রহণ-দলিল থাকলেই পরিবর্তন সম্পন্ন হয়েছে প্রমাণিত হয় না।
   - **পরিধির বাইরে:**
     - যে গ্রহণ-দলিলের মাধ্যমে কোনো সংস্থা এই সংবিধান গ্রহণ করে;
-    - [গ্রহণ-পরিবর্তন নথি](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), যা পরিবর্তন পরিচালনা করে এবং গ্রহণ-সনদ দায়িত্ব নেওয়ার সময় বন্ধ করে সংরক্ষণাগারে রাখা হয়;
-    - [ব্যবস্থা-সনদ](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) বা [সাংবিধানিক সনদ](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); অথবা
+    - [গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), যা পরিবর্তন পরিচালনা করে এবং গ্রহণ-সনদ দায়িত্ব নেওয়ার সময় বন্ধ করে সংরক্ষণাগারে রাখা হয়;
+    - [ব্যবস্থা-সনদ](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) বা [সাংবিধানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); অথবা
     - [অধ্যায় তেরো §3.1 নিয়ন্ত্রিত পথের প্রভাব একত্র করা নিষিদ্ধ](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)-এর সীমার বাইরে কী প্রকাশ করা যায় তা বাড়ানো। প্রদত্ত আস্থার মাত্রা নির্ধারণ করে কে জানতে পারবে এবং কী ধরনের উত্তর দেওয়া হবে। অধিকার-অবস্থানের নথির কতটা প্রকাশ হবে, তা কখনো নির্ধারণ করে না।
-  - **নির্ভর করে:** [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)।
+  - **নির্ভর করে:** [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)।
   - এই এন্ট্রি শুধু অধ্যায় তিনের অর্থ দেয়। গ্রহণ-সনদ প্রকাশের কর্তব্য, এর ন্যূনতম বিষয়বস্তু এবং গ্রহণকারী যে আস্থার মাত্রা দিতে পারে তা কার্যকর অধ্যায়ে নির্দিষ্ট করতে হবে। এই এন্ট্রি নিজে সে কর্তব্য তৈরি করে না।
 <a id="adoption-charter-a"></a>
 - **পরিমাপ ও মূল্যায়নের পদ্ধতি**
-  - **প্রধান পরিমাপ:** [ধারাবাহিকতা পরিমাপ পরিবার](../../../../definitions/../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *সংবেদী সত্তা ও ব্যবস্থা কি পরিবেশগতভাবে, নির্ভরযোগ্যভাবে এবং ব্যর্থতার মধ্যেও টিকে থাকতে পারে?*
+  - **প্রধান পরিমাপ:** [ধারাবাহিকতা পরিমাপ পরিবার](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *সংবেদী সত্তা ও ব্যবস্থা কি পরিবেশগতভাবে, নির্ভরযোগ্যভাবে এবং ব্যর্থতার মধ্যেও টিকে থাকতে পারে?*
 
     **প্রধান মূল্যায়ন:** যাচাই করুন:
     1. চূড়ান্ত প্রবেশদ্বার অতিক্রমের পর গ্রহণ-সনদ জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ হিসেবে প্রকাশিত ও খুঁজে পাওয়া যায় কি না, এবং এতে কেবল দপ্তর ও ভূমিকার নাম আছে কি না;
     2. ফোরামের কর্তৃত্ব বণ্টনে এমন একটি ফোরামের নাম আছে কি না, যা সেই ফোরাম যে নথিগুলো নিয়ে সিদ্ধান্ত নেয় সেগুলোর রক্ষকের আসন থেকে পৃথক, এবং কারিগরি পরামর্শের পথ উল্লেখ করে কি না;
-    3. নাম দেওয়া দপ্তরে পাঠানো প্রবেশ-দ্বাররক্ষকের যাচাই কর্মরত রক্ষকের কাছে পৌঁছায় ও [অধ্যায় তেরো §3.1 নিয়ন্ত্রিত পথের প্রভাব একত্র করা নিষিদ্ধ](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)-এর যাচাই-উত্তর সময়সীমার মধ্যে উত্তর পায় কি না, যাতে কাগজে নাম দেওয়া [নথির রক্ষক](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian) বাস্তবেও যোগাযোগযোগ্য হন;
+    3. নাম দেওয়া দপ্তরে পাঠানো প্রবেশ-দ্বাররক্ষকের যাচাই কর্মরত রক্ষকের কাছে পৌঁছায় ও [অধ্যায় তেরো §3.1 নিয়ন্ত্রিত পথের প্রভাব একত্র করা নিষিদ্ধ](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)-এর যাচাই-উত্তর সময়সীমার মধ্যে উত্তর পায় কি না, যাতে কাগজে নাম দেওয়া [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) বাস্তবেও যোগাযোগযোগ্য হন;
     4. প্রদত্ত প্রতিটি আস্থার মাত্রা তার কারণ ও তার ভিত্তির কারিগরি পরামর্শসহ প্রকাশিত কি না, এবং সেই পরামর্শ থেকে সরে এলে লিখিত কারণ দেওয়া হয়েছে কি না; এবং
-    5. এন্ট্রিগুলো প্রযোজ্য [সনদের ভূমিকা-মানচিত্রের](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) সঙ্গে মেলে এবং গ্রহণকারী তার গ্রহণ-পরিবর্তন নথিতে বহন করা অস্থায়ী এন্ট্রিগুলো নিশ্চিত বা প্রতিস্থাপন করে কি না।
+    5. এন্ট্রিগুলো প্রযোজ্য [সনদের ভূমিকা-মানচিত্রের](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) সঙ্গে মেলে এবং গ্রহণকারী তার গ্রহণ-পরিবর্তন নথিতে বহন করা অস্থায়ী এন্ট্রিগুলো নিশ্চিত বা প্রতিস্থাপন করে কি না।
 <a id="adoption-charter-c"></a>
 - **যা অবশ্যই পূরণ হতে হবে**
   - **প্রধান ব্যর্থতা:**

@@ -10,12 +10,12 @@
 - منابع پایین‌دستی:
   - [فصل بیست‌ودوم §6 آزمون رویه‌ای 2](../../../../../../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*اصلاحیهٔ پیشنهادی*) و [§3.2 پنجرهٔ پیشنهاد، جلسهٔ استماع و اظهارنظر](../../../../../../../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)؛
   - [زیربخش 7-B §6 زمان‌بندی، پاسخ و نبود حق وتو](../../../../../../../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*ارزیابی منتشرشده پیش از تصمیم*)؛ و
-  - هر فرایند دیگری که پس از پاسخ عمومی دربارهٔ [اقدامِ الزام‌آورِ بااهمیت](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) پیشنهادی تصمیم می‌گیرد.
+  - هر فرایند دیگری که پس از پاسخ عمومی دربارهٔ [اقدامِ الزام‌آورِ بااهمیت](../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) پیشنهادی تصمیم می‌گیرد.
 - همراه با این موارد خوانده شود:
-  - [سلامت سوابق](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*سابقهٔ رسمی پس از تصمیم*)،
-  - [امکان اعتراض](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)،
-  - [دادرسی منصفانه](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s17-due-process)،
-  - [شفافیت](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency)،
+  - [سلامت سوابق](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) (*سابقهٔ رسمی پس از تصمیم*)،
+  - [امکان اعتراض](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)،
+  - [دادرسی منصفانه](../../../../definitions/accountability_and_redress.md#defa-s17-due-process)،
+  - [شفافیت](../../../../definitions/transparency_and_audit.md#defo17-transparency)،
   - [زیربخش 3-C](../../../../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C)، برای ردیابی‌پذیری؛ و
   - [CJS-0.105 §4 نام‌های پنجرهٔ زمانی](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
 
@@ -34,7 +34,7 @@
         - **افزوده‌های ویژهٔ فرایند:** هر عنصر اضافی که فرایند مسئول لازم بداند (برای اصلاحیه، توجیه مندرج در [فصل بیست‌ودوم §5 بار توجیه و ردیابی‌پذیری عمومی](../../../../../../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
       - **مشخص:** جزئیات به‌اندازه‌ای باشد که خوانندهٔ متأثر بفهمد برای او چه چیزی تغییر می‌کند و بتواند اعتراضی مشخص مطرح کند.
       - **به‌موقع:** انتشار دست‌کم به‌اندازهٔ پنجرهٔ پاسخِ نام‌گذاری‌شده پیش از تصمیم انجام شود. فرایند مسئول پنجره را تعیین و متناسب با اهمیت مادی تنظیم می‌کند؛ این پنجره نباید از هیچ کف تعیین‌شده به‌دست فرایند مسئول یا [CJS-0.105 §4 نام‌های پنجرهٔ زمانی](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) کوتاه‌تر باشد.
-      - **در مسیر سابقهٔ رسمی:** پیشنهاد در [مسیر سابقهٔ رسمی](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) منتشر می‌شود که تصمیم بر آن استوار خواهد شد و طبق [سلامت سوابق](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) نگهداری می‌شود تا بعداً بتوان بازسازی کرد چه چیزی، چه زمانی و با چه عبارتی پیشنهاد شده بود.
+      - **در مسیر سابقهٔ رسمی:** پیشنهاد در [مسیر سابقهٔ رسمی](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) منتشر می‌شود که تصمیم بر آن استوار خواهد شد و طبق [سلامت سوابق](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) نگهداری می‌شود تا بعداً بتوان بازسازی کرد چه چیزی، چه زمانی و با چه عبارتی پیشنهاد شده بود.
       - **به‌روز:** هر تغییر بعدی در پیشنهاد به‌صورت تغییری تاریخ‌دار و ثبت‌شده منتشر می‌شود. تغییر بااهمیت پنجرهٔ پاسخ را از تاریخ خود دوباره آغاز می‌کند، مگر اینکه فرایند مسئول برای آن تغییر پنجره‌ای کوتاه‌تر تعیین کند که همچنان امکان پاسخ واقعی بدهد.
     - **قاعده:** وقتی فرایند تصمیم‌گیری پاسخ عموم یا طرف‌های متأثر را می‌پذیرد، پیشنهادهای الزام‌آورِ بااهمیت را منتشر کنید تا آنان پیش از تصمیم بتوانند بفهمند و پاسخ دهند.
     - **دفاع محسوب نمی‌شود:** اطلاعیهٔ کوتاه نمی‌تواند متن دقیق، تغییرهای ثبت‌شده یا مسیر پاسخ را حذف کند.
@@ -42,13 +42,13 @@
   - **خارج از محدوده:**
     - **ماهیت موضوع و اختیار تصمیم‌گیری:** اینکه پیشنهاد از نظر ماهوی درست است، چه کسی می‌تواند تصمیم بگیرد و پاسخ‌ها چگونه وزن‌دهی می‌شوند — این موارد بر عهدهٔ فرایند مسئول می‌مانند؛
     - **اقدام‌های اضطراری اولیه:** اقدام‌های اضطراری قواعد خود را دارند ([فصل هفدهم §5.1 اقدام‌های اضطراری و بار ادامه‌دادن](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden))، اما سلامت انتشار دربارهٔ هر تصمیم برای ادامه‌دادن یا دائمی‌کردن آن‌ها به‌طور کامل اعمال می‌شود؛ و
-    - **محتوای محفوظِ افشانشده:** محتوایی که طبق قواعد حریم خصوصی، ایمنی یا امنیت پنهان می‌شود، به‌جای نمایش‌دادن توصیف می‌شود؛ همان‌طور که [سلامت سوابق](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) دربارهٔ مشاهدهٔ سابقهٔ رسمی مقرر می‌کند.
+    - **محتوای محفوظِ افشانشده:** محتوایی که طبق قواعد حریم خصوصی، ایمنی یا امنیت پنهان می‌شود، به‌جای نمایش‌دادن توصیف می‌شود؛ همان‌طور که [سلامت سوابق](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) دربارهٔ مشاهدهٔ سابقهٔ رسمی مقرر می‌کند.
 <a id="publication-integrity-constitutional-a"></a>
 - **روش سنجش و ارزیابی**
-  - **سنجهٔ اصلی:** [خانوادهٔ سنجش پاسخ‌گویی](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانوادهٔ سنجش مشارکت](../../../../definitions/../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — با هم به‌کار می‌روند تا بررسی شود آیا افراد متأثر پیش از تصمیم از پیشنهاد آگاه شدند و توانستند پاسخ دهند.
+  - **سنجهٔ اصلی:** [خانوادهٔ سنجش پاسخ‌گویی](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانوادهٔ سنجش مشارکت](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — با هم به‌کار می‌روند تا بررسی شود آیا افراد متأثر پیش از تصمیم از پیشنهاد آگاه شدند و توانستند پاسخ دهند.
 
     **ارزیابی اصلی:** آنچه تصمیم گرفته شد را با آنچه و زمانی که منتشر شد مقایسه کنید. بررسی کنید که همهٔ عناصر منتشر شده باشند، متن نهایی با یک نسخهٔ منتشرشده مطابقت کند، هر تغییر با تاریخش ثبت شده باشد و پنجرهٔ کامل پاسخ از آخرین تغییر بااهمیت سپری شده باشد. بپرسید آیا خوانندهٔ متأثر فقط از خود انتشار می‌توانست بفهمد برای او چه چیزی تغییر می‌کند.
-  - **سنجه‌های ثانویه:** [امکان اعتراض](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، [شفافیت](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo17-transparency) و [حل‌وفصل به‌موقع](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — سنجه‌های همراهی که اطلاعیهٔ صرفاً کاغذی را آشکار می‌کنند.
+  - **سنجه‌های ثانویه:** [امکان اعتراض](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)، [شفافیت](../../../../definitions/transparency_and_audit.md#defo17-transparency) و [حل‌وفصل به‌موقع](../../../../definitions/accountability_and_redress.md#defa-s122-timely-resolution) — سنجه‌های همراهی که اطلاعیهٔ صرفاً کاغذی را آشکار می‌کنند.
 
     **ارزیابی ثانویه:** اطلاع‌رسانی واقعی را از اطلاع‌رسانی صوری جدا کنید: انتشار در جایی مدفون باشد که افراد متأثر نتوانند آن را بیابند؛ خلاصه‌ای متن اجرایی را پنهان کند؛ پنجره در دوره‌ای بگذرد که پاسخ‌دادن عملاً ممکن نیست؛ یا رشته‌ای از تغییرهای کوچک در مجموع پیشنهاد را تغییر دهند، بی‌آنکه پنجره دوباره آغاز شود.
 <a id="publication-integrity-constitutional-c"></a>

@@ -9,12 +9,12 @@
 
 - المالك المرجعي: [الفصل الثاني عشر §4.4](../../../../../../../core_12.000_violation_consequences.md#446-influence-pathway-locks) (12.000 §4.4) (*قيود مسارات التأثير*).
 - يُقرأ مع:
-  - [المسار المقيّد](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway)،
-  - [قيد الأهلية](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock)،
-  - [الطرف المعني](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [ميزة المطلع](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage)،
-  - [الاستحواذ على النظام](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)،
-  - [مناهضة الاستحواذ](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)،
+  - [المسار المقيّد](../../../../definitions/standing.md#defa35-gated-pathway)،
+  - [قيد الأهلية](../../../../definitions/standing.md#defa311-standing-lock)،
+  - [الطرف المعني](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
+  - [ميزة المطلع](../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage)،
+  - [الاستحواذ على النظام](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)،
+  - [مناهضة الاستحواذ](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)،
   - [المادة XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود الاتصال للتأثير والضغط*)، و
   - [المجموعة الفرعية 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*الرشوة وتبادل المنافع غير الملائمة*).
 
@@ -27,14 +27,14 @@
 - **ماهيته**
   - **داخل النطاق:**
     - **يشمل:**
-      - [مسارًا مقيّدًا](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway) يسعى من خلاله كائن واعٍ إلى تشكيل قرار تتخذه هيئة أو شاغل منصب أو نظام يقرر أو يراجع أو يدقق أو يشتري أو يختار أو يدعم قرارًا، بوسيلة غير المناصرة العلنية بشأن المسألة في سجل القضية المفتوحة للمنتدى.
+      - [مسارًا مقيّدًا](../../../../definitions/standing.md#defa35-gated-pathway) يسعى من خلاله كائن واعٍ إلى تشكيل قرار تتخذه هيئة أو شاغل منصب أو نظام يقرر أو يراجع أو يدقق أو يشتري أو يختار أو يدعم قرارًا، بوسيلة غير المناصرة العلنية بشأن المسألة في سجل القضية المفتوحة للمنتدى.
       - وله خمسة أنواع من المسارات:
         - **الاتصال:** اتصال التأثير بموجب [المادة XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود الاتصال للتأثير والضغط*).
         - **الوصول:** القنوات الخاصة والإحاطات ومقاعد الاستشارة أو الاتصال والمعلومات الداخلية والتعارف والاجتماعات التي يرتبها الوسطاء.
         - **تبادل المنافع:** عرض أي شيء ذي قيمة أو الوعد به أو تقديمه أو طلبه أو قبوله أو تمريره، إذا ارتبط بمسألة ما، وفق وصف [المجموعة الفرعية 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*الرشوة وتبادل المنافع غير الملائمة*). ويشمل ذلك المقابل المباشر والقيمة غير المالية مثل الهدايا والضيافة والسفر والمجاملات والوظائف والأدوار المستقبلية والعقود والتأييد والمعلومات وتخفيف التهديدات والمعاملة التفضيلية، سواء قُدمت مباشرةً أو عبر وسيط أو جهة تابعة أو كيان صوري، أو أُرجئت إلى ما بعد القرار.
         - **الدعم المصطنع:** أصوات ملفقة، ومجموعات واجهة، وحملات جماعية تُقدَّم على أنها دعم، ورعاية غير معلنة لخبراء أو أبحاث تبدو مستقلة، وتوجيه نظام من جانب الجهة صاحبة القرار.
         - **الضغط:** التهديدات والانتقام.
-      - يكون الاتصال والوصول من طرف [معني](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party). أما تبادل المنافع والدعم المصطنع والضغط فتشمل كل كائن واعٍ يشارك فيها، بمن في ذلك من يتلقى المنفعة أو يمررها.
+      - يكون الاتصال والوصول من طرف [معني](../../../../definitions/governance_architecture.md#defa-s46-interested-party). أما تبادل المنافع والدعم المصطنع والضغط فتشمل كل كائن واعٍ يشارك فيها، بمن في ذلك من يتلقى المنفعة أو يمررها.
       - المسار الذي يعمل عبر وسيط أو جهة تابعة أو كيان صوري أو خلف أو نظام يعمل نيابة عن الكائن الواعي يُعد مساره هو.
     - **القاعدة:** طبّق قواعد المسارات المذكورة على الجهود الرامية إلى تشكيل القرارات المشمولة.
     - **ليس دفاعًا:** الاتصال العادي وحده لا يثبت وجود مسار تأثير مقيّد.
@@ -44,7 +44,7 @@
     - قواعد السلوك في [المادة XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود الاتصال للتأثير والضغط*) و[المجموعة الفرعية 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*الرشوة وتبادل المنافع غير الملائمة*) التي تحدد ما هو خاطئ. يحدد هذا المدخل فقط ما يمكن لقيد أن يغلقه.
 <a id="influence-pathway-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس الرقابة](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — تُستخدمان معًا لاختبار ما إذا كان قيد مسار التأثير أغلق المسارات التي يسميها وأبقى المناصرة العلنية متاحة.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و[عائلة قياس الرقابة](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — تُستخدمان معًا لاختبار ما إذا كان قيد مسار التأثير أغلق المسارات التي يسميها وأبقى المناصرة العلنية متاحة.
 
     **التقييم الأساسي:** قيّم ما إذا كان:
     1. القيد يحدد شكله والهيئات وشاغلي المناصب أو الأنظمة التي يشملها؛

@@ -13,12 +13,12 @@
   - [زیرمجموعه 4-B §5 محرک چه زمانی به تخلف تبدیل می‌شود](../../../../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5)؛
   - **CI-6.210** (*درستکاری در تعارض منافع، مقابله با تسخیر و فساد*)؛ و
   - **CJS-3.110 §6** (*عملیات تضمین درستکاری و تاب‌آوری*).
-- جزء خوشه: [معماری حکمرانی، تمرکززدایی و تمرکز قدرت](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- جزء خوشه: [معماری حکمرانی، تمرکززدایی و تمرکز قدرت](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - همراه با این موارد خوانده شود:
-  - [طرف ذی‌نفع](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [استقلال](../../../../definitions/../../../../definitions/governance_architecture.md#independence)،
-  - [تسخیر سیستم](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)، و
-  - [مقابله با تسخیر](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [طرف ذی‌نفع](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
+  - [استقلال](../../../../definitions/governance_architecture.md#independence)،
+  - [تسخیر سیستم](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)، و
+  - [مقابله با تسخیر](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
 - لایه: طبق [مقدمه §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers)، هم در **لایه قرارداد قانون اساسی (CCL)** و هم در **مشارکت در سیستم ذی‌نفعان (SSP)** اعمال می‌شود.
 
 </details>
@@ -33,10 +33,10 @@
     - **قاعده:** شناسایی گزارش یا نشانه‌ای با مبنای بیان‌شده که در دسته‌ای از محرک‌های زیرمجموعه 4-B قرار گیرد.
     - **دفاع محسوب نمی‌شود:** محرک، یافته تأییدشده نقض یا تعیین تخلف نیست.
   - **خارج از دامنه:** محرک، یافته تأییدشده نقض، سابقه دائمی نقض، یا تعیین تخلف ضدقانون‌اساسی نیست. مخالفت با یک تصمیم، شکایت بدون مبنای بیان‌شده، یا شمار زیاد شکایت‌ها به‌تنهایی محرک نیست.
-  - **وابسته به:** [طرف ذی‌نفع](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)؛ [استقلال](../../../../definitions/../../../../definitions/governance_architecture.md#independence).
+  - **وابسته به:** [طرف ذی‌نفع](../../../../definitions/governance_architecture.md#defa-s46-interested-party)؛ [استقلال](../../../../definitions/governance_architecture.md#independence).
 <a id="integrity-trigger-a"></a>
 - **سنجش و ارزیابی**
-  - **سنجش اصلی:** [خانواده سنجش پاسخ‌گویی](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانواده سنجش نظارت](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — برای آزمودن اینکه آیا محرک‌ها توسط جایگاهی مستقل شناسایی، ثبت و بررسی شده‌اند، با هم به کار می‌روند.
+  - **سنجش اصلی:** [خانواده سنجش پاسخ‌گویی](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانواده سنجش نظارت](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — برای آزمودن اینکه آیا محرک‌ها توسط جایگاهی مستقل شناسایی، ثبت و بررسی شده‌اند، با هم به کار می‌روند.
 
     **ارزیابی اصلی:** بررسی کنید که آیا:
     1. گزارش یا نشانه در دسته درست قرار گرفته و مبنای بیان‌شده آن ثبت شده است؛

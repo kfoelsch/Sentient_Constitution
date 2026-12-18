@@ -11,11 +11,11 @@
 - المصادر التابعة:
   - [Subcore 7-I §7.2 سجل المؤثر الرئيسي](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2)؛ و
   - [Subcore 17-D §4 فئات الاحتفاظ والنسخ الاحتياطي المادي](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)، الذي يدرج سجل المؤثر الرئيسي ضمن السجلات الأساسية.
-- مكوّن المجموعة: [هندسة الحوكمة واللامركزية والتركيز](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- مكوّن المجموعة: [هندسة الحوكمة واللامركزية والتركيز](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - يُقرأ مع:
-  - [الطرف ذو المصلحة](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [الهيئة المشمولة](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body)، و
-  - [السجل الأساسي](../../../../definitions/../../../../definitions/forums_and_routing.md#defa24-essential-record).
+  - [الطرف ذو المصلحة](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
+  - [الهيئة المشمولة](../../../../definitions/governance_architecture.md#defa-s41-covered-body)، و
+  - [السجل الأساسي](../../../../definitions/forums_and_routing.md#defa24-essential-record).
 - الطبقة: ينطبق ضمن كل من **طبقة العقد الدستوري (CCL)** و**مشاركة أصحاب المصلحة في النظام (SSP)** بموجب [الديباجة §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -26,14 +26,14 @@
 
 - **ماهيته**
   - **داخل النطاق:**
-    - **يشمل:** طرفًا ذا مصلحة ينفق، خلال أي فترة تجميع هدايا مدتها اثنا عشر شهرًا، وباحتساب الأطراف التي تعمل معه أو عبر وسطاء، ما يتجاوز حد الإنفاق الخاص بالمؤثر الرئيسي للتأثير في [الهيئات المشمولة](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body)، أو يستخدم ما يعادل ما لا يقل عن اثنين من الكائنات الواعية بدوام كامل، أو أنظمة تؤدي العمل نفسه، لإجراء اتصال التأثير أو إعداده. وترد الحدود وقيمها الافتراضية في Subcore 7-I §7.1 (*من هو المؤثر الرئيسي*)؛ ويجوز للمتبنّي خفضها ولا يجوز له رفعها.
+    - **يشمل:** طرفًا ذا مصلحة ينفق، خلال أي فترة تجميع هدايا مدتها اثنا عشر شهرًا، وباحتساب الأطراف التي تعمل معه أو عبر وسطاء، ما يتجاوز حد الإنفاق الخاص بالمؤثر الرئيسي للتأثير في [الهيئات المشمولة](../../../../definitions/governance_architecture.md#defa-s41-covered-body)، أو يستخدم ما يعادل ما لا يقل عن اثنين من الكائنات الواعية بدوام كامل، أو أنظمة تؤدي العمل نفسه، لإجراء اتصال التأثير أو إعداده. وترد الحدود وقيمها الافتراضية في Subcore 7-I §7.1 (*من هو المؤثر الرئيسي*)؛ ويجوز للمتبنّي خفضها ولا يجوز له رفعها.
     - **القاعدة:** اجمع إنفاق الأطراف التي تعمل معًا أو عبر وسطاء خلال فترة تجميع الهدايا، وقارنه بالحدود المحددة.
     - **ليس دفاعًا:** المناصرة غير المدفوعة لمصلحة المرء وحدها لا تثبت صفة المؤثر الرئيسي.
   - **خارج النطاق:** كائن واعٍ يتحدث عن مصلحته وحدها، بلا أجر ولحساب نفسه. والطرف الذي يقل عن جميع الحدود طوال فترة تجميع هدايا كاملة لا يعود مؤثرًا حاليًا، مع استمرار حفظ سجله.
-  - **يعتمد على:** [الطرف ذو المصلحة](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)؛ و[المصلحة الجوهرية](../../../../../../../core_00.000_preamble.md#material-stake)، التي يجوز للمتبنّي أن يضع على أساسها حدودًا أدنى.
+  - **يعتمد على:** [الطرف ذو المصلحة](../../../../definitions/governance_architecture.md#defa-s46-interested-party)؛ و[المصلحة الجوهرية](../../../../../../../core_00.000_preamble.md#material-stake)، التي يجوز للمتبنّي أن يضع على أساسها حدودًا أدنى.
 <a id="major-influencer-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة مقاييس المساءلة](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) — تُستخدم لاختبار ما إذا كان قد تم تحديد كل طرف يتجاوز حدًا وتوثيقه.
+  - **المقياس الأساسي:** [عائلة مقاييس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — تُستخدم لاختبار ما إذا كان قد تم تحديد كل طرف يتجاوز حدًا وتوثيقه.
 
     **التقييم الأساسي:** قيّم ما إذا كان:
     1. قد جرى احتساب الإنفاق والجهد عبر كل هيئة مشمولة، مع الأطراف التي تعمل معه أو عبر وسطاء؛ و

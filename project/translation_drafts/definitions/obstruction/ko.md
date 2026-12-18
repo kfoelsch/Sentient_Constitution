@@ -7,18 +7,18 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/accountability_an
 <details>
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
-- 클러스터 구성요소: [책임성, 경쟁 가능성 및 구제 경로](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- 클러스터 구성요소: [책임성, 경쟁 가능성 및 구제 경로](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - 하위 근거:
   - [Subcore 10-B §5.2 위반 사건 유형](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*책임성 방해 사건 유형*);
   - [Subcore 10-D §4.2.2 피해 발생 방식 기록 방법](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); 그리고
   - [Subcore 14-A §8 책임성 방해: 기준 상호작용](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - 다음 항목과 함께 읽기:
   - [책임성](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [과실](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [감사 가능성](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [증거 보존](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [경쟁 가능성](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), 그리고
-  - [보호된 신고에 대한 보복 및 접근 방해](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [과실](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [감사 가능성](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [증거 보존](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [경쟁 가능성](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), 그리고
+  - [보호된 신고에 대한 보복 및 접근 방해](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/accountability_an
     - **항변이 되지 않음:** 적극적 간섭을 절차상 이견이라고 부르거나, 하급자 또는 자동화 도구를 통해 방해 공작을 하거나, 아직 피해가 드러나지 않았다고 주장해도 방해가 면책되지 않습니다.
   - **범위 밖:**
     - 선의의 오류, 일반적인 의견 차이 또는 사생활·보안·절차상 권리의 적법한 행사;
-    - 적극적 간섭이 없는 소극적이거나 합리적으로 피할 수 있었던 주의의무 위반은 [과실](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)에 해당합니다; 그리고
-    - 적극적 간섭 행위가 없는 해결 경로의 구조적 편향은 [해결 경로 포획](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)에 해당합니다.
+    - 적극적 간섭이 없는 소극적이거나 합리적으로 피할 수 있었던 주의의무 위반은 [과실](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)에 해당합니다; 그리고
+    - 적극적 간섭 행위가 없는 해결 경로의 구조적 편향은 [해결 경로 포획](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)에 해당합니다.
 <a id="obstruction-a"></a>
 - **측정 및 평가 방법**
   - **주요 측정:** [책임성 측정군](../../../../definitions/apex_accountability_leg.md#measuring-accountability) 및 [감독 측정군](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)은 행위자가 실사, 보호조치, 증거, 검토 또는 집행을 적극적으로 방해했는지 확인합니다.
 
-    **주요 평가:** 검증 가능한 감사 로그, 변조되거나 보류된 공식 기록, 비활성화된 통제, 차단된 접근 또는 문서화된 간섭을 조사합니다. 적극적 방해 공작이나 은폐를 [과실](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) 또는 선의의 오류와 구분하고, 행위자가 배정된 역할이나 권한을 사용해 감독을 무력화했는지 평가합니다.
+    **주요 평가:** 검증 가능한 감사 로그, 변조되거나 보류된 공식 기록, 비활성화된 통제, 차단된 접근 또는 문서화된 간섭을 조사합니다. 적극적 방해 공작이나 은폐를 [과실](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) 또는 선의의 오류와 구분하고, 행위자가 배정된 역할이나 권한을 사용해 감독을 무력화했는지 평가합니다.
 <a id="obstruction-c"></a>
 - **충족해야 할 사항**
   - **주요 위반:** 다음은 규정 위반입니다.

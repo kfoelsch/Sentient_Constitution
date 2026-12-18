@@ -1790,4 +1790,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand nine hundred and fifty-sixth move (Spell out Adoption Charter assessment item 3, custodian decision, 2026-12-18, wording only, committed).** The custodian found item 3 incomprehensible as written. In [definitions/adoption_and_transition.md](definitions/adoption_and_transition.md#defc-i1-adoption-charter) it now explains, in sub-bullets, what a gatekeeper check is, what the answer says, why the Adoption Charter lists an office for it, what is assessed (a working custodian answers within the four-day check-answer window), and why it matters. What is assessed has not changed.
 
+**One thousand nine hundred and fifty-seventh move (Fix doubled definitions link paths in translation drafts, custodian decision, 2026-12-18, links only, committed).** 1,482 links in 132 files under `project/translation_drafts/definitions/` pointed to `../../../../definitions/../../../../definitions/<file>.md`, which climbs above the repo root and does not resolve. They now point to `../../../../definitions/<file>.md`. No translated text changed. No current tool writes these paths, because the migration tools skip `project/translation_drafts/`.
+
 **Next file:** [README.md](README.md)

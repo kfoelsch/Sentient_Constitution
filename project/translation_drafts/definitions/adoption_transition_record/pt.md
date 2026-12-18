@@ -15,38 +15,38 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - [CI-4.275](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Governança da Transição de Adoção e evolução institucional*); e
   - [Capítulo Dezesseis §5.6 Contestações de Registros da Transição de Adoção](../../../../../../../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*como um Fórum ouve uma contestação do Registro da Transição de Adoção*).
 - Ler em conjunto com:
-  - [Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Carta de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter),
-  - [Portão da Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Critérios dos Portões da Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), e
-  - [Entrada em Operação](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live).
-- Distinção: o Registro da Transição de Adoção não é o documento pelo qual um órgão adota esta Constituição nem a [Carta de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter), que declara os arranjos estáveis após o fim da transição.
+  - [Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
+  - [Carta de Adoção](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter),
+  - [Portão da Transição de Adoção](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [Critérios dos Portões da Transição de Adoção](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), e
+  - [Entrada em Operação](../../../../definitions/system_certification.md#defc-i18-go-live).
+- Distinção: o Registro da Transição de Adoção não é o documento pelo qual um órgão adota esta Constituição nem a [Carta de Adoção](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter), que declara os arranjos estáveis após o fim da transição.
 
 </details>
 
 <br>
 
-*Em termos simples: o **Registro da Transição de Adoção** é o registro publicado e atualizado da [Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) de um adotante: o plano faseado, os portões aprovados e não aprovados, o livro de alcance do Piso de Direitos, quem responde por cada coisa, a autoridade provisória e seus limites, e qualquer saída de falha ou redefinição de referência. Também contém, marcadas como provisórias, as entradas de consulta que a Carta de Adoção depois consolida. Quando o adotante chega ao estado estável, a Carta de Adoção assume; o Registro da Transição de Adoção é encerrado e arquivado com seu histórico intacto.*
+*Em termos simples: o **Registro da Transição de Adoção** é o registro publicado e atualizado da [Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) de um adotante: o plano faseado, os portões aprovados e não aprovados, o livro de alcance do Piso de Direitos, quem responde por cada coisa, a autoridade provisória e seus limites, e qualquer saída de falha ou redefinição de referência. Também contém, marcadas como provisórias, as entradas de consulta que a Carta de Adoção depois consolida. Quando o adotante chega ao estado estável, a Carta de Adoção assume; o Registro da Transição de Adoção é encerrado e arquivado com seu histórico intacto.*
 
 - **O que é**
   - **Incluído no escopo:**
-    - **Abrange:** O documento publicado em que o adotante mantém o registro de sua [Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), desde a data de vigência do documento de adoção até o início da fase estável. Contém:
-      - o plano faseado e seus [critérios dos portões da Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), com o resultado de cada portão e as provas verificadas que o fundamentaram;
+    - **Abrange:** O documento publicado em que o adotante mantém o registro de sua [Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), desde a data de vigência do documento de adoção até o início da fase estável. Contém:
+      - o plano faseado e seus [critérios dos portões da Transição de Adoção](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), com o resultado de cada portão e as provas verificadas que o fundamentaram;
       - o livro de alcance do Piso de Direitos: cada medida inicial, lacuna de alcance aberta e via datada;
       - os responsáveis pela Transição de Adoção e os órgãos de revisão;
       - autoridade provisória, seus limites e cada renovação de autorização ou redefinição de referência;
       - saídas de falha acionadas; e
-      - as entradas provisórias que a [Carta de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) consolidará, cada uma marcada como provisória: atribuição de autoridade do Fórum, custodiante dos Registros de Status e contato para verificação do controlador da barreira, e níveis de confiança estendidos.
+      - as entradas provisórias que a [Carta de Adoção](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) consolidará, cada uma marcada como provisória: atribuição de autoridade do Fórum, custodiante dos Registros de Status e contato para verificação do controlador da barreira, e níveis de confiança estendidos.
 
       No portão final, as entradas provisórias são confirmadas ou substituídas na Carta de Adoção, e o Registro da Transição de Adoção é encerrado e arquivado.
     - **Regra:** Publicar o registro da transição do adotante a partir da data de vigência de seu documento de adoção.
     - **Não é uma defesa:** Uma Carta de Adoção, por si só, não substitui o Registro da Transição de Adoção.
   - **Fora do escopo:**
     - o documento pelo qual um órgão adota esta Constituição;
-    - a [Carta de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter), que começa quando a transição termina;
-    - um registro de [Entrada em Operação](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live) de novo sistema ou expansão material; ou
+    - a [Carta de Adoção](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter), que começa quando a transição termina;
+    - um registro de [Entrada em Operação](../../../../definitions/system_certification.md#defc-i18-go-live) de novo sistema ou expansão material; ou
     - declaração de autoaplicação de gestão responsável, que não é entrada em fase, prova de portão nem adoção válida.
-  - **Depende de:** [Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+  - **Depende de:** [Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
   - As regras operativas do plano, dos portões, do livro de alcance e da autoridade provisória constam do [Artigo XXXIII](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Governança da Transição de Adoção, Continuidade e Novo Estabelecimento de Referência*) e seus subartigos. Esta entrada define apenas o significado no Capítulo Três e não cria novo dever.
 <a id="adoption-transition-record-a"></a>
 - **Como medir e avaliar**

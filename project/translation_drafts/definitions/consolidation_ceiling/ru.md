@@ -12,12 +12,12 @@
   - [Глава вторая §11.3.2 Механизм предела консолидации (настраиваемый принимающими)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (указание на уровне принципов);
   - **CJS-3.125 §11.3 — Правила установления предела консолидации (настраиваемого принимающими)** (перечни триггеров и рабочие термины); и
   - **CJS-3.125 §11.2 — Каталог антидоминирующего поведения и мер исправления** (меры).
-- Компонент кластера: [Архитектура управления, надзор, зависимость, децентрализация, концентрация, структура рынка и целостность путей выхода](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Компонент кластера: [Архитектура управления, надзор, зависимость, децентрализация, концентрация, структура рынка и целостность путей выхода](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Читать вместе с:
-  - [Порог концентрации рынка](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [Структура рынка](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [Расхождение прокси-показателей](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), и
-  - [Оспоримость](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [Порог концентрации рынка](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [Структура рынка](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
+  - [Расхождение прокси-показателей](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), и
+  - [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 

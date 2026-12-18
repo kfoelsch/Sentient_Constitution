@@ -7,18 +7,18 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
 <details>
 <summary><strong><span style="color: #2563eb;">追跡情報</span></strong></summary>
 
-- クラスター構成要素：[説明責任、争訟可能性、救済経路](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)。
+- クラスター構成要素：[説明責任、争訟可能性、救済経路](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)。
 - 下流の根拠：
   - [サブコア10-B §5.2 違反事象の種類](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types)（*説明責任妨害の事象類型*）；
   - [サブコア10-D §4.2.2 害の原因となった方法の記録](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)；および
   - [サブコア14-A §8 説明責任の妨害：基準間の関係](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction)。
 - 以下と併せて読む：
   - [説明責任](../../../../definitions/apex_accountability_leg.md#accountability)、
-  - [過失](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)、
-  - [監査可能性](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability)、
-  - [証拠の保全](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)、
-  - [争訟可能性](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability)、および
-  - [保護された報告への報復とアクセス妨害](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference)。
+  - [過失](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)、
+  - [監査可能性](../../../../definitions/transparency_and_audit.md#defo11-auditability)、
+  - [証拠の保全](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)、
+  - [争訟可能性](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)、および
+  - [保護された報告への報復とアクセス妨害](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference)。
 
 </details>
 
@@ -38,13 +38,13 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
     - **抗弁にならないもの:** 積極的な干渉を手続上の意見相違と言い換えること、部下や自動化ツールを通じて妨害工作を行うこと、またはまだ害が表面化していないと主張することは、妨害の免責になりません。
   - **対象外:**
     - 善意の誤り、通常の意見の相違、またはプライバシー、安全、手続上の権利の適法な主張。
-    - 積極的な干渉を伴わない受動的な、または合理的に回避可能な注意義務違反。これは[過失](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)に属します。
-    - 積極的な干渉行為を伴わない解決経路の構造的偏り。これは[解決経路の掌握](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)に属します。
+    - 積極的な干渉を伴わない受動的な、または合理的に回避可能な注意義務違反。これは[過失](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)に属します。
+    - 積極的な干渉行為を伴わない解決経路の構造的偏り。これは[解決経路の掌握](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)に属します。
 <a id="obstruction-a"></a>
 - **測定と評価**
   - **主な測定:** [説明責任の測定ファミリー](../../../../definitions/apex_accountability_leg.md#measuring-accountability)および[監督の測定ファミリー](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)。当事者がデューデリジェンス、保護措置、証拠、審査、または執行を積極的に妨害したかを確認します。
 
-    **主な評価:** 検証可能な監査ログ、改ざんまたは留保された公的記録、無効化された管理策、遮断されたアクセス、記録された干渉を調べます。積極的な妨害工作や隠蔽を[過失](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence)または善意の誤りと区別し、行為者が割り当てられた役割や権限を使って監督を無効化したかを評価します。
+    **主な評価:** 検証可能な監査ログ、改ざんまたは留保された公的記録、無効化された管理策、遮断されたアクセス、記録された干渉を調べます。積極的な妨害工作や隠蔽を[過失](../../../../definitions/accountability_and_redress.md#defa-s114-negligence)または善意の誤りと区別し、行為者が割り当てられた役割や権限を使って監督を無効化したかを評価します。
 <a id="obstruction-c"></a>
 - **満たすべきこと**
   - **主な違反:** 次の行為は不適合です。

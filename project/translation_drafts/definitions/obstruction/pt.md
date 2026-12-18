@@ -7,18 +7,18 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Componente do grupo: [Responsabilização, Contestabilidade e Vias de Reparação](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Componente do grupo: [Responsabilização, Contestabilidade e Vias de Reparação](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Fontes a jusante:
   - [Subcore 10-B §5.2 Tipos de Evento de Violação](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*tipo de evento de obstrução da responsabilização*);
   - [Subcore 10-D §4.2.2 Como se Registra o Modo como um Dano Foi Causado](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); e
   - [Subcore 14-A §8 Obstrução da Responsabilização: Interação dos Critérios](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - Ler em conjunto com:
   - [Responsabilização](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Negligência](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [Auditabilidade](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Preservação de Provas](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Contestabilidade](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), e
-  - [Retaliação por Relato Protegido e Interferência no Acesso](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [Negligência](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [Preservação de Provas](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), e
+  - [Retaliação por Relato Protegido e Interferência no Acesso](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
     - **Não é uma defesa:** Chamar a interferência ativa de discordância processual, encaminhar a sabotagem por subordinados ou ferramentas automatizadas, ou alegar que nenhum dano surgiu ainda não desculpa a Obstrução.
   - **Fora do escopo:**
     - erro de boa-fé, discordância comum ou afirmação lícita de direitos de privacidade, segurança ou procedimento;
-    - falhas passivas ou evitáveis de cuidado razoável sem interferência ativa, abrangidas por [Negligência](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence); e
-    - viés estrutural nas vias de resolução sem conduta de interferência ativa, abrangido por [Captura das Vias de Resolução](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
+    - falhas passivas ou evitáveis de cuidado razoável sem interferência ativa, abrangidas por [Negligência](../../../../definitions/accountability_and_redress.md#defa-s114-negligence); e
+    - viés estrutural nas vias de resolução sem conduta de interferência ativa, abrangido por [Captura das Vias de Resolução](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways).
 <a id="obstruction-a"></a>
 - **Como medir e avaliar**
   - **Medida principal:** [Família de medição da responsabilização](../../../../definitions/apex_accountability_leg.md#measuring-accountability) e [família de medição da supervisão](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — verificam se os agentes interferiram ativamente na diligência prévia, salvaguardas, provas, revisão ou aplicação das regras.
 
-    **Avaliação principal:** Examinar registros de auditoria verificáveis, registros oficiais adulterados ou retidos, controles desativados, acesso bloqueado ou interferência documentada; separar sabotagem ou ocultação ativa de [Negligência](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) ou erro de boa-fé; e avaliar se o agente usou uma função ou autoridade atribuída para frustrar a supervisão.
+    **Avaliação principal:** Examinar registros de auditoria verificáveis, registros oficiais adulterados ou retidos, controles desativados, acesso bloqueado ou interferência documentada; separar sabotagem ou ocultação ativa de [Negligência](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) ou erro de boa-fé; e avaliar se o agente usou uma função ou autoridade atribuída para frustrar a supervisão.
 <a id="obstruction-c"></a>
 - **O que deve ser cumprido**
   - **Falha principal:** É conduta não conforme:

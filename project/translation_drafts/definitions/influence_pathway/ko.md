@@ -9,12 +9,12 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/standing.md`, SHA
 
 - 정본 소관: [제12장 §4.4](../../../../../../../core_12.000_violation_consequences.md#446-influence-pathway-locks) (12.000 §4.4) (*영향 경로 잠금*).
 - 다음 항목과 함께 읽기:
-  - [게이트 경로](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway),
-  - [자격 잠금](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock),
-  - [이해관계자](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [내부자 이점](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage),
-  - [시스템 포획](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture),
-  - [포획 방지](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture),
+  - [게이트 경로](../../../../definitions/standing.md#defa35-gated-pathway),
+  - [자격 잠금](../../../../definitions/standing.md#defa311-standing-lock),
+  - [이해관계자](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [내부자 이점](../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage),
+  - [시스템 포획](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture),
+  - [포획 방지](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture),
   - [제XVI-A조](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*영향력 접촉 및 로비 경계*), 그리고
   - [Subcore 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*뇌물 및 부당한 이익 교환*).
 
@@ -27,14 +27,14 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/standing.md`, SHA
 - **정의**
   - **범위에 포함:**
     - **포함 내용:**
-      - 공개 포럼 사건 기록에서 해당 사안을 공개적으로 옹호하는 방식 외에, 결정·검토·감사·조달·선정 또는 의사결정을 지원하는 기관, 직위 보유자 또는 시스템의 결정을 좌우하려는 감각 존재의 [게이트 경로](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway).
+      - 공개 포럼 사건 기록에서 해당 사안을 공개적으로 옹호하는 방식 외에, 결정·검토·감사·조달·선정 또는 의사결정을 지원하는 기관, 직위 보유자 또는 시스템의 결정을 좌우하려는 감각 존재의 [게이트 경로](../../../../definitions/standing.md#defa35-gated-pathway).
       - 경로에는 다섯 유형이 있습니다.
         - **접촉:** [제XVI-A조](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*영향력 접촉 및 로비 경계*)에 따른 영향력 접촉.
         - **접근:** 비공개 채널, 브리핑, 자문 또는 연락 담당 자리, 내부 정보, 소개, 중개된 회의.
         - **이익 교환:** [Subcore 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*뇌물 및 부당한 이익 교환*)에서 설명하듯 사안과 연계된 가치 있는 것을 제안, 약속, 제공, 요청, 수락 또는 전달하는 행위. 대가성 거래와 선물, 접대, 여행, 호의, 일자리 및 장래 직책, 계약, 지지, 정보, 위협 해소, 우대 등 비금전적 가치도 포함하며, 직접 또는 중개인, 계열사, 페이퍼컴퍼니를 통해 제공하거나 결정 이후로 미루는 경우도 포함합니다.
         - **조작된 지지:** 조작된 목소리, 위장 단체, 지지로 가장한 대량 캠페인, 독립적으로 보이는 전문가나 연구에 대한 미공개 후원, 결정하는 쪽의 시스템을 유도하는 행위.
         - **압력:** 위협과 보복.
-      - 접촉과 접근은 [이해관계자](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)의 행위입니다. 이익 교환, 조작된 지지 및 압력에는 이익을 받거나 전달하는 자를 포함하여 이에 참여하는 모든 감각 존재가 포함됩니다.
+      - 접촉과 접근은 [이해관계자](../../../../definitions/governance_architecture.md#defa-s46-interested-party)의 행위입니다. 이익 교환, 조작된 지지 및 압력에는 이익을 받거나 전달하는 자를 포함하여 이에 참여하는 모든 감각 존재가 포함됩니다.
       - 중개인, 계열사, 페이퍼컴퍼니, 승계자 또는 감각 존재를 대신하여 행동하는 시스템을 통해 수행한 경로는 해당 감각 존재 자신의 경로입니다.
     - **규칙:** 대상 결정에 영향을 주려는 노력에 열거된 경로 규칙을 적용합니다.
     - **항변이 되지 않음:** 통상적인 접촉만으로 게이트 영향 경로가 성립하지 않습니다.

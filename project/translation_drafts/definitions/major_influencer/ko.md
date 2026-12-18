@@ -9,11 +9,11 @@ AI 보조 번역 초안, 미검토. 영어 원문: `definitions/governance_archi
 - 하위 연결:
   - [Subcore 7-I §7.2 주요 영향력 행사자 기록](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); 그리고
   - [Subcore 17-D §4 보존 등급과 물리적 백업](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup). 주요 영향력 행사자 기록을 필수 기록으로 열거한다.
-- 클러스터 구성요소: [거버넌스 구조, 분권화, 집중](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- 클러스터 구성요소: [거버넌스 구조, 분권화, 집중](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - 함께 읽을 항목:
-  - [이해관계 당사자](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [적용 대상 기관](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body), 그리고
-  - [필수 기록](../../../../definitions/../../../../definitions/forums_and_routing.md#defa24-essential-record).
+  - [이해관계 당사자](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [적용 대상 기관](../../../../definitions/governance_architecture.md#defa-s41-covered-body), 그리고
+  - [필수 기록](../../../../definitions/forums_and_routing.md#defa24-essential-record).
 - 층위: [전문 §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers)에 따른 헌법 계약 층(CCL)과 이해관계자 시스템 참여(SSP) 모두에 적용된다.
 </details>
 
@@ -25,10 +25,10 @@ AI 보조 번역 초안, 미검토. 영어 원문: `definitions/governance_archi
     - **규칙:** 선물 합산 기간 전체에 걸쳐 함께 행동하거나 중개자를 통해 행동하는 당사자들의 지출을 합산해 명시된 기준과 대조한다.
     - **항변 불가:** 자신의 이해관계만을 위해 무보수로 하는 옹호 활동만으로는 주요 영향력 행사자 지위가 성립하지 않는다.
   - **범위 제외:** 자신의 이해관계만을 대변하고, 무보수로, 다른 누구를 위해서도 말하지 않는 센티언트. 선물 합산 기간 전체 동안 모든 기준 아래에 있는 당사자는 더 이상 현재 해당자가 아니지만 그 기록은 보존된다.
-  - **의존 항목:** [이해관계 당사자](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party); [중대한 이해관계](../../../../../../../core_00.000_preamble.md#material-stake). 이를 통해 채택자는 더 낮은 기준을 정할 수 있다.
+  - **의존 항목:** [이해관계 당사자](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [중대한 이해관계](../../../../../../../core_00.000_preamble.md#material-stake). 이를 통해 채택자는 더 낮은 기준을 정할 수 있다.
 <a id="major-influencer-a"></a>
 - **측정 및 평가**
-  - **주요 측정:** [책임성 측정군](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) — 기준을 넘은 모든 당사자가 식별되고 기록되었는지 검증한다.
+  - **주요 측정:** [책임성 측정군](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — 기준을 넘은 모든 당사자가 식별되고 기록되었는지 검증한다.
     **주요 평가:** 다음을 평가한다.
     1. 모든 적용 대상 기관에 대한 지출과 노력을, 함께 행동하거나 중개자를 통하는 당사자까지 합산해 계산했는가.
     2. 각 주요 영향력 행사자 기록을 필수 기록으로 보존하고, 서로 다른 지역에 물리적 백업을 두며 서로 다른 관리자가 보관하는가.

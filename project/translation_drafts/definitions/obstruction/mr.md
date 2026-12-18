@@ -7,18 +7,18 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ मागोवा</span></strong></summary>
 
-- समूह घटक: [उत्तरदायित्व, आव्हानक्षमता आणि निवारणाचे मार्ग](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- समूह घटक: [उत्तरदायित्व, आव्हानक्षमता आणि निवारणाचे मार्ग](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - खालचे स्रोत:
   - [उपमूल 10-B §5.2 उल्लंघन-घटनांचे प्रकार](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*उत्तरदायित्वात अडथळा आणण्याचा घटना-प्रकार*);
   - [उपमूल 10-D §4.2.2 हानी कशी घडली याची नोंद कशी करावी](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); आणि
   - [उपमूल 14-A §8 उत्तरदायित्वातील अडथळा: निकषांचा परस्पर संबंध](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - यांच्यासह वाचा:
   - [उत्तरदायित्व](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [निष्काळजीपणा](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [लेखापरीक्षणक्षमता](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [पुराव्याचे जतन](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [आव्हानक्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), आणि
-  - [संरक्षित अहवालासाठी प्रतिशोध आणि प्रवेशात हस्तक्षेप](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [निष्काळजीपणा](../../../../definitions/accountability_and_redress.md#defa-s114-negligence),
+  - [लेखापरीक्षणक्षमता](../../../../definitions/transparency_and_audit.md#defo11-auditability),
+  - [पुराव्याचे जतन](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [आव्हानक्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), आणि
+  - [संरक्षित अहवालासाठी प्रतिशोध आणि प्रवेशात हस्तक्षेप](../../../../definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
     - **बचाव ठरत नाही:** सक्रिय हस्तक्षेपाला प्रक्रियेबद्दलचा मतभेद म्हणणे, अधीनस्थांमार्फत किंवा स्वयंचलित साधनांनी तोडफोड करणे, किंवा अद्याप हानी दिसलेली नाही असे सांगणे अडथळ्याचे समर्थन करत नाही.
   - **व्याप्तीबाहेर:**
     - सद्भावनेतील चूक, सामान्य मतभेद, किंवा गोपनीयता, सुरक्षितता अथवा प्रक्रियात्मक हक्कांचा कायदेशीर वापर;
-    - सक्रिय हस्तक्षेपाशिवाय निष्क्रिय किंवा वाजवीपणे टाळता येण्याजोगी काळजीतील त्रुटी, ज्या [निष्काळजीपणा](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) या व्याख्येत येतात; आणि
-    - सक्रिय हस्तक्षेपाचे वर्तन नसताना निराकरण मार्गांतील संरचनात्मक पक्षपात, जो [निराकरण मार्गांवरील कब्जा](../../../../definitions/../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) या व्याख्येत येतो.
+    - सक्रिय हस्तक्षेपाशिवाय निष्क्रिय किंवा वाजवीपणे टाळता येण्याजोगी काळजीतील त्रुटी, ज्या [निष्काळजीपणा](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) या व्याख्येत येतात; आणि
+    - सक्रिय हस्तक्षेपाचे वर्तन नसताना निराकरण मार्गांतील संरचनात्मक पक्षपात, जो [निराकरण मार्गांवरील कब्जा](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) या व्याख्येत येतो.
 <a id="obstruction-a"></a>
 - **मोजमाप आणि मूल्यमापन कसे करावे**
   - **प्राथमिक मोजमाप:** [उत्तरदायित्व मोजमाप संच](../../../../definitions/apex_accountability_leg.md#measuring-accountability) आणि [देखरेख मोजमाप संच](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — संबंधित व्यक्तींनी योग्य तपासणी, संरक्षणे, पुरावे, पुनरावलोकन किंवा अंमलबजावणीत सक्रिय हस्तक्षेप केला का ते तपासतात.
 
-    **प्राथमिक मूल्यमापन:** पडताळता येणारे लेखापरीक्षण नोंदी, छेडछाड केलेल्या किंवा रोखलेल्या अधिकृत नोंदी, बंद केलेली नियंत्रणे, रोखलेला प्रवेश किंवा दस्तऐवजीकृत हस्तक्षेप तपासा; सक्रिय तोडफोड किंवा लपवणे यांना [निष्काळजीपणा](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s114-negligence) किंवा सद्भावनेतील चुकीपासून वेगळे करा; आणि देखरेख निष्फळ करण्यासाठी संबंधित व्यक्तीने नेमून दिलेली भूमिका किंवा अधिकार वापरला का ते तपासा.
+    **प्राथमिक मूल्यमापन:** पडताळता येणारे लेखापरीक्षण नोंदी, छेडछाड केलेल्या किंवा रोखलेल्या अधिकृत नोंदी, बंद केलेली नियंत्रणे, रोखलेला प्रवेश किंवा दस्तऐवजीकृत हस्तक्षेप तपासा; सक्रिय तोडफोड किंवा लपवणे यांना [निष्काळजीपणा](../../../../definitions/accountability_and_redress.md#defa-s114-negligence) किंवा सद्भावनेतील चुकीपासून वेगळे करा; आणि देखरेख निष्फळ करण्यासाठी संबंधित व्यक्तीने नेमून दिलेली भूमिका किंवा अधिकार वापरला का ते तपासा.
 <a id="obstruction-c"></a>
 - **काय पाळले गेले पाहिजे**
   - **प्राथमिक उल्लंघन:** पुढील कृती नियमभंग आहेत:

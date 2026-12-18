@@ -9,12 +9,12 @@
 
 - مالک مرجع: [فصل دوازدهم §4.4](../../../../../../../core_12.000_violation_consequences.md#446-influence-pathway-locks) (12.000 §4.4) (*محدودیت‌های مسیر نفوذ*).
 - همراه با این موارد خوانده شود:
-  - [مسیر مشروط](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway)،
-  - [محدودیت اهلیت](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock)،
-  - [طرف ذی‌نفع](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [مزیت درون‌سازمانی](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage)،
-  - [تسخیر نظام](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)،
-  - [مقابله با تسخیر](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)،
+  - [مسیر مشروط](../../../../definitions/standing.md#defa35-gated-pathway)،
+  - [محدودیت اهلیت](../../../../definitions/standing.md#defa311-standing-lock)،
+  - [طرف ذی‌نفع](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
+  - [مزیت درون‌سازمانی](../../../../definitions/markets_incentives_innovation.md#defa-s24-insider-advantage)،
+  - [تسخیر نظام](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture)،
+  - [مقابله با تسخیر](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)،
   - [مادهٔ XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود تماس نفوذی و لابی‌گری*)، و
   - [زیربخش 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*رشوه و مبادلهٔ منفعت نامناسب*).
 
@@ -27,14 +27,14 @@
 - **چیستی**
   - **در محدوده:**
     - **شامل می‌شود:**
-      - [مسیر مشروطی](../../../../definitions/../../../../definitions/standing.md#defa35-gated-pathway) که یک موجود دارای احساس از طریق آن می‌کوشد بر تصمیمِ یک نهاد، صاحب‌منصب یا نظامِ تصمیم‌گیرنده، بازبین، حسابرس، خریدار، گزینشگر یا پشتیبان تصمیم اثر بگذارد؛ نه از راه دفاع علنی دربارهٔ آن موضوع در سابقهٔ علنی پروندهٔ باز مجمع.
+      - [مسیر مشروطی](../../../../definitions/standing.md#defa35-gated-pathway) که یک موجود دارای احساس از طریق آن می‌کوشد بر تصمیمِ یک نهاد، صاحب‌منصب یا نظامِ تصمیم‌گیرنده، بازبین، حسابرس، خریدار، گزینشگر یا پشتیبان تصمیم اثر بگذارد؛ نه از راه دفاع علنی دربارهٔ آن موضوع در سابقهٔ علنی پروندهٔ باز مجمع.
       - این مسیر پنج نوع دارد:
         - **تماس:** تماس نفوذی طبق [مادهٔ XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود تماس نفوذی و لابی‌گری*).
         - **دسترسی:** کانال‌های خصوصی، جلسه‌های توجیهی، جایگاه‌های مشورتی یا رابط، اطلاعات درون‌سازمانی، معرفی‌ها و نشست‌هایی که واسطه ترتیب می‌دهد.
         - **مبادلهٔ منفعت:** پیشنهاد، وعده، اعطا، درخواست، پذیرش یا انتقال هر چیز ارزشمندی که به موضوعی مرتبط باشد، چنان‌که [زیربخش 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*رشوه و مبادلهٔ منفعت نامناسب*) شرح می‌دهد. این شامل عوض مستقیم و ارزش‌های غیرمالی مانند هدیه، پذیرایی، سفر، لطف، شغل و سمت‌های آتی، قرارداد، تأیید، اطلاعات، رفع تهدید و رفتار ترجیحی است؛ چه مستقیم داده شود، چه از طریق واسطه، وابسته یا شرکت صوری، و چه پرداختش تا پس از تصمیم به تعویق افتد.
         - **حمایت ساختگی:** صداهای جعلی، گروه‌های پوششی، کارزارهای انبوهی که به‌عنوان حمایت جا زده می‌شوند، حمایت مالی افشانشده از کارشناسان یا پژوهش‌هایی که مستقل به نظر می‌رسند، و هدایت نظام از سوی طرف تصمیم‌گیرنده.
         - **فشار:** تهدید و تلافی‌جویی.
-      - تماس و دسترسی از سوی [طرف ذی‌نفع](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) است. مبادلهٔ منفعت، حمایت ساختگی و فشار هر موجود دارای احساسی را دربرمی‌گیرد که در آن مشارکت کند، از جمله دریافت‌کننده یا انتقال‌دهندهٔ منفعت.
+      - تماس و دسترسی از سوی [طرف ذی‌نفع](../../../../definitions/governance_architecture.md#defa-s46-interested-party) است. مبادلهٔ منفعت، حمایت ساختگی و فشار هر موجود دارای احساسی را دربرمی‌گیرد که در آن مشارکت کند، از جمله دریافت‌کننده یا انتقال‌دهندهٔ منفعت.
       - مسیری که از طریق واسطه، وابسته، شرکت صوری، جانشین یا نظامِ عامل از طرف موجود دارای احساس پیش برده شود، مسیر خود اوست.
     - **قاعده:** قواعد مسیرهای فهرست‌شده را بر تلاش برای اثرگذاری بر تصمیم‌های مشمول اعمال کنید.
     - **دفاع محسوب نمی‌شود:** تماس عادی به‌تنهایی وجود مسیر نفوذ مشروط را ثابت نمی‌کند.
@@ -44,7 +44,7 @@
     - قواعد رفتاری [مادهٔ XVI-A](../../../../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود تماس نفوذی و لابی‌گری*) و [زیربخش 14-A §5.1](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*رشوه و مبادلهٔ منفعت نامناسب*) که رفتار نادرست را مشخص می‌کنند. این مدخل فقط نام می‌برد که یک محدودیت چه چیزی را می‌تواند ببندد.
 <a id="influence-pathway-a"></a>
 - **روش سنجش و ارزیابی**
-  - **سنجهٔ اصلی:** [خانوادهٔ سنجش پاسخ‌گویی](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانوادهٔ سنجش نظارت](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — با هم به‌کار می‌روند تا بررسی شود آیا محدودیت مسیر نفوذ راه‌هایی را که نام می‌برد بسته و دفاع علنی را در دسترس نگه داشته است.
+  - **سنجهٔ اصلی:** [خانوادهٔ سنجش پاسخ‌گویی](../../../../definitions/apex_accountability_leg.md#measuring-accountability) و [خانوادهٔ سنجش نظارت](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — با هم به‌کار می‌روند تا بررسی شود آیا محدودیت مسیر نفوذ راه‌هایی را که نام می‌برد بسته و دفاع علنی را در دسترس نگه داشته است.
 
     **ارزیابی اصلی:** بررسی کنید که آیا:
     1. محدودیت، شکل خود و نهادها، صاحب‌منصبان یا نظام‌های مشمول را نام می‌برد؛

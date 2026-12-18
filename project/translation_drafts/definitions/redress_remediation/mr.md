@@ -7,12 +7,12 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ मागोवा</span></strong></summary>
 
-- समूह घटक: [उत्तरदायित्व, आव्हानक्षमता आणि निवारणाचे मार्ग](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- समूह घटक: [उत्तरदायित्व, आव्हानक्षमता आणि निवारणाचे मार्ग](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - यांच्यासह वाचा:
   - [उत्तरदायित्व](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [आव्हानक्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [प्रक्रियात्मक न्याय्यता](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), आणि
-  - [प्रमाणबद्धता](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - [आव्हानक्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [प्रक्रियात्मक न्याय्यता](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), आणि
+  - [प्रमाणबद्धता](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -23,9 +23,9 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 - **याचा अर्थ**
   - **व्याप्तीत समाविष्ट:**
     - **यात समाविष्ट:** पुढील बाबींसाठी मान्यता, दुरुस्तीचे मार्ग आणि प्रमाणबद्ध उपाय:
-      - महत्त्वपूर्ण [हानी](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa15-harm);
+      - महत्त्वपूर्ण [हानी](../../../../definitions/harm_and_proportionality.md#defa15-harm);
       - हक्कांवर परिणाम करणारे अपयश; किंवा
-      - [विश्वासार्हता](../../../../definitions/../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness) कमी करणारे वर्तन.
+      - [विश्वासार्हता](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness) कमी करणारे वर्तन.
 
       यामध्ये पुढील हानी समाविष्ट आहे:
       - उशिरा झालेली;
@@ -48,7 +48,7 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 - **मोजमाप आणि मूल्यमापन कसे करावे**
   - **प्राथमिक मोजमाप:** [उत्तरदायित्व मोजमाप संच](../../../../definitions/apex_accountability_leg.md#measuring-accountability) आणि [वेळेवरपणा मोजमाप संच](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — जबाबदारी आणि हानिकारक विलंब न होता कृती होते का हे तपासण्यासाठी इतर संबंधित मोजमापांसोबत वापरा.
 
-    **प्राथमिक मूल्यमापन:** [उत्तरदायित्व](../../../../definitions/apex_accountability_leg.md#accountability), [आव्हानक्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [महत्त्वपूर्ण परिणाम](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) आणि [प्रमाणबद्धता](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) लागू करा. दुरुस्ती पुढीलपैकी आहे का ते तपासा:
+    **प्राथमिक मूल्यमापन:** [उत्तरदायित्व](../../../../definitions/apex_accountability_leg.md#accountability), [आव्हानक्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [महत्त्वपूर्ण परिणाम](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) आणि [प्रमाणबद्धता](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) लागू करा. दुरुस्ती पुढीलपैकी आहे का ते तपासा:
     - बनावट;
     - अप्राप्य;
     - अपुऱ्या निधीची;
@@ -58,5 +58,5 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 - **काय पाळले गेले पाहिजे**
   - **प्राथमिक उल्लंघन:** प्रकरण चार किंवा बंधनकारक निकषांनी कार्यक्षम निवारण आवश्यक असताना ते रोखणे नियमभंग आहे. प्रतीकात्मक प्रतिसाद, केवळ शिक्षेवर आधारित निष्कर्ष, अप्राप्य उपाय-मार्ग, किंवा समस्या न सोडवणारे निवारण, दुरुस्ती किंवा निराकरणाचे लेबल प्रभावी दुरुस्तीची जागा घेऊ शकत नाही; विशेषतः ते पुढील बाबी निष्फळ करत असल्यास:
     - [उत्तरदायित्व](../../../../definitions/apex_accountability_leg.md#accountability);
-    - [आव्हानक्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability); किंवा
-    - [प्रक्रियात्मक न्याय्यता](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).
+    - [आव्हानक्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability); किंवा
+    - [प्रक्रियात्मक न्याय्यता](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).

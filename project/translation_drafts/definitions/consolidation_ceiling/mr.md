@@ -12,12 +12,12 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
   - [प्रकरण दोन §11.3.2 एकत्रीकरण कमाल-मर्यादा यंत्रणा (स्वीकारकर्त्याला समायोज्य)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (तत्त्व-स्तरीय मार्गदर्शन);
   - **CJS-3.125 §11.3 — एकत्रीकरणाची कमाल मर्यादा ठरवण्याची शिस्त (स्वीकारकर्त्याला समायोज्य)** (ट्रिगर याद्या आणि कार्यकारी संज्ञा); आणि
   - **CJS-3.125 §11.2 — वर्चस्वविरोधी वर्तन आणि उपायांचा संच** (उपाय).
-- समूह घटक: [शासनरचना, देखरेख, अवलंबित्व, विकेंद्रीकरण, केंद्रीकरण, बाजाररचना आणि निर्गमन मार्गाची अखंडता](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- समूह घटक: [शासनरचना, देखरेख, अवलंबित्व, विकेंद्रीकरण, केंद्रीकरण, बाजाररचना आणि निर्गमन मार्गाची अखंडता](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - यांच्यासह वाचा:
-  - [बाजार-केंद्रीकरण मर्यादा](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [बाजाररचना](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [प्रतिनिधी निर्देशकांतील विचलन](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), आणि
-  - [आव्हानक्षमता](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [बाजार-केंद्रीकरण मर्यादा](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [बाजाररचना](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
+  - [प्रतिनिधी निर्देशकांतील विचलन](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), आणि
+  - [आव्हानक्षमता](../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 

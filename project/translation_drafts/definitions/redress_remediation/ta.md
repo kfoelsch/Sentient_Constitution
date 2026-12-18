@@ -7,12 +7,12 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- குழுமக் கூறு: [பொறுப்புடைமை, போட்டியிடத்தக்க தன்மை மற்றும் நிவாரணப் பாதைகள்](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- குழுமக் கூறு: [பொறுப்புடைமை, போட்டியிடத்தக்க தன்மை மற்றும் நிவாரணப் பாதைகள்](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - இவற்றுடன் சேர்த்துப் படிக்கவும்:
   - [பொறுப்புடைமை](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [போட்டியிடத்தக்க தன்மை](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [நடைமுறை நியாயம்](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), மற்றும்
-  - [விகிதாசாரம்](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - [போட்டியிடத்தக்க தன்மை](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [நடைமுறை நியாயம்](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), மற்றும்
+  - [விகிதாசாரம்](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -23,9 +23,9 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
 - **இதன் பொருள்**
   - **வரம்புக்குள்:**
     - **உள்ளடக்கம்:** பின்வருவனவற்றுக்கான ஒப்புதல், திருத்தப் பாதைகள், விகிதாசாரமான நிவாரணங்கள்:
-      - பொருளளவிலான [தீங்கு](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa15-harm);
+      - பொருளளவிலான [தீங்கு](../../../../definitions/harm_and_proportionality.md#defa15-harm);
       - உரிமைகளைப் பாதிக்கும் தோல்விகள்; அல்லது
-      - [நம்பகத்தன்மையை](../../../../definitions/../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness) குறைக்கும் நடத்தை.
+      - [நம்பகத்தன்மையை](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness) குறைக்கும் நடத்தை.
 
       இதில் பின்வருவன அடங்கும்:
       - தாமதமான தீங்கு;
@@ -48,7 +48,7 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
 - **அளவிடுவதும் மதிப்பிடுவதும் எப்படி**
   - **முதன்மை அளவீடு:** [பொறுப்புடைமை அளவீட்டுக் குடும்பம்](../../../../definitions/apex_accountability_leg.md#measuring-accountability) மற்றும் [காலத்திற்கேற்ற செயல் அளவீட்டுக் குடும்பம்](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — பொறுப்பையும் தீங்கு விளைவிக்கும் தாமதமின்றி நடவடிக்கை நடக்கிறதா என்பதையும் மதிப்பிட பிற பொருத்தமான அளவீடுகளுடன் பயன்படுத்தப்படுகின்றன.
 
-    **முதன்மை மதிப்பீடு:** [பொறுப்புடைமை](../../../../definitions/apex_accountability_leg.md#accountability), [போட்டியிடத்தக்க தன்மை](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [பொருளளவிலான தாக்கம்](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact), மற்றும் [விகிதாசாரம்](../../../../definitions/../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) ஆகியவற்றைப் பயன்படுத்தவும். சீரமைப்பு பின்வருவனவற்றில் ஏதேனும் உள்ளதா எனச் சரிபார்க்கவும்:
+    **முதன்மை மதிப்பீடு:** [பொறுப்புடைமை](../../../../definitions/apex_accountability_leg.md#accountability), [போட்டியிடத்தக்க தன்மை](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [பொருளளவிலான தாக்கம்](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact), மற்றும் [விகிதாசாரம்](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) ஆகியவற்றைப் பயன்படுத்தவும். சீரமைப்பு பின்வருவனவற்றில் ஏதேனும் உள்ளதா எனச் சரிபார்க்கவும்:
     - போலியானது;
     - அணுக முடியாதது;
     - போதிய நிதியில்லாதது;
@@ -58,5 +58,5 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
 - **நிறைவேற வேண்டியவை**
   - **முதன்மைத் தோல்வி:** அத்தியாயம் நான்கு அல்லது பிணைப்பான விதிமுறைகள் செயல்படும் நிவாரணத்தைக் கோரும் இடத்தில் அதை வழங்காமல் இருப்பது இணக்கமற்றது. அடையாளபூர்வமான பதில்கள், தண்டனை மட்டுமே கொண்ட முடிவுகள், அணுக முடியாத நிவாரண வழிகள், அல்லது பிரச்சினையைத் தீர்க்காத நிவாரணம், சீரமைப்பு, தீர்வு என்ற பெயர்கள் பயனுள்ள சீரமைப்புக்குப் பதிலாகாது; குறிப்பாக அவை பின்வருவனவற்றை முறியடிக்கும்போது:
     - [பொறுப்புடைமை](../../../../definitions/apex_accountability_leg.md#accountability);
-    - [போட்டியிடத்தக்க தன்மை](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability); அல்லது
-    - [நடைமுறை நியாயம்](../../../../definitions/../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).
+    - [போட்டியிடத்தக்க தன்மை](../../../../definitions/accountability_and_redress.md#defa-s16-contestability); அல்லது
+    - [நடைமுறை நியாயம்](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).

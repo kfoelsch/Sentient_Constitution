@@ -9,12 +9,12 @@
 
 - स्वामी का न्यूनतम मानक: [अनुच्छेद XXVIII-E](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*योगदान, दक्षता-सीमाएँ और नियंत्रित मार्गों की पात्रता*)।
 - इनके साथ पढ़ें:
-  - [भागीदार की पक्ष-स्थिति](../../../../definitions/../../../../definitions/standing.md#defa38-participant-standing),
-  - [दक्षता-सीमा](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar),
-  - [दक्षता-मंज़ूरी](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance),
-  - [पक्ष-स्थिति पर रोक](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock),
-  - [हितधारक](../../../../definitions/../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
-  - [मान्यता-प्राप्त संवेदनशील प्राणी](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), और
+  - [भागीदार की पक्ष-स्थिति](../../../../definitions/standing.md#defa38-participant-standing),
+  - [दक्षता-सीमा](../../../../definitions/standing.md#defa32-competency-bar),
+  - [दक्षता-मंज़ूरी](../../../../definitions/standing.md#defa33-competency-clearance),
+  - [पक्ष-स्थिति पर रोक](../../../../definitions/standing.md#defa311-standing-lock),
+  - [हितधारक](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
+  - [मान्यता-प्राप्त संवेदनशील प्राणी](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), और
   - [अध्याय बीस §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*अधिकार और पात्रता*)।
 
 </details>
@@ -25,7 +25,7 @@
 
 - **यह क्या है**
   - **दायरे में:**
-    - **इसमें शामिल:** रोज़मर्रा की संवैधानिक और सामुदायिक भागीदारी, जो हर पात्र संवेदनशील प्राणी के लिए डिफ़ॉल्ट रूप से खुली रहती है और जिसके लिए [दक्षता-सीमा](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar), [दक्षता-मंज़ूरी](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance) या योगदान-पक्ष-स्थिति का पिछला रिकॉर्ड ([सबकोर 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*मौन ही डिफ़ॉल्ट है*)) आवश्यक नहीं है। इसमें शामिल हैं:
+    - **इसमें शामिल:** रोज़मर्रा की संवैधानिक और सामुदायिक भागीदारी, जो हर पात्र संवेदनशील प्राणी के लिए डिफ़ॉल्ट रूप से खुली रहती है और जिसके लिए [दक्षता-सीमा](../../../../definitions/standing.md#defa32-competency-bar), [दक्षता-मंज़ूरी](../../../../definitions/standing.md#defa33-competency-clearance) या योगदान-पक्ष-स्थिति का पिछला रिकॉर्ड ([सबकोर 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*मौन ही डिफ़ॉल्ट है*)) आवश्यक नहीं है। इसमें शामिल हैं:
       - सामान्य सामुदायिक जीवन, सार्वजनिक अभिव्यक्ति, विचार-विमर्श, शांतिपूर्ण सभा और असहमति, स्वैच्छिक संगठन, तथा रोज़मर्रा का व्यापार या सेवाओं का उपयोग;
       - प्रकाशित सार्वभौमिक पात्रता नियमों के अंतर्गत **शासन-मतदान** ([अध्याय बीस §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*अधिकार और पात्रता*));
       - किसी प्रणाली के निर्णयों में प्रभावित पक्ष के रूप में **हितधारक-भागीदारी** ([अनुच्छेद XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*प्रणाली में हितधारक भागीदारी, प्रतिनिधित्व और समुचित प्रक्रिया*)); और
@@ -38,11 +38,11 @@
     सामान्य भागीदारी पर कोई प्रतिबंध [अनुच्छेद III-A](../../../../../../../core_04.020_rights_part_c.md#article-iii-a-survival) (*जीवित रहना*) की आवश्यकताओं या चुनौती और उपचार तक संविधान-संरक्षित पहुँच को बंद नहीं कर सकता।
   - **दायरे से बाहर:**
     - **विश्वास-संवेदनशील या नियंत्रित भूमिकाएँ** — प्रत्यायोजित संस्थागत या शासकीय अधिकार, निरीक्षण या फ़ोरम-पैनल की सीटें, उच्च-जोखिम वाली देखरेख, या विशेषज्ञ कार्य जिनके लिए [अध्याय ग्यारह §3.2](../../../../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*दक्षता-सीमाएँ और मंज़ूरियाँ*) के तहत कानूनन प्रकाशित दक्षता-सीमा और दक्षता-मंज़ूरी आवश्यक की जा सकती है;
-    - [हितधारी पक्ष](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) का दर्जा — सामान्य भागीदारी में शामिल होने मात्र से संवेदनशील प्राणी हितत्याग या हित-संघर्ष के प्रयोजन से हितधारी पक्ष नहीं बनता; और
-    - **भौतिक क्षेत्र में निवास या बड़े पैमाने पर आवास** — स्थानीय भौतिक हित न होने पर आभासी या संघबद्ध समुदाय में सामान्य भागीदारी अपने-आप भौतिक निवास या आवास का अधिकार नहीं बनाती (देखें [मान्यता-प्राप्त संवेदनशील प्राणी](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient))।
+    - [हितधारी पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party) का दर्जा — सामान्य भागीदारी में शामिल होने मात्र से संवेदनशील प्राणी हितत्याग या हित-संघर्ष के प्रयोजन से हितधारी पक्ष नहीं बनता; और
+    - **भौतिक क्षेत्र में निवास या बड़े पैमाने पर आवास** — स्थानीय भौतिक हित न होने पर आभासी या संघबद्ध समुदाय में सामान्य भागीदारी अपने-आप भौतिक निवास या आवास का अधिकार नहीं बनाती (देखें [मान्यता-प्राप्त संवेदनशील प्राणी](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient))।
 <a id="ordinary-participation-a"></a>
 - **मापन और आकलन कैसे करें**
-  - **प्राथमिक माप:** [भागीदारी मापन परिवार](../../../../definitions/../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *क्या रोज़मर्रा की भागीदारी छिपी बाधाओं, प्रमाणपत्रों के एकाधिकार या बढ़ी हुई लागत और देरी के बिना वास्तव में डिफ़ॉल्ट रूप से खुली रहती है?*
+  - **प्राथमिक माप:** [भागीदारी मापन परिवार](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *क्या रोज़मर्रा की भागीदारी छिपी बाधाओं, प्रमाणपत्रों के एकाधिकार या बढ़ी हुई लागत और देरी के बिना वास्तव में डिफ़ॉल्ट रूप से खुली रहती है?*
   - **प्राथमिक आकलन:** जाँचें कि:
     1. पात्र संवेदनशील प्राणी दक्षता-मंज़ूरी, प्रतिष्ठा-अंक या योगदान-पक्ष-स्थिति का पिछला रिकॉर्ड पेश किए बिना सामुदायिक जीवन, हितधारकों की आवाज़, विवाद-निवारण तक पहुँच और **शासन-मतदान** में भाग ले सकते हैं;
     2. कोई अपनाने वाला समुदाय या संचालक सामान्य भागीदारी को विश्वास-संवेदनशील नियंत्रित भूमिका के रूप में पुनर्वर्गीकृत नहीं करता और उसकी व्यावहारिक लागत या देरी को महत्त्वपूर्ण रूप से नहीं बढ़ाता (**सबकोर 14-A**); और

@@ -15,38 +15,38 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/ado
   - [CI-4.275](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)（*採択移行の統治と機関の進化*）。
   - [第16章 §5.6 採択移行記録への異議](../../../../../../../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6)（*フォーラムが採択移行記録への異議を審理する方法*）。
 - 以下と併せて読む：
-  - [採択移行](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)、
-  - [採択憲章](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)、
-  - [採択移行ゲート](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)、
-  - [採択移行ゲート基準](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、および
-  - [運用開始](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live)。
-- 区別：採択移行記録は、機関がこの憲法を採択する文書ではなく、移行終了後の確定した取り決めを示す[採択憲章](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)でもありません。
+  - [採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)、
+  - [採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)、
+  - [採択移行ゲート](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)、
+  - [採択移行ゲート基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、および
+  - [運用開始](../../../../definitions/system_certification.md#defc-i18-go-live)。
+- 区別：採択移行記録は、機関がこの憲法を採択する文書ではなく、移行終了後の確定した取り決めを示す[採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)でもありません。
 
 </details>
 
 <br>
 
-*平易に言えば、**採択移行記録**は、採択者の[採択移行](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)に関する公開され、更新され続ける記録です。段階計画、通過・未通過のゲート、権利最低基準達成台帳、責任者、暫定権限とその制限、失敗時の退出経路や基準再設定を記載します。また、後に採択憲章が確定する照会情報を暫定であると明示して保持します。採択者が安定状態に達すると採択憲章が引き継ぎ、採択移行記録は履歴を保ったまま閉鎖・保存されます。*
+*平易に言えば、**採択移行記録**は、採択者の[採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)に関する公開され、更新され続ける記録です。段階計画、通過・未通過のゲート、権利最低基準達成台帳、責任者、暫定権限とその制限、失敗時の退出経路や基準再設定を記載します。また、後に採択憲章が確定する照会情報を暫定であると明示して保持します。採択者が安定状態に達すると採択憲章が引き継ぎ、採択移行記録は履歴を保ったまま閉鎖・保存されます。*
 
 - **定義**
   - **対象範囲:**
-    - **含むもの:** 採択文書の発効日から安定段階の開始まで、採択者が[採択移行](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)を記録する公開文書。次を記録します。
-      - 段階計画と[採択移行ゲート基準](../../../../definitions/../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、各ゲートの結果、その根拠となる検証済み証拠。
+    - **含むもの:** 採択文書の発効日から安定段階の開始まで、採択者が[採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)を記録する公開文書。次を記録します。
+      - 段階計画と[採択移行ゲート基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、各ゲートの結果、その根拠となる検証済み証拠。
       - 権利最低基準の達成台帳：各開始時測定値、未解消の達成不足、日付付きの達成経路。
       - 採択移行の責任者と審査機関。
       - 暫定権限、その制限、各再承認または基準再設定。
       - 実施された失敗時退出経路。
-      - [採択憲章](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)が確定する暫定情報。フォーラム権限の割当て、地位記録の管理者とゲートキーパー確認の連絡先、付与する信頼水準をそれぞれ暫定と表示します。
+      - [採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)が確定する暫定情報。フォーラム権限の割当て、地位記録の管理者とゲートキーパー確認の連絡先、付与する信頼水準をそれぞれ暫定と表示します。
 
       最終ゲートでは暫定情報を採択憲章で確認または置換し、採択移行記録を閉鎖して保存します。
     - **規則:** 採択文書の発効日から採択者の移行記録を公開します。
     - **抗弁にならないもの:** 採択憲章だけでは採択移行記録に代わりません。
   - **対象外:**
     - 機関がこの憲法を採択する文書。
-    - 移行終了時に開始する[採択憲章](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)。
-    - 新システムまたは実質的拡張の[運用開始](../../../../definitions/../../../../definitions/system_certification.md#defc-i18-go-live)記録。
+    - 移行終了時に開始する[採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)。
+    - 新システムまたは実質的拡張の[運用開始](../../../../definitions/system_certification.md#defc-i18-go-live)記録。
     - スチュワードシップの自己適用宣言。これは段階への移行、ゲート証拠、有効な採択ではありません。
-  - **依存先:** [採択移行](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)。
+  - **依存先:** [採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)。
   - 計画、ゲート、台帳、暫定権限の実体規則は[第XXXIII条](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採択移行の統治、継続性、基準再設定*）およびその下位条項に定めます。この項目は第3章の意味だけを示し、新たな義務を作りません。
 <a id="adoption-transition-record-a"></a>
 - **測定と評価**

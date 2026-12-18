@@ -12,12 +12,12 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
   - [Capítulo Dos §11.3.2 Mecanismo del techo de consolidación (ajustable por quien adopta)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (orientación a nivel de principios);
   - **CJS-3.125 §11.3 — Disciplina para fijar el techo de consolidación (ajustable por quien adopta)** (listas de activadores y términos operativos); y
   - **CJS-3.125 §11.2 — Catálogo de conductas contra la dominación y medidas correctivas** (medidas correctivas).
-- Componente del grupo: [Arquitectura de gobernanza, supervisión, dependencia, descentralización, concentración, estructura del mercado e integridad de las vías de salida](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente del grupo: [Arquitectura de gobernanza, supervisión, dependencia, descentralización, concentración, estructura del mercado e integridad de las vías de salida](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Leer junto con:
-  - [Umbral de concentración de mercado](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [Estructura del mercado](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [Divergencia de indicadores indirectos](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), y
-  - [Impugnabilidad](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [Umbral de concentración de mercado](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [Estructura del mercado](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
+  - [Divergencia de indicadores indirectos](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), y
+  - [Impugnabilidad](../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 
@@ -33,14 +33,14 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
       - **Presunción al cruzarlo:** Cruzar un techo adoptado crea una presunción refutable de incumplimiento y activa una revisión reforzada.
       - **Refutación:** La presunción solo puede refutarse con pruebas claras y revisables de que la consolidación es necesaria, proporcional y coherente con los deberes probatorios de [Subcore 3-C — Carga de la prueba, trazabilidad y verificación](../../../../../../../subcore_03.030_burden_traceability_verification.md); de que todo beneficio de escala está vinculado a resultados constitucionales; y de que la consolidación no menoscaba materialmente la impugnabilidad, las protecciones del Piso de Derechos, la movilidad laboral, la negociación justa, la integridad ecológica, la interoperabilidad, la salida ni la rendición de cuentas constitucional. Cuando sea viable, la refutación incluye límites temporales, revalidación periódica y análisis de alternativas que concentren menos.
       - **Medidas correctivas:** Las medidas por cruzar un techo deben ser proporcionales y pueden incluir límites a las fusiones, suspensión temporal de adquisiciones y separación estructural, conforme al **CJS-3.125 §11.2 — Catálogo de conductas contra la dominación y medidas correctivas**.
-      - **Antianulación:** Los techos pueden variar según el ámbito y la jurisdicción, pero no pueden fijarse tan altos, medirse de forma tan estrecha ni aplicarse con tanta debilidad que anulen los requisitos del Capítulo Dos §11 (*Estructura del mercado*), el [Umbral de concentración de mercado](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) o la disciplina del Capítulo Dos §11.2 (*A favor de la competencia y contra la dominación*).
+      - **Antianulación:** Los techos pueden variar según el ámbito y la jurisdicción, pero no pueden fijarse tan altos, medirse de forma tan estrecha ni aplicarse con tanta debilidad que anulen los requisitos del Capítulo Dos §11 (*Estructura del mercado*), el [Umbral de concentración de mercado](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) o la disciplina del Capítulo Dos §11.2 (*A favor de la competencia y contra la dominación*).
       - **Términos operativos:** Las listas de activadores horizontales y verticales figuran en **CJS-3.125 §11.3 — Disciplina para fijar el techo de consolidación (ajustable por quien adopta)**.
     - **Regla:** Usar el activador de alerta temprana fijado por quien adopta antes de que la consolidación produzca los menoscabos enumerados.
     - **No es una defensa:** La escala lícita por debajo del techo adoptado no demuestra que se haya activado el indicador.
-  - **Fuera del ámbito:** La escala lícita, la integración o una ventaja temporal de innovación por debajo de un techo adoptado; y el propio umbral de concentración de mercado, que cubre [Umbral de concentración de mercado](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
+  - **Fuera del ámbito:** La escala lícita, la integración o una ventaja temporal de innovación por debajo de un techo adoptado; y el propio umbral de concentración de mercado, que cubre [Umbral de concentración de mercado](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 <a id="consolidation-ceiling-a"></a>
 - **Cómo medir y evaluar**
-  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) — *¿Mantienen reales las obligaciones las estructuras de incentivos, el poder de mercado y la posibilidad de exigir respuestas?*
+  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — *¿Mantienen reales las obligaciones las estructuras de incentivos, el poder de mercado y la posibilidad de exigir respuestas?*
 
     **Evaluación principal:** Evaluar si:
     1. existen techos para los ámbitos cubiertos, con activadores horizontales y verticales cuando sean materiales;

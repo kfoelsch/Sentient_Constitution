@@ -9,11 +9,11 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber Inggris: `definitions/gove
 - Hilir:
   - [Subcore 7-I §7.2 Catatan Influencer Utama](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); dan
   - [Subcore 17-D §4 Kelas Retensi dan Pencadangan Fisik](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), yang mencantumkan catatan influencer utama sebagai Catatan Esensial.
-- Komponen kelompok: [Arsitektur Tata Kelola, Desentralisasi, dan Konsentrasi](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Komponen kelompok: [Arsitektur Tata Kelola, Desentralisasi, dan Konsentrasi](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Baca bersama:
-  - [Pihak Berkepentingan](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Badan yang Dicakup](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body), dan
-  - [Catatan Esensial](../../../../definitions/../../../../definitions/forums_and_routing.md#defa24-essential-record).
+  - [Pihak Berkepentingan](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Badan yang Dicakup](../../../../definitions/governance_architecture.md#defa-s41-covered-body), dan
+  - [Catatan Esensial](../../../../definitions/forums_and_routing.md#defa24-essential-record).
 - Lapisan: berlaku dalam [Lapisan Kontrak Konstitusional (CCL) dan Partisipasi Sistem Pemangku Kepentingan (SSP)](../../../../../../../core_00.000_preamble.md#32-governance-layers) berdasarkan Pembukaan §3.2.
 </details>
 
@@ -25,10 +25,10 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber Inggris: `definitions/gove
     - **Aturan:** Agregasikan pengeluaran pihak-pihak yang bertindak bersama atau melalui perantara selama periode agregasi hadiah dan bandingkan dengan ambang yang ditetapkan.
     - **Bukan pembelaan:** Advokasi tanpa bayaran semata-mata untuk kepentingan sendiri tidak menetapkan status influencer utama.
   - **Di luar cakupan:** Sentien yang hanya berbicara untuk kepentingannya sendiri, tanpa bayaran dan bukan untuk pihak lain. Pihak yang berada di bawah semua ambang selama satu periode agregasi hadiah penuh tidak lagi berstatus aktif, meskipun catatan influencer utamanya tetap disimpan.
-  - **Bergantung pada:** [Pihak Berkepentingan](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party); [Kepentingan material](../../../../../../../core_00.000_preamble.md#material-stake), yang memungkinkan pengadopsi menetapkan ambang lebih rendah.
+  - **Bergantung pada:** [Pihak Berkepentingan](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [Kepentingan material](../../../../../../../core_00.000_preamble.md#material-stake), yang memungkinkan pengadopsi menetapkan ambang lebih rendah.
 <a id="major-influencer-a"></a>
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) — digunakan untuk menguji apakah setiap pihak yang melampaui ambang telah diidentifikasi dan didokumentasikan.
+  - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — digunakan untuk menguji apakah setiap pihak yang melampaui ambang telah diidentifikasi dan didokumentasikan.
     **Penilaian utama:** Nilai apakah:
     1. pengeluaran dan upaya dihitung di semua badan yang dicakup, bersama pihak-pihak yang bertindak dengannya atau melalui perantara; dan
     2. catatan setiap influencer utama disimpan sebagai Catatan Esensial, dengan cadangan fisik di wilayah terpisah yang dipegang oleh kustodian berbeda.

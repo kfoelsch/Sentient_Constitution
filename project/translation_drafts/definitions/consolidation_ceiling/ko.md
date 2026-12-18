@@ -12,12 +12,12 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/markets_incentive
   - [제2장 §11.3.2 통합 상한 메커니즘 (채택자가 조정 가능)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (원칙 수준 지침);
   - **CJS-3.125 §11.3 — 통합 상한 설정 규율 (채택자 조정 가능)** (발동 목록 및 실무 용어); 그리고
   - **CJS-3.125 §11.2 — 반지배 행위 및 시정 조치 목록** (구제 조치).
-- 클러스터 구성요소: [거버넌스 아키텍처, 감독, 의존성, 분권화, 집중, 시장 구조 및 퇴출 경로 무결성](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- 클러스터 구성요소: [거버넌스 아키텍처, 감독, 의존성, 분권화, 집중, 시장 구조 및 퇴출 경로 무결성](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - 다음 항목과 함께 읽기:
-  - [시장 집중 임계값](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [시장 구조](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [대리지표 편차](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), 그리고
-  - [경쟁 가능성](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [시장 집중 임계값](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [시장 구조](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
+  - [대리지표 편차](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), 그리고
+  - [경쟁 가능성](../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 

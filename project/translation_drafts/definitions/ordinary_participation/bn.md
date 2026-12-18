@@ -9,12 +9,12 @@
 
 - মালিকানা-সংক্রান্ত ভিত্তি: [অনুচ্ছেদ XXVIII-E](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*অবদান, দক্ষতার শর্ত এবং নিয়ন্ত্রিত পথে যোগ্যতা*)।
 - এর সঙ্গে পড়ুন:
-  - [অংশগ্রহণকারীর অধিকার-অবস্থান](../../../../definitions/../../../../definitions/standing.md#defa38-participant-standing),
-  - [দক্ষতার শর্ত](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar),
-  - [দক্ষতার ছাড়পত্র](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance),
-  - [অধিকার-অবস্থানের বাধা](../../../../definitions/../../../../definitions/standing.md#defa311-standing-lock),
-  - [অংশীজন](../../../../definitions/../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
-  - [স্বীকৃত সংবেদী সত্তা](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), এবং
+  - [অংশগ্রহণকারীর অধিকার-অবস্থান](../../../../definitions/standing.md#defa38-participant-standing),
+  - [দক্ষতার শর্ত](../../../../definitions/standing.md#defa32-competency-bar),
+  - [দক্ষতার ছাড়পত্র](../../../../definitions/standing.md#defa33-competency-clearance),
+  - [অধিকার-অবস্থানের বাধা](../../../../definitions/standing.md#defa311-standing-lock),
+  - [অংশীজন](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
+  - [স্বীকৃত সংবেদী সত্তা](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), এবং
   - [অধ্যায় বিশ §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*অধিকার ও যোগ্যতা*)।
 
 </details>
@@ -25,7 +25,7 @@
 
 - **এটি কী**
   - **পরিধির মধ্যে:**
-    - **অন্তর্ভুক্ত:** দৈনন্দিন সাংবিধানিক ও সামাজিক অংশগ্রহণ, যা যোগ্য প্রত্যেক সংবেদী সত্তার জন্য ডিফল্টভাবে উন্মুক্ত থাকে এবং যার জন্য [দক্ষতার শর্ত](../../../../definitions/../../../../definitions/standing.md#defa32-competency-bar), [দক্ষতার ছাড়পত্র](../../../../definitions/../../../../definitions/standing.md#defa33-competency-clearance) বা আগের অবদান-অধিকার-অবস্থানের নথি ([সাবকোর 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*নীরবতাই ডিফল্ট*)) চাওয়া হয় না। এতে রয়েছে:
+    - **অন্তর্ভুক্ত:** দৈনন্দিন সাংবিধানিক ও সামাজিক অংশগ্রহণ, যা যোগ্য প্রত্যেক সংবেদী সত্তার জন্য ডিফল্টভাবে উন্মুক্ত থাকে এবং যার জন্য [দক্ষতার শর্ত](../../../../definitions/standing.md#defa32-competency-bar), [দক্ষতার ছাড়পত্র](../../../../definitions/standing.md#defa33-competency-clearance) বা আগের অবদান-অধিকার-অবস্থানের নথি ([সাবকোর 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*নীরবতাই ডিফল্ট*)) চাওয়া হয় না। এতে রয়েছে:
       - সাধারণ সামাজিক জীবন, প্রকাশ্য মতপ্রকাশ, আলোচনা, শান্তিপূর্ণ সমাবেশ ও ভিন্নমত, স্বেচ্ছামূলক সংগঠন এবং দৈনন্দিন বাণিজ্য বা সেবা ব্যবহার;
       - প্রকাশিত সর্বজনীন যোগ্যতার নিয়ম অনুসারে **শাসন-ভোট** ([অধ্যায় বিশ §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*অধিকার ও যোগ্যতা*));
       - কোনো ব্যবস্থার সিদ্ধান্তে প্রভাবিত পক্ষ হিসেবে **অংশীজন-অংশগ্রহণ** ([অনুচ্ছেদ XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*ব্যবস্থায় অংশীজনের অংশগ্রহণ, প্রতিনিধিত্ব ও যথাযথ প্রক্রিয়া*)); এবং
@@ -38,11 +38,11 @@
     সাধারণ অংশগ্রহণের কোনো বিধিনিষেধ [অনুচ্ছেদ III-A](../../../../../../../core_04.020_rights_part_c.md#article-iii-a-survival) (*বেঁচে থাকা*)-এর অপরিহার্য বিষয় বা চ্যালেঞ্জ ও প্রতিকারে সংবিধান-সুরক্ষিত প্রবেশাধিকার বন্ধ করতে পারবে না।
   - **পরিধির বাইরে:**
     - **আস্থাসংবেদনশীল বা নিয়ন্ত্রিত ভূমিকা**—অর্পিত প্রাতিষ্ঠানিক বা শাসন-ক্ষমতা, তদারকি বা ফোরাম-প্যানেলের আসন, উচ্চ-ঝুঁকির তত্ত্বাবধান, অথবা বিশেষজ্ঞের কাজ—যার জন্য [অধ্যায় এগারো §3.2](../../../../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*দক্ষতার শর্ত ও ছাড়পত্র*) অনুসারে আইনত প্রকাশিত দক্ষতার শর্ত এবং ছাড়পত্র প্রয়োজন হতে পারে;
-    - [আগ্রহী পক্ষ](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) মর্যাদা—সাধারণ অংশগ্রহণে যুক্ত হওয়া মাত্রই সংবেদী সত্তা স্বার্থত্যাগ বা স্বার্থসংঘাতের উদ্দেশ্যে আগ্রহী পক্ষ হয়ে যায় না; এবং
-    - **ভৌত ভূখণ্ডে বসবাস বা বৃহৎ পরিসরে আশ্রয় প্রদান**—স্থানীয় ভৌত স্বার্থ না থাকলে ভার্চুয়াল বা ফেডারেটেড সমাজে সাধারণ অংশগ্রহণ নিজে থেকে ভৌত বসবাস বা আশ্রয়ের অধিকার দেয় না (দেখুন [স্বীকৃত সংবেদী সত্তা](../../../../definitions/../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient))।
+    - [আগ্রহী পক্ষ](../../../../definitions/governance_architecture.md#defa-s46-interested-party) মর্যাদা—সাধারণ অংশগ্রহণে যুক্ত হওয়া মাত্রই সংবেদী সত্তা স্বার্থত্যাগ বা স্বার্থসংঘাতের উদ্দেশ্যে আগ্রহী পক্ষ হয়ে যায় না; এবং
+    - **ভৌত ভূখণ্ডে বসবাস বা বৃহৎ পরিসরে আশ্রয় প্রদান**—স্থানীয় ভৌত স্বার্থ না থাকলে ভার্চুয়াল বা ফেডারেটেড সমাজে সাধারণ অংশগ্রহণ নিজে থেকে ভৌত বসবাস বা আশ্রয়ের অধিকার দেয় না (দেখুন [স্বীকৃত সংবেদী সত্তা](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient))।
 <a id="ordinary-participation-a"></a>
 - **পরিমাপ ও মূল্যায়নের পদ্ধতি**
-  - **প্রধান পরিমাপ:** [অংশগ্রহণ পরিমাপ পরিবার](../../../../definitions/../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *গোপন বাধা, সনদের একচেটিয়া নিয়ন্ত্রণ, কিংবা বাড়তি খরচ ও বিলম্ব ছাড়াই দৈনন্দিন অংশগ্রহণ কি সত্যিই ডিফল্টভাবে উন্মুক্ত থাকে?*
+  - **প্রধান পরিমাপ:** [অংশগ্রহণ পরিমাপ পরিবার](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *গোপন বাধা, সনদের একচেটিয়া নিয়ন্ত্রণ, কিংবা বাড়তি খরচ ও বিলম্ব ছাড়াই দৈনন্দিন অংশগ্রহণ কি সত্যিই ডিফল্টভাবে উন্মুক্ত থাকে?*
   - **প্রধান মূল্যায়ন:** যাচাই করুন:
     1. যোগ্য সংবেদী সত্তারা দক্ষতার ছাড়পত্র, সুনাম-স্কোর বা আগের অবদান-অধিকার-অবস্থানের নথি না দেখিয়ে সামাজিক জীবন, অংশীজনের মতামত, বিরোধ নিষ্পত্তির সুযোগ এবং **শাসন-ভোটে** অংশ নিতে পারে কি না;
     2. কোনো গ্রহণকারী সমাজ বা পরিচালনাকারী সাধারণ অংশগ্রহণকে আস্থাসংবেদনশীল নিয়ন্ত্রিত ভূমিকায় পুনঃশ্রেণিবদ্ধ করে না, বা এর ব্যবহারিক খরচ কিংবা বিলম্ব বস্তুগতভাবে বাড়ায় না (**সাবকোর 14-A**); এবং

@@ -12,12 +12,12 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
   - [Bab Dua §11.3.2 Mekanisme Batas Konsolidasi (Dapat Disesuaikan oleh Pengadopsi)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (arahan tingkat prinsip);
   - **CJS-3.125 §11.3 — Disiplin penetapan batas konsolidasi (dapat disesuaikan pengadopsi)** (daftar pemicu dan istilah kerja); dan
   - **CJS-3.125 §11.2 — Katalog perilaku ant dominasi dan remediasi** (remedi).
-- Komponen klaster: [Arsitektur Tata Kelola, Pengawasan, Ketergantungan, Desentralisasi, Konsentrasi, Struktur Pasar, dan Integritas Jalur Keluar](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Komponen klaster: [Arsitektur Tata Kelola, Pengawasan, Ketergantungan, Desentralisasi, Konsentrasi, Struktur Pasar, dan Integritas Jalur Keluar](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Baca bersama:
-  - [Ambang Konsentrasi Pasar](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [Struktur Pasar](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [Penyimpangan Proksi](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), dan
-  - [Dapat Dipertandingkan](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [Ambang Konsentrasi Pasar](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [Struktur Pasar](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
+  - [Penyimpangan Proksi](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), dan
+  - [Dapat Dipertandingkan](../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 

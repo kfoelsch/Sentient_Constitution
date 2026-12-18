@@ -9,11 +9,11 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 - पुढील संदर्भ:
   - [Subcore 7-I §7.2 प्रमुख प्रभावकर्त्याची नोंद](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); आणि
   - [Subcore 17-D §4 जतन वर्ग आणि भौतिक बॅकअप](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), ज्यात प्रमुख प्रभावकर्त्याची नोंद अत्यावश्यक नोंद म्हणून नमूद आहे.
-- समूह घटक: [शासन रचना, विकेंद्रीकरण आणि केंद्रीकरण](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- समूह घटक: [शासन रचना, विकेंद्रीकरण आणि केंद्रीकरण](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - यांच्यासह वाचा:
-  - [हितसंबंधित पक्ष](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [व्याप्त संस्थाकाय](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body), आणि
-  - [अत्यावश्यक नोंद](../../../../definitions/../../../../definitions/forums_and_routing.md#defa24-essential-record).
+  - [हितसंबंधित पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [व्याप्त संस्थाकाय](../../../../definitions/governance_architecture.md#defa-s41-covered-body), आणि
+  - [अत्यावश्यक नोंद](../../../../definitions/forums_and_routing.md#defa24-essential-record).
 - स्तर: [प्रस्तावना §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers) अंतर्गत घटनात्मक करार स्तर (CCL) आणि हितधारक प्रणाली सहभाग (SSP) या दोन्हींमध्ये लागू.
 </details>
 
@@ -25,10 +25,10 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
     - **नियम:** भेट-एकत्रीकरण कालावधीत एकत्र किंवा मध्यस्थांमार्फत काम करणाऱ्या पक्षांचा खर्च एकत्र करून नमूद मर्यादांशी तुलना करा.
     - **बचाव नाही:** केवळ स्वतःच्या हितासाठी केलेले विनामोबदला समर्थन, एकट्याने प्रमुख प्रभावकर्ता दर्जा सिद्ध करत नाही.
   - **व्याप्तीबाहेर:** स्वतःच्या हितासाठीच, विनामोबदला आणि इतर कोणासाठीही नव्हे, बोलणारा sentient. संपूर्ण भेट-एकत्रीकरण कालावधीत प्रत्येक मर्यादेखाली राहिलेला पक्ष आता वर्तमान प्रमुख प्रभावकर्ता नसतो, तरी त्याची नोंद जतन केली जाते.
-  - **अवलंबित्व:** [हितसंबंधित पक्ष](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party); [महत्त्वाचा हितसंबंध](../../../../../../../core_00.000_preamble.md#material-stake), ज्याच्या आधारे स्वीकारकर्ता कमी मर्यादा ठरवू शकतो.
+  - **अवलंबित्व:** [हितसंबंधित पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [महत्त्वाचा हितसंबंध](../../../../../../../core_00.000_preamble.md#material-stake), ज्याच्या आधारे स्वीकारकर्ता कमी मर्यादा ठरवू शकतो.
 <a id="major-influencer-a"></a>
 - **मोजमाप आणि मूल्यांकन**
-  - **प्राथमिक मोजमाप:** [उत्तरदायित्व मोजमाप परिवार](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) — मर्यादेपेक्षा वर असलेल्या प्रत्येक पक्षाची ओळख पटवून नोंद केली आहे का हे तपासण्यासाठी.
+  - **प्राथमिक मोजमाप:** [उत्तरदायित्व मोजमाप परिवार](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — मर्यादेपेक्षा वर असलेल्या प्रत्येक पक्षाची ओळख पटवून नोंद केली आहे का हे तपासण्यासाठी.
     **प्राथमिक मूल्यांकन:** हे तपासा:
     1. सर्व व्याप्त संस्थांबाबत खर्च आणि प्रयत्न मोजले गेले आहेत का, तसेच त्याच्यासोबत किंवा मध्यस्थांमार्फत काम करणारे पक्ष एकत्र धरले आहेत का; आणि
     2. प्रत्येक प्रमुख प्रभावकर्त्याची नोंद अत्यावश्यक नोंद म्हणून जतन केली आहे का, आणि वेगवेगळ्या प्रदेशांत वेगवेगळ्या संरक्षकांकडे भौतिक प्रती आहेत का.

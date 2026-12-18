@@ -13,12 +13,12 @@ Traduction assistée par IA, brouillon non révisé. Source anglaise `definition
   - [Subcore 4-B §5 Quand un déclencheur devient une faute](../../../../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5) ;
   - **CI-6.210** (*Intégrité en matière de conflits, lutte contre la captation et la corruption*) ; et
   - **CJS-3.110 §6** (*opérations d’assurance de l’intégrité et de résilience*).
-- Composante du groupe : [Architecture de gouvernance, décentralisation et concentration](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Composante du groupe : [Architecture de gouvernance, décentralisation et concentration](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - À lire avec :
-  - [Partie intéressée](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Indépendance](../../../../definitions/../../../../definitions/governance_architecture.md#independence),
-  - [Captation du système](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), et
-  - [Lutte contre la captation](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Indépendance](../../../../definitions/governance_architecture.md#independence),
+  - [Captation du système](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), et
+  - [Lutte contre la captation](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
 - Couche : s’applique à la fois dans la **Couche du contrat constitutionnel (CCL)** et dans la **Participation au système des parties prenantes (SSP)**, conformément au [Préambule §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -33,10 +33,10 @@ Traduction assistée par IA, brouillon non révisé. Source anglaise `definition
     - **Règle :** Identifier un signalement ou un indice assorti d’un fondement déclaré relevant d’une catégorie de déclencheur de Subcore 4-B.
     - **Ne constitue pas une défense :** Un déclencheur n’est ni un constat vérifié de violation ni une qualification de faute.
   - **Hors du champ d’application :** Un déclencheur n’est ni un constat vérifié de violation, ni un Registre permanent de violation, ni une qualification de faute anticonstitutionnelle. Un désaccord avec une décision, une plainte sans fondement déclaré ou le nombre de plaintes ne constitue pas à lui seul un déclencheur.
-  - **Dépend de :** [Partie intéressée](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) ; [Indépendance](../../../../definitions/../../../../definitions/governance_architecture.md#independence).
+  - **Dépend de :** [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party) ; [Indépendance](../../../../definitions/governance_architecture.md#independence).
 <a id="integrity-trigger-a"></a>
 - **Mesure et évaluation**
-  - **Mesure principale :** [Famille de mesures de responsabilité](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) et [Famille de mesures de supervision](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — utilisées conjointement pour vérifier si les déclencheurs ont été reconnus, consignés et examinés par un siège indépendant.
+  - **Mesure principale :** [Famille de mesures de responsabilité](../../../../definitions/apex_accountability_leg.md#measuring-accountability) et [Famille de mesures de supervision](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — utilisées conjointement pour vérifier si les déclencheurs ont été reconnus, consignés et examinés par un siège indépendant.
 
     **Évaluation principale :** Évaluer si :
     1. le signalement ou l’indice a été classé dans la bonne catégorie et son fondement déclaré consigné ;

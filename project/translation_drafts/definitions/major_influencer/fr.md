@@ -11,11 +11,11 @@ Traduction assistée par IA, brouillon non révisé. Source anglaise `definition
 - Sources aval :
   - [Subcore 7-I §7.2 Le dossier de l’influenceur majeur](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2) ; et
   - [Subcore 17-D §4 Classes de conservation et sauvegarde physique](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), qui classe le dossier de l’influenceur majeur parmi les dossiers essentiels.
-- Composante du groupe : [Architecture de gouvernance, décentralisation et concentration](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Composante du groupe : [Architecture de gouvernance, décentralisation et concentration](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - À lire avec :
-  - [Partie intéressée](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Organisme concerné](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body), et
-  - [Dossier essentiel](../../../../definitions/../../../../definitions/forums_and_routing.md#defa24-essential-record).
+  - [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Organisme concerné](../../../../definitions/governance_architecture.md#defa-s41-covered-body), et
+  - [Dossier essentiel](../../../../definitions/forums_and_routing.md#defa24-essential-record).
 - Couche : s’applique à la fois dans la **Couche du contrat constitutionnel (CCL)** et dans la **Participation au système des parties prenantes (SSP)** selon le [Préambule §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -26,14 +26,14 @@ Traduction assistée par IA, brouillon non révisé. Source anglaise `definition
 
 - **Définition**
   - **Dans le champ d’application :**
-    - **Couvre :** Une [partie intéressée](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) qui, sur toute période de regroupement des cadeaux de douze mois, en comptant ensemble les parties qui agissent avec elle ou par l’intermédiaire d’intermédiaires, dépense au-delà du seuil de dépenses applicable à un influenceur majeur afin d’influencer des [organismes concernés](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s41-covered-body), ou mobilise l’équivalent d’au moins deux êtres sentients à temps plein, ou des systèmes accomplissant le même travail, pour établir ou préparer des contacts d’influence. Les seuils et leurs valeurs par défaut figurent dans Subcore 7-I §7.1 (*Qui est un influenceur majeur*) ; l’adoptant peut les abaisser, jamais les relever.
+    - **Couvre :** Une [partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party) qui, sur toute période de regroupement des cadeaux de douze mois, en comptant ensemble les parties qui agissent avec elle ou par l’intermédiaire d’intermédiaires, dépense au-delà du seuil de dépenses applicable à un influenceur majeur afin d’influencer des [organismes concernés](../../../../definitions/governance_architecture.md#defa-s41-covered-body), ou mobilise l’équivalent d’au moins deux êtres sentients à temps plein, ou des systèmes accomplissant le même travail, pour établir ou préparer des contacts d’influence. Les seuils et leurs valeurs par défaut figurent dans Subcore 7-I §7.1 (*Qui est un influenceur majeur*) ; l’adoptant peut les abaisser, jamais les relever.
     - **Règle :** Regrouper les dépenses des parties qui agissent ensemble ou par l’intermédiaire d’intermédiaires pendant la période de regroupement des cadeaux et les comparer aux seuils énoncés.
     - **Ne constitue pas une défense :** Le plaidoyer non rémunéré pour son propre intérêt, à lui seul, n’établit pas le statut d’influenceur majeur.
   - **Hors du champ d’application :** Un être sentient qui ne parle que pour son propre intérêt, sans rémunération et pour personne d’autre. Une partie située sous tous les seuils pendant une période complète de regroupement des cadeaux n’est plus un influenceur majeur en exercice, mais son dossier est conservé.
-  - **Dépend de :** [Partie intéressée](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party) ; [intérêt matériel](../../../../../../../core_00.000_preamble.md#material-stake), sur la base duquel l’adoptant peut établir des seuils plus bas.
+  - **Dépend de :** [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party) ; [intérêt matériel](../../../../../../../core_00.000_preamble.md#material-stake), sur la base duquel l’adoptant peut établir des seuils plus bas.
 <a id="major-influencer-a"></a>
 - **Mesure et évaluation**
-  - **Mesure principale :** [Famille de mesures de responsabilité](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) — sert à vérifier que chaque partie dépassant un seuil a été identifiée et documentée.
+  - **Mesure principale :** [Famille de mesures de responsabilité](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — sert à vérifier que chaque partie dépassant un seuil a été identifiée et documentée.
 
     **Évaluation principale :** Évaluer si :
     1. les dépenses et les efforts ont été comptabilisés dans tous les organismes concernés, avec les parties qui agissent avec elle ou par l’intermédiaire d’intermédiaires ; et

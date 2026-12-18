@@ -13,12 +13,12 @@ Traducción asistida por IA, borrador sin revisar. Fuente inglesa `definitions/g
   - [Subcore 4-B §5 Cuándo un activador se convierte en conducta indebida](../../../../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*Integridad en conflictos, contra la captura y la corrupción*); y
   - **CJS-3.110 §6** (*operaciones de garantía de integridad y resiliencia*).
-- Componente del grupo: [Arquitectura de gobernanza, descentralización y concentración](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente del grupo: [Arquitectura de gobernanza, descentralización y concentración](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Leer junto con:
-  - [Parte interesada](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Independencia](../../../../definitions/../../../../definitions/governance_architecture.md#independence),
-  - [Captura del sistema](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), y
-  - [Anticaptura](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [Parte interesada](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Independencia](../../../../definitions/governance_architecture.md#independence),
+  - [Captura del sistema](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), y
+  - [Anticaptura](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
 - Capa: se aplica tanto dentro de la **Capa del Contrato Constitucional (CCL)** como de la **Participación en el Sistema de Partes Interesadas (SSP)**, conforme al [Preámbulo §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -33,10 +33,10 @@ Traducción asistida por IA, borrador sin revisar. Fuente inglesa `definitions/g
     - **Regla:** Identificar un informe o indicio con una base declarada que corresponda a una categoría de activación de Subcore 4-B.
     - **No es una defensa:** Un activador no es una determinación verificada de infracción ni una designación de conducta indebida.
   - **Fuera del ámbito:** Un activador no es una determinación verificada de infracción, un Registro Permanente de infracción ni una designación de conducta indebida anticonstitucional. El desacuerdo con una decisión, una queja sin base declarada o el volumen de quejas no constituye por sí solo un activador.
-  - **Depende de:** [Parte interesada](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party); [Independencia](../../../../definitions/../../../../definitions/governance_architecture.md#independence).
+  - **Depende de:** [Parte interesada](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [Independencia](../../../../definitions/governance_architecture.md#independence).
 <a id="integrity-trigger-a"></a>
 - **Medición y evaluación**
-  - **Medida principal:** [Familia de medición de rendición de cuentas](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) y [Familia de medición de supervisión](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family), usadas conjuntamente para comprobar si los activadores fueron reconocidos, registrados e investigados por una instancia independiente.
+  - **Medida principal:** [Familia de medición de rendición de cuentas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) y [Familia de medición de supervisión](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family), usadas conjuntamente para comprobar si los activadores fueron reconocidos, registrados e investigados por una instancia independiente.
 
     **Evaluación principal:** Evaluar si:
     1. el informe o indicio se clasificó correctamente y se registró su base declarada;

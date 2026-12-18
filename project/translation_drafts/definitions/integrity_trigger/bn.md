@@ -13,12 +13,12 @@
   - [সাবকোর 4-B §5 কখন সংকেত অসদাচরণে পরিণত হয়](../../../../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*স্বার্থসংঘাতের সততা, দখলবিরোধিতা ও দুর্নীতিবিরোধিতা*); এবং
   - **CJS-3.110 §6** (*সততা-নিশ্চয়তা ও স্থিতিস্থাপকতা কার্যক্রম*)।
-- গুচ্ছের উপাদান: [শাসন স্থাপত্য, বিকেন্দ্রীকরণ ও কেন্দ্রীভবন](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
+- গুচ্ছের উপাদান: [শাসন স্থাপত্য, বিকেন্দ্রীকরণ ও কেন্দ্রীভবন](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - সঙ্গে পড়ুন:
-  - [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [স্বাধীনতা](../../../../definitions/../../../../definitions/governance_architecture.md#independence),
-  - [ব্যবস্থা দখল](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), এবং
-  - [দখলবিরোধিতা](../../../../definitions/../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)।
+  - [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
+  - [স্বাধীনতা](../../../../definitions/governance_architecture.md#independence),
+  - [ব্যবস্থা দখল](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), এবং
+  - [দখলবিরোধিতা](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture)।
 - স্তর: [প্রস্তাবনা §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers)-এর অধীনে **সাংবিধানিক চুক্তি স্তর (CCL)** এবং **অংশীজন ব্যবস্থা অংশগ্রহণ (SSP)**—উভয় ক্ষেত্রেই প্রযোজ্য।
 
 </details>
@@ -33,10 +33,10 @@
     - **নিয়ম:** সাবকোর 4-B-এর কোনো সংকেত-শ্রেণিতে পড়ে এবং নির্দিষ্ট ভিত্তি দেওয়া হয়েছে—এমন প্রতিবেদন বা লক্ষণ শনাক্ত করা।
     - **প্রতিরক্ষা নয়:** সংকেত কোনো যাচাইকৃত লঙ্ঘন-সিদ্ধান্ত বা অসদাচরণের শ্রেণিবিন্যাস নয়।
   - **পরিধির বাইরে:** সংকেত কোনো যাচাইকৃত লঙ্ঘন-সিদ্ধান্ত, লঙ্ঘনের স্থায়ী নথি, বা অসাংবিধানিক অসদাচরণের শ্রেণিবিন্যাস নয়। কোনো সিদ্ধান্তের সঙ্গে মতবিরোধ, নির্দিষ্ট ভিত্তিবিহীন অভিযোগ, বা অভিযোগের সংখ্যা—কোনোটিই একা সংকেত নয়।
-  - **নির্ভর করে:** [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s46-interested-party); [স্বাধীনতা](../../../../definitions/../../../../definitions/governance_architecture.md#independence)।
+  - **নির্ভর করে:** [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [স্বাধীনতা](../../../../definitions/governance_architecture.md#independence)।
 <a id="integrity-trigger-a"></a>
 - **পরিমাপ ও মূল্যায়ন**
-  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../definitions/../../../../definitions/apex_accountability_leg.md#measuring-accountability) এবং [তদারকি পরিমাপ পরিবার](../../../../definitions/../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — সংকেতগুলো শনাক্ত, নথিভুক্ত এবং স্বাধীন আসন দ্বারা তদন্ত করা হয়েছে কি না তা যাচাই করতে একসঙ্গে ব্যবহৃত হয়।
+  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../definitions/apex_accountability_leg.md#measuring-accountability) এবং [তদারকি পরিমাপ পরিবার](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — সংকেতগুলো শনাক্ত, নথিভুক্ত এবং স্বাধীন আসন দ্বারা তদন্ত করা হয়েছে কি না তা যাচাই করতে একসঙ্গে ব্যবহৃত হয়।
 
     **প্রধান মূল্যায়ন:** যাচাই করুন:
     1. প্রতিবেদন বা লক্ষণটি সঠিক শ্রেণিতে রাখা হয়েছিল এবং তার নির্দিষ্ট ভিত্তি নথিভুক্ত হয়েছিল কি না;

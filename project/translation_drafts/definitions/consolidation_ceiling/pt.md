@@ -12,12 +12,12 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - [Capítulo Dois §11.3.2 Mecanismo do Limite de Consolidação (Ajustável por quem adota)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (orientação no nível de princípios);
   - **CJS-3.125 §11.3 — Disciplina para definir o limite de consolidação (ajustável por quem adota)** (listas de gatilhos e termos operacionais); e
   - **CJS-3.125 §11.2 — Catálogo de condutas ant domínio e medidas corretivas** (medidas corretivas).
-- Componente do grupo: [Arquitetura de Governança, Supervisão, Dependência, Descentralização, Concentração, Estrutura de Mercado e Integridade das Vias de Saída](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente do grupo: [Arquitetura de Governança, Supervisão, Dependência, Descentralização, Concentração, Estrutura de Mercado e Integridade das Vias de Saída](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Ler em conjunto com:
-  - [Limite de Concentração de Mercado](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [Estrutura de Mercado](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [Divergência de Indicadores Substitutos](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), e
-  - [Contestabilidade](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [Limite de Concentração de Mercado](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [Estrutura de Mercado](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
+  - [Divergência de Indicadores Substitutos](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), e
+  - [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 

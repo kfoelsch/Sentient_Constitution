@@ -14,13 +14,13 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - [Capítulo Vinte e Dois §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*o documento de adoção registra o ato de adoção e é um documento diferente*).
 - Componente do grupo: nenhum. Esta definição é independente na faixa de Continuidade.
 - Ler em conjunto com:
-  - [Registro da Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Custodiante do Registro](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
-  - [Mapa de Funções da Carta](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [Divulgação Pública da Base de Supervisão](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), e
-  - [Privacidade (Informacional)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
-- Distinção: a Carta de Adoção não é o documento pelo qual um órgão adota esta Constituição, nem o registro corrente da Transição de Adoção, nem uma [Carta de Sistema](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Carta Institucional](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ou [Carta Constitucional](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
+  - [Registro da Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
+  - [Custodiante do Registro](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
+  - [Mapa de Funções da Carta](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
+  - [Divulgação Pública da Base de Supervisão](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), e
+  - [Privacidade (Informacional)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+- Distinção: a Carta de Adoção não é o documento pelo qual um órgão adota esta Constituição, nem o registro corrente da Transição de Adoção, nem uma [Carta de Sistema](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Carta Institucional](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ou [Carta Constitucional](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
 
 </details>
 
@@ -32,20 +32,20 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - **Incluído no escopo:**
     - **Abrange:** O documento publicado de um adotante cuja Transição de Adoção terminou e que passou pelo portão final. Ele declara:
       - a atribuição de autoridade do Fórum: qual Fórum decide as questões do adotante sobre a confiança que estende a outros adotantes e por qual via o aconselhamento técnico sobre privacidade e segurança chega a esse Fórum;
-      - o [Custodiante do Registro](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian) dos Registros de Status do adotante e o contato do órgão ao qual se envia uma verificação do controlador da barreira;
+      - o [Custodiante do Registro](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) dos Registros de Status do adotante e o contato do órgão ao qual se envia uma verificação do controlador da barreira;
       - o nível de confiança que o adotante estende a cada outro adotante para compartilhamento entre adotantes, as razões e o aconselhamento técnico em que cada nível se baseia, e as razões para qualquer divergência desse aconselhamento;
       - os padrões acordados pelo adotante com outros adotantes; e
-      - um [Ponteiro de Carta](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) para cada [Mapa de Funções da Carta](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) aplicável aos sistemas e instituições do adotante.
+      - um [Ponteiro de Carta](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) para cada [Mapa de Funções da Carta](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) aplicável aos sistemas e instituições do adotante.
 
-      A Carta de Adoção é publicada como [Divulgação Pública da Base de Supervisão](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). Ela nomeia órgãos e funções, nunca o endereço, telefone ou outros dados de contato de um senciente identificado; esses dados permanecem protegidos pela [Privacidade (Informacional)](../../../../definitions/../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+      A Carta de Adoção é publicada como [Divulgação Pública da Base de Supervisão](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). Ela nomeia órgãos e funções, nunca o endereço, telefone ou outros dados de contato de um senciente identificado; esses dados permanecem protegidos pela [Privacidade (Informacional)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
     - **Regra:** Publicar o documento pós-transição do adotante depois de passar pelo portão final.
     - **Não é uma defesa:** Um documento de adoção, por si só, não demonstra que a transição foi concluída.
   - **Fora do escopo:**
     - o documento pelo qual um órgão adota esta Constituição;
-    - o [Registro da Transição de Adoção](../../../../definitions/../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), que rege a transição e é encerrado e arquivado quando a Carta de Adoção assume;
-    - uma [Carta de Sistema](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Carta Institucional](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ou [Carta Constitucional](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); ou
+    - o [Registro da Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), que rege a transição e é encerrado e arquivado quando a Carta de Adoção assume;
+    - uma [Carta de Sistema](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Carta Institucional](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ou [Carta Constitucional](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); ou
     - qualquer ampliação do que pode ser divulgado além dos limites de [Capítulo Treze §3.1 Proibição de Agregar Efeitos de Vias com Acesso Restrito](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). O nível de confiança estendido determina quem pode perguntar e que tipo de resposta recebe. Nunca determina quanto de um Registro de Status é divulgado.
-  - **Depende de:** [Divulgação Pública da Base de Supervisão](../../../../definitions/../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+  - **Depende de:** [Divulgação Pública da Base de Supervisão](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
   - Esta definição estabelece apenas o significado do Capítulo Três. O dever de publicar uma Carta de Adoção, seu conteúdo mínimo e os níveis de confiança que podem ser estendidos devem constar de um capítulo operativo. Esta definição não cria esse dever.
 <a id="adoption-charter-a"></a>
 - **Como medir e avaliar**
@@ -54,9 +54,9 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
     **Avaliação principal:** Avaliar se:
     1. a Carta de Adoção é publicada e localizável como Divulgação Pública da Base de Supervisão após a aprovação do portão final, e nomeia somente órgãos e funções;
     2. a atribuição de autoridade do Fórum indica um Fórum separado do cargo de custodiante dos registros sobre os quais decide e indica a via para aconselhamento técnico;
-    3. uma verificação enviada ao órgão nomeado chega a um custodiante em exercício e recebe resposta dentro do prazo de resposta definido em [Capítulo Treze §3.1 Proibição de Agregar Efeitos de Vias com Acesso Restrito](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), de modo que o [Custodiante do Registro](../../../../definitions/../../../../definitions/governance_architecture.md#defa-s36-record-custodian) nomeado no papel também possa ser contatado na prática;
+    3. uma verificação enviada ao órgão nomeado chega a um custodiante em exercício e recebe resposta dentro do prazo de resposta definido em [Capítulo Treze §3.1 Proibição de Agregar Efeitos de Vias com Acesso Restrito](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), de modo que o [Custodiante do Registro](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) nomeado no papel também possa ser contatado na prática;
     4. cada nível de confiança estendido seja publicado com suas razões e o aconselhamento técnico em que se baseia, e qualquer divergência desse aconselhamento tenha justificativa escrita; e
-    5. as entradas correspondam aos [Mapas de Funções da Carta](../../../../definitions/../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) aplicáveis e confirmem ou substituam as entradas provisórias mantidas pelo adotante em seu Registro da Transição de Adoção.
+    5. as entradas correspondam aos [Mapas de Funções da Carta](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) aplicáveis e confirmem ou substituam as entradas provisórias mantidas pelo adotante em seu Registro da Transição de Adoção.
 <a id="adoption-charter-c"></a>
 - **O que deve ser cumprido**
   - **Falha principal:**

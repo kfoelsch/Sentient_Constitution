@@ -12,12 +12,12 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
   - [அத்தியாயம் இரண்டு §11.3.2 ஒருங்கிணைப்பு உச்சவரம்பு வழிமுறை (ஏற்பவரால் மாற்றியமைக்கக்கூடியது)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (கோட்பாட்டு-நிலை வழிகாட்டல்);
   - **CJS-3.125 §11.3 — ஒருங்கிணைப்பு உச்சவரம்பு அமைக்கும் ஒழுங்குமுறை (ஏற்பவரால் மாற்றியமைக்கக்கூடியது)** (தூண்டுதல் பட்டியல்கள் மற்றும் நடைமுறைச் சொற்கள்); மற்றும்
   - **CJS-3.125 §11.2 — ஆதிக்க எதிர்ப்பு நடத்தை மற்றும் தீர்வுப் பட்டியல்** (தீர்வுகள்).
-- குழுமக் கூறு: [ஆளுகைக் கட்டமைப்பு, மேற்பார்வை, சார்பு, பரவலாக்கம், செறிவு, சந்தைக் கட்டமைப்பு மற்றும் வெளியேறும் பாதை நேர்மை](../../../../definitions/../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- குழுமக் கூறு: [ஆளுகைக் கட்டமைப்பு, மேற்பார்வை, சார்பு, பரவலாக்கம், செறிவு, சந்தைக் கட்டமைப்பு மற்றும் வெளியேறும் பாதை நேர்மை](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - இவற்றுடன் சேர்த்துப் படிக்கவும்:
-  - [சந்தைச் செறிவு வரம்பு](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [சந்தைக் கட்டமைப்பு](../../../../definitions/../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [பதிலி அளவுகோல் விலகல்](../../../../definitions/../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), மற்றும்
-  - [போட்டியிடத்தக்க தன்மை](../../../../definitions/../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [சந்தைச் செறிவு வரம்பு](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [சந்தைக் கட்டமைப்பு](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure),
+  - [பதிலி அளவுகோல் விலகல்](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), மற்றும்
+  - [போட்டியிடத்தக்க தன்மை](../../../../definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 
