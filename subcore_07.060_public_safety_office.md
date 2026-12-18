@@ -187,6 +187,13 @@ The office publishes safety statistics on these terms:
 - **Before naming a body:** the office gives each body it names the draft and a chance to answer within a published time, and publishes the answer with the statistics.
 - **Gaps shown:** where data is missing or weak, the office says so.
 
+**Independent checks of enforcement outcomes:**
+
+The Public Safety Office checks each office's aggregate safety results separately under [Subcore 19-A §3.5 Ongoing Evaluation of Special Enforcement](subcore_19.010_special_enforcement.md#35-ongoing-evaluation-of-special-enforcement) and [Subcore 19-C §5.3 Ongoing Evaluation of Domestic Enforcement](subcore_19.030_domestic_violence_and_coercive_control.md#53-ongoing-evaluation-of-domestic-enforcement).
+
+- **Check the totals:** the Public Safety Office compares each office’s totals with independent safety reports and survey estimates where comparable. It checks who was counted, periods at risk, repeated contacts, missing outcomes, and differences in reporting.
+- **Report discrepancies:** tell the reporting office what differs and publish the results under this section, including uncertainty, unresolved gaps, and corrections. Combine or withhold details that could identify a sentient or reveal a protected location. The offices use non-identifying totals for this comparison.
+
 <a id="8-limits-on-its-power"></a>
 ### 8. Limits on Its Power
 

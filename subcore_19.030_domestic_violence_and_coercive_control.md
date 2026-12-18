@@ -189,6 +189,43 @@ Carrying out protective binding orders connects general enforcement, special enf
 - **Routing foreseeable violence to special enforcement:** Any enforcement step where physical violence is reasonably foreseeable routes to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*), applying de-escalation first, minimal trauma, and force only as a last resort.
 - **Coordinated institutional and survivor safeguards:** Institutional intake, crisis hotlines, shelter, and asymmetry review operate under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*), and broader survivor privacy, safety, and trauma-informed participation floors apply in full under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
 
+#### 5.3 Ongoing Evaluation of Domestic Enforcement
+
+The Domestic Enforcement Office (DEO) must continually evaluate what happens to sentients during and after contact and whether its training and interventions improve safety. Evaluation starts with the first request or contact, including cases where help was delayed, declined, or never delivered. It continues across case closure without waiting for a complaint or a pattern of failure.
+
+##### 5.3.1 Safety and Wellbeing After Contact
+
+The DEO examines outcomes for everyone it contacts, including sentients who sought help and those subject to protective orders.
+
+- **Deaths and violence:** count known deaths from all causes, injuries, threats, and violence during and after contact. Distinguish new, repeated, and escalating harm, including coercive control and retaliation for seeking help. Record uncertainty about causes. Timing alone does not establish that the DEO caused or prevented harm.
+- **Wellbeing:** assess [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) over time, including physical and psychological safety, control over daily decisions, stable housing, access to care and essentials, and the safety of dependents. Include what sentients voluntarily report about their own safety and ability to act.
+- **Access and delay:** measure unanswered and abandoned requests, refusals, and time from request to safe contact, arrival of help, and actual protection. Identify where delays or failed transfers left a sentient exposed.
+- **Harm during intervention:** examine injuries, escalation, disrupted care, loss of housing, and other harms the response may have caused or worsened. Include confidentiality failures, unsafe messages, unauthorized access, and near misses, even when no physical injury followed.
+
+##### 5.3.2 Training and Enforcement Measures
+
+The DEO checks how personnel use their skills and whether each measure keeps sentients safe.
+
+- **Training in practice:** apply [Subcore 19-B §5.2 Training Evaluation](subcore_19.020_special_enforcement_procedure.md#52-training-evaluation) to routine practice. Compare performance before and after training and check whether skills last. Test recognition of coercive control, safe communication, de-escalation, and the ability to bypass an implicated office.
+- **Effect of each measure:** compare outcomes for similar starting risks and circumstances. Check whether escorts led to safe arrival, separation orders reduced further contact and violence, and support restored access to essentials. Explain where differences in risk, reporting, or available support limit conclusions about effectiveness.
+- **Unequal outcomes:** examine whether access, delays, harm, or benefits differ across groups and service areas, including for sentients who depend on others for care or communication. Examine cases involving enforcement personnel separately where confidentiality permits.
+
+##### 5.3.3 Statistical Process Control and Correction
+
+The DEO compares results over time and checks whether changes address the causes of harm.
+
+- **Comparable measures:** define the starting event, follow-up periods, and population for each measure. Report both counts and rates. Distinguish individual sentients from repeated contacts and compare outcomes over equivalent periods at risk. Show missing outcomes separately. Silence, fewer reports, and case closure alone do not establish safety.
+- **Variation over time:** use [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control) where data support it. Examine sustained harm even within control limits. Where events are rare or data are sparse, examine cases and near misses directly.
+- **Correction:** investigate adverse signals and persistent gaps, identify who will correct each cause and by when, and check whether improvement lasts or harm shifts elsewhere. Continue all required independent investigations and [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation) without waiting for a statistical signal.
+
+##### 5.3.4 Safe Follow-Up and Independent Checks
+
+The DEO must protect sentients throughout evaluation, including after services end.
+
+- **Safe contact:** follow-up for evaluation is voluntary. Contact a sentient only with their informed, revocable consent, at a time and through a channel they identify as safe. Declining or ending follow-up never affects access to protection or support.
+- **Confidentiality:** use only lawfully available, necessary information. Apply [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety). Combine or withhold small groups and other details that could identify a sentient or reveal a location.
+- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them. The [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) retains its independent investigative duties.
+
 ### 6. Enforcement Personnel as Subjects of Allegations
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>

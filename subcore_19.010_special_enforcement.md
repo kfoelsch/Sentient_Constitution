@@ -235,6 +235,33 @@ Each adopter must provide a **Special Enforcement Office (SEO)** to carry out or
 - **Domestic cases:** the [Subcore 19-C §5.1 Domestic Enforcement Office](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office) retains responsibility. Applying special enforcement safeguards does not transfer command or give the SEO access to protection requests.
 - **Voluntary help:** assistance under [Subcore 19-D §3.1 Right to Request Protection](subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection) is available without a binding order or Enforcement Record. Any coercive step still requires its own lawful basis.
 
+#### 3.5 Ongoing Evaluation of Special Enforcement
+
+The Special Enforcement Office (SEO) must continually evaluate each kind of enforcement it carries out or coordinates, including requests that went unanswered and steps that were delayed or abandoned. It must check whether the binding order was carried out within its limits and what happened to sentients during and after contact, including after the case closed.
+
+##### 3.5.1 Safety and Effectiveness
+
+The SEO evaluates both the intended results and any unintended harm.
+
+- **Who was affected:** assess known deaths from all causes, violence, injuries, repeat harm, retaliation, and [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing). Include those seeking enforcement, those subject to it, dependents, bystanders, and responders. Distinguish harm that followed contact from harm the intervention caused or worsened.
+- **Access and fairness:** measure delays in receiving help, carrying out orders, and correcting errors. Examine confidentiality failures, near misses, and unequal access or outcomes across groups and service areas.
+- **Effectiveness:** compare measures used in similar circumstances and at similar starting risks. Check whether each measure achieved its purpose, whether a gentler step worked as well, and whether harm recurred or shifted to others. State what the evidence cannot establish.
+- **Training:** apply [Subcore 19-B §5.2 Training Evaluation](subcore_19.020_special_enforcement_procedure.md#52-training-evaluation) to routine practice. Compare exercises and field performance before and after training and check whether improvements last.
+
+##### 3.5.2 Force, Surrender, and Asset Errors
+
+The SEO examines the risks specific to each step it took.
+
+- **Force:** examine threats and uses of force by level, escalation, steps skipped and why, and when de-escalation succeeded or failed. Track injuries by severity and who was hurt, including responders and bystanders.
+- **Surrender:** check whether sentients could communicate surrender safely. Measure how quickly force stopped, the protected minimum was restored, and urgent care reached those who needed it under [§5 Potential Violence and Force](#5-potential-violence-and-force).
+- **Assets and essentials:** count freezes and seizures affecting the wrong sentient or asset, exceeding the authorized amount, or lasting too long. Measure time to release, return, or remedy. Examine loss of survival essentials and interruptions to essential services, including harm to dependents and others who rely on them.
+
+##### 3.5.3 Statistical Process Control and Independent Checks
+
+The SEO must apply the same rules for comparable measures, missing outcomes, control charts, and corrective action as [Subcore 19-C §5.3.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#533-statistical-process-control-and-correction). Compare like activities, such as injuries per use of force and erroneous freezes per freeze, separately.
+
+The SEO must follow [Subcore 19-C §5.3.4 Safe Follow-Up and Independent Checks](subcore_19.030_domestic_violence_and_coercive_control.md#534-safe-follow-up-and-independent-checks) for its own cases. It sends its methods and non-identifying totals directly to the Public Safety Office and documents how it resolves discrepancies. Neither enforcement office gains access to the other's case files.
+
 <a id="4-money-assets-and-seizure"></a>
 ### 4. Money, Assets, and Seizure
 <details>
