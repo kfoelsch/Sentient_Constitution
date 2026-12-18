@@ -31,6 +31,7 @@ being moved or reworded.
 from __future__ import annotations
 
 import argparse
+from corpus_paths import binding_corpus_scope
 import json
 import re
 import sys
@@ -239,9 +240,14 @@ def run(root: Path, fix: bool) -> int:
             found, new_text = check_table(rel, text, spec, figures)
             drifts.extend(found)
             rewritten[rel] = new_text
-        for spec in registry["phrases"]:
-            rel = spec["file"]
+        # Discover additional copies, but still require every registered copy.
+        required = {spec["file"] for spec in registry["phrases"]}
+        for rel in sorted(required | set(binding_corpus_scope(root))):
+            if rel not in required and not (root / rel).is_file():
+                continue
             text = rewritten.get(rel) or (root / rel).read_text(encoding="utf-8")
+            if rel not in required and not INTAKE_PHRASE_RE.search(text):
+                continue
             found, new_text = check_phrases(rel, text, figures)
             drifts.extend(found)
             rewritten[rel] = new_text

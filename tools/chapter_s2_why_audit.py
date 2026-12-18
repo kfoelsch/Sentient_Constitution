@@ -128,13 +128,6 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
     return findings
 
 
-def scan_file(root: Path, rel_path: str) -> list[Finding]:
-    path = root / rel_path
-    if not path.is_file():
-        return []
-    return scan_text(rel_path, path.read_text(encoding="utf-8"))
-
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--root", type=Path, default=ROOT)
@@ -145,8 +138,16 @@ def main() -> int:
     args = parse_args()
     root = args.root.resolve()
     continuations = subcore_continuation_files(root)
-    scope = [rel for rel in binding_corpus_scope(root) if in_scope(rel, continuations)]
-    findings = [f for rel in scope for f in scan_file(root, rel)]
+    scope = []
+    findings = []
+    for rel in binding_corpus_scope(root):
+        path = root / rel
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8")
+        if in_scope(rel, continuations):
+            scope.append(rel)
+            findings.extend(scan_text(rel, text))
     if not findings:
         print(
             f"PASS: {RULE} — {len(scope)} chapter lead and subcore files have a "

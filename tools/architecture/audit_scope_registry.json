@@ -1138,73 +1138,7 @@
       "reason": "Checks file names, sizes, registries or JSON records rather than corpus prose."
     },
     "steward-door-lockstep-audit": {
-      "scope": "format-owned",
-      "files": [
-        "README.md",
-        "core_00.000_preamble.md",
-        "core_02.000_values_principles.md",
-        "core_02.010_values_principles_continuity_aim.md",
-        "core_02.020_interaction_interpretation.md",
-        "core_02.030_constitutional_interpretation.md",
-        "core_02.040_stewardship_capacity_principles.md",
-        "core_02.050_governance_incentive_application.md",
-        "definitions/markets_incentives_innovation.md",
-        "definitions/truth_and_publication.md",
-        "definitions/capture_and_resistance.md",
-        "definitions/harm_and_proportionality.md",
-        "definitions/accountability_and_redress.md",
-        "definitions/governance_architecture.md",
-        "definitions/force_and_coercion.md",
-        "definitions/forums_and_routing.md",
-        "definitions/standing.md",
-        "definitions/living_conditions_and_belonging.md",
-        "definitions/materiality_and_scrutiny.md",
-        "definitions/safety_resilience_emergency.md",
-        "definitions/efficiency_capacity_dependency.md",
-        "definitions/systems_institutions_charters.md",
-        "definitions/system_certification.md",
-        "definitions/institutional_certification.md",
-        "definitions/reopening_and_review.md",
-        "definitions/timing_and_urgency.md",
-        "definitions/adoption_and_transition.md",
-        "definitions/ecology_and_sustainability.md",
-        "definitions/labor_and_economic_floor.md",
-        "definitions/stewardship_and_trust.md",
-        "definitions/privacy_and_information.md",
-        "definitions/corpus_and_authority.md",
-        "definitions/interpretation_and_compliance.md",
-        "definitions/transparency_and_audit.md",
-        "core_04.000_rights_part_a.md",
-        "core_04.010_rights_part_b.md",
-        "core_04.020_rights_part_c.md",
-        "core_04.030_rights_part_d.md",
-        "core_04.040_rights_part_e.md",
-        "core_04.050_rights_part_f.md",
-        "core_04.060_rights_part_g.md",
-        "core_06.000_functional_independence_separation_of_duties.md",
-        "subcore_08.020_system_alignment_certification_evaluation.md",
-        "subcore_10.020_standing_assessment.md",
-        "subcore_10.040_standing_measurement.md",
-        "subcore_10.060_standing_integration.md",
-        "core_11.000_contribution_consequences.md",
-        "core_12.000_violation_consequences.md",
-        "core_13.000_final_effect_restoration_enforcement.md",
-        "core_16.000_forum.md",
-        "core_17.000_forum_families_escalation_timeliness_support.md",
-        "core_22.000_amendment_ratification.md",
-        "core_24.000_incorporation.md",
-        "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md",
-        "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md",
-        "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md",
-        "corpus_joint_structure/cjs_03.115_audit_process.md",
-        "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-        "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md",
-        "corpus_systems/cs_20.305_critical_system_stewardship.md",
-        "evaluation/OPERATOR_NOTES.md",
-        "evaluation/OPERATOR_ROUTING.md",
-        "implementation/STEWARD_ENTRY_DOORS.md"
-      ],
-      "reason": "Lockstep audit: checks registered copies, routers or pointers against their owner; the scope is the registered set."
+      "scope": "corpus"
     },
     "subarticle-gloss-audit": {
       "scope": "format-owned",
@@ -1223,27 +1157,13 @@
       "scope": "corpus"
     },
     "system-class-term-audit": {
-      "scope": "format-owned",
-      "files": [
-        "subcore_08.020_system_alignment_certification_evaluation.md",
-        "subcore_08.040_system_alignment_certification_forum_process_outcomes.md",
-        "subcore_08.060_system_alignment_certification_records_recertification.md"
-      ],
-      "reason": "TERM-SYSTEM-CLASS-01 names the Chapter Eight system class in full; bare class means other things elsewhere (Institution class, Class A/B/C)."
+      "scope": "corpus"
     },
     "time-reference-audit": {
       "scope": "corpus"
     },
     "time-window-lockstep-audit": {
-      "scope": "format-owned",
-      "files": [
-        "core_05.000_charters.md",
-        "core_16.000_forum.md",
-        "core_17.000_forum_families_escalation_timeliness_support.md",
-        "guides/CONCEPTUAL_OVERVIEW.md",
-        "subcore_17.020_stage_targets_outer_bounds.md"
-      ],
-      "reason": "Lockstep audit: checks registered copies, routers or pointers against their owner; the scope is the registered set."
+      "scope": "corpus"
     },
     "trace-dac-widget-order-audit": {
       "scope": "corpus"
@@ -1261,14 +1181,7 @@
       "scope": "corpus"
     },
     "chapter-s2-why-audit": {
-      "scope": "format-owned",
-      "files": [
-        "core_01.000_*.md",
-        "core_0[3-9].000_*.md",
-        "core_[1-3][0-9].000_*.md",
-        "subcore_*.md"
-      ],
-      "reason": "The section 2 standard applies only to chapter lead files and subcore files (CHAPTER-S2-WHY-01); the Preamble and Chapter Two are exempt."
+      "scope": "corpus"
     },
     "ch10-duplication-audit": {
       "scope": "format-owned",

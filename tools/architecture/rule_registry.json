@@ -455,14 +455,14 @@
     {
       "id": "OWNER-OPENING-01",
       "legacy_ref": "constitutional owner opening statement; NAV-IMPL-SUBFILE-01 owner sentence",
-      "summary": "Every core_* file has one visible owner line (or says it owns no rule) before its first gloss and section; every CJS/CS/CI/CF subfile has the 'This file is the <layer> implementation home for' sentence before its first section; no two files claim the same ID.",
+      "summary": "Each core and subcore file has one visible owner line (or says it owns no rule) before its first gloss and section; every CJS/CS/CI/CF subfile has the 'This file is the <layer> implementation home for' sentence before its first section; no two files claim the same ID.",
       "make_target": "owner-line-audit",
       "status": "blocking"
     },
     {
       "id": "EXAMPLES-LINK-01",
       "legacy_ref": "worked-example file links from core chapters",
-      "summary": "A core chapter registered in example_files.json links its worked-example file in its Trace widget and in a closing '*Worked examples' line directly under the footer rule, above Previous/Next; the two places agree for every core file; each example file links back; every link into an example file lands on a real anchor.",
+      "summary": "A chapter or subcore registered in example_files.json links its worked-example file in its Trace widget and in a closing '*Worked examples' line directly under the footer rule, above Previous/Next; the two places agree for every core file; each example file links back; every link into an example file lands on a real anchor.",
       "make_target": "examples-link-audit",
       "status": "blocking"
     },
@@ -539,7 +539,7 @@
     {
       "id": "NAV-HEADING-SEQUENCE-01",
       "legacy_ref": "core_* numbered sibling heading sequence",
-      "summary": "Numbered ATX headings in core_*.md grouped by parent prefix and heading level must not duplicate a sibling number; last components must be consecutive integers. A file need not start at §1.",
+      "summary": "Numbered ATX headings in core_*.md and subcore_*.md grouped by parent prefix and heading level must not duplicate a sibling number; last components must be consecutive integers. A file need not start at §1.",
       "make_target": "section-label-anchor-audit",
       "status": "blocking"
     },
@@ -567,7 +567,7 @@
     {
       "id": "CHAPTER-S2-WHY-01",
       "legacy_ref": "section 2 explains why the chapter or file exists",
-      "summary": "Every core chapter lead file (core_NN.000) and every subcore file has a ### 2. Why … section that contains a **Grounded in:** label on its own line followed by a bulleted list. The Preamble and Chapter Two (principle text) are exempt.",
+      "summary": "Every core chapter lead file (core_NN.000) and every subcore lead file has a ### 2. Why … section that contains a **Grounded in:** label on its own line followed by a bulleted list. The Preamble and Chapter Two (principle text) are exempt.",
       "make_target": "chapter-s2-why-audit",
       "status": "blocking"
     },

@@ -56,3 +56,16 @@ def split(root: Path, name: str, keyed: list[tuple[str, str, object]]):
     new = [f for k, _s, f in keyed if k not in baseline]
     stale = sorted(k for k in baseline if k not in current)
     return new, stale
+
+
+def check_messages(root: Path, name: str, messages: list[tuple[str, str, str]],
+                   *, rule: str, shrink: bool = False) -> list[str]:
+    """Gate (path, stable signature, printable diagnostic) without growing the backlog."""
+    seen = Counter()
+    keyed = [(make_key(rel, signature, seen), signature, message)
+             for rel, signature, message in messages]
+    new, stale = split(root, name, keyed)
+    if shrink and not new:
+        write(root, name, rule, [(k, s) for k, s, _ in keyed])
+        return []
+    return new + [f"{name}: resolved baseline entry {k}, run --write-baseline" for k in stale]

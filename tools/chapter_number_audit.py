@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Validate the chapter-number registry and current chapter homes.
 
-The migration introduces this audit in report-only mode. Pass --fail after the
-content migration is complete to enforce all registry/file/home invariants.
+New Trace findings and stale baseline entries block the gate. Pass --fail to
+enforce all registry, file, and home invariants, including historical findings.
 """
 from __future__ import annotations
 
 import argparse
+import audit_baseline
 import json
 import re
 import sys
@@ -48,7 +49,7 @@ def display(number: str) -> str:
     return f"{int(number[:2])}.{number[2:]}"
 
 
-def run(root: Path, fail: bool) -> int:
+def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     root = root.resolve()
     data = json.loads((root / REGISTRY).read_text())
     rows = data.get("chapters", [])
@@ -243,7 +244,8 @@ def run(root: Path, fail: bool) -> int:
 
     # D13: named core chapter/part links in Trace widgets carry the source
     # file's registry number and, where present, the linked section suffix.
-    candidates = list(root.glob("core_*.md"))
+    trace_findings = []
+    candidates = [*root.glob("core_*.md"), *root.glob("subcore_*.md")]
     for folder in PREFIX_DIR.values():
         candidates.extend((root / folder).glob("*.md"))
     for path in candidates:
@@ -256,7 +258,7 @@ def run(root: Path, fail: bool) -> int:
             body = widget.group(1)
             for line_no, line in enumerate(body.splitlines(), 1):
                 if line.startswith("- ") and len(D14_REFERENCE_RE.findall(line)) >= 4:
-                    problems.append(f"{source_rel}: Trace line {line_no} has four or more inline references; D14 requires sub-bullets")
+                    trace_findings.append((str(source_rel), line, f"{source_rel}: Trace line {line_no} has four or more inline references; D14 requires sub-bullets"))
             for link in LINK_RE.finditer(body):
                 label, target = link.groups()
                 target_path = target.split("#", 1)[0]
@@ -275,7 +277,12 @@ def run(root: Path, fail: bool) -> int:
                 expected = f"({number}{f' §{section.group(1)}' if section else ''})"
                 tail = body[link.end():]
                 if not tail.lstrip().startswith(expected):
-                    problems.append(f"{source_rel}: Trace link to {rel_target} must carry {expected}")
+                    trace_findings.append((str(source_rel), link.group(0) + expected, f"{source_rel}: Trace link to {rel_target} must carry {expected}"))
+    # The migration report remains complete. New Trace regressions fail even
+    # in report mode, while --fail still covers all historical problems.
+    trace_errors = audit_baseline.check_messages(root, "chapter_trace", trace_findings, rule="CHAPTER-NUMBER-01", shrink=shrink)
+    problems.extend(message for _, _, message in trace_findings)
+    problems.extend(error for error in trace_errors if error.startswith("chapter_trace:"))
     disk = {path.relative_to(root).as_posix() for path in (root / "definitions").glob("*.md")}
     if disk != registered:
         problems.append(f"Definition registry paths disagree with disk: {sorted(disk ^ registered)}")
@@ -284,10 +291,14 @@ def run(root: Path, fail: bool) -> int:
     expected = (data.get("expected_core_count"), data.get("expected_subcore_count"), 75)
     if (counts["CORE"], counts["SUBCORE"], corpus) != expected:
         problems.append(f"registry has {counts['CORE']} core, {counts['SUBCORE']} subcore and {corpus} corpus rows; expected {expected[0]}, {expected[1]} and {expected[2]}")
+    if trace_errors:
+        print("Trace regressions requiring attention:")
+        for message in trace_errors:
+            print(f"  {message}")
     print(f"CHAPTER-NUMBER-01: {len(rows)} registry rows; {len(problems)} findings")
     for problem in problems:
         print(f"  {problem}")
-    if fail and problems:
+    if trace_errors or (fail and problems):
         return 1
     return 0
 
@@ -296,8 +307,9 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--fail", action="store_true", help="return nonzero when findings remain")
+    parser.add_argument("--write-baseline", action="store_true")
     args = parser.parse_args()
-    return run(args.root, args.fail)
+    return run(args.root, args.fail, shrink=args.write_baseline)
 
 
 if __name__ == "__main__":

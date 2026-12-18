@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Require a visible, binding owner line in every corpus file.
 
-Rules: **OWNER-OPENING-01** (``core_*`` files), **OWNER-OPENING-02**
+Rules: **OWNER-OPENING-01** (core and subcore files), **OWNER-OPENING-02**
 (pre-section-1 chapter openings), **OWNER-OPENING-03** (``definitions/*.md``
 files), and **NAV-IMPL-SUBFILE-01** (CJS, CS, CI, and CF subfiles) in
 ``doc_architecture.md``.
 
-Core files (``core_*.md``)
+Core and subcore files
     The first lines outside a collapsed ``<details>`` widget carry one claim:
 
     * ``Chapter <N>[, Part <X> | , <band or leg>] is the constitutional owner of
@@ -45,6 +45,7 @@ Two implementation files state their role another way and are listed in
 from __future__ import annotations
 
 import argparse
+import audit_baseline
 import json
 import re
 import sys
@@ -161,7 +162,7 @@ def chapter_and_part(name: str, text: str = "") -> tuple[int | None, str | None]
     return int(m.group(1)), part.upper() if part else None
 
 
-def check_core(rel: str, text: str) -> list[str]:
+def check_core(rel: str, text: str, subcore_id: str | None = None) -> list[str]:
     name = Path(rel).name
     vis = visible_lines(text)
     stop = first_stop(vis)
@@ -188,14 +189,18 @@ def check_core(rel: str, text: str) -> list[str]:
                 "(a stray bold marker is left over, for example 'Chapter Nine**, is the ...')"
             )
         raw_head = line.split("is the constitutional owner of", 1)[0].strip()
-        if re.fullmatch(r"(?:Chapter [A-Za-z-]+|The Preamble),", strip_markup(raw_head)):
+        if re.fullmatch(r"(?:Chapter [A-Za-z-]+|Subcore [0-9]+-[A-Z]+|The Preamble),", strip_markup(raw_head)):
             findings.append(
                 f"{rel}:{number}: OWNER-OPENING-01: stray comma before 'is the constitutional owner of' "
                 "(write 'Chapter Nine is the ...' when no Part or band is named)"
             )
         plain = strip_markup(line).strip()
         chapter, part = chapter_and_part(name, text)
-        if chapter == 0:
+        if name.startswith("subcore_"):
+            head = f"Subcore {subcore_id}" if subcore_id else "Subcore"
+            if not re.match(re.escape(head) + r"(?:\s|,|$)", plain):
+                findings.append(f"{rel}:{number}: OWNER-OPENING-01: the line must start '{head}' for {name}")
+        elif chapter == 0:
             if not plain.startswith("The Preamble is the constitutional owner of"):
                 findings.append(f"{rel}:{number}: OWNER-OPENING-01: the Preamble line must start 'The Preamble is the constitutional owner of'")
         elif chapter is not None:
@@ -418,12 +423,37 @@ def check_definition(rel: str, text: str) -> list[str]:
     return []
 
 
-def audit(root: Path) -> list[str]:
+def subcore_ids(root: Path) -> dict[str, str]:
+    registry = root / "tools/architecture/chapter_numbers.json"
+    if not registry.is_file():
+        return {}
+    return {row["destination_file"]: row["display_id"][1:]
+            for row in json.loads(registry.read_text(encoding="utf-8"))["chapters"]
+            if row.get("layer") == "SUBCORE" and row.get("display_id", "").startswith("S")}
+
+
+def audit(root: Path, *, shrink: bool = False) -> list[str]:
     findings: list[str] = []
-    for rel in core_files(root):
-        findings += check_core(rel, (root / rel).read_text(encoding="utf-8"))
+    ids = subcore_ids(root)
+    added = []
     for rel in chapter_files(root):
-        findings += check_pre_s1(rel, (root / rel).read_text(encoding="utf-8"))
+        text = (root / rel).read_text(encoding="utf-8")
+        findings += check_pre_s1(rel, text)
+        if not rel.startswith(("core_", "subcore_")):
+            continue
+        subcore = rel.startswith("subcore_")
+        for message in check_core(rel, text, ids.get(rel)):
+            if subcore:
+                signature = re.sub(r"\(line \d+\)", "", message.split("OWNER-OPENING-01: ")[-1])
+                added.append((rel, signature, message))
+            else:
+                findings.append(message)
+        wrong, right = ("chapter", "Subcore") if subcore else ("subcore", "chapter")
+        for n, line in enumerate(text.splitlines(), 1):
+            prose = re.sub(r"\x60[^\x60]*\x60", "", line)
+            if re.search(rf"\bthis {wrong}\b", prose, re.I):
+                added.append((rel, line, f"{rel}:{n}: OWNER-OPENING-01: use 'this {right}' for self-reference"))
+    findings += audit_baseline.check_messages(root, "owner_parity", added, rule="OWNER-OPENING-01", shrink=shrink)
     for rel in definition_files(root):
         findings += check_definition(rel, (root / rel).read_text(encoding="utf-8"))
     claims: dict[tuple[str, str | None], list[str]] = {}
@@ -445,19 +475,19 @@ def audit(root: Path) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--write-baseline", action="store_true")
     args = parser.parse_args()
     root = args.root.resolve()
-    findings = audit(root)
+    findings = audit(root, shrink=args.write_baseline)
     if findings:
         print(f"FAIL: OWNER-LINE audit — {len(findings)} problem(s).")
         for line in findings:
             print(f"  {line}")
         return 2
     print(
-        f"PASS: owner lines — {len(core_files(root))} core files, "
-        f"{len(definition_files(root))} definition files, and "
-        f"{len(impl_files(root))} implementation files each carry one visible owner line; "
-        f"no chapter file has non-ownership text before section 1."
+        f"PASS: owner lines — {len(core_files(root))} core files, {len(subcore_ids(root))} subcores, "
+        f"{len(definition_files(root))} definition files and {len(impl_files(root))} implementation files. "
+        f"{len(audit_baseline.load(root, 'owner_parity'))} legacy findings."
     )
     return 0
 

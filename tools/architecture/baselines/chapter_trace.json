@@ -1,0 +1,1858 @@
+{
+  "rule": "CHAPTER-NUMBER-01",
+  "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
+  "entries": [
+    {
+      "key": "core_02.000_values_principles.md::ebba2b7fe257",
+      "snippet": "[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)"
+    },
+    {
+      "key": "core_02.020_interaction_interpretation.md::a1d3dd173d52",
+      "snippet": "[Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk)(2.000 §4.1)"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::28d70bf9e4fd",
+      "snippet": "[Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-ca"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::69e380f0f5d9",
+      "snippet": "[Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines)(19.000 §5)"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::902ae8b4cd93",
+      "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::a9023508f751",
+      "snippet": "[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-reso"
+    },
+    {
+      "key": "core_02.050_governance_incentive_application.md::421f52163e99",
+      "snippet": "[Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contrib"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::a1a6d7d587d7",
+      "snippet": "[Chapter Twenty-Four](core_24.000_incorporation.md)(24.000)"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::413d4faf910a",
+      "snippet": "[Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::4155d7ffd2cd",
+      "snippet": "- Downstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*); [Su"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::ea4de46543e8",
+      "snippet": "[Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)(12.000 §3."
+    },
+    {
+      "key": "core_04.030_rights_part_d.md::6a2f20ab4190",
+      "snippet": "[Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)(6.00"
+    },
+    {
+      "key": "core_04.030_rights_part_d.md::a1d3dd173d52",
+      "snippet": "[Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk)(2.000 §4.1)"
+    },
+    {
+      "key": "core_04.030_rights_part_d.md::d03c6333ae72",
+      "snippet": "- Read with: [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [§4.2 The Confidenc"
+    },
+    {
+      "key": "core_04.030_rights_part_d.md::d8e5876e2bc5",
+      "snippet": "- Read with: [Article XXIII-D](#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the s"
+    },
+    {
+      "key": "core_04.040_rights_part_e.md::6a2f20ab4190",
+      "snippet": "[Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)(6.00"
+    },
+    {
+      "key": "core_04.040_rights_part_e.md::91c7eb4391eb",
+      "snippet": "- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-re"
+    },
+    {
+      "key": "core_04.040_rights_part_e.md::c691217ded73",
+      "snippet": "[Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)(6.000 §8)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::152d38f36e72",
+      "snippet": "[Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)(2.000 §5)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::1781104e9d6c",
+      "snippet": "[Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination)("
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::1cf73930675d",
+      "snippet": "[Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards)(12.000 "
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::413d4faf910a",
+      "snippet": "[Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::413d4faf910a#2",
+      "snippet": "[Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::46b3172badcd",
+      "snippet": "- Downstream: [Subcore 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (*Automatic Integration, Review, and Conti"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::66dd2f8ab641",
+      "snippet": "[Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)(12.000 §4.1)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::8b4554b5ba17",
+      "snippet": "- Read with: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article VII-D](core_04.010_rights_part_b.md#article-vii-d-volun"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::9c2c91641838",
+      "snippet": "[Chapter Thirteen §3.3](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)(13.000 §3.3)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::a1d3dd173d52",
+      "snippet": "[Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk)(2.000 §4.1)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::a9023508f751",
+      "snippet": "[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-reso"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::a9c23f6f4071",
+      "snippet": "[Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)(13.000 §3.1)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::b4967a115a3b",
+      "snippet": "[Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks)(14.000 §7.2)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::b4967a115a3b#2",
+      "snippet": "[Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks)(14.000 §7.2)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::ca8ddef31c43",
+      "snippet": "[Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-contin"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::e45fb24268bb",
+      "snippet": "[Chapter Thirteen §3.2](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden)(13.000 §3.2)"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::f0fbdbef66eb",
+      "snippet": "- Read with: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*); [Article VII-B](core_04.010_rights_p"
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::78cc5b2529a4",
+      "snippet": "- Downstream: [Subcore 4-C §11 Rights-Floor Attainment Ledger](subcore_04.090_adoption_transition_architecture.md#11-rights-floor-attainment-ledger); [CI-4.275 "
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::8f061a966c4f",
+      "snippet": "[Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)(14.000 §"
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::921df4b8cb1e",
+      "snippet": "[Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-adoption-transition-exception-misaligned-rewards)(12.000 §4.4.2)"
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::f97bbdb12d09",
+      "snippet": "[Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)("
+    },
+    {
+      "key": "core_05.000_charters.md::0354371e4a66",
+      "snippet": "- Downstream: [§5](#5-what-system-and-institutional-charters-must-state); [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification"
+    },
+    {
+      "key": "core_18.000_assemblies.md::31af9bde8f6b",
+      "snippet": "[Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders)(23.000)"
+    },
+    {
+      "key": "core_20.000_governance.md::248441460dbe",
+      "snippet": "- Downstream: [§§ 3–7](#3-authorization-and-legitimacy-of-governing-authority) (stewardship and collective-choice requirements in this chapter); [§8](#8-continu"
+    },
+    {
+      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::5219f32fc072",
+      "snippet": "- Topic routing (primary owner): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*"
+    },
+    {
+      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::5219f32fc072#2",
+      "snippet": "- Topic routing (primary owner): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*"
+    },
+    {
+      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::e5fbdd79a299",
+      "snippet": "- Topic routing (primary owner): **CJS-R13** (*Forum staffing, shared administration, structural review, structural re…*) in **CJS-0.105 §1** (*Cross-File Routi"
+    },
+    {
+      "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::2705ff86c6ea",
+      "snippet": "- Topic routing (primary owner): **CJS-R15** (*Contest-integrity monitoring (contest-pathway integrity, not merits)*) in **CJS-0.105 §1** (*Cross-File Routing*)"
+    },
+    {
+      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::1129c139ffcb",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::83b583b9f20e",
+      "snippet": "[Chapter Seventeen §3.6 Constitutional Forums](../core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums)(17.000 §3.6)"
+    },
+    {
+      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::e5d09179b2e6",
+      "snippet": "- Upstream: [Subcore 7-B §4.2 Evaluation on Request](../subcore_07.020_public_policy_office.md#42-evaluation-on-request); [§4.3 Gap Questions](../subcore_07.020"
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::1129c139ffcb",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::13738eef009d",
+      "snippet": "[Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::475031b4144b",
+      "snippet": "[Chapter Five §5 What System and Institutional Charters Must State](../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)(5.000 §5)"
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::edcc3d6acd75",
+      "snippet": "[Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](../core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-c"
+    },
+    {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::0691cad3b530",
+      "snippet": "- Topic routing (primary owner): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routi"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::3766e41ea017",
+      "snippet": "- Downstream: **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*); **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*);"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_03.120_participation_operations.md::8cf4b7e8beef",
+      "snippet": "[Chapter Two §19 Incentive Alignment and System Capture](../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)(2.050 §19"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md::0782f84c2c33",
+      "snippet": "- Read with: **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*); **CJS-3.140 §14** (*Operational Clusters*); [CJS-3.105 Operational Cl"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::3ffaf1fbaae2",
+      "snippet": "- Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in **CJS-0.105 §1** (*Cross-File"
+    },
+    {
+      "key": "subcore_03.010_definition_structure.md::7907b2c8b5f8",
+      "snippet": "[Chapter Three §3 Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions)(3.000 §3)"
+    },
+    {
+      "key": "subcore_03.010_definition_structure.md::a14782688921",
+      "snippet": "[Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)(1.000)"
+    },
+    {
+      "key": "subcore_03.030_burden_traceability_verification.md::75b19e9454a3",
+      "snippet": "[Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions)(3.000)"
+    },
+    {
+      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::8db11b514cd3",
+      "snippet": "- Read with: [§12.8 Type N](#128-type-n-neurocognitive-and-internal-data); [§12.6 Type I](#126-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lif"
+    },
+    {
+      "key": "subcore_04.076_data_types_restricted_and_non_accessible.md::a1a6d7d587d7",
+      "snippet": "[Chapter Twenty-Four](core_24.000_incorporation.md)(24.000)"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::14995b11d5b1",
+      "snippet": "[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)(12.000 §3)"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::24b6ff0ec1ce",
+      "snippet": "[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)(16.000 §6)"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::25b9cc456636",
+      "snippet": "[Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-consti"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::52e8a160ae0f",
+      "snippet": "[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)(17.000 §3.5)"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::895876e72864",
+      "snippet": "[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)(6.000)"
+    },
+    {
+      "key": "subcore_04.080_integrity_triggers_enforcement.md::b333eccbab50",
+      "snippet": "[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)(2.050 §19)"
+    },
+    {
+      "key": "subcore_04.090_adoption_transition_architecture.md::706d0eca9a03",
+      "snippet": "[Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)(7.000)"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::0bc62140deb1",
+      "snippet": "[Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties)(2.050 §17.3)"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::7f21013f2abc",
+      "snippet": "[Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)(5.000 §6)"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::c691217ded73",
+      "snippet": "[Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)(6.000 §8)"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::c691217ded73#2",
+      "snippet": "[Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)(6.000 §8)"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::e1b2b6cc2083",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::e1b2b6cc2083#2",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::0012bd006594#4",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::453594019e4e",
+      "snippet": "[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)(20.000 §6.1)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::453594019e4e#2",
+      "snippet": "[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)(20.000 §6.1)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::6a1ce568dda7",
+      "snippet": "[Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality)(20.000 §6.2)"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::b5541121fb27",
+      "snippet": "[Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies)(18.000 §8)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::0012bd006594#4",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::5c3d4bdf462d",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::5edab6b59ba7",
+      "snippet": "[Chapter Twenty §5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction)(20.000 §5.1)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::9e3901fd578e",
+      "snippet": "[Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-mini"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::a3eb7a98f28e",
+      "snippet": "[Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship)(20.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::a3eb7a98f28e#2",
+      "snippet": "[Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship)(20.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::a3eb7a98f28e#3",
+      "snippet": "[Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship)(20.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::a3eb7a98f28e#4",
+      "snippet": "[Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship)(20.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::ca8ddef31c43",
+      "snippet": "[Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-contin"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::069c16f77fa6",
+      "snippet": "[Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism)(20.000 §3.1.4)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::34dfe8501866",
+      "snippet": "[Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests)(2.040 §1"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::b8bb02681eae",
+      "snippet": "[Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corp"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::b8bb02681eae#2",
+      "snippet": "[Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corp"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::b8bb02681eae#3",
+      "snippet": "[Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corp"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::b8bb02681eae#4",
+      "snippet": "[Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corp"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::bf6ac557d987",
+      "snippet": "[Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)(5.000 §5)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::f3a85058e5df",
+      "snippet": "[Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do)(2.050 §19.1.1)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::e1b2b6cc2083",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#5",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#6",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::28d70bf9e4fd",
+      "snippet": "[Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-ca"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::5c3d4bdf462d",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::5c3d4bdf462d#2",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::8b7a69bc62f1",
+      "snippet": "[Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal)(2.050 §17.7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#5",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#6",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::5c3d4bdf462d",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::6de6407d4b8e",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::6de6407d4b8e#2",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::cf013bc14752",
+      "snippet": "[Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay)(18.000 §10)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#5",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#6",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::b333eccbab50",
+      "snippet": "[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)(2.050 §19)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::902ae8b4cd93",
+      "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::b333eccbab50",
+      "snippet": "[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)(2.050 §19)"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::902ae8b4cd93",
+      "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
+    },
+    {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::b333eccbab50",
+      "snippet": "[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)(2.050 §19)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::06816af4bcf0",
+      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::3544776bc0f6",
+      "snippet": "[Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)(13.000 §5.1)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::55bef566fdf2",
+      "snippet": "[Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)(13.000 §4)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::7f3880de653d",
+      "snippet": "[Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)(13.000 §5.2)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::7f3880de653d#2",
+      "snippet": "[Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)(13.000 §5.2)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::c710f7551bdb",
+      "snippet": "[Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)(13.00"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::ebba2b7fe257",
+      "snippet": "[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::902ae8b4cd93",
+      "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::9582f661cf6e",
+      "snippet": "[Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)(20.000 §8)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::9582f661cf6e#2",
+      "snippet": "[Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)(20.000 §8)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::9582f661cf6e#3",
+      "snippet": "[Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)(20.000 §8)"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::e7c4821f175f",
+      "snippet": "[Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster)(2.040 §15.8)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::0012bd006594#3",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::27cb2d11bdbc",
+      "snippet": "[Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)(12.000 §4.4.2)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::27cb2d11bdbc#2",
+      "snippet": "[Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)(12.000 §4.4.2)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::4b5e5dcc9039",
+      "snippet": "[Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence)(2.050 §"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::cf013bc14752",
+      "snippet": "[Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay)(18.000 §10)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::f3a85058e5df",
+      "snippet": "[Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do)(2.050 §19.1.1)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::f3a85058e5df#2",
+      "snippet": "[Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do)(2.050 §19.1.1)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::f3a85058e5df#3",
+      "snippet": "[Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do)(2.050 §19.1.1)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::f3a85058e5df#4",
+      "snippet": "[Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do)(2.050 §19.1.1)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::f3a85058e5df#5",
+      "snippet": "[Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do)(2.050 §19.1.1)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::52e8a160ae0f",
+      "snippet": "[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)(17.000 §3.5)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::5af1f4f79fbb",
+      "snippet": "[Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation)(23.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::5af1f4f79fbb#2",
+      "snippet": "[Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation)(23.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::5af1f4f79fbb#3",
+      "snippet": "[Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation)(23.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::5af1f4f79fbb#4",
+      "snippet": "[Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation)(23.000 §5.3)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::755fd0fbab2b",
+      "snippet": "[Chapter Eighteen §6 Executives](core_18.000_assemblies.md#6-executives)(18.000 §6)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::88d062fca872",
+      "snippet": "[Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist)(7.000 §2)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::97eb939099e9",
+      "snippet": "[Chapter Eighteen §11.2 Treaties and International Agreements](core_18.000_assemblies.md#112-treaties-and-international-agreements)(18.000 §11.2)"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::98faa2b0ffe6",
+      "snippet": "[Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service)(18.000 §1"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::98faa2b0ffe6#2",
+      "snippet": "[Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service)(18.000 §1"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::98faa2b0ffe6#3",
+      "snippet": "[Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service)(18.000 §1"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::f8c294a11531",
+      "snippet": "[Chapter Eighteen §11.3 Consular Protection Abroad](core_18.000_assemblies.md#113-consular-protection-abroad)(18.000 §11.3)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::055e05696778",
+      "snippet": "[Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure)(2.010 §11)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#5",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::1e7b8e5ea32b",
+      "snippet": "[Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good)(2.010 §9.1)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::6de6407d4b8e",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::88d062fca872",
+      "snippet": "[Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist)(7.000 §2)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::f6347046fa2c",
+      "snippet": "[Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers)(18.000 §4)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::88d062fca872",
+      "snippet": "[Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist)(7.000 §2)"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::a1a740e452f6",
+      "snippet": "[Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums)(17.000 §3.4)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::055e05696778",
+      "snippet": "[Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure)(2.010 §11)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#5",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::52e8a160ae0f",
+      "snippet": "[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)(17.000 §3.5)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::88d062fca872",
+      "snippet": "[Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist)(7.000 §2)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::b5541121fb27",
+      "snippet": "[Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies)(18.000 §8)"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::f3a85058e5df",
+      "snippet": "[Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do)(2.050 §19.1.1)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::0012bd006594#2",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::071611f02f8e",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#2",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#3",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#4",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#5",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#6",
+      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::6de6407d4b8e",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::6de6407d4b8e#2",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::88d062fca872",
+      "snippet": "[Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist)(7.000 §2)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::895876e72864",
+      "snippet": "[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)(6.000)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::b4b05377f62d",
+      "snippet": "[Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)(17.000 §3.2)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::b4b05377f62d#2",
+      "snippet": "[Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)(17.000 §3.2)"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::2f0a334b462f",
+      "snippet": "[Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)(2.050 §18)"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::48e48a268d76",
+      "snippet": "[Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)(5.000 §3)"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::dfca588492d4",
+      "snippet": "[Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(17.000 §5)"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::2f0a334b462f",
+      "snippet": "[Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)(2.050 §18)"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::2f0a334b462f#2",
+      "snippet": "[Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)(2.050 §18)"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::2f0a334b462f#3",
+      "snippet": "[Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)(2.050 §18)"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::a14782688921",
+      "snippet": "[Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)(1.000)"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::0bc62140deb1",
+      "snippet": "[Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties)(2.050 §17.3)"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::1163e4227749",
+      "snippet": "[Chapter Seventeen §3.1 Sentient Forums](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums)(17.000 §3.1)"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::15b7a477ff80",
+      "snippet": "[Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes)(6.000 §10)"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::b4b05377f62d",
+      "snippet": "[Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)(17.000 §3.2)"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::e1b2b6cc2083",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::e1b2b6cc2083#2",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::0bc62140deb1",
+      "snippet": "[Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties)(2.050 §17.3)"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::24b6ff0ec1ce",
+      "snippet": "[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)(16.000 §6)"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::d9e380dce89d#2",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::e1b2b6cc2083",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::c254b8842323",
+      "snippet": "[Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy)(2.000 §6.1)"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::5e950641e610",
+      "snippet": "[Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(16.000 §5)"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::d9e380dce89d#2",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::d9e380dce89d#3",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::ea97ca706b8e",
+      "snippet": "[Chapter Two §15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action)(2.040 §15.4)"
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::baae4c5b4ac0",
+      "snippet": "[Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)(5."
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::f3aba7cc936b",
+      "snippet": "[Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)(2.050 §17)"
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::48e48a268d76",
+      "snippet": "[Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)(5.000 §3)"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::e1b2b6cc2083",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::f3aba7cc936b",
+      "snippet": "[Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)(2.050 §17)"
+    },
+    {
+      "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::ebba2b7fe257",
+      "snippet": "[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)"
+    },
+    {
+      "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::f86ab75083c9",
+      "snippet": "[Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-cap"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::161f75064b81",
+      "snippet": "[Chapter Five §9.1 Changing the Document](core_05.000_charters.md#91-changing-the-document)(5.000 §9.1)"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::a1d3dd173d52",
+      "snippet": "[Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk)(2.000 §4.1)"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::f86ab75083c9",
+      "snippet": "[Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-cap"
+    },
+    {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::3a8532002b1c",
+      "snippet": "[Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)(11.000 §3)"
+    },
+    {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::d65926c9c2e4",
+      "snippet": "[Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records)(5.000 §6.7)"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::6e6cdce6d629",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::6e6cdce6d629#2",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::6f447b3bc4c8",
+      "snippet": "[Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines)(1.000 §8)"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::93c827607e01",
+      "snippet": "[Chapter Ten](core_10.000_standing_assessment.md#chapter-ten-standing-assessment)(10.000)"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::989c6e7289fe",
+      "snippet": "[Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)(1.000 §8.2)"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::989c6e7289fe#2",
+      "snippet": "[Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)(1.000 §8.2)"
+    },
+    {
+      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::6e6cdce6d629",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::398a5f3da327",
+      "snippet": "[Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::6e6cdce6d629",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::6f447b3bc4c8",
+      "snippet": "[Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines)(1.000 §8)"
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::14995b11d5b1",
+      "snippet": "[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)(12.000 §3)"
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::3a8532002b1c",
+      "snippet": "[Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)(11.000 §3)"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::0ec8fc460308",
+      "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::0ec8fc460308#2",
+      "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::6168d0fa2a79",
+      "snippet": "[Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement)(13.000)"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::6e6cdce6d629",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::7a3ff7184894",
+      "snippet": "[Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::d9e380dce89d",
+      "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::0ec8fc460308",
+      "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::0ec8fc460308#2",
+      "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::577cf0549dc2",
+      "snippet": "[Chapter Eleven §3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness)(11.000 §3.1)"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::902ae8b4cd93",
+      "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::55bef566fdf2",
+      "snippet": "[Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)(13.000 §4)"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::7a3ff7184894",
+      "snippet": "[Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::7a3ff7184894#2",
+      "snippet": "[Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::ebba2b7fe257",
+      "snippet": "[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::f97bbdb12d09",
+      "snippet": "[Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)("
+    },
+    {
+      "key": "subcore_12.020_protective_containment_and_stasis.md::7a3ff7184894",
+      "snippet": "[Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
+    },
+    {
+      "key": "subcore_12.020_protective_containment_and_stasis.md::cce78f0a9d63",
+      "snippet": "[Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes)(13.0"
+    },
+    {
+      "key": "subcore_12.020_protective_containment_and_stasis.md::e625ffdd7b54",
+      "snippet": "[Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock)(12.000 §4.5.10)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::009078ffea9c",
+      "snippet": "[Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)(13.000 §5.3)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::6168d0fa2a79",
+      "snippet": "[Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement)(13.000)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::6168d0fa2a79#2",
+      "snippet": "[Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement)(13.000)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::75dad119a5cf",
+      "snippet": "[Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)(12.000 §3.4)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::75dad119a5cf#2",
+      "snippet": "[Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)(12.000 §3.4)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::c710f7551bdb",
+      "snippet": "[Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)(13.00"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::e5549b9a0c54",
+      "snippet": "[Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effec"
+    },
+    {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::6e6cdce6d629",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::6e6cdce6d629#2",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::52e8a160ae0f",
+      "snippet": "[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)(17.000 §3.5)"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::6e3011bf3c08",
+      "snippet": "[Chapter Seventeen §5 Timely Resolution](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discip"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::8a9ec301a004",
+      "snippet": "[Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes)(16.000 §4)"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::8a9ec301a004#2",
+      "snippet": "[Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes)(16.000 §4)"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::8a9ec301a004#3",
+      "snippet": "[Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes)(16.000 §4)"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::95902cb9a5b7",
+      "snippet": "[Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-cap"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::95902cb9a5b7#2",
+      "snippet": "[Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-cap"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::95902cb9a5b7#3",
+      "snippet": "[Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-cap"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::9e037cd0a708",
+      "snippet": "[Chapter Sixteen §4.4 Mixed Stakes and Routing Asymmetry](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry)(16.000 §4.4)"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::9e037cd0a708#2",
+      "snippet": "[Chapter Sixteen §4.4 Mixed Stakes and Routing Asymmetry](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry)(16.000 §4.4)"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::c14aec893467",
+      "snippet": "[Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-a"
+    },
+    {
+      "key": "subcore_16.010_forum_intake_default_venue.md::c14aec893467#2",
+      "snippet": "[Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-a"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::6e3011bf3c08",
+      "snippet": "[Chapter Seventeen §5 Timely Resolution](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discip"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::a1d602728f38",
+      "snippet": "[Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(16.000 §5)"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::a1d602728f38#2",
+      "snippet": "[Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(16.000 §5)"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::a1d602728f38#3",
+      "snippet": "[Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(16.000 §5)"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::d3169fd38979",
+      "snippet": "[Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-ad"
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::e1b2b6cc2083",
+      "snippet": "[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)(6.000 "
+    },
+    {
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::f7338136e4d2",
+      "snippet": "[Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-su"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::06816af4bcf0",
+      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::6de6407d4b8e",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::6de6407d4b8e#2",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::6de6407d4b8e#3",
+      "snippet": "[Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide)(18.000 §3)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::7fa66307f1a3",
+      "snippet": "[Chapter Eighteen §9 Limits on Every Assembly](core_18.000_assemblies.md#9-limits-on-every-assembly)(18.000 §9)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::9b43f3df88c4",
+      "snippet": "[Chapter Eighteen §5 How Assemblies Decide](core_18.000_assemblies.md#5-how-assemblies-decide)(18.000 §5)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::e9e5cfa37a5c",
+      "snippet": "[Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness)(2.000 §3.1)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::f6347046fa2c",
+      "snippet": "[Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers)(18.000 §4)"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::f6347046fa2c#2",
+      "snippet": "[Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers)(18.000 §4)"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::1a8cc3b5d832",
+      "snippet": "[Chapter Nineteen §2 Why Enforcement Exists](core_19.000_enforcement.md#2-why-enforcement-exists)(19.000 §2)"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::88e9b691a5b4",
+      "snippet": "[Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement)(19.000 §8)"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::88e9b691a5b4#2",
+      "snippet": "[Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement)(19.000 §8)"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::895876e72864",
+      "snippet": "[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)(6.000)"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::c710f7551bdb",
+      "snippet": "[Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)(13.00"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::e6d8662837a6",
+      "snippet": "[Chapter Nineteen §3 What Must Be Carried Out, and From When](core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when)(19.000 §3)"
+    },
+    {
+      "key": "subcore_19.020_special_enforcement_procedure.md::7f3880de653d",
+      "snippet": "[Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)(13.000 §5.2)"
+    },
+    {
+      "key": "subcore_19.020_special_enforcement_procedure.md::88e9b691a5b4",
+      "snippet": "[Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement)(19.000 §8)"
+    },
+    {
+      "key": "subcore_19.020_special_enforcement_procedure.md::f97bbdb12d09",
+      "snippet": "[Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)("
+    },
+    {
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::06816af4bcf0",
+      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+    },
+    {
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::1bbb7a940679",
+      "snippet": "[Chapter Nineteen §6 Refusal, Stalling, and Evasion](core_19.000_enforcement.md#6-refusal-stalling-and-evasion)(19.000 §6)"
+    },
+    {
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::66dd2f8ab641",
+      "snippet": "[Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)(12.000 §4.1)"
+    },
+    {
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::a9c23f6f4071",
+      "snippet": "[Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)(13.000 §3.1)"
+    },
+    {
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::dc213c2aa230",
+      "snippet": "[Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment)(12.000 §4.1)"
+    },
+    {
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::e5549b9a0c54",
+      "snippet": "[Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effec"
+    },
+    {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::06816af4bcf0",
+      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+    },
+    {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::06816af4bcf0#2",
+      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+    },
+    {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::2f2a7f7a85c3",
+      "snippet": "[Chapter Thirteen §§3.1–3.3](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)(13.000 §3.1)"
+    },
+    {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::c710f7551bdb",
+      "snippet": "[Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)(13.00"
+    },
+    {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::ca8ddef31c43",
+      "snippet": "[Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-contin"
+    },
+    {
+      "key": "subcore_20.010_governance_disclosure.md::e8673292ae02",
+      "snippet": "[Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000)"
+    },
+    {
+      "key": "subcore_20.010_governance_disclosure.md::e8673292ae02#2",
+      "snippet": "[Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000)"
+    },
+    {
+      "key": "subcore_20.010_governance_disclosure.md::f3aba7cc936b",
+      "snippet": "[Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)(2.050 §17)"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::9e3901fd578e",
+      "snippet": "[Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-mini"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::9e3901fd578e#2",
+      "snippet": "[Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-mini"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::b6bb238061d7",
+      "snippet": "[Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)(20.000 §3.2.4)"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::b6bb238061d7#2",
+      "snippet": "[Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)(20.000 §3.2.4)"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::b6bb238061d7#3",
+      "snippet": "[Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)(20.000 §3.2.4)"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::b6bb238061d7#4",
+      "snippet": "[Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)(20.000 §3.2.4)"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::b6bb238061d7#5",
+      "snippet": "[Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)(20.000 §3.2.4)"
+    },
+    {
+      "key": "subcore_20.020_selection_funding.md::b6bb238061d7#6",
+      "snippet": "[Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)(20.000 §3.2.4)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::453594019e4e",
+      "snippet": "[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)(20.000 §6.1)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::453594019e4e#2",
+      "snippet": "[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)(20.000 §6.1)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::453594019e4e#3",
+      "snippet": "[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)(20.000 §6.1)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::66dd2f8ab641",
+      "snippet": "[Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)(12.000 §4.1)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::6a1ce568dda7",
+      "snippet": "[Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality)(20.000 §6.2)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::6e6cdce6d629",
+      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::8fccb2a4a2f9",
+      "snippet": "[Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::8fccb2a4a2f9#2",
+      "snippet": "[Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::ebba2b7fe257",
+      "snippet": "[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::9e3901fd578e",
+      "snippet": "[Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-mini"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::d8c294642eb3",
+      "snippet": "[Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use)(20.000 §3.1.2)"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::d8c294642eb3#2",
+      "snippet": "[Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use)(20.000 §3.1.2)"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::d8c294642eb3#3",
+      "snippet": "[Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use)(20.000 §3.1.2)"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::d8c294642eb3#4",
+      "snippet": "[Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use)(20.000 §3.1.2)"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::d8c294642eb3#5",
+      "snippet": "[Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use)(20.000 §3.1.2)"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::fadf2a185eac",
+      "snippet": "[Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::27df38b7ee74",
+      "snippet": "[Chapter Twenty §3.2.5 Forum Appointment Independence Requirement](core_20.000_governance.md#325-forum-appointment-independence-requirement)(20.000 §3.2.5)"
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::902ae8b4cd93",
+      "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::dc6282b6e9f8",
+      "snippet": "[Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribut"
+    },
+    {
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::dc6282b6e9f8#2",
+      "snippet": "[Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribut"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::453594019e4e",
+      "snippet": "[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)(20.000 §6.1)"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::6a1ce568dda7",
+      "snippet": "[Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality)(20.000 §6.2)"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::6a1ce568dda7#2",
+      "snippet": "[Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality)(20.000 §6.2)"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::8fccb2a4a2f9",
+      "snippet": "[Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::8fccb2a4a2f9#2",
+      "snippet": "[Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::8fccb2a4a2f9#3",
+      "snippet": "[Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-"
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::bf6ac557d987",
+      "snippet": "[Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)(5.000 §5)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::0012bd006594",
+      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::28d70bf9e4fd",
+      "snippet": "[Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-ca"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::5a22ae8aa908",
+      "snippet": "[Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body)(16.000 §6."
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::5c3d4bdf462d",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::5c3d4bdf462d#2",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::5c3d4bdf462d#3",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::5c3d4bdf462d#4",
+      "snippet": "[Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)(2.040 §15.7)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::902ae8b4cd93",
+      "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::9582f661cf6e",
+      "snippet": "[Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)(20.000 §8)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::9582f661cf6e#2",
+      "snippet": "[Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)(20.000 §8)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::9582f661cf6e#3",
+      "snippet": "[Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)(20.000 §8)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::9582f661cf6e#4",
+      "snippet": "[Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)(20.000 §8)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::a9023508f751",
+      "snippet": "[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-reso"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::a9023508f751#2",
+      "snippet": "[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-reso"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::e7c4821f175f",
+      "snippet": "[Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster)(2.040 §15.8)"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::e9cd01ff2b09",
+      "snippet": "[Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development)(2.040 §15.2)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::02947243fe5e",
+      "snippet": "[Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)(21.000)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::03783a52a484",
+      "snippet": "[Chapter Twenty-One §6 Protective Steps While a Change Is in Doubt](core_21.000_non_regression.md#6-protective-steps-while-a-change-is-in-doubt)(21.000 §6)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::70ace8f30314",
+      "snippet": "[Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::a14782688921",
+      "snippet": "[Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)(1.000)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::b56c16124240",
+      "snippet": "[Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor)(21.000 §3)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::b56c16124240#2",
+      "snippet": "[Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor)(21.000 §3)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::b56c16124240#3",
+      "snippet": "[Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor)(21.000 §3)"
+    }
+  ]
+}
