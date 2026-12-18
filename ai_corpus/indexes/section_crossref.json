@@ -1,12 +1,12 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-18T11:09:27+00:00",
+  "generated_at": "2026-12-18T11:24:37+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"sources": "[file_index, anchor, header]", "targets": "[file_index, anchor]", "edges": "[source_index, target_index, count]"},
-  "edge_count": 30574,
+  "edge_count": 30575,
   "files": [
     "core_00.000_preamble.md",
     "core_01.000_constitutional_map.md",
@@ -24814,6 +24814,7 @@
     [1274,951,2],
     [1274,109,1],
     [1274,590,3],
+    [1274,2098,1],
     [1274,640,1],
     [1275,1107,4],
     [1275,1588,1],
