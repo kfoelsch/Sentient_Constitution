@@ -211,7 +211,7 @@ Non-lethal force is preferred to force that risks injury, and indirect force is 
 - **Sentients that are not biological:** for a sentient that runs on a digital or other non-biological substrate, the same force levels apply in the same order and under the same limits, read this way:
   1. **Containment:** isolating the sentient so they cannot act on others, while communication continues.
   2. **Indirect means:** cutting their outside access, such as network connections, actuators, and accounts.
-  3. **Non-lethal direct means:** pausing their execution with their full state preserved.
+  3. **Non-lethal direct means:** pausing the sentient's activity while preserving their full state so they can resume from the same point.
   4. **Force that risks injury:** forced modification or partial rollback, only to stop serious harm to others, and only after a complete copy of their prior state is preserved ([Article VI-B, change while status is contested](core_04.010_rights_part_b.md#vi-b-change-while-contested)).
   5. **Force that risks death:** irreversible deletion or destruction, only under the same imminent-threat rule as force level 5 above.
 
