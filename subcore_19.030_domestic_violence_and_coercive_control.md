@@ -156,7 +156,7 @@ When credible risk of domestic violence or coercive control is shown, protective
 - **No forced mediation or reconciliation:** No forum, institution, or enforcer may require a sentient alleging domestic violence or coercive control to enter mediation, joint counseling, or direct confrontation with the party posing the risk.
 - **Safe exit and dependency unblocking:** Protective enforcement must protect:
   - the harmed sentient's survival essentials (**Article III-A** (*Survival*)) and occupancy continuity;
-  - independent access to their own credentials, devices, and **Type Y** / **Type I** data (**Subcore 4-A** (*Data Types*)); and
+  - independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data ([Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*)); and
   - household essentials during any asset freeze under [Subcore 19-A §4](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure) (*Money, Assets, and Seizure*).
 - **Evidence preservation:** Extenuating-circumstance deletion or shared-account controls must never be used to destroy evidence of domestic violence, threats, or coercive control, consistent with [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
 
