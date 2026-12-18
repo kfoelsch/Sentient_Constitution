@@ -1,0 +1,247 @@
+<a id="subcore-2-a-process-monitoring-and-statistical-process-control"></a>
+# SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 2-A** under Chapter Two (*Values and Principles*).
+>
+> **Upstream:** [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
+> **Downstream:** [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity); [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control); [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns).
+
+</details>
+
+<br>
+
+---
+
+Subcore 2-A is the constitutional owner of the **general rules for process monitoring and statistical process control**. Other parts of this Constitution apply these rules to their own processes and may add to them, never subtract from them.
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
+- Read with: [Subcore 8-A §7.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials) (*the risk line*); [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
+
+</details>
+
+<br>
+
+*In plain terms: the more harm a process can do to others, the more closely its results must be watched over time, and the more carefully any change in them must be explained and fixed. Risk is measured in Lifespan Equivalent Units, and the depth of watching follows the same five classes, from P to A, that already set how strictly other duties apply.*
+
+**Purpose:** This Subcore makes the learning that [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) requires measurable. It says which processes must be watched over time, how closely, and what follows when their results change.
+
+**Role:** This Subcore sets the floor for every Operating Party. It creates no new power to restrict, inspect, or punish anyone. A monitoring result is a reason to look and to fix, not a finding against anyone.
+
+**Subcore scope:** These rules apply to every **process**, meaning a repeated way of doing a task whose results can be counted or measured over time, run by a System or Institution of Class L or higher under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*) or [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items) (*Institution Class and Evaluation Items*). A Class P Operating Party keeps only the records of its own operations that ordinary care needs, and every Constitutional Constraint still binds it.
+
+<a id="2-why-variation-is-watched"></a>
+### 2. Why Variation Is Watched
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
+- Read with: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
+
+</details>
+
+<br>
+
+*In plain terms: every way of working produces some ups and downs. Treating each one as a crisis makes things worse, and ignoring a real change lets harm grow. Watching results over time tells the two apart.*
+
+Results vary for two different reasons, and each calls for a different response:
+
+- **Common-cause variation:** the ordinary ups and downs that a steady way of working produces. Only those who set the way of working, through its staffing, funding, design, or rules, can change it.
+- **Special-cause variation:** a change that stands out from that pattern and has a specific cause that can be found and fixed.
+
+A process can be steady and still cause too much harm. So each reading asks two questions: whether the process is **in control** (only common-cause variation) and whether it is **in tolerance** (its results stay within the range its governing authority accepts).
+
+**Grounded in:**
+
+- Preamble: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) (**oversight** and **accountability** legs) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Continuity**).
+- Principles: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) and [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
+- Chapter Four (*Foundational Rights*): [**Article XX**](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+
+<a id="3-measuring-a-processs-risk"></a>
+### 3. Measuring a Process's Risk
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
+- Read with: [Subcore 7-E §4.2 How It Assesses Risk](subcore_07.050_public_risk_office.md#42-how-it-assesses-risk).
+
+</details>
+
+<br>
+
+*In plain terms: each process's risk is stated as the harm it can be expected to do to others per year, in Lifespan Equivalent Units, using the same method as everywhere else in this Constitution.*
+
+Each Operating Party assesses the risk of each of its processes on these terms:
+
+- **The measure:** the process's **yearly LEQU at risk**, measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) provides for a process: for each way the process can fail or cause harm, how likely that is per year, times how many it would reach, times the LEQU each would lose, added across the ways it can fail.
+- **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+- **What does not count:** a risk that falls only on the sentient who chose it, and a risk disclosed to and accepted by those who bear it and managed with care, as **Subcore 10-D** provides.
+- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials) (*Risk line*), the higher class applies until better data show otherwise.
+- **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
+- **No force from a number:** the assessment sets class and monitoring duties only. It authorizes no restraint of any sentient and is not a Standing Record entry.
+
+<a id="4-monitoring-class"></a>
+### 4. Monitoring Class
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-A §7.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials).
+- Read with: [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity).
+
+</details>
+
+<br>
+
+*In plain terms: each process is watched at the class its own risk would earn, but never above the class of the body that runs it. A hospital's surgery is watched closely; its parking lot is not.*
+
+Each process has a **monitoring class**, set as follows:
+
+- **Process class:** apply the class tests of [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials), including its risk line, to the process alone, as if it were a System of its own.
+- **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
+- **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
+- **Splitting:** dividing a process into parts so that no part reaches a higher class is a scope-and-boundary evasion under [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns). The parts are classed together.
+- **Reassessed:** the monitoring class is reassessed at each certification and whenever the process, its reach, or its risk changes materially.
+
+<a id="5-what-each-class-requires"></a>
+### 5. What Each Class Requires
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity).
+- Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (17.000 §5) (*Review cadence*).
+
+</details>
+
+<br>
+
+*In plain terms: the higher the class, the more is required. Each class includes everything the classes below it require.*
+
+The duties are cumulative. Each class carries every duty of the classes below it:
+
+- **Class P:** no monitoring duty under this Subcore. Records of the process that ordinary care needs are kept.
+- **Class L:**
+  - **Count:** keep comparable counts of the process's results and harms over time, under §7 (*Comparable Measures and Guardrails*).
+  - **Review:** look at the counts in time order, on run charts, at each certification and audit, and investigate a sustained rise in harm.
+- **Class C:**
+  - **Signal rules:** keep run charts with published rules for what counts as a signal, such as a run of results on one side of the center line or a sustained trend.
+  - **Investigate and fix:** investigate each signal, record its cause and fix, name who carries out the fix and by when, and check whether the fix worked.
+  - **Publish:** publish a summary of signals, causes, and fixes with each certification.
+- **Class B:**
+  - **Control charts:** keep control charts with stated control limits, stating how the limits were calculated, which signals warrant investigation, and the confidence a finding needs.
+  - **Tolerance:** publish the tolerance for each measure and report, with each reading, whether the process is in control and whether it is in tolerance (§6 *Reading the Measures*).
+  - **Capability:** report how much of the process's output falls within tolerance.
+  - **Verified:** the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) verifies the method at each certification.
+- **Class A:**
+  - **Sensitive detection:** add methods that detect small, sustained shifts early, such as cumulative-sum or weighted moving-average charts.
+  - **As results arrive:** monitor as often as new results arrive, not only at review dates.
+  - **Verified figures:** the Public Audit Office verifies the method and the figures at each certification and audit.
+  - **Toward six sigma:** tolerances tighten as the process improves, with the long-term aim of about 3.4 results out of tolerance per million wherever the process can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a failure under this Subcore.
+
+**Rare and catastrophic events:** control charts cannot see events that are too rare to chart. Where §3 (*Measuring a Process's Risk*) finds a realistic irreversible or catastrophic outcome, at any class from L upward:
+
+- **Precursors:** track near misses and early warning signs of that outcome, and chart them where the data support it.
+- **Every event:** review every such event and every serious near miss on its own, without waiting for a statistical signal.
+- **At least Class B methods:** apply the Class B duties to the precursors, whatever the process's monitoring class.
+
+**Cadence:** reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*). They are floors: an Operating Party may watch more closely and more often, and never less.
+
+<a id="6-reading-the-measures"></a>
+### 6. Reading the Measures
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
+- Read with: [Subcore 20-G §10.2 Reading the Measures](subcore_20.070_public_function_handover.md#102-reading-the-measures).
+
+</details>
+
+<br>
+
+*In plain terms: leave ordinary ups and downs alone, fix what a signal points to, and send problems built into the system to those who built it.*
+
+Each reading leads to one of these responses:
+
+- **Ordinary variation:** results within the control limits, with no signal, need no action on their own. Reacting to each as if it were a signal makes the process worse.
+- **Special-cause signal:** the Operating Party investigates, finds the cause, fixes it, and publishes the cause and fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle, or sooner where the domain rule or the harm requires.
+- **In control but out of tolerance:** the process is steady, but it causes too much harm or too many failures. Nothing went wrong in any one period: the way the process is staffed, funded, designed, or run produces the result. The fix goes to the Operating Party's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
+
+**When it becomes a forum matter:** monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:
+
+- **Out of tolerance:** the process is in control but out of tolerance at the stated confidence;
+- **Uncorrected:** the cause and fix of a special-cause signal are not published in time;
+- **Recurring:** a special-cause signal for the same process returns within one funding cycle after its fix was published; or
+- **Not monitored:** the monitoring this Subcore requires for the process's class is missing or misreported.
+
+The forum finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Where the problem is capacity, the claim is heard outside the starved body under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+
+<a id="7-comparable-measures-and-guardrails"></a>
+### 7. Comparable Measures and Guardrails
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2) (*Must not*).
+- Read with: [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity).
+
+</details>
+
+<br>
+
+*In plain terms: count honestly, compare like with like, and never let a chart stand in for a reviewer's judgment or a required review.*
+
+**How to count:** every measure under this Subcore must:
+
+- define the starting event, the population, and the follow-up period;
+- report both counts and rates, and compare results over equivalent periods at risk;
+- compare like with like, keeping different kinds of activity on separate charts;
+- distinguish individual sentients from repeated contacts; and
+- show missing outcomes separately. Silence, fewer reports, and closed cases do not by themselves show that harm has fallen.
+
+**Guardrails:** these hold at every class:
+
+- **What a reading proves:**
+  - **A signal is not a violation:** a statistical signal proves no violation by anyone. Whether a violation occurred is for a forum.
+  - **Stable is not acceptable:** a process in control can still cause unacceptable harm. Sustained harm is examined even within the control limits.
+  - **No blame or ranking of individuals:** no measure under this Subcore is used to rank, reward, or blame individual staff. Individual accountability runs through its own procedures.
+- **Thin data and required reviews:**
+  - **Thin data:** where results are too few or too inconsistent for a finding, the Operating Party says so and examines individual cases and near misses directly. Until it has enough data of its own, it may read its figures against comparable processes elsewhere.
+  - **No delay:** no statistical test delays or displaces a required investigation, review, or evaluation.
+- **Honest publication:**
+  - **No gaming:** tolerances are not set, measures not chosen, and data not grouped to make results look better than they are. Doing so fails [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (*Must not*).
+  - **Privacy:** measures are published as non-identifying totals. Detail that could identify a sentient or reveal a protected location is combined or withheld.
+  - **Understandable:** published results are presented in a form affected sentients can understand, under [**Article XX**](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+
+<a id="8-domain-applications"></a>
+### 8. Domain Applications
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: §1 (*Purpose, Role, and Scope*).
+
+</details>
+
+<br>
+
+*In plain terms: some parts of this Constitution apply these rules to particular work and add rules of their own.*
+
+These provisions apply this Subcore to particular processes and add to it:
+
+- **Enforcement:**
+  - **Procedure:** [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control);
+  - **Special enforcement:** [Subcore 19-A §3.5.3](subcore_19.010_special_enforcement.md#353-statistical-process-control-and-independent-checks) (*Statistical Process Control and Independent Checks*), which applies it; and
+  - **Domestic enforcement:** [Subcore 19-C §5.3.3](subcore_19.030_domestic_violence_and_coercive_control.md#533-statistical-process-control-and-correction) (*Statistical Process Control and Correction*), which applies it.
+- **Handovers of public functions:** [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns).
+- **Safety statistics:** [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics).
+
+A domain rule may require more than this Subcore and may set its own measures, tolerances, and clocks. It may not require less.
+
+---
+
+**Previous file:** [core_02.050_governance_incentive_application.md](core_02.050_governance_incentive_application.md)
+
+**Next file:** [core_03.000_definitions_home.md](core_03.000_definitions_home.md)

@@ -149,7 +149,8 @@ The office verifies these figures:
   - **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay);
   - **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Subcore 7-N §4 Public Pay Schedule](subcore_07.140_public_compensation_office.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
 - **Certification and disclosures:**
-  - **Certification and readiness figures,** where a forum or an affected sentient challenges them; and
+  - **Certification and readiness figures,** where a forum or an affected sentient challenges them;
+  - **Process monitoring:** the statistical method of each Class B process, and the method and figures of each Class A process, under [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires); and
   - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
 
 Implementation text may add figures to the list. It may not remove one.

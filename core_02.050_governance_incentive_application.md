@@ -1474,4 +1474,4 @@ All foundational principles in this chapter must:
 
 **Previous file:** [core_02.040_stewardship_capacity_principles.md](core_02.040_stewardship_capacity_principles.md)
 
-**Next file:** [core_03.000_definitions_home.md](core_03.000_definitions_home.md)
+**Next file:** [subcore_02.010_process_monitoring_statistical_process_control.md](subcore_02.010_process_monitoring_statistical_process_control.md)

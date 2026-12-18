@@ -22,6 +22,7 @@ CORE_CHAIN = (
     "core_02.030_constitutional_interpretation.md",
     "core_02.040_stewardship_capacity_principles.md",
     "core_02.050_governance_incentive_application.md",
+    "subcore_02.010_process_monitoring_statistical_process_control.md",
     "core_03.000_definitions_home.md",
     "subcore_03.010_definition_structure.md",
     "subcore_03.020_definition_integrity.md",

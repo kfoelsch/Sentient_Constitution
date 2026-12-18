@@ -1007,6 +1007,6 @@ See **Anti-Segmentation Principle**.
 
 ---
 
-**Previous file:** [core_02.050_governance_incentive_application.md](core_02.050_governance_incentive_application.md)
+**Previous file:** [subcore_02.010_process_monitoring_statistical_process_control.md](subcore_02.010_process_monitoring_statistical_process_control.md)
 
 **Next file:** [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md)

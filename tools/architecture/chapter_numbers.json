@@ -175,6 +175,20 @@
       "apex_id": "Def.C^"
     },
     {
+      "old_id": "Subcore 2-A (new)",
+      "original_file": "subcore_02.010_process_monitoring_statistical_process_control.md",
+      "machine_id": "SUB-02010",
+      "display_id": "S2-A",
+      "layer": "SUBCORE",
+      "core_home": "02",
+      "title": "S2-A",
+      "destination_file": "subcore_02.010_process_monitoring_statistical_process_control.md",
+      "status": "active",
+      "machine_number": "02010",
+      "layer_digit": "0",
+      "ordinal_name": "S2-A"
+    },
+    {
       "old_id": "Chapter 2",
       "original_file": "core_02_definition_structure.md",
       "machine_id": "SUB-03010",
