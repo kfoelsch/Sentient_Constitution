@@ -70,7 +70,7 @@
 - general enforcement under **Chapter Nineteen** (*Enforcement*) and special enforcement under **Subcore 19-A** (*Special Enforcement*); and
 - institutional crisis routing under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
 
-**Scope:** This file applies wherever physical violence, credible threat of violence, or relational coercive control occurs inside an intimate, family, household, care, or close-dependency relationship — regardless of whether the parties hold a formal marriage, tenancy, guardianship, or contract label, and regardless of substrate under [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+**Subcore scope:** The right to request protection applies as soon as a sentient seeks help. This file covers threats, physical violence, and relational coercive control inside an intimate, family, household, care, or close-dependency relationship — regardless of whether the parties hold a formal marriage, tenancy, guardianship, or contract label, and regardless of substrate under [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 ### 2. Why Domestic Violence and Coercive Control Need a Dedicated Floor
 <details>
@@ -128,7 +128,26 @@ Forums handling domestic violence and coercive control evaluate patterns as a wh
 
 <br>
 
-*In plain terms: when someone is in danger at home, protection cannot wait for a long hearing. Enforcers can separate the abuser from the harmed sentient right away, protect housing and money needed to live, and keep evidence from being wiped.*
+*In plain terms: you can ask for help leaving safely without first proving abuse. A forum can also act quickly to keep someone away from you when the evidence shows imminent risk.*
+
+#### 4.1 Right to Request Protection
+
+Any sentient who believes they face domestic violence or coercive control has the right to immediate help reaching safety. They may ask the [Domestic Enforcement Office (DEO)](#5-enforcement-escalation-and-institutional-routing) directly or through a trusted sentient, forum, or crisis service.
+
+- **Help on request:** the DEO must respond immediately. It cannot require corroboration, a formal complaint, an investigation, or a binding order. Help remains available while an investigation is pending.
+- **Choice:** the sentient may accept, decline, or stop any part of the assistance. They need not agree to mediation, confront anyone, or participate in an investigation to receive help.
+- **Limits:** the request creates no presumption of wrongdoing. Voluntary assistance requires no Enforcement Record. The request alone authorizes no entry without permission, seizure, force, or restriction on another sentient.
+
+#### 4.2 Protective Escort and Safe Relocation
+
+The DEO arranges the following with the sentient's consent:
+
+- **Safe passage:** provide an escort and transport to a safe place the sentient chooses where available. If that place is unavailable or unsafe, help them choose an accessible alternative. For a digital sentient, arrange safe relocation with continuity preserved under [Article XXV-A Movement and Relocation](core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation).
+- **Dependents:** help dependent sentients reach safety, respecting their own rights and applicable custody safeguards. Seek an emergency forum decision if a custody dispute prevents safe departure.
+- **Essentials:** help retrieve medication, identification, communication devices, credentials, and other essentials when safe. If retrieval would delay escape or expose anyone to danger, arrange safe retrieval later or help obtain replacements.
+- **Continued support:** connect the sentient to shelter, emergency resources, representation, and care, including throughout any investigation. Protect the request, communications, route, and destination under [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety).
+
+#### 4.3 Protective Orders and Other Safeguards
 
 When credible risk of domestic violence or coercive control is shown, protective enforcement applies these floors:
 
@@ -137,7 +156,7 @@ When credible risk of domestic violence or coercive control is shown, protective
 - **No forced mediation or reconciliation:** No forum, institution, or enforcer may require a sentient alleging domestic violence or coercive control to enter mediation, joint counseling, or direct confrontation with the party posing the risk.
 - **Safe exit and dependency unblocking:** Protective enforcement must protect:
   - the harmed sentient's survival essentials (**Article III-A** (*Survival*)) and occupancy continuity;
-  - independent access to their own credentials, devices, and **Type Y** / **Type I** data (**Subcore 4-A** (*Data Types*)); and
+  - independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data ([Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*)); and
   - household essentials during any asset freeze under [Subcore 19-A §4](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure) (*Money, Assets, and Seizure*).
 - **Evidence preservation:** Extenuating-circumstance deletion or shared-account controls must never be used to destroy evidence of domestic violence, threats, or coercive control, consistent with [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
 
@@ -152,13 +171,80 @@ When credible risk of domestic violence or coercive control is shown, protective
 
 <br>
 
-*In plain terms: protective orders must be carried out on time and without excuses. Where violence is foreseeable, special enforcement rules apply so intervention stays safe and leaves as little trauma as possible.*
+*In plain terms: you can reach a separate domestic enforcement team directly. It helps you leave safely and carries out protective orders. If someone on the team is implicated, an outside team takes over.*
+
+#### 5.1 Domestic Enforcement Office
+
+Each adopter must provide a **Domestic Enforcement Office (DEO)** to respond to domestic violence and coercive control, arrange voluntary protection under [§4.2 Protective Escort and Safe Relocation](#42-protective-escort-and-safe-relocation), and carry out domestic protective orders.
+
+- **Direct access:** publish confidential ways to reach the DEO and its external backup at all times, including without contacting ordinary enforcement. Agree on a safe way to communicate before sending messages or making return calls.
+- **Independent operation:** the DEO controls its own dispatch and case information under [Subcore 6-A §6.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#63-separation-of-enforcement-offices). A qualified regional DEO may serve several adopters under the same safeguards.
+- **Authority:** the DEO retains responsibility for domestic cases even when special enforcement rules apply. Only bodies lawfully authorized and trained to use force may do so under [Subcore 19-B §4.1 Who May Use Force](subcore_19.020_special_enforcement_procedure.md#41-who-may-use-force). Where outside assistance is needed, arrange it through an unconflicted body.
+
+#### 5.2 Carrying Out Protective Orders
 
 Carrying out protective binding orders connects general enforcement, special enforcement, and institutional support:
 
 - **Timely enforcement without stalling:** Protective separation orders, emergency support directives, and dependency-unblocking orders are [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*). Refusal, selective non-enforcement, or stalling by an enforcer or institution is reviewable non-performance under **Chapter Nineteen §6** (*Refusal, Stalling, and Evasion*).
 - **Routing foreseeable violence to special enforcement:** Any enforcement step where physical violence is reasonably foreseeable routes to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*), applying de-escalation first, minimal trauma, and force only as a last resort.
 - **Coordinated institutional and survivor safeguards:** Institutional intake, crisis hotlines, shelter, and asymmetry review operate under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*), and broader survivor privacy, safety, and trauma-informed participation floors apply in full under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
+
+#### 5.3 Ongoing Evaluation of Domestic Enforcement
+
+The Domestic Enforcement Office (DEO) must continually evaluate what happens to sentients during and after contact and whether its training and interventions improve safety. Evaluation starts with the first request or contact, including cases where help was delayed, declined, or never delivered. It continues across case closure without waiting for a complaint or a pattern of failure.
+
+##### 5.3.1 Safety and Wellbeing After Contact
+
+The DEO examines outcomes for everyone it contacts, including sentients who sought help and those subject to protective orders.
+
+- **Deaths and violence:** count known deaths from all causes, injuries, threats, and violence during and after contact. Distinguish new, repeated, and escalating harm, including coercive control and retaliation for seeking help. Record uncertainty about causes. Timing alone does not establish that the DEO caused or prevented harm.
+- **Wellbeing:** assess [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) over time, including physical and psychological safety, control over daily decisions, stable housing, access to care and essentials, and the safety of dependents. Include what sentients voluntarily report about their own safety and ability to act.
+- **Access and delay:** measure unanswered and abandoned requests, refusals, and time from request to safe contact, arrival of help, and actual protection. Identify where delays or failed transfers left a sentient exposed.
+- **Harm during intervention:** examine injuries, escalation, disrupted care, loss of housing, and other harms the response may have caused or worsened. Include confidentiality failures, unsafe messages, unauthorized access, and near misses, even when no physical injury followed.
+
+##### 5.3.2 Training and Enforcement Measures
+
+The DEO checks how personnel use their skills and whether each measure keeps sentients safe.
+
+- **Training in practice:** apply [Subcore 19-B §5.2 Training Evaluation](subcore_19.020_special_enforcement_procedure.md#52-training-evaluation) to routine practice. Compare performance before and after training and check whether skills last. Test recognition of coercive control, safe communication, de-escalation, and the ability to bypass an implicated office.
+- **Effect of each measure:** compare outcomes for similar starting risks and circumstances. Check whether escorts led to safe arrival, separation orders reduced further contact and violence, and support restored access to essentials. Explain where differences in risk, reporting, or available support limit conclusions about effectiveness.
+- **Unequal outcomes:** examine whether access, delays, harm, or benefits differ across groups and service areas, including for sentients who depend on others for care or communication. Examine cases involving enforcement personnel separately where confidentiality permits.
+
+##### 5.3.3 Statistical Process Control and Correction
+
+The DEO compares results over time and checks whether changes address the causes of harm.
+
+- **Comparable measures:** define the starting event, follow-up periods, and population for each measure. Report both counts and rates. Distinguish individual sentients from repeated contacts and compare outcomes over equivalent periods at risk. Show missing outcomes separately. Silence, fewer reports, and case closure alone do not establish safety.
+- **Variation over time:** use [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control) where data support it. Examine sustained harm even within control limits. Where events are rare or data are sparse, examine cases and near misses directly.
+- **Correction:** investigate adverse signals and persistent gaps, identify who will correct each cause and by when, and check whether improvement lasts or harm shifts elsewhere. Continue all required independent investigations and [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation) without waiting for a statistical signal.
+
+##### 5.3.4 Safe Follow-Up and Independent Checks
+
+The DEO must protect sentients throughout evaluation, including after services end.
+
+- **Safe contact:** follow-up for evaluation is voluntary. Contact a sentient only with their informed, revocable consent, at a time and through a channel they identify as safe. Declining or ending follow-up never affects access to protection or support.
+- **Confidentiality:** use only lawfully available, necessary information. Apply [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety). Combine or withhold small groups and other details that could identify a sentient or reveal a location.
+- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them. The [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) retains its independent investigative duties.
+
+### 6. Enforcement Personnel as Subjects of Allegations
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
+- Read with: [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office).
+
+</details>
+
+<br>
+
+*In plain terms: if someone in enforcement threatens you, you can get help without going through them or their colleagues.*
+
+These safeguards apply as soon as enforcement personnel are implicated, without waiting for proof:
+
+- **Bypass the implicated office:** the DEO or its external backup takes the request directly. The implicated sentient, their colleagues, and their command must never access the request, location, or operational arrangements, select responders, direct the response, or delay it.
+- **External protection:** if DEO personnel are implicated or the DEO cannot act independently, an external DEO outside the implicated office's Material Control Line takes over immediately. It accepts direct requests without local approval and continues protection without requiring a new application.
+- **Independent investigation:** the DEO handling protection refers the allegation securely to the Enforcement Review Office (ERO) under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office). The ERO investigates, using its independent substitute if implicated or conflicted. Protection proceeds independently of the investigation.
+- **Fair proceedings:** the forum preserves the right to answer allegations through protected disclosure that keeps the request, safe contacts, destination, and response arrangements confidential.
 
 ---
 

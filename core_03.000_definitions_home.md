@@ -152,7 +152,7 @@ Selective invocation, omission of materially relevant definitions, and applicati
 
 *In plain terms: cluster members must be read and satisfied together — no member is a standalone shortcut around joint requirements.*
 
-A **dependent cluster** is a group of definitions that must be met together, inside the scope each cluster states. [§4.1 Joint Invocation and Satisfaction](#41-joint-invocation-and-satisfaction) and [§4.2 Standalone Definitions Interaction and Full Context](#42-standalone-definitions-interaction-and-full-context) apply to every cluster. Dependent clusters **Def.O1–Def.I1** live in the constitutional band files — see [Clusters A-Z](#clusters-a-z) and the [compass](#6-compass-and-definition-map).
+A **dependent cluster** is a group of definitions that must be met together, inside the scope each cluster states. [§4.1 Joint Invocation and Satisfaction](#41-joint-invocation-and-satisfaction) and [§4.2 Standalone Definitions Interaction and Full Context](#42-standalone-definitions-interaction-and-full-context) apply to every cluster. Dependent clusters (IDs such as **Def.A1**, with members **Def.A1.1**, **Def.A1.2**, and so on) live in the topic files — see [Clusters A-Z](#clusters-a-z) and the [compass](#6-compass-and-definition-map).
 
 <a id="41-joint-invocation-and-satisfaction"></a>
 
@@ -209,11 +209,11 @@ Each subcore file gives the full rule. None of them may narrow a line in this se
 
 <br>
 
-*In plain terms: Chapter Three is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the band files, where the definitions themselves live; and the alphabetical directory lists every definition by name.*
+*In plain terms: Chapter Three is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the topic files, where the definitions themselves live; and the alphabetical directory lists every definition by name.*
 
 Chapter Three definitions are sorted by the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad).
 
-**Apex files.** Each apex file holds the head definition of one aim or leg, the map of how it breaks down into band definitions, and its measurement family.
+**Apex files.** Each apex file holds the head definition of one aim or leg, the map of how it breaks down into topic-file definitions, and its measurement family.
 
 | Aim or leg | Kind | Subcore | File |
 |---|---|---|---|
@@ -224,7 +224,7 @@ Chapter Three definitions are sorted by the [Two Constitutional Aims](core_00.00
 | **Participation** | Tetrad leg | [3-H](definitions/apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [definitions/apex_participation_leg.md](definitions/apex_participation_leg.md) |
 | **Timeliness** | Tetrad leg | [3-I](definitions/apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [definitions/apex_timeliness_leg.md](definitions/apex_timeliness_leg.md) |
 
-**Measurement-family file.** [Subcore 3-J](definitions/apex_constitutional_performance.md#defm-subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+**Measurement-family file.** [Subcore 3-J](definitions/apex_constitutional_performance.md#defm-subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in the [Efficiency, capacity, and dependency](definitions/efficiency_capacity_dependency.md) topic file.
 
 **Topic files.** A topic file can hold definitions from several bands. Each topic file is a subcore attached to this chapter and has the same force as this chapter.
 
@@ -705,7 +705,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 An Independent Definition: No-Bypass
 
-[No-Bypass](definitions/interpretation_and_compliance.md#defi-i10-no-bypass) is one of the shortest independent definitions. Its canonical home is [Subcore 3-M](core_03.000_definitions_home.md#6-compass-and-definition-map).
+[No-Bypass](definitions/interpretation_and_compliance.md#defi-i10-no-bypass) is one of the shortest independent definitions. Its canonical home is the [Interpretation and compliance](definitions/interpretation_and_compliance.md) topic file.
 
 <!-- ch3-example:start definitions/interpretation_and_compliance.md#no-bypass ### Def.I-I10 No-Bypass -->
 

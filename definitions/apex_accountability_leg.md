@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-D**; until 2026-11-20 it was the apex file of the Accountability Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Accountability** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Accountability-band clusters, live in [Subcore 3-K — Accountability Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-D**; until 2026-11-20 it was the apex file of the Accountability Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Accountability** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Accountability-band clusters, live in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-> **Downstream:** [Subcore 3-K — Accountability Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+> **Downstream:** [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 </details>
 
@@ -29,7 +29,7 @@
     - [Chapter Two §12.2.1 Preservation of Epistemic Integrity](../core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity) (2.020 §12.2.1);
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
     - [Chapter Two §14.1.2 Derived-Information Principle](../core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2);
-  - the definitions under this leg: [Tetrad Leg Decomposition](#accountability-tetrad-leg-decomposition) and [Subcore 3-K — Accountability Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+  - the definitions under this leg: [Tetrad Leg Decomposition](#accountability-tetrad-leg-decomposition) and [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 - Sibling Tetrad legs: [Oversight](apex_oversight_leg.md#oversight-constitutional), [Participation](apex_participation_leg.md#participation-constitutional), and [Timeliness](apex_timeliness_leg.md#timeliness-constitutional).
 - Read with:
   - [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) (2.040 §15.4) (*the act makes its own Act Record, so the chain of answerability exists when review is needed*);
@@ -53,7 +53,7 @@
 
 **Purpose:** Subcore 3-D defines **Accountability**, the Tetrad leg that holds actors answerable, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Accountability head definition (O/M/A/C), its map of clusters and terms, and the Accountability measurement family. The definitions under the leg are in [Subcore 3-K — Accountability Definitions](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** It is the constitutional owner of the Accountability head definition (O/M/A/C), its map of clusters and terms, and the Accountability measurement family. The definitions under the leg are in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

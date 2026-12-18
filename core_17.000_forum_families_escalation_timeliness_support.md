@@ -123,7 +123,7 @@ Different disputes need different expertise, and some questions are too large fo
   - **[CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*);
   - **[CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support*) alignment rulings;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) for institution duties and supervised-scope language mirrored in the institutional family;
-  - [Chapter Three — Corpus](definitions/corpus_and_authority.md#defi13-corpus) (S3-L) (*implementation-file designation and custody terms for incorporated institution rules*).
+  - [Chapter Three — Corpus](definitions/corpus_and_authority.md#defi13-corpus) (*implementation-file designation and custody terms for incorporated institution rules*).
 - Within §3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);
@@ -428,7 +428,7 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Within §4: [Ways a Matter Moves Between Forums](#ways-a-matter-moves-between-forums) (*the five moves between forums*); [Interim Protection](#interim-protection) (*status-quo pending merits and multi-forum interim-order conflict coordination*); [Interim Hold on a Named Sentient's Pathway](#interim-hold-on-a-named-sentients-pathway) (*specific verified facts, narrow, time-bound, no standing effect*).
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Chapter Three — Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) (S3-N);
+  - [Chapter Three — Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*); and
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*).
 </details>

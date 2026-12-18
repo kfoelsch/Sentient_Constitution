@@ -703,7 +703,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - [Chapter Two §19.4 Misalignment Correction and Capture Response](../core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) (2.050 §19.4).
 - Read with:
   - [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](governance_architecture.md#governance-architecture-decentralization-and-concentration), where dependency, concentration, incentives built into a form of governance, or the quality of exit paths is materially at issue;
-  - [*Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage) (S3-K), where contingent structures are materially at issue;
+  - [*Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage*](markets_incentives_innovation.md#defa-s6-contingent-claim-event-contract-market-game-of-chance-and-insider-advantage), where contingent structures are materially at issue;
   - System Capture, Proxy Divergence, Truth (Constitutional Constraint), Epistemic Integrity, and Meaningful Agency.
 - Cluster component: [Incentive Alignment, Proxy Integrity, and Contingent Settlement](markets_incentives_innovation.md#incentive-alignment-semi-independent)
 

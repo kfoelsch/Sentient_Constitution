@@ -16,17 +16,12 @@ _TOOLS = Path(__file__).resolve().parent
 if str(_TOOLS) not in sys.path:
     sys.path.insert(0, str(_TOOLS))
 
+from ch5_paths import CH5_ALL  # noqa: E402
 from corpus_paths import binding_corpus_scope  # noqa: E402
 
-CH5_OWNERS = {
-    "core_03.000_definitions_home.md",
-    "core_03.000_definitions_home.md",
-    "core_03.000_definitions_home.md",
-    "core_03.000_definitions_home.md",
-    "core_03.000_definitions_home.md",
-    "core_03.000_definitions_home.md",
-    "core_03.000_definitions_home.md",
-}
+# Owners of the O/E/C definition blocks: the Chapter Three home and every apex and
+# topic file in definitions/.
+CH5_OWNERS = set(CH5_ALL)
 
 OEC_BLOCK_RE = re.compile(
     r"^\s*(?:-\s*)?(?:\*\*)?O(?:bjective)?(?:\*\*)?\s*[:.]",
@@ -37,7 +32,7 @@ NEXT_OEC_RE = re.compile(r"^\s*(?:-\s*)?(?:\*\*)?[EC](?:\*\*)?\s*[:.]", re.I)
 
 def scan_file(root: Path, path: Path) -> list[str]:
     rel = path.relative_to(root).as_posix()
-    if any(rel.endswith(name) or rel == name for name in CH5_OWNERS):
+    if rel in CH5_OWNERS:
         return []
     if rel in {"doc_architecture.md", "README.md"}:
         return []

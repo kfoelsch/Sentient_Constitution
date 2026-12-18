@@ -35,9 +35,9 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 - It takes as fixed:
   - the definition mechanics in Subcores 3-A and [3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance); and
-  - the definitions themselves. [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of those definitions, and Subcores 3-D to 3-O hold them in full, listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map):
+  - the definitions themselves. [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of those definitions, and its apex and topic files hold them in full, listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map):
     - one apex file for each aim and leg ([Subcore 3-D](definitions/apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I); and
-    - one band file for each band ([Subcore 3-K](core_03.000_definitions_home.md#6-compass-and-definition-map) to 3-J).
+    - topic files for every other definition.
 - It hands those rules to Chapter Eight and Chapter Nine, where System Alignment Certification and Institutional Alignment Certification apply them, and to Subcore 10-B, where Standing Records rest on verified facts.
 - They apply whenever compliance is evaluated, with or without certification, and a current certification is not a way around them (**section 3**).
 
@@ -163,7 +163,7 @@ Failure to invoke or correctly apply any materially required **Chapter Three** d
   - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard)
 - Read with:
-  - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Foreseeability and Reasonably Foreseeable](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
   - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
@@ -205,7 +205,7 @@ Section 4 requires a trace map; this section requires the system to expose enoug
 
 - Upstream: [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
 - Downstream: [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard); [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) — information-type handling.
-- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) (S3-N) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Subcore 3-N — Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) (S3-N) and [Subcore 3-L — Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) (S3-L2) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
+- Read with: [Foreseeability and Reasonably Foreseeable](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) and [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
 
 </details>
 
@@ -268,9 +268,9 @@ Cryptography and information-type handling:
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:
-    - [Subcore 3-L — Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) (S3-L2);
-    - [Subcore 3-N — Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) (S3-N); and
-    - [Subcore 3-N — Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) (S3-N).
+    - [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
+    - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); and
+    - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity).
 
 </details>
 

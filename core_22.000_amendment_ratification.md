@@ -26,7 +26,7 @@
   - [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) legitimacy context for collective change.
 - Subsections: [§§ 3–12](#3-amendment-procedure-requirements) amendment procedure, procedural and custody validity suite (Procedural Tests 2–4), and ratification.
 - Downstream:
-  - Adoption documents and edition custody tie to the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L).
+  - Adoption documents and edition custody tie to the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
   - The [Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) defines the related authority cluster (Def.I1).
   - Invalidity remediation interfaces with owner implementation layers.
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) publication, burden, and traceability requirements invoked in Procedural Test 2 and §3.
@@ -288,10 +288,10 @@ A proposed amendment is invalid unless its publication meets [Proposal Publicati
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 proposal publication integrity.
-- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L).
+- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
 - Read with:
   - [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity) and [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
-  - the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L) and [README.md](README.md) for edition identifiers.
+  - the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) and [README.md](README.md) for edition identifiers.
   - [Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 cluster).
 </details>
 
@@ -458,7 +458,7 @@ The referral record goes to the chapters that measure, integrate, and designate 
 - Upstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody validity; [Chapter Twenty-Three §5.1](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (23.000 §5.1)internal hierarchy for adopters.
 - Subsections: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Downstream: [§3](#3-amendment-procedure-requirements) notice and recorded effectiveness.
-- Read with: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classification referenced in §12.1; [Chapter Three *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L).
+- Read with: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classification referenced in §12.1; [Chapter Three *Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>
@@ -498,7 +498,7 @@ This Constitution binds a steward, organization, federation of bodies, or jurisd
 
 - Upstream: [§12.1](#121-deliberate-adoption) deliberate adoption requirement.
 - Downstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) Procedural Test 3 chain checks against document contents.
-- Read with: [README.md](README.md) and [Chapter Three *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (S3-L) (authoritative corpus and edition identifier expectations).
+- Read with: [README.md](README.md) and [Chapter Three *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (authoritative corpus and edition identifier expectations).
 </details>
 
 <br>

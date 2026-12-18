@@ -713,7 +713,7 @@ Those tools must keep the fields required by **section 6.1** separately visible 
 - Tetrad leg(s): **accountability** (a named actor answers for every entry); **oversight** (no party verifies its own claim). Primary aim(s): **Flourishing** and **Continuity**.
 - Read with:
   - **System and Institutional Charters:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) (S3-L3) and
+    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
     - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*published scope documents whose Charter Role Map names the record-opening authority and custodian for a chartered scope*);
     - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) — the Standing-Record custody field;

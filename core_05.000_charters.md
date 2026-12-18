@@ -134,8 +134,8 @@ Every later check (certification, standing, forum review) asks whether a system 
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - [Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars);
   - **CI-8.210** (*Classification-linked institutional obligations*);
-  - [Chapter Three System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) (S3-L3);
-  - [Chapter Three Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (S3-L3);
+  - [Chapter Three System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter);
+  - [Chapter Three Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
   - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 </details>
 
@@ -447,7 +447,7 @@ The fifth limit works on one act of an Institution, exercising new material auth
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Chapter Three System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) (S3-L3); [Chapter Three Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (S3-L3).
+- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Chapter Three System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter); [Chapter Three Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter).
 - Downstream:
   - [§6](#6-the-charter-role-map-and-standing-record-custody);
   - [§9](#9-amendment-review-and-scope-misalignment);

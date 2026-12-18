@@ -1128,7 +1128,7 @@ a word in this Constitution has to mean something you can check, nobody can win 
 
 #### 6. Compass and Definition Map
 
-Chapter Three is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the band files, where the definitions themselves live; and the alphabetical directory lists every definition by name.
+Chapter Three is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the topic files, where the definitions themselves live; and the alphabetical directory lists every definition by name.
 
 [Source](../../core_03.000_definitions_home.md#6-compass-and-definition-map)
 

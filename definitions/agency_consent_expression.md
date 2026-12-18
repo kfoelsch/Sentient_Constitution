@@ -165,7 +165,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
   - Principles:
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
     - [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (manipulation implicating Truth / Safety).
-- Cluster component: [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion) (S3-N §2)*.
+- Cluster component: [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion)*.
 - Read with:
   - [Consent](agency_consent_expression.md#defp-s12-consent),
   - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in),
@@ -230,7 +230,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
   - Principles:
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (meaningful agency / cooperative interaction)
     - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (dependency / materiality in consent asymmetry).
-- Cluster component: [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion) (S3-N §2)*.
+- Cluster component: [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion)*.
 - Read with: the
   - [Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity cluster](agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity),
   - [Consent, Sexual](agency_consent_expression.md#defp-s13-consent-sexual),
@@ -295,7 +295,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
     - [3. Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (bodily autonomy and dignity read-with **Article VII-A** (*Self-Ownership of Body*) / VII-E stack).
 - Owner floors: [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*bodily autonomy and non-intrusion*) and [Article VII-E](../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (*adult consensual commercial sexual services and sexual exploitation*).
-- Cluster component: [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion) (S3-N §2)*.
+- Cluster component: [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion)*.
 - Read with:
   - [Consent](agency_consent_expression.md#defp-s12-consent),
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
@@ -374,7 +374,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
   - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) where participation, dependency, and material impact determine the intensity of agency protection.
-- Cluster component: [**Def.P4** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)*, and [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion) (S3-N §2)*.
+- Cluster component: [**Def.P4** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)*, and [§2 *Agency, Consent, and Anti-Coercion](agency_consent_expression.md#defp-s1-agency-consent-and-anti-coercion)*.
 - Read with:
   - [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency),
   - [Consent](agency_consent_expression.md#defp-s12-consent),

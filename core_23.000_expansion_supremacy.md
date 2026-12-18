@@ -122,10 +122,10 @@ Constitutional change may add new rights, safeguards, accountability mechanisms,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-Two §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_22.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (22.000 §10.1) continuity of supremacy during amendment; [Chapter Three *Authority Stack and Internal Hierarchy*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (S3-L).
+- Upstream: [Chapter Twenty-Two §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_22.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (22.000 §10.1) continuity of supremacy during amendment; [Chapter Three *Authority Stack and Internal Hierarchy*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - Subsections: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Downstream: [§6](#6-disputes-involving-external-legal-orders) external tribunals and preserved internal review pathways; [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression on internal-hierarchy maneuvers.
-- Read with: [Chapter Three *Authority Stack and Internal Hierarchy*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (S3-L) as cross-linked from §4.1 operative text.
+- Read with: [Chapter Three *Authority Stack and Internal Hierarchy*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) as cross-linked from §4.1 operative text.
 </details>
 
 <br>
