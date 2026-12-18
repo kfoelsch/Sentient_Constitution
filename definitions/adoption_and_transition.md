@@ -76,11 +76,11 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. an Adoption Charter is published and findable as Public Oversight Baseline Disclosure once the adopter's final gate is passed, and names offices and roles only;
-    2. the forum authority assignment names an Institutional Forum that is separate from the custodian seat for records that forum decides about, the Technical Forum Domain that advises it, and the Integrity Forum that reviews a departure from that advice, all belonging to the adopter;
-    3. a gatekeeper check sent to the named office reaches a working custodian and receives an answer inside the check-answer window of [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), so that a [Record Custodian](governance_architecture.md#defa-s36-record-custodian) named on paper is also reachable in practice;
-    4. each level of trust extended is published with its reasons and the technical advice it rests on, and any departure from that advice gives written reasons; and
-    5. the entries match the [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) that apply and confirm or replace the provisional entries the adopter carried in its Adoption Transition Record.
+    1. the Adoption Charter is public and easy to find, as Public Oversight Baseline Disclosure, from the day the adopter passes the final Adoption Transition gate, and it lists offices and roles, never named sentients;
+    2. the forum authority assignment says which of the adopter's own forums does what: the Institutional Forum that decides how far to trust other adopters, which is never the same seat that keeps the Standing Records it decides about; the Technical Forum Domain that advises it on privacy and security; and the Integrity Forum that reviews any decision that goes against that advice;
+    3. when a gatekeeper sends a gatekeeper check to the listed office, a working custodian answers it within the check-answer window of [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), so the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) named on paper can actually be reached;
+    4. for each other adopter, the Adoption Charter publishes how far that adopter is trusted, why, and what technical advice the decision rests on, and it explains in writing any decision that goes against that advice; and
+    5. the entries agree with the [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) that apply, and confirm or replace each temporary entry the adopter carried in its Adoption Transition Record.
 <a id="adoption-charter-c"></a>
 - **What must hold**
   - **Primary failure:**
