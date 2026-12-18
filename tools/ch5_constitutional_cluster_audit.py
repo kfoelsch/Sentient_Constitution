@@ -28,6 +28,7 @@ EXPECTED_CLUSTER_IDS = [
 BAND_CLUSTER_RANGES = {
     'definitions/accountability_and_redress.md': set(),
     'definitions/adoption_and_transition.md': set(),
+    'definitions/inter_adopter_relations.md': set(),
     'definitions/agency_consent_expression.md': {'Def.P4'},
     'definitions/capture_and_resistance.md': set(),
     'definitions/collective_choice_and_association.md': {'Def.P2'},

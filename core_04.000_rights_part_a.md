@@ -1594,6 +1594,6 @@ This Article sets the minimum rules for sharing the load fairly between systems.
 
 ---
 
-**Previous file:** [adoption_and_transition.md](definitions/adoption_and_transition.md)
+**Previous file:** [inter_adopter_relations.md](definitions/inter_adopter_relations.md)
 
 **Next file:** [core_04.010_rights_part_b.md](core_04.010_rights_part_b.md)

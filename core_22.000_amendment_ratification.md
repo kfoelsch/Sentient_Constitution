@@ -559,10 +559,10 @@ The Adoption Charter is published at the final gate:
 
 - **The final gate:** When the adopter passes the final gate into the steady-state phase, it publishes an [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) that confirms or replaces the provisional entries, and the Adoption Transition Record is closed and archived. The steady-state phase does not begin until the Adoption Charter is published.
 - **Contents:** the Adoption Charter states:
-  - the forum authority assignment;
-  - the record custodian for Standing Records and the office-level contact for gatekeeper checks;
-  - the level of trust extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
-  - standards agreed with other adopters; and
+  - the [Forum Authority Assignment](definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment);
+  - the record custodian for Standing Records and the office-level contact for a [Gatekeeper Check](definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check);
+  - the [Level of Trust](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
+  - each [Inter-Adopter Standard](definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) agreed with other adopters; and
   - a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions.
 - **The gatekeeper contact:** The office-level contact for gatekeeper checks is a routing contact. It either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that apply and, where a map names no custodian for stakeholder Standing Records, the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian); [Chapter Five §6.6.2 Stakeholder Standing Records](core_05.000_charters.md#662-stakeholder-standing-records)). Its answer times are set by the check-answer window in [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 - **How it is published:** It is published as [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) and names offices and roles only. A named sentient's address, phone number, or other contact details are never published in it.

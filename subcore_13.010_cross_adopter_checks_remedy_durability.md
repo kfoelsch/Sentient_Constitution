@@ -76,7 +76,7 @@ Two adopters that trust each other are tempted to share more than they should, a
 
 *In plain terms: who may ask across a border, what answer they get at each level of trust, who sets the level of trust, and how it is lowered.*
 
-This section sets out how a gatekeeper check crosses from one adopter to another, who sets the level of trust between adopters, and what a level of trust can never do:
+This section sets out how a [Gatekeeper Check](definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) crosses from one adopter to another, who sets the [Level of Trust](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) between adopters under the adopter's [Forum Authority Assignment](definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment), and what a level of trust can never do:
 
 **The gatekeeper check and the levels of trust:**
 

@@ -64,6 +64,7 @@ CORE_CHAIN = (
     "definitions/reopening_and_review.md",
     "definitions/timing_and_urgency.md",
     "definitions/adoption_and_transition.md",
+    "definitions/inter_adopter_relations.md",
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
     "core_04.020_rights_part_c.md",

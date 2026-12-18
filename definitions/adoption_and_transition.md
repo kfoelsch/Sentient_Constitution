@@ -42,8 +42,9 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
   - [Record Custodian](governance_architecture.md#defa-s36-record-custodian),
   - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and
-  - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational).
+  - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure),
+  - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), and
+  - [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations).
 - Distinguish: an Adoption Charter is not the document by which a body adopts this Constitution (the adoption document), not the running record of the Adoption Transition (the [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record)), and not a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter).
 
 </details>
@@ -54,21 +55,21 @@ This file is the constitutional owner of definitions on **adoption and transitio
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published document of an adopter whose Adoption Transition has ended and whose final gate has been passed. It states:
-      - the forum authority assignment: the adopter's Institutional Forum, named by seat or chamber, that decides the levels of trust the adopter extends to other adopters under [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust); the Technical Forum Domain whose advice on privacy and security reaches that forum; and the adopter's Integrity Forum that reviews a decision departing from that advice. Every forum it names belongs to the adopter;
-      - the adopter's [Record Custodian](governance_architecture.md#defa-s36-record-custodian) for Standing Records and the office-level contact to which a gatekeeper check is sent;
-      - the level of trust the adopter extends to each other adopter for sharing across adopters, with the reasons and the technical advice each rests on, and the reasons for any departure from that advice;
-      - standards the adopter has agreed with other adopters; and
+    - **Covers:** The published document of an adopter whose Adoption Transition has ended and whose final Adoption Transition gate has been passed. It states:
+      - the adopter's [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment): which of its own forums decides, advises on, and reviews the trust it extends to other adopters;
+      - the adopter's [Record Custodian](governance_architecture.md#defa-s36-record-custodian) for Standing Records and the office-level contact to which a [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check) from another adopter is sent;
+      - the [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) the adopter extends to each other adopter, with the reasons and technical advice each rests on;
+      - each [Inter-Adopter Standard](inter_adopter_relations.md#defc-s113-inter-adopter-standard) the adopter has agreed with other adopters; and
       - a [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions.
 
       An Adoption Charter is published as [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). It names offices and roles, never a named sentient's address, phone number, or other contact details, which stay protected under [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational).
-    - **Rule:** Publish the adopter’s post-transition document after the final gate has passed.
+    - **Rule:** Publish the adopter's post-transition document after the final Adoption Transition gate has passed.
     - **Not a defense:** An adopting document alone does not establish a completed transition.
   - **Out of scope:**
     - the adoption document by which a body adopts this Constitution;
     - the [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record), which governs the transition and is closed and archived when the Adoption Charter takes over;
-    - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); or
-    - any widening of what may be disclosed beyond the limits in [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). The level of trust an adopter extends sets who may ask and what kind of answer is given. It never sets how much of a Standing Record is disclosed.
+    - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); and
+    - the meaning of each entry it states, which the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions own.
   - **Depends on:** [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
   - This entry gives the Chapter Three meaning only. A duty to publish an Adoption Charter, its minimum contents, and the levels of trust an adopter may extend must be stated in an operative chapter. This entry does not create one.
 <a id="adoption-charter-a"></a>
@@ -77,18 +78,9 @@ This file is the constitutional owner of definitions on **adoption and transitio
 
     **Primary assessment:** Evaluate whether:
     1. the Adoption Charter is public and easy to find, as Public Oversight Baseline Disclosure, from the day the adopter passes the final Adoption Transition gate, and it lists offices and roles, never named sentients;
-    2. the forum authority assignment says which of the adopter's own forums does what:
-       - the Institutional Forum that decides how far to trust other adopters, which is never the same seat that keeps the Standing Records it decides about;
-       - the Technical Forum Domain that advises it on privacy and security; and
-       - the Integrity Forum that reviews any decision that goes against that advice;
-    3. the office the Adoption Charter lists for gatekeeper checks actually works:
-       - **What a gatekeeper check is:** a gatekeeper is a party that decides who takes or keeps a role or access on a gated pathway, such as an institution hiring into a sensitive role. Under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), it may ask the record custodian one narrow question: does a standing lock or other standing effect apply to this subject on this gated pathway?
-       - **What the answer says:** only whether an effect applies on that gated pathway, what it does there, and when it ends or is next reviewed. It gives no facts or findings and says nothing about any other gated pathway. Each request is logged on the subject's Standing Record.
-       - **Why the Adoption Charter lists an office:** a gatekeeper at another adopter cannot know who keeps this adopter's Standing Records, so it sends its gatekeeper check to the office the Adoption Charter names.
-       - **What is assessed:** a gatekeeper check sent to that office reaches a working custodian and gets an answer within the check-answer window of four calendar days, so the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) named on paper can actually be reached.
-       - **Why it matters:** an office that exists only on paper fails twice. A standing lock set at one adopter cannot be found from another, and the subject waits on a decision while no one answers. Chapter Thirteen §3.1 (*Anti-Aggregation of Gated-Pathway Effects*) treats that silence as the custodian's failure and never as an adverse fact about the subject, but the subject still loses time;
-    4. for each other adopter, the Adoption Charter publishes how far that adopter is trusted, why, and what technical advice the decision rests on, and it explains in writing any decision that goes against that advice; and
-    5. the entries agree with the [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) that apply, and confirm or replace each temporary entry the adopter carried in its Adoption Transition Record.
+    2. it states every entry listed above, and each entry meets its own assessment in the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions;
+    3. the office it lists for gatekeeper checks actually works: a gatekeeper check sent there from another adopter reaches a working custodian and is answered within the check-answer window, so the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) named on paper can actually be reached. [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check) explains what is asked and answered; and
+    4. the entries agree with the [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) that apply, and confirm or replace each temporary entry the adopter carried in its Adoption Transition Record.
 <a id="adoption-charter-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -97,12 +89,8 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - **Secondary failure:**
     - The Adoption Charter is unpublished, unfindable, dead, or stale because it was not confirmed within the Adoption Charter review interval of [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
     - The named custodian or contact does not answer inside the check-answer window.
-    - Entries contradict a Charter Role Map.
-    - The level of trust extended lacks published reasons.
-    - A departure from technical advice lacks written reasons.
-  - **Tertiary failure:** misusing a level of trust in either direction:
-    - refusing a gatekeeper check that the level of trust already extended allows, such as a gatekeeper check from an adopter trusted at the query level or above; or
-    - treating a high level of trust as permission to disclose more than [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) allows. A level of trust decides who may ask and what kind of answer is given. It never widens what a gatekeeper check may answer.
+    - An entry is missing, or contradicts a Charter Role Map.
+  - Failures in the entries themselves, such as a level of trust without published reasons or a gatekeeper check refused or over-answered, are stated in the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions.
 
 ---
 
@@ -202,7 +190,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
       - the accountable Adoption Transition owners and review bodies;
       - interim authority, its limits, and each reauthorization or re-baselining;
       - failure off-ramps taken; and
-      - the provisional entries that the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) will settle, each marked provisional: the forum authority assignment, the Standing-Record custodian and gatekeeper-check contact, and the levels of trust extended.
+      - the provisional entries that the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) will settle, each marked provisional: the [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment), the Standing-Record custodian and the contact for a [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check), and each [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) extended.
 
       At the final gate the provisional entries are confirmed or replaced in the Adoption Charter, and the Adoption Transition Record is closed and archived.
     - **Rule:** Publish the adopter’s record of the transition from the date its adopting document takes effect.
@@ -381,4 +369,4 @@ This file is the constitutional owner of definitions on **adoption and transitio
 
 **Previous file:** [timing_and_urgency.md](timing_and_urgency.md)
 
-**Next file:** [core_04.000_rights_part_a.md](../core_04.000_rights_part_a.md)
+**Next file:** [inter_adopter_relations.md](inter_adopter_relations.md)

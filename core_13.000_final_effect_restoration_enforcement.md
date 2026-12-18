@@ -224,7 +224,7 @@ The full rules are in [Subcore 13-A — §3 Gatekeeper Checks Across Adopters](s
 **The question and the levels of trust:**
 
 - **Same narrow question:** a gatekeeper at one adopter asks another adopter's record custodian, through the office-level contact in its Adoption Charter or Adoption Transition Record, the same narrow gatekeeper check it could ask at home.
-- **Four levels of trust, public by default:** each adopter decides the level of trust it extends to each other adopter (public, notice, query, or joint), and the default is the public level. A level of trust is one-way unless both agree otherwise.
+- **Four levels of trust, public by default:** each adopter decides the [Level of Trust](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) it extends to each other adopter (public, notice, query, or joint), and the default is the public level. A level of trust is one-way unless both agree otherwise.
 - <a id="34-lock-floor"></a>**Lock floor:** whatever the level of trust, every adopter answers a lock check from a gatekeeper at any adopter with a published Adoption Charter or Adoption Transition Record, with only whether a lock applies to that gated pathway, so a verified lock follows the sentient without the Standing Record behind it.
 - **What no level of trust does:** no level of trust widens what a gatekeeper check may answer, makes private data public, lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record.
 

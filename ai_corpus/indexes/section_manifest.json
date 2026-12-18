@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T05:07:14+00:00",
+  "generated_at": "2026-12-18T05:50:06+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -212,9 +212,9 @@
       ]
     },
     "core_03.000_definitions_home.md": {
-      "total_lines": 1007,
+      "total_lines": 1012,
       "sections": [
-        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1007,"anchor":"#chapter-three-foundational-definitions"},
+        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1012,"anchor":"#chapter-three-foundational-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":52,"anchor":null},
         {"header":"2. Why Definitions Have One Home","level":3,"line_start":53,"line_end":89,"anchor":"#2-why-definitions-have-one-home"},
         {"header":"3. Independent Definitions","level":3,"line_start":90,"line_end":150,"anchor":"#3-independent-definitions"},
@@ -228,22 +228,22 @@
         {"header":"4.1 Joint Invocation and Satisfaction","level":4,"line_start":159,"line_end":172,"anchor":"#41-joint-invocation-and-satisfaction"},
         {"header":"4.2 Standalone Definitions Interaction and Full Context","level":4,"line_start":173,"line_end":176,"anchor":"#42-standalone-definitions-interaction-and-full-context"},
         {"header":"5. How Definitions and Proof Work","level":3,"line_start":177,"line_end":191,"anchor":"#5-how-definitions-and-proof-work"},
-        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":686,"anchor":"#6-compass-and-definition-map"},
+        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":691,"anchor":"#6-compass-and-definition-map"},
         {"header":"Accountability band","level":4,"line_start":233,"line_end":246,"anchor":null},
-        {"header":"Continuity band","level":4,"line_start":247,"line_end":268,"anchor":null},
-        {"header":"Integrative band","level":4,"line_start":269,"line_end":277,"anchor":null},
-        {"header":"Oversight band","level":4,"line_start":278,"line_end":287,"anchor":null},
-        {"header":"Participation band","level":4,"line_start":288,"line_end":317,"anchor":null},
-        {"header":"Definitions A-Z","level":4,"line_start":318,"line_end":661,"anchor":"#definitions-a-z"},
-        {"header":"Clusters A-Z","level":4,"line_start":662,"line_end":686,"anchor":"#clusters-a-z"},
-        {"header":"7. Two Complete Definitions","level":3,"line_start":687,"line_end":1007,"anchor":"#7-two-complete-definitions"},
-        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":706,"line_end":767,"anchor":"#71-an-independent-definition-no-bypass"},
-        {"header":"Def.I-I10 No-Bypass","level":5,"line_start":714,"line_end":767,"anchor":null},
-        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":768,"line_end":1007,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":776,"line_end":1007,"anchor":null},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":867,"line_end":921,"anchor":null},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":922,"line_end":958,"anchor":null},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":959,"line_end":1007,"anchor":null}
+        {"header":"Continuity band","level":4,"line_start":247,"line_end":269,"anchor":null},
+        {"header":"Integrative band","level":4,"line_start":270,"line_end":278,"anchor":null},
+        {"header":"Oversight band","level":4,"line_start":279,"line_end":288,"anchor":null},
+        {"header":"Participation band","level":4,"line_start":289,"line_end":318,"anchor":null},
+        {"header":"Definitions A-Z","level":4,"line_start":319,"line_end":666,"anchor":"#definitions-a-z"},
+        {"header":"Clusters A-Z","level":4,"line_start":667,"line_end":691,"anchor":"#clusters-a-z"},
+        {"header":"7. Two Complete Definitions","level":3,"line_start":692,"line_end":1012,"anchor":"#7-two-complete-definitions"},
+        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":711,"line_end":772,"anchor":"#71-an-independent-definition-no-bypass"},
+        {"header":"Def.I-I10 No-Bypass","level":5,"line_start":719,"line_end":772,"anchor":null},
+        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":773,"line_end":1012,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":781,"line_end":1012,"anchor":null},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":872,"line_end":926,"anchor":null},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":927,"line_end":963,"anchor":null},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":964,"line_end":1012,"anchor":null}
       ]
     },
     "core_04.000_rights_part_a.md": {
@@ -2580,15 +2580,15 @@
       ]
     },
     "definitions/adoption_and_transition.md": {
-      "total_lines": 384,
+      "total_lines": 372,
       "sections": [
-        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":384,"anchor":"#definitions-adoption-and-transition"},
+        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":372,"anchor":"#definitions-adoption-and-transition"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":29,"line_end":111,"anchor":"#adoption-charter"},
-        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":112,"line_end":170,"anchor":"#adoption-transition"},
-        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":171,"line_end":243,"anchor":"#adoption-transition-record"},
-        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":244,"line_end":310,"anchor":"#adoption-transition-gate"},
-        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":311,"line_end":384,"anchor":"#adoption-transition-gate-criteria"}
+        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":29,"line_end":99,"anchor":"#adoption-charter"},
+        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":100,"line_end":158,"anchor":"#adoption-transition"},
+        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":159,"line_end":231,"anchor":"#adoption-transition-record"},
+        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":232,"line_end":298,"anchor":"#adoption-transition-gate"},
+        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":299,"line_end":372,"anchor":"#adoption-transition-gate-criteria"}
       ]
     },
     "definitions/agency_consent_expression.md": {
@@ -2898,6 +2898,18 @@
         {"header":"Def.C-I21 Institutional Alignment Certification","level":3,"line_start":72,"line_end":145,"anchor":"#institutional-alignment-certification"},
         {"header":"Def.C-I22 Institutional Certification Record","level":3,"line_start":146,"line_end":202,"anchor":"#institutional-certification-record"},
         {"header":"Def.C-I23 Institutional Data Types and Handling","level":3,"line_start":203,"line_end":246,"anchor":"#institutional-data-types-and-handling"}
+      ]
+    },
+    "definitions/inter_adopter_relations.md": {
+      "total_lines": 284,
+      "sections": [
+        {"header":"DEFINITIONS: INTER-ADOPTER RELATIONS","level":1,"line_start":2,"line_end":284,"anchor":"#definitions-inter-adopter-relations"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
+        {"header":"Def.C-S11 Inter-Adopter Relations","level":3,"line_start":29,"line_end":284,"anchor":"#inter-adopter-relations"},
+        {"header":"Def.C-S11.1 Forum Authority Assignment","level":4,"line_start":55,"line_end":114,"anchor":"#forum-authority-assignment"},
+        {"header":"Def.C-S11.2 Gatekeeper Check","level":4,"line_start":115,"line_end":177,"anchor":"#gatekeeper-check"},
+        {"header":"Def.C-S11.3 Inter-Adopter Standard","level":4,"line_start":178,"line_end":226,"anchor":"#inter-adopter-standard"},
+        {"header":"Def.C-S11.4 Level of Trust","level":4,"line_start":227,"line_end":284,"anchor":"#level-of-trust"}
       ]
     },
     "definitions/interpretation_and_compliance.md": {
