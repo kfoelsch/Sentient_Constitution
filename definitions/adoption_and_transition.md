@@ -79,7 +79,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     **Primary assessment:** Evaluate whether:
     1. the Adoption Charter is public and easy to find, as Public Oversight Baseline Disclosure, from the day the adopter passes the final Adoption Transition gate, and it lists offices and roles, never named sentients;
     2. it states every entry listed above, and each entry meets its own assessment in the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions;
-    3. the office it lists for gatekeeper checks actually works: a gatekeeper check sent there from another adopter reaches a working custodian and is answered within the check-answer window, so the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) named on paper can actually be reached. [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check) explains what is asked and answered; and
+    3. what it says about dealing with other adopters works in practice and not only on paper: other adopters can reach the office it names and get answers, and the trust it extends is applied as published. The [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions say how each part is assessed; and
     4. the entries agree with the [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) that apply, and confirm or replace each temporary entry the adopter carried in its Adoption Transition Record.
 <a id="adoption-charter-c"></a>
 - **What must hold**
