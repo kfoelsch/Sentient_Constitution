@@ -1007,6 +1007,6 @@ See **Anti-Segmentation Principle**.
 
 ---
 
-**Previous file:** [subcore_02.010_process_monitoring_statistical_process_control.md](subcore_02.010_process_monitoring_statistical_process_control.md)
+**Previous file:** [subcore_02.020_root_cause_analysis_and_corrective_action.md](subcore_02.020_root_cause_analysis_and_corrective_action.md)
 
 **Next file:** [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md)

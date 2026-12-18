@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T13:35:34+00:00",
+  "generated_at": "2026-12-18T14:00:32+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -152,28 +152,28 @@
       ]
     },
     "core_02.040_stewardship_capacity_principles.md": {
-      "total_lines": 1495,
+      "total_lines": 1501,
       "sections": [
-        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1495,"anchor":null},
-        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":800,"anchor":"#15-stewardship-in-depth"},
+        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1501,"anchor":null},
+        {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":806,"anchor":"#15-stewardship-in-depth"},
         {"header":"15.1 Distributed Understanding","level":4,"line_start":212,"line_end":286,"anchor":"#151-distributed-understanding"},
-        {"header":"15.2 Institutional Development","level":4,"line_start":287,"line_end":371,"anchor":"#152-institutional-development"},
-        {"header":"15.3 Openness Aspiration","level":4,"line_start":372,"line_end":442,"anchor":"#153-openness-aspiration"},
-        {"header":"15.4 Document at Action","level":4,"line_start":443,"line_end":525,"anchor":"#154-document-at-action"},
-        {"header":"15.5 Automation","level":4,"line_start":526,"line_end":627,"anchor":"#155-automation"},
-        {"header":"15.5.1 Parallelization","level":5,"line_start":580,"line_end":602,"anchor":"#1551-parallelization"},
-        {"header":"15.5.2 Design for Parallelization","level":5,"line_start":603,"line_end":627,"anchor":"#1552-design-for-parallelization"},
-        {"header":"15.6 Default Window","level":4,"line_start":628,"line_end":673,"anchor":"#156-default-window"},
-        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":674,"line_end":745,"anchor":"#157-missed-windows-escalate"},
-        {"header":"15.8 Emergency Reserve Roster","level":4,"line_start":746,"line_end":800,"anchor":"#158-emergency-reserve-roster"},
-        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":801,"line_end":1495,"anchor":"#16-consequential-stewardship-the-steward-role"},
-        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":911,"line_end":986,"anchor":"#161-shared-stewardship-standard"},
-        {"header":"16.2 Alignment under Pressure","level":4,"line_start":987,"line_end":1054,"anchor":"#162-alignment-under-pressure"},
-        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":1055,"line_end":1126,"anchor":"#163-role-scoped-observability"},
-        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1127,"line_end":1257,"anchor":"#164-aligned-self-organization"},
-        {"header":"16.5 Duty to Resist","level":4,"line_start":1258,"line_end":1349,"anchor":"#165-duty-to-resist"},
-        {"header":"16.6 Portable Competence","level":4,"line_start":1350,"line_end":1437,"anchor":"#166-portable-competence"},
-        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1438,"line_end":1495,"anchor":null}
+        {"header":"15.2 Institutional Development","level":4,"line_start":287,"line_end":377,"anchor":"#152-institutional-development"},
+        {"header":"15.3 Openness Aspiration","level":4,"line_start":378,"line_end":448,"anchor":"#153-openness-aspiration"},
+        {"header":"15.4 Document at Action","level":4,"line_start":449,"line_end":531,"anchor":"#154-document-at-action"},
+        {"header":"15.5 Automation","level":4,"line_start":532,"line_end":633,"anchor":"#155-automation"},
+        {"header":"15.5.1 Parallelization","level":5,"line_start":586,"line_end":608,"anchor":"#1551-parallelization"},
+        {"header":"15.5.2 Design for Parallelization","level":5,"line_start":609,"line_end":633,"anchor":"#1552-design-for-parallelization"},
+        {"header":"15.6 Default Window","level":4,"line_start":634,"line_end":679,"anchor":"#156-default-window"},
+        {"header":"15.7 Missed Windows Escalate","level":4,"line_start":680,"line_end":751,"anchor":"#157-missed-windows-escalate"},
+        {"header":"15.8 Emergency Reserve Roster","level":4,"line_start":752,"line_end":806,"anchor":"#158-emergency-reserve-roster"},
+        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":807,"line_end":1501,"anchor":"#16-consequential-stewardship-the-steward-role"},
+        {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":917,"line_end":992,"anchor":"#161-shared-stewardship-standard"},
+        {"header":"16.2 Alignment under Pressure","level":4,"line_start":993,"line_end":1060,"anchor":"#162-alignment-under-pressure"},
+        {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":1061,"line_end":1132,"anchor":"#163-role-scoped-observability"},
+        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1133,"line_end":1263,"anchor":"#164-aligned-self-organization"},
+        {"header":"16.5 Duty to Resist","level":4,"line_start":1264,"line_end":1355,"anchor":"#165-duty-to-resist"},
+        {"header":"16.6 Portable Competence","level":4,"line_start":1356,"line_end":1443,"anchor":"#166-portable-competence"},
+        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1444,"line_end":1501,"anchor":null}
       ]
     },
     "core_02.050_governance_incentive_application.md": {
@@ -595,25 +595,25 @@
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
-      "total_lines": 77,
+      "total_lines": 79,
       "sections": [
-        {"header":"CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":77,"anchor":"#chapter-eight-system-alignment-certification"},
+        {"header":"CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":79,"anchor":"#chapter-eight-system-alignment-certification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":15,"line_end":22,"anchor":null},
         {"header":"2. Why Certification Uses Independent, Scaled Review","level":3,"line_start":23,"line_end":31,"anchor":null},
         {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":64,"anchor":null},
-        {"header":"4. Records and Continuing Review","level":3,"line_start":65,"line_end":68,"anchor":null},
-        {"header":"5. Relationship to Standing","level":3,"line_start":69,"line_end":77,"anchor":null}
+        {"header":"4. Records and Continuing Review","level":3,"line_start":65,"line_end":70,"anchor":null},
+        {"header":"5. Relationship to Standing","level":3,"line_start":71,"line_end":79,"anchor":null}
       ]
     },
     "core_09.000_institutional_alignment_certification_evaluation.md": {
-      "total_lines": 73,
+      "total_lines": 75,
       "sections": [
-        {"header":"CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":73,"anchor":"#chapter-nine-institutional-alignment-certification"},
+        {"header":"CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":75,"anchor":"#chapter-nine-institutional-alignment-certification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":15,"line_end":22,"anchor":null},
         {"header":"2. Why Institutional Review Has Its Own Tests and Limits","level":3,"line_start":23,"line_end":31,"anchor":null},
         {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":60,"anchor":null},
-        {"header":"4. Records, Reopening, and New Authority","level":3,"line_start":61,"line_end":64,"anchor":null},
-        {"header":"5. Relationship to System Certification","level":3,"line_start":65,"line_end":73,"anchor":null}
+        {"header":"4. Records, Reopening, and New Authority","level":3,"line_start":61,"line_end":66,"anchor":null},
+        {"header":"5. Relationship to System Certification","level":3,"line_start":67,"line_end":75,"anchor":null}
       ]
     },
     "core_10.000_standing_assessment.md": {
@@ -987,17 +987,35 @@
       ]
     },
     "subcore_02.010_process_monitoring_statistical_process_control.md": {
-      "total_lines": 255,
+      "total_lines": 265,
       "sections": [
-        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":255,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
+        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":265,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":48,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Variation Is Watched","level":3,"line_start":49,"line_end":75,"anchor":"#2-why-variation-is-watched"},
-        {"header":"3. Measuring a Process's Risk","level":3,"line_start":76,"line_end":101,"anchor":"#3-measuring-a-processs-risk"},
-        {"header":"4. Monitoring Class","level":3,"line_start":102,"line_end":123,"anchor":"#4-monitoring-class"},
-        {"header":"5. What Each Class Requires","level":3,"line_start":124,"line_end":166,"anchor":"#5-what-each-class-requires"},
-        {"header":"6. Reading the Measures","level":3,"line_start":167,"line_end":195,"anchor":"#6-reading-the-measures"},
-        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":196,"line_end":231,"anchor":"#7-comparable-measures-and-guardrails"},
-        {"header":"8. Learning and Competence","level":3,"line_start":232,"line_end":255,"anchor":"#8-learning-and-competence"}
+        {"header":"3. Measuring a Process's Risk","level":3,"line_start":76,"line_end":104,"anchor":"#3-measuring-a-processs-risk"},
+        {"header":"4. Monitoring Class","level":3,"line_start":105,"line_end":129,"anchor":"#4-monitoring-class"},
+        {"header":"5. What Each Class Requires","level":3,"line_start":130,"line_end":175,"anchor":"#5-what-each-class-requires"},
+        {"header":"6. Reading the Measures","level":3,"line_start":176,"line_end":206,"anchor":"#6-reading-the-measures"},
+        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":207,"line_end":241,"anchor":"#7-comparable-measures-and-guardrails"},
+        {"header":"8. Learning and Competence","level":3,"line_start":242,"line_end":265,"anchor":"#8-learning-and-competence"}
+      ]
+    },
+    "subcore_02.020_root_cause_analysis_and_corrective_action.md": {
+      "total_lines": 281,
+      "sections": [
+        {"header":"SUBCORE 2-B: ROOT-CAUSE ANALYSIS AND CORRECTIVE ACTION","level":1,"line_start":2,"line_end":281,"anchor":"#subcore-2-b-root-cause-analysis-and-corrective-action"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Root Causes Must Be Identified","level":3,"line_start":40,"line_end":61,"anchor":"#2-why-root-causes-must-be-identified"},
+        {"header":"3. Applicability and Responsibility","level":3,"line_start":62,"line_end":85,"anchor":"#3-applicability-and-responsibility"},
+        {"header":"4. Mandatory and Discretionary Triggers","level":3,"line_start":86,"line_end":116,"anchor":"#4-mandatory-and-discretionary-triggers"},
+        {"header":"5. Immediate Containment and Evidence Preservation","level":3,"line_start":117,"line_end":136,"anchor":"#5-immediate-containment-and-evidence-preservation"},
+        {"header":"6. Investigation and Causal Analysis","level":3,"line_start":137,"line_end":160,"anchor":"#6-investigation-and-causal-analysis"},
+        {"header":"7. Independence and Conflicts of Interest","level":3,"line_start":161,"line_end":178,"anchor":"#7-independence-and-conflicts-of-interest"},
+        {"header":"8. Corrective and Preventive Action","level":3,"line_start":179,"line_end":198,"anchor":"#8-corrective-and-preventive-action"},
+        {"header":"9. Training and Competence Evaluation","level":3,"line_start":199,"line_end":219,"anchor":"#9-training-and-competence-evaluation"},
+        {"header":"10. Verification of Effectiveness","level":3,"line_start":220,"line_end":239,"anchor":"#10-verification-of-effectiveness"},
+        {"header":"11. Publication, Institutional Learning, and Recurrence","level":3,"line_start":240,"line_end":257,"anchor":"#11-publication-institutional-learning-and-recurrence"},
+        {"header":"12. Oversight, Challenge, and Escalation","level":3,"line_start":258,"line_end":281,"anchor":"#12-oversight-challenge-and-escalation"}
       ]
     },
     "subcore_03.010_definition_structure.md": {
@@ -2380,9 +2398,9 @@
       ]
     },
     "subcore_19.010_special_enforcement.md": {
-      "total_lines": 371,
+      "total_lines": 369,
       "sections": [
-        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":371,"anchor":null},
+        {"header":"SUBCORE 19-A: SPECIAL ENFORCEMENT","level":1,"line_start":1,"line_end":369,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Special Enforcement Exists","level":3,"line_start":72,"line_end":111,"anchor":"#2-why-special-enforcement-exists"},
         {"header":"3. Shared Floors","level":3,"line_start":112,"line_end":267,"anchor":"#3-shared-floors"},
@@ -2404,13 +2422,13 @@
         {"header":"4. Money, Assets, and Seizure","level":3,"line_start":268,"line_end":297,"anchor":"#4-money-assets-and-seizure"},
         {"header":"5. Potential Violence and Force","level":3,"line_start":298,"line_end":346,"anchor":"#5-potential-violence-and-force"},
         {"header":"5.1 Enforcement Review Office","level":4,"line_start":337,"line_end":346,"anchor":"#51-enforcement-review-office"},
-        {"header":"6. Root-Cause Evaluation","level":3,"line_start":347,"line_end":371,"anchor":"#6-root-cause-evaluation"}
+        {"header":"6. Root-Cause Evaluation","level":3,"line_start":347,"line_end":369,"anchor":"#6-root-cause-evaluation"}
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {
-      "total_lines": 344,
+      "total_lines": 335,
       "sections": [
-        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":344,"anchor":"#subcore-19-b-special-enforcement-procedure"},
+        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":335,"anchor":"#subcore-19-b-special-enforcement-procedure"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":43,"line_end":76,"anchor":null},
         {"header":"3. Money, Assets, and Seizure","level":3,"line_start":77,"line_end":138,"anchor":"#3-money-assets-and-seizure"},
@@ -2428,9 +2446,9 @@
         {"header":"4.7 How It Ends","level":4,"line_start":245,"line_end":258,"anchor":"#47-how-it-ends"},
         {"header":"4.8 When Someone Dies","level":4,"line_start":259,"line_end":273,"anchor":"#48-when-someone-dies"},
         {"header":"4.9 Record, Review, and Care","level":4,"line_start":274,"line_end":288,"anchor":"#49-record-review-and-care"},
-        {"header":"5. Root-Cause Evaluation","level":3,"line_start":289,"line_end":344,"anchor":"#5-root-cause-evaluation"},
-        {"header":"5.1 Statistical Process Control","level":4,"line_start":321,"line_end":330,"anchor":"#51-statistical-process-control"},
-        {"header":"5.2 Training Evaluation","level":4,"line_start":331,"line_end":344,"anchor":"#52-training-evaluation"}
+        {"header":"5. Root-Cause Evaluation","level":3,"line_start":289,"line_end":335,"anchor":"#5-root-cause-evaluation"},
+        {"header":"5.1 Statistical Process Control","level":4,"line_start":320,"line_end":326,"anchor":"#51-statistical-process-control"},
+        {"header":"5.2 Training Evaluation","level":4,"line_start":327,"line_end":335,"anchor":"#52-training-evaluation"}
       ]
     },
     "subcore_19.030_domestic_violence_and_coercive_control.md": {
@@ -3604,22 +3622,22 @@
       ]
     },
     "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md": {
-      "total_lines": 246,
+      "total_lines": 253,
       "sections": [
-        {"header":"CS-4.325: Adaptive Sustainability and Ecosystem Resilience","level":1,"line_start":1,"line_end":246,"anchor":null},
-        {"header":"CS-4.325 §2 System Health and Degradation Awareness","level":2,"line_start":54,"line_end":77,"anchor":"#cs-4325-1-purpose-role-and-scope"},
-        {"header":"CS-4.325 §3 Adaptive Allocation Requirement","level":2,"line_start":78,"line_end":145,"anchor":null},
-        {"header":"3.1 Root Cause Analysis","level":3,"line_start":85,"line_end":101,"anchor":null},
-        {"header":"3.2 Cause-Aligned Allocation Mitigation","level":3,"line_start":102,"line_end":122,"anchor":null},
-        {"header":"3.3 Uncertainty and Multi-Cause Conditions","level":3,"line_start":123,"line_end":134,"anchor":null},
-        {"header":"3.4 Feedback and Iteration","level":3,"line_start":135,"line_end":145,"anchor":null},
-        {"header":"CS-4.325 §4 Ecosystem Interdependence","level":2,"line_start":146,"line_end":173,"anchor":null},
-        {"header":"CS-4.325 §5 Ecosystem Risk Response","level":2,"line_start":174,"line_end":192,"anchor":null},
-        {"header":"CS-4.325 §6 Anti-Concentration and Resilience","level":2,"line_start":193,"line_end":201,"anchor":null},
-        {"header":"CS-4.325 §7 Transparency and Feedback","level":2,"line_start":202,"line_end":210,"anchor":null},
-        {"header":"CS-4.325 §8 Governance Integration","level":2,"line_start":211,"line_end":217,"anchor":null},
-        {"header":"CS-4.325 §9 Self-Healing and Recovery-Path Integration","level":2,"line_start":218,"line_end":233,"anchor":null},
-        {"header":"CS-4.325 §10 Regenerative Alignment, Circular Material Flows, and Bioregional Stewardship (Implementation Profile)","level":2,"line_start":234,"line_end":246,"anchor":null}
+        {"header":"CS-4.325: Adaptive Sustainability and Ecosystem Resilience","level":1,"line_start":1,"line_end":253,"anchor":null},
+        {"header":"CS-4.325 §2 System Health and Degradation Awareness","level":2,"line_start":59,"line_end":82,"anchor":"#cs-4325-1-purpose-role-and-scope"},
+        {"header":"CS-4.325 §3 Adaptive Allocation Requirement","level":2,"line_start":83,"line_end":152,"anchor":null},
+        {"header":"3.1 Root Cause Analysis","level":3,"line_start":90,"line_end":108,"anchor":null},
+        {"header":"3.2 Cause-Aligned Allocation Mitigation","level":3,"line_start":109,"line_end":129,"anchor":null},
+        {"header":"3.3 Uncertainty and Multi-Cause Conditions","level":3,"line_start":130,"line_end":141,"anchor":null},
+        {"header":"3.4 Feedback and Iteration","level":3,"line_start":142,"line_end":152,"anchor":null},
+        {"header":"CS-4.325 §4 Ecosystem Interdependence","level":2,"line_start":153,"line_end":180,"anchor":null},
+        {"header":"CS-4.325 §5 Ecosystem Risk Response","level":2,"line_start":181,"line_end":199,"anchor":null},
+        {"header":"CS-4.325 §6 Anti-Concentration and Resilience","level":2,"line_start":200,"line_end":208,"anchor":null},
+        {"header":"CS-4.325 §7 Transparency and Feedback","level":2,"line_start":209,"line_end":217,"anchor":null},
+        {"header":"CS-4.325 §8 Governance Integration","level":2,"line_start":218,"line_end":224,"anchor":null},
+        {"header":"CS-4.325 §9 Self-Healing and Recovery-Path Integration","level":2,"line_start":225,"line_end":240,"anchor":null},
+        {"header":"CS-4.325 §10 Regenerative Alignment, Circular Material Flows, and Bioregional Stewardship (Implementation Profile)","level":2,"line_start":241,"line_end":253,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md": {

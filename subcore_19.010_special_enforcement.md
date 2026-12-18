@@ -355,14 +355,12 @@ Each adopter must provide an **Enforcement Review Office (ERO)** within the inde
 
 <br>
 
-*In plain terms: when enforcement keeps failing in the same way, someone independent finds out why. They look at design, incentives, and capacity, not just at the individuals involved. What they find is published, and a plan to fix it gets deadlines.*
+*In plain terms: serious harm or repeated failure in enforcement requires an independent inquiry and a plan to prevent recurrence.*
 
-This section governs referrals under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) for patterns of enforcement failure. The full text, including the automatic triggers and the **root-cause review period**, is in [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation). Its guarantees are:
+Enforcement evaluations follow [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) with the additional safeguards in [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation). They apply whenever the enforcement rules require an evaluation, regardless of the enforcement body's class.
 
-- **Who can start it:** a forum refers a pattern, and any affected party or protected reporter may ask it to. An evaluation also opens on its own when one body fails too often, or when enforcement causes a death or serious bodily injury.
-- **Independent evaluator:** someone independent of the body whose failure is in question leads it.
-- **Causes and correction:** the evaluator examines individual conduct, design, incentives, funding, capacity, data, and rules. The evaluator tests how well training works and uses statistical process control where the data support it to identify patterns and check whether corrections last.
-- **Published, with a plan:** findings are published with personal information protected, and the referring forum orders a corrective plan with deadlines. A cause in this Constitution's own text goes to the amendment process.
+- **Opening:** any affected party or protected reporter may ask a forum to refer a pattern. An evaluation opens automatically when failures exceed the published threshold or enforcement causes death or serious bodily injury.
+- **Independence and correction:** an independent evaluator leads the inquiry, checks training and performance, and publishes findings with personal information protected. The referring forum orders a corrective plan with deadlines where a cause is found.
 
 ---
 

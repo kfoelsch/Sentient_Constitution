@@ -189,6 +189,20 @@
       "ordinal_name": "S2-A"
     },
     {
+      "old_id": "Subcore 2-B (new)",
+      "original_file": "subcore_02.020_root_cause_analysis_and_corrective_action.md",
+      "machine_id": "SUB-02020",
+      "display_id": "S2-B",
+      "layer": "SUBCORE",
+      "core_home": "02",
+      "title": "S2-B",
+      "destination_file": "subcore_02.020_root_cause_analysis_and_corrective_action.md",
+      "status": "active",
+      "machine_number": "02020",
+      "layer_digit": "0",
+      "ordinal_name": "S2-B"
+    },
+    {
       "old_id": "Chapter 2",
       "original_file": "core_02_definition_structure.md",
       "machine_id": "SUB-03010",

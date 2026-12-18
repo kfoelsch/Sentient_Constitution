@@ -66,6 +66,8 @@ The disposition may be full, provisional, or not certified under the applicable 
 
 The System Certification Record carries the classification, evaluation, disposition, conditions, and review material required by the detailed rules. Its contents are in [Subcore 8-E](subcore_08.050_system_certification_record_contents.md). Publication, monitoring, challenge, recertification, and reopening are governed by [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md). Worked illustrations are in [CS-8.320 — System Alignment Certification Illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations).
 
+At certification and recertification, the reviewing forum must check the System’s compliance with [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) where it applies. The System Certification Record must show which corrections proved effective, the evidence for that conclusion, and what remains open for follow-up.
+
 ### 5. Relationship to Standing
 
 Certification findings and system operation may supply facts to Standing Records only through the verified-input rules. Certification does not replace the separate standing questions in Chapter Ten.

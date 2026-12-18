@@ -62,6 +62,8 @@ The institution's status, the scope of any certified authority, and the interact
 
 The Institutional Certification Record and continuing review follow [Subcore 9-E](subcore_09.050_new_material_authority_system_reopening.md) and [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md). New material authority is governed by its defined wait and qualifications, and may require the affected systems to be reopened under the detailed rules.
 
+At certification and recertification, the reviewing forum must check the Institution’s compliance with [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) where it applies. The Institutional Certification Record must show which corrections proved effective, the evidence for that conclusion, and what remains open for follow-up.
+
 ### 5. Relationship to System Certification
 
 Institutional findings do not certify a system or displace a system's own go-live gate. Where an institutional event affects a system, the applicable system review and reopening rules remain controlling.

@@ -298,6 +298,7 @@ Distributed understanding does **not** require every sentient to master every su
 - Read with: [§15.1 Distributed Understanding](#151-distributed-understanding) (*community understanding and institutional learning are distinct facets of the same competence-at-scale requirement, not substitutes for each other*).
 - Downstream:
   - [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) (*risk-scaled monitoring rules*);
+  - [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action);
   - [§15.3 Openness Aspiration](#153-openness-aspiration); and
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (*institutional learning and incentive alignment*).
 </details>
@@ -358,6 +359,9 @@ Institutional development is the organizational facet of **Pillar 3** under **[�
   - retention of competence
 - **Tetrad:** it carries the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs through institutional learning that keeps competence, feedback, and scrutiny pathways live rather than static.
 - **Not satisfied by:** upgrading technical artifacts while leaving governance and workforce understanding static.
+
+**Monitoring and correction:**
+
 - **When measurement applies:** where materially relevant behavior supports **repeated, comparable measurement** under [Verifiability](definitions/transparency_and_audit.md#defo18-verifiability) read with [Auditability](definitions/transparency_and_audit.md#defo11-auditability):
   - **statistical process control** implements those feedback loops by watching variation over time;
   - that monitoring is paired with **documented investigation and correction** when indicators warrant; and
@@ -367,6 +371,8 @@ Institutional development is the organizational facet of **Pillar 3** under **[�
   - substitute favorable metrics for substantive alignment
   - narrow evaluation to convenient proxies
   - defeat [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) or [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) through gaming or misrepresentation
+
+**Root-cause analysis:** [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) sets the investigation, correction, and verification duties for every public Institution and for every System or Institution of Class C or higher. These duties also apply to a single serious incident, even when repeated measurement is impossible.
 
 <a id="153-openness-aspiration"></a>
 #### 15.3 Openness Aspiration
