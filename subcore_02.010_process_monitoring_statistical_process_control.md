@@ -36,7 +36,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 
 **Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
 
-- **Independent Bodies:** each Subcore 7-A through 7-S, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*);
+- **Independent Bodies:** each Subcore 7-A through 7-T, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*);
 - **Forums:** [Subcore 17-B §5 Statistical Process Control in Forums](subcore_17.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
 - **Assemblies:** [Chapter Eighteen §12 Statistical Process Control in Assemblies](core_18.000_assemblies.md#12-statistical-process-control-in-assemblies); and
 - **Enforcement:** [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.
@@ -91,6 +91,9 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 - **The measure:** the process's **yearly LEQU at risk**, measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) provides for a process: for each way the process can fail or cause harm, how likely that is per year, times how many it would reach, times the LEQU each would lose, added across the ways it can fail.
 - **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
 - **What does not count:** a risk that falls only on the sentient who chose it, and a risk disclosed to and accepted by those who bear it and managed with care, as **Subcore 10-D** provides.
+
+**How the assessment is used:**
+
 - **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials) (*Risk line*), the higher class applies until better data show otherwise.
 - **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
 - **What the figure does and does not do:**
@@ -117,6 +120,9 @@ Each process has a **monitoring class**, set as follows:
 - **Process class:** apply the class tests of [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials), including its risk line, to the process alone, as if it were a System of its own.
 - **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
 - **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
+
+**Keeping the classification accurate:**
+
 - **Splitting:** dividing a process into parts so that no part reaches a higher class is a scope-and-boundary evasion under [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns). The parts are classed together.
 - **Reassessed:** the monitoring class is reassessed at each certification and whenever the process, its reach, or its risk changes materially.
 
@@ -144,6 +150,9 @@ The duties are cumulative. Each class carries every duty of the classes below it
   - **Signal rules:** keep run charts with published rules for what counts as a signal, such as a run of results on one side of the center line or a sustained trend.
   - **Investigate and fix:** investigate each signal, record its cause and fix, name who carries out the fix and by when, and check whether the fix worked.
   - **Publish:** publish a summary of signals, causes, and fixes with each certification.
+
+**Control charts and verification:**
+
 - **Class B:**
   - **Control charts:** keep control charts with stated control limits, stating how the limits were calculated, which signals warrant investigation, and the confidence a finding needs.
   - **Tolerance:** publish the tolerance for each measure and report, with each reading, whether the process is in control and whether it is in tolerance (§6 *Reading the Measures*).
@@ -176,6 +185,8 @@ The duties are cumulative. Each class carries every duty of the classes below it
 <br>
 
 *In plain terms: leave ordinary ups and downs alone, fix what a signal points to, and send problems built into the system to those who built it.*
+
+Where [Subcore 2-B §4 Mandatory and Discretionary Triggers](subcore_02.020_root_cause_analysis_and_corrective_action.md#4-mandatory-and-discretionary-triggers) requires a formal analysis, the Operating Party must follow that procedure alongside the monitoring duties here. A lower monitoring class or the absence of a signal does not excuse a required analysis.
 
 Each reading leads to one of these responses:
 
@@ -210,9 +221,8 @@ The forum finds where the problem lies, whether in staffing, funding, methods, c
 
 - define the starting event, the population, and the follow-up period;
 - report both counts and rates, and compare results over equivalent periods at risk;
-- compare like with like, keeping different kinds of activity on separate charts;
-- distinguish individual sentients from repeated contacts; and
-- show missing outcomes separately. Silence, fewer reports, and closed cases do not by themselves show that harm has fallen.
+- compare like with like, keeping different kinds of activity on separate charts; and
+- distinguish individual sentients from repeated contacts and show missing outcomes separately. Silence, fewer reports, and closed cases do not by themselves show that harm has fallen.
 
 **Guardrails:** these hold at every class:
 
@@ -252,4 +262,4 @@ Statistical process control is learned at every point where it is used:
 
 **Previous file:** [core_02.050_governance_incentive_application.md](core_02.050_governance_incentive_application.md)
 
-**Next file:** [core_03.000_definitions_home.md](core_03.000_definitions_home.md)
+**Next file:** [subcore_02.020_root_cause_analysis_and_corrective_action.md](subcore_02.020_root_cause_analysis_and_corrective_action.md)

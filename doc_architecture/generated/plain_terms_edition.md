@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **515** of **805** headings carry a gloss (64%).
+Coverage: **517** of **807** headings carry a gloss (64%).
 
 ## Contents
 
@@ -38,8 +38,8 @@ Coverage: **515** of **805** headings carry a gloss (64%).
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
 - [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/27 glossed)
-- [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (11/19 glossed)
-- [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (8/12 glossed)
+- [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (12/20 glossed)
+- [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (9/13 glossed)
 - [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (16/33 glossed)
 - [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-one-non-regression-and-substantive-amendment-validity) — `core_21.000_non_regression.md` (7/8 glossed)
 - [CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](#chapter-twenty-two-amendment-ratification-and-procedural-validity) — `core_22.000_amendment_ratification.md` (23/34 glossed)
@@ -766,7 +766,7 @@ you must not need a PhD in every subsystem to live safely inside shared systems 
 
 ##### 15.2 Institutional Development
 
-institutions have to actually learn — not just upgrade software while those in charge stay clueless. That means feedback loops, documented fixes when things fall out of alignment, and keeping competence from walking out the door. Where behavior can be measured repeatably, tracking how performance varies over time is one proportionate way to implement those loops — **statistical process control** is a well-known pattern for that discipline, not a requirement everywhere. Numbers alone do not count: when indicators look wrong, someone has to investigate and fix the root cause. Dashboards must be honest, scaled to real impact, and written so affected sentients can understand them — not gamed to look good while nothing changes.
+institutions have to actually learn — not just upgrade software while those in charge stay clueless. That means feedback loops, documented fixes when things fall out of alignment, and keeping competence from walking out the door. Where results can be measured repeatably, they are tracked over time with **statistical process control**, and the more harm a process can do to others, the more thoroughly: Subcore 2-A ties the depth of that watching to the same classes, P through A, that scale other duties. Numbers alone do not count: when indicators look wrong, someone has to investigate and fix the root cause. Dashboards must be honest, scaled to real impact, and written so affected sentients can understand them — not gamed to look good while nothing changes.
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#152-institutional-development)
 
@@ -4012,7 +4012,7 @@ forums need help before a case exists, while deciding, and after — inspectors 
 
 ## CHAPTER EIGHTEEN: ASSEMBLIES
 
-Source file: [`core_18.000_assemblies.md`](../../core_18.000_assemblies.md) · 11/19 headings glossed
+Source file: [`core_18.000_assemblies.md`](../../core_18.000_assemblies.md) · 12/20 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4122,9 +4122,15 @@ foreign policy and diplomatic negotiation stay with the national executive and n
 
 [Source](../../core_18.000_assemblies.md#113-consular-protection-abroad)
 
+#### 12. Statistical Process Control in Assemblies
+
+each assembly tracks over time whether it does what this Constitution requires of it on time, without ranking its members.
+
+[Source](../../core_18.000_assemblies.md#12-statistical-process-control-in-assemblies)
+
 ## CHAPTER NINETEEN: ENFORCEMENT
 
-Source file: [`core_19.000_enforcement.md`](../../core_19.000_enforcement.md) · 8/12 headings glossed
+Source file: [`core_19.000_enforcement.md`](../../core_19.000_enforcement.md) · 9/13 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4191,6 +4197,12 @@ a binding order is carried out exactly as decided. Carrying it out harder, wider
 freezing or seizing money or property, anything that could turn violent, domestic violence or coercive-control disputes, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcores 19-A through 19-E. This section says which matters go there.
 
 [Source](../../core_19.000_enforcement.md#8-routing-to-special-enforcement)
+
+#### 9. Statistical Process Control in Enforcement
+
+every body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.
+
+[Source](../../core_19.000_enforcement.md#9-statistical-process-control-in-enforcement)
 
 ## CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP
 

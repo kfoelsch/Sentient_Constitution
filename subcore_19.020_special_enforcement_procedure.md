@@ -299,7 +299,7 @@ The Enforcement Review Office (ERO) under [Subcore 19-A §5.1 Enforcement Review
 
 *In plain terms: when enforcement causes death or serious bodily injury or keeps failing in the same way, an independent evaluator asks why. The evaluator checks whether training worked in practice and whether changes prevent the same harm from happening again.*
 
-This section governs referrals under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) for patterns of enforcement failure.
+The evaluator must apply [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) to each enforcement evaluation. These additional triggers and safeguards apply even when the general procedure alone would not require an evaluation.
 
 - **Opening an evaluation:**
   - **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement): the same kind of binding order repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same body or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
@@ -308,10 +308,9 @@ This section governs referrals under [Chapter Nineteen §8 Routing to Special En
     - any step of enforcement causes a death or serious bodily injury.
 
     The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
-- **Conducting it:**
-  - **Independent evaluator:** the evaluation is led by a body independent of the one whose failure is in question, under the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging*).
-  - **What it looks at:** design, incentives, funding and capacity, training, data, and the rules themselves, as well as the conduct of individuals. Its purpose is to find what to change so the failure stops, not to find someone to blame. Individual accountability continues on its own path.
-  - **Methods:** the evaluator applies [§5.1 Statistical Process Control](#51-statistical-process-control) and [§5.2 Training Evaluation](#52-training-evaluation) to each evaluation.
+- **Conducting the evaluation:**
+  - **Independence:** the lead evaluator must be independent of the body being evaluated, as required by [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging*).
+  - **Methods:** apply both [§5.1 Statistical Process Control](#51-statistical-process-control) and [§5.2 Training Evaluation](#52-training-evaluation) in every evaluation.
 - **Findings and follow-up:**
   - **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.
   - **Durability link:** a finding that remedy capacity is missing or failing is a [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) failure, and a capacity-failure claim may also be heard under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
@@ -320,22 +319,14 @@ This section governs referrals under [Chapter Nineteen §8 Routing to Special En
 <a id="51-statistical-process-control"></a>
 #### 5.1 Statistical Process Control
 
-The evaluator uses **statistical process control** under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), at the monitoring class each enforcement process earns there and wherever comparable observations over time support it. The following apply that Subcore to enforcement:
+Apply [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) at the monitoring class of each enforcement process. Group comparable cases by enforcement step and starting risk. Record the period, case counts, and rates such as injuries per use of force or missed deadlines per binding order due.
 
-- **Establish a baseline:** group comparable cases by the kind of enforcement and the risks involved. Record the period, case counts, and measures used, such as injuries per use of force or missed deadlines per binding order due.
-- **Check variation:** plot the measures over time on a control chart. State how the control limits were calculated and which signals warrant investigation, such as a point outside the limits or a sustained shift. Examine both persistent causes in ordinary practice and specific changes that could explain a signal.
-- **Protect individual review:** a stable pattern can still cause unacceptable harm. A signal alone proves no violation. If observations are too few or inconsistent, explain the limits and examine individual cases and near misses. No statistical test delays or displaces a required review or evaluation.
-- **Verify correction:** mark when each change took effect and compare later results with the baseline. Report whether improvement lasts, whether harm shifted elsewhere, and what remains uncertain.
+Where the data support a control chart, plot results over time, explain how the control limits were calculated and which signals require investigation, and examine both persistent causes and unusual changes. Apply [Subcore 2-B §10 Verification of Effectiveness](subcore_02.020_root_cause_analysis_and_corrective_action.md#10-verification-of-effectiveness) to check whether corrections last. When data are sparse, examine cases and near misses directly without delaying any required review.
 
 <a id="52-training-evaluation"></a>
 #### 5.2 Training Evaluation
 
-The evaluator checks whether those involved could apply the required safeguards under the conditions they faced.
-
-- **Reconstruct the task:** compare what the binding order and safeguards required with what personnel were taught, practiced, and assessed on. Identify missing, outdated, or conflicting instructions.
-- **Test performance:** use records of actual conduct and realistic exercises to check whether personnel retained and applied the skills, including de-escalation, recognizing surrender, and stopping force. Attendance alone does not establish competence.
-- **Identify the cause:** distinguish gaps in instruction, practice, or supervision from barriers such as inadequate staffing, equipment, or time. Direct corrections to the causes found.
-- **Check results:** for each training correction, the corrective plan names who will reassess performance, when, and how. Compare later exercises and field results with earlier performance. If the gap persists, report it to the forum and revise the plan.
+Apply [Subcore 2-B §9 Training and Competence Evaluation](subcore_02.020_root_cause_analysis_and_corrective_action.md#9-training-and-competence-evaluation) in every enforcement evaluation. Compare the binding order and safeguards with what personnel learned and could do under the conditions they faced. Test de-escalation, recognition of surrender, and stopping force in realistic exercises and actual practice where relevant. If reassessment shows a continuing gap, report it to the forum and revise the plan.
 
 ---
 
