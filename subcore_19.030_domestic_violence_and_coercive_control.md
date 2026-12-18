@@ -160,6 +160,46 @@ When credible risk of domestic violence or coercive control is shown, protective
   - household essentials during any asset freeze under [Subcore 19-A §4](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure) (*Money, Assets, and Seizure*).
 - **Evidence preservation:** Extenuating-circumstance deletion or shared-account controls must never be used to destroy evidence of domestic violence, threats, or coercive control, consistent with [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
 
+#### 4.4 Data Safety During and After Protection
+
+*In plain terms: a receipt, a password reset, or a message on a shared device can reveal that you asked for help or where you went. Everyone handling your information must protect those clues too.*
+
+The [Domestic Enforcement Office (DEO)](#51-domestic-enforcement-office) and every institution or service handling protection data must apply these safeguards from first contact, including after a request is withdrawn or a case closes. They apply wherever the data remains, including with contractors and in archives and backups.
+
+Protection data includes anything that could reveal a request, identify a sentient seeking or providing protection, or expose a dependent, safe contact, route, location, or safety plan, alone or in combination. These duties add to [Subcore 19-D §4 Privacy, Non-Disclosure, and Record Safety](subcore_19.040_violence_risk_and_survivor_safeguards.md#4-privacy-non-disclosure-and-record-safety).
+
+**Classification and protection of domestic enforcement data:**
+
+- **Type I and Type K:** every holder must treat domestic enforcement protection data as both **Type I** (personal data) and **Type K** (identity and verification data). Apply the **Private K** safeguards to the link between a sentient and a request, case, or safety plan, even when the identifier itself is public.
+- **Highest applicable protection:** apply the strongest safeguards required by either type and by any other applicable classification. Access is restricted by default. Systems must encrypt the data in storage and in transit and limit key access under [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.070_data_types.md#42-protective-storage-transmission-and-key-custody).
+
+##### 4.4.1 Safe Communication and Account Recovery
+
+The responder must establish how the sentient can safely receive help without alerting the sentient posing the threat.
+
+- **Safe contact:** confirm which devices, accounts, channels, and times are safe before replying or sending a notice. If none is safe, arrange another way to communicate without delaying help. A previously safe channel may become unsafe.
+- **Shared access:** check with the sentient for shared accounts, linked devices, location sharing, and recovery contacts. Offer an independent way to communicate and recover access without approval from anyone posing a threat.
+- **Temporary communication devices:** with the sentient's consent, the DEO may provide a temporary (“burner”) device for secure communication independent of shared devices and accounts. The sentient may choose a device disguised as an everyday object. Providing the device gives the DEO no authority to monitor communications or track the sentient.
+- **Safe changes:** before changing credentials, ending shared access, or disabling tracking, explain what alerts or visible changes could result and plan the timing with the sentient. Support independent recovery under [Subcore 4-A §11.1 Identity self-ownership and recoverability](subcore_04.072_data_governance_and_control.md#111-identity-self-ownership-and-recoverability). Never require these changes before providing an escort.
+
+##### 4.4.2 Access, Disclosure, and Retention
+
+Each holder must protect both the contents of a communication and the traces it leaves.
+
+- **Indirect disclosure:** prevent exposure through notifications, bills, benefit statements, calendars, travel histories, search results, and file details such as timestamps or location tags. Use a safe alternative for required notices.
+- **Insider access:** restrict access to unconflicted staff who need it for an assigned task. Log who viewed, changed, exported, or shared the data and why. Protect those logs, review unusual access, and withdraw permissions when the task ends. Apply [§6 Enforcement Personnel as Subjects of Allegations](#6-enforcement-personnel-as-subjects-of-allegations) whenever enforcement personnel are implicated.
+- **Safe handoffs:** before sharing, verify the recipient, their authority, and the safety of the delivery channel. Send only what the task requires. Confirm receipt securely. The recipient must maintain the same safeguards and apply them to any further transfer.
+- **Copies and disposal:** collect only what is necessary. Preserve evidence and all data that the applicable retention rules require the holder to keep. Securely remove unnecessary copies when lawful. Restoring a backup must never restore unsafe access, contact settings, or disclosures.
+
+##### 4.4.3 Response to Suspected Exposure
+
+If protection data may have reached an unauthorized recipient or exposed a sentient to danger, the holder must act without waiting for proof of harm.
+
+- **Contain:** stop further disclosure, secure affected accounts and copies, and preserve evidence and access logs without cutting off the sentient's access to help.
+- **Warn safely:** as soon as a safe channel is verified, tell the affected sentient what may have been exposed and what help is available. If no channel is safe, arrange protected contact through an unconflicted responder. Never send the warning through a channel that may be compromised.
+- **Restore safety:** reassess the danger with the affected sentient. Arrange renewed protection, safe relocation, or credential recovery as needed and with their consent.
+- **Review and correct:** document the exposure and response securely, refer suspected misconduct for independent review, and verify that corrections prevent further disclosure. Include the incident or near miss in [§5.3 Ongoing Evaluation of Domestic Enforcement](#53-ongoing-evaluation-of-domestic-enforcement) without revealing protected details.
+
 ### 5. Enforcement, Escalation, and Institutional Routing
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
