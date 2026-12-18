@@ -70,7 +70,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - the [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record), which governs the transition and is closed and archived when the Adoption Charter takes over;
     - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); and
     - the meaning of each entry it states, which the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions own.
-  - **Depends on:** [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+  - **Depends on:** [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), the minimum that must be published openly so sentients can understand, oversee, and challenge what affects them. The Adoption Charter is published under that standard, so anyone, including other adopters, can read it without asking. Without that standard in place, the Adoption Charter would have no rule for how it is published.
   - This entry gives the Chapter Three meaning only. A duty to publish an Adoption Charter, its minimum contents, and the levels of trust an adopter may extend must be stated in an operative chapter. This entry does not create one.
 <a id="adoption-charter-a"></a>
 - **How to measure and assess**
