@@ -382,6 +382,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **At least Class B methods:** it applies at least the Class B duties of that section to these measures; and
 - **No delay:** a review never delays or replaces the audit under §5.3 (*Checking the Result*) or a challenge under §8 (*Records, Accuracy, and Challenge*). An incident or signal does not by itself show that a result is wrong: that is decided under §8 (*Records, Accuracy, and Challenge*).
 
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 **Reported with its accuracy report:** these results are published with the report under §8 (*Records, Accuracy, and Challenge*).
 
 ---

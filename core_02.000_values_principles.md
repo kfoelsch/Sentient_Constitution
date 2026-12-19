@@ -1050,6 +1050,12 @@ Sometimes safety is a good reason to limit what gets published or shared: data a
 
 Even then, keep as much honesty and checkability as you safely can. Use protected records, independent review, delayed release, redaction, secure access, or something similar. Never use a limit to bury unwelcome evidence, hide a safety defect, or make agreement look stronger than it is.
 
+**Security weaknesses:** a weakness in a system or process that someone could use to alter a vote, a record of official acts or entitlements, or a safety control is a safety-sensitive limit of this kind. Disclosure runs in this order:
+
+- **Told without delay:** that the weakness exists, what it could affect, and what is being done about it are disclosed to those who rely on the system or process;
+- **May wait:** only the details that would help someone use the weakness, and only until it is fixed or the danger has otherwise passed, under [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints); and
+- **Published in full:** once it is fixed, the full account is published, including how long the weakness was open and whether anyone used it. The wait never hides that it was used.
+
 <a id="52-plain-language-accessibility-participation-and-stewardship-duty"></a>
 #### 5.2 Plain-Language Accessibility (Participation and Stewardship Duty)
 <details>
