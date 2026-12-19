@@ -1,0 +1,11 @@
+# Archived doc_architecture move history: moves 1928–1930
+
+Archived on 2026-12-19 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
+
+---
+
+**One thousand nine hundred and twenty-eighth move (Break down the pause and temporary secrecy rules in Subcore 19-A, custodian request, 2026-12-17, wording and layout only, committed).** In [Subcore 19-A §3.1.2](../subcore_19.010_special_enforcement.md#312-acting-on-the-enforcement-record-and-pausing-a-step), listed each exception separately and distinguished the material change test from the actions of the enforcement body and the forum. In [§3.1.4](../subcore_19.010_special_enforcement.md#314-disclosure-and-protection-of-the-enforcement-record), separated the Type S triggers, limits, independent audit, and return to Type O. No change to thresholds, exceptions, timing, or authority.
+
+**One thousand nine hundred and twenty-ninth move (Clarify safeguard reports and asset returns in Subcore 19-A, custodian request, 2026-12-17, clarification only, committed).** [Subcore 19-A §3.3](../subcore_19.010_special_enforcement.md#33-checks-and-care) now distinguishes this file’s minimum safeguards from overlapping Chapter Four Rights Floors. It identifies the issuing forum’s review under Chapter Nineteen §7 and explains when process integrity is the primary stake under Chapter Seventeen §3.5. Section 4 distinguishes hearing a claim from returning an asset to its owner if the owner took no part in the harm. It restores the timing and the alternative of making good the loss from [Subcore 19-B §3.3](../subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return). No automatic referral or change to jurisdiction, timing, or entitlement.
+
+**One thousand nine hundred and thirtieth move (Custodian sign-off for Subcore 19-A Special Enforcement, custodian decision, 2026-12-17, committed).** The custodian signed off on [Subcore 19-A — Special Enforcement](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) after reviewing the enforcement safeguards and clarifications through move 1929. Added `subcore_19.010_special_enforcement.md` to `tools/architecture/custodian_signoff.json`. This sign-off covers 19-A alone and changes no constitutional text.

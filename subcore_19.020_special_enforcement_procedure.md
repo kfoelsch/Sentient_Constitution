@@ -210,12 +210,14 @@ Non-lethal force is preferred to force that risks injury, and indirect force is 
 5. **Force that risks death:** only against an imminent threat of death or serious bodily injury (see *No killing* in [§4.3 Limits on Force](#43-limits-on-force)), never to carry out a binding order.
 
 - **Regular options:** these force levels are regular, expected options: a enforcement body that may face violence must have force levels 1 to 3 available, trained, and tried before it risks injury or death.
-- **Sentients that are not biological:** for a sentient that runs on a digital or other non-biological substrate, the same force levels apply in the same order and under the same limits, read this way:
-  1. **Containment:** isolating the sentient so they cannot act on others, while communication continues.
-  2. **Indirect means:** cutting their outside access, such as network connections, actuators, and accounts.
-  3. **Non-lethal direct means:** pausing the sentient's activity while preserving their full state so they can resume from the same point.
-  4. **Force that risks injury:** forced modification or partial rollback, only to stop serious harm to others, and only after a complete copy of their prior state is preserved ([Article VI-B, change while status is contested](core_04.010_rights_part_b.md#vi-b-change-while-contested)).
-  5. **Force that risks death:** irreversible deletion or destruction, only under the same imminent-threat rule as force level 5 above.
+
+**Sentients that are not biological:** for a sentient that runs on a digital or other non-biological substrate, the same force levels apply in the same order and under the same limits, read this way:
+
+1. **Containment:** isolating the sentient so they cannot act on others, while communication continues.
+2. **Indirect means:** cutting their outside access, such as network connections, actuators, and accounts.
+3. **Non-lethal direct means:** pausing the sentient's activity while preserving their full state so they can resume from the same point.
+4. **Force that risks injury:** forced modification or partial rollback, only to stop serious harm to others, and only after a complete copy of their prior state is preserved ([Article VI-B, change while status is contested](core_04.010_rights_part_b.md#vi-b-change-while-contested)).
+5. **Force that risks death:** irreversible deletion or destruction, only under the same imminent-threat rule as force level 5 above.
 
 <a id="45-pace-active-attack-and-standoff"></a>
 #### 4.5 Pace: Active Attack and Standoff
@@ -309,6 +311,7 @@ The evaluator must apply [Subcore 2-B — Root-Cause Analysis and Corrective Act
 
     The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
 - **Conducting the evaluation:**
+  - **Lead evaluator:** the ERO under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) leads each evaluation and brings its own case findings and evidence to it. Where the ERO's own reviews are among the failures being evaluated, or the ERO is otherwise implicated or conflicted, an independent substitute leads under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
   - **Independence:** the lead evaluator must be independent of the body being evaluated, as required by [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging*).
   - **Methods:** apply both [§5.1 Statistical Process Control](#51-statistical-process-control) and [§5.2 Training Evaluation](#52-training-evaluation) in every evaluation.
 - **Findings and follow-up:**

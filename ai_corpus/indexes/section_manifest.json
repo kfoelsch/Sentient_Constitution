@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-18T15:28:14+00:00",
+  "generated_at": "2026-12-19T01:40:25+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2442,9 +2442,9 @@
       ]
     },
     "subcore_19.020_special_enforcement_procedure.md": {
-      "total_lines": 335,
+      "total_lines": 338,
       "sections": [
-        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":335,"anchor":"#subcore-19-b-special-enforcement-procedure"},
+        {"header":"SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE","level":1,"line_start":2,"line_end":338,"anchor":"#subcore-19-b-special-enforcement-procedure"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":43,"line_end":76,"anchor":null},
         {"header":"3. Money, Assets, and Seizure","level":3,"line_start":77,"line_end":138,"anchor":"#3-money-assets-and-seizure"},
@@ -2452,19 +2452,19 @@
         {"header":"3.2 The Protected Minimum","level":4,"line_start":101,"line_end":112,"anchor":"#32-the-protected-minimum"},
         {"header":"3.3 Seizure, Third Parties, and Return","level":4,"line_start":113,"line_end":130,"anchor":"#33-seizure-third-parties-and-return"},
         {"header":"3.4 Hidden Assets and Institutions","level":4,"line_start":131,"line_end":138,"anchor":"#34-hidden-assets-and-institutions"},
-        {"header":"4. Potential Violence and Force","level":3,"line_start":139,"line_end":288,"anchor":"#4-potential-violence-and-force"},
+        {"header":"4. Potential Violence and Force","level":3,"line_start":139,"line_end":290,"anchor":"#4-potential-violence-and-force"},
         {"header":"4.1 Who May Use Force","level":4,"line_start":157,"line_end":166,"anchor":"#41-who-may-use-force"},
         {"header":"4.2 Before Force","level":4,"line_start":167,"line_end":185,"anchor":"#42-before-force"},
         {"header":"4.3 Limits on Force","level":4,"line_start":186,"line_end":193,"anchor":"#43-limits-on-force"},
-        {"header":"4.4 The Force Ladder","level":4,"line_start":194,"line_end":220,"anchor":"#44-the-force-ladder"},
-        {"header":"4.5 Pace: Active Attack and Standoff","level":4,"line_start":221,"line_end":234,"anchor":"#45-pace-active-attack-and-standoff"},
-        {"header":"4.6 Protecting Life and Others","level":4,"line_start":235,"line_end":244,"anchor":"#46-protecting-life-and-others"},
-        {"header":"4.7 How It Ends","level":4,"line_start":245,"line_end":258,"anchor":"#47-how-it-ends"},
-        {"header":"4.8 When Someone Dies","level":4,"line_start":259,"line_end":273,"anchor":"#48-when-someone-dies"},
-        {"header":"4.9 Record, Review, and Care","level":4,"line_start":274,"line_end":288,"anchor":"#49-record-review-and-care"},
-        {"header":"5. Root-Cause Evaluation","level":3,"line_start":289,"line_end":335,"anchor":"#5-root-cause-evaluation"},
-        {"header":"5.1 Statistical Process Control","level":4,"line_start":320,"line_end":326,"anchor":"#51-statistical-process-control"},
-        {"header":"5.2 Training Evaluation","level":4,"line_start":327,"line_end":335,"anchor":"#52-training-evaluation"}
+        {"header":"4.4 The Force Ladder","level":4,"line_start":194,"line_end":222,"anchor":"#44-the-force-ladder"},
+        {"header":"4.5 Pace: Active Attack and Standoff","level":4,"line_start":223,"line_end":236,"anchor":"#45-pace-active-attack-and-standoff"},
+        {"header":"4.6 Protecting Life and Others","level":4,"line_start":237,"line_end":246,"anchor":"#46-protecting-life-and-others"},
+        {"header":"4.7 How It Ends","level":4,"line_start":247,"line_end":260,"anchor":"#47-how-it-ends"},
+        {"header":"4.8 When Someone Dies","level":4,"line_start":261,"line_end":275,"anchor":"#48-when-someone-dies"},
+        {"header":"4.9 Record, Review, and Care","level":4,"line_start":276,"line_end":290,"anchor":"#49-record-review-and-care"},
+        {"header":"5. Root-Cause Evaluation","level":3,"line_start":291,"line_end":338,"anchor":"#5-root-cause-evaluation"},
+        {"header":"5.1 Statistical Process Control","level":4,"line_start":323,"line_end":329,"anchor":"#51-statistical-process-control"},
+        {"header":"5.2 Training Evaluation","level":4,"line_start":330,"line_end":338,"anchor":"#52-training-evaluation"}
       ]
     },
     "subcore_19.030_domestic_violence_and_coercive_control.md": {
