@@ -360,7 +360,7 @@ Each adopter must provide an **Enforcement Review Office (ERO)** within the inde
 Enforcement evaluations follow [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) with the additional safeguards in [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation). They apply whenever the enforcement rules require an evaluation, regardless of the enforcement body's class.
 
 - **Opening:** any affected party or protected reporter may ask a forum to refer a pattern. An evaluation opens automatically when failures exceed the published threshold or enforcement causes death or serious bodily injury.
-- **Independence and correction:** an independent evaluator leads the inquiry, checks training and performance, and publishes findings with personal information protected. The referring forum orders a corrective plan with deadlines where a cause is found.
+- **Independence and correction:** the ERO under [§5.1 Enforcement Review Office](#51-enforcement-review-office), or an independent substitute where the ERO is implicated or conflicted, leads the inquiry, checks training and performance, and publishes findings with personal information protected. The referring forum orders a corrective plan with deadlines where a cause is found.
 
 ---
 
