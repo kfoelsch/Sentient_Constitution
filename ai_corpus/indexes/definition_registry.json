@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-19T18:41:24+00:00",
+  "generated_at": "2026-12-19T19:03:24+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 344,
   "definitions": [
@@ -8,10 +8,10 @@
     {"term":"Accessibility","source_file":"definitions/community_and_fairness.md","anchor":"#accessibility-constitutional","line_start":30,"line_end":111,"category":"independent","cluster_membership":null},
     {"term":"Adjudication and Dispute Resolution","source_file":"definitions/accountability_and_redress.md","anchor":"#adjudication-and-dispute-resolution-constitutional","line_start":77,"line_end":142,"category":"semi_independent","cluster_membership":null},
     {"term":"Adoption Charter","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-charter","line_start":29,"line_end":109,"category":"independent","cluster_membership":null},
-    {"term":"Adoption Transition","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition","line_start":110,"line_end":168,"category":"independent","cluster_membership":null},
-    {"term":"Adoption Transition Gate","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition-gate","line_start":251,"line_end":319,"category":"independent","cluster_membership":null},
-    {"term":"Adoption Transition Gate Criteria","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition-gate-criteria","line_start":320,"line_end":395,"category":"independent","cluster_membership":null},
-    {"term":"Adoption Transition Record","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition-record","line_start":169,"line_end":250,"category":"independent","cluster_membership":null},
+    {"term":"Adoption Transition","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition","line_start":110,"line_end":175,"category":"independent","cluster_membership":null},
+    {"term":"Adoption Transition Gate","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition-gate","line_start":258,"line_end":326,"category":"independent","cluster_membership":null},
+    {"term":"Adoption Transition Gate Criteria","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition-gate-criteria","line_start":327,"line_end":402,"category":"independent","cluster_membership":null},
+    {"term":"Adoption Transition Record","source_file":"definitions/adoption_and_transition.md","anchor":"#adoption-transition-record","line_start":176,"line_end":257,"category":"independent","cluster_membership":null},
     {"term":"Adversarial, Scaled, and Exploited Conditions","source_file":"definitions/materiality_and_scrutiny.md","anchor":"#adversarial-scaled-and-exploited-conditions","line_start":104,"line_end":155,"category":"independent","cluster_membership":null},
     {"term":"Animal Cruelty","source_file":"definitions/harm_and_proportionality.md","anchor":"#animal-cruelty","line_start":271,"line_end":345,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","cluster_file":"definitions/harm_and_proportionality.md","line":246}},
     {"term":"Animal Life","source_file":"definitions/sentience_and_personhood.md","anchor":"#animal-life-constitutional","line_start":352,"line_end":427,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.P1 Animal Life, Sentient Life, and Sentience Status","cluster_file":"definitions/sentience_and_personhood.md","line":288}},

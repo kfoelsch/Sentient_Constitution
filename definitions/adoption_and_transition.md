@@ -125,16 +125,23 @@ This file is the constitutional owner of definitions on **adoption and transitio
 
 <br>
 
-*In plain terms: the **Adoption Transition** is the stretch of time after a community adopts this Constitution, while its legacy systems and institutions are still being brought into constitutional operation. It is phased, time-bounded, and open to review. What the adopter must not do binds from the first day. What it must deliver becomes enforceable step by step, as the means to enforce it are built.*
+*In plain terms: the **Adoption Transition** is the period when a community shifts from its old arrangements to operating under this Constitution. The transition happens in stages, has a time limit, and is open to review. A single institution may go through many Adoption Transition gates as it builds and introduces new systems and processes. At each checkpoint, verified evidence must show that the published tests for the next step have been met.*
+
+*What the adopter must not do binds from the first day. What it must deliver becomes enforceable step by step, as the means to enforce it are built.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The period that begins when an adopter's adopting document takes effect and in which the adopter, and the systems and institutions under its authority, move from legacy operation to constitutional operation under [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*). It runs on a phased plan with published [Adoption Transition gate criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), and it includes:
-      - the Adoption Transition window for a system already operating when the adopting document takes effect;
-      - the attainment path from each Rights Floor's starting measure to the full floor;
-      - interim authority, and its limits and reauthorization;
-      - failure off-ramps and re-baselining; and
-      - [Asset Remediation](reopening_and_review.md#defc-i4-asset-remediation) scoped to the Adoption Transition.
+    - **Covers:** The period begins when the adopting document takes effect. The adopter and the systems and institutions under its authority move from legacy operation to constitutional operation under [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+      - **Phases and checkpoints:**
+        - The plan may set several [Adoption Transition gates](#defo-i1-adoption-transition-gate) for the same institution as it introduces systems and processes in stages.
+        - Each step that requires a checkpoint has published [Adoption Transition gate criteria](#defo-i2-adoption-transition-gate-criteria).
+      - **Timing and progress:**
+        - the Adoption Transition window for a system already operating when the adopting document takes effect; and
+        - the attainment path from each Rights Floor's starting measure to the full floor.
+      - **Authority and corrective action:**
+        - interim authority, its limits, and its reauthorization;
+        - failure off-ramps and re-baselining; and
+        - [Asset Remediation](reopening_and_review.md#defc-i4-asset-remediation) scoped to the Adoption Transition.
     - **Rule:** Track the move from legacy to constitutional operation from the adopting document’s effective date under [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
     - **Not a defense:** An ordinary operational change does not establish an Adoption Transition.
   - **Out of scope:**
