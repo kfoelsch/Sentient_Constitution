@@ -154,6 +154,32 @@ Participation, evidence handling, and recovery after violence follow these rules
 - **Priority survival and restitution:** Continuity of survival essentials under **Article III-A** (*Survival*), medical and psychological care, safe housing, and enforceable restitution under [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) take priority over administrative convenience.
   - Enforcement steps must also follow the minimal-trauma standard of [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*).
 
+
+<a id="6-statistical-process-control-in-protection-services"></a>
+### 6. Statistical Process Control in Protection Services
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement) (19.000 §9) and [Subcore 19-C §6.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction).
+
+</details>
+
+<br>
+
+*In plain terms: the protection service for sentients at risk of violence tracks over time how fast it reaches them, whether they stay safe afterward, and whether their information stays protected.*
+
+**Who applies it:** the protection service designated under [§3.1 Right to Request Protection](#31-right-to-request-protection) and its independent backup.
+
+Each of them applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each process earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). Each watches at least these processes:
+
+- **Reaching safety:** time from a request to safe contact, to the arrival of help, and to actual protection, and requests that were unanswered, abandoned, or refused;
+- **Interim protection:** time from a report of credible risk to interim protection under [§3.2 Interim Protection on Credible Risk](#32-interim-protection-on-credible-risk), and interim measures that lapsed or were not carried out;
+- **Harm after contact:** known deaths, injuries, threats, and new, repeated, or escalating violence during and after contact, including retaliation for seeking help; and
+- **Record safety:** exposures of protected data, access outside an assigned task, and near misses under [§4 Privacy, Non-Disclosure, and Record Safety](#4-privacy-non-disclosure-and-record-safety).
+
+**Same measurement rules:** the service applies the rules for comparable measures, missing outcomes, sparse data, and correction in [Subcore 19-C §6.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction), and follows [Subcore 19-C §6.4 Safe Follow-Up and Independent Checks](subcore_19.030_domestic_violence_and_coercive_control.md#64-safe-follow-up-and-independent-checks) for its own cases. It keeps its own evaluation and sends no case files to the Domestic Enforcement Office.
+
 ---
 
 **Previous file:** [subcore_19.030_domestic_violence_and_coercive_control.md](subcore_19.030_domestic_violence_and_coercive_control.md)

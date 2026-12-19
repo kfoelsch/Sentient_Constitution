@@ -263,6 +263,11 @@ Every body named to carry out binding orders under §4 (*Who Carries Out Binding
 - **Special Enforcement Office:** [Subcore 19-A §3.5.3](subcore_19.010_special_enforcement.md#353-statistical-process-control-and-independent-checks) (*Statistical Process Control and Independent Checks*); and
 - **Domestic Enforcement Office:** [Subcore 19-C §6.3](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction) (*Statistical Process Control and Correction*).
 
+**Protection for those at risk of violence adds:**
+
+- **Protection services:** [Subcore 19-D §6](subcore_19.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services) (*Statistical Process Control in Protection Services*); and
+- **Safe contact and data protection:** [Subcore 19-E §12](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection) (*Statistical Process Control for Safe Contact and Data Protection*).
+
 ---
 
 **Previous file:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)

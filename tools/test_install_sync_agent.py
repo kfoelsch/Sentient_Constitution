@@ -15,6 +15,30 @@ import install_sync_agent as isa  # noqa: E402
 
 
 class AgentTests(unittest.TestCase):
+
+    def test_agent_python_prefers_the_framework_app_on_macos(self) -> None:
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp) / "Resources" / "Python.app" / "Contents" / "MacOS" / "Python"
+            app.parent.mkdir(parents=True)
+            app.write_text("")
+            self.assertEqual(isa.agent_python(tmp, "/usr/bin/python3", "darwin"), str(app))
+            self.assertEqual(isa.agent_python(tmp, "/usr/bin/python3", "linux"), "/usr/bin/python3")
+            self.assertEqual(isa.agent_python(str(Path(tmp) / "none"), "/usr/bin/python3", "darwin"), "/usr/bin/python3")
+
+    def test_unwritable_launch_agents_folder_names_the_fix(self) -> None:
+        import os
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "LaunchAgents"
+            folder.mkdir()
+            self.assertIsNone(isa.unwritable_folder(folder))
+            self.assertIsNone(isa.unwritable_folder(Path(tmp) / "missing"))
+            with mock.patch.object(os, "access", return_value=False):
+                msg = isa.unwritable_folder(folder)
+            self.assertIn("sudo chown", msg)
+            self.assertIn(str(folder), msg)
     def test_agent_runs_sync_local_for_this_checkout_every_fifteen_minutes(self) -> None:
         root = Path("/Users/someone/Documents/Repo")
         plist = isa.build_plist(root, "/usr/bin/python3", Path("/Users/someone"))

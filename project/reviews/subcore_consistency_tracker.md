@@ -105,7 +105,8 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 58 | 19-A | [subcore_19.010_special_enforcement.md](../../subcore_19.010_special_enforcement.md) | Done 2026-12-18 (custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 59 | 19-B | [subcore_19.020_special_enforcement_procedure.md](../../subcore_19.020_special_enforcement_procedure.md) | Done 2026-12-18 (custodian signed off) |  |
 | 60 | 19-C | [subcore_19.030_domestic_violence_and_coercive_control.md](../../subcore_19.030_domestic_violence_and_coercive_control.md) | Done 2026-12-18 (custodian signed off) | placement block lacks Upstream/Downstream lines |
-| 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Done | placement block lacks Upstream/Downstream lines |
+| 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Done 2026-12-18 (custodian signed off) | placement block lacks Upstream/Downstream lines |
+| 61a | 19-E | [subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md](../../subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md) | Done 2026-12-18 (custodian signed off) | row added 2026-12-18 (was missing from the tracker) |
 | 62 | 20-A | [subcore_20.010_governance_disclosure.md](../../subcore_20.010_governance_disclosure.md) | Done |  |
 | 63 | 20-B | [subcore_20.020_selection_funding.md](../../subcore_20.020_selection_funding.md) | Done |  |
 | 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Done |  |
