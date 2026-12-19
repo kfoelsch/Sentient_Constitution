@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import unittest
 
-from cite_title_in_link_audit import fix_text, scan_text
+from cite_title_in_link_audit import cite_first_fix, fix_text, scan_text
 
 SUB = "subcore_07.040_public_information_office.md#subcore-7-d-public-information-office"
 CH = "core_07.000_independent_bodies.md#3-what-makes-a-body-independent"
@@ -62,6 +62,28 @@ class CiteTitleInLinkAuditTests(unittest.TestCase):
             f"[**Chapter Seven §3 What Makes a Body Independent**]({CH}).\n",
         )
         self.assertEqual(scan_text("x.md", fixed), [])
+
+
+    def test_cite_first_flags_and_fixes_description_first_row(self) -> None:
+        line = "- which proposals must be evaluated: [§4.1 The Materiality Threshold](#41-x); and"
+        findings = scan_text("x.md", line)
+        self.assertEqual(len(findings), 1)
+        self.assertIn("CITE-FIRST-01", findings[0])
+        self.assertEqual(
+            cite_first_fix(line), "- [§4.1 The Materiality Threshold](#41-x): which proposals must be evaluated; and"
+        )
+
+    def test_cite_first_keeps_gloss_and_handles_bold_cites(self) -> None:
+        line = "  - fees: [Article XXIII-G](core_04.md#g) (*Open-Licensing Fees*)."
+        self.assertEqual(cite_first_fix(line), "  - [Article XXIII-G](core_04.md#g) (*Open-Licensing Fees*): fees.")
+        self.assertEqual(cite_first_fix("- risk patterns: **§11.3** (*Consolidation Ceiling*)."),
+                         "- **§11.3** (*Consolidation Ceiling*): risk patterns.")
+
+    def test_cite_first_ignores_cite_first_rows_and_labeled_fields(self) -> None:
+        self.assertIsNone(cite_first_fix("- [§4.1 The Materiality Threshold](#41-x): which proposals must be evaluated;"))
+        self.assertIsNone(cite_first_fix("- its outcome measure: [Wellbeing](defs.md#wellbeing);"))
+        self.assertIsNone(cite_first_fix("- see the rules in [§4.1 Threshold](#41-x) for details;"))
+        self.assertIsNone(cite_first_fix("- **Label:** [§4.1 Threshold](#41-x);"))
 
 
 if __name__ == "__main__":

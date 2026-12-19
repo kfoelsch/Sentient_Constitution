@@ -29,7 +29,18 @@ needed and does not exist; ``--write-baseline`` stays for AUDIT-SCOPE-01 parity.
 Headings, fenced code, inline code spans, footer navigation lines, and
 ``doc_architecture.md`` are out of scope.
 
-Rule ID: CITE-TITLE-IN-LINK-01
+CITE-FIRST-01 (same script, no baseline): in a list item that pairs a cite with a
+description, the cite comes first and the description follows a colon, as in more than
+eight hundred rows already (``- [§4.1 The Materiality Threshold](#…): which proposals must
+be evaluated;``). An item written the other way round, a lowercase description, a colon,
+then a lone chapter, subcore, Article, section, or implementation-document cite, linked or
+in bold (``- which proposals must be
+evaluated: [§4.1 The Materiality Threshold](#…);``), fails. ``--fix`` swaps the two halves
+and keeps the trailing ``;``, ``.``, ``, and`` or ``; and``. A row whose link is a plain
+term (``- its outcome measure: [Wellbeing](…)``) or a code path is a labeled field, not a
+cite, and is out of scope.
+
+Rule IDs: CITE-TITLE-IN-LINK-01, CITE-FIRST-01
 """
 
 from __future__ import annotations
@@ -68,6 +79,25 @@ LINK_GLOSS_RE = re.compile(
     r"\[(?P<text>(?:[^\[\]]|\[[^\]]*\])*)\]\((?P<url>[^)\s]+)\)"
     r"(?P<gap>\s*)\((?P<mark>\*|_)(?P<gloss>[A-Z0-9][^*_()]*?)(?P=mark)\)"
 )
+FIRST_RULE = "CITE-FIRST-01"
+# - <lowercase description>: [<cite>](url) [(*Gloss*)]<tail>
+DESC_FIRST_RE = re.compile(
+    r"^(?P<indent>\s*[-*+]\s+)(?P<desc>[a-z][^\[\]]*?):\s+"
+    r"(?P<cite>(?:\[[*_]*(?:§|Chapters?\s|Subcores?\s|Articles?\s|(?:CJS|CS|CI|CF)-\d)[^\]]*\]\([^)\s]+\)"
+    r"|\*\*(?:§|Chapters?\s|Subcores?\s|Articles?\s|(?:CJS|CS|CI|CF)-\d)[^*]*\*\*)"
+    r"(?:\s*\((?:\*|_)[^()]*?(?:\*|_)\))?)"
+    r"(?P<tail>[;.,]?(?:\s+(?:and|or))?)\s*$"
+)
+
+
+def cite_first_fix(line: str) -> str | None:
+    """Return the line with the cite moved first, or None when the line passes."""
+    m = DESC_FIRST_RE.match(line)
+    if m is None:
+        return None
+    return f"{m.group('indent')}{m.group('cite')}: {m.group('desc').strip()}{m.group('tail')}"
+
+
 SKIP_LINE_RE = re.compile(r"^\s*(\*\*(Previous|Next) file:\*\*|#{1,6} )")
 CODE_SPAN_RE = re.compile(r"`[^`]*`")
 
@@ -125,6 +155,13 @@ def scan_text_detailed(rel: str, text: str) -> list[tuple[str, str, str]]:
     for lineno, line, active in _lines(text):
         if not active:
             continue
+        fixed_line = cite_first_fix(line)
+        if fixed_line is not None:
+            snippet = f"{FIRST_RULE} | {line.strip()[:120]}"
+            key = audit_baseline.make_key(rel, snippet, seen)
+            findings.append(
+                (key, snippet, f"{rel}:{lineno}: {FIRST_RULE}: the description comes before its cite; write '{fixed_line.strip()[:160]}'")
+            )
         for m in _iter_findings(line):
             cite = f"[{m.group('text')}](…) (*{m.group('gloss')}*)"
             snippet = f"{m.group('text')} | {m.group('gloss')}"
@@ -162,6 +199,10 @@ def fix_text(rel: str, text: str) -> tuple[str, int]:
                 count += 1
             pieces.append(line[pos:])
             line = "".join(pieces)
+            swapped = cite_first_fix(line)
+            if swapped is not None:
+                line = swapped
+                count += 1
         out.append(line)
     new = "\n".join(out)
     if text.endswith("\n"):
@@ -197,7 +238,7 @@ def main(argv: list[str] | None = None) -> int:
                 path.write_text(new, encoding="utf-8")
                 total += n
                 print(f"  {rel}: {n} cite(s) fixed")
-        print(f"{RULE}: moved {total} title(s) into link text.")
+        print(f"{RULE}/{FIRST_RULE}: fixed {total} cite(s).")
         return 0
 
     all_findings: list[tuple[str, str, str]] = []
@@ -214,7 +255,7 @@ def main(argv: list[str] | None = None) -> int:
     failed = False
     if new_findings:
         failed = True
-        print(f"FAIL: {RULE} — {len(new_findings)} linked cite(s) with the title outside the link.")
+        print(f"FAIL: {RULE}/{FIRST_RULE} — {len(new_findings)} cite(s) out of place.")
         for msg in new_findings:
             print("  " + msg)
     if stale:
@@ -228,7 +269,7 @@ def main(argv: list[str] | None = None) -> int:
     if failed:
         return 2
     print(
-        f"PASS: {RULE} — no new linked cites with the title outside the link "
+        f"PASS: {RULE}/{FIRST_RULE} — every linked cite carries its title inside the link and leads its list item "
         f"({len(all_findings)} legacy baseline entry(ies) tracked)."
     )
     return 0

@@ -471,16 +471,16 @@
       "snippet": "[Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) | - **general** standing measurement"
     },
     {
+      "key": "core_20.000_governance.md::5bff116b3dff",
+      "snippet": "[Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) | - **Policy impact evaluation:** the b"
+    },
+    {
       "key": "core_20.000_governance.md::65aaa971065b",
       "snippet": "[Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) | - **Long-horizon outloo"
     },
     {
       "key": "core_20.000_governance.md::8ac9d57376b3",
       "snippet": "[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) | - Downstream: Contestability and review hooks in"
-    },
-    {
-      "key": "core_20.000_governance.md::8aea280a075a",
-      "snippet": "[Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) | - **Policy impact evaluation:** the body"
     },
     {
       "key": "core_20.000_governance.md::e831ffc6ec6e",
@@ -883,8 +883,8 @@
       "snippet": "[Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) | - **Cross-adopter liai"
     },
     {
-      "key": "subcore_07.150_public_consular_and_treaty_office.md::1d85a7e1a80c",
-      "snippet": "[Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) | - **The Public Policy Office:** links ev"
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::64a97b6c4d1b",
+      "snippet": "[Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) | - **The Public Policy Office:** links"
     },
     {
       "key": "subcore_07.150_public_consular_and_treaty_office.md::90cf4e51b33a",
@@ -903,16 +903,16 @@
       "snippet": "[Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) | - **The Public Policy O"
     },
     {
+      "key": "subcore_07.160_public_infrastructure_office.md::7cd89c24a104",
+      "snippet": "[Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) | - **The Public Policy Office and Publ"
+    },
+    {
       "key": "subcore_07.160_public_infrastructure_office.md::c1bb710bf15e",
       "snippet": "[Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) | - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_"
     },
     {
       "key": "subcore_07.160_public_infrastructure_office.md::dbffff44c35f",
       "snippet": "[Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) | - **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.m"
-    },
-    {
-      "key": "subcore_07.160_public_infrastructure_office.md::fc9275c8ec76",
-      "snippet": "[Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) | - **The Public Policy Office and Public "
     },
     {
       "key": "subcore_07.170_public_ecology_office.md::38682672a3c3",

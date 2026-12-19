@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-O**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Consular and Treaty Office*); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
-> **Read with:** [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders), [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do), and [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
+> **Read with:** [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders), [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), and [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 > **Downstream:** adopted implementation text that sets consular service procedures, credential formats, treaty register schemas, and cross-adopter liaison channels.
 
 </details>
@@ -38,7 +38,7 @@
   - [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) requires documenting and mitigating conflicts with external legal orders.
 - **What stays elsewhere:**
   - foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, answerable to the national assembly under [Chapter Eighteen §11.1 Conduct of Foreign Policy and Diplomatic Service](core_18.000_assemblies.md#111-conduct-of-foreign-policy-and-diplomatic-service);
-  - pre-ratification impact evaluation belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do));
+  - pre-ratification impact evaluation belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do));
   - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support); and
   - foreign-influence contact records belong to the Public Disclosure Office ([Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)).
 
@@ -153,7 +153,7 @@ The office administers neutral consular services and travel or identity credenti
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Eighteen §11.2 Treaties and International Agreements](core_18.000_assemblies.md#112-treaties-and-international-agreements); [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
-- Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do).
+- Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do).
 
 </details>
 
@@ -163,7 +163,7 @@ The office administers neutral consular services and travel or identity credenti
 
 The office maintains the public **Treaty and External-Obligations Register** as an Essential Record:
 
-- **Complete public record:** every negotiated treaty or binding international agreement submitted for ratification, every ratified text, every reservation, amendment, renewal, or withdrawal, and every linked Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do)) evaluation and assembly ratification vote is published in one searchable register.
+- **Complete public record:** every negotiated treaty or binding international agreement submitted for ratification, every ratified text, every reservation, amendment, renewal, or withdrawal, and every linked Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)) evaluation and assembly ratification vote is published in one searchable register.
 - **Operational annexes reviewed:** where the national executive withholds a narrow, time-limited operational annex under [Chapter Eighteen §11.2 Treaties and International Agreements](core_18.000_assemblies.md#112-treaties-and-international-agreements), the office receives the full annex, publishes that an annex exists together with its category, expiry date, and legal basis, and verifies that it contains no hidden Rights-Floor waiver or undisclosed binding commitment.
 - **Unregistered agreements do not bind:** an executive agreement or side letter omitted from the register has no domestic legal force under this Constitution, and the office publishes any omitted agreement brought to its notice and refers the omission to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 - **External-law conflict log:** the register publishes each documented conflict between an external legal order or treaty obligation and this Constitution under [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation), together with the adopter's mitigation measures and harmonization steps, redacting personal data where exposure risk requires it.
@@ -215,7 +215,7 @@ The office's power is limited as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do); [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+- Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
 
@@ -226,7 +226,7 @@ The office's power is limited as follows:
 The office works with other bodies as follows:
 
 - **National executive and diplomatic service:** coordinates on physical security, host-state diplomatic accreditation, and logistics for consular staff abroad, while keeping credential decisions, case files, and treaty registration independent.
-- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) directly to the treaty's entry in the register.
+- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) directly to the treaty's entry in the register.
 - **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
 

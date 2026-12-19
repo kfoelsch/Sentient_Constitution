@@ -284,7 +284,7 @@ See **Anti-Segmentation Principle**.
     - [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary);
     - [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection);
     - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary);
-  - how its data type is set: [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types);
+  - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types): how its data type is set;
   - related tests:
     - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact);
     - [No-Bypass](interpretation_and_compliance.md#defi-i10-no-bypass).

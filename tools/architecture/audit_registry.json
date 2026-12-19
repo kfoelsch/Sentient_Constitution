@@ -1228,7 +1228,7 @@
       "category": "links",
       "run": "auto",
       "writes": false,
-      "note": "CITE-TITLE-IN-LINK-01: blocking check that a linked Chapter or Subcore cite carries its title inside the link text, not in a (*Title*) gloss after the link; --fix moves the gloss in"
+      "note": "CITE-TITLE-IN-LINK-01: blocking check that a linked Chapter or Subcore cite carries its title inside the link text, not in a (*Title*) gloss after the link; CITE-FIRST-01: in a cite-and-description list item the cite comes first; --fix repairs both"
     },
     "cite-title-in-link-audit-test": {
       "category": "tests",

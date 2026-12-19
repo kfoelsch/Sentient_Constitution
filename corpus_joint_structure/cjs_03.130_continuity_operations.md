@@ -505,9 +505,9 @@ Innovation-reward duration and reclassification controls
 
 - **What it is**
   - **In scope:** Exclusivity terms for innovation-reward claims, and their review as a claim's dependency profile changes. The terms are set in the core, and this entry does not restate them:
-    - expressive works, including what counts as publication and initial appearance: [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*);
-    - inventions, processes, and other functional works, with their exclusive and open-licensing phases: [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); and
-    - fees in the open-licensing phase: [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
+    - [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*): expressive works, including what counts as publication and initial appearance;
+    - [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*): inventions, processes, and other functional works, with their exclusive and open-licensing phases; and
+    - [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*): fees in the open-licensing phase.
 
     Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in innovation-reward duration and reclassification.
