@@ -263,21 +263,23 @@ This file is the constitutional owner of definitions on **adoption and transitio
 </details>
 <br>
 
-*In plain terms: an Adoption Transition gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
+*In plain terms: an **Adoption Transition gate** is a checkpoint in the shift to constitutional operation. A single institution may have many Adoption Transition gates as it develops and introduces new systems and processes. At each checkpoint, the plan can move forward only when verified evidence shows that the published tests for that step have been met. Reaching a date on the calendar is never enough.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
-    - **Rule:** at an Adoption Transition gate, the plan advances only if it meets its [Adoption Transition Gate Criteria](#defo-i2-adoption-transition-gate-criteria). If it does not meet them, it holds.
+    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption. The plan may set separate gates for different stages of the same institution’s work.
+    - **Rule:** at each Adoption Transition gate, the plan advances only if it meets the [Adoption Transition Gate Criteria](#defo-i2-adoption-transition-gate-criteria) for that step. Otherwise, the plan pauses.
   - **Out of scope:** this entry does not govern:
     - ordinary project milestones that do not open or widen constitutional operation;
     - approval steps decided by discretion alone, with no published criteria to meet; or
     - other constitutional gates owned by their own chapters:
-      - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
-      - **go-live and certification gates** ([Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification));
-      - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-      - **legitimacy and binding-effect gates** ([Chapter Twenty §6.2 Records, Gates, and Method Neutrality](../core_20.000_governance.md#62-records-gates-and-method-neutrality)); and
-      - **standing and outstanding-lock gates** ([Chapter Twelve](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
+      - **Systems and staffing:**
+        - **go-live and certification gates** ([Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification)) and
+        - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
+      - **Decisions and standing:**
+        - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
+        - **legitimacy and binding-effect gates** ([Chapter Twenty §6.2 Records, Gates, and Method Neutrality](../core_20.000_governance.md#62-records-gates-and-method-neutrality)); and
+        - **standing and outstanding-lock gates** ([Chapter Twelve](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
 <a id="adoption-transition-gate-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
