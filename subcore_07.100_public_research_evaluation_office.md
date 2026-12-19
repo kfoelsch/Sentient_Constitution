@@ -116,12 +116,23 @@
 
 *In plain terms: the office meets every test for an Independent Body, is kept apart from bodies that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
 
-The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+
+**Who sits:**
 
 - **Competency gate:** its published competency gate covers scientific methodology, experimental and observational design, statistical inference, replication, and research integrity, under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
-- **Apart from funders and sponsors:** it shares no decision-makers or funding with the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) or with any public or private research sponsor, journal, or publisher. No part of its budget comes from fees, charges, or gifts from authors, sponsors, or publishers whose work it evaluates.
-- **Conflict recusal:** no decision-maker, staff member, or external reviewer with an authorship, funding, institutional, or other [material stake](core_00.000_preamble.md#material-stake) in a claim or its competitors may take part in evaluating it or awarding a replication of it.
-- **No removal for a finding:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A rating, replication result, or dissent that an author, sponsor, or official dislikes is never a cause.
+- **No stake:** no decision-maker, staff member, or external reviewer with an authorship, funding, institutional, or other [material stake](core_00.000_preamble.md#material-stake) in a claim or its competitors may take part in evaluating it or awarding a replication of it.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every author, sponsor, and publisher whose claim a decision-maker evaluated during their term.
+
+**Free from pressure:**
+
+- **No direction:** no author, sponsor, publisher, or official may direct the office's ratings, replications, or registry entries, or delay their publication.
+- **No removal for a finding:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A rating, replication result, or dissent that an author, sponsor, or official dislikes is never a cause.
+- **Not paid by those it evaluates:** no part of its budget comes from fees, charges, or gifts from authors, sponsors, or publishers whose work it evaluates.
+
+**Also for this office:**
+
+- **Kept apart:** it shares no decision-makers or funding with the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) or with any public or private research sponsor, journal, or publisher.
 
 <a id="4-evaluating-research-claims"></a>
 ### 4. Evaluating Research Claims

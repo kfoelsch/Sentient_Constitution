@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1928–1946
+# Archived doc_architecture move history: moves 1928–1947
 
 Archived on 2026-12-19 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -41,3 +41,5 @@ Archived on 2026-12-19 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand nine hundred and forty-fifth move (Custodian sign-off for Subcore 19-C Domestic Violence and Coercive Control, custodian decision, 2026-12-17, committed).** The custodian signed off on [Subcore 19-C — Domestic Violence and Coercive Control](../subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control), including protection on request, safe exit with Type K access, independent domestic enforcement, and ongoing evaluation. Recorded the sign-off in `tools/architecture/custodian_signoff.json`. This sign-off applies to 19-C alone and changes no constitutional rule.
 
 **One thousand nine hundred and forty-sixth move (Protect domestic safety data throughout its use, custodian decision, 2026-12-17, committed).** [Subcore 19-C §4.4](../subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection) binds the DEO and every institution or service handling protection data, including after withdrawal or case closure. Shared devices, account recovery, routine notices, and staff access can expose a request or location. The new duties cover safe communication, access logs, transfers, retained copies, and containment, safe warning, renewed protection and review after suspected exposure. Evidence and retention duties remain in force. This addition follows the sign-off in move 1945.
+
+**One thousand nine hundred and forty-seventh move (Type I and Type K protections for domestic enforcement, custodian decision, 2026-12-17, committed).** [Subcore 19-C §4.4](../subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection) requires every holder to treat domestic enforcement protection data as both Type I and Type K. Private K safeguards protect the link to a request, case, or safety plan even when an identifier is public. The strongest applicable protections govern, including restricted access, encryption, and key custody. This addition follows the sign-off in move 1945.

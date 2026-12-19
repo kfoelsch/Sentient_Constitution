@@ -101,8 +101,8 @@
   - [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*);
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
-<a id="3-independence-protected-parity-funding-and-placement"></a>
-### 3. Independence, Protected Parity Funding, and Placement
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -116,19 +116,26 @@
 
 *In plain terms: this office meets every test for an Independent Body, receives protected funding tied to the remedy-parity floor, shares no decision-makers with enforcement or adjudicative benches, and cannot be punished for reporting backlogs or parity failures.*
 
-The Public Remedy and Restoration Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+The Public Remedy and Restoration Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Skills and funding:**
-  - **Competency gate:** its published competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping). It covers:
-    - restitution and escrow accounting, and remediation verification;
-    - trauma-informed and survivor-safe intake, and supervised re-entry coordination; and
-    - disability and substrate accessibility, and public-backlog measurement.
-  - **Protected parity funding:** its budget is funded on a protected public track governed by the [Chapter Thirteen §5.2 Remedy-Parity Funding Minimum](core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum), including a starting reserve whenever lock machinery is stood up.
-    - **No pay by volume:** no part of its budget or staff pay may depend on the volume of locks imposed, fines collected, or restoration denials.
-- **Fair handling:**
-  - **Separation from enforcement and benches:** it shares no decision-makers, line supervision, or operational budget with [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) agencies, or the adjudicative benches that review its files.
-  - **Conflict recusal:** no staff member, verifier, or external supervisor with a [material stake](core_00.000_preamble.md#material-stake) in a liable party, a harmed party, a supervising placement, or an affected institution may handle that matter.
-  - **No removal for a decision:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). Publishing a remedy-parity failure, referring an unpaid order for enforcement, or certifying completed corrective steps for forum review is never a cause.
+**Who sits:**
+
+- **Competency gate:** its published competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping). It covers:
+  - restitution and escrow accounting, and remediation verification;
+  - trauma-informed and survivor-safe intake, and supervised re-entry coordination; and
+  - disability and substrate accessibility, and public-backlog measurement.
+- **No stake:** no staff member, verifier, or external supervisor with a [material stake](core_00.000_preamble.md#material-stake) in a liable party, a harmed party, a supervising placement, or an affected institution may handle that matter.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every liable party, harmed party, and institution whose matter a decision-maker handled during their term.
+
+**Free from pressure:**
+
+- **No direction:** no enforcement agency, forum bench, assembly, or executive may direct how the office executes remedies, handles restoration and re-entry files, or reports parity and backlogs, or delay its reports.
+- **No removal for a decision:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing a remedy-parity failure, referring an unpaid order for enforcement, or certifying completed corrective steps for forum review is never a cause.
+- **Not paid by volume:** its budget is funded on a protected public track governed by the [Chapter Thirteen §5.2 Remedy-Parity Funding Minimum](core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum), including a starting reserve whenever lock machinery is stood up. No part of its budget or staff pay may depend on the volume of locks imposed, fines collected, or restoration denials.
+
+**Also for this office:**
+
+- **Kept apart:** it shares no decision-makers, line supervision, or operational budget with [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) agencies, or the adjudicative benches that review its files.
 
 <a id="4-post-order-remedy-execution-and-restitution-administration"></a>
 ### 4. Post-Order Remedy Execution and Restitution Administration
