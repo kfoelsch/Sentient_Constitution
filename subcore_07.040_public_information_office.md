@@ -112,10 +112,23 @@ The Constitution must be judged by what happens in the world, not only by what i
 
 *In plain terms: the office is protected from direction, and its funding and decisions cannot be controlled by those who like or dislike its figures.*
 
-The Public Information Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, audit, challenge, and scaling. Its Office of the Census operates within it under the same safeguards; it is not a separate Independent Body. In addition:
+The Public Information Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+
+**Who sits:**
 
 - **Competency gate:** the gate covers statistics, survey and census design, research methods, and data protection.
-- **No direction on results:** no governing authority, funder, or other body may direct the office's methods, findings, corrections, or release because of what a result shows.
+- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose results its statistics report.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose statistics a decision-maker produced or checked during their term.
+
+**Free from pressure:**
+
+- **No direction:** no governing authority, funder, or other body may direct the office's methods, findings, corrections, or release because of what a result shows.
+- **No removal for a figure:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A figure, correction, or census count that a governing authority, funder, or other body dislikes is never a cause.
+- **Not paid by those it measures:** no part of the office's funding comes from fees, charges, or gifts from a body whose results its statistics report.
+
+**Also for this office:**
+
+- **Office of the Census:** the Office of the Census works within the office under the same safeguards. It is not a separate Independent Body.
 - **Separation of production and checking:** the office publishes its seat map and separates the production and independent checking of its work under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
 
 <a id="4-public-statistics-and-methods"></a>

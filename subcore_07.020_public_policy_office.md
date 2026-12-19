@@ -115,24 +115,31 @@ Policies are often adopted on predictions that no one checks: who will benefit, 
 
 *In plain terms: the office meets every test for an Independent Body, and no one whose proposal it evaluates can choose its members, pay it on condition, or tell it what to conclude.*
 
-The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full:
+The Public Policy Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Who sits:**
-  - **Decision seats:** drawn by lot from the candidates who pass the office's published competency gate, under the role rules of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
-  - **Competency gate:** the gate covers evaluation methods, statistics, economics, and the social and ecological sciences, and at least one seat is held by a sentient with lived experience of the effects of public policy on those with least power.
-- **What protects it:**
-  - **Funding:** under *Protected funding* in Chapter Seven §3 (*What Makes a Body Independent*), through a published floor that may not be cut in response to an evaluation.
-  - **Post-service limits:** members and staff are bound by the cooling-off rules of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) for any sponsor of a proposal they evaluated.
-- **What it can see:**
-  - **Access to information:** the office has the right of access in *Access to information* in Chapter Seven §3 (*What Makes a Body Independent*), and for this office:
-      - **What it asks for:**
-        - **From whom:** any public body, and the sponsor of any proposal the office is evaluating, whether or not the sponsor is a public body;
-        - **What:** the data, models, analysis, and explanations behind the proposal and its expected effects, including any analysis the sponsor relied on but did not publish;
-      - **When it must arrive:**
-        - **How fast:** within a shorter information response window of 15 days from the request, because evaluations run on fixed time limits;
-        - **Effect of delay:** where a holder's delay keeps the office from meeting a time limit in §6 (*Timing, Response, and No Veto*), the time limit runs from when the information arrives, and the record of the decision says why; and
-      - **Shown in public:**
-        - **Published:** each evaluation lists every request it made, and every refusal or delay with the holder's reason.
+**Who sits:**
+
+- **Competency gate:** the gate covers evaluation methods, statistics, economics, and the social and ecological sciences, and at least one seat is held by a sentient with lived experience of the effects of public policy on those with least power.
+- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise the sponsor of a proposal the office is evaluating.
+- **After leaving:** members and staff are bound by the cooling-off rules of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) for any sponsor of a proposal they evaluated.
+
+**Free from pressure:**
+
+- **No direction:** no sponsor, assembly, or executive may direct the office's methods or findings, or tell it what to conclude.
+- **No removal for an evaluation:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). An evaluation that a sponsor, assembly, or executive dislikes is never a cause.
+- **Not paid for a result:** the office's published floor may not be cut in response to an evaluation. Any fee it charges follows §4.5 (*Evaluation at Cost*), so paying buys an evaluation, never a finding.
+
+**Also for this office:**
+
+- **Access to information:** the office has the right of access in *Access to information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and for this office:
+  - **What it asks for:**
+    - **From whom:** any public body, and the sponsor of any proposal the office is evaluating, whether or not the sponsor is a public body;
+    - **What:** the data, models, analysis, and explanations behind the proposal and its expected effects, including any analysis the sponsor relied on but did not publish;
+  - **When it must arrive:**
+    - **How fast:** within a shorter information response window of 15 days from the request, because evaluations run on fixed time limits;
+    - **Effect of delay:** where a holder's delay keeps the office from meeting a time limit in §6 (*Timing, Response, and No Veto*), the time limit runs from when the information arrives, and the record of the decision says why; and
+  - **Shown in public:**
+    - **Published:** each evaluation lists every request it made, and every refusal or delay with the holder's reason.
 
 <a id="4-what-must-be-evaluated"></a>
 

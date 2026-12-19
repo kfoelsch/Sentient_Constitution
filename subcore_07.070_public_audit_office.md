@@ -108,17 +108,19 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
 
 *In plain terms: the office meets every test for an Independent Body. Its members hold no stake in the bodies whose figures they check, and it is not paid by them.*
 
-The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **No stake in what it checks:**
-  - **Separate decision-makers:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, and never in a body whose figures it verifies.
-  - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose figures the office is verifying.
-  - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
-  - **Not paid by those it checks:** no part of the office's funding comes from fees, charges, or gifts from a body whose figures it verifies.
-- **Skills:**
-  - **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
-- **Removal:**
-  - **No removal for a finding:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A finding that a body dislikes is never a cause.
+**Who sits:**
+
+- **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
+- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose figures the office is verifying.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose figures a decision-maker verified during their term.
+
+**Free from pressure:**
+
+- **No direction:** no assembly, executive, or body whose figures the office verifies may direct what it verifies, its methods, or its findings, or delay their publication.
+- **No removal for a finding:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A finding that a body dislikes is never a cause.
+- **Not paid by those it checks:** no part of the office's funding comes from fees, charges, or gifts from a body whose figures it verifies.
 
 <a id="4-what-it-verifies"></a>
 ### 4. What It Verifies

@@ -78,27 +78,39 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Subcore 7-E §3 Independence and Placement](subcore_07.050_public_risk_office.md#3-independence-and-placement).
+
+</details>
+
+<br>
+
 *In plain terms: the office meets every test for an Independent Body. It shares no decision-makers or money with the risk office or the statistics office, and its members hold no stake in the bodies whose safety it records.*
 
-The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Apart from the other offices:**
-
-- **Separate decision-makers:** under [Chapter Two §17.8](core_02.050_governance_incentive_application.md#178-one-public-primary-role) (*One Public Primary Role*), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Risk Office and the Public Information Office. Each office has its own competency gate, pool, and draw.
-- **Separate money:** each office has its own funding floor and reserve. None sets, reduces, or conditions another's funding.
-- **No direction:** no office directs another's methods, records, findings, or release.
-- **Separate when shared:** where a small adopter shares buildings, clerks, or systems under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
-
-**Apart from those it records:**
-
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose incidents the office is recording.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose safety records a decision-maker handled during their term.
-- **Not paid by those it records:** no part of the office's funding comes from fees, charges, or gifts from a body whose incidents it records.
-
-**Seats and removal:**
+**Who sits:**
 
 - **Competency gate:** the gate covers safety engineering, occupational and public health, epidemiology, data protection, and statistical method, so that no single field sets how the office counts.
-- **No removal for a safety record:** a member may be removed only for a published cause under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing a safety record or a statistic that a body dislikes is never a cause.
+- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose incidents the office is recording.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose safety records a decision-maker handled during their term.
+
+**Free from pressure:**
+
+- **No direction:** no assembly, executive, or body whose incidents the office records may direct what it records, how it counts, or when it publishes.
+- **No removal for a safety record:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing a safety record or a statistic that a body dislikes is never a cause.
+- **Not paid by those it records:** no part of the office's funding comes from fees, charges, or gifts from a body whose incidents it records.
+
+**Also for this office:**
+
+- **Kept apart:** the office shares no decision-makers or funding with the Public Risk Office or the Public Information Office:
+  - **Own seats:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in either of them. Each office has its own competency gate, pool, and draw;
+  - **Own money:** each office has its own funding floor and reserve, and none sets, reduces, or attaches conditions to another's funding;
+  - **No direction either way:** none directs another's methods, records, findings, or release; and
+  - **Separate when shared:** where a small adopter shares buildings, clerks, or systems under *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
 
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data

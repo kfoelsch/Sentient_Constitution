@@ -79,35 +79,42 @@
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Subcore 7-F §3 Independence and Placement](subcore_07.060_public_safety_office.md#3-independence-and-placement).
+
+</details>
+
+<br>
+
 *In plain terms: the office meets every test for an Independent Body. It shares no decision-makers, money, or data about individuals with the Public Information Office, and its members hold no stake in the bodies they watch.*
 
-The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
+The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Apart from the Public Information Office:**
+**Who sits:**
 
-- **Seats and money:**
-  - **Separate decision-makers:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Information Office. Each office has its own competency gate, pool, and draw.
-  - **Separate money:** each office is paid on its own track, as [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Protected funding*) requires:
-    - **Its own budget and reserve:** each office has its own funding floor, the guaranteed minimum budget set by a published formula tied to its duties, and its own reserve to cover shortfalls.
-    - **No hand on the other's budget:** neither office may set, cut, or attach conditions to the other's funding, so neither can use money to pressure the other's warnings or statistics.
-  - **No direction either way:** neither office directs the other's methods, findings, warnings, or release.
-- **Data and shared resources:**
-  - **No personal data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census. This office uses its published statistics, and may obtain other data it needs under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*).
-  - **Separate when shared:** where a small adopter shares buildings, clerks, or systems under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), the two offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data barrier above still holds.
-
-**Apart from the Public Safety Office:** the two offices share no decision-makers or funding, as the Public Safety Office entry in [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) requires and [Subcore 7-F §3 Independence and Placement](subcore_07.060_public_safety_office.md#3-independence-and-placement) sets out. The safety data this office receives follows §8 (*Working with the Other Offices*).
-
-**Apart from those it watches:**
-
+- **Competency gate:** the gate covers risk assessment and its methods, safety engineering, health and epidemiology, ecology, finance and systemic risk, and the security of digital systems, so that no single field sets the office's view of risk.
+- **Seats and terms:** members serve one **stewardship term**, eight years, not renewable, and staggered, the same term as the Public Stewardship Office under [Subcore 7-C §3 Independence and Placement](subcore_07.030_public_stewardship_office.md#3-independence-and-placement). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed, no one has reason to seek favor for it.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose risk the office is assessing. *Market-moving information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies in full, because a warning can move prices.
 - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose risk a decision-maker assessed during their term.
+
+**Free from pressure:**
+
+- **No direction:** no assembly, executive, or body whose risk the office assesses may direct its assessments, warnings, or register, or delay a warning.
+- **No removal for a warning:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Issuing a warning, declining to issue one, or a warning that turned out wrong is never a cause. Careless method is answered through audit under §9 (*Records, Audit, and Challenge*).
 - **Not paid by those it watches:** no part of the office's funding comes from fees, charges, or gifts from a body whose risk it assesses.
 
-**Seats and removal:**
+**Also for this office:**
 
-- **Long, staggered terms:** members serve one **stewardship term**, eight years, not renewable, and staggered, the same term as the Public Stewardship Office under [Subcore 7-C §3 Independence and Placement](subcore_07.030_public_stewardship_office.md#3-independence-and-placement). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed, no one has reason to seek favor for it.
-- **Competency gate:** the gate covers risk assessment and its methods, safety engineering, health and epidemiology, ecology, finance and systemic risk, and the security of digital systems, so that no single field sets the office's view of risk.
-- **No removal for a warning:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Issuing a warning, declining to issue one, or a warning that turned out wrong is never a cause. Careless method is answered through audit under §9 (*Records, Audit, and Challenge*).
+- **Kept apart:** the office shares no decision-makers or funding with the Public Information Office or the Public Safety Office:
+  - **Own seats:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in either of them. Each office has its own competency gate, pool, and draw;
+  - **Own money:** each office has its own funding floor and reserve, and none sets, cuts, or attaches conditions to another's funding, so none can use money to pressure another's warnings, records, or statistics;
+  - **No direction either way:** none directs another's methods, findings, warnings, or release;
+  - **No personal data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census. This office uses its published statistics, and may obtain other data it needs under *Access to information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent);
+  - **Safety data:** the safety data this office receives from the Public Safety Office follows §8 (*Working with the Other Offices*); and
+  - **Separate when shared:** where a small adopter shares buildings, clerks, or systems under *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data barrier above still holds.
 
 <a id="4-watching-and-assessing-risk"></a>
 ### 4. Watching and Assessing Risk

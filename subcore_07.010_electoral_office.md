@@ -116,21 +116,29 @@ Those rules must apply equally to every kind of sentient and stay open to public
 
 *In plain terms: the office meets every test for an Independent Body, and no candidate, party, assembly, or executive can choose its members, cut its money, or tell it what to do.*
 
-The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. For this office:
+The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Who sits:**
-  - **Decision seats:** drawn by lot from the candidates who pass the office's published competency gate, under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The office does not run its own draw: an Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the same published rule.
-  - **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-  - **No candidates:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after.
-  - **No dual roles:** under *No dual roles* in Chapter Seven §3 *What Makes a Body Independent*, no one may at the same time hold a seat in the office and a seat in any assembly, executive, or forum whose members are elected or drawn by the office.
-- **What it runs on:**
-  - **Funding:** the office meets *Protected funding* in Chapter Seven §3 *What Makes a Body Independent*, including its reserve and shortfall rules. In addition, its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
-  - **Access to information:** under *Access to information* in Chapter Seven §3 *What Makes a Body Independent*, the office may obtain the registry entries it needs to keep the roll from any public body that registers:
-    - births, creations, arrivals, and departures;
-    - branches, merges, and deaths; and
-    - sentience-status decisions and standing locks.
+**Who sits:**
 
-    It obtains only what the roll needs, and uses it for nothing else.
+- **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
+- **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every candidate, party, and campaign in a vote or draw that a decision-maker ran during their term.
+
+**Free from pressure:**
+
+- **No direction:** no candidate, party, assembly, or executive may direct the office's roll, the running or counting of a vote, a public draw, or the certification of a result, or delay any of them.
+- **No removal for a result:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Certifying a result, ordering a recount, or correcting the roll in a way that a candidate, party, assembly, or executive dislikes is never a cause.
+- **Not paid by candidates:** no part of the office's funding comes from fees, charges, or gifts from a candidate, party, or campaign. Its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
+
+**Also for this office:**
+
+- **Access to information:** under *Access to information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
+  - births, creations, arrivals, and departures;
+  - branches, merges, and deaths; and
+  - sentience-status decisions and standing locks.
+
+  It obtains only what the roll needs, and uses it for nothing else.
 
 <a id="4-the-electorate-roll"></a>
 
