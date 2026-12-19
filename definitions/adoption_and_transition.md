@@ -157,7 +157,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 - **What must hold**
   - **Primary failure:**
     - using the Adoption Transition as cover for self-created delay, pretextual enforcement, or lowering a constitutional floor;
-    - treating an open attainment gap as a defense to violation of a restraint duty;
+    - using “we’re still working on what we must provide” as an excuse for doing something the Constitution forbids from day one;
     - letting interim authority or a window run on, without reauthorization or re-baselining, until it becomes the baseline; or
     - calling a matter an Adoption Transition to postpone a duty that already binds.
 
