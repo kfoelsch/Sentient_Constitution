@@ -342,6 +342,14 @@ Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Proces
 
 **Not a ranking of members:** no measure under this section ranks, rewards, or blames an individual member, and how members vote is never a measure.
 
+**Security incidents:** each assembly also watches these incidents, counting near misses beside incidents:
+
+- **Recorded votes:** recorded votes that differ from the votes members cast, and votes recorded for a member who did not cast them, under §5 (*How Assemblies Decide*);
+- **Members and sittings:** threats, intimidation, and attacks against members or sittings, and sittings disrupted or prevented; and
+- **Enacted texts:** enacted texts and Act Records changed after enactment outside a recorded correction.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_17.040_forum_record_retention_custody.md](subcore_17.040_forum_record_retention_custody.md)

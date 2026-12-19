@@ -264,6 +264,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Bidding:** number of bidders, protests upheld, and time to award.
 - **Ledger accuracy:** entries in the ownership and past-performance ledger later corrected.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Bids:** bids or scores seen before bids open, scoring weights changed after publication, and bids altered after submission, under §4 (*Open Fair Bidding and Materiality Tiers*);
+- **Protected bid material:** access to proprietary technical methods protected as Type F outside an assigned task, under §9 (*Records, Audit, and Challenge*); and
+- **Ledger and payments:** ledger and ownership entries changed outside the office's recorded process, and payments to anyone other than the contractor of record, under §5 (*Past-Performance Ledger and New-Entrant Fairness*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.170_public_ecology_office.md](subcore_07.170_public_ecology_office.md)

@@ -314,6 +314,13 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Turnaround:** time from a request to a published evaluation.
 - **Replications completed:** funded replications completed, abandoned, or late, and time to register null results and corrections.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Correction trail:** earlier versions, ratings, and corrections removed or changed outside the published correction trail, under §6 (*Public Registry of Replications, Null Results, and Corrections*); and
+- **Restricted material:** access, outside an assigned task, to material withheld under the privacy, biosafety, and security limits of §6 (*Public Registry of Replications, Null Results, and Corrections*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.090_public_disclosure_office.md](subcore_07.090_public_disclosure_office.md)

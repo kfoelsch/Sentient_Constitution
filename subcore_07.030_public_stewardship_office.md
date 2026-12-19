@@ -703,6 +703,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Reports on time:** required plans, reports, and alignment ratings published late against their published dates.
 - **Fund decisions:** time to decide on Stewardship Fund applications, and awards later found to have been made in error.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Fund payments:** Stewardship Fund payments made to the wrong recipient, in the wrong amount, or without a recorded award decision, under §8 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*);
+- **Plans and ratings:** submitted stewardship plans, progress reports, and alignment ratings changed outside the office's recorded process, under §7 (*Stewardship Plans and Progress Reports*); and
+- **Restricted material:** access to security-sensitive material (Type S) in submitted plans outside an assigned task.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.020_public_policy_office.md](subcore_07.020_public_policy_office.md)

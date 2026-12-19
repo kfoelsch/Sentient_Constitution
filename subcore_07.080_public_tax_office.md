@@ -397,6 +397,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Errors that lean one way:** assessment errors are also charted by kind of taxpayer, so that errors that always fall on the same sentients are found and corrected.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Taxpayer records:** access to a taxpayer's records outside an assigned task, and release of them outside a published rule;
+- **Payments and refunds:** refunds and protected payments sent to the wrong account, false refund claims paid, and payments made on altered records; and
+- **Records altered:** assessments and ledgers changed outside the office's recorded process, under §10 (*Public Trail, Audit, and Challenge*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.070_public_audit_office.md](subcore_07.070_public_audit_office.md)

@@ -260,7 +260,7 @@ The SEO examines the risks specific to each step it took.
 
 ##### 3.5.3 Statistical Process Control and Independent Checks
 
-The SEO must apply the same rules for comparable measures, missing outcomes, control charts, and corrective action as [Subcore 19-C §6.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction). Compare like activities, such as injuries per use of force and erroneous freezes per freeze, separately.
+The SEO must apply the same rules for comparable measures, missing outcomes, control charts, and corrective action as [Subcore 19-C §6.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction). Compare like activities, such as injuries per use of force and erroneous freezes per freeze, separately. It counts the security incidents of that section (*Security incidents*) for its own cases, and those of [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement) (*Security incidents*) for its own steps.
 
 The SEO must follow [Subcore 19-C §6.4 Safe Follow-Up and Independent Checks](subcore_19.030_domestic_violence_and_coercive_control.md#64-safe-follow-up-and-independent-checks) for its own cases. It sends its methods and non-identifying totals directly to the Public Safety Office and documents how it resolves discrepancies. Neither enforcement office gains access to the other's case files.
 

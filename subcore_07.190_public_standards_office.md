@@ -282,6 +282,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Corrections:** errors found in published standards, and time to correct them.
 - **Timeliness:** time to publish or update a standard after a request.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Published standards:** standards, test protocols, and reference designs changed outside the office's recorded process, and copies in circulation that differ from the published version, under §4 (*Universal Standards Rules*);
+- **Confidential formulas:** access to proprietary formula details outside an assigned task, under *Confidential formula verification, public hazards* in §4 (*Universal Standards Rules*); and
+- **Security standards:** weaknesses found in its published cryptographic and security standards, and time from discovery to a corrected standard, under §5.2 (*Digital Systems, AI, and Inclusion*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.180_public_contracting_office.md](subcore_07.180_public_contracting_office.md)

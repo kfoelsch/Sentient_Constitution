@@ -317,6 +317,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
 - **Timeliness:** time from a report or referral to a published finding, and findings overturned on challenge.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Register and warnings:** entries in the Public Risk Register and published warnings changed outside the office's recorded process, under §5 (*The Public Risk Register and Warnings*);
+- **Warnings seen early:** warnings seen by any recipient before their release to everyone, under §5 (*The Public Risk Register and Warnings*); and
+- **Those who report:** exposure of the identity of a sentient who reported a risk.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.040_public_information_office.md](subcore_07.040_public_information_office.md)
