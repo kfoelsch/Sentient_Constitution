@@ -12,7 +12,14 @@
 
 <br>
 
-**Subcore 4-D** is the constitutional owner of the **restricted and non-accessible data types**: **Type F** (confidential business and functional information), **Type H** (non-personal system and operational history), **Type I** (personal data), **Type K** (key, identity, and verification data, Public K and Private K), **Type N** (neurocognitive and internal data), and **Type S** (safety, security, and restricted investigation data), each with its access and handling duties.
+**Subcore 4-D** is the constitutional owner of the **restricted and non-accessible data types**, each with its access and handling duties:
+
+- **Type F**: confidential business and functional information;
+- **Type H**: non-personal system and operational history;
+- **Type I**: personal data;
+- **Type K**: key, identity, and verification data (Public K and Private K);
+- **Type N**: neurocognitive and internal data; and
+- **Type S**: safety, security, and restricted investigation data.
 
 ### 1. Purpose, Role, and Scope
 <details>

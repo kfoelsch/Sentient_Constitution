@@ -12,7 +12,14 @@
 
 <br>
 
-**Subcore 4-E** is the constitutional owner of the **creative-work data types and commercial grants**: **Type Y** (yours), **Type W** (works, published), shared works, **Type U** (use-licensed), **Type T** (transferred), and the rules for making, recording, and ending a commercial grant.
+**Subcore 4-E** is the constitutional owner of the **creative-work data types and commercial grants**:
+
+- **Type Y**: yours;
+- **Type W**: works, published;
+- shared works;
+- **Type U**: use-licensed;
+- **Type T**: transferred; and
+- commercial grants: how they are made, recorded, and ended.
 
 ### 1. Purpose, Role, and Scope
 <details>
