@@ -159,7 +159,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - using the Adoption Transition as cover for self-created delay, pretextual enforcement, or lowering a constitutional floor;
     - using “we’re still working on what we must provide” as an excuse for doing something the Constitution forbids from day one;
     - letting interim authority or a window run on, without reauthorization or re-baselining, until it becomes the baseline; or
-    - calling a matter an Adoption Transition to postpone a duty that already binds.
+    - using “this is part of the Adoption Transition” as an excuse to put off something we’re already required to do.
 
 ---
 
