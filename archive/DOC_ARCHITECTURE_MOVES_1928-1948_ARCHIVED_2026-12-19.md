@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1928–1947
+# Archived doc_architecture move history: moves 1928–1948
 
 Archived on 2026-12-19 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -43,3 +43,5 @@ Archived on 2026-12-19 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand nine hundred and forty-sixth move (Protect domestic safety data throughout its use, custodian decision, 2026-12-17, committed).** [Subcore 19-C §4.4](../subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection) binds the DEO and every institution or service handling protection data, including after withdrawal or case closure. Shared devices, account recovery, routine notices, and staff access can expose a request or location. The new duties cover safe communication, access logs, transfers, retained copies, and containment, safe warning, renewed protection and review after suspected exposure. Evidence and retention duties remain in force. This addition follows the sign-off in move 1945.
 
 **One thousand nine hundred and forty-seventh move (Type I and Type K protections for domestic enforcement, custodian decision, 2026-12-17, committed).** [Subcore 19-C §4.4](../subcore_19.030_domestic_violence_and_coercive_control.md#44-data-safety-during-and-after-protection) requires every holder to treat domestic enforcement protection data as both Type I and Type K. Private K safeguards protect the link to a request, case, or safety plan even when an identifier is public. The strongest applicable protections govern, including restricted access, encryption, and key custody. This addition follows the sign-off in move 1945.
+
+**One thousand nine hundred and forty-eighth move (Temporary devices for secure communication, custodian decision, 2026-12-17, committed).** [Subcore 19-C §4.4.1](../subcore_19.030_domestic_violence_and_coercive_control.md#441-safe-communication-and-account-recovery) permits the DEO to provide a temporary communication device with the sentient's consent, including one disguised as an everyday object. This gives the sentient a way to communicate independently when shared devices or accounts could expose a request for help. Providing a device grants no monitoring or tracking authority.
