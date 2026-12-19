@@ -105,10 +105,21 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 
 The Public Compensation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) places the office's own roles in their pay categories under §4 (*Public Pay Schedule*), by the same published rule that places every other role, and verifies their pay. The office does not set or score its own pay.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, or a seat or staff role in, a body whose pay schedule they are setting. The cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
-- **Not paid by those it pays:** no part of the office's funding comes from fees or charges on the bodies whose pay it sets.
+**Who sits:**
+
 - **Competency gate:** the gate covers labor economics, fair-compensation and LEQU valuation, job-classification methodology, public finance, and conflict-free incentive design.
+- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, or a seat or staff role in, a body whose pay schedule they are setting.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose pay schedule a decision-maker set during their term.
+
+**Free from pressure:**
+
+- **No direction:** no assembly, executive, or body whose pay the office sets may direct its pay schedule, placements, or scores, or delay their publication.
+- **No removal for a pay decision:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A pay schedule, placement, or score that a body or its staff dislike is never a cause.
+- **Not paid by those it pays:** no part of the office's funding comes from fees or charges on the bodies whose pay it sets.
+
+**Also for this office:**
+
+- **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) places the office's own roles in their pay categories under §4 (*Public Pay Schedule*), by the same published rule that places every other role, and verifies their pay. The office does not set or score its own pay.
 
 <a id="4-public-pay-schedule"></a>
 ### 4. Public Pay Schedule

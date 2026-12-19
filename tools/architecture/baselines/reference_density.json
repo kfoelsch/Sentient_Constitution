@@ -1619,10 +1619,6 @@
       "snippet": "- The definitions it tests against are summarized in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and held in full in"
     },
     {
-      "key": "subcore_04.010_data_types.md::000e5b399b0d",
-      "snippet": "The handling rules every type shares are in [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](subcore_04.020_data_governance_and_control.md#s"
-    },
-    {
       "key": "subcore_04.010_data_types.md::1fb4e1c56b98",
       "snippet": "The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#"
     },

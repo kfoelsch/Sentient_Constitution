@@ -108,9 +108,21 @@ Foreign policy requires an accountable executive that can negotiate and answer t
 
 The Public Consular and Treaty Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Outside the diplomatic chain of command:** its decision-makers and consular officers sit outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the national executive and its foreign ministry. Where consular desks share physical embassy premises abroad for safety or cost, their consular case files, credential issuance, and case decisions remain strictly under this office's authority and data-custody controls.
-- **No executive override:** neither the national executive nor any ambassador may instruct the office to withhold a credential, delay consular assistance, or omit a treaty or conflict record from the register.
+**Who sits:**
+
 - **Competency gate:** its competency gate covers consular law, international agreements, privacy and exposure-risk protection, and neutral record custody.
+- **No stake:** no decision-maker, consular officer, or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a foreign government, or any other party to a treaty or agreement the office registers.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every foreign government and treaty party a decision-maker dealt with during their term.
+
+**Free from pressure:**
+
+- **No direction:** neither the national executive nor any ambassador may instruct the office to withhold a credential, delay consular assistance, or omit a treaty or conflict record from the register.
+- **No removal for a decision:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Issuing a credential, giving consular assistance, or registering a treaty or conflict record that the national executive or an ambassador dislikes is never a cause.
+- **Not paid by those it records:** no part of the office's funding comes from fees, charges, or gifts from a foreign government or any other party to a treaty or agreement it registers.
+
+**Also for this office:**
+
+- **Outside the diplomatic chain of command:** its decision-makers and consular officers sit outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the national executive and its foreign ministry. Where consular desks share physical embassy premises abroad for safety or cost, their consular case files, credential issuance, and case decisions remain strictly under this office's authority and data-custody controls.
 
 <a id="4-consular-protection-and-travel-credentials"></a>
 ### 4. Consular Protection and Travel Credentials

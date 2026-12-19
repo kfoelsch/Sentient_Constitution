@@ -12,7 +12,13 @@
 
 <br>
 
-**Subcore 4-B** is the constitutional owner of **data governance**: proportional access and handling, cross-domain governance (reclassification and lifecycle, transparency levels and audit access, integrity of handling, accountability and attribution, proportional retention), separation of data domains, the **Type O** public baseline for Class A/B/C systems and institutions and for System Certification Records and Institutional Certification Records, and sentients' control over their own data (identity self-ownership, continuity-critical exportability, collection notice, and deletion). What each data type is, and how data is typed, stays in [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
+**Subcore 4-B** is the constitutional owner of **data governance**:
+
+- proportional access and handling;
+- cross-domain governance of typed data;
+- separation of data domains;
+- the **Type O** public baseline; and
+- sentients' control over their own data.
 
 ### 1. Purpose, Role, and Scope
 <details>

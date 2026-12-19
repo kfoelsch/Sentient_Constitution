@@ -12,7 +12,11 @@
 
 <br>
 
-**Subcore 4-C** is the constitutional owner of the **open and audit-accessible data types**: **Type E** (environmental, emergency, and survival-coordination data), **Type G** (governance and operational source data), and **Type O** (open public oversight baseline disclosure data), each with its access and handling duties.
+**Subcore 4-C** is the constitutional owner of the **open and audit-accessible data types**, each with its access and handling duties:
+
+- **Type E**: environmental, emergency, and survival-coordination data;
+- **Type G**: governance and operational source data; and
+- **Type O**: open public oversight baseline disclosure data.
 
 ### 1. Purpose, Role, and Scope
 <details>
