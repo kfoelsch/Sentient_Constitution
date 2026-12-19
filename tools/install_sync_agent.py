@@ -14,8 +14,10 @@ changes nothing.
 Run it in your own Terminal (``make install-sync-agent``), not from a session's shell: the agent must
 be registered with your login session. The log is ``~/Library/Logs/sentient-constitution-sync.log``.
 If the log shows "Operation not permitted", macOS is blocking background access to the Documents
-folder: give the Python it names Full Disk Access (System Settings > Privacy & Security), or move the
-checkout out of Documents.
+folder: give the ``Python.app`` that the agent file names Full Disk Access (System Settings > Privacy &
+Security; ``--print`` shows the path, and ``open -R <path up to Python.app>`` selects it in Finder), or
+move the checkout out of Documents. The agent starts ``Python.app`` itself, not the ``python3`` wrapper,
+because macOS applies that permission to the app bundle.
 """
 
 from __future__ import annotations
@@ -56,6 +58,24 @@ def build_plist(root: Path, python: str, home: Path, interval: int = INTERVAL_SE
     }
 
 
+def agent_python(base_prefix: str | None = None, executable: str | None = None,
+                 platform: str | None = None) -> str:
+    """The Python the agent runs: on macOS the framework's ``Python.app`` when it exists.
+
+    macOS grants Full Disk Access to an app bundle. A framework Python started through its ``bin``
+    wrapper (``/usr/bin/python3``, ``.../Versions/3.9/bin/python3.9``) is not covered by a grant to
+    ``Python.app``, so the agent starts the bundle's own executable, which is.
+    """
+    base_prefix = sys.base_prefix if base_prefix is None else base_prefix
+    executable = sys.executable if executable is None else executable
+    platform = sys.platform if platform is None else platform
+    if platform == "darwin":
+        app = Path(base_prefix) / "Resources" / "Python.app" / "Contents" / "MacOS" / "Python"
+        if app.is_file():
+            return str(app)
+    return executable
+
+
 def unwritable_folder(folder: Path) -> str | None:
     """Say how to fix ``folder`` when it exists but this account cannot write to it, else None.
 
@@ -91,7 +111,7 @@ def main(argv: list[str] | None = None) -> int:
 
     root = Path(args.root).resolve()
     home = Path.home()
-    plist = build_plist(root, sys.executable, home, args.interval)
+    plist = build_plist(root, agent_python(), home, args.interval)
     target = agent_path(home)
     domain = f"gui/{os.getuid()}"
 
