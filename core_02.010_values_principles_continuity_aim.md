@@ -760,9 +760,9 @@ The implementation text listed for this subsection holds the anti-domination con
 - cross-domain evaluation routing.
 
 Other owners:
-- labor-mobility categorical prohibitions: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*);
-- interoperability, portability, and exit-integrity operational terms: **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*);
-- horizontal and vertical consolidation risk patterns: **§11.3** (*Consolidation Ceiling*).
+- [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*): labor-mobility categorical prohibitions;
+- **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*): interoperability, portability, and exit-integrity operational terms;
+- **§11.3** (*Consolidation Ceiling*): horizontal and vertical consolidation risk patterns.
 
 Remedies must:
 - be proportionate to:

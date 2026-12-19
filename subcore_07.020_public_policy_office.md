@@ -1,5 +1,5 @@
 <a id="subcore-7-b-public-policy-office"></a>
-# SUBCORE 7-B: PUBLIC POLICY OFFICE — KNOWING WHAT A POLICY WILL DO
+# SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
@@ -47,15 +47,17 @@
   - evaluates proposals for binding policy that meet the materiality threshold in §4.1 (*The Materiality Threshold*), or are asked for under §4.2 (*Evaluation on Request*) and §4.3 (*Gap Questions*), and updates an evaluation when a proposal is materially amended (§6 *Timing, Response, and No Veto*);
   - evaluates, at cost, any proposal a sentient submits under §4.5 (*Evaluation at Cost*);
   - evaluates proposed amendments to this Constitution, so that the justification each proposer must give can be checked in public (§4.7 *Proposed Amendments*);
+  - evaluates once the elements that similar proposals share, and divides that cost among their proposers (§4.8 *Similar Proposals*);
 - **How it tests them:**
   - screens every proposal for constitutional alignment before a full evaluation, and declines a full evaluation of a proposal that plainly conflicts with this Constitution (§4.6 *Constitutional Alignment Screen*);
   - rates each sponsor's own impact statement (§5.2 *The Sponsor's Impact Statement*);
+  - evaluates blind, without knowing who the sponsor is, wherever that can be done (§8.4 *Blind Evaluation*);
 - **Reviewing and publishing:**
   - reviews adopted policy at its set review date;
   - publishes every evaluation and review with its data, methods, and confidence;
   - creates and publishes open decision-making models that anyone may use, check, and improve (§9 *Open Decision-Making Models*);
 - **Helping and reporting:**
-  - offers platform costing before contested selections, and drafting help, to every candidate and sponsor on the same terms (§8 *Even-Handedness and No Steering*); and
+  - offers platform costing before contested selections, and drafting help, to every candidate and sponsor on the same terms (§8.2 *Platform Costing Before Contested Selections* and §8.3 *Drafting Help*); and
   - reports each year on how accurate its past evaluations turned out to be.
 
 **Out of scope:** The office does not:
@@ -157,7 +159,19 @@ The Public Policy Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 *In plain terms: every proposal that would make a real difference to many sentients, to rights, or to public money gets an evaluation before it is decided.*
 
-This section sets which proposals must be evaluated (§4.1 *The Materiality Threshold*), who may ask for an evaluation of any other proposal (§4.2 *Evaluation on Request*), how a question that uncovers a gap is handled (§4.3 *Gap Questions*), how emergency measures are evaluated (§4.4 *Emergency Measures*), how any sentient may have a proposal of their own evaluated at cost (§4.5 *Evaluation at Cost*), the constitutional alignment screen that every proposal passes first (§4.6 *Constitutional Alignment Screen*), and how proposed amendments to this Constitution are evaluated (§4.7 *Proposed Amendments*).
+This section has eight parts:
+
+- **When an evaluation is due:**
+  - [§4.1 The Materiality Threshold](#41-the-materiality-threshold): which proposals must be evaluated;
+  - [§4.2 Evaluation on Request](#42-evaluation-on-request): who may ask for an evaluation of any other proposal;
+  - [§4.3 Gap Questions](#43-gap-questions): how a question that uncovers a gap is handled;
+  - [§4.5 Evaluation at Cost](#45-evaluation-at-cost): how any sentient may have a proposal of their own evaluated at cost;
+- **Particular kinds of proposal:**
+  - [§4.4 Emergency Measures](#44-emergency-measures): how emergency measures are evaluated;
+  - [§4.7 Proposed Amendments](#47-proposed-amendments): how proposed amendments to this Constitution are evaluated;
+- **How proposals are handled:**
+  - [§4.6 Constitutional Alignment Screen](#46-constitutional-alignment-screen): the screen every proposal passes first; and
+  - [§4.8 Similar Proposals](#48-similar-proposals): how proposals that share elements are evaluated together and how the cost is shared.
 
 <a id="41-the-materiality-threshold"></a>
 
@@ -280,6 +294,25 @@ A proposed amendment to this Constitution is a proposal for binding policy under
   - **Screen:** the screen in §4.6 (*Constitutional Alignment Screen*) tests the amendment against the text it would leave in force, never against the text it proposes to change.
   - **Not a ruling on validity:** whether an amendment is valid under [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) or [Chapter Twenty-Two Amendment, Ratification, and Procedural Validity](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) is decided as those chapters set out. The evaluation is evidence for that decision, and §6 (*Timing, Response, and No Veto*) applies to it in full.
 
+<a id="48-similar-proposals"></a>
+
+#### 4.8 Similar Proposals
+
+Where proposals before the office share elements that would be evaluated the same way, the office evaluates each shared element once, rather than evaluating near-identical proposals one by one:
+
+- **Mapping:**
+  - **The proposal map:** the office maps the proposals it holds, element by element, and publishes the map. The map shows which elements proposals share and which are their own.
+  - **Shared elements:** an element that two or more proposals share, with the same effect on the same sentients, is evaluated once. That evaluation forms part of the evaluation of each proposal that shares it.
+  - **Distinct elements:** what differs between proposals is evaluated for each proposal, including how a shared element works together with the rest of that proposal.
+- **Cost:**
+  - **Shared fairly:** where a fee is payable under §4.5 (*Evaluation at Cost*), the cost of a shared element is divided among the proposers who share it, in proportion to each proposal's reliance on it under a published rule. Each proposer pays in full for the elements that are theirs alone, and fee relief under §4.5 (*Evaluation at Cost*) applies as usual.
+  - **Never more:** no proposer pays more than the evaluation of their proposal on its own would have cost.
+  - **Later proposals:** a proposal submitted after a shared element has been evaluated relies on that evaluation, updated where needed, and its proposer pays a share of the update only.
+- **Limits:**
+  - **Each proposal still answered:** every proposal receives its own published evaluation, by the same methods as any other under §8 (*Even-Handedness and No Steering*). Grouping never merges findings on what differs between proposals.
+  - **Screen and timing:** the screen in §4.6 (*Constitutional Alignment Screen*) applies to each proposal on its own, and grouping never delays an evaluation required under §4.1 (*The Materiality Threshold*) through §4.4 (*Emergency Measures*) past its time limit under §6 (*Timing, Response, and No Veto*).
+  - **Asking to be evaluated apart:** a proposer may ask that an element be evaluated separately, saying how it differs. The office answers in public, with reasons, and evaluates the element separately where it does differ.
+
 <a id="5-what-an-evaluation-contains"></a>
 
 ### 5. What an Evaluation Contains
@@ -350,25 +383,57 @@ A proposal above the threshold comes with its sponsor's own account of what it w
 
 *In plain terms: the evaluation comes out before the vote. The decision-makers do not have to agree with it, but they have to say in public why not.*
 
-Each evaluation is timed to inform the decision, and the office advises without deciding:
+Each evaluation is timed to inform the decision, and the office advises without deciding. This section has five parts:
 
-- **Timing:**
-  - **Before the decision:** the evaluation is published before the final decision, within the **evaluation period**, which is 60 days from the request, or 30 days for a short-form evaluation.
-      - **No squeezing the time:** the governing authority may not cut that time short by delaying the request.
-      - **Published with the proposal:** the evaluation is part of what is published about the proposal under [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity).
-  - **Late evaluation:** if the office misses its time limit, the decision waits while the evaluation is escalated under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-      - **If the backup is also late:** the decision may go ahead, the matter escalates again, and the heavier consequences of a second miss apply.
-      - **What is recorded:** the record of the decision states that no evaluation was available, and the office publishes its evaluation as soon as it is done.
-  - **Amended proposals:** when a proposal is amended after its evaluation in a way that would change a material finding, or that would itself meet the threshold in §4.1 (*The Materiality Threshold*), the sponsor notifies the office and the office publishes a short-form update, covering the amendment, within the **amendment update period**, which is 10 days.
-      - **The decision waits:** the final decision is not taken until the update is published or the amendment update period has passed.
-      - **One update for several:** amendments made together may be covered by one update.
-- **The governing authority's part:**
-  - **Response:** before or with the final decision, the governing authority publishes a reasoned response to each material finding: where it agrees, where it disagrees and why, and what it changed.
-  - **No veto:** what the office finds never decides the outcome, but the steps of this section must still be followed:
-      - **Findings do not bind:** no evaluation, update, or screening finding blocks a decision or makes it invalid because of what it says. The governing authority may decide against every finding, so long as it answers each one under *Response* above.
-      - **The steps do bind:** the governing authority must wait for each required evaluation or update until it is published or its time limit has passed, and must publish its response. These waits are fixed in advance and short. If the office is late, the decision goes ahead only as *Late evaluation* above allows.
-      - **Skipping a step:** a decision taken without a required step, such as deciding before the time limit has passed, or without a response, may be challenged as a procedural failure under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
-          - **What the challenge is about:** the challenge is about the missing step, never about whether the office's findings were right, and the usual remedy is to have the step carried out.
+- [§6.1 Before the Decision](#61-before-the-decision): when the evaluation must be published;
+- [§6.2 Late Evaluation](#62-late-evaluation): what happens when the office misses its time limit;
+- [§6.3 Amended Proposals](#63-amended-proposals): how an amendment after the evaluation is covered;
+- [§6.4 Response](#64-response): how the governing authority answers the findings; and
+- [§6.5 No Veto](#65-no-veto): which steps bind and which findings do not.
+
+<a id="61-before-the-decision"></a>
+
+#### 6.1 Before the Decision
+
+The evaluation is published before the final decision, within the **evaluation period**, which is 60 days from the request, or 30 days for a short-form evaluation:
+
+- **No squeezing the time:** the governing authority may not cut that time short by delaying the request.
+- **Published with the proposal:** the evaluation is part of what is published about the proposal under [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity).
+
+<a id="62-late-evaluation"></a>
+
+#### 6.2 Late Evaluation
+
+If the office misses its time limit, the decision waits while the evaluation is escalated under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate):
+
+- **If the backup is also late:** the decision may go ahead, the matter escalates again, and the heavier consequences of a second miss apply.
+- **What is recorded:** the record of the decision states that no evaluation was available, and the office publishes its evaluation as soon as it is done.
+
+<a id="63-amended-proposals"></a>
+
+#### 6.3 Amended Proposals
+
+When a proposal is amended after its evaluation in a way that would change a material finding, or that would itself meet the threshold in §4.1 (*The Materiality Threshold*), the sponsor notifies the office. The office publishes a short-form update, covering the amendment, within the **amendment update period**, which is 10 days:
+
+- **The decision waits:** the final decision is not taken until the update is published or the amendment update period has passed.
+- **One update for several:** amendments made together may be covered by one update.
+
+<a id="64-response"></a>
+
+#### 6.4 Response
+
+Before or with the final decision, the governing authority publishes a reasoned response to each material finding: where it agrees, where it disagrees and why, and what it changed.
+
+<a id="65-no-veto"></a>
+
+#### 6.5 No Veto
+
+What the office finds never decides the outcome, but the steps of this section must still be followed:
+
+- **Findings do not bind:** no evaluation, update, or screening finding blocks a decision or makes it invalid because of what it says. The governing authority may decide against every finding, so long as it answers each one under §6.4 (*Response*).
+- **The steps do bind:** the governing authority must wait for each required evaluation or update until it is published or its time limit has passed, and must publish its response. These waits are fixed in advance and short. If the office is late, the decision goes ahead only as §6.2 (*Late Evaluation*) allows.
+- **Skipping a step:** a decision taken without a required step, such as deciding before the time limit has passed, or without a response, may be challenged as a procedural failure under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
+    - **What the challenge is about:** the challenge is about the missing step, never about whether the office's findings were right, and the usual remedy is to have the step carried out.
 
 <a id="7-review-after-adoption"></a>
 
@@ -407,26 +472,59 @@ Every evaluated policy is checked again after it takes effect:
 
 <br>
 
-*In plain terms: the office treats every proposal the same, whoever sponsors it, and never campaigns for a side.*
+*In plain terms: the office treats every proposal the same, whoever sponsors it, evaluates without knowing the sponsor where it can, and never campaigns for a side.*
 
-The office treats every sponsor and every aim alike:
+The office treats every sponsor and every aim alike. This section has four parts:
 
-- **Even-handedness:**
-  - **Same methods for everyone:** the office uses its published methods for every proposal, whoever the sponsor is, and publishes any change to them before using it.
-  - **No ranking of aims:** the office tests whether a proposal is likely to meet its own stated aim, and at what cost. It does not judge whether the aim is worth pursuing.
-  - **No advocacy:** the office and its members do not campaign for or against a proposal, a sponsor, or a party.
-  - **No pressure:** any attempt to direct a conclusion, delay a publication, or tie funding to a result is a violation, reported to an **Integrity** forum.
-- **Help offered to all:**
-  - **Platform costing before contested selections:** before a contested selection under [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums), the office offers to evaluate the main proposals of every candidate or slate:
-      - **Voluntary:** no candidate is required to take part, and the office does not comment on anyone who does not;
-      - **Equal terms:** every submission is evaluated by the same methods, on the same timetable, with a submission deadline published in advance;
-      - **Published together:** all results are published on the same day, no later than the start of the **costing lead time**, which is 14 days before the selection, and none is published earlier; and
-      - **No ranking:** the results state effects and costs. They never rank candidates or aims.
-  - **Drafting help:** any sponsor may ask the office for technical help in drafting a proposal, such as estimating its costs or checking that it does what the sponsor intends:
-      - **Same terms for all:** the help is offered to every sponsor on the same published terms;
-      - **Confidential only until introduction:** the help stays confidential until the proposal is introduced or published, and then the record of the request and the help given is published in full;
-      - **Technical only:** the help never includes advice on whether to pursue an aim; and
-      - **Disclosed in the evaluation:** an evaluation of a proposal the office helped draft says so.
+- [§8.1 Even-Handedness](#81-even-handedness): the same methods for every proposal, and no advocacy;
+- [§8.2 Platform Costing Before Contested Selections](#82-platform-costing-before-contested-selections): the offer made to every candidate or slate;
+- [§8.3 Drafting Help](#83-drafting-help): technical help offered to every sponsor on the same terms; and
+- [§8.4 Blind Evaluation](#84-blind-evaluation): evaluating without knowing the sponsor wherever that can be done.
+
+<a id="81-even-handedness"></a>
+
+#### 8.1 Even-Handedness
+
+The office applies the same tests to every proposal and takes no side:
+
+- **Same methods for everyone:** the office uses its published methods for every proposal, whoever the sponsor is, and publishes any change to them before using it.
+- **No ranking of aims:** the office tests whether a proposal is likely to meet its own stated aim, and at what cost. It does not judge whether the aim is worth pursuing.
+- **No advocacy:** the office and its members do not campaign for or against a proposal, a sponsor, or a party.
+- **No pressure:** any attempt to direct a conclusion, delay a publication, or tie funding to a result is a violation, reported to an **Integrity** forum.
+
+<a id="82-platform-costing-before-contested-selections"></a>
+
+#### 8.2 Platform Costing Before Contested Selections
+
+Before a contested selection under [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums), the office offers to evaluate the main proposals of every candidate or slate:
+
+- **Voluntary:** no candidate is required to take part, and the office does not comment on anyone who does not.
+- **Equal terms:** every submission is evaluated by the same methods, on the same timetable, with a submission deadline published in advance.
+- **Published together:** all results are published on the same day, no later than the start of the **costing lead time**, which is 14 days before the selection, and none is published earlier.
+- **No ranking:** the results state effects and costs. They never rank candidates or aims.
+
+<a id="83-drafting-help"></a>
+
+#### 8.3 Drafting Help
+
+Any sponsor may ask the office for technical help in drafting a proposal, such as estimating its costs or checking that it does what the sponsor intends:
+
+- **Same terms for all:** the help is offered to every sponsor on the same published terms.
+- **Confidential only until introduction:** the help stays confidential until the proposal is introduced or published, and then the record of the request and the help given is published in full.
+- **Technical only:** the help never includes advice on whether to pursue an aim.
+- **Disclosed in the evaluation:** an evaluation of a proposal the office helped draft says so.
+
+<a id="84-blind-evaluation"></a>
+
+#### 8.4 Blind Evaluation
+
+Wherever it can, the office evaluates a proposal without its evaluators knowing who proposed it, to keep bias out of the findings:
+
+- **Where possible:** evaluators work from a copy of the proposal with the sponsor's name, party, and anything else that would show who proposed it removed, unless that detail bears on the proposal's effects.
+- **Kept apart:** staff who take no part in the evaluation prepare the blind copy and hold the full record. A member who gave drafting help on a proposal under §8.3 (*Drafting Help*) does not evaluate it.
+- **Revealed after the findings:** the sponsor is revealed to the evaluators only after the findings are recorded. Any change to a finding after that is published with its reason.
+- **Where it cannot be done:** where the sponsor cannot be hidden, such as a proposal only the governing authority can make or one already debated in public, the evaluation says so and why.
+- **Reported:** the yearly accuracy report in §10 (*Records, Accuracy, and Challenge*) states how many evaluations were done blind and why the others were not.
 
 <a id="9-open-decision-making-models"></a>
 
@@ -444,26 +542,67 @@ The office treats every sponsor and every aim alike:
 
 *In plain terms: the office builds the tools it uses to predict what a policy will do, and gives them away. Anyone can run them, check them, improve them, or use them to test their own idea before proposing it.*
 
-The office creates and publishes **open decision-making models**: the models, data, and tools on which its evaluations rest. The foundations of its work are made as widely available as possible, so that anyone can check an evaluation and anyone can use the same tools to test a proposal of their own.
+The office creates and publishes **open decision-making models**: the models, data, and tools on which its evaluations rest. The foundations of its work are made as widely available as possible, so that anyone can check an evaluation and anyone can use the same tools to test a proposal of their own. This section has six parts:
 
-- **What is published and how:**
-  - **What is published:**
-      - every model the office uses to estimate a policy's effects, costs, and distribution, with its code, documentation, and assumptions;
-      - the input data, as Type O data under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); and
-      - plain-language guides, and a simple public way to run the main models without programming skills.
-  - **Open to all:**
-      - everything is published under an open license that lets anyone use, copy, change, and share it, for any lawful purpose, without fee;
-      - the models run on freely available software; and
-      - other adopters may use them freely.
-  - **Reproducible:** each evaluation names the model version and data it used, so that anyone can run it again and get the same results.
-- **Keeping it open:**
-  - **Open to improvement:**
-      - anyone may propose a correction or improvement to a model;
-      - the office reviews each proposal and publishes what it accepted or declined, and why; and
-      - a change to a model is a change of method under §8 (*Even-Handedness and No Steering*), published before it is used.
-  - **No closed foundations:** no evaluation may rest on a model, tool, or data set that cannot be published this way. Where the office relies on outside work, it uses openly licensed work or rebuilds it openly.
-- **Its place:**
-  - **Advice, not command:** a model's output informs an evaluation but never binds a decision, and the evaluation still states its confidence under §5 (*What an Evaluation Contains*).
+- [§9.1 What Is Published](#91-what-is-published): the models, data, and guides;
+- [§9.2 Open to All](#92-open-to-all): the license, the software, and reproducibility;
+- [§9.3 Open to Improvement](#93-open-to-improvement): how anyone may propose a correction;
+- [§9.4 No Closed Foundations](#94-no-closed-foundations): no evaluation rests on anything that cannot be published;
+- [§9.5 Security-Sensitive Data](#95-security-sensitive-data): the one narrow case where data may be held back; and
+- [§9.6 Advice, Not Command](#96-advice-not-command): what a model's output may and may not do.
+
+<a id="91-what-is-published"></a>
+
+#### 9.1 What Is Published
+
+The office publishes everything its evaluations rest on:
+
+- every model the office uses to estimate a policy's effects, costs, and distribution, with its code, documentation, and assumptions;
+- the input data, as Type O data under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), with protected types replaced by the strongest feasible Type O substitute under the standard data-type rules of [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); and
+- plain-language guides, and a simple public way to run the main models without programming skills.
+
+<a id="92-open-to-all"></a>
+
+#### 9.2 Open to All
+
+What the office publishes under this section is free for anyone to use:
+
+- **Open license:** everything is published under an open license that lets anyone use, copy, change, and share it, for any lawful purpose, without fee.
+- **Free software:** the models run on freely available software.
+- **Other adopters:** other adopters may use them freely.
+- **Reproducible:** each evaluation names the model version and data it used, so that anyone can run it again and get the same results.
+
+<a id="93-open-to-improvement"></a>
+
+#### 9.3 Open to Improvement
+
+Anyone may propose a correction or improvement to a model:
+
+- **Answered in public:** the office reviews each proposal and publishes what it accepted or declined, and why.
+- **A change of method:** a change to a model is a change of method under §8.1 (*Even-Handedness*), published before it is used.
+
+<a id="94-no-closed-foundations"></a>
+
+#### 9.4 No Closed Foundations
+
+No evaluation may rest on a model or tool that cannot be published under this section, and no data set may be withheld except under §9.5 (*Security-Sensitive Data*). Where the office relies on outside work, it uses openly licensed work or rebuilds it openly.
+
+<a id="95-security-sensitive-data"></a>
+
+#### 9.5 Security-Sensitive Data
+
+Where a data set an evaluation needs cannot be published without harm to safety or security, including the security of the authorizing community, the model and method are still published in full, and only the data is held back:
+
+- **Published substitute:** the office publishes the strongest feasible substitute, such as an aggregate, a de-identified or summary release, or a delayed release, as *Substitutes for non-public or restricted source data* in [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) provides.
+- **Independent check:** the withheld data is kept as a protected record. The Public Audit Office ([Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)), which is independent of this office, checks it with secure access against the published substitute and the evaluation, and its finding is published.
+- **Said in the evaluation:** the evaluation names what was held back, why, and when it will be reviewed or released, and lowers its stated confidence where the substitute cannot carry a finding.
+- **Never a hiding place:** the limit is allowed only as [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) allow it. It never buries unwelcome evidence or hides a defect, and the data is published once the reason for holding it back ends.
+
+<a id="96-advice-not-command"></a>
+
+#### 9.6 Advice, Not Command
+
+A model's output informs an evaluation but never binds a decision, and the evaluation still states its confidence under §5 (*What an Evaluation Contains*).
 
 <a id="10-records-accuracy-and-challenge"></a>
 

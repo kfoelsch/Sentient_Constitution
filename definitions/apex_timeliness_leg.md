@@ -16,7 +16,7 @@
 - Upstream:
   - [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [material stake](../core_00.000_preamble.md#material-stake) scaling;
-  - the Chapter Four floor this leg serves: [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+  - [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*): the Chapter Four Rights Floor this leg serves.
 - Downstream:
   - Chapter Two principles that apply this leg:
     - [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
