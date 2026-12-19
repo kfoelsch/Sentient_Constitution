@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1928–1938
+# Archived doc_architecture move history: moves 1928–1939
 
 Archived on 2026-12-19 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -25,3 +25,5 @@ Archived on 2026-12-19 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand nine hundred and thirty-seventh move (Evaluate enforcement patterns and training, custodian decision, 2026-12-17, committed).** [Subcore 19-A §6](../subcore_19.010_special_enforcement.md#6-root-cause-evaluation) and [Subcore 19-B §5](../subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation) require statistical process control where the data support it, direct case examination where they do not, and evaluation of retained skills and field performance. Evaluators check whether changes work over time. Existing triggers and individual accountability remain independent of statistical signals.
 
 **One thousand nine hundred and thirty-eighth move (Custodian sign-off for Subcore 19-B Special Enforcement Procedure, custodian decision, 2026-12-17, committed).** The custodian signed off on [Subcore 19-B — Special Enforcement Procedure](../subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) following moves 1931–1937, including independent enforcement review, statistical process control, and training evaluation. Recorded the sign-off in `tools/architecture/custodian_signoff.json`. This entry applies to 19-B alone and changes no constitutional rule.
+
+**One thousand nine hundred and thirty-ninth move (Right to request protection, custodian decision, 2026-12-17, committed).** [Subcore 19-C §4.1](../subcore_19.030_domestic_violence_and_coercive_control.md#41-right-to-request-protection) and [Subcore 19-D §3.1](../subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection) require immediate voluntary escort, relocation, and support on request before or during investigation, with confidentiality from first contact. This closes a gap where waiting for evidence could prevent escape. Restrictions on others retain their separate thresholds. Updated both scope statements and their audit baseline.
