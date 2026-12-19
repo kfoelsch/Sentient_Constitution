@@ -56,6 +56,25 @@ def build_plist(root: Path, python: str, home: Path, interval: int = INTERVAL_SE
     }
 
 
+def unwritable_folder(folder: Path) -> str | None:
+    """Say how to fix ``folder`` when it exists but this account cannot write to it, else None.
+
+    ``~/Library/LaunchAgents`` is sometimes created by an installer run with admin rights and left
+    owned by root; the agent file then cannot be saved and the install fails with "Permission denied".
+    """
+    if not folder.exists() or os.access(folder, os.W_OK):
+        return None
+    try:
+        import pwd
+        owner = pwd.getpwuid(folder.stat().st_uid).pw_name
+    except (ImportError, KeyError):
+        owner = str(folder.stat().st_uid)
+    user = os.environ.get("USER") or "$(whoami)"
+    return (f"install-sync-agent: {folder} is owned by {owner} and this account cannot write to it.\n"
+            f"Give it back to your account in Terminal (asks for your password), then rerun make install-sync-agent:\n"
+            f"    sudo chown {user}:staff {folder}")
+
+
 def launchctl(*args: str) -> subprocess.CompletedProcess:
     return subprocess.run(["launchctl", *args], capture_output=True, text=True)
 
@@ -99,6 +118,10 @@ def main(argv: list[str] | None = None) -> int:
 
     if not (root / "tools" / "sync_local.py").is_file():
         print(f"install-sync-agent: {root} is not the repository root (no tools/sync_local.py)")
+        return 1
+    problem = unwritable_folder(target.parent) or unwritable_folder(log_path(home).parent)
+    if problem:
+        print(problem)
         return 1
     target.parent.mkdir(parents=True, exist_ok=True)
     log_path(home).parent.mkdir(parents=True, exist_ok=True)
