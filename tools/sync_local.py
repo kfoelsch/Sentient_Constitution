@@ -37,6 +37,12 @@ What it does, in order (step 5 is the one that keeps the folder showing the work
    ``origin/main`` when ``work`` has merged (or does not exist yet). Local ``work`` is created when
    missing. It switches only when tracked files are clean, and never resets or merges.
 
+Every run, dry runs excepted, writes ``_sync/last_sync.json`` (git-ignored): when it ran, who ran it
+(``agent`` for the launchd background sync, ``manual`` otherwise), how it got origin's refs (``network``,
+``bundle``, or ``none``), the commit the checkout sits on, and what it said. A session shell on the
+custodian's computer cannot read the agent's log under ``~/Library/Logs``, but it can read this file, so
+it can tell whether the background sync is alive before relying on it (GIT-LOCAL-SYNC-01 point 13).
+
 It never deletes a branch that holds a commit missing from ``origin/main``, never switches with
 uncommitted changes to tracked files, and never touches untracked files. "In ``origin/main``" is
 decided by patch identity (``git cherry``), so a branch whose commits were replayed under new hashes
@@ -46,6 +52,8 @@ still counts as merged.
 from __future__ import annotations
 
 import argparse
+import json
+import os
 import subprocess
 import sys
 import time
@@ -85,6 +93,42 @@ def unmerged_commits(root: Path, branch: str, base: str = "origin/main") -> int:
 
 
 DEFAULT_BUNDLE = Path("_sync") / "origin.bundle"
+STATUS_FILE = Path("_sync") / "last_sync.json"
+AGENT_LABEL = "org.sentientconstitution.sync-local"
+
+
+def runner() -> str:
+    """``agent`` when launchd runs this as the background sync, ``manual`` otherwise."""
+    return "agent" if os.environ.get("XPC_SERVICE_NAME") == AGENT_LABEL else "manual"
+
+
+def fetch_method(lines: list[str], *, fetch: bool, bundle: Path | None) -> str:
+    text = "\n".join(lines)
+    if "took origin's refs from bundle" in text:
+        return "bundle"
+    if "fetch failed" in text:
+        return "none"
+    if bundle is None and fetch:
+        return "network"
+    return "none"
+
+
+def write_status(root: Path, lines: list[str], *, method: str, ok: bool, who: str | None = None) -> Path:
+    """Record this run in ``_sync/last_sync.json`` so a session can see whether syncing works."""
+    path = root / STATUS_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    head = git(root, "rev-parse", "--short", "HEAD").stdout.strip()
+    data = {
+        "time_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "runner": who or runner(),
+        "fetch": method,
+        "ok": ok,
+        "head": head,
+        "branch": current_branch(root),
+        "lines": lines,
+    }
+    path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+    return path
 SHARED = "work"
 STALE_LOCK_DIR = "stale-locks"
 DEFAULT_LOCK_AGE_MINUTES = 10.0
@@ -339,9 +383,23 @@ def main(argv: list[str] | None = None) -> int:
                      bundle=args.bundle, shared=not args.stay, lock_age_minutes=args.lock_age)
     except RuntimeError as exc:
         print(f"sync-local stopped: {exc}", file=sys.stderr)
+        if not args.dry_run:
+            try:
+                write_status(root, [f"sync-local stopped: {exc}"], method="none", ok=False)
+            except OSError:
+                pass
         return 1
     for line in lines:
         print(line)
+    if not args.dry_run:
+        # sync() returns early, saying "nothing changed" or naming what is missing, when it cannot sync
+        failed = any("nothing changed" in line.lower()
+                     or line.startswith(("not a git checkout", "no origin/main")) for line in lines)
+        try:
+            write_status(root, lines, method=fetch_method(lines, fetch=not args.no_fetch, bundle=args.bundle),
+                         ok=not failed)
+        except OSError as exc:
+            print(f"(could not write {STATUS_FILE}: {exc})", file=sys.stderr)
     return 0
 
 

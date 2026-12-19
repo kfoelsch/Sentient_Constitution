@@ -59,6 +59,41 @@ class Repos:
 
 
 class SyncTests(unittest.TestCase):
+
+    def test_status_file_records_each_run(self) -> None:
+        import json, os
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            r = Repos(tmp)
+            Repos.commit(r.other, "b.txt", "two\n", "upstream")
+            run(r.other, "push", "-q", "origin", "main")
+            with mock.patch.dict(os.environ, {"XPC_SERVICE_NAME": sl.AGENT_LABEL}):
+                self.assertEqual(sl.main(["--root", str(r.local)]), 0)
+            data = json.loads((r.local / sl.STATUS_FILE).read_text())
+            self.assertEqual(data["runner"], "agent")
+            self.assertEqual(data["fetch"], "network")
+            self.assertTrue(data["ok"])
+            self.assertEqual(data["head"], run(r.local, "rev-parse", "--short", "HEAD"))
+            with mock.patch.dict(os.environ, {"XPC_SERVICE_NAME": "0"}):
+                self.assertEqual(sl.main(["--root", str(r.local), "--no-fetch"]), 0)
+            data = json.loads((r.local / sl.STATUS_FILE).read_text())
+            self.assertEqual((data["runner"], data["fetch"]), ("manual", "none"))
+
+    def test_status_file_marks_a_failed_fetch(self) -> None:
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            r = Repos(tmp)
+            run(r.local, "remote", "set-url", "origin", str(Path(tmp) / "missing.git"))
+            sl.main(["--root", str(r.local)])
+            data = json.loads((r.local / sl.STATUS_FILE).read_text())
+            self.assertFalse(data["ok"])
+            self.assertEqual(data["fetch"], "none")
+
+    def test_dry_run_writes_no_status_file(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            r = Repos(tmp)
+            sl.main(["--root", str(r.local), "--dry-run"])
+            self.assertFalse((r.local / sl.STATUS_FILE).exists())
     def test_merged_branch_is_left_and_deleted_and_main_fast_forwarded(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             r = Repos(tmp)
