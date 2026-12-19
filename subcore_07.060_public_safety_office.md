@@ -242,7 +242,7 @@ The office works with each of the other bodies as follows:
   - **Where it goes:**
     - to the Public Risk Office;
     - to the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)), where published claims about the cause need evaluation or replication; and
-    - to the adopter's public research funders, including the basic-research share of the Stewardship Fund under [Subcore 7-C §8.4 Basic Research](subcore_07.030_public_stewardship_office.md#84-basic-research) where the question is basic;
+    - to the adopter's public research funders, including the basic-research share of the Stewardship Fund under [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) where the question is basic;
   - **Answered in public:** each body that receives a request weighs it under its published priority rules and publishes whether it will act and why; and
   - **Data for the research:** researchers on a funded study may receive this office's data under §6 (*Protecting and Sharing Safety Data*).
 - **Forums and certifiers:** this office refers to a forum, or to the body that certifies a system or Institution, a pattern its safety records show, in totals, and a named safety record only under §6 (*Protecting and Sharing Safety Data*).

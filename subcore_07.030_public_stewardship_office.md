@@ -56,11 +56,12 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
   - issues stewardship guidance, including the strategic-development list and the recession test, and assesses the governing authority's response (§6 *Stewardship Guidance and the Governing Authority's Response*);
 - **Plans:**
   - requires stewardship plans and yearly progress reports from public bodies and from every system or institution of Class C or higher, public or private, and reviews and publishes them (§7 *Stewardship Plans and Progress Reports*);
+  - rates each plan, and opens a plan rated below 3 to forum contest (§8 *Alignment Rating and Forum Contest*);
 - **Money:**
-  - runs the Stewardship Fund: incentives for technological, ecological, and social improvement, public education and advocacy on the long term, and grants for basic research (§8 *Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*);
+  - runs the Stewardship Fund: incentives for technological, ecological, and social improvement, public education and advocacy on the long term, and grants for basic research (§9 *Stewardship Fund: Improvement Incentives, Public Education, and Basic Research* and §10 *Basic Research*);
 - **Voice:**
-  - prepares the long-horizon section of Public Policy Office evaluations (§9 *Long-Horizon Review of Proposals*); and
-  - makes submissions for future generations (§10 *Speaking for Future Generations*).
+  - prepares the long-horizon section of Public Policy Office evaluations (§11 *Long-Horizon Review of Proposals*); and
+  - makes submissions for future generations (§12 *Speaking for Future Generations*).
 
 **Out of scope:** The office does not:
 
@@ -148,7 +149,7 @@ These rules keep the office free from pressure by those it advises:
 
 - **No direction:** no assembly, executive, or other body may direct the office's outlook, risk register, guidance, or submissions, or the award of Stewardship Fund money.
 - **No removal for advice:** a member may be removed only for a published cause under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The content of the office's outlook, guidance, or submissions is never a cause.
-- **Not paid by those it advises:** the office's running costs come under *Protected funding* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), through a published floor that may not be cut in response to the office's advice, and no part of that funding comes from fees, charges, or gifts from a body whose plan it reviews. The Stewardship Fund is a separate budget under §8 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
+- **Not paid by those it advises:** the office's running costs come under *Protected funding* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), through a published floor that may not be cut in response to the office's advice, and no part of that funding comes from fees, charges, or gifts from a body whose plan it reviews. The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
 <a id="33-rewarded-for-accuracy"></a>
 
@@ -176,7 +177,17 @@ Under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_ince
 
 *In plain terms: each spring the office publishes a yearly report, and at the end of each outlook cycle that report is a full outlook: its best honest picture of where things are heading over each outlook horizon, from the near term to a century out, and what could go badly wrong or well. The nearer years get firm figures; the far years get broad scenarios.*
 
-The office publishes a **Yearly Stewardship Report** on the first day of the planning cycle under §7.3 (*The Yearly Planning Cycle*) (by default, April 1). At least every fourth report, and the report before each regular contested selection where the cycle allows, is a full **Long-Term Outlook**. The reports in between update the outlook wherever the picture has changed. The outlook looks ahead over five horizons, with less detail the further out it looks:
+<a id="41-yearly-report-and-full-outlook"></a>
+
+#### 4.1 Yearly Report and Full Outlook
+
+The office publishes a **Yearly Stewardship Report** on the first day of the planning cycle under §7.3 (*The Yearly Planning Cycle*) (by default, April 1). At least every fourth report, and the report before each regular contested selection where the cycle allows, is a full **Long-Term Outlook**. The reports in between update the outlook wherever the picture has changed.
+
+<a id="42-outlook-horizons"></a>
+
+#### 4.2 Outlook Horizons
+
+The outlook looks ahead over five horizons, with less detail the further out it looks:
 
 - **Nearer horizons:**
   - **First outlook horizon, 5 years:** specific projections with figures, and the decisions that are due soon;
@@ -186,7 +197,13 @@ The office publishes a **Yearly Stewardship Report** on the first day of the pla
   - **Fourth outlook horizon, 50 years:** a small set of plausible scenarios and what would tell them apart;
   - **Fifth outlook horizon, 100 years:** broad scenarios, irreversible thresholds, and the conditions future generations are likely to inherit.
 
-It looks beyond the fifth outlook horizon (100 years) where a risk requires it. Across these horizons, at a minimum the outlook covers:
+It looks beyond the fifth outlook horizon (100 years) where a risk requires it.
+
+<a id="43-what-the-outlook-covers"></a>
+
+#### 4.3 What the Outlook Covers
+
+Across these horizons, at a minimum the outlook covers:
 
 - **Population and the economy:**
   - **Population and wellbeing:** <!-- structure-density: keep -->
@@ -209,11 +226,17 @@ It looks beyond the fifth outlook horizon (100 years) where a risk requires it. 
   - **Ecology:** ecological limits and footprint, as **Article I-B** (*Ecological Footprint and Transparency*) requires to be visible, including climate, biodiversity, soil, and water;
   - **Critical systems:** the resilience of systems whose failure would be catastrophic or hard to recover from;
 - **What is at stake:**
-  - **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry, using the debt path of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office);
-  - **Opportunities:** developments that could markedly improve life, and what it would take to reach them;
-- **How sure it is:**
-  - **Scenarios:** more than one plausible future, including severe ones, and what would tell them apart early; and
-  - **Confidence:** how sure the office is of each part, using the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder). The office rates its own findings using the published criteria and independent checking those rules require.
+  - **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry, using the debt path of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office); and
+  - **Opportunities:** developments that could markedly improve life, and what it would take to reach them.
+
+<a id="44-scenarios-and-confidence"></a>
+
+#### 4.4 Scenarios and Confidence
+
+Every outlook says how sure it is:
+
+- **Scenarios:** more than one plausible future, including severe ones, and what would tell them apart early; and
+- **Confidence:** how sure the office is of each part, using the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder). The office rates its own findings using the published criteria and independent checking those rules require.
 
 <a id="5-long-term-risk-register"></a>
 
@@ -253,27 +276,52 @@ The office tracks the risks that the outlook names:
 
 *In plain terms: the office gives advice on priorities, and those who govern must say openly what they did with it.*
 
-The office turns the outlook into guidance, and the governing authority answers it:
+The office turns the outlook into guidance, and the governing authority answers it.
 
-- **What the office publishes:**
-  - **Guidance:** with each Yearly Stewardship Report, the office publishes or updates its stewardship guidance: the long-term priorities it judges most important and the options for meeting them. Guidance binds no one.
-  - **Strategic-development list:** with the guidance, the office publishes the strategic-development list: the technologies and industries whose development the outlook shows will serve the Flourishing or Continuity aim and that markets will not develop enough without help.
-      - **Its one effect:** it is the only list a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives).
-      - **Entries:** Subcore 18-A §4.6 (*Tax Incentives*) sets what each entry states and how it is reviewed and withdrawn.
-  - **Recession test:** the office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession):
-      - **What it measures:**
-        - **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
-        - **The median sentient first:** each measure is read for the median sentient and those below the median. Gains at the top count only after them, so they can never hide a recession that most sentients are living through;
-      - **When it changes:**
-        - **Changed on a set rhythm:** the office may change the test at the start of each quarter. It publishes each change, with its reasons, before the quarter begins;
-        - **Emergency changes:** where waiting for the next quarter would leave sentients without the protection of a pause, the office may change the test at once. It publishes the emergency and its reasons, and the change lapses at the start of the next quarter unless the office makes it again as a quarterly change; and
-      - **Who applies it:**
-        - **Applied by others:** the Public Tax Office certifies whether the test is met, and the Public Audit Office verifies it.
-- **Answer and follow-up:**
-  - **Response:** the governing authority's published strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons.
-      - **When:** the response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).
-  - **Progress assessment:** each Yearly Stewardship Report assesses how far the governing authority's strategy, and the plans and reports of the previous cycle, are meeting the long-term risks in the register.
-  - **Contestability:** a failure to publish a response is a procedural failure that may be challenged under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism). The merits of a response are for the public and the authorizing community to judge, not the office.
+<a id="61-stewardship-guidance"></a>
+
+#### 6.1 Stewardship Guidance
+
+With each Yearly Stewardship Report, the office publishes or updates its stewardship guidance: the long-term priorities it judges most important and the options for meeting them. Guidance binds no one.
+
+<a id="62-strategic-development-list"></a>
+
+#### 6.2 Strategic-Development List
+
+With the guidance, the office publishes the strategic-development list: the technologies and industries whose development the outlook shows will serve the Flourishing or Continuity aim and that markets will not develop enough without help.
+
+- **Its one effect:** it is the only list a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives).
+- **Entries:** Subcore 18-A §4.6 (*Tax Incentives*) sets what each entry states and how it is reviewed and withdrawn.
+
+<a id="63-recession-test"></a>
+
+#### 6.3 Recession Test
+
+The office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession):
+
+- **What it measures:**
+  - **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
+  - **Purchasing power:** the test counts what sentients' incomes can actually buy, not only what they earn. It reads:
+    - **Inflation:** the rise in the cost of living, led by essentials such as food, energy, housing, and care, against wages and benefits;
+    - **Interest rates:** the rise in borrowing costs as they reach households, through mortgage and rent payments and the cost of servicing other debt; and
+    - **Real disposable income:** median income after taxes, essential housing costs, and debt service, adjusted for inflation, so that the two effects are read together;
+  - **The median sentient first:** each measure is read for the median sentient and those below the median. Gains at the top count only after them, so they can never hide a recession that most sentients are living through;
+- **When it changes:**
+  - **Changed on a set rhythm:** the office may change the test at the start of each quarter. It publishes each change, with its reasons, before the quarter begins;
+  - **Emergency changes:** where waiting for the next quarter would leave sentients without the protection of a pause, the office may change the test at once. It publishes the emergency and its reasons, and the change lapses at the start of the next quarter unless the office makes it again as a quarterly change; and
+- **Who applies it:**
+  - **Applied by others:** the Public Tax Office certifies whether the test is met, and the Public Audit Office verifies it.
+
+<a id="64-response-and-follow-up"></a>
+
+#### 6.4 Response and Follow-Up
+
+The governing authority answers the guidance, and the office follows up on it:
+
+- **Response:** the governing authority's published strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons.
+  - **When:** the response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).
+- **Progress assessment:** each Yearly Stewardship Report assesses how far the governing authority's strategy, and the plans and reports of the previous cycle, are meeting the long-term risks in the register.
+- **Contestability:** a failure to publish a response is a procedural failure that may be challenged under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism). The merits of a response are for the public and the authorizing community to judge, not the office.
 
 <a id="7-stewardship-plans-and-progress-reports"></a>
 
@@ -293,7 +341,16 @@ The office turns the outlook into guidance, and the governing authority answers 
 
 Stewards already owe a duty to the sentients their system or institution affects under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests). Representing someone's interests includes planning for their future, and planning serves both [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because risks seen and planned for early can be survived, and [Flourishing](core_00.000_preamble.md#flourishing), because wellbeing over time depends on choices made well ahead. The duty to plan therefore follows the size of a body's effect on sentients, not whether it is public or private. Those who hold authority keep the choice of what to do.
 
-The subsections below say who must plan (§7.1 *Who Must Plan*), what a plan contains (§7.2 *What a Stewardship Plan Contains*), when plans are due (§7.3 *The Yearly Planning Cycle*), how the office reviews them and where its power stops (§7.4 *Review and Limits*), how each plan is rated and what a low rating opens to challenge (§7.5 *Alignment Rating and Forum Contest*), what happens when a plan is missing (§7.6 *Failure to Submit*), and how planning appears in each System Charter and Institutional Charter (§7.7 *Carried in the System Charter or Institutional Charter*).
+The subsections below cover:
+
+- [§7.1 Who Must Plan](#71-who-must-plan): who must plan;
+- [§7.2 What a Stewardship Plan Contains](#72-what-a-stewardship-plan-contains): what a plan contains;
+- [§7.3 The Yearly Planning Cycle](#73-the-yearly-planning-cycle): when plans are due;
+- [§7.4 Review and Limits](#74-review-and-limits): how the office reviews them and where its power stops;
+- [§7.5 Failure to Submit](#75-failure-to-submit): what happens when a plan is missing; and
+- [§7.6 Carried in the System Charter or Institutional Charter](#76-carried-in-the-system-charter-or-institutional-charter): how planning appears in each System Charter and Institutional Charter.
+
+How each plan is rated, and what a low rating opens to challenge, is in [§8 Alignment Rating and Forum Contest](#8-alignment-rating-and-forum-contest).
 
 <a id="71-who-must-plan"></a>
 
@@ -381,53 +438,23 @@ The office reviews and publishes what it receives, but the plan stays the body's
     - **Holding back:** any withholding is narrow, documented, and challengeable, and the published version notes which type was withheld and why. No withholding may hide a material risk, a failure, or a lack of progress.
 - **Limits:**
     - the office may say that a plan falls short and why;
-    - it may not rewrite a plan, approve or veto one, allocate resources, or impose a penalty. Its alignment rating under §7.5 (*Alignment Rating and Forum Contest*) is a published assessment, and any consequence of a low rating is decided by a forum, not by the office;
+    - it may not rewrite a plan, approve or veto one, allocate resources, or impose a penalty. Its alignment rating under §8 (*Alignment Rating and Forum Contest*) is a published assessment, and any consequence of a low rating is decided by a forum, not by the office;
     - a plan is the body's own: the office may not use a plan or report to direct a body's lawful activity; and
     - an Independent Body's plan never overrides that body's independent judgment within its own domain.
 - **Use in the progress assessment:** plans and reports are the main evidence for the progress assessment in §6 (*Stewardship Guidance and the Governing Authority's Response*).
 
-<a id="75-alignment-rating-and-forum-contest"></a>
+<a id="75-failure-to-submit"></a>
 
-#### 7.5 Alignment Rating and Forum Contest
+#### 7.5 Failure to Submit
 
-Each review ends with an **alignment rating** on a five-point ladder, so that readers can see at a glance how well a body is planning for the sentients it affects, and so that a poor plan has a consequence that someone other than the office decides.
-
-- **The rating:**
-  - **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the body agrees with them. A body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
-  - **The ladder:**
-      - **Aligned:**
-        - **5, fully aligned:** deals with every relevant risk and priority, with realistic steps, resources, and indicators, and progress is on track;
-        - **4, largely aligned:** minor gaps or delays, each with a credible plan to close it;
-      - **Adequate:**
-        - **3, adequately reasoned:** deals with the main risks, explains any departure from the guidance with credible reasons, and shows progress that is partial but real;
-      - **Falling short:**
-        - **2, weak:** a material risk is ignored or unexplained, the steps could not deliver what the plan promises, or progress has stalled without a credible reason;
-        - **1, absent or empty:** no plan or report, a token plan, or no progress and no explanation.
-  - **Published with reasons:** each rating is published with the review that supports it, in the Yearly Stewardship Report.
-- **Checking and contesting it:**
-  - **A published rubric, checked from outside:**
-      - the office publishes detailed criteria for each step of the ladder, with sample plans showing what earns each rating, and applies the same criteria to every body;
-      - each year an outside auditor rates a random sample of plans and reports on its own and compares its ratings with the office's;
-      - the auditor publishes where the two differ, and the office explains or corrects each material difference in its next Yearly Stewardship Report.
-  - **Contesting the rating:** a body may ask the office to reconsider its rating within a published period after the report, and may then contest it before a forum under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
-  - **A rating below 3 opens the body to forum contest:**
-      - **Who may bring it:** any sentient the body represents or materially affects, or the office itself. For a public body, any sentient may bring it;
-      - **What the forum decides:** whether the body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
-      - **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-      - **What the forum may not order:** the content of the plan, or any step that directs the body's lawful activity beyond planning properly.
-
-<a id="76-failure-to-submit"></a>
-
-#### 7.6 Failure to Submit
-
-A missing plan or report is never hidden. The office publishes every missing or late plan or report as such and rates it 1 under §7.5 (*Alignment Rating and Forum Contest*), and it has a further consequence:
+A missing plan or report is never hidden. The office publishes every missing or late plan or report as such and rates it 1 under §8 (*Alignment Rating and Forum Contest*), and it has a further consequence:
 
 - **For a public body:** it is a procedural failure that may be challenged under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 - **For any other body:** it is a missing item in its System Charter or Institutional Charter under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
 
-<a id="77-carried-in-the-system-charter-or-institutional-charter"></a>
+<a id="76-carried-in-the-system-charter-or-institutional-charter"></a>
 
-#### 7.7 Carried in the System Charter or Institutional Charter
+#### 7.6 Carried in the System Charter or Institutional Charter
 
 Planning and evaluation in response to stewardship guidance is a standing item in each System Charter and Institutional Charter under [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), so that it is part of how every chartered body describes itself, not a separate exercise:
 
@@ -435,9 +462,72 @@ Planning and evaluation in response to stewardship guidance is a standing item i
 - **A Class L or Class P body** states whether it plans against the outlook, and if it does, points to that plan. Saying it does not is a complete answer;
 - **Upkeep:** a dead or out-of-date pointer to a required plan or report is a missing item under [Chapter Five §5.2 Charter Pointers](core_05.000_charters.md#52-charter-pointers), handled like any other missing item.
 
-<a id="8-stewardship-fund-improvement-incentives-public-education-and-basic-research"></a>
+<a id="8-alignment-rating-and-forum-contest"></a>
 
-### 8. Stewardship Fund: Improvement Incentives, Public Education, and Basic Research
+### 8. Alignment Rating and Forum Contest
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7).
+- Read with: [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
+
+</details>
+
+<br>
+
+*In plain terms: every plan the office reviews gets a score from 1 to 5. An outside auditor checks the scoring, a body can challenge its own score, and a score below 3 lets those the body affects take it to a forum, which can order a better plan but never write it.*
+
+Each review under §7.4 (*Review and Limits*) ends with an **alignment rating** on a five-point ladder, so that readers can see at a glance how well a body is planning for the sentients it affects, and so that a poor plan has a consequence that someone other than the office decides.
+
+<a id="81-the-rating"></a>
+
+#### 8.1 The Rating
+
+The rating works as follows:
+
+- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the body agrees with them. A body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
+- **The ladder:**
+  - **Aligned:**
+    - **5, fully aligned:** deals with every relevant risk and priority, with realistic steps, resources, and indicators, and progress is on track;
+    - **4, largely aligned:** minor gaps or delays, each with a credible plan to close it;
+  - **Adequate:**
+    - **3, adequately reasoned:** deals with the main risks, explains any departure from the guidance with credible reasons, and shows progress that is partial but real;
+  - **Falling short:**
+    - **2, weak:** a material risk is ignored or unexplained, the steps could not deliver what the plan promises, or progress has stalled without a credible reason;
+    - **1, absent or empty:** no plan or report, a token plan, or no progress and no explanation.
+- **Published with reasons:** each rating is published with the review that supports it, in the Yearly Stewardship Report.
+
+<a id="82-checking-the-rating"></a>
+
+#### 8.2 Checking the Rating
+
+The office's ratings are checked from outside:
+
+- the office publishes detailed criteria for each step of the ladder, with sample plans showing what earns each rating, and applies the same criteria to every body;
+- each year an outside auditor rates a random sample of plans and reports on its own and compares its ratings with the office's;
+- the auditor publishes where the two differ, and the office explains or corrects each material difference in its next Yearly Stewardship Report.
+
+<a id="83-contesting-the-rating"></a>
+
+#### 8.3 Contesting the Rating
+
+A body may ask the office to reconsider its rating within a published period after the report, and may then contest it before a forum under [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+
+<a id="84-forum-contest-below-3"></a>
+
+#### 8.4 Forum Contest Below 3
+
+A rating below 3 opens the body to forum contest:
+
+- **Who may bring it:** any sentient the body represents or materially affects, or the office itself. For a public body, any sentient may bring it;
+- **What the forum decides:** whether the body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
+- **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+- **What the forum may not order:** the content of the plan, or any step that directs the body's lawful activity beyond planning properly.
+
+<a id="9-stewardship-fund-improvement-incentives-public-education-and-basic-research"></a>
+
+### 9. Stewardship Fund: Improvement Incentives, Public Education, and Basic Research
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -451,22 +541,22 @@ Planning and evaluation in response to stewardship guidance is a standing item i
 
 *In plain terms: the office has its own budget. It uses part of it to reward those who make technology cleaner, safer, or better, help the natural world recover, or make life in the community fairer and healthier. It also teaches the public about the long-term challenges ahead and makes the case for acting on them. It uses the rest to pay for basic research, the curiosity-driven science that does not pay off right away but has driven long-term growth. The office sets the goals and the rules; it never picks winners behind closed doors.*
 
-The office runs a **Stewardship Fund** so that it can do more than advise: it can pay for progress on the long-term priorities in the outlook. The subsections below set the budget (§8.1 *The Budget*), the three things it pays for: improvement incentives (§8.2 *Improvement Incentives*), public education and advocacy (§8.3 *Public Education and Advocacy for the Long Term*), and basic research (§8.4 *Basic Research*), and the rules that keep its awards fair and accountable (§8.5 *Fair Awards and Accountability*) and its reach limited (§8.6 *Limits*).
+The office runs a **Stewardship Fund** so that it can do more than advise: it can pay for progress on the long-term priorities in the outlook. The subsections below set the budget (§9.1 *The Budget*), the three things it pays for: improvement incentives (§9.2 *Improvement Incentives*), public education and advocacy (§9.3 *Public Education and Advocacy for the Long Term*), and basic research (§10 *Basic Research*), and the rules that keep its awards fair and accountable (§9.4 *Fair Awards and Accountability*) and its reach limited (§9.5 *Limits*).
 
-<a id="81-the-budget"></a>
+<a id="91-the-budget"></a>
 
-#### 8.1 The Budget
+#### 9.1 The Budget
 
 The fund has its own budget, protected from the reactions of those the office advises:
 
 - The adopter sets the fund as a fixed minimum share of public spending, published in advance.
 - The fund is set for each **outlook cycle**, which is four years, at a time, so that it cannot be cut in response to the office's outlook, guidance, or reviews.
-- Unspent money stays in the fund until the end of the following cycle, then returns to the public budget, except money committed to a prize under §8.2 (*Improvement Incentives*).
+- Unspent money stays in the fund until the end of the following cycle, then returns to the public budget, except money committed to a prize under §9.2 (*Improvement Incentives*).
 - The fund is held in its own public account, kept apart from the office's running costs, and its accounts are audited like any other public money.
 
-<a id="82-improvement-incentives"></a>
+<a id="92-improvement-incentives"></a>
 
-#### 8.2 Improvement Incentives
+#### 9.2 Improvement Incentives
 
 The office may offer incentives for technological, ecological, and social improvement that answer priorities in the outlook or risks in the register:
 
@@ -486,9 +576,9 @@ The office may offer incentives for technological, ecological, and social improv
   - **Outcomes, not favorites:** each incentive pays for a measured result and is open to any sentient, institution, or system that can deliver it, whatever method it uses;
   - **End dates:** each incentive program states its target, its budget, and an end date no later than the end of its **incentive program term**, which is ten years from when it opens, and is evaluated in public before any renewal.
 
-<a id="83-public-education-and-advocacy-for-the-long-term"></a>
+<a id="93-public-education-and-advocacy-for-the-long-term"></a>
 
-#### 8.3 Public Education and Advocacy for the Long Term
+#### 9.3 Public Education and Advocacy for the Long Term
 
 The office may help the public understand the long-term picture and argue for acting on it, within limits that keep it out of contested selections:
 
@@ -501,62 +591,14 @@ The office may help the public understand the long-term picture and argue for ac
   - Advocacy never supports or opposes a candidate, party, or faction in a contested selection, and it is paused during the quiet period before each vote, whose length the adopter sets.
   - Anyone may answer the office's advocacy, and the office publishes significant responses alongside it.
 
-<a id="84-basic-research"></a>
+<a id="94-fair-awards-and-accountability"></a>
 
-#### 8.4 Basic Research
-
-Part of the fund pays for research whose value lies in understanding rather than in any near-term product:
-
-- **How the money is split:**
-  - At least one-third of the fund is reserved for basic research: open-ended inquiry that seeks understanding rather than a product.
-  - The office sets the share and the broad fields only, and ranks the fields by urgency, drawing on the risks and priorities in the outlook and register. Individual grants are decided on merit by review panels of qualified researchers drawn by lot, and the office may not choose, veto, or steer individual projects or their findings.
-  - Grants do not depend on any expected commercial or political return.
-- **Set-asides:**
-  - **Unconventional research:** at least 5 percent of the basic-research share is set aside for riskier, unconventional work that does not fully align with consensus views in science and engineering:
-      - **How it is judged:**
-        - **Its own panel:** these grants are decided by a separate review panel drawn by lot, which includes reviewers from outside the field in question;
-        - **What the panel judges:** whether the question is clear and testable and the methods are honest and rigorous, never whether the idea agrees with prevailing views;
-        - **Many small bets:** the set-aside favors many modest grants over a few large ones, so that more unconventional ideas get a fair test;
-      - **Safeguards:**
-        - **Every result counts:** results are published openly, including results that fail to support the idea, so that a fair test settles the question either way;
-        - **Same safety rules:** unconventional work keeps every safety, ethics, and Rights Floor protection that applies to any other research.
-  - **New teams and institutions:** a further 5 percent or more of the basic-research share is set aside so that new teams and institutions can establish a track record:
-      - **Who qualifies:** a team or institution that has not yet received a research grant above a published size from the fund or from other public research funding;
-      - **What the panel judges:** the quality of the proposal and the team's ability to carry it out, never the length of its track record of past grants;
-      - **A path to more:** a team that delivers what it promised has a published history of delivered grants it can rely on when it competes for larger grants;
-      - **No gaming:** an established team or institution may not qualify by renaming or splitting itself, and the office publishes who received each grant and their prior funding.
-- **Results:**
-  - Results and data are published openly, except where publication would create a grave hazard to life or safety. Any such withholding is described in public with its reason and reviewed within each **withholding review interval**, which is two years.
-  - **Review of results:** when a grant ends, a review panel drawn by lot rates what the work achieved on a five-point scale of worth:
-      - **What is rated:**
-        - **What is rated:** how worthwhile the results are, not how exactly they match the goals stated in the proposal. A sound change of direction is not counted against the work, and a clear negative result that settles a question counts as real worth;
-        - **The scale:**
-            - **Worthwhile:**
-              - **5, major contribution:** changed understanding, or opened a new field, method, or line of work;
-              - **4, substantial:** clear new knowledge that others are building on;
-              - **3, solid:** sound and useful results, including a clear negative result;
-            - **Falling short:**
-              - **2, limited:** little new knowledge, or methods too weak to rely on;
-              - **1, none:** the work was not done, or its results were not reported honestly;
-      - **How it is reviewed:**
-        - **Kept light:** the review at the end of a grant is short, based on the researchers' own summary and published outputs;
-        - **A second look:** because the worth of basic research often shows only later, a random sample of grants, together with any grant whose researchers ask, is rated again at the end of the **research look-back period**, which is five years after it ends, and the later rating stands alongside the first;
-      - **Fairness:**
-        - **Published and answerable:** every rating is published with its reasons, and the researchers may respond and ask for reconsideration;
-        - **Findings are free:** a rating never rewards or penalizes results for being welcome or unwelcome to any authority, faction, or consensus.
-  - **How ratings shape future funding:**
-      - **Urgency first:** the fund's money is divided among fields by their urgency rank, so the most urgent topics always get priority;
-      - **Track record second:** within a field, the panels deciding new grants weigh each applicant's past ratings alongside the quality of the proposal;
-      - **New teams are not penalized:** a team with no ratings yet competes on its proposal alone, including through the new-teams set-aside.
-
-<a id="85-fair-awards-and-accountability"></a>
-
-#### 8.5 Fair Awards and Accountability
+#### 9.4 Fair Awards and Accountability
 
 Every use of the fund is public, free of conflicts of interest, and judged by its results:
 
 - **Who decides:**
-  - **A separate fund board:** the fund is run by a fund board within the office, with its own seats drawn by lot under the same rules as the office's decision seats. The board decides incentive programs and fund shares, and review panels decide research grants under §8.4 (*Basic Research*).
+  - **A separate fund board:** the fund is run by a fund board within the office, with its own seats drawn by lot under the same rules as the office's decision seats. The board decides incentive programs and fund shares, and review panels decide research grants under §10 (*Basic Research*).
   - **A firewall:** no member or staff member who reviews or rates plans under §7 (*Stewardship Plans and Progress Reports*) takes part in any fund decision, and no member or staff member of the fund board takes part in reviewing or rating plans. Neither side may see the other's pending decisions before they are published.
 - **Openness and conflicts:**
   - Every program, award, recipient, and amount is published.
@@ -570,9 +612,9 @@ Every use of the fund is public, free of conflicts of interest, and judged by it
   - The office publishes a yearly fund report, with its Yearly Stewardship Report, showing what each program and grant cost and what it achieved.
   - Each Long-Term Outlook includes an evaluation of how well the fund's spending has served the long-term priorities.
 
-<a id="86-limits"></a>
+<a id="95-limits"></a>
 
-#### 8.6 Limits
+#### 9.5 Limits
 
 The fund gives the office money to spend, not power over those it pays:
 
@@ -580,9 +622,100 @@ The fund gives the office money to spend, not power over those it pays:
 - The office may not attach conditions that direct a recipient's lawful activity beyond the measured result being paid for.
 - The office may not use the fund to reward or penalize anyone for the content of a plan, report, or submission under §7 (*Stewardship Plans and Progress Reports*).
 
-<a id="9-long-horizon-review-of-proposals"></a>
+<a id="10-basic-research"></a>
 
-### 9. Long-Horizon Review of Proposals
+### 10. Basic Research
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4).
+- Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1).
+
+</details>
+
+<br>
+
+*In plain terms: at least a third of the Stewardship Fund pays for research that seeks understanding rather than a product. Researchers drawn by lot pick the grants on merit, some money is kept for unconventional ideas and for new teams, results are published, and finished work is rated for how worthwhile it was, which counts when the same researchers apply again.*
+
+Part of the fund pays for research whose value lies in understanding rather than in any near-term product. It is paid from the Stewardship Fund under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*), and the fund's rules on fair awards (§9.4 *Fair Awards and Accountability*) and limits (§9.5 *Limits*) apply to it.
+
+<a id="101-how-the-money-is-split"></a>
+
+#### 10.1 How the Money Is Split
+
+The basic-research share is set and divided as follows:
+
+- At least one-third of the fund is reserved for basic research: open-ended inquiry that seeks understanding rather than a product.
+- The office sets the share and the broad fields only, and ranks the fields by urgency, drawing on the risks and priorities in the outlook and register. Individual grants are decided on merit by review panels of qualified researchers drawn by lot, and the office may not choose, veto, or steer individual projects or their findings.
+- Grants do not depend on any expected commercial or political return.
+
+<a id="102-unconventional-research"></a>
+
+#### 10.2 Unconventional Research
+
+At least 5 percent of the basic-research share is set aside for riskier, unconventional work that does not fully align with consensus views in science and engineering:
+
+- **How it is judged:**
+  - **Its own panel:** these grants are decided by a separate review panel drawn by lot, which includes reviewers from outside the field in question;
+  - **What the panel judges:** whether the question is clear and testable and the methods are honest and rigorous, never whether the idea agrees with prevailing views;
+  - **Many small bets:** the set-aside favors many modest grants over a few large ones, so that more unconventional ideas get a fair test;
+- **Safeguards:**
+  - **Every result counts:** results are published openly, including results that fail to support the idea, so that a fair test settles the question either way;
+  - **Same safety rules:** unconventional work keeps every safety, ethics, and Rights Floor protection that applies to any other research.
+
+<a id="103-new-teams-and-institutions"></a>
+
+#### 10.3 New Teams and Institutions
+
+A further 5 percent or more of the basic-research share is set aside so that new teams and institutions can establish a track record:
+
+- **Who qualifies:** a team or institution that has not yet received a research grant above a published size from the fund or from other public research funding;
+- **What the panel judges:** the quality of the proposal and the team's ability to carry it out, never the length of its track record of past grants;
+- **A path to more:** a team that delivers what it promised has a published history of delivered grants it can rely on when it competes for larger grants;
+- **No gaming:** an established team or institution may not qualify by renaming or splitting itself, and the office publishes who received each grant and their prior funding.
+
+<a id="104-open-results"></a>
+
+#### 10.4 Open Results
+
+Results and data are published openly, except where publication would create a grave hazard to life or safety. Any such withholding is described in public with its reason and reviewed within each **withholding review interval**, which is two years.
+
+<a id="105-review-of-results"></a>
+
+#### 10.5 Review of Results
+
+When a grant ends, a review panel drawn by lot rates what the work achieved on a five-point scale of worth:
+
+- **What is rated:** how worthwhile the results are, not how exactly they match the goals stated in the proposal. A sound change of direction is not counted against the work, and a clear negative result that settles a question counts as real worth;
+- **The scale:**
+  - **Worthwhile:**
+    - **5, major contribution:** changed understanding, or opened a new field, method, or line of work;
+    - **4, substantial:** clear new knowledge that others are building on;
+    - **3, solid:** sound and useful results, including a clear negative result;
+  - **Falling short:**
+    - **2, limited:** little new knowledge, or methods too weak to rely on;
+    - **1, none:** the work was not done, or its results were not reported honestly;
+- **How it is reviewed:**
+  - **Kept light:** the review at the end of a grant is short, based on the researchers' own summary and published outputs;
+  - **A second look:** because the worth of basic research often shows only later, a random sample of grants, together with any grant whose researchers ask, is rated again at the end of the **research look-back period**, which is five years after it ends, and the later rating stands alongside the first;
+- **Fairness:**
+  - **Published and answerable:** every rating is published with its reasons, and the researchers may respond and ask for reconsideration;
+  - **Findings are free:** a rating never rewards or penalizes results for being welcome or unwelcome to any authority, faction, or consensus.
+
+<a id="106-how-ratings-shape-future-funding"></a>
+
+#### 10.6 How Ratings Shape Future Funding
+
+Ratings shape later funding in this order:
+
+- **Urgency first:** the fund's money is divided among fields by their urgency rank, so the most urgent topics always get priority;
+- **Track record second:** within a field, the panels deciding new grants weigh each applicant's past ratings alongside the quality of the proposal;
+- **New teams are not penalized:** a team with no ratings yet competes on its proposal alone, including through the new-teams set-aside.
+
+<a id="11-long-horizon-review-of-proposals"></a>
+
+### 11. Long-Horizon Review of Proposals
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -602,9 +735,9 @@ The office adds the long view to proposals that reach far ahead:
 - **What it covers:** effects on future generations, irreversible thresholds in the risk register, and the obligations the proposal would pass on.
 - **One publication:** the long-horizon section is published as part of the Public Policy Office's evaluation, under that office's time limits and response rule.
 
-<a id="10-speaking-for-future-generations"></a>
+<a id="12-speaking-for-future-generations"></a>
 
-### 10. Speaking for Future Generations
+### 12. Speaking for Future Generations
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -624,9 +757,9 @@ The office speaks for future generations without power to command:
 - **No party power:** a submission does not make the office a party, does not delay a proceeding, and cannot block a decision.
 - **Even-handedness:** the office speaks for future interests, not for any present faction, and publishes every submission.
 
-<a id="11-coordination-without-command"></a>
+<a id="13-coordination-without-command"></a>
 
-### 11. Coordination Without Command
+### 13. Coordination Without Command
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -645,7 +778,7 @@ The office coordinates with other bodies but directs none of them:
 - **Its powers:**
   - **What the office may do:**
       - require plans and reports under §7 (*Stewardship Plans and Progress Reports*); and
-      - offer incentives and grants under §8 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
+      - offer incentives and grants under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
   - **Where its power ends:** outside the office, it does not:
       - plan production;
       - allocate resources beyond its own fund;
@@ -659,9 +792,9 @@ The office coordinates with other bodies but directs none of them:
       - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §7.6 (*Pause in an Emergency or Recession*), and requires no one to act.
   - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 
-<a id="12-records-accuracy-and-challenge"></a>
+<a id="14-records-accuracy-and-challenge"></a>
 
-### 12. Records, Accuracy, and Challenge
+### 14. Records, Accuracy, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -681,9 +814,9 @@ The office keeps its work open to checking and correction:
 - **Look-back:** each outlook includes a comparison of the previous outlooks with what has happened since, and what the office changed as a result.
 - **Challenge:** any sentient may ask for a correction of an error of fact or method. Capture or manipulation of the office may be raised with an **Integrity** forum.
 
-<a id="13-proportional-scaling"></a>
+<a id="15-proportional-scaling"></a>
 
-### 13. Proportional Scaling
+### 15. Proportional Scaling
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -704,8 +837,8 @@ The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](core_07.
 - **Lighter forms:** a small adopter may publish a shorter outlook and use short-form plans and reports.
 - **Never scaled down:** the risk register, the plans and reports required under §7 (*Stewardship Plans and Progress Reports*), the alignment ratings, and the governing authority's duty to respond apply in full.
 
-<a id="14-statistical-process-control"></a>
-### 14. Statistical Process Control
+<a id="16-statistical-process-control"></a>
+### 16. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -726,7 +859,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
-- **Fund payments:** Stewardship Fund payments made to the wrong recipient, in the wrong amount, or without a recorded award decision, under §8 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*);
+- **Fund payments:** Stewardship Fund payments made to the wrong recipient, in the wrong amount, or without a recorded award decision, under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*);
 - **Plans and ratings:** submitted stewardship plans, progress reports, and alignment ratings changed outside the office's recorded process, under §7 (*Stewardship Plans and Progress Reports*); and
 - **Restricted material:** access to security-sensitive material (Type S) in submitted plans outside an assigned task.
 

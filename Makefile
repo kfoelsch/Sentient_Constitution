@@ -848,6 +848,15 @@ section-bullet-lead-audit-summary:
 section-bullet-lead-audit-test:
 	cd tools && $(PYTHON) test_section_bullet_lead_audit.py
 
+section-split-audit:
+	$(PYTHON) tools/section_split_audit.py --root .
+
+section-split-audit-list:
+	$(PYTHON) tools/section_split_audit.py --root . --list
+
+section-split-audit-test:
+	$(PYTHON) tools/test_section_split_audit.py
+
 chapter-s2-why-audit:
 	$(PYTHON) tools/chapter_s2_why_audit.py --root .
 
@@ -973,6 +982,8 @@ regression:
 		chart-orientation-audit-test \
 		section-bullet-lead-audit \
 		section-bullet-lead-audit-test \
+		section-split-audit \
+		section-split-audit-test \
 		chapter-s2-why-audit \
 		chapter-s2-why-audit-test \
 		chapter-s1-purpose-audit \
@@ -1272,4 +1283,5 @@ ai-corpus-help:
 	@echo "  4. Never edit ai_corpus/ files directly"
 	@echo "  5. make regression includes ai-manifest-validate"
 
+.PHONY: section-split-audit section-split-audit-list section-split-audit-test
 .PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit support-docs-inventory gate-qualified-audit gate-qualified-audit-test pending-tests-audit pending-tests-audit-test

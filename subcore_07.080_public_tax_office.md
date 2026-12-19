@@ -288,7 +288,7 @@ The office applies the schedule as written, without discretion:
 The brake pauses, and no step switches on, while either of these holds:
 
 - **Declared emergency:** an emergency declared under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
-- **Recession:** the economy is in recession under the **recession test** that the Public Stewardship Office sets under [Subcore 7-C §6 Stewardship Guidance and the Governing Authority's Response](subcore_07.030_public_stewardship_office.md#6-stewardship-guidance-and-the-governing-authoritys-response). The test looks at how the median sentient is faring, not at output alone, and gains at the top count only after the rest of the population. This office certifies whether it is met, and the Public Audit Office verifies it.
+- **Recession:** the economy is in recession under the **recession test** that the Public Stewardship Office sets under [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test). The test looks at how the median sentient is faring, not at output alone, and gains at the top count only after the rest of the population. This office certifies whether it is met, and the Public Audit Office verifies it.
 
 During a pause:
 

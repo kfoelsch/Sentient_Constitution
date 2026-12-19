@@ -641,7 +641,7 @@ The office keeps its work open to checking and correction:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 7-C §13 Proportional Scaling](subcore_07.030_public_stewardship_office.md#13-proportional-scaling).
+- Read with: [Subcore 7-C §15 Proportional Scaling](subcore_07.030_public_stewardship_office.md#15-proportional-scaling).
 
 </details>
 
@@ -652,7 +652,7 @@ The office keeps its work open to checking and correction:
 The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies to this office in full. For this office it also means:
 
 - **Sharing:** a small adopter may share an office with other adopters under a published agreement. Sharing never lets one adopter direct the office's evaluation of another adopter's proposal.
-- **Combining:** a small adopter may combine this office with its Public Stewardship Office, as [Subcore 7-C §13](subcore_07.030_public_stewardship_office.md#13-proportional-scaling) allows.
+- **Combining:** a small adopter may combine this office with its Public Stewardship Office, as [Subcore 7-C §15](subcore_07.030_public_stewardship_office.md#15-proportional-scaling) allows.
 - **Lighter forms:** a small adopter may use the short-form evaluation for every proposal.
 - **Never scaled down:** every evaluation and review is still published, and the governing authority's duty to respond or explain applies in full.
 
