@@ -282,6 +282,13 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Handovers:** the handover measures of [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns) apply in addition.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Access in a handover:** access to a host institution's systems and data that lent members kept after their task ended, under §4 (*General Reserve Capacity*); and
+- **Handover register:** entries in the public handover register changed outside the office's recorded process, under §6 (*Readiness Support*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.120_public_remedy_and_restoration_office.md](subcore_07.120_public_remedy_and_restoration_office.md)

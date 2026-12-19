@@ -270,6 +270,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Audit verdicts:** the share of audited corrections found verified, not yet shown, or failed, and of spot checks that find a correction failed; and
 - **Lessons that hold:** recurrence of a cause after the recommendation addressing it was accepted and carried out.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Draws:** draws of leads, auditors, and spot checks that were altered, predicted in advance, or not published, under §4 (*The Evaluator Roster*);
+- **Analysis material:** access to identifiable or protected material obtained for an analysis outside an assigned task, and exposure of affected sentients who took part; and
+- **Roster:** exposure of evaluators' home addresses or other contact details, under §4 (*The Evaluator Roster*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.190_public_standards_office.md](subcore_07.190_public_standards_office.md)

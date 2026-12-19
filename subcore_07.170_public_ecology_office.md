@@ -288,6 +288,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Response time:** time from a threshold signal to protective action.
 - **Restoration results:** restored sites that hold, and those that fail, over time.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Fragile sites:** release of location data that would expose fragile sites to poaching or destruction, under §9 (*Records, Audit, and Challenge*);
+- **Monitoring data:** baseline register data and readings altered, and monitoring equipment tampered with, under §4 (*Ecological Monitoring and Restoration Shelf*); and
+- **Workers' data:** exposure of the personal data of restoration workers.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.160_public_infrastructure_office.md](subcore_07.160_public_infrastructure_office.md)

@@ -530,6 +530,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Bias watched:** forecast errors are also charted by kind of policy and by who is affected, so that errors that always lean one way are found and corrected.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Models and data:** changes to an open decision-making model, its code, or its data made outside the office's published process, and published versions that differ from the version an evaluation names, under §9 (*Open Decision-Making Models*);
+- **Results seen early:** platform costings and evaluations seen or released before their publication date, under §8 (*Even-Handedness and No Steering*); and
+- **Information held:** access, outside an assigned task, to a sponsor's confidential drafting request or to protected data received for an evaluation.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.010_electoral_office.md](subcore_07.010_electoral_office.md)

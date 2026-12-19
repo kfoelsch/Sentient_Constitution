@@ -261,6 +261,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Help abroad:** time from a request for consular help to a response, especially in emergencies.
 - **Treaty register:** time from a change in an obligation to its entry in the register.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Credentials:** credentials issued on false or stolen identities, forged or altered credentials, blank credential stock lost or stolen, and failed verification checks, under §4 (*Consular Protection and Travel Credentials*);
+- **Case files:** access to consular case files and to credential and verification material outside an assigned task, and any release of them, under *No compelled disclosure* in §4 (*Consular Protection and Travel Credentials*); and
+- **Treaty register:** register entries changed or removed outside the office's recorded process, under §5 (*Public Treaty and External-Obligations Register*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.140_public_compensation_office.md](subcore_07.140_public_compensation_office.md)

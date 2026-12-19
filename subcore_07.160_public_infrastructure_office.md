@@ -293,6 +293,16 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Safety first:** where an asset's failure could cause irreversible or catastrophic harm, the rule on rare and catastrophic events in [Subcore 2-A §5](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) (*What Each Class Requires*) applies to it.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Control systems:** intrusions into the control systems of public assets, changes to them made outside an assigned task, and control-system weaknesses found, under §9 (*Records, Audit, and Challenge*);
+- **Physical security:** sabotage, theft, and unauthorized entry at public assets; and
+- **Asset register:** condition data changed outside the office's recorded process, under §4 (*Public Asset Inventory and Shovel-Ready Shelf*).
+
+**Every incident reviewed:** where a security incident or serious near miss could compromise a safety control of an asset whose failure could cause irreversible or catastrophic harm, the office reviews it on its own, without waiting for a statistical signal.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.150_public_consular_and_treaty_office.md](subcore_07.150_public_consular_and_treaty_office.md)

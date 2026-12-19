@@ -327,6 +327,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Grant errors:** claims later found invalid over prior art or insufficient disclosure, and rejections later reversed.
 - **Registry accuracy:** registry entries corrected, and fee schedules changed after a successful challenge.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Registry entries:** timestamps, authorship, and other registry entries changed outside the office's recorded process, under §4 (*Expressive Works Registry*) and §5 (*Functional Works Examination, Prior Art, and Disclosure Registry*);
+- **Filings in another's name:** registrations and claims filed in the name of a sentient who did not file them; and
+- **Unpublished filings:** access to filings before publication outside an assigned task.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.100_public_research_evaluation_office.md](subcore_07.100_public_research_evaluation_office.md)

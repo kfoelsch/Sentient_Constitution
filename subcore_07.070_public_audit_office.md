@@ -326,6 +326,13 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §10 (*Records, Audit of the Auditor, and Challenge*) does.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Information obtained:** access to identifiable or protected data obtained for a verification outside an assigned task, under §8 (*Limits on Its Power*); and
+- **Findings and flags:** verified figures, findings, and flags changed after publication outside the office's recorded correction process, under §10 (*Records, Audit of the Auditor, and Challenge*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.060_public_safety_office.md](subcore_07.060_public_safety_office.md)

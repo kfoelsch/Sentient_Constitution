@@ -268,6 +268,14 @@ Every body named to carry out binding orders under §4 (*Who Carries Out Binding
 - **Protection services:** [Subcore 19-D §6](subcore_19.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services) (*Statistical Process Control in Protection Services*); and
 - **Safe contact and data protection:** [Subcore 19-E §12](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection) (*Statistical Process Control for Safe Contact and Data Protection*).
 
+**Security incidents:** each such body also watches these incidents, counting near misses beside incidents:
+
+- **Orders:** steps taken on a forged, altered, or expired binding order;
+- **Systems and plans:** access to enforcement systems and records outside an assigned task, and plans for a step disclosed before it is taken; and
+- **Custody:** gaps in the custody of seized assets, frozen funds, and evidence, and amounts that do not reconcile.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)
