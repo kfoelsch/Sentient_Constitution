@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-19T01:56:54+00:00",
+  "generated_at": "2026-12-19T03:24:57+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -840,9 +840,9 @@
       ]
     },
     "core_19.000_enforcement.md": {
-      "total_lines": 270,
+      "total_lines": 275,
       "sections": [
-        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":270,"anchor":null},
+        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":275,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":47,"line_end":82,"anchor":null},
         {"header":"2. Why Enforcement Exists","level":3,"line_start":83,"line_end":106,"anchor":"#2-why-enforcement-exists"},
         {"header":"3. What Must Be Carried Out, and From When","level":3,"line_start":107,"line_end":124,"anchor":"#3-what-must-be-carried-out-and-from-when"},
@@ -854,7 +854,7 @@
         {"header":"6. Refusal, Stalling, and Evasion","level":3,"line_start":185,"line_end":200,"anchor":"#6-refusal-stalling-and-evasion"},
         {"header":"7. Delivered as Found, and No Further","level":3,"line_start":201,"line_end":216,"anchor":"#7-delivered-as-found-and-no-further"},
         {"header":"8. Routing to Special Enforcement","level":3,"line_start":217,"line_end":240,"anchor":"#8-routing-to-special-enforcement"},
-        {"header":"9. Statistical Process Control in Enforcement","level":3,"line_start":241,"line_end":270,"anchor":"#9-statistical-process-control-in-enforcement"}
+        {"header":"9. Statistical Process Control in Enforcement","level":3,"line_start":241,"line_end":275,"anchor":"#9-statistical-process-control-in-enforcement"}
       ]
     },
     "core_20.000_governance.md": {
@@ -2491,9 +2491,9 @@
       ]
     },
     "subcore_19.040_violence_risk_and_survivor_safeguards.md": {
-      "total_lines": 161,
+      "total_lines": 187,
       "sections": [
-        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":161,"anchor":null},
+        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":187,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":43,"line_end":61,"anchor":null},
         {"header":"2. Why At-Risk Sentients and Survivors Need Explicit Safeguards","level":3,"line_start":62,"line_end":85,"anchor":null},
         {"header":"3. Immediate Safety and Interim Protection","level":3,"line_start":86,"line_end":115,"anchor":null},
@@ -2501,13 +2501,14 @@
         {"header":"3.2 Interim Protection on Credible Risk","level":4,"line_start":108,"line_end":115,"anchor":null},
         {"header":"4. Privacy, Non-Disclosure, and Record Safety","level":3,"line_start":116,"line_end":137,"anchor":null},
         {"header":"4.1 Data Safety During and After Protection","level":4,"line_start":131,"line_end":137,"anchor":null},
-        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":138,"line_end":161,"anchor":null}
+        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":138,"line_end":158,"anchor":null},
+        {"header":"6. Statistical Process Control in Protection Services","level":3,"line_start":159,"line_end":187,"anchor":"#6-statistical-process-control-in-protection-services"}
       ]
     },
     "subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md": {
-      "total_lines": 265,
+      "total_lines": 295,
       "sections": [
-        {"header":"SUBCORE 19-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION","level":1,"line_start":2,"line_end":265,"anchor":"#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection"},
+        {"header":"SUBCORE 19-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION","level":1,"line_start":2,"line_end":295,"anchor":"#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":43,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Contact and Participation Must Be Safe","level":3,"line_start":44,"line_end":68,"anchor":"#2-why-contact-and-participation-must-be-safe"},
         {"header":"3. Trauma-Informed Treatment and Participation","level":3,"line_start":69,"line_end":89,"anchor":"#3-trauma-informed-treatment-and-participation"},
@@ -2518,7 +2519,8 @@
         {"header":"8. Evidence Preservation and Safe Participation in Proceedings","level":3,"line_start":173,"line_end":200,"anchor":"#8-evidence-preservation-and-safe-participation-in-proceedings"},
         {"header":"9. Response to Suspected Exposure","level":3,"line_start":201,"line_end":221,"anchor":"#9-response-to-suspected-exposure"},
         {"header":"10. Continuing Protection and Safe Follow-Up","level":3,"line_start":222,"line_end":240,"anchor":"#10-continuing-protection-and-safe-follow-up"},
-        {"header":"11. Training, Evaluation, and Accountability","level":3,"line_start":241,"line_end":265,"anchor":"#11-training-evaluation-and-accountability"}
+        {"header":"11. Training, Evaluation, and Accountability","level":3,"line_start":241,"line_end":262,"anchor":"#11-training-evaluation-and-accountability"},
+        {"header":"12. Statistical Process Control for Safe Contact and Data Protection","level":3,"line_start":263,"line_end":295,"anchor":"#12-statistical-process-control-for-safe-contact-and-data-protection"}
       ]
     },
     "subcore_20.010_governance_disclosure.md": {
