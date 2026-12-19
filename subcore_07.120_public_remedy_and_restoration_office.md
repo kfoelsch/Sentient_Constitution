@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-L is the constitutional owner of **public administration of ordered remedies and restitution**, **restoration-readiness verification and staged re-entry coordination**, and **public remedy-parity reporting**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Remedy and Restoration Office administers post-order remedy delivery and restitution disbursement, operates accessible intake and completion-verification support for restoration and staged re-entry, publishes lock-to-remedy parity and backlog metrics, and serves as the public baseline and fallback coordinator alongside domain-specific remedy systems.
 
-**Role:** Subcore 7-L is the constitutional owner of **public administration of ordered remedies and restitution**, **restoration-readiness verification and staged re-entry coordination**, and **public remedy-parity reporting**. Where it sits:
+**Role:** Where it sits:
 
 - **Administers and verifies delivery, never adjudicates:**
   - **What forums decide:** independent Chapter Seventeen forums decide every verified violation finding, impose every standing lock, order every remedy, and decide whether a lock is narrowed or lifted.

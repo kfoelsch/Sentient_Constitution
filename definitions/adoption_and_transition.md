@@ -125,16 +125,23 @@ This file is the constitutional owner of definitions on **adoption and transitio
 
 <br>
 
-*In plain terms: the **Adoption Transition** is the stretch of time after a community adopts this Constitution, while its legacy systems and institutions are still being brought into constitutional operation. It is phased, time-bounded, and open to review. What the adopter must not do binds from the first day. What it must deliver becomes enforceable step by step, as the means to enforce it are built.*
+*In plain terms: the **Adoption Transition** is the period when a community shifts from its old arrangements to operating under this Constitution. The transition happens in stages, has a time limit, and is open to review. A single institution may go through many Adoption Transition gates as it builds and introduces new systems and processes. At each checkpoint, verified evidence must show that the published tests for the next step have been met.*
+
+*What the adopter must not do binds from the first day. What it must deliver becomes enforceable step by step, as the means to enforce it are built.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The period that begins when an adopter's adopting document takes effect and in which the adopter, and the systems and institutions under its authority, move from legacy operation to constitutional operation under [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*). It runs on a phased plan with published [Adoption Transition gate criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), and it includes:
-      - the Adoption Transition window for a system already operating when the adopting document takes effect;
-      - the attainment path from each Rights Floor's starting measure to the full floor;
-      - interim authority, and its limits and reauthorization;
-      - failure off-ramps and re-baselining; and
-      - [Asset Remediation](reopening_and_review.md#defc-i4-asset-remediation) scoped to the Adoption Transition.
+    - **Covers:** The period begins when the adopting document takes effect. The adopter and the systems and institutions under its authority move from legacy operation to constitutional operation under [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+      - **Phases and checkpoints:**
+        - The plan may set several [Adoption Transition gates](#defo-i1-adoption-transition-gate) for the same institution as it introduces systems and processes in stages.
+        - Each step that requires a checkpoint has published [Adoption Transition gate criteria](#defo-i2-adoption-transition-gate-criteria).
+      - **Timing and progress:**
+        - the Adoption Transition window for a system already operating when the adopting document takes effect; and
+        - the attainment path from each Rights Floor's starting measure to the full floor.
+      - **Authority and corrective action:**
+        - interim authority, its limits, and its reauthorization;
+        - failure off-ramps and re-baselining; and
+        - [Asset Remediation](reopening_and_review.md#defc-i4-asset-remediation) scoped to the Adoption Transition.
     - **Rule:** Track the move from legacy to constitutional operation from the adopting document’s effective date under [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
     - **Not a defense:** An ordinary operational change does not establish an Adoption Transition.
   - **Out of scope:**
@@ -157,9 +164,9 @@ This file is the constitutional owner of definitions on **adoption and transitio
 - **What must hold**
   - **Primary failure:**
     - using the Adoption Transition as cover for self-created delay, pretextual enforcement, or lowering a constitutional floor;
-    - treating an open attainment gap as a defense to violation of a restraint duty;
+    - using “we’re still working on what we must provide” as an excuse for doing something the Constitution forbids from day one;
     - letting interim authority or a window run on, without reauthorization or re-baselining, until it becomes the baseline; or
-    - calling a matter an Adoption Transition to postpone a duty that already binds.
+    - using “this is part of the Adoption Transition” as an excuse to put off something we’re already required to do.
 
 ---
 
@@ -179,28 +186,36 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - [**CI-4.275**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); and
   - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
 - Read with:
-  - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter),
-  - [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), and
-  - [Go-Live](system_certification.md#defc-i18-go-live).
+  - **Transition and handover:**
+    - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition)
+    - [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter)
+  - **Checkpoints and launch:**
+    - [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [Go-Live](system_certification.md#defc-i18-go-live)
 - Distinguish: the Adoption Transition Record is not the document by which a body adopts this Constitution (the adoption document) and not the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states the settled arrangements after the transition ends.
 
 </details>
 
 <br>
 
-*In plain terms: the **Adoption Transition Record** is the published, running record of an adopter's [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition): the phased plan, the gates passed and not passed, the Rights-Floor attainment ledger, who is accountable, the interim authority and its limits, and any off-ramp or re-baselining. It also carries, marked provisional, the lookup entries the Adoption Charter later settles. When the adopter reaches steady state the Adoption Charter takes over and the Adoption Transition Record is closed and archived with its history intact.*
+*In plain terms: the **Adoption Transition Record** is the adopter’s published account of how the [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition) is going. A single institution may have many Adoption Transition gates as it introduces new systems and processes. For each institution, you can see which gates it has passed and which it still needs to pass. You can also tell whether a step is waiting for review or has already been reviewed and fallen short.*
+
+*The Adoption Transition Record also shows the phased plan, progress toward each Rights Floor, who is accountable, the limits on interim authority, and any off-ramp or re-baselining. It marks some entries as provisional until the Adoption Charter settles them. When the adopter reaches steady state, the Adoption Charter takes over and the Adoption Transition Record is closed and archived with its history intact.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** The published document in which an adopter keeps the record of its [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition) from the day its adopting document takes effect until its steady-state phase begins. It holds:
-      - the phased plan and its [Adoption Transition gate criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), with each gate's result and the verified evidence it rested on;
-      - the Rights-Floor attainment ledger: each starting measure, open attainment gap, and dated path;
-      - the accountable Adoption Transition owners and review bodies;
-      - interim authority, its limits, and each reauthorization or re-baselining;
-      - failure off-ramps taken; and
-      - the provisional entries that the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) will settle, each marked provisional: the [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment), the Standing-Record custodian and the contact for a [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check), and each [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) extended.
+      - **Plan and progress:**
+        - the phased plan and its [Adoption Transition gate criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria);
+        - for each institution, the [Adoption Transition gates](adoption_and_transition.md#defo-i1-adoption-transition-gate) it has passed and those it still needs to pass, including any that have yet to be reviewed;
+        - each Adoption Transition gate decision, its result, and the verified evidence behind it; and
+        - the Rights-Floor attainment ledger, with each starting measure, open attainment gap, and dated path.
+      - **Responsibility and authority:**
+        - the accountable Adoption Transition owners and review bodies;
+        - interim authority, its limits, and each reauthorization or re-baselining; and
+        - failure off-ramps taken.
+      - **Provisional entries:** Until the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) settles them, the Adoption Transition Record marks these entries as provisional: the [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment), the Standing-Record custodian and the contact for a [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check), and each [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) extended.
 
       At the final gate the provisional entries are confirmed or replaced in the Adoption Charter, and the Adoption Transition Record is closed and archived.
     - **Rule:** Publish the adopter’s record of the transition from the date its adopting document takes effect.
@@ -217,10 +232,11 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. the Adoption Transition Record is published and kept current from the day the adopting document took effect, with each gate's result and evidence recorded;
-    2. the ledger shows each Rights-Floor starting measure, open attainment gap, and dated path, and interim authority shrinks over time on recorded reauthorizations;
-    3. provisional entries are marked provisional, and none is presented as settled; and
-    4. at the final gate the provisional entries were confirmed or replaced in the Adoption Charter, the Adoption Transition Record was closed and archived, and no period passed in which no published document told others how to reach the adopter's custodian.
+    1. the Adoption Transition Record is published and kept current from the day the adopting document took effect;
+    2. a reader can identify which Adoption Transition gates each institution has passed, which it still needs to pass, and the result and verified evidence for each decision;
+    3. the ledger shows each Rights-Floor starting measure, open attainment gap, and dated path, and interim authority shrinks over time on recorded reauthorizations;
+    4. provisional entries are marked provisional, and none is presented as settled; and
+    5. at the final gate the provisional entries were confirmed or replaced in the Adoption Charter, the Adoption Transition Record was closed and archived, and no period passed in which no published document told others how to reach the adopter's custodian.
 <a id="adoption-transition-record-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -263,21 +279,23 @@ This file is the constitutional owner of definitions on **adoption and transitio
 </details>
 <br>
 
-*In plain terms: an Adoption Transition gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
+*In plain terms: an **Adoption Transition gate** is a checkpoint in the shift to constitutional operation. A single institution may have many Adoption Transition gates as it develops and introduces new systems and processes. At each checkpoint, the plan can move forward only when verified evidence shows that the published tests for that step have been met. Reaching a date on the calendar is never enough.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
-    - **Rule:** at an Adoption Transition gate, the plan advances only if it meets its [Adoption Transition Gate Criteria](#defo-i2-adoption-transition-gate-criteria). If it does not meet them, it holds.
+    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption. The plan may set separate gates for different stages of the same institution’s work.
+    - **Rule:** at each Adoption Transition gate, the plan advances only if it meets the [Adoption Transition Gate Criteria](#defo-i2-adoption-transition-gate-criteria) for that step. Otherwise, the plan pauses.
   - **Out of scope:** this entry does not govern:
     - ordinary project milestones that do not open or widen constitutional operation;
     - approval steps decided by discretion alone, with no published criteria to meet; or
     - other constitutional gates owned by their own chapters:
-      - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
-      - **go-live and certification gates** ([Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification));
-      - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-      - **legitimacy and binding-effect gates** ([Chapter Twenty §6.2 Records, Gates, and Method Neutrality](../core_20.000_governance.md#62-records-gates-and-method-neutrality)); and
-      - **standing and outstanding-lock gates** ([Chapter Twelve](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
+      - **Systems and staffing:**
+        - **go-live and certification gates** ([Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification)) and
+        - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
+      - **Decisions and standing:**
+        - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
+        - **legitimacy and binding-effect gates** ([Chapter Twenty §6.2 Records, Gates, and Method Neutrality](../core_20.000_governance.md#62-records-gates-and-method-neutrality)); and
+        - **standing and outstanding-lock gates** ([Chapter Twelve](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
 <a id="adoption-transition-gate-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
@@ -333,11 +351,13 @@ This file is the constitutional owner of definitions on **adoption and transitio
 </details>
 <br>
 
-*In plain terms: Adoption Transition gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
+*In plain terms: **Adoption Transition gate criteria** are the tests for deciding when to take the next step in the shift to new constitutional institutions, systems, and processes. The adopter publishes the tests before the phase begins. An independent reviewer must verify that the tests have been met before the adopter moves to the next phase or expands the scope of the transition.*
+
+*A single institution may introduce many systems and processes in stages. For example, a new office may be ready to move case files into a new case management system. That alone doesn’t show that the office has trained staff and a working process for hearing appeals.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before an [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate) opens. Each criterion states:
+    - **Covers:** the measurable conditions for moving to the next phase or expanding the scope of adoption. The plan publishes them before the phase begins. Verified evidence must show that they are met before an [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate) opens. Each criterion states:
       - **the test:** what is measured and the threshold; and
       - **responsibility:** who owns the criterion and who verifies it independently.
     - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
@@ -362,7 +382,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 
     **Secondary assessment:** alongside the primary assessment, test whether:
-    - the criteria are strict enough for the class and stake of what is moving; and
+    - the criteria are strict enough for the class of each system and for what is at stake as institutions take on new responsibilities or change their systems and processes; and
     - any waiver was approved independently and paired with time-bounded compensating controls.
 <a id="adoption-transition-gate-criteria-c"></a>
 - **What must hold**

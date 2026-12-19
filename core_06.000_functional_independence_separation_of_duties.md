@@ -74,7 +74,7 @@ Chapter Six is the constitutional owner of the **functional-independence and sep
 
 **Purpose:** Chapter Six keeps the jobs inside a materially binding act apart, using four seats: ask or act, check, keep the official record, and hear the challenge.
 
-**Role:** Chapter Six is the constitutional owner of the functional-independence and separation-of-duties requirement for materially binding acts. Where it sits:
+**Role:** Where it sits:
 
 - It applies both to the [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) and to [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
 - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines the terms it uses, including Materially Binding Act.

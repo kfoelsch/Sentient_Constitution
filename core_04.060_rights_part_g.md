@@ -514,9 +514,11 @@ These Articles state the operative floors:
 </details>
 <br>
 
-*In plain terms: Adoption Transitions move forward by meeting published, verified gates — never by clocks or political pressure — and one live public Adoption Transition Record tracks the whole handoff until the Adoption Charter settles the steady state.*
+*In plain terms: A single institution may go through many Adoption Transition gates as it builds and introduces new systems and processes. At each checkpoint, verified evidence must show that the published tests for that step have been met. A deadline or political pressure cannot take the place of evidence. One public Adoption Transition Record shows which gates each institution has passed and which it still needs to pass until the Adoption Charter takes over.*
 
-Adoption Transition plans must be phased and reviewable. An [**Adoption Transition gate**](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) is the checkpoint between two phases, or before the plan widens the scope of adoption, and [**Adoption Transition gate criteria**](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) are the specific, measurable conditions the plan publishes in advance that must be shown met, on verified evidence, before the Adoption Transition gate opens.
+Adoption Transition plans must be phased and reviewable. An [**Adoption Transition gate**](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) is a checkpoint between two phases or before the plan widens the scope of adoption. The plan may set separate Adoption Transition gates for different stages of the same institution’s work as it develops and puts its systems and processes into use.
+
+[**Adoption Transition gate criteria**](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) are the specific, measurable conditions the plan publishes in advance. Before an Adoption Transition gate opens, verified evidence must show that the conditions for that step have been met.
 
 **The plan and the Adoption Transition Record:**
 

@@ -218,6 +218,56 @@ class ImplTests(unittest.TestCase):
         self.assertTrue(self.check(rel, "# Guide\n\nHello.\n")[0])
 
 
+class RestatedClaimTests(unittest.TestCase):
+    NAME = "subcore_07.030_public_stewardship_office.md"
+    OPENING = "Subcore 7-C is the constitutional owner of the **Long-Term Outlook**.\n\n---\n\n### 1. Purpose, Role, and Scope\n\n*In plain terms: x*\n\n"
+
+    def check(self, body: str) -> list[str]:
+        return ola.check_core(self.NAME, core(body), "7-C")
+
+    def test_role_without_claim_passes(self):
+        self.assertEqual(self.check(self.OPENING + "**Role:** Where it sits:\n\n- a\n"), [])
+
+    def test_claim_restated_in_role_fails(self):
+        body = self.OPENING + "**Role:** Subcore 7-C is the constitutional owner of the **Long-Term Outlook**. Where it sits:\n"
+        self.assertTrue(any("OWNER-OPENING-04" in f for f in self.check(body)))
+
+    def test_linked_restatement_fails(self):
+        body = self.OPENING + "**Role:** [Subcore 7-C](#x) is the constitutional owner of **X**. Where it sits:\n"
+        self.assertTrue(any("OWNER-OPENING-04" in f for f in self.check(body)))
+
+    def test_other_owner_named_later_passes(self):
+        body = self.OPENING + "Subcore 7-B is the constitutional owner of **policy impact evaluation**.\n"
+        self.assertEqual(self.check(body), [])
+
+    def test_claim_only_in_role_is_late(self):
+        body = "---\n\n### 1. Purpose, Role, and Scope\n\n**Role:** Subcore 7-C is the constitutional owner of **X**. Where it sits:\n"
+        self.assertTrue(any("before the first gloss" in f for f in self.check(body)))
+
+    def test_chapter_role_restatement_fails(self):
+        body = ("Chapter Six is the constitutional owner of **X**.\n\n### 1. A\n\n"
+                "**Role:** Chapter Six is the constitutional owner of X. Where it sits:\n")
+        self.assertTrue(any("OWNER-OPENING-04" in f for f in ola.check_core("core_06.000_functional_independence_separation_of_duties.md", core(body))))
+
+
+class InstitutionTests(unittest.TestCase):
+    def test_institution_findings_are_never_baselined(self):
+        late = ("# SUBCORE 7-C\n\n" + WIDGET + "### 1. Purpose\n\n"
+                "**Role:** Subcore 7-C is the constitutional owner of **X**. Where it sits:\n")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "subcore_07.030_public_stewardship_office.md").write_text(late, encoding="utf-8")
+            (root / "subcore_20.070_public_function_handover.md").write_text(
+                late.replace("7-C", "20-G"), encoding="utf-8")
+            with mock.patch.object(ola, "subcore_ids", return_value={
+                "subcore_07.030_public_stewardship_office.md": "7-C",
+                "subcore_20.070_public_function_handover.md": "20-G",
+            }), mock.patch.object(ola.audit_baseline, "check_messages", return_value=[]):
+                findings = ola.audit(root)
+        self.assertTrue(any(f.startswith("subcore_07.030") and "before the first gloss" in f for f in findings))
+        self.assertFalse(any(f.startswith("subcore_20.070") for f in findings))
+
+
 class CorpusTests(unittest.TestCase):
     def test_subcore_owner_and_self_reference(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -374,6 +374,7 @@ EXPECTED_CLUSTERS = {'### Def.A1 Collective Harm Boundary, Harm, and Harassment 
                                                                                       'Best-Interest '
                                                                                       'Standard',
                                                                                       'Graduated Capability',
+                                                                                      'Youth Seat',
                                                                                       'Article VIII-D'],
  '### Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity': ['Educational '
                                                                                                                 'Agency',

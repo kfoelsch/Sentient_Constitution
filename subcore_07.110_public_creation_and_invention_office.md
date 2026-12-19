@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-K is the constitutional owner of **unified public registration of expressive and functional reward claims**, **functional-claim examination and open prior-art review**, and **published open-licensing fee schedules**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, enforces the expressive-or-functional boundary, examines functional claims for disclosure sufficiency and real novelty against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
 
-**Role:** Subcore 7-K is the constitutional owner of **unified public registration of expressive and functional reward claims**, **functional-claim examination and open prior-art review**, and **published open-licensing fee schedules**. Where it sits:
+**Role:** Where it sits:
 
 - **What it does:**
   - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Body stops claimants from gaming the boundary between creative works and functional works.

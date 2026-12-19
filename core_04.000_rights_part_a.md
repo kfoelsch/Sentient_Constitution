@@ -52,7 +52,7 @@ Chapter Four is the constitutional owner of **Rights Floors** and rights-level i
 
 **Purpose:** Chapter Four states the Rights Floors: the basic guarantees below which no sentient may be pushed. A Rights Floor is a minimum that must stay available, open to inspection, and enforceable before any new rule, certification, category, or plan can be approved. The floors serve both aims: sentients can actually use them (Flourishing), and they last and can be repaired if they break (Continuity).
 
-**Role:** Chapter Four is the constitutional owner of Rights Floors and rights-level interpretation. Where it sits:
+**Role:** Where it sits:
 
 - It is read together with Chapters Two and Three: the principles, the definition rules, and the definitions, as set out below.
 - Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters. Chapter Four may point to them but must not restate or move their duties (**section 2.2**).

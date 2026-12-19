@@ -662,6 +662,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Voluntary Discontinuation](definitions/system_certification.md#defc-i43-voluntary-discontinuation)
 - [Weapons of Mass Harm](definitions/force_and_coercion.md#defa46-weapons-of-mass-harm)
 - [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing)
+- [Youth Seat](definitions/development_family_care.md#defp34-youth-seat)
 
 <a id="clusters-a-z"></a>
 

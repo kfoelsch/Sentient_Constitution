@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-O is the constitutional owner of **neutral consular protection**, **travel and identity credential administration**, the **public Treaty and External-Obligations Register**, and **neutral cross-adopter liaison**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Consular and Treaty Office insulates non-partisan consular protection, travel and identity credentials, the public treaty and external-obligations register, and cross-adopter liaison from executive pressure, while leaving foreign-policy direction and diplomatic negotiation with the national executive and national assembly under [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
 
-**Role:** Subcore 7-O is the constitutional owner of **neutral consular protection**, **travel and identity credential administration**, the **public Treaty and External-Obligations Register**, and **neutral cross-adopter liaison**. Where it sits:
+**Role:** Where it sits:
 
 - **The duties it serves:**
   - [Chapter Eighteen §11.2 Treaties and International Agreements](core_18.000_assemblies.md#112-treaties-and-international-agreements) bans secret treaties and requires public registration;

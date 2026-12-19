@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-B is the constitutional owner of **policy impact evaluation**: the evaluation of proposed binding policy before the final decision, and the review of adopted policy after it takes effect.
+
 ---
 
 
@@ -34,7 +36,7 @@
 
 **Purpose:** Subcore 7-B makes sure that those who decide binding policy, and the sentients affected by it, can see what a proposal is likely to do before it is decided, and what it actually did afterward.
 
-**Role:** Subcore 7-B is the constitutional owner of **policy impact evaluation**: the evaluation of proposed binding policy before the final decision, and the review of adopted policy after it takes effect. Where it sits:
+**Role:** Where it sits:
 
 - [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) keeps the power to decide. This office advises and publishes. It decides nothing.
 - Official statistics come from the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). This office relies on them but does not produce official statistics.

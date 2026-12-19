@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **public incident-reporting route**, and **safety statistics**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -20,7 +22,7 @@
 
 **Purpose:** The Public Safety Office tracks the safety of work, places, and products. It keeps an honest record of successes, failures, and near misses. It keeps reports secure and protects anyone who reports a danger. It publishes safety statistics so others can judge risks based on evidence.
 
-**Role:** [Subcore 7-F](#subcore-7-f-public-safety-office) is the constitutional owner of the **Public Safety Record**, the **public incident-reporting route**, and **safety statistics**. Where it sits:
+**Role:** Where it sits:
 
 - **How the offices work together:** The Public Safety Office records what happened. The Public Risk Office uses that evidence to assess risks and issue early warnings. The Public Information Office compiles general official statistics and measures how well the Constitution’s principles work in practice. See [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 - **Feeding risk findings:** the Public Risk Office's findings and reviews, including those on which a practice license or practice clearance may be required under [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), draw on this office's data.

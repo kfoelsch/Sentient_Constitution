@@ -2,7 +2,7 @@
 """Require a visible, binding owner line in every corpus file.
 
 Rules: **OWNER-OPENING-01** (core and subcore files), **OWNER-OPENING-02**
-(pre-section-1 chapter openings), **OWNER-OPENING-03** (``definitions/*.md``
+(pre-section-1 chapter openings), **OWNER-OPENING-04** (no restated claim), **OWNER-OPENING-03** (``definitions/*.md``
 files), and **NAV-IMPL-SUBFILE-01** (CJS, CS, CI, and CF subfiles) in
 ``doc_architecture.md``.
 
@@ -33,6 +33,17 @@ Chapter openings before section 1 (``core_*.md`` and ``subcore_*.md``)
     paragraph (with a list directly under it). Anything else, including an
     ``*In plain terms:*`` gloss, belongs inside section 1 or later. The
     Preamble is exempt (``PRE_S1_EXEMPT``): its opening text is binding prose.
+
+Restated claims (``core_*.md`` and ``subcore_*.md``)
+    **OWNER-OPENING-04**: the owner claim is stated once. A later line that
+    names the same owner and repeats "is the constitutional owner of" (for
+    example a ``**Role:**`` paragraph in section 1) fails; the paragraph keeps
+    only its other text (``**Role:** Where it sits:``).
+
+Institution files (``subcore_07.*.md``)
+    The Chapter Seven Independent Bodies (Subcores 7-A to 7-T) are never
+    grandfathered by the baseline: every OWNER-OPENING-01 finding in them
+    fails the gate.
 
 Both
     No two files claim the same ID (and Part letter). A claim that sits only in
@@ -130,6 +141,21 @@ def strip_markup(line: str) -> str:
     return line.replace("**", "").replace("*", "")
 
 
+LABEL_RE = re.compile(r"^(?:\*\*[A-Z][A-Za-z -]*:\*\*\s*)")
+CLAIM_HEAD_RE = re.compile(
+    r"^(The Preamble|Chapter [A-Za-z-]+(?:, Part [A-Z],?)?|Subcore \d+-[A-Z]+)\s+is the constitutional owner of\b"
+)
+
+
+def claim_head(line: str) -> str | None:
+    """The owner named by a claim line ('Subcore 7-C'), after a run-in label and link markup."""
+    plain = LABEL_RE.sub("", line.strip())
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", plain)
+    plain = strip_markup(plain).strip()
+    m = CLAIM_HEAD_RE.match(plain)
+    return m.group(1).rstrip(",") if m else None
+
+
 def chapter_and_part(name: str, text: str = "") -> tuple[int | None, str | None]:
     m = re.match(r"core_(\d\d)\.\d{3}(?:_([a-e])_|_rights_part_([a-e])\b)?", name)
     if not m:
@@ -222,8 +248,24 @@ def check_core(rel: str, text: str, subcore_id: str | None = None) -> list[str]:
         extra = [n for n, l in vis if OWNER_RE.search(l) and n != number and n < stop]
         if extra:
             findings.append(f"{rel}:{extra[0]}: OWNER-OPENING-01: state the owner claim once at the opening")
+        # OWNER-OPENING-04: the opening claim is not repeated later, for
+        # example in the §1 **Role:** paragraph ("**Role:** Subcore 7-C is the
+        # constitutional owner of ... Where it sits:"). §1 keeps only the rest.
+        own_head = claim_head(line)
+        for n, l in vis:
+            if n != number and own_head and claim_head(l) == own_head:
+                findings.append(
+                    f"{rel}:{n}: OWNER-OPENING-04: restates the owner claim of line {number}; "
+                    "state it once at the opening and keep only the rest of the paragraph "
+                    "(for example '**Role:** Where it sits:')"
+                )
     return findings
 
+
+# The institution files (the Chapter Seven Independent Bodies, Subcores 7-A
+# to 7-T) are never grandfathered: their owner line must sit at the opening,
+# after the Corpus placement widget and before section 1 (OWNER-OPENING-01).
+INSTITUTION_RE = re.compile(r"^subcore_07\.\d{3}_")
 
 PRE_S1_EXEMPT = {"core_00.000_preamble.md"}
 S1_RE = re.compile(r"^###\s+(?:<a [^>]*></a>\s*)?1\.\s")
@@ -442,8 +484,9 @@ def audit(root: Path, *, shrink: bool = False) -> list[str]:
         if not rel.startswith(("core_", "subcore_")):
             continue
         subcore = rel.startswith("subcore_")
+        institution = bool(INSTITUTION_RE.match(rel))
         for message in check_core(rel, text, ids.get(rel)):
-            if subcore:
+            if subcore and not institution and "OWNER-OPENING-04" not in message:
                 signature = re.sub(r"\(line \d+\)", "", message.split("OWNER-OPENING-01: ")[-1])
                 added.append((rel, signature, message))
             else:

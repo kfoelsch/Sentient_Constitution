@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-S is the constitutional owner of **proactive public technical standard-setting**, **open public reference designs**, and **confidential proprietary-formula verification with public hazard disclosure** under [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** This subcore establishes the Public Standards Office as an independent Chapter Seven body responsible for proactive public technical standard-setting, modular reference designs, and verification registries that remain free of paywalls and industry capture.
 
-**Role:** Subcore 7-S is the constitutional owner of **proactive public technical standard-setting**, **open public reference designs**, and **confidential proprietary-formula verification with public hazard disclosure** under [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*). Where it sits:
+**Role:** Where it sits:
 
 - **The duties it serves:**
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) and [Article II](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*) require testable ecological and durability baselines;

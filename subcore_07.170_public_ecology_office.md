@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-Q is the constitutional owner of **public ecological baseline monitoring**, the **pre-approved ecological restoration shelf**, the **Countercyclical Ecology Reserve**, and **formula-driven countercyclical restoration deployment**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Ecology Office protects and restores shared ecosystems through a non-cyclical ecological-monitoring and threshold-protection baseline paired with an automatic countercyclical restoration engine that banks funds during economic booms and ramps up ecological restoration during economic slowdowns.
 
-**Role:** Subcore 7-Q is the constitutional owner of **public ecological baseline monitoring**, the **pre-approved ecological restoration shelf**, the **Countercyclical Ecology Reserve**, and **formula-driven countercyclical restoration deployment**. Where it sits:
+**Role:** Where it sits:
 
 - **The duties it serves:**
   - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) and [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) require honest ecological visibility;
@@ -110,6 +112,7 @@ The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 Wh
 **Who sits:**
 
 - **Competency gate:** its competency gate covers restoration ecology, watershed and soil science, biodiversity monitoring, place-based and indigenous stewardship, and countercyclical program management.
+- **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because ecological restoration plays out over decades and its results fall longest on the young. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise an extractive industry, major polluter, carbon-offset broker, or ecological contractor bidding on the office's work.
 - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every such industry, polluter, broker, or contractor a decision-maker dealt with during their term.
 

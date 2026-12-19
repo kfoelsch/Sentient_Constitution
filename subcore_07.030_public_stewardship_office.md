@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewardship guidance**, the **strategic-development list**, **stewardship plans and progress reports**, the **Stewardship Fund**, and **future-generations submissions**.
+
 ---
 
 
@@ -34,7 +36,7 @@
 
 **Purpose:** Subcore 7-C makes sure that long-term risks, commitments, and opportunities are seen and weighed when decisions are made today, and that future generations have a voice when those decisions are made.
 
-**Role:** Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewardship guidance**, the **strategic-development list**, **stewardship plans and progress reports**, the **Stewardship Fund**, and **future-generations submissions**. Where it sits:
+**Role:** Where it sits:
 
 - **Who decides:**
   - [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) puts the duty of stewardship on those who govern. This office informs that duty and holds public bodies to account for planning against it. It does not take that duty over.
@@ -126,25 +128,37 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 
 The Public Stewardship Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
+<a id="31-who-sits"></a>
 
-- **Competency gate:** the gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems, and at least one seat is held by a sentient under the age the adopter sets for its youth seat.
+#### 3.1 Who Sits
+
+These rules govern who may hold a seat on the office, for how long, and what they may do after leaving:
+
+- **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
+- **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Seats and terms:** members serve one **stewardship term**, which is eight years, not renewable, staggered so that no single selection cycle replaces a majority. Members of the Public Risk Office serve the same term.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose stewardship plan the office reviews, or any applicant for a Stewardship Fund award.
 - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose plan, and every applicant whose award, a decision-maker handled during their term.
 
-**Free from pressure:**
+<a id="32-free-from-pressure"></a>
+
+#### 3.2 Free from Pressure
+
+These rules keep the office free from pressure by those it advises:
 
 - **No direction:** no assembly, executive, or other body may direct the office's outlook, risk register, guidance, or submissions, or the award of Stewardship Fund money.
 - **No removal for advice:** a member may be removed only for a published cause under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The content of the office's outlook, guidance, or submissions is never a cause.
 - **Not paid by those it advises:** the office's running costs come under *Protected funding* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), through a published floor that may not be cut in response to the office's advice, and no part of that funding comes from fees, charges, or gifts from a body whose plan it reviews. The Stewardship Fund is a separate budget under §8 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
-**Also for this office:**
+<a id="33-rewarded-for-accuracy"></a>
 
-- **Rewarded for accuracy:** under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*), members and staff may be rewarded for the accuracy of the first-outlook-horizon projections they sign, on the rules of [Subcore 7-E §7 Limits on Its Power](subcore_07.050_public_risk_office.md#7-limits-on-its-power) (*Rewarded for accuracy, not volume*):
-  - **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve. The Public Compensation Office scores the rewards and holds them until then, under [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards);
-  - **What it never rewards:** whether advice is welcome; and
-  - **No penalty:** a low score is never a cause for removal.
+#### 3.3 Rewarded for Accuracy
+
+Under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*), members and staff may be rewarded for the accuracy of the first-outlook-horizon projections they sign, on the rules of [Subcore 7-E §7 Limits on Its Power](subcore_07.050_public_risk_office.md#7-limits-on-its-power) (*Rewarded for accuracy, not volume*):
+
+- **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve. The Public Compensation Office scores the rewards and holds them until then, under [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards);
+- **What it never rewards:** whether advice is welcome; and
+- **No penalty:** a low score is never a cause for removal.
 
 <a id="4-long-term-outlook"></a>
 

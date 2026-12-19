@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-I is the constitutional owner of **the influence register**, **the reconciliation of influence filings**, and **the major-influencer records**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Disclosure Office makes sure that every sentient can see who is trying to influence the bodies that decide for others, which bodies and matters they approach, and how much effort they spend, so that influence cannot hide by being spread thin.
 
-**Role:** Subcore 7-I is the constitutional owner of **the influence register**, **the reconciliation of influence filings**, and **the major-influencer records**. Where it sits:
+**Role:** Where it sits:
 
 - **The independent seat for influence records:** it is the seat independent of the member, panelist, or staff member contacted that [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) requires for the influence-contact record. Each covered body keeps its own copy.
 - **Collects, does not judge:** it collects, publishes, reconciles, and flags. Whether an integrity trigger is proven is decided under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), never by this office.

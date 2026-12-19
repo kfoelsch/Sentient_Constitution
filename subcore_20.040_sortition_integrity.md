@@ -119,6 +119,8 @@ A sortition mechanism that exercises or materially shapes **governing authority*
     - capture; or
     - procedural distortion.
 
+**Youth seat in constitutional deliberation:** a body drawn by lot to deliberate on a proposed amendment to this Constitution, or on [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
+
 <a id="5-operational-safeguards"></a>
 
 ### 5. Operational Safeguards
