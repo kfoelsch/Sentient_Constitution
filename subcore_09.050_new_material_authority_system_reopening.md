@@ -250,7 +250,7 @@ The plan is judged against the risks of that authority, and not against what lar
 
 Silence does not clear authority that is credibly shown to risk [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm.
 
-- **Who may show it:** an affected sentient, an auditor, a forum, or the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) may file the evidence before the authority is cleared. An assertion alone is not enough.
+- **Who may show it:** an affected sentient, an auditor, a forum, or the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may file the evidence before the authority is cleared. An assertion alone is not enough.
 - **Who decides:** the request goes at once to another forum in the same family. Inside the Tier A intake target, a sentient reviewer there decides whether the risk is credibly shown. If it is not, the authority is cleared for the time being. If it is, that forum decides the request inside the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), whatever the Institution's class.
 - **If that forum is silent too:** the request goes to the next forum in the family on the same clocks, and each missed clock is a forum defect. The wait continues until a forum decides.
 
@@ -328,7 +328,7 @@ This section applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_princi
 **Challenge and the role of others:**
 
 - **Challenge:** The Institution may challenge a finding that it is not ready, and an affected sentient may challenge a finding that it is, on the route in [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification), inside Tier A windows.
-- **Evidence from others:** An affected sentient, an auditor, or the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) may put evidence about the risks to the forum before it decides. The Public Risk Office may refer an Institution to the forum. It never decides readiness.
+- **Evidence from others:** An affected sentient, an auditor, or the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may put evidence about the risks to the forum before it decides. The Public Risk Office may refer an Institution to the forum. It never decides readiness.
 
 **Institutions already operating:**
 

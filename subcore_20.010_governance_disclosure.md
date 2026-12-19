@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
 >
 > **Upstream:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), the chapter this file is attached to.
 > **Downstream:** [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*); [Governance Disclosure Template](implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md).
@@ -18,7 +18,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
+- Upstream: [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship).
 - Read with:
   - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); and
@@ -68,7 +68,7 @@ Governing power is legitimate only while those it affects can see how it is used
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
+- Upstream: [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship).
 - Read with:
   - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); and

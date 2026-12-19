@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **governance architecture** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **governance architecture** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Governance Architecture, Decentralization, and Concentration
 
@@ -614,7 +614,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - Downstream:
   - [Article XV-A](../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) through [Article XV-C](../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*);
   - [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) through [Article XVI-D](../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*); and
-  - [Subcore 4-F](../subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement) (*Integrity Triggers and Enforcement*).
+  - [Subcore 4-F Integrity Triggers and Enforcement](../subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Interested Party](governance_architecture.md#defa-s46-interested-party),

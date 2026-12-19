@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-G**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-G**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Audit Office*); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-> **Read with:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*).
+> **Read with:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 > **Downstream:** adopted implementation text that sets the audit methods, the list of verified figures for each body, and the publication calendar.
 
 </details>
@@ -32,7 +32,7 @@
 
 **Role:** Subcore 7-G is the constitutional owner of **verified figures** and of the **audit of last resort**. Where it sits:
 
-- **Verifying, not measuring:** each body still measures and publishes its own figures. This office checks the ones that trigger consequences. The [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*) measures constitutional results across society.
+- **Verifying, not measuring:** each body still measures and publishes its own figures. This office checks the ones that trigger consequences. The [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) measures constitutional results across society.
 - **The auditor of last resort:** where a rule calls for an independent audit and no other qualified auditor is available, or every other one is conflicted or captured, this office audits.
 - **One check among several:** it does not replace the other auditors and reviewers that [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) requires, and no single auditor controls review.
 
@@ -259,7 +259,7 @@ The office publishes and refers as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+- Read with: [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
 
 </details>
 
@@ -271,7 +271,7 @@ The office works with the other bodies as follows:
 
 - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
-- **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), and funding floors, where a consequence turns on them, and publishes what it finds.
+- **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), and funding floors, where a consequence turns on them, and publishes what it finds.
 - **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
 
 <a id="10-records-audit-of-the-auditor-and-challenge"></a>

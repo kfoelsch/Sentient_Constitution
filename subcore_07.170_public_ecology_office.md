@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Q**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Q**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
-> **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), and [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
+> **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), and [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
 > **Downstream:** adopted implementation text that sets ecological monitoring protocols, restoration-shelf readiness checklists, the countercyclical throttle curve, harm-tax reserve shares, and local consultation rules.
 
 </details>
@@ -118,7 +118,7 @@ The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 Wh
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*); [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
-- Read with: [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*).
+- Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
 
@@ -228,7 +228,7 @@ The office's power is limited as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*); [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*).
+- Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here); [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 
 </details>
 
@@ -238,12 +238,12 @@ The office's power is limited as follows:
 
 The office works with other bodies as follows:
 
-- **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*).
+- **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 - **The Public Stewardship Office:** shares ecological baseline data with [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Subcore 7-C.
 - **The Public Research Evaluation Office and Public Audit Office:** [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
 - **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
-- **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) (*Public Contracting Office*).
-- **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) (*Public Standards Office*).
+- **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+- **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

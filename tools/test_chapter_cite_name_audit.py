@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import unittest
 
-from chapter_cite_name_audit import scan_text
+from chapter_cite_name_audit import scan_link_numbers, scan_text
 
 
 class ChapterCiteNameAuditTests(unittest.TestCase):
@@ -67,6 +67,32 @@ class ChapterCiteNameAuditTests(unittest.TestCase):
             len(scan_text("core_19.000_enforcement.md", "No text moved from Chapters Twelve, Thirteen, or Sixteen.")),
             1,
         )
+
+
+class ChapterLinkNumberTests(unittest.TestCase):
+    CHAPTER_OF = {
+        "core_11.000_contribution_consequences.md": 11,
+        "core_21.000_non_regression.md": 21,
+        "core_01.000_constitutional_map.md": 1,
+    }
+
+    def scan(self, line: str) -> list[str]:
+        return scan_link_numbers("x.md", line, self.CHAPTER_OF)
+
+    def test_flags_titled_link_to_wrong_chapter(self) -> None:
+        findings = self.scan("See [Chapter Twenty-Eight Non-Regression](core_21.000_non_regression.md#x).")
+        self.assertEqual(len(findings), 1)
+        self.assertIn("CHAPTER-LINK-NUMBER-01", findings[0])
+
+    def test_flags_chapters_list_with_stale_numbers(self) -> None:
+        line = "to Chapters [Seventeen](core_11.000_contribution_consequences.md#x) and [Twenty-Nine](core_21.000_non_regression.md#y)"
+        self.assertEqual(len(self.scan(line)), 2)
+
+    def test_accepts_matching_numbers_and_ranges(self) -> None:
+        self.assertEqual(self.scan("See [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md)."), [])
+        self.assertEqual(self.scan("Chapters [Eleven](core_11.000_contribution_consequences.md) and [Twenty-One](core_21.000_non_regression.md)"), [])
+        self.assertEqual(self.scan("[Chapters Ten through Seventeen](core_01.000_constitutional_map.md#82-x)"), [])
+        self.assertEqual(self.scan("[Two Constitutional Aims](core_01.000_constitutional_map.md#x)"), [])
 
 
 if __name__ == "__main__":

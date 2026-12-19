@@ -9,8 +9,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 9-C](subcore_09.030_institutional_certification_seats_sequence_readiness.md#subcore-9-c-institutional-certification-seats-sequence-and-readiness) (*Institutional Certification Seats, Sequence, and Readiness*); [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) (*System Forum Process and Outcomes*).
-- Downstream: [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) (*Institutional Records, Recertification, Challenge, and Standing*).
+- Upstream: [Subcore 9-C Institutional Certification Seats, Sequence, and Readiness](subcore_09.030_institutional_certification_seats_sequence_readiness.md#subcore-9-c-institutional-certification-seats-sequence-and-readiness); [Subcore 8-D System Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes).
+- Downstream: [Subcore 9-F Institutional Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing).
 
 </details>
 
@@ -23,8 +23,8 @@ Subcore 9-D is the constitutional owner of **forum process and outcomes of insti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) (*Institutional Alignment Certification — Evaluation*); [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes).
-- Read with: [Subcore 9-C](subcore_09.030_institutional_certification_seats_sequence_readiness.md#subcore-9-c-institutional-certification-seats-sequence-and-readiness) (*Institutional Certification Seats, Sequence, and Readiness*); [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
+- Upstream: [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes).
+- Read with: [Subcore 9-C Institutional Certification Seats, Sequence, and Readiness](subcore_09.030_institutional_certification_seats_sequence_readiness.md#subcore-9-c-institutional-certification-seats-sequence-and-readiness); [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
 
 </details>
 
@@ -195,7 +195,7 @@ A forum host, a certifying body, an Institutional Certification Record office, a
     - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4).
 - Downstream: [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening); [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - Read with:
-  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*);
+  - [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution);
   - **CI-6.205 §3** (*Authority Chain and Delegation Controls*);
   - **CI-20.205 §1** (*Shared Staffing and Competency Requirement*);
   - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
@@ -276,7 +276,7 @@ Apart from the Systems and the certification conditions, an outcome has only the
   - **Reopening and the cascade:** A review can be reopened, and a failed System certification can affect the Institution. See [Subcore 9-F §4 Recertification and Reopening](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening).
   - **Standing:** An outcome can touch a sentient's standing only through [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 
-Sanctions, dissolution, and institutional-failure consequences stay with [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*). This file creates none of them.
+Sanctions, dissolution, and institutional-failure consequences stay with [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution). This file creates none of them.
 
 <a id="42-certification-defects-and-correction"></a>
 
@@ -342,7 +342,7 @@ Two points are specific to an Institution:
    - The status does not certify or block any System by itself. The System's own certification pass decides.
 4. **Seats in other bodies' certifications:** The Institution gives them up while it is Not Certified, as [§3.3 Forums, Certifiers, and Record Offices as Institutions](#33-forums-certifiers-and-record-offices-as-institutions) provides.
 5. **Referral:** Route each disputed institutional certification issue to the forum family with jurisdiction over that question. There are three routes:
-   - **To the forum that decides failure and sanctions:** The lead forum refers the matter to the forum with jurisdiction under [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) where:
+   - **To the forum that decides failure and sanctions:** The lead forum refers the matter to the forum with jurisdiction under [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) where:
      - the finding is able and not willing;
      - a revocation rests on concealment or fraudulent evidence; or
      - a failed formation check was not resolved inside the resolution window in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (*Resolution window*).

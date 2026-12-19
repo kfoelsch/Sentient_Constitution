@@ -6,7 +6,7 @@
 >
 > - **Constitutional owner (joint with Chapters Ten, Eleven, and Thirteen):** what follows from a verified violation Standing Record. Chapter Twelve decides remedy, correction, safeguards, and locks from that violation Standing Record alone; contribution is not an input to them, except that help given after the violation can count as restitution ([§3.1.2 Remedy](#312-remedy)).
 > - **Anti-relocation rule:** Chapter Twelve does not restate the decision order in Subcore 10-F, the contribution rules in Chapter Eleven, or the final standing effect in Chapter Thirteen. Anti-constitutional-misconduct designation criteria stay in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
-> - **Consequence orders against a Chartered Party:** opening a consequence matter, the findings before any order, the ladder from directed correction to receivership, dissolution, and review and enforcement of every order are in [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
+> - **Consequence orders against a Chartered Party:** opening a consequence matter, the findings before any order, the ladder from directed correction to receivership, dissolution, and review and enforcement of every order are in [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
 
 </details>
 
@@ -16,7 +16,7 @@
 - Upstream:
   - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*inputs and decision order*);
   - [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution consequences; not an input here, and never an offset*);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (*Questions 1 and 2*).
+  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D Questions 1 and 2](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it).
 - This file: Question 3 violation consequences: remedy and correction, general standing locks, voluntary public accountability expression, remedy parity, and lock design and enforcement.
 - Downstream:
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*);
@@ -249,7 +249,7 @@ Apply the special lock whose trigger is met. Unlike discretionary general locks 
   - It closes the attestation and verifying pathways only.
   - It restricts no testimony.
   - It attaches to a verified violation finding and never to a statement that is only doubted or contradicted.
-- **Anti-Constitutional Trust Lock:** the trigger is a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct*) designation.
+- **Anti-Constitutional Trust Lock:** the trigger is a final [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation.
   - It closes influence over Class A, B, and C systems, Constitutional Forums, alignment certification, critical-system stewardship, and accountability pathways until strict independent restoration is verified.
 - **Dissolution Reformation Lock:** the trigger is a final dissolution order that ends a Chartered Party (or a Class P Operating Party that held no System Charter or Institutional Charter).
   - It attaches to the dissolved Chartered Party and its successor entities and never to a sentient by reason of belonging to it.
@@ -345,7 +345,7 @@ A general standing lock under [§3.2 Prevention — General Standing Locks](#32-
   - the funding source; and
   - the start date.
 - **Not required:** completion of remedy. An opened remedy record is required.
-- **Not covered:** interim protective measures under [Chapter Seventeen §4 Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (*Interim Protection*), including an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold), which needs no open remedy record because it is not a lock.
+- **Not covered:** interim protective measures under [Chapter Seventeen §4 Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection), including an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold), which needs no open remedy record because it is not a lock.
 - <a id="341-special-locks-urgency-bridge"></a>**Special locks:** this precondition applies to the special locks under [§4.5 Special Locks](#45-special-locks) as well. Where waiting for the remedy record would risk serious harm, a special lock may attach first, but the remedy record for the same verified violation finding must be open within the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)). If it is not, the lock is defective under the next provision. The attaching decision records the harm that could not wait.
 - **A defective lock:** a lock attached without an opened remedy record is defective and must be corrected or narrowed to interim protective scope on the [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier window.
 
@@ -805,8 +805,8 @@ This rule fills the attachment fields as follows:
   - A refusal of rehabilitation offered on fair terms is weighed in deciding which measure protects others. It does not by itself call for imprisonment.
   - House arrest and imprisonment must satisfy the **Article XXIX-B** (*Restriction Floors*) joint requirements, individualized-attribution rules, and challenge and appeal protections, and must carry the duration limits, review schedule, restoration conditions, and auditable re-evaluation triggers that **Article XXIX-B** (*Restriction Floors*) requires of every justice measure.
   - Using a heavier measure than is needed, failing to use one that is needed, or substituting deprivation of life is non-compliant.
-  - Imprisonment for verified anti-constitutional misconduct is specialized in [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) and uses the same attachment fields.
-  - Post-merits capability-bounded adjudication sandboxes, air-gapped running custody, last-resort lossless Long-Term Protective Stasis, and operator containment liability are governed by [Subcore 12-B](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis) (*Protective Containment, Adjudication Sandboxes, and Long-Term Stasis*).
+  - Imprisonment for verified anti-constitutional misconduct is specialized in [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) and uses the same attachment fields.
+  - Post-merits capability-bounded adjudication sandboxes, air-gapped running custody, last-resort lossless Long-Term Protective Stasis, and operator containment liability are governed by [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis).
 
 <a id="446-influence-pathway-locks"></a>
 ##### 4.4.6 Influence-Pathway Locks
@@ -930,7 +930,7 @@ This rule fills the attachment fields as follows:
 
 **How it relates to other locks:**
 
-- **Anti-constitutional misconduct:** where the verified conduct is also anti-constitutional misconduct, [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) applies alongside this lock.
+- **Anti-constitutional misconduct:** where the verified conduct is also anti-constitutional misconduct, [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) applies alongside this lock.
 - **Not a special lock:** this is an ordinary lock chosen under [§4.2 Proportionality and Calibration](#42-proportionality-and-calibration). It is not a mandatory special lock under [§4.5 Special Locks](#45-special-locks).
 
 <a id="45-special-locks"></a>
@@ -1103,7 +1103,7 @@ The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subc
 
 The full terms are in [Subcore 12-A — §3.10 Creation Lock](subcore_12.010_special_locks.md#310-creation-lock). Its guarantees are:
 
-- **Trigger:** a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or **Instantiation Consent** (including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or vote-rigging forks), or **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems exhibiting severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock) (*Upstream Operator Liability and Creation Lock*)). It is mandatory and the same on every substrate.
+- **Trigger:** a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or **Instantiation Consent** (including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or vote-rigging forks), or **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems exhibiting severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)). It is mandatory and the same on every substrate.
 - **Who:** the creating sentient, Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation — never those who raised the risk or lacked authority to refuse.
 - **What it closes:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct, directly or through others, enforced only by denying or conditioning outside means ([body-and-mind limit](#body-and-mind-limit)).
 - **What it leaves open:** bodily reproduction under **Article VIII-B** (*Reproductive and Lineage Autonomy*), every right of sentients already created (never deletion or reduction of rights), and the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict).

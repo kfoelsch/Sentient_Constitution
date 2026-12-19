@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 19-E** under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 19-E** under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement).
 >
 > **Upstream:** [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
 > **Downstream:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
@@ -113,7 +113,7 @@ Before sending a message or returning a call, the responder must agree with the 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
 
@@ -133,7 +133,7 @@ The responder must plan safe access with the sentient. The DEO, the designated s
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
 
@@ -147,7 +147,7 @@ Protection data includes anything that could reveal a request, identify a sentie
 
 - **Type I and Type K:** every holder must treat protection data as both **Type I** (personal data) and **Type K** (identity and verification data). Apply the **Private K** safeguards to the link between a sentient and a request, case, or safety plan, even when the identifier itself is public.
 - **Highest applicable protection:** apply the strongest safeguards required by either type and by any other applicable classification. Access is restricted by default. Systems must encrypt the data in storage and in transit and limit key access under [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
-- **Sealed location and contact data:** A survivor's or at-risk sentient's residential address, shelter location, workplace, routing endpoints, and contact details are protected under [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and must be sealed from the party posing the threat and from public filings.
+- **Sealed location and contact data:** A survivor's or at-risk sentient's residential address, shelter location, workplace, routing endpoints, and contact details are protected under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and must be sealed from the party posing the threat and from public filings.
 
 <a id="7-access-disclosure-and-retention"></a>
 ### 7. Access, Disclosure, and Retention
@@ -155,7 +155,7 @@ Protection data includes anything that could reveal a request, identify a sentie
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
 
@@ -203,7 +203,7 @@ Forums and enforcers must protect participation and preserve the opportunity to 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
 
@@ -224,7 +224,7 @@ If protection data may have reached an unauthorized recipient or exposed a senti
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
 

@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Tests for CITE-TITLE-IN-LINK-01 (a linked chapter or subcore cite carries its title inside the link)."""
+
+from __future__ import annotations
+
+import unittest
+
+from cite_title_in_link_audit import fix_text, scan_text
+
+SUB = "subcore_07.040_public_information_office.md#subcore-7-d-public-information-office"
+CH = "core_07.000_independent_bodies.md#3-what-makes-a-body-independent"
+
+
+class CiteTitleInLinkAuditTests(unittest.TestCase):
+    def test_flags_subcore_gloss_after_link(self) -> None:
+        findings = scan_text("x.md", f"Statistics come from the [Subcore 7-D]({SUB}) (*Public Information Office*).")
+        self.assertEqual(len(findings), 1)
+        self.assertIn("CITE-TITLE-IN-LINK-01", findings[0])
+        self.assertIn("[Subcore 7-D Public Information Office](…)", findings[0])
+
+    def test_flags_chapter_section_gloss_after_link(self) -> None:
+        findings = scan_text("x.md", f"Funding follows [Chapter Seven §3]({CH}) (*What Makes a Body Independent*).")
+        self.assertEqual(len(findings), 1)
+
+    def test_accepts_title_inside_link(self) -> None:
+        self.assertEqual(scan_text("x.md", f"See the [Subcore 7-D Public Information Office]({SUB})."), [])
+        self.assertEqual(scan_text("x.md", f"See [Chapter Seven §3 What Makes a Body Independent]({CH})."), [])
+
+    def test_accepts_lowercase_description_and_unlinked_gloss(self) -> None:
+        self.assertEqual(scan_text("x.md", f"See [Subcore 7-D]({SUB}) (*who publishes statistics*)."), [])
+        self.assertEqual(scan_text("x.md", "Under Chapter Four (*Foundational Rights*), this holds."), [])
+        self.assertEqual(scan_text("x.md", "Under **Chapter Two §19.5** (*Contingent Claims*), this holds."), [])
+
+    def test_accepts_gloss_naming_an_item_inside_a_titled_cite(self) -> None:
+        line = f"Listed in [Chapter Seven §4 The Bodies This Constitution Creates]({CH}) (*Public Policy Office*)."
+        self.assertEqual(scan_text("x.md", line), [])
+
+    def test_flags_gloss_repeating_title_already_in_link(self) -> None:
+        line = f"See [Subcore 7-D — Public Information Office]({SUB}) (*Public Information Office*)."
+        self.assertEqual(len(scan_text("x.md", line)), 1)
+        fixed, n = fix_text("x.md", line)
+        self.assertEqual(n, 1)
+        self.assertEqual(fixed, f"See [Subcore 7-D — Public Information Office]({SUB}).")
+
+    def test_ignores_code_headings_and_exempt_file(self) -> None:
+        line = f"[Subcore 7-D]({SUB}) (*Public Information Office*)"
+        self.assertEqual(scan_text("x.md", f"`{line}`"), [])
+        self.assertEqual(scan_text("x.md", f"## {line}"), [])
+        self.assertEqual(scan_text("x.md", f"```\n{line}\n```"), [])
+        self.assertEqual(scan_text("doc_architecture.md", line), [])
+
+    def test_fix_moves_gloss_into_link_and_keeps_bold(self) -> None:
+        text = (
+            f"From the [Subcore 7-D]({SUB}) (*Public Information Office*) and "
+            f"[**Chapter Seven §3**]({CH}) (*What Makes a Body Independent*).\n"
+        )
+        fixed, n = fix_text("x.md", text)
+        self.assertEqual(n, 2)
+        self.assertEqual(
+            fixed,
+            f"From the [Subcore 7-D Public Information Office]({SUB}) and "
+            f"[**Chapter Seven §3 What Makes a Body Independent**]({CH}).\n",
+        )
+        self.assertEqual(scan_text("x.md", fixed), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

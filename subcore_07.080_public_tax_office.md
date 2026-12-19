@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-H**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-H**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Tax Office*); [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
-> **Read with:** [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), and [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+> **Read with:** [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), and [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 > **Downstream:** adopted implementation text that sets the fiscal year, the published measure of trend output and of a recession, the first standby tax schedule, and the division of the debt ceiling among tiers.
 
 </details>
@@ -20,7 +20,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*).
+- Read with: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
 
 </details>
 
@@ -32,11 +32,11 @@
 
 **Role:** Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal forecasts**, and the **fiscal brake**. Where it sits:
 
-- **The revenue office:** it is the revenue office of [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), and assesses and collects the taxes the assembly enacts. It works under:
+- **The revenue office:** it is the revenue office of [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation), and assesses and collects the taxes the assembly enacts. It works under:
   - the separate seats of Subcore 18-A §7.5 (*Separate Seats*); and
   - the taxpayer rights of Subcore 18-A §9 (*Taxpayer Rights*).
 - **Not the taxing power:** only an assembly sets taxes, by general rule under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide). The office applies rules and chooses no rate, base, or taxpayer.
-- **Certifies, does not verify itself:** the office certifies fiscal figures, and the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) verifies those that carry a consequence.
+- **Certifies, does not verify itself:** the office certifies fiscal figures, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies those that carry a consequence.
 
 **Scope:** The office:
 
@@ -128,7 +128,7 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*).
+- Upstream: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
 - Read with: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
 
 </details>
@@ -137,7 +137,7 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 
 *In plain terms: the office collects the taxes the law sets, the same way for everyone, and keeps taxpayers' rights.*
 
-The office assesses and collects every tax an assembly enacts, under [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*):
+The office assesses and collects every tax an assembly enacts, under [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation):
 
 - **Applying the rules:**
   - **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 18-A §5.1 *Never Allowed* (*Make secret deals*).
@@ -203,7 +203,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*).
+- Read with: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
 
 </details>
 
@@ -268,7 +268,7 @@ The office applies the schedule as written, without discretion:
     - **With early notice:** where the early warning served notice of those steps at least a full tax notice period before, they take effect on the day of the ceiling notice.
     - **Without it:** otherwise they take effect when the tax notice period of Subcore 18-A §8 (*Notice before effect*) ends, counted from the first notice of them.
 - **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
-- **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*), or both.
+- **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation), or both.
     - **When steps switch off:** where the office certifies, and the Public Audit Office verifies, that they improve the cyclically adjusted balance by at least as much as switched-on steps, those steps switch off, highest-numbered first, when the measures take effect.
 - **Off:** the steps still on switch off only once both of these are certified:
     - **Debt down:** public debt is back below four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and
@@ -342,11 +342,11 @@ To meet the ceiling or the surplus, no assembly, executive, or office may:
 
 The office works with the other bodies as follows:
 
-- **The Public Audit Office:** verifies the office's certified figures and its payments in order under [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
-- **The Public Stewardship Office:** the office's debt path feeds the long-term outlook of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) on obligations to the future.
-- **The Public Policy Office:** the office's costings are available to [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) evaluations of tax rules.
-- **The Public Infrastructure Office:** coordinates reserve accounting, debt-ceiling headroom, and recession-pause borrowing limits with [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*).
-- **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
+- **The Public Audit Office:** verifies the office's certified figures and its payments in order under [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+- **The Public Stewardship Office:** the office's debt path feeds the long-term outlook of [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) on obligations to the future.
+- **The Public Policy Office:** the office's costings are available to [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) evaluations of tax rules.
+- **The Public Infrastructure Office:** coordinates reserve accounting, debt-ceiling headroom, and recession-pause borrowing limits with [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
+- **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
 
 <a id="10-public-trail-audit-and-challenge"></a>
@@ -356,7 +356,7 @@ The office works with the other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+- Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
 

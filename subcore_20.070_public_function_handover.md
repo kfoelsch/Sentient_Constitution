@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-G**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-G**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover); [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-> **Read with:** [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) (*Public Backup Office*), [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
+> **Read with:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
 > **Downstream:** adopted implementation text that sets the handover line forms, the standing agreement templates, the handover package checklist, and the cost schedules.
 
 </details>
@@ -155,7 +155,7 @@ Each public institution publishes a **handover line** for each function it holds
 **Overflow:** the capacity rules that [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) sets for forums apply to every handover line:
 
 - **Measured capacity:** a receiver has capacity only if it would stay below its published backlog threshold after taking the matter and the rest of the overflow headed to it. Receivers that share a staff pool, reserve, or funding source are counted as one, so that overload does not cascade.
-- **Verified figures:** figures that skip a receiver, or that start or end a capacity emergency, count once the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) has verified them.
+- **Verified figures:** figures that skip a receiver, or that start or end a capacity emergency, count once the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) has verified them.
 - **Declared before it spreads:** where the overflow would push two or more receivers over their thresholds, the capacity emergency below starts at once.
 - **Not an excuse:** overload does not excuse a missed window unless the institution reported it, and asked for help, before the window ended.
 
@@ -172,7 +172,7 @@ Each public institution publishes a **handover line** for each function it holds
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
 
@@ -191,7 +191,7 @@ Each public institution publishes a **handover line** for each function it holds
 
 **How data moves:**
 
-- **Same protections:** each data type keeps the handling that [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) sets for it, and personal data moves only as far as the matter needs.
+- **Same protections:** each data type keeps the handling that [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) sets for it, and personal data moves only as far as the matter needs.
 - **Logged:** each transfer is logged, and the sentient named is told unless a forum orders otherwise for a stated time.
 - **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data, and stays under the protections of the adopter it came from.
 
@@ -239,7 +239,7 @@ A sentient whose matter is handed over keeps these protections:
 **What it pays:**
 
 - **A published rate:** the cost schedule in the standing handover agreement, or, where none applies, the receiving body's documented cost.
-- **Verified:** a disputed cost is verified by the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+- **Verified:** a disputed cost is verified by the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 - **On time:** payment is due within the handover payment window (by default, thirty days) after each invoice.
 
 **The receiving body is protected:**
@@ -302,8 +302,8 @@ The receiving body works on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2); [Subcore 2-A](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) (*Process Monitoring and Statistical Process Control*).
-- Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2); [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
 
@@ -372,7 +372,7 @@ Handovers of a function are **chronic** when any of these holds:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
-- Read with: [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) (*Public Backup Office*).
+- Read with: [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office).
 
 </details>
 

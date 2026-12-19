@@ -1217,9 +1217,20 @@
       "category": "links",
       "run": "auto",
       "writes": false,
-      "note": "CHAPTER-CITE-NAME-01: blocking check (with shrink-only baseline) that bare Chapter <Name> citations carry a chapter title or specific section/article"
+      "note": "CHAPTER-CITE-NAME-01: blocking check (with shrink-only baseline) that bare Chapter <Name> citations carry a chapter title or specific section/article; CHAPTER-LINK-NUMBER-01 (no baseline): a link naming one chapter points at that chapter's file"
     },
     "chapter-cite-name-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cite-title-in-link-audit": {
+      "category": "links",
+      "run": "auto",
+      "writes": false,
+      "note": "CITE-TITLE-IN-LINK-01: blocking check that a linked Chapter or Subcore cite carries its title inside the link text, not in a (*Title*) gloss after the link; --fix moves the gloss in"
+    },
+    "cite-title-in-link-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

@@ -22,7 +22,14 @@ baseline ``tools/architecture/baselines/chapter_cite_name.json`` (AUDIT-SCOPE-01
 Headings, fenced code, inline code spans, link URLs, footer navigation lines,
 and ``doc_architecture.md`` are out of scope.
 
-Rule ID: CHAPTER-CITE-NAME-01
+CHAPTER-LINK-NUMBER-01 (no baseline): a link that names one chapter must point at that
+chapter's file. ``[Chapter Twenty-Eight](core_21.000_non_regression.md#…)`` and
+``Chapters [Seventeen](core_11.000_….md) and [Eighteen](core_12.000_….md)`` are stale numbers
+left by a renumbering. Chapter numbers come from ``tools/architecture/chapter_numbers.json``.
+A range such as ``[Chapters Ten through Seventeen](core_01.000_constitutional_map.md#…)`` names
+no single chapter and is out of scope.
+
+Rule IDs: CHAPTER-CITE-NAME-01, CHAPTER-LINK-NUMBER-01
 """
 
 from __future__ import annotations
@@ -51,6 +58,76 @@ CHAPTER_WORD = (
     r"Nine|Eight|Seven|Six|Five|Four|Three|Two|One"
 )
 CHAPTER_RE = re.compile(rf"\bChapters?\s+(?:{CHAPTER_WORD})\b")
+LINK_RULE = "CHAPTER-LINK-NUMBER-01"
+_ONES = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"]
+WORD_NUMBER = {
+    w.casefold(): i
+    for i, w in enumerate(
+        ["Zero", *_ONES, "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen",
+         "Seventeen", "Eighteen", "Nineteen", "Twenty"]
+    )
+}
+WORD_NUMBER.update({f"twenty-{w.casefold()}": 21 + i for i, w in enumerate(_ONES)})
+ANY_WORD = "|".join(sorted((w for w in WORD_NUMBER), key=len, reverse=True))
+# [Chapter <Word> …](…core_NN….md…)
+CHAPTER_LINK_RE = re.compile(
+    rf"\[[*_]*Chapter\s+[*_]*(?P<word>{ANY_WORD})(?![-\w])(?P<rest>[^\]]*)\]\((?P<target>[^)\s#]*core_[^)\s#/]+\.md)",
+    re.I,
+)
+# Chapters [<Word>](…core_NN….md) and [<Word>](…)
+LIST_LINK_RE = re.compile(
+    rf"\[[*_]*(?P<word>{ANY_WORD})[*_]*\]\((?P<target>[^)\s#]*core_[^)\s#/]+\.md)", re.I
+)
+LIST_LEAD_RE = re.compile(r"\bChapters\s+(?:\[[^\]]*\]\([^)]*\)[\s,]*(?:and|or)?\s*)*$")
+RANGE_RE = re.compile(r"\b(?:through|to|and|or)\b|[–—-]\s*(?:Chapter|\w+teen|Twenty)", re.I)
+_CHAPTER_OF: dict[str, int] | None = None
+
+
+def chapter_of_file(root: Path) -> dict[str, int]:
+    """Map each active core file name to its chapter number (chapter_numbers.json)."""
+    global _CHAPTER_OF
+    if _CHAPTER_OF is None:
+        import json
+
+        data = json.loads((root / "tools/architecture/chapter_numbers.json").read_text(encoding="utf-8"))
+        _CHAPTER_OF = {
+            row["destination_file"]: int(row["core_home"])
+            for row in data["chapters"]
+            if row.get("layer") == "CORE" and row.get("status") == "active" and row.get("destination_file")
+        }
+    return _CHAPTER_OF
+
+
+def scan_link_numbers(rel: str, text: str, chapter_of: dict[str, int]) -> list[str]:
+    """CHAPTER-LINK-NUMBER-01: a link naming one chapter points at that chapter's file."""
+    if rel in EXEMPT:
+        return []
+    out: list[str] = []
+    in_fence = False
+    for lineno, line in enumerate(text.splitlines(), 1):
+        if line.lstrip().startswith("```") or line.lstrip().startswith("~~~"):
+            in_fence = not in_fence
+            continue
+        if in_fence or SKIP_LINE_RE.match(line):
+            continue
+        hits = []
+        for m in CHAPTER_LINK_RE.finditer(line):
+            if RANGE_RE.search(m.group("rest")):
+                continue
+            hits.append(m)
+        for m in LIST_LINK_RE.finditer(line):
+            if LIST_LEAD_RE.search(line[: m.start()]):
+                hits.append(m)
+        for m in hits:
+            name = Path(m.group("target")).name
+            actual = chapter_of.get(name)
+            cited = WORD_NUMBER[m.group("word").casefold()]
+            if actual is not None and actual != cited:
+                out.append(
+                    f"{rel}:{lineno}: {LINK_RULE}: link names Chapter {m.group('word')} ({cited}) "
+                    f"but points at {name}, which is Chapter {actual}: fix the stale number"
+                )
+    return out
 SKIP_LINE_RE = re.compile(r"^\s*(\*\*(Previous|Next) file:\*\*|#{1,6} )")
 CODE_SPAN_RE = re.compile(r"`[^`]*`")
 LINK_URL_RE = re.compile(r"\]\([^)\s]+\)")
@@ -107,7 +184,8 @@ def scan_text_detailed(rel: str, text: str) -> list[tuple[str, str, str]]:
             key = audit_baseline.make_key(rel, snippet, seen)
             msg = (
                 f"{rel}:{lineno}: {RULE}: bare '{cite}' is missing its chapter title: "
-                f"add '(*<Title>*)' (e.g., '{cite} (*Foundational Rights*)') or cite a specific section/article"
+                f"put the title in the link text ('[{cite} <Title>](…)', CITE-TITLE-IN-LINK-01), "
+                f"add '(*<Title>*)' to an unlinked cite, or cite a specific section/article"
             )
             findings.append((key, snippet, msg))
     return findings
@@ -144,8 +222,20 @@ def main(argv: list[str] | None = None) -> int:
         )
         return 0
 
+    chapter_of = chapter_of_file(root)
+    link_findings: list[str] = []
+    for rel in binding_corpus_scope(root):
+        path = root / rel
+        if path.suffix == ".md" and path.exists():
+            link_findings.extend(scan_link_numbers(rel, path.read_text(encoding="utf-8"), chapter_of))
+
     new_findings, stale = audit_baseline.split(root, BASELINE_NAME, all_findings)
     failed = False
+    if link_findings:
+        failed = True
+        print(f"FAIL: {LINK_RULE} — {len(link_findings)} chapter link(s) with a stale chapter number.")
+        for msg in link_findings:
+            print("  " + msg)
     if new_findings:
         failed = True
         print(f"FAIL: {RULE} — {len(new_findings)} bare Chapter cite(s) missing a title.")

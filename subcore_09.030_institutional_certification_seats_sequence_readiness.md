@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-C**. Until 2026-11-21 its text was in Subcore 9-D (then Chapter Twelve): §3 was §3.1 (*Four Seats in an Institutional Certification*), §4 was §3.2 (*Forum Roles and Sequence*), §5 was §4.3 (*Remediation Readiness for an Institution*), and §6 was §4.4 (*Denial and Revocation for an Institution*). Subcore 9-D keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes), which keeps §3.3 (*Forums, Certifiers, and Record Offices as Institutions*), the outcomes in §4, go-live in §4.1, defects in §4.2, and the effects of denial and revocation in §4.5 whole, and one line for each guarantee in this file; [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), whose rules this file adapts.
-> **Downstream:** [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) (*Institutional Certification Record*).
+> **Downstream:** [Subcore 9-F Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
 
 </details>
 
@@ -19,8 +19,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) (*Institutional Alignment Certification — Forum Process and Outcomes*).
-- Read with: [Subcore 8-C](subcore_08.030_certification_seats_forum_roles_sequence.md#subcore-8-c-certification-seats-forum-roles-and-default-sequence) (*Certification Seats, Forum Roles, and Default Sequence*).
+- Upstream: [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes).
+- Read with: [Subcore 8-C Certification Seats, Forum Roles, and Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md#subcore-8-c-certification-seats-forum-roles-and-default-sequence).
 
 </details>
 

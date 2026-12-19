@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **materiality and scrutiny** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **materiality and scrutiny** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -304,7 +304,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - **Where highest scrutiny applies:** where a provision expressly names it, including:
       - credible causal pathways to existential risk, or irreversible loss of ecological recovery capacity, under [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
       - content-based restriction of expression under [Article XI-B](../core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*); and
-      - final anti-constitutional misconduct designation under [Chapter Fourteen §6](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*).
+      - final anti-constitutional misconduct designation under [Chapter Fourteen §6 Violation Axis Slot 7–9 Anti-Constitutional Designation](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation).
   - **Out of scope:** this entry does not govern:
     - ordinary [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) review, which applies everywhere without a heightened trigger;
     - what triggers the standard, which stays with the provisions that call for it;

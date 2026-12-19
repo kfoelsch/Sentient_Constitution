@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-F**. It was added on 2026-12-05.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-F**. It was added on 2026-12-05.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Safety Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
-> **Read with:** [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), and [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
+> **Read with:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), and [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
 > **Downstream:** adopted implementation text that sets the report forms, the data fields, the retention schedule, and the release rules.
 
 </details>
@@ -84,10 +84,10 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 **Apart from the other offices:**
 
-- **Separate decision-makers:** under [Chapter Two §17.8](core_02.050_governance_incentive_application.md#178-one-public-primary-role) (*One Public Primary Role*), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Risk Office and the Public Information Office. Each office has its own competency gate, pool, and draw.
+- **Separate decision-makers:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in another public institution, including the Public Risk Office and the Public Information Office. Each office has its own competency gate, pool, and draw.
 - **Separate money:** each office has its own funding floor and reserve. None sets, reduces, or conditions another's funding.
 - **No direction:** no office directs another's methods, records, findings, or release.
-- **Separate when shared:** where a small adopter shares buildings, clerks, or systems under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
+- **Separate when shared:** where a small adopter shares buildings, clerks, or systems under [Chapter Seven §3 Scaling](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
 
 **Apart from those it records:**
 
@@ -98,7 +98,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 **Seats and removal:**
 
 - **Competency gate:** the gate covers safety engineering, occupational and public health, epidemiology, data protection, and statistical method, so that no single field sets how the office counts.
-- **No removal for a safety record:** a member may be removed only for a published cause under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing a safety record or a statistic that a body dislikes is never a cause.
+- **No removal for a safety record:** a member may be removed only for a published cause under [Chapter Seven §3 Removal](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Publishing a safety record or a statistic that a body dislikes is never a cause.
 
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data
@@ -115,7 +115,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 - **Harm whatever the cause:** the office also counts deaths and harm that no single industry carries:
   - **Violence and abuse:**
     - homicide, assault, and sexual assault;
-    - domestic violence and coercive control under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*), hate crime, and stalking and harassment, including online;
+    - domestic violence and coercive control under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control), hate crime, and stalking and harassment, including online;
     - abuse and neglect of any sentient, including those in another's care; and
     - human trafficking, forced labor, the exploitation of children, and sentients who go missing and are not found.
   - **Preventable deaths:**
@@ -140,7 +140,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 - **The public:** any sentient may report through the route in §5 (*Public Incident Reporting*).
 - **Public bodies and larger bodies:** a public body, and a system or Institution of Class C or higher, reports to the office the serious incidents, injuries, and near misses in the fields under *What it covers* that its own safety records show, on a published schedule. A missed report is logged as a defect for that body's certifier.
 - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
-- **Its own access:** it may obtain other information its duties need under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*).
+- **Its own access:** it may obtain other information its duties need under [Chapter Seven §3 Access to information](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 
 **How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder). An unchecked report is never published as an established fact.
 
@@ -151,7 +151,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 The office runs one public route for reporting incidents, injuries, near misses, and dangers:
 
-- **Open to every sentient:** the route is free, accessible in the ways [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*What Makes a Body Independent*) requires, and open to anyone who saw, suffered, or caused an incident.
+- **Open to every sentient:** the route is free, accessible in the ways [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) requires, and open to anyone who saw, suffered, or caused an incident.
 - **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
 - **Not used against the reporter:** a report of a sentient's own mistake or near miss is never used to punish that sentient, unless it shows a deliberate act meant to harm others.
 - **Answer:** the office tells each reporter who asks how the report was recorded and whether it was referred.
@@ -163,7 +163,7 @@ The office runs one public route for reporting incidents, injuries, near misses,
 
 **How the office protects reports:**
 
-- **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*), for no longer than the published retention schedule allows.
+- **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §3 Information handling and privacy](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), for no longer than the published retention schedule allows.
 - **Totals by default:** the Public Risk Office, forums, certifiers, and other bodies receive data in totals that identify no sentient.
 
 **When a safety record identifies a sentient:**
@@ -220,7 +220,7 @@ The office works with each of the other bodies as follows:
 
 - **The Public Risk Office:**
   - The Public Safety Office gives the Public Risk Office the data it needs for findings and reviews. It sends totals unless §6 (*Protecting and Sharing Safety Data*) allows more.
-  - If new data suggests that a risk covered by a practice license or practice clearance has changed, the Public Safety Office sends it to the Public Risk Office at once. This allows early reopening under [Subcore 11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*Reviewed regularly*).
+  - If new data suggests that a risk covered by a practice license or practice clearance has changed, the Public Safety Office sends it to the Public Risk Office at once. This allows early reopening under [Subcore 11-A §4.5 Reviewed regularly](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
   - The Public Risk Office's past warnings may be scored against the Public Safety Office's outcome data.
 - **The Public Information Office:** it may use this office's published safety statistics. Neither office passes the other identifiable data.
 - **Research requests:** where its data show deaths or serious harm that may be preventable, including clusters that may have environmental triggers such as polluted air or water, toxic substances, heat, or noise, the office may publish a **research request**:
@@ -240,12 +240,12 @@ The office works with each of the other bodies as follows:
 
 **Records:**
 
-- **Public trail:** the office keeps its methods, report forms, release rules, release log, referrals, and reasons for material decisions open to the public, subject to [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*).
+- **Public trail:** the office keeps its methods, report forms, release rules, release log, referrals, and reasons for material decisions open to the public, subject to [Chapter Seven §3 Information handling and privacy](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 - **Yearly report:** it reports each year on the reports received, the statistics published, the referrals made and their outcomes, the bodies that failed to report, data releases under §6 (*Protecting and Sharing Safety Data*), and the results of independent audits.
 
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A body named in a statistic, and any sentient affected by a safety record or a release, may challenge it there. A challenge goes to a forum that is not the office and has no stake in the act challenged. A successful challenge leads to a published correction, and the original stays visible beside it.
+**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 Audit and challenge](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). A body named in a statistic, and any sentient affected by a safety record or a release, may challenge it there. A challenge goes to a forum that is not the office and has no stake in the act challenged. A successful challenge leads to a published correction, and the original stays visible beside it.
 
-**Scaling:** a small adopter may share or use a Public Safety Office under [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections, its separation from the other offices under §3 (*Independence and Placement*), or a sentient's route to challenge.
+**Scaling:** a small adopter may share or use a Public Safety Office under [Chapter Seven §3 Scaling](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), without reducing its protections, its separation from the other offices under §3 (*Independence and Placement*), or a sentient's route to challenge.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control

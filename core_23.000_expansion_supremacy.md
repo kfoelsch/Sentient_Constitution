@@ -71,7 +71,7 @@ Chapter Twenty-Three is the constitutional owner of **how this Constitution fits
 
 The chapter leaves:
 
-- the tests for whether a change is valid (Substantive Test 1 and Procedural Tests 2 to 4) to Chapters [Twenty-Eight](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) and [Twenty-Nine](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity); and
+- the tests for whether a change is valid (Substantive Test 1 and Procedural Tests 2 to 4) to [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) and [Chapter Twenty-Two Amendment, Ratification, and Procedural Validity](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity); and
 - the incorporation bridge, custody, and operative effect of adopted text to [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge).
 
 

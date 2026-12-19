@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **transparency and audit** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **transparency and audit** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -355,9 +355,9 @@ See **Anti-Segmentation Principle**.
 - Canonical owner: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Information handling and privacy*).
 - Cluster component: none.
 - Read with:
-  - [Subcore 7-D](../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*),
-  - [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), and
-  - [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*).
+  - [Subcore 7-D Public Information Office](../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office),
+  - [Subcore 7-E Public Risk Office](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), and
+  - [Subcore 7-F Public Safety Office](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
 
 </details>
 
@@ -397,10 +397,10 @@ See **Anti-Segmentation Principle**.
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - Downstream:
-  - [Subcore 4-B §6](../subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) (*Type O Baseline for Class A/B/C Systems and Institutions*);
+  - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](../subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions);
   - [Subcore 4-C §5 Type O (open, public oversight baseline disclosure data)](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) (*typing and O/E/G relationship*);
   - [Subcore 8-B §4.4](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
-  - [Subcore 8-F §3](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*), [Subcore 8-F §3.2](../subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*Transparency and Auditability of the System Certification Record*), and [Subcore 8-F §5](../subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (*Challenging a certification*);
+  - [Subcore 8-F §3](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*), [Subcore 8-F §3.2](../subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*Transparency and Auditability of the System Certification Record*), and [Subcore 8-F §5 Challenging a certification](../subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification);
   - [Subcore 9-F §3.2 Transparency and Auditability of the Institutional Certification Record](../subcore_09.060_institutional_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-institutional-certification-record); and
   - [Subcore 20-A — Governance Disclosure](../subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure) (*Governance Disclosure Report*).
 - Read with:

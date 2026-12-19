@@ -42,7 +42,7 @@ Chapter Thirteen is the constitutional owner of the **final standing effect** fo
 The chapter leaves:
 
 - the decision order to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows);
-- how contribution and violation results are reached to Chapters [Seventeen](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) and [Eighteen](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks); and
+- how contribution and violation results are reached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) and [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks); and
 - day-to-day staffing, funding, backlog, and succession rules to adopted implementation text.
 
 
@@ -150,13 +150,13 @@ This subsection sets out who may see gated-pathway effects, what a gatekeeper ma
 
 **Exceptions and public display:**
 
-- **Bounded exceptions:** Only the following proceedings may view cross-pathway records, under recusal rules and [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) clocks, strictly for that proceeding:
+- **Bounded exceptions:** Only the following proceedings may view cross-pathway records, under recusal rules and [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) clocks, strictly for that proceeding:
   - [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review;
   - [§5.4 Anti-Evasion and Look-through Authority](#54-anti-evasion-and-look-through-authority) look-through; and
-  - protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*).
+  - protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control).
 
-  Survivor location, contact details, and protective-proceeding details remain sealed under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*). [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) cross-references between linked Standing Records remain; they are record links, not a composite.
+  Survivor location, contact details, and protective-proceeding details remain sealed under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors). [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) cross-references between linked Standing Records remain; they are record links, not a composite.
 - **Public LEQU display:** Violation Axis and Contribution Axis slots are not published as a general attribute of a sentient. They appear in the Standing Record, in forum proceedings, in the disclosure to the gated-pathway gatekeeper where the slot is a lawful input to that gated pathway, and, for a violation at slot 5 or higher, in a public notice about that event under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings).
 
 <a id="32-plain-statement-of-effect-and-burden"></a>
@@ -305,9 +305,9 @@ Archival is not deletion. [Evidence Preservation](definitions/transparency_and_a
 
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
-*In plain terms: standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.*
+*In plain terms: standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.*
 
-Consequences under this chapter only count if real institutions can carry them out. This applies [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) to standing effects, including the redress that goes with them.
+Consequences under this chapter only count if real institutions can carry them out. This applies [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) to standing effects, including the redress that goes with them.
 
 - **What a Remedy System is:** a [Remedy System](definitions/accountability_and_redress.md#remedy-system) is lasting, working capacity, not a remedy that exists only on paper. It must be able to:
   - let sentients challenge a standing effect and receive their cases;
@@ -357,7 +357,7 @@ The full rules are in [Subcore 13-A — §4 Remedy-System Durability and Parity]
 - **High-impact systems:** child protection, environmental enforcement, benefits administration, detention oversight, public-health response, and comparable systems have remedy systems able to take in, preserve, review, and enforce on time.
 - **Clear roles:** timing follows [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), Technical Forums set capacity and measurement standards without commanding remedy systems, and the primary-stakes forum family answers for performance.
 - **Hollow capacity is a violation:** designed backlog, inaccessible intake, chronic underfunding, dependence on one fragile office, chronic milestone failure, and under-appointment of the benches named in the subcore text violate this rule where they foreseeably nullify challenge or remedy.
-- **Public baseline and coordination office:** the [Subcore 7-L](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*Public Remedy and Restoration Office*) administers post-order remedy delivery, restitution escrow, reassessment intake and completion verification, and public parity reporting as the public baseline and fallback alongside domain-specific remedy systems — without adjudicating cases, lifting locks on its own, or exercising coercive force.
+- **Public baseline and coordination office:** the [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery, restitution escrow, reassessment intake and completion verification, and public parity reporting as the public baseline and fallback alongside domain-specific remedy systems — without adjudicating cases, lifting locks on its own, or exercising coercive force.
 - <a id="52-remedy-parity-funding-minimum"></a>**Remedy-parity funding minimum:** for each system class, capacity funded for remedy, restoration, and reassessment is no less than capacity funded for locks, enforcement, and safeguards on the same class; the ratio is published, a departure is reasoned and shown not to delay remedy, and a starting reserve is held when lock machinery is first stood up.
 
 <a id="53-cross-jurisdiction-continuity"></a>

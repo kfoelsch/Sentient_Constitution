@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-F**. Until 2026-11-22 its text was part of Chapter Twenty-Seven §6.2 (*Records, Gates, and Method Neutrality*) and §6.3 (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-F**. Until 2026-11-22 its text was part of Chapter Twenty-Seven §6.2 (*Records, Gates, and Method Neutrality*) and §6.3 (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 >
 > **Upstream:** [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 > **Downstream:** the Chapter Three definitions under [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice); [CI-4.205 §1 Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-1-stakeholder-oversight-notification-and-binding-governance-pathway-integrity) for institutional publication, and [CI-6.205 §6 System and Institutional Charter Contents, Review, and Formation Template](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) for the Charter Pointer field.
@@ -191,9 +191,9 @@ Binding collective choice is read with rules held elsewhere:
 
 **Other chapters:** related matters are settled elsewhere:
 
-- **Adoption and amendment:** documents of **constitutional adoption** and amendment validity appear in [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (*Amendment, Ratification, and Procedural Validity*).
-- **External law:** **supremacy relative to external law**, **stricter external protections**, and disputes involving external tribunals appear in [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (*Expansion, Supremacy, and External Legal Orders*).
-- **Non-regression:** **non-regression** substantive limits appear in [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*).
+- **Adoption and amendment:** documents of **constitutional adoption** and amendment validity appear in [Chapter Twenty-Two Amendment, Ratification, and Procedural Validity](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity).
+- **External law:** **supremacy relative to external law**, **stricter external protections**, and disputes involving external tribunals appear in [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders).
+- **Non-regression:** **non-regression** substantive limits appear in [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity).
 
 ---
 

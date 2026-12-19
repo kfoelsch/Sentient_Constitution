@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Eighteen**, *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), the limits on every assembly (§9), members' pay (§10), and foreign affairs, treaties, and diplomatic service (§11). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
 >
-> - **Attached subcore file:** [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review.
+> - **Attached subcore file:** [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review.
 >
 > **Upstream:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md) (Chapter Seventeen)
 > **Next:** [core_19.000_enforcement.md](core_19.000_enforcement.md)
@@ -28,7 +28,7 @@
   - [§9](#9-limits-on-every-assembly);
   - [§10](#10-members-pay);
   - [§11](#11-foreign-affairs-treaties-and-diplomatic-service).
-- Attached subcore: [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*).
+- Attached subcore: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
 - Downstream: [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1) (*forum review of emergency measures*); adopted implementation text that names an adopter's assemblies, tiers, and published tier matters.
 </details>
 
@@ -43,7 +43,7 @@ Chapter Eighteen is the constitutional owner of **what an assembly of a polity d
 
 **Purpose:** Chapter Eighteen sets the role, powers, procedure, and limits of the assemblies through which a polity adopter exercises governing authority.
 
-**Role:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
+**Role:** [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
 **Chapter scope:** The chapter applies to every assembly that holds governing authority for a polity adopter, whatever its selection method. Where the adopter uses the tiered reference design of [CI-20.205 §8 Reference Design: Tiered Assemblies](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-8-reference-design-tiered-assemblies), the tier rules of section 4 apply as written. An adopter with another structure applies them to its own levels of government. The chapter covers:
 
@@ -90,7 +90,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 
 - **Makes general rules:** enacts binding general rules that implement, and never narrow, this Constitution.
 - **Sets tax policy:** decides the tier's tax policy by general rule: what is taxed, at what rates, and with what exemptions and credits, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). No tax is levied except by an assembly's general rule, and each tier taxes only within its matters under section 4. Every tax meets [Subcore 18-A — Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation): the tests of a fair and simple tax, the barred tax designs, the enforcement limits, and the rights of those who owe tax.
-- **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+- **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
 - **Chooses and oversees the executive:** chooses the tier's executive under section 6, questions it, holds inquiries, and may remove it.
 - **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
 - **Declares, confirms, and revokes emergencies:** under section 8.
@@ -216,7 +216,7 @@ This section adds typed emergencies to the discipline every emergency already ca
 
 Every assembly is bound by these limits:
 
-- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four and by [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*).
+- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four and by [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity).
 - **No self-extension:** an assembly may not extend its own term or the terms of its members.
 - **No pay rise for itself:** members' pay follows section 10. A change to it takes effect only for the next term of the seats it covers.
 - **Reviewable:** any assembly act may be challenged in a forum for inconsistency with this Constitution.
@@ -237,11 +237,11 @@ Every member of an assembly, elected or drawn by lot, is paid by formula, not by
 
 A member's pay has three parts:
 
-- **Cash part:** at least the wage earned at the sixty-sixth percentile of wage earners in the area the assembly serves, as published by the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*). This floor applies to the cash part alone, before the bond part is counted.
+- **Cash part:** at least the wage earned at the sixty-sixth percentile of wage earners in the area the assembly serves, as published by the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). This floor applies to the cash part alone, before the bond part is counted.
 - **Bond part:** public bonds of the tier the assembly serves, with a face value equal to the cash part.
 - **Outcome part:** an amount equal to one quarter of the cash part, held back and paid after the member leaves office under §10.3 (*The Outcome Part*).
 
-The Public Information Office's figures are verified by the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), and the pay is paid by the [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+The Public Information Office's figures are verified by the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), and the pay is paid by the [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
 
 <a id="102-the-bond-part"></a>
 #### 10.2 The Bond Part
@@ -250,7 +250,7 @@ The bonds a member receives as pay are held on these terms:
 
 - **Ordinary bonds:** they pay a fixed amount and are not protected against inflation, at the interest rate of comparable public bonds when issued.
 - **Locked:** they cannot be sold, transferred, or pledged as security until the **bond lock period** has passed, which is ten years from the day the member leaves office. On a member's death they pass to the heirs on the same terms.
-- **No hedging:** neither the member nor anyone in the member's household may sell short, insure, or otherwise offset the value of the polity's debt. Doing so is a violation, answered for under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
+- **No hedging:** neither the member nor anyone in the member's household may sell short, insure, or otherwise offset the value of the polity's debt. Doing so is a violation, answered for under [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
 - **No better treatment:** if the polity's debt is restructured or not paid in full, members' bonds bear at least the same loss as every other holder's, never less.
 - **A permitted stake:** holding these bonds is not a conflict of interest under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Any other holding of the polity's debt by a member is governed by that sub-Article as usual.
 
@@ -278,8 +278,8 @@ A member who holds the polity's debt could favor creditors over everyone else: h
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§4 Dividing Work Between Tiers](#4-dividing-work-between-tiers); [§5 How Assemblies Decide](#5-how-assemblies-decide); [§6 Executives](#6-executives).
-- Downstream: [Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) (*Public Consular and Treaty Office*).
-- Read with: [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (*Expansion, Supremacy, and External Legal Orders*); [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*); [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
+- Downstream: [Subcore 7-O Public Consular and Treaty Office](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office).
+- Read with: [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders); [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do); [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 
 </details>
 
@@ -299,7 +299,7 @@ The national executive conducts foreign policy and diplomatic negotiations, subj
 - **Influence and conflict disclosure:** diplomatic officials and negotiators are covered by:
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
-  - the public register of [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
+  - the public register of [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 
 <a id="112-treaties-and-international-agreements"></a>
 #### 11.2 Treaties and International Agreements
@@ -307,10 +307,10 @@ The national executive conducts foreign policy and diplomatic negotiations, subj
 No treaty or binding international agreement binds the polity unless it meets all of the following:
 
 - **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) for independent review.
-- **Pre-ratification evaluation:** before the national assembly votes, the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do)) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (*Expansion, Supremacy, and External Legal Orders*).
+- **Pre-ratification evaluation:** before the national assembly votes, the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do)) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders).
 - **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
 - **Public registration:** every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)).
-- **Rights Floor preserved:** no treaty or executive agreement may narrow the Chapter Four Rights Floor or bypass [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*). Where an external obligation conflicts with this Constitution, [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) governs.
+- **Rights Floor preserved:** no treaty or executive agreement may narrow the Chapter Four Rights Floor or bypass [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity). Where an external obligation conflicts with this Constitution, [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) governs.
 
 <a id="113-consular-protection-abroad"></a>
 #### 11.3 Consular Protection Abroad

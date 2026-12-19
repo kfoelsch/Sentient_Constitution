@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-D**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.4–12.9. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-D**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.4–12.9. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
@@ -29,7 +29,7 @@
 
 **Purpose:** **Subcore 4-D** defines the six types that are restricted or non-accessible by default and sets their access and handling duties.
 
-**Role:** [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) places these types in the *restricted by default* and *non-accessible by default* bands and sets the shared band rules; this Subcore states each type's content, its privacy homes, and its duties. It is the systems-layer rulebook for the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster for these types.
+**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) places these types in the *restricted by default* and *non-accessible by default* bands and sets the shared band rules; this Subcore states each type's content, its privacy homes, and its duties. It is the systems-layer rulebook for the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster for these types.
 
 **Subcore scope:** Every system and institution that holds **Type F**, **Type H**, **Type I**, **Type K**, **Type N**, or **Type S** data, including such content found inside open or audit-accessible material.
 
@@ -179,7 +179,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
   - **system-level identifiers** linking actions to an identified or reasonably identifiable sentient
   - **persistent pseudonyms** when they function as identity in a health or wellbeing context
 - **Authorship and participation:**
-  - **authorship, ownership, and action-attribution** records, including the authorship and chain-of-title content of grant records for **Type U** and **Type T** works ([Subcore 4-E §8.4](subcore_04.050_data_types_creative_works_and_grants.md#84-the-grant-record) (*The Grant Record*))
+  - **authorship, ownership, and action-attribution** records, including the authorship and chain-of-title content of grant records for **Type U** and **Type T** works ([Subcore 4-E §8.4 The Grant Record](subcore_04.050_data_types_creative_works_and_grants.md#84-the-grant-record))
   - **identity-sensitive participation and consent** records — where the official record itself establishes, verifies, or binds to a sentient’s identity
 - **Health and financial information:**
   - **personal health, clinical, wellness, and genomic** records when they identify a sentient, including allergy, dietary, and medication profiles
@@ -219,7 +219,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [Subcore 4-B §7.1](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability) (*Identity self-ownership and recoverability*).
+- Topic routing (mandatory read-with): [Subcore 4-B §7.1 Identity self-ownership and recoverability](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability).
 - Topic routing (mandatory read-with): [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
 - Read with: [§7 Type N](#7-type-n-neurocognitive-and-internal-data); **Article VII-A** (*Self-Ownership of Body*); **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*); **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
 
@@ -267,7 +267,7 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [Subcore 4-B §7.1](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability) (*Identity self-ownership and recoverability*).
+- Topic routing (mandatory read-with): [Subcore 4-B §7.1 Identity self-ownership and recoverability](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability).
 - Topic routing (mandatory read-with): [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands* — open and restricted by default; protective storage and key custody; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
 - Read with: [Subcore 4-B §4.1 Reclassification and lifecycle governance](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance); [§5 Type I](#5-type-i-personal-data); [§8 Type S](#8-type-s-safety-security-and-restricted-investigation-data).
 
@@ -430,7 +430,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [Su
   - subject them to periodic revalidation under **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*)
   - automatically review for **release**, **partial disclosure**, or **summary disclosure**
   - if revalidation does **not** occur within the defined time bound, restriction **expires automatically** and the data must be retyped and released under the expiry rule below
-- on expiration or invalidation of justification, retype each component of the data by what it still reveals or enables, under [Subcore 4-A §3](subcore_04.010_data_types.md#3-determination-of-classification) (*Determination of Classification*). Then:
+- on expiration or invalidation of justification, retype each component of the data by what it still reveals or enables, under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification). Then:
   - **Type S-only components** (where **Type S** was the only restriction basis): reclassify to the appropriate domain, such as **Type O**, **Type E**, or **Type G**. Disclose them, or a sufficiently informative **Type O** summary where public-baseline release applies, including:
     - **Data and restriction:**
       - **nature** of the restricted data

@@ -4,7 +4,7 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-One**: substantive non-regression and substantive amendment validity (Substantive Test 1). **Chapter Twenty-Two** is in [`core_22.000_amendment_ratification.md`](core_22.000_amendment_ratification.md). **Chapter Twenty-Three** is in [`core_23.000_expansion_supremacy.md`](core_23.000_expansion_supremacy.md). Amendment validity must preserve both [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity** — and must not hollow the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) below [material stake](core_00.000_preamble.md#material-stake) requirements. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
-> **Attached subcore file:** [Subcore 21-A](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations) (*Non-Regression Determinations*) holds the trade-off rule, who decides, replacements, corrections, protective steps, and owner routing.
+> **Attached subcore file:** [Subcore 21-A Non-Regression Determinations](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations) holds the trade-off rule, who decides, replacements, corrections, protective steps, and owner routing.
 
 </details>
 
@@ -38,7 +38,7 @@
   - [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000)procedural validity, ratification, amendment requirements, and referral of serious bad-faith conduct.
   - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (23.000)expansion and supremacy;
 - Read with: [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) non-operative walkthrough for **Chapters Sixteen through Twenty-One** on constitutional change and incorporation.
-- Attached subcore: [Subcore 21-A](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations) (*Non-Regression Determinations*).
+- Attached subcore: [Subcore 21-A Non-Regression Determinations](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations).
 </details>
 
 <br>
@@ -60,7 +60,7 @@ Chapter Twenty-One is the constitutional owner of **substantive non-regression a
 - the non-regression floor (**section 3**);
 - Substantive Test 1 (**section 4**);
 - the anti-evasion clause (**section 5**); and
-- the validity-protection controls the chapter may impose (**section 6**) and the owner non-relocation rule (**section 7**), with the detail of sections 3, 4, 6, and 7 in [Subcore 21-A](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations) (*Non-Regression Determinations*).
+- the validity-protection controls the chapter may impose (**section 6**) and the owner non-relocation rule (**section 7**), with the detail of sections 3, 4, 6, and 7 in [Subcore 21-A Non-Regression Determinations](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations).
 
 The chapter leaves:
 
@@ -193,7 +193,7 @@ Repackaging a regressive change as any of the following does not fix invalidity:
 
 Invalidity remains where substantive constitutional effect is materially equivalent.
 
-Serious bad-faith conduct in amendment or adoption is referred under [Chapter Twenty-Two §11](core_22.000_amendment_ratification.md#11-invalid-change-handling-and-remediation-continuity) (*Invalid-Change Handling and Remediation Continuity*), not handled here.
+Serious bad-faith conduct in amendment or adoption is referred under [Chapter Twenty-Two §11 Invalid-Change Handling and Remediation Continuity](core_22.000_amendment_ratification.md#11-invalid-change-handling-and-remediation-continuity), not handled here.
 
 <a id="6-layer-scope"></a>
 <a id="6-protective-steps-while-a-change-is-in-doubt"></a>

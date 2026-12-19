@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **efficiency, capacity, and dependency** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **efficiency, capacity, and dependency** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -34,7 +34,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - Cluster component: none.
 - Read with:
   - [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Money*), and
-  - [Subcore 20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*).
+  - [Subcore 20-G Public Function Handover](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
 
 </details>
 

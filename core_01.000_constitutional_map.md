@@ -480,7 +480,7 @@ Chapters **Twenty through Twenty-Four** (*Governance, Change, and Incorporation*
 
 Each summary below states what the chapter owns and what it produces.
 
-[Chapter Eighteen](core_18.000_assemblies.md#chapter-eighteen-assemblies) (*Assemblies*) follows the forum chapters in reading order but belongs with governance: Chapter Twenty says how governing authority is authorized, and Chapter Eighteen says what an assembly does with it.
+[Chapter Eighteen Assemblies](core_18.000_assemblies.md#chapter-eighteen-assemblies) follows the forum chapters in reading order but belongs with governance: [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized, and Chapter Eighteen Assemblies says what an assembly does with it.
 
 **[Chapter Eighteen — Assemblies](core_18.000_assemblies.md#chapter-eighteen-assemblies)**
 

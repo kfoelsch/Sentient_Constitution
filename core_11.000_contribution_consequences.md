@@ -27,7 +27,13 @@ Chapter Eleven is the constitutional owner of **contribution consequences**: the
 
 **Purpose:** Chapter Eleven decides the effect, if any, of verified contribution at Question 3. It does so in two steps: recency and currentness, then competency bars and clearances for gated pathways that are not locked (**section 3**).
 
-**Role:** The chapter is one of four that together own Question 3, with Chapters [Subcore 10-F — Sixteen](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), [Eighteen](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), and [Nineteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement):
+**Role:** The chapter is one of four that together own Question 3. The other three are:
+
+- [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows);
+- [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks);
+- [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
+
+Within that group, this chapter works as follows:
 
 - It decides from the contribution Standing Record only.
 - It takes the decision order from **Chapter Ten section 4.4** (*Processing Order*). The contribution track and the violation track do not wait for each other.

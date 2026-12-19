@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **accountability and redress** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **accountability and redress** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -127,7 +127,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="adjudication-and-dispute-resolution-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - deny access when [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) (*Foundational Rights*) or binding documents require it;
+    - deny access when [Chapter Four Foundational Rights](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) or binding documents require it;
     - capture forum decision power to prevent meaningful review;
     - materially exceed **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) tier windows without a lawful extension; or
     - use delay instead of deciding the merits.
@@ -277,7 +277,7 @@ This file is the constitutional owner of definitions on **accountability and red
         - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction)); or
         - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement)); and
       - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
-    - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Nineteen](../core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*), and takes effect from its stated or final date unless paused by a [Freeze](accountability_and_redress.md#defa-s112-freeze).
+    - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Nineteen Enforcement](../core_19.000_enforcement.md#chapter-nineteen-enforcement), and takes effect from its stated or final date unless paused by a [Freeze](accountability_and_redress.md#defa-s112-freeze).
     - **Not a defense:** Filing a challenge, appeal, or secondary review does not suspend a binding order without a forum-ordered [Freeze](accountability_and_redress.md#defa-s112-freeze), and a missing enforcement-body assignment does not excuse compliance in the meantime.
   - **Out of scope:** advisory opinions, non-binding recommendations, informal requests, or purely internal case-management notes that do not direct a sentient, system, or institution to act or stop acting.
 <a id="binding-order-a"></a>
@@ -640,7 +640,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - later audit.
 
-    Procedural emergency controls remain in [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
+    Procedural emergency controls remain in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="force-majeure-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -682,7 +682,7 @@ This file is the constitutional owner of definitions on **accountability and red
     **Primary assessment:** Apply [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) using verified Standing Records:
     - **Standing limb:** check against locks, any applicable Interim Hold, competency requirements, and disclosed conflicts;
     - **Authenticity limb:** check from control, interests and rewards, conduct, and protected voice; and
-    - **Observed operation:** [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification) (*Institutional Alignment Certification*) tests the published statement against observed operation.
+    - **Observed operation:** [Chapter Nine Institutional Alignment Certification](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification) tests the published statement against observed operation.
 <a id="formation-check-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to accept an unsupported attestation, use protected belief or association as a finding, treat the Formation Check as a gate on forming or operating an institution, or label the Formation Check complete when the published evidence does not support it.
@@ -862,7 +862,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*numeric Violation Axis slot assignment from verified impact*),
   - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
   - [CF-16.425](../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and
-  - [Subcore 12-C](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
+  - [Subcore 12-C Consequence Orders and Dissolution](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
 
 </details>
 
@@ -885,7 +885,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Case management:** coordination, sequencing, or other procedural housekeeping — including [Freezes](accountability_and_redress.md#defa-s112-freeze).
   - **How a Merits Determination relates to Violation Axis slots and anti-constitutional-misconduct designations:**
     - **Violation Axis slot (impact measurement):** assigning a numeric Violation Axis slot (1–9) under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) measures verified impact; it does not replace the forum's authority to decide the merits.
-    - **Anti-constitutional-misconduct designation (slots 7–9):** [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*) decides only whether a qualifying slot 7, 8, or 9 Standing Record carries that anti-constitutional-misconduct designation.
+    - **Anti-constitutional-misconduct designation (slots 7–9):** [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) decides only whether a qualifying slot 7, 8, or 9 Standing Record carries that anti-constitutional-misconduct designation.
     - **Boundary:** neither step replaces ordinary forum authority to decide the merits, and neither is merely a procedural or routing order.
   - **Out of scope:** procedural housekeeping, routing, scheduling, monitoring, evidence preservation, or a [Freeze](accountability_and_redress.md#defa-s112-freeze) — none of which settle liability, entitlement, validity, mandate, remedy, or a comparable rights-affecting disposition.
 <a id="merits-determination-a"></a>
@@ -1269,7 +1269,7 @@ This file is the constitutional owner of definitions on **accountability and red
     **Primary assessment:** The lead forum weighs conduct since notice and fit to the cause; the assigned technical and institutional components supply capacity, governance, and incentive evidence within their roles. Verify authority, skill, resources, dependencies, schedule, and proof independently; state the finding on the [System Certification Record](system_certification.md#defc-s82-system-certification-record) or [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record).
 <a id="remediation-readiness-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to let a subject determine its own readiness, condition certification on a plan not found ready, defer the readiness check beyond the bounded process, or use readiness to replace the denial or revocation outcomes required by [Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (*System Alignment Certification*) or [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification) (*Institutional Alignment Certification*).
+  - **Primary failure:** It is non-compliant to let a subject determine its own readiness, condition certification on a plan not found ready, defer the readiness check beyond the bounded process, or use readiness to replace the denial or revocation outcomes required by [Chapter Eight System Alignment Certification](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine Institutional Alignment Certification](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification).
 
 ---
 

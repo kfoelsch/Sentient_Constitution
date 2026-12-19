@@ -75,8 +75,8 @@ If a backup restores a failed service, the interruption may end before anyone kn
 The Operating Party must open and carry through the analysis required by [§4 Mandatory and Discretionary Triggers](#4-mandatory-and-discretionary-triggers) for:
 
 - every public Institution, whatever its institution class;
-- every private Institution of Class C, B, or A under [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items) (*Institution Class and Evaluation Items*); and
-- every System of Class C, B, or A under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*).
+- every private Institution of Class C, B, or A under [Subcore 9-A Institution Class and Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items); and
+- every System of Class C, B, or A under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 
 A lower monitoring class for a process does not reduce this duty. Each covered Operating Party remains responsible for its part of a shared or contracted operation. One coordinated analysis may satisfy overlapping duties if it covers every affected operation and preserves each independent review, deadline, and right to challenge.
 
@@ -171,7 +171,7 @@ The evaluator reconstructs the sequence of events, hears affected sentients and 
 
 *In plain terms: whoever made, ran, or approved what failed cannot lead the inquiry into why it failed. Only the smallest operations, Class P and L, may choose their own lead, and even they lose that choice when the failure is serious. From Class C up, every analysis is led from outside the body, by a lead an independent office assigns by lot.*
 
-**Lead evaluator:** every analysis has one lead evaluator, named before the analysis begins. The lead's role, qualifications, and a signed declaration of conflicts are published, and the declaration is updated if anything in it changes. Who names the lead depends on the class of the System or Institution under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*) or [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items) (*Institution Class and Evaluation Items*):
+**Lead evaluator:** every analysis has one lead evaluator, named before the analysis begins. The lead's role, qualifications, and a signed declaration of conflicts are published, and the declaration is updated if anything in it changes. Who names the lead depends on the class of the System or Institution under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) or [Subcore 9-A Institution Class and Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items):
 
 - **Class C and above:** the lead is always independent and is assigned as this section sets out below. The Operating Party never names it; and
 - **Class P and L:** the Operating Party may name an unconflicted lead from within its own Material Control Line, unless one of the conditions below requires an independent lead.
@@ -192,9 +192,9 @@ A conflicted sentient may still give evidence and help reconstruct events.
 - **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation);
 - **No one unconflicted inside:** no unconflicted lead is available within the Operating Party;
 - **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted; or
-- **Spot check:** the [Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*) draws the analysis by lot in its published sample of at least one in ten of the other Class P and L analyses opened per year. So that every analysis can be drawn, the Operating Party notifies the office when it opens one, before it names a lead.
+- **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws the analysis by lot in its published sample of at least one in ten of the other Class P and L analyses opened per year. So that every analysis can be drawn, the Operating Party notifies the office when it opens one, before it names a lead.
 
-**How an independent lead is chosen:** whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
+**How an independent lead is chosen:** whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
 
 - **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*);
 - **Is paid at arm's length:** is paid by the office at its published rate. The Operating Party repays the office's cost and may not withhold or vary it because of the findings; and
@@ -230,9 +230,9 @@ The Operating Party must document a corrective and preventive action plan and ca
 - **Serious harm:** it addresses a cause of serious harm under §7 (*Independence and Conflicts of Interest*);
 - **Replacement:** it replaces a correction that failed;
 - **Ordered or challenged:** a forum ordered it, or upheld a challenge to it; or
-- **Spot check:** the [Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*) draws it by lot in its published sample of at least one in ten of the other Class P and L corrections closed per year.
+- **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws it by lot in its published sample of at least one in ten of the other Class P and L corrections closed per year.
 
-**Who audits:** the auditor is drawn by lot from the roster under [Subcore 7-T §4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). The auditor is never the lead who recommended the correction, and never a sentient conflicted under §7 (*Independence and Conflicts of Interest*). At Class A and B, the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) also verifies the figures the verdict rests on. The Operating Party repays the cost through the office, as it does for an independent lead.
+**Who audits:** the auditor is drawn by lot from the roster under [Subcore 7-T §4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). The auditor is never the lead who recommended the correction, and never a sentient conflicted under §7 (*Independence and Conflicts of Interest*). At Class A and B, the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) also verifies the figures the verdict rests on. The Operating Party repays the cost through the office, as it does for an independent lead.
 
 **What the auditor checks:**
 

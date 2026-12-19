@@ -138,8 +138,8 @@ def scan_text_detailed(
                     key = audit_baseline.make_key(rel, snippet, seen)
                     msg = (
                         f"{rel}:{lineno}: SUBCORE-CITE-02: bare subcore link [{m.group(1)}] into {fname} "
-                        f"is missing its title: put the title in the link text ('[{label} Title](...)') "
-                        f"or in a following '(*Title*)' gloss"
+                        f"is missing its title: put the title in the link text ('[{label} Title](...)'; "
+                        f"CITE-TITLE-IN-LINK-01)"
                     )
                     title_findings.append((key, snippet, msg))
                 continue

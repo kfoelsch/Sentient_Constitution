@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **forums and routing** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **forums and routing** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -575,7 +575,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A forum's or forum family's authority to hear a matter, decide it, and issue [binding orders](accountability_and_redress.md#defa-s14-binding-order) and interim orders, as [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*Standards, Routing, and Forum Cases*) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
+    - **Covers:** A forum's or forum family's authority to hear a matter, decide it, and issue [binding orders](accountability_and_redress.md#defa-s14-binding-order) and interim orders, as [Chapter Sixteen Standards, Routing, and Forum Cases](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
       - assigned by this Constitution and the forum rules adopted under it, never self-declared by the forum and never conferred by a party's filing, consent, or choice of forum;
       - limited to the matter and the relief the assignment covers; and
       - separate from skill, capacity, and independence, which are measured elsewhere. Having one does not create, remove, or stand in for another.

@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Subcore 19-A, which replaced Chapter Twenty-Six, keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
-> **Downstream:** [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
+> **Downstream:** [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
 
 </details>
 
@@ -21,7 +21,7 @@ Subcore 19-B is the constitutional owner of the **full procedure of special enfo
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*).
+- Upstream: [Subcore 19-A Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement).
 - Read with: [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
 
 </details>
@@ -133,7 +133,7 @@ A seizure respects the claims of others, profits no one who carries it out, and 
 Two further rules govern assets that are hidden or moved, and assets held by institutions.
 
 - **Hidden and moved assets:** look-through and anti-evasion steps follow [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) and [Chapter Nineteen §6 Refusal, Stalling, and Evasion](core_19.000_enforcement.md#6-refusal-stalling-and-evasion).
-- **Institutions:** for institutional sanctions, [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) applies, read with this section.
+- **Institutions:** for institutional sanctions, [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) applies, read with this section.
 
 <a id="4-potential-violence-and-force"></a>
 ### 4. Potential Violence and Force
@@ -312,7 +312,7 @@ The evaluator must apply [Subcore 2-B — Root-Cause Analysis and Corrective Act
     The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
 - **Conducting the evaluation:**
   - **Lead evaluator:** the ERO under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) leads each evaluation and brings its own case findings and evidence to it. Where the ERO's own reviews are among the failures being evaluated, or the ERO is otherwise implicated or conflicted, an independent substitute leads under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
-  - **Independence:** the lead evaluator must be independent of the body being evaluated, as required by [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging*).
+  - **Independence:** the lead evaluator must be independent of the body being evaluated, as required by [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
   - **Methods:** apply both [§5.1 Statistical Process Control](#51-statistical-process-control) and [§5.2 Training Evaluation](#52-training-evaluation) in every evaluation.
 - **Findings and follow-up:**
   - **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.

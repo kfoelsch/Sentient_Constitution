@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in the former Chapter Nineteen, now Chapter Thirteen: §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Thirteen keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in the former Chapter Nineteen, now Chapter Thirteen: §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Thirteen keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), which keeps the final standing effect, anti-aggregation, the plain statement of effect, public notice, restoration, and the other enforcement-realism rules whole, and one line for each guarantee in this file.
 > **Downstream:** [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); [CS-4.320 §9](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls) (*Cross-jurisdiction execution and anti-evasion controls*).
@@ -19,8 +19,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*Final Standing Effect, Restoration, and Enforcement*).
-- Read with: [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail) (*Special Locks in Detail*).
+- Upstream: [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
+- Read with: [Subcore 12-A Special Locks in Detail](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 
 </details>
 
@@ -35,7 +35,7 @@ Subcore 13-A is the constitutional owner of two sets of detail that Chapter Thir
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*Final Standing Effect, Restoration, and Enforcement*).
+- Upstream: [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
 - Read with: [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
 
 </details>

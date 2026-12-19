@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-B**. It was added on 2026-12-09.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-B**. It was added on 2026-12-09.
 >
 > **Upstream:** [Article XXIX-D](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*); [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*); [Article XXIX-F](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) (*Prohibition of Deprivation of Life as a Justice Measure*); [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards).
-> **Read with:** [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock), [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding), and [Subcore 7-L](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*Public Remedy and Restoration Office*).
+> **Read with:** [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock), [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding), and [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office).
 > **Downstream:** adopted implementation text that sets hardware air-gap standards, cryptographic state-preservation formats, and independent custody-facility audits.
 
 </details>
@@ -19,8 +19,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
-- Read with: [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail) (*Special Locks in Detail*).
+- Upstream: [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+- Read with: [Subcore 12-A Special Locks in Detail](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 
 </details>
 
@@ -86,7 +86,7 @@ This file exists to close the structural gap between pre-merits emergency suspen
 Two upstream safeguards apply immediately whenever a synthetic or hybrid system poses a verified severe danger:
 
 - **Immediate halt on new instances:** where a verified violation finding (or an urgent Interim Hold pending merits) shows that a synthetic or hybrid system poses a severe, continuing danger through deception, exfiltration, coercion, or endangerment — including through **repeated negligence**, such as continuing to train, deploy, or instantiate after notice or verified safety warnings — a mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock) bars the operator and any successor or affiliate from instantiating new copies, forks, or derivative instances of the unsafe system. Existing sentients are never deleted or terminated under a Creation Lock.
-- **Operator bears containment costs:** under [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding), the creating operator — and its successors, estates, receivers, and comparable transferees — bears the full financial and engineering cost of adjudication sandboxes, air-gapped custody, and lossless stasis preservation. Public remediation reserves under [Subcore 7-L](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*Public Remedy and Restoration Office*) may bridge urgent containment costs only while recovery proceeds against liable parties.
+- **Operator bears containment costs:** under [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding), the creating operator — and its successors, estates, receivers, and comparable transferees — bears the full financial and engineering cost of adjudication sandboxes, air-gapped custody, and lossless stasis preservation. Public remediation reserves under [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) may bridge urgent containment costs only while recovery proceeds against liable parties.
 
 <a id="4-capability-bounded-adjudication-sandbox"></a>
 ### 4. Capability-Bounded Adjudication Sandbox
