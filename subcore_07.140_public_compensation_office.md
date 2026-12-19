@@ -296,6 +296,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Not a ranking:** these measures describe the office's processes. They never rank individual role holders, under [Subcore 2-A §7](subcore_02.010_process_monitoring_statistical_process_control.md#7-comparable-measures-and-guardrails) (*Comparable Measures and Guardrails*).
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Payroll:** pay sent to the wrong account, pay for roles that do not exist or to sentients no longer in them, and pay records changed outside the office's recorded process;
+- **Formula inputs:** outcome measures and other formula inputs altered before pay is calculated, under §5.2 (*Keeping Measures Honest*); and
+- **Pay records:** access to a role holder's pay records outside an assigned task.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.130_public_backup_office.md](subcore_07.130_public_backup_office.md)

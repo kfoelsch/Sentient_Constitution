@@ -403,6 +403,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Reconciliation:** mismatches found between the records of different bodies, and time to resolve them.
 - **Publication:** time from receipt to publication, and privacy incidents.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Private details:** publication of, or access outside an assigned task to, a sentient's private contact details or anything a protected-identity route shields, under §8 (*Privacy and What It Keeps*);
+- **Register altered:** register entries and flags changed outside the office's recorded process, under §5 (*The Influence Register*); and
+- **Essential Records:** physical backups of the major-influencer record that are missing, lost, seized, or do not match the register, under §7.2 (*The Major-Influencer Record*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.080_public_tax_office.md](subcore_07.080_public_tax_office.md)

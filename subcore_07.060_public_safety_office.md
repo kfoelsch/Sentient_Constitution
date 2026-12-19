@@ -269,6 +269,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Its statistics serve others:** the safety statistics it publishes under §7 (*Safety Statistics*) are among the data other bodies use for their own monitoring under Subcore 2-A.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Identifiable reports:** access to or release of identifiable reports outside the published rules of §6 (*Protecting and Sharing Safety Data*), and releases not logged;
+- **Reporting route:** times the public incident-reporting route was unavailable, and reports lost or altered in it, under §5 (*Public Incident Reporting*); and
+- **Safety data:** safety data changed outside the office's recorded process.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.050_public_risk_office.md](subcore_07.050_public_risk_office.md)

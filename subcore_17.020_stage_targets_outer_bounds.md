@@ -161,6 +161,14 @@ Each forum family applies [Subcore 2-A — Process Monitoring and Statistical Pr
 
 **Reporting:** how results are reported stays in **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
 
+**Security incidents:** each forum family also watches these incidents, counting near misses beside incidents:
+
+- **Case records:** access to sealed or restricted case records outside an assigned task, and case records altered or lost, under §4 (*Restricted-Evidence Timing*);
+- **Draws:** panel draws that were altered, predicted in advance, or not published, under [CF-16.410](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*); and
+- **Panels, parties, and witnesses:** threats to or improper contact with panel members, and exposure of the identity or location of a protected party or witness.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_17.010_shared_technical_standards.md](subcore_17.010_shared_technical_standards.md)

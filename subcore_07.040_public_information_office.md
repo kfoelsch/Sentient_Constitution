@@ -304,9 +304,16 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Revisions:** how often published figures are corrected, and by how much.
 - **Release timeliness:** figures published late against their published calendar.
 - **Census coverage:** estimated undercount and overcount, by place and by group.
-- **Data protection:** incidents that exposed or could have exposed identifiable data.
 
 **Methods kept apart:** the office applies to its own figures the same statistical methods it publishes for others, and does not certify its own monitoring.
+
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Identifiable data:** access to or release of identifiable data collected for statistics or the census outside an assigned task, under §5 (*Information Handling and Privacy*);
+- **Published figures:** published figures, and the data behind them, changed outside the office's recorded revision process; and
+- **Figures seen early:** figures seen or released before their scheduled release.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 
 ---
 

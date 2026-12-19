@@ -324,6 +324,14 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Survivor privacy:** measures about survivors are published only as non-identifying totals.
 
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Escrow and payments:** restitution and bridge funds paid to the wrong recipient, in the wrong amount, or without a recorded order, and escrow accounts that do not reconcile, under §4 (*Post-Order Remedy Execution and Restitution Administration*);
+- **Survivors' locations:** exposure of a survivor's location or contact details, under *Survivor-safe delivery* in §4 (*Post-Order Remedy Execution and Restitution Administration*); and
+- **Completion records:** completion and re-entry records changed outside the office's recorded process, under §5 (*Restoration, Reassessment Intake, and Staged Re-Entry Administration*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
 ---
 
 **Previous file:** [subcore_07.110_public_creation_and_invention_office.md](subcore_07.110_public_creation_and_invention_office.md)
