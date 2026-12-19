@@ -333,11 +333,13 @@ This file is the constitutional owner of definitions on **adoption and transitio
 </details>
 <br>
 
-*In plain terms: Adoption Transition gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
+*In plain terms: **Adoption Transition gate criteria** are the tests for deciding when to take the next step in the shift to new constitutional institutions, systems, and processes. The adopter publishes the tests before the phase begins. An independent reviewer must verify that the tests have been met before the adopter moves to the next phase or expands the scope of the transition.*
+
+*A single institution may introduce many systems and processes in stages. For example, a new office may be ready to move case files into a new case management system. That alone doesn’t show that the office has trained staff and a working process for hearing appeals.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before an [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate) opens. Each criterion states:
+    - **Covers:** the measurable conditions for moving to the next phase or expanding the scope of adoption. The plan publishes them before the phase begins. Verified evidence must show that they are met before an [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate) opens. Each criterion states:
       - **the test:** what is measured and the threshold; and
       - **responsibility:** who owns the criterion and who verifies it independently.
     - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
@@ -362,7 +364,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 
     **Secondary assessment:** alongside the primary assessment, test whether:
-    - the criteria are strict enough for the class and stake of what is moving; and
+    - the criteria are strict enough for the class of each system and for what is at stake as institutions take on new responsibilities or change their systems and processes; and
     - any waiver was approved independently and paired with time-bounded compensating controls.
 <a id="adoption-transition-gate-criteria-c"></a>
 - **What must hold**
