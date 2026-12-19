@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-E is the constitutional owner of the **Public Risk Register**, **public risk warnings**, **risk referrals**, and the **risk finding** on which a practice license or practice clearance may be required under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*).
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -20,7 +22,7 @@
 
 **Purpose:** The Public Risk Office makes sure that material risks to others are seen, assessed honestly, and brought before the bodies that can act on them early enough to matter, as [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) requires.
 
-**Role:** Subcore 7-E is the constitutional owner of the **Public Risk Register**, **public risk warnings**, **risk referrals**, and the **risk finding** on which a practice license or practice clearance may be required under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*). Where it sits:
+**Role:** Where it sits:
 
 - [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) states how every actor engages risk. Each actor still assesses its own risks, as [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority) and its own governing text require. This office watches from outside and does not take over that duty.
 - [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep the shared standards for measuring risk and decide technical questions. The office applies those standards and refers questions to those forums. It does not set standards or decide.
@@ -96,6 +98,7 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 **Who sits:**
 
 - **Competency gate:** the gate covers risk assessment and its methods, safety engineering, health and epidemiology, ecology, finance and systemic risk, and the security of digital systems, so that no single field sets the office's view of risk.
+- **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Seats and terms:** members serve one **stewardship term**, eight years, not renewable, and staggered, the same term as the Public Stewardship Office under [Subcore 7-C §3 Independence and Placement](subcore_07.030_public_stewardship_office.md#3-independence-and-placement). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed, no one has reason to seek favor for it.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose risk the office is assessing. *Market-moving information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies in full, because a warning can move prices.
 - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose risk a decision-maker assessed during their term.

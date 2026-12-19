@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 7-A is the constitutional owner of **electoral administration**: the electorate roll, the running of elections and referendums, the count, the selection-funding register, and the public draws.
+
 ---
 
 
@@ -33,7 +35,7 @@
 
 **Purpose:** Subcore 7-A makes sure that every sentient entitled to vote can vote, that no one votes who is not entitled or votes twice, and that every result, and every public draw, can be checked by anyone.
 
-**Role:** Subcore 7-A is the constitutional owner of **electoral administration**: the electorate roll, the running of elections and referendums, the count, the selection-funding register, and the public draws. Where it sits:
+**Role:** Where it sits:
 
 - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
 - [Chapter Eighteen](core_18.000_assemblies.md#chapter-eighteen-assemblies) and [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.

@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-P is the constitutional owner of the **public asset-condition register**, the **pre-permitted shovel-ready project shelf**, the **Countercyclical Infrastructure Reserve**, and the **formula-driven countercyclical spending throttle**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Infrastructure Office maintains public physical infrastructure through a steady maintenance and project-readiness baseline and an automatic countercyclical spending engine, spending more when the economy has verified slack and banking reserves when the economy is running hot.
 
-**Role:** Subcore 7-P is the constitutional owner of the **public asset-condition register**, the **pre-permitted shovel-ready project shelf**, the **Countercyclical Infrastructure Reserve**, and the **formula-driven countercyclical spending throttle**. Where it sits:
+**Role:** Where it sits:
 
 - **The duties it serves:**
   - [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) preserves durable shared infrastructure as an instrumental good;

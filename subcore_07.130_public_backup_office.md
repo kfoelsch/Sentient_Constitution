@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-training program**, and the **public handover register**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Backup Office keeps general reserve capacity for public institutions, so that a public function keeps running when the institution that holds it cannot, as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) requires, and runs cross-training open to any sentient who meets its entry bar.
 
-**Role:** Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-training program**, and the **public handover register**. Where it sits:
+**Role:** Where it sits:
 
 - **Handovers:** [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) sets when work is handed over and on what terms. This office is a step in every handover line and keeps the register of handovers.
 - **Institutions' own reserves:** each institution keeps its own substitutes and emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster). This office comes after them and does not replace them.

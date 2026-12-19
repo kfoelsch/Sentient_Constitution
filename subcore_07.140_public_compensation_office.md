@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-N is the constitutional owner of the **public pay schedule**, the **outcome reward designs** behind it, and the **deferred reward accounts**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Compensation Office sets the pay and rewards of public roles by published formula, so that they follow long-term outcomes and performance as [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*) requires, and so that pay can never be used to steer what a public institution finds or decides.
 
-**Role:** Subcore 7-N is the constitutional owner of the **public pay schedule**, the **outcome reward designs** behind it, and the **deferred reward accounts**. Where it sits:
+**Role:** Where it sits:
 
 - **The duties it serves:** [Chapter Two §19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement) says what incentives must and must not do. This office applies those duties to the pay of public roles.
 - **The floor beneath it:** the [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) standard of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) holds for every public role, whatever this office's formulas say.

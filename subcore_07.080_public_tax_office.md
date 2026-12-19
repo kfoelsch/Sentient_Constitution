@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal forecasts**, and the **fiscal brake**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Tax Office makes sure that public revenue is collected fairly and forecast honestly, that the commitments this Constitution protects are paid first, and that public debt stays low enough to leave room to borrow in a crisis.
 
-**Role:** Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal forecasts**, and the **fiscal brake**. Where it sits:
+**Role:** Where it sits:
 
 - **The revenue office:** it is the revenue office of [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation), and assesses and collects the taxes the assembly enacts. It works under:
   - the separate seats of Subcore 18-A §7.5 (*Separate Seats*); and

@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-G is the constitutional owner of **verified figures** and of the **audit of last resort**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Audit Office makes sure that the figures this Constitution attaches consequences to are true, so that no body can start, stop, or avoid a duty by misstating its own numbers.
 
-**Role:** Subcore 7-G is the constitutional owner of **verified figures** and of the **audit of last resort**. Where it sits:
+**Role:** Where it sits:
 
 - **Verifying, not measuring:** each body still measures and publishes its own figures. This office checks the ones that trigger consequences. The [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) measures constitutional results across society.
 - **The auditor of last resort:** where a rule calls for an independent audit and no other qualified auditor is available, or every other one is conflicted or captured, this office audits.

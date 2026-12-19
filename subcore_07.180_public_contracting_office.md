@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-R is the constitutional owner of **open public bidding rules**, the **public contractor beneficial-ownership and past-performance ledger**, and **standard outcome-based performance incentive templates** for public contracts.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Contracting Office protects public purchasing from capture, bid-rigging, low-ball change-order gaming, and vendor lock-in by running open competitive bidding, maintaining a public beneficial-ownership and past-performance ledger, and publishing standard outcome-based contract incentive templates.
 
-**Role:** Subcore 7-R is the constitutional owner of **open public bidding rules**, the **public contractor beneficial-ownership and past-performance ledger**, and **standard outcome-based performance incentive templates** for public contracts. Where it sits:
+**Role:** Where it sits:
 
 - **The duties it serves:**
   - [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) flags procurement capture as a core integrity trigger;

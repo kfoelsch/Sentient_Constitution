@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 7-J is the constitutional owner of **independent public research evaluation**, **public replication and adversarial-review commissioning**, and **the public replication, null-result, and correction registry**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -30,7 +32,7 @@
 
 **Purpose:** The Public Research Evaluation Office gives sentients, public bodies, and forums independent, transparent evaluations of scientific and empirical claims relied on for public decisions, safety, or governance. It also makes sure that high-impact claims are independently replicated, adversarially reviewed, and tracked through corrections without prestige gatekeeping.
 
-**Role:** Subcore 7-J is the constitutional owner of **independent public research evaluation**, **public replication and adversarial-review commissioning**, and **the public replication, null-result, and correction registry**. Where it sits:
+**Role:** Where it sits:
 
 - **What it does:**
   - **Evaluates, never gatekeeps:** it evaluates external claims and commissions replications. Under [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), anyone remains free to publish without prior approval, and competing independent evaluations are encouraged.

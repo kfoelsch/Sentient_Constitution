@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 7-D is the constitutional owner of **public constitutional measurement**, **official statistics**, the **confidence ladder**, and the **Office of the Census**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
@@ -29,7 +31,7 @@
 
 **Purpose:** The Public Information Office measures whether real-world outcomes reflect this Constitution’s principles and gives sentients and public bodies reliable, accessible evidence for public and private decision-making, with uncertainty, limitations, and gaps visible.
 
-**Role:** The Public Information Office is the Constitution’s **primary public measurer of constitutional results**. It maps evidence of real-world outcomes to the principles they serve and to the measurement categories in the [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview). Subcore 7-D is the constitutional owner of this office’s **public constitutional measurement**, **official statistics**, **confidence ladder**, and **Office of the Census**. Where it sits:
+**Role:** The Public Information Office is the Constitution’s **primary public measurer of constitutional results**. It maps evidence of real-world outcomes to the principles they serve and to the measurement categories in the [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview). Where it sits:
 
 - **Rules it applies:**
   - [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another body’s specific measurement duties.
