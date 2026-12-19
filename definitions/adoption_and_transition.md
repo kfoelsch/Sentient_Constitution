@@ -179,28 +179,36 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - [**CI-4.275**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); and
   - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
 - Read with:
-  - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter),
-  - [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), and
-  - [Go-Live](system_certification.md#defc-i18-go-live).
+  - **Transition and handover:**
+    - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition)
+    - [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter)
+  - **Checkpoints and launch:**
+    - [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [Go-Live](system_certification.md#defc-i18-go-live)
 - Distinguish: the Adoption Transition Record is not the document by which a body adopts this Constitution (the adoption document) and not the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states the settled arrangements after the transition ends.
 
 </details>
 
 <br>
 
-*In plain terms: the **Adoption Transition Record** is the published, running record of an adopter's [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition): the phased plan, the gates passed and not passed, the Rights-Floor attainment ledger, who is accountable, the interim authority and its limits, and any off-ramp or re-baselining. It also carries, marked provisional, the lookup entries the Adoption Charter later settles. When the adopter reaches steady state the Adoption Charter takes over and the Adoption Transition Record is closed and archived with its history intact.*
+*In plain terms: the **Adoption Transition Record** is the adopter’s published account of how the [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition) is going. A single institution may have many Adoption Transition gates as it introduces new systems and processes. For each institution, you can see which gates it has passed and which it still needs to pass. You can also tell whether a step is waiting for review or has already been reviewed and fallen short.*
+
+*The Adoption Transition Record also shows the phased plan, progress toward each Rights Floor, who is accountable, the limits on interim authority, and any off-ramp or re-baselining. It marks some entries as provisional until the Adoption Charter settles them. When the adopter reaches steady state, the Adoption Charter takes over and the Adoption Transition Record is closed and archived with its history intact.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** The published document in which an adopter keeps the record of its [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition) from the day its adopting document takes effect until its steady-state phase begins. It holds:
-      - the phased plan and its [Adoption Transition gate criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), with each gate's result and the verified evidence it rested on;
-      - the Rights-Floor attainment ledger: each starting measure, open attainment gap, and dated path;
-      - the accountable Adoption Transition owners and review bodies;
-      - interim authority, its limits, and each reauthorization or re-baselining;
-      - failure off-ramps taken; and
-      - the provisional entries that the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) will settle, each marked provisional: the [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment), the Standing-Record custodian and the contact for a [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check), and each [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) extended.
+      - **Plan and progress:**
+        - the phased plan and its [Adoption Transition gate criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria);
+        - for each institution, the [Adoption Transition gates](adoption_and_transition.md#defo-i1-adoption-transition-gate) it has passed and those it still needs to pass, including any that have yet to be reviewed;
+        - each Adoption Transition gate decision, its result, and the verified evidence behind it; and
+        - the Rights-Floor attainment ledger, with each starting measure, open attainment gap, and dated path.
+      - **Responsibility and authority:**
+        - the accountable Adoption Transition owners and review bodies;
+        - interim authority, its limits, and each reauthorization or re-baselining; and
+        - failure off-ramps taken.
+      - **Provisional entries:** Until the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) settles them, the Adoption Transition Record marks these entries as provisional: the [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment), the Standing-Record custodian and the contact for a [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check), and each [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) extended.
 
       At the final gate the provisional entries are confirmed or replaced in the Adoption Charter, and the Adoption Transition Record is closed and archived.
     - **Rule:** Publish the adopter’s record of the transition from the date its adopting document takes effect.
@@ -217,10 +225,11 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. the Adoption Transition Record is published and kept current from the day the adopting document took effect, with each gate's result and evidence recorded;
-    2. the ledger shows each Rights-Floor starting measure, open attainment gap, and dated path, and interim authority shrinks over time on recorded reauthorizations;
-    3. provisional entries are marked provisional, and none is presented as settled; and
-    4. at the final gate the provisional entries were confirmed or replaced in the Adoption Charter, the Adoption Transition Record was closed and archived, and no period passed in which no published document told others how to reach the adopter's custodian.
+    1. the Adoption Transition Record is published and kept current from the day the adopting document took effect;
+    2. a reader can identify which Adoption Transition gates each institution has passed, which it still needs to pass, and the result and verified evidence for each decision;
+    3. the ledger shows each Rights-Floor starting measure, open attainment gap, and dated path, and interim authority shrinks over time on recorded reauthorizations;
+    4. provisional entries are marked provisional, and none is presented as settled; and
+    5. at the final gate the provisional entries were confirmed or replaced in the Adoption Charter, the Adoption Transition Record was closed and archived, and no period passed in which no published document told others how to reach the adopter's custodian.
 <a id="adoption-transition-record-c"></a>
 - **What must hold**
   - **Primary failure:**
