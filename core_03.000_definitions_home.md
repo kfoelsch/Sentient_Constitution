@@ -369,6 +369,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Collective Organization](definitions/collective_choice_and_association.md#defp-s23-collective-organization)
 - [Combatant / Non-Combatant Distinction](definitions/force_and_coercion.md#defa43-combatant--non-combatant-distinction)
 - [Commercial Compliance](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- [Communication Confidence](definitions/truth_and_publication.md#defo29-communication-confidence)
 - [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony)
 - [Competency Bar](definitions/standing.md#defa32-competency-bar)
 - [Competency Clearance](definitions/standing.md#defa33-competency-clearance)
