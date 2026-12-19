@@ -1226,6 +1226,9 @@
     "gate-qualified-audit": {
       "scope": "corpus"
     },
+    "section-split-audit": {
+      "scope": "corpus"
+    },
     "criterion-named-audit": {
       "scope": "corpus"
     },

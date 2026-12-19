@@ -152,7 +152,7 @@ The office runs one open public bidding platform serving all public institutions
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-C §8.4 Basic Research](subcore_07.030_public_stewardship_office.md#84-basic-research) (*New teams and institutions*).
+- Read with: [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) (*New teams and institutions*).
 
 </details>
 
@@ -164,7 +164,7 @@ The office maintains one cross-agency **Contractor Performance and Ownership Led
 
 - **Measured cost and quality history:** for every completed or active material public contract, the ledger publishes original bid price versus final cost, schedule adherence, independent durability and defect inspection results, warranty claims, and safety compliance.
 - **Beneficial ownership and anti-phoenixing:** drawing on the beneficial-ownership and controlling-entity disclosure required in every Institutional Charter under [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds), every material bidder must keep its beneficial owners, controlling entities, and key project principals current in the ledger. Past cost and quality scores follow those beneficial owners and principals across legal entities so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
-- **New-entrant fairness:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references. Where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Subcore 7-C §8.4 Basic Research](subcore_07.030_public_stewardship_office.md#84-basic-research) (*New teams and institutions*).
+- **New-entrant fairness:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references. Where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) (*New teams and institutions*).
 - **Right to respond and challenge:** before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §9 (*Records, Audit, and Challenge*).
 
 <a id="6-performance-incentives-and-change-order-discipline"></a>

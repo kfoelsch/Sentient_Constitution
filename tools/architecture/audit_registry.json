@@ -356,6 +356,16 @@
       "run": "auto",
       "writes": false
     },
+    "section-split-audit": {
+      "category": "layout",
+      "run": "auto",
+      "writes": false
+    },
+    "section-split-audit-list": {
+      "category": "layout",
+      "run": "never",
+      "writes": false
+    },
     "subarticle-gloss-audit": {
       "category": "layout",
       "run": "auto",
@@ -939,6 +949,11 @@
       "writes": false
     },
     "section-bullet-lead-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "section-split-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false
