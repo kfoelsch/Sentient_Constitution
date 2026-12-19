@@ -261,7 +261,7 @@ Every body named to carry out binding orders under §4 (*Who Carries Out Binding
 
 - **Procedure:** [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control);
 - **Special Enforcement Office:** [Subcore 19-A §3.5.3](subcore_19.010_special_enforcement.md#353-statistical-process-control-and-independent-checks) (*Statistical Process Control and Independent Checks*); and
-- **Domestic Enforcement Office:** [Subcore 19-C §5.3.3](subcore_19.030_domestic_violence_and_coercive_control.md#533-statistical-process-control-and-correction) (*Statistical Process Control and Correction*).
+- **Domestic Enforcement Office:** [Subcore 19-C §6.3](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction) (*Statistical Process Control and Correction*).
 
 ---
 

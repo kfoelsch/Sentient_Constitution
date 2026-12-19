@@ -165,7 +165,7 @@ Protection data includes anything that could reveal a request, identify a sentie
 
 Each holder must protect the contents of a communication and the traces it leaves.
 
-- **Insider access:** restrict access to unconflicted staff who need it for an assigned task. Log who viewed, changed, exported, or shared the data and why. Protect those logs, review unusual access, and withdraw permissions when the task ends. Apply [Subcore 19-C §6 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#6-enforcement-personnel-as-subjects-of-allegations) whenever enforcement personnel are implicated.
+- **Insider access:** restrict access to unconflicted staff who need it for an assigned task. Log who viewed, changed, exported, or shared the data and why. Protect those logs, review unusual access, and withdraw permissions when the task ends. Apply [Subcore 19-C §7 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#7-enforcement-personnel-as-subjects-of-allegations) whenever enforcement personnel are implicated.
 - **Safe handoffs:** before sharing, verify the recipient, their authority, and the safety of the delivery channel. Send only what the task requires. Confirm receipt securely. The recipient must maintain the same safeguards and apply them to any further transfer.
 - **Copies and disposal:** collect only what is necessary. Preserve evidence and all data that the applicable retention rules require the holder to keep. Securely remove unnecessary copies when lawful. Restoring a backup must never restore unsafe access, contact settings, or disclosures.
 
@@ -256,7 +256,7 @@ Each responsible body must examine the effects of its practices on participants 
 - **Training:** train personnel for their roles and check in practice whether they can offer safe participation, protect communications, and respond to exposure.
 - **Occupational trauma:** assess cumulative exposure among responders, investigators, caregivers, and forum personnel. Provide confidential support, supervision, and workload adjustments where needed to reduce harm.
 - **Institutional retraumatization:** review complaints, near misses, and voluntary feedback for avoidable harm caused by procedures, including repeated interviews, unsafe contact, and forced confrontation. Correct the causes and check whether the changes work.
-- **Incident review:** each protection service evaluates exposures and near misses under the safeguards in [Subcore 19-C §5.3 Ongoing Evaluation of Domestic Enforcement](subcore_19.030_domestic_violence_and_coercive_control.md#53-ongoing-evaluation-of-domestic-enforcement). Outside domestic cases the responsible service keeps the evaluation and sends no case files to the DEO. Independent review duties remain in force.
+- **Incident review:** each protection service evaluates exposures and near misses under the safeguards in [Subcore 19-C §6 Ongoing Evaluation of Domestic Enforcement](subcore_19.030_domestic_violence_and_coercive_control.md#6-ongoing-evaluation-of-domestic-enforcement). Outside domestic cases the responsible service keeps the evaluation and sends no case files to the DEO. Independent review duties remain in force.
 
 ---
 

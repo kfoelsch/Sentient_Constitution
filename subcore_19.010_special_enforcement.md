@@ -260,9 +260,9 @@ The SEO examines the risks specific to each step it took.
 
 ##### 3.5.3 Statistical Process Control and Independent Checks
 
-The SEO must apply the same rules for comparable measures, missing outcomes, control charts, and corrective action as [Subcore 19-C §5.3.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#533-statistical-process-control-and-correction). Compare like activities, such as injuries per use of force and erroneous freezes per freeze, separately.
+The SEO must apply the same rules for comparable measures, missing outcomes, control charts, and corrective action as [Subcore 19-C §6.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction). Compare like activities, such as injuries per use of force and erroneous freezes per freeze, separately.
 
-The SEO must follow [Subcore 19-C §5.3.4 Safe Follow-Up and Independent Checks](subcore_19.030_domestic_violence_and_coercive_control.md#534-safe-follow-up-and-independent-checks) for its own cases. It sends its methods and non-identifying totals directly to the Public Safety Office and documents how it resolves discrepancies. Neither enforcement office gains access to the other's case files.
+The SEO must follow [Subcore 19-C §6.4 Safe Follow-Up and Independent Checks](subcore_19.030_domestic_violence_and_coercive_control.md#64-safe-follow-up-and-independent-checks) for its own cases. It sends its methods and non-identifying totals directly to the Public Safety Office and documents how it resolves discrepancies. Neither enforcement office gains access to the other's case files.
 
 <a id="4-money-assets-and-seizure"></a>
 ### 4. Money, Assets, and Seizure
@@ -339,7 +339,7 @@ This section governs any use or threat of physical force, and any carrying out o
 Each adopter must provide an **Enforcement Review Office (ERO)** within the independent investigative service under the Integrity or independent assurance line. Adopters may share a qualified service if it meets the same safeguards for each of them.
 
 - **Independence:** the ERO sits outside the enforcement body's Material Control Line and is separate from charging authorities and the forum deciding the case. If the ERO is implicated or conflicted, an independent substitute takes over under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
-- **Case review:** the ERO reviews every use or threat of force. It investigates every death during enforcement and any death or serious bodily injury caused by enforcement. It also investigates complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement. Its duties extend to allegations under [Subcore 19-C §6 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#6-enforcement-personnel-as-subjects-of-allegations), including conduct outside official duties.
+- **Case review:** the ERO reviews every use or threat of force. It investigates every death during enforcement and any death or serious bodily injury caused by enforcement. It also investigates complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement. Its duties extend to allegations under [Subcore 19-C §7 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#7-enforcement-personnel-as-subjects-of-allegations), including conduct outside official duties.
 - **Authority:** the ERO preserves and examines evidence and reports what it found to the appropriate forum. It cannot impose sanctions or decide whether a violation occurred. The issuing forum keeps its own review duties under [§3.3 Checks and Care](#33-checks-and-care).
 - **Prevention:** the ERO publishes findings with privacy protections and refers recurring failures for [§6 Root-Cause Evaluation](#6-root-cause-evaluation).
 

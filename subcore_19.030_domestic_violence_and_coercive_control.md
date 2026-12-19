@@ -166,7 +166,7 @@ The Domestic Enforcement Office (DEO), its external backup, and every holder of 
 
 - <a id="441-safe-communication-and-account-recovery"></a>**Safe communication and account recovery:** agree on a safe contact method under [Subcore 19-E §4 Safe Contact and Communication](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#4-safe-contact-and-communication). The DEO may offer temporary devices, including disguised devices, under [Subcore 19-E §5 Secure Devices and Account Recovery](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#5-secure-devices-and-account-recovery).
 - <a id="442-access-disclosure-and-retention"></a>**Access, disclosure, and retention:** apply [Subcore 19-E §6 Data Classification, Privacy, and Confidentiality](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#6-data-classification-privacy-and-confidentiality) and [Subcore 19-E §7 Access, Disclosure, and Retention](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#7-access-disclosure-and-retention) to all protection data.
-- <a id="443-response-to-suspected-exposure"></a>**Response to suspected exposure:** follow [Subcore 19-E §9 Response to Suspected Exposure](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#9-response-to-suspected-exposure) and include incidents and near misses in [§5.3 Ongoing Evaluation of Domestic Enforcement](#53-ongoing-evaluation-of-domestic-enforcement).
+- <a id="443-response-to-suspected-exposure"></a>**Response to suspected exposure:** follow [Subcore 19-E §9 Response to Suspected Exposure](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#9-response-to-suspected-exposure) and include incidents and near misses in [§6 Ongoing Evaluation of Domestic Enforcement](#6-ongoing-evaluation-of-domestic-enforcement).
 
 ### 5. Enforcement, Escalation, and Institutional Routing
 <details>
@@ -197,11 +197,22 @@ Carrying out protective binding orders connects general enforcement, special enf
 - **Routing foreseeable violence to special enforcement:** Any enforcement step where physical violence is reasonably foreseeable routes to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*), applying de-escalation first, minimal trauma, and force only as a last resort.
 - **Coordinated institutional and survivor safeguards:** Institutional intake, crisis hotlines, shelter, and asymmetry review operate under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*), and broader survivor privacy, safety, and trauma-informed participation floors apply in full under [Subcore 19-D](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*).
 
-#### 5.3 Ongoing Evaluation of Domestic Enforcement
+### 6. Ongoing Evaluation of Domestic Enforcement
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement) (19.000 §9) and [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 19-A §3.5 Ongoing Evaluation of Special Enforcement](subcore_19.010_special_enforcement.md#35-ongoing-evaluation-of-special-enforcement) and [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation).
+
+</details>
+
+<br>
+
+*In plain terms: the domestic enforcement team keeps checking whether the sentients it helps end up safer, tracks its results over time, and fixes what goes wrong.*
 
 The Domestic Enforcement Office (DEO) must continually evaluate what happens to sentients during and after contact and whether its training and interventions improve safety. Evaluation starts with the first request or contact, including cases where help was delayed, declined, or never delivered. It continues across case closure without waiting for a complaint or a pattern of failure.
 
-##### 5.3.1 Safety and Wellbeing After Contact
+#### 6.1 Safety and Wellbeing After Contact
 
 The DEO examines outcomes for everyone it contacts, including sentients who sought help and those subject to protective orders.
 
@@ -210,7 +221,7 @@ The DEO examines outcomes for everyone it contacts, including sentients who soug
 - **Access and delay:** measure unanswered and abandoned requests, refusals, and time from request to safe contact, arrival of help, and actual protection. Identify where delays or failed transfers left a sentient exposed.
 - **Harm during intervention:** examine injuries, escalation, disrupted care, loss of housing, and other harms the response may have caused or worsened. Include confidentiality failures, unsafe messages, unauthorized access, and near misses, even when no physical injury followed.
 
-##### 5.3.2 Training and Enforcement Measures
+#### 6.2 Training and Enforcement Measures
 
 The DEO checks how personnel use their skills and whether each measure keeps sentients safe.
 
@@ -218,7 +229,7 @@ The DEO checks how personnel use their skills and whether each measure keeps sen
 - **Effect of each measure:** compare outcomes for similar starting risks and circumstances. Check whether escorts led to safe arrival, separation orders reduced further contact and violence, and support restored access to essentials. Explain where differences in risk, reporting, or available support limit conclusions about effectiveness.
 - **Unequal outcomes:** examine whether access, delays, harm, or benefits differ across groups and service areas, including for sentients who depend on others for care or communication. Examine cases involving enforcement personnel separately where confidentiality permits.
 
-##### 5.3.3 Statistical Process Control and Correction
+#### 6.3 Statistical Process Control and Correction
 
 The DEO compares results over time and checks whether changes address the causes of harm.
 
@@ -226,12 +237,12 @@ The DEO compares results over time and checks whether changes address the causes
 - **Variation over time:** use [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control) where data support it. Examine sustained harm even within control limits. Where events are rare or data are sparse, examine cases and near misses directly.
 - **Correction:** investigate adverse signals and persistent gaps, identify who will correct each cause and by when, and check whether improvement lasts or harm shifts elsewhere. Continue all required independent investigations and [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation) without waiting for a statistical signal.
 
-##### 5.3.4 Safe Follow-Up and Independent Checks
+#### 6.4 Safe Follow-Up and Independent Checks
 
 The DEO must follow [Subcore 19-E §10 Continuing Protection and Safe Follow-Up](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#10-continuing-protection-and-safe-follow-up) and [Subcore 19-E §11 Training, Evaluation, and Accountability](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#11-training-evaluation-and-accountability) throughout evaluation, including after services end.
 - **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them. The [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) retains its independent investigative duties.
 
-### 6. Enforcement Personnel as Subjects of Allegations
+### 7. Enforcement Personnel as Subjects of Allegations
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

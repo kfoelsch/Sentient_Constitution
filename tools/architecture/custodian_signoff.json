@@ -1,5 +1,5 @@
 {
-  "note": "Custodian sign-off ledger across core, subcore, implementation corpus, and support documents. All 35 core files (100%) are signed off on, plus signed-off subcore files. The custodian renewed sign-off for Subcore 19-C on 2026-12-17 in move 1949, covering moves 1946–1948. The custodian renewed sign-off for Subcore 19-A and Subcore 19-B on 2026-12-18 in move 1980, covering moves 1978–1979.",
+  "note": "Custodian sign-off ledger across core, subcore, implementation corpus, and support documents. All 35 core files (100%) are signed off on, plus signed-off subcore files. The custodian renewed sign-off for Subcore 19-C on 2026-12-17 in move 1949, covering moves 1946–1948, and again on 2026-12-18 in move 1982, covering move 1981. The custodian renewed sign-off for Subcore 19-A and Subcore 19-B on 2026-12-18 in move 1980, covering moves 1978–1979.",
   "signed_off": [
     "core_00.000_preamble.md",
     "core_01.000_constitutional_map.md",
