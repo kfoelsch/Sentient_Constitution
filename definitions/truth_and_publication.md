@@ -172,8 +172,9 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 - [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) — no knowing falsity or reckless disregard for accuracy, uncertainty, context, or interpretive limits;
 - [Protected Data and Internal-State Publication Constraint](truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) — do not publish restricted data or expose protected internal states;
-- [High-Impact and Systemic Harm Publication Constraint](truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint) — constrain publication that foreseeably enables targeted harm, coercion, harmful coordination, or cascading failure; and
-- [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance) — weigh the benefits of disclosure against the risk of exploitation, keep a usable route for good-faith researchers, and hold back detail that enables an exploit until the fix is complete.
+- [High-Impact and Systemic Harm Publication Constraint](truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint) — constrain publication that foreseeably enables targeted harm, coercion, harmful coordination, or cascading failure;
+- [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance) — weigh the benefits of disclosure against the risk of exploitation, keep a usable route for good-faith researchers, and hold back detail that enables an exploit until the fix is complete; and
+- [Communication Confidence](truth_and_publication.md#defo29-communication-confidence) — a duty to communicate an issue falls due once there is confidence in the information needed to communicate it accurately.
 
 ---
 
@@ -569,6 +570,43 @@ See **Anti-Segmentation Principle**.
   - **Tertiary failure:**
     - treating prices, odds, or market resolution sources as enough to decide what is true for rights, safety, or governance, where Chapter Two forbids that; or
     - refusing to correct course once [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) can reasonably be seen.
+
+---
+
+<a id="communication-confidence"></a>
+
+#### Def.O2.9 Communication Confidence
+
+*In plain terms: a duty to tell others about an issue falls due once you know enough to tell it accurately. You may not speak as fact before then, and you may not stall after then, or hold out for a certainty the issue will never allow.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the point at which a duty to communicate an issue, such as a weakness, a risk, a failure, or a finding, falls due: when the one who holds the duty has obtained confidence in the information needed to communicate the issue accurately.
+    - **Rule:**
+      - **accurate, not complete:** confidence means enough checked information to state what the issue is, what it could affect, what is being done about it, and what is still uncertain, without misleading. It does not need certainty or a finished investigation: what is uncertain is said to be uncertain, under [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
+      - **sought with diligence:** the one who holds the duty seeks that confidence with the care and speed the stakes call for, under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk), and records when it was reached;
+      - **then communicated:** once confidence is reached, the communication is made, and later facts are added as they are confirmed; and
+      - **fixed clocks control:** where another text sets a fixed time to communicate, that time controls, and what is known by then is communicated with its uncertainty stated.
+    - **Not a defense:** not having reached confidence is no defense where the holder did not seek it with diligence, or waited for more certainty than accurate communication needs.
+  - **Out of scope:** this entry does not govern:
+    - which details may be held back because they would help someone exploit a weakness, which is [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance); or
+    - whether something may be published at all, which the other members of the [Publication and High-Impact Communication](truth_and_publication.md#publication-and-high-impact-communication) sub-block govern.
+<a id="communication-confidence-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether those who rely on a system learned of an issue as soon as it could be told accurately, and whether what they were told was accurate about what was known and what was uncertain.
+
+    **Primary assessment:** compare, from the record of the issue:
+    - when the issue was found;
+    - when confidence was reached, and what that confidence rested on; and
+    - when the issue was communicated.
+  - **Secondary measure:** [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness).
+
+    **Secondary assessment:** judge whether the time taken to reach confidence fits the stakes, and whether any wait served accuracy rather than the advantage of the one who held the duty.
+<a id="communication-confidence-c"></a>
+- **What must hold**
+  - **Primary failure:** delaying a communication after confidence is reached, or putting off confidence by not seeking it with diligence or by waiting for certainty the issue does not allow.
+  - **Secondary failure:** communicating, before confidence is reached, as fact what has not been checked, in place of stating it as uncertain, which also fails [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor).
 
 ---
 

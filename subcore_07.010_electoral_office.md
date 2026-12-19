@@ -350,19 +350,39 @@ The office answers for its own accuracy, and its acts can be contested:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
-- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) and [§5.3 Checking the Result](#53-checking-the-result).
 
 </details>
 
 <br>
 
-*In plain terms: the office tracks its own mistakes over time — who was wrongly left off or put on the register, who could not vote easily, and where counts had to be corrected — so that it fixes causes, not just cases.*
+*In plain terms: the office tracks its own mistakes over time — who was wrongly left off or put on the register, who could not vote easily, and where counts had to be corrected — and every security incident that could compromise a vote, so that it fixes causes, not just cases.*
 
 The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
 
 - **Register accuracy:** eligible sentients wrongly left off the register and ineligible entries wrongly added, per thousand registrations, and how long each correction takes.
 - **Access to the vote:** sentients who could not vote, or faced long waits, unreachable sites, or inaccessible ballots, per election and place.
 - **Counts and draws:** discrepancies found on recount or audit of a count, and irregularities found in a public draw.
+
+**Security incidents that could compromise the vote:** the office also watches these incidents, per vote and per place, counting near misses beside incidents:
+
+- **Machines and ballots:**
+  - **Voting machines:** cryptographic hash checks that fail before polls open or after they close, network or wireless hardware found in a voting or counting machine, software that differs from the published and tested version, and broken tamper seals, under [§5.3 Checking the Result](#53-checking-the-result);
+  - **Custody:** gaps or breaks in the chain of custody of ballots, machines, and storage media, and numbers of ballots issued, cast, and counted that do not reconcile; and
+  - **Trail and tally:** differences between a machine count and its paper or other durable trail, and between the published ballot and tally data and the certified result.
+- **Roll, voters, and draws:**
+  - **The roll:** access to the roll outside an assigned task, changes to entries that rest on no fact about that sentient and no forum decision, and unexplained clusters of new entries, removals, or changes, under [§4 The Electorate Roll](#4-the-electorate-roll);
+  - **Double and false votes:** the same subject voting more than once, and votes cast in the name of a sentient who did not cast them;
+  - **Secrecy and free choice:** lapses in the secrecy of a vote, and reports of coercion, intimidation, or payment for votes, under [§5.1 Before and During the Vote](#51-before-and-during-the-vote); and
+  - **Draws:** a random source, seed, or pool for a public draw that was altered, predicted in advance, or not published, under [§7 Public Draws](#7-public-draws).
+
+**Every incident reviewed:** a compromised vote is a realistic catastrophic outcome under *Rare and catastrophic events* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires). So, whatever the monitoring class of the process:
+
+- **On its own:** the office reviews every incident and every serious near miss on its own, without waiting for a statistical signal;
+- **At least Class B methods:** it applies at least the Class B duties of that section to these measures; and
+- **No delay:** a review never delays or replaces the audit under §5.3 (*Checking the Result*) or a challenge under §8 (*Records, Accuracy, and Challenge*). An incident or signal does not by itself show that a result is wrong: that is decided under §8 (*Records, Accuracy, and Challenge*).
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 
 **Reported with its accuracy report:** these results are published with the report under §8 (*Records, Accuracy, and Challenge*).
 
