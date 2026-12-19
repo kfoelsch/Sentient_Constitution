@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **system certification** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **system certification** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -875,7 +875,7 @@ This file is the constitutional owner of definitions on **system certification**
   - [Subcore 8-B §6](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (S8-B §6) (*Rights-Floor non-substitution*);
   - [Subcore 8-D §3](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*forum process, supervisory sequence, and contestability chain*);
   - [Subcore 8-D §4](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (*outcomes, reopening, and non-evasion*); and
-  - [Subcore 8-F §6](../subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (*Standing-Record bridge*).
+  - [Subcore 8-F §6 Standing-Record bridge](../subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream: [Subcore 10-B — Standing Records and verified-input gate](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision and reopening*).
 - Read with:
@@ -1104,7 +1104,7 @@ This file is the constitutional owner of definitions on **system certification**
     - The System Data Types Record is **material audited information**: data that auditing processes require.
     - **Rule:** the System Data Types Record states:
       - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
-      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-B §7.3](../subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
+      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-B §7.3 Collection notice and deletion](../subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion) gives affected sentients;
                     - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**; and
                     - classification rationale for ambiguous or multi-type data.
                   - **Access and lifecycle controls:**

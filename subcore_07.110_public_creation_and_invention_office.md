@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-K**. It was added on 2026-12-08.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-K**. It was added on 2026-12-08.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
-> **Read with:** [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+> **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
 > **Downstream:** adopted implementation text that sets filing formats, prior-art search standards, and open-licensing fee tables; institutional local duties sit in [CI-4.265](corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure) (*Innovation reward, disclosure, and anti-enclosure*).
 
 </details>
@@ -41,7 +41,7 @@
     - **Functional works:** functional exclusion under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) requires full public disclosure and prior-art examination.
 - **What keeps it apart:**
   - **No fee-funded capture:** its protected budget never depends on application, examination, or renewal fees, so the office has no financial reason to approve weak or overbroad claims.
-  - **Kept apart from funding and buyouts:** prizes, grants, pooled-access funds, and public buyouts sit with the [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) or adopting public bodies, not this office.
+  - **Kept apart from funding and buyouts:** prizes, grants, pooled-access funds, and public buyouts sit with the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) or adopting public bodies, not this office.
 
 **Scope:** The office:
 
@@ -149,7 +149,7 @@ The Public Creation and Invention Office is an Independent Body and meets [Chapt
 To support [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), the office maintains an open, machine-readable Expressive Works Registry:
 
 - **Voluntary registration:** registration is never a condition for holding copyright-like rights, attribution, provenance, or training-data choices.
-  - **What it gives:** a verifiable public timestamp of publication or initial appearance, authorship, and any Type U or Type T commercial grant under [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+  - **What it gives:** a verifiable public timestamp of publication or initial appearance, authorship, and any Type U or Type T commercial grant under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 - **Transparent expiry tracking:** each registered entry records:
   - the publication or initial-appearance date;
   - the creator's identity, or institutional or non-mortal status; and
@@ -254,7 +254,7 @@ The office works within these firm limits:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*).
+- Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
 
@@ -264,12 +264,12 @@ The office works within these firm limits:
 
 The offices are equals, and none is under another:
 
-- **The Public Stewardship Office:** [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
+- **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
   - **Kept apart:** the two offices share no decision-makers or funding.
   - **Recorded here:** this office records any resulting public-access conversion in the registry.
-- **The Public Research Evaluation Office:** [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims. Neither directs the other.
+- **The Public Research Evaluation Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims. Neither directs the other.
 - **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) may verify this office's accounts, examination backlogs, and fee-schedule compliance figures where consequences turn on them. It does not direct technical examination decisions.
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, examination backlogs, and fee-schedule compliance figures where consequences turn on them. It does not direct technical examination decisions.
 
 <a id="9-records-track-record-audit-and-challenge"></a>
 ### 9. Records, Track Record, Audit, and Challenge

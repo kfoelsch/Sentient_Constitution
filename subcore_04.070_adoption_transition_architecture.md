@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-G**. Until 2026-12-18 it was Subcore 4-C, in `subcore_04.090_adoption_transition_architecture.md`.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-G**. Until 2026-12-18 it was Subcore 4-C, in `subcore_04.090_adoption_transition_architecture.md`.
 >
 > **Upstream:** [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its subarticles **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) through **Article XXXIII-H** (*Anti-Constitutional Use of Property and Resources*), plus [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*) and [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 > **Downstream:** [CI-4.275](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); [CS-4.350](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*); [CF-16.450](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*).
@@ -173,7 +173,7 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 
 - **What exists:**
   - **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
-  - **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §7](subcore_08.010_system_classification.md#7-system-impact-classifications) (*System Impact Classifications*), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
+  - **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §7 System Impact Classifications](subcore_08.010_system_classification.md#7-system-impact-classifications), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
 - **Where the gaps and edges are:**
   - **Starting measures and gap mapping:** record each Rights-Floor domain's starting coverage and practical usability on the attainment ledger (**§11** (*Rights-Floor Attainment Ledger*)), marking unmeasured domains as unmeasured rather than passing.
   - **External interface mapping:** document where the adopting community interacts with non-adopting states, legacy markets, or outside platforms — including recognition gaps routed under **CI-4.275 §6** (*Interim recognition arrangements*).
@@ -218,7 +218,7 @@ Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) (*Independent Bodies*).
+- Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
 </details>
 
@@ -228,7 +228,7 @@ Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without 
 
 Push 3 stands up the core constitutional machinery that every later floor depends on:
 
-- **Enablers first:** prioritize building the independent public offices in [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) (*Independent Bodies*) and the six forum families in [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (*Forum Family Definitions*), starting with:
+- **Enablers first:** prioritize building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
   - **challenges and checks:**
     - contest and review intake and interim restraint enforcement;
     - independent audit, verification, and disclosure custody;
@@ -457,7 +457,7 @@ Each domain holds one of the statuses below, with the consequences stated.
 
 - **On track:** at or ahead of the current milestone.
 - **At risk:** behind the milestone but within the stated tolerance. A recovery plan is published.
-- **Failed:** a milestone missed without **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization, an avoidable or unrecovered regression, or a domain unmeasured past its window. This is an Adoption Transition milestone failure that opens the ordinary path under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records — Question 1: What Happened*). No phase advancement that depends on the domain may proceed, and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) failure handling applies.
+- **Failed:** a milestone missed without **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization, an avoidable or unrecovered regression, or a domain unmeasured past its window. This is an Adoption Transition milestone failure that opens the ordinary path under [Subcore 10-B Standing Records — Question 1: What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). No phase advancement that depends on the domain may proceed, and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) failure handling applies.
 - **Unmeasured:** treated as unattained and as a measurement priority until measured.
 - **Regression:** any recorded decline needs a published cause analysis and recovery plan by the next major progress report. It becomes **failed** if it was caused by the adopter's avoidable acts or is not recovered by the following report.
 

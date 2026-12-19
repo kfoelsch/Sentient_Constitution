@@ -9,8 +9,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) (*Forum Process and Outcomes*); [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) (*System Records, Recertification, Challenge, and Standing*).
-- Downstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records*).
+- Upstream: [Subcore 9-D Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes); [Subcore 8-F System Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing).
+- Downstream: [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
 
@@ -23,8 +23,8 @@ Subcore 9-F is the constitutional owner of **Institutional Certification Records
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) (*System Records, Recertification, Challenge, and Standing*).
-- Read with: [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) (*Forum Process and Outcomes*); [Subcore 9-E](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) (*New Material Authority and Reopening the Institution's Systems*).
+- Upstream: [Subcore 8-F System Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing).
+- Read with: [Subcore 9-D Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes); [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems).
 
 </details>
 

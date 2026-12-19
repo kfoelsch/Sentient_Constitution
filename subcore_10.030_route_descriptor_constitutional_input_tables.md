@@ -19,7 +19,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (*Standing Measurement*).
+- Upstream: [Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it).
 - Read with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
 
 </details>
@@ -132,7 +132,7 @@ These tables are used under [Subcore 10-D §5.1 Contribution Route Descriptor Ca
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-D §5.2 Violation Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles).
-- Read with: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*).
+- Read with: [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 
 </details>
 

@@ -8,7 +8,7 @@
 > - **Anti-relocation rule:** this file adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and never lowers it. It does not restate how binding orders are issued, who rules on disputes, or the Rights Floor limits on restriction, which stay where they are.
 >
 > **Upstream:** [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
-> **Downstream:** [Subcore 19-B](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) (*Special Enforcement Procedure*).
+> **Downstream:** [Subcore 19-B Special Enforcement Procedure](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure).
 
 </details>
 
@@ -24,7 +24,7 @@
 - Read with:
   - [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*including the restriction floors*);
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the separation between those who judge and those who carry out*);
-  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
+  - [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
 </details>
 
 <br>
@@ -49,7 +49,7 @@ Subcore 19-A is the constitutional owner of **special enforcement**: the added s
 
 **Role:** Where this file sits:
 
-- It receives the steps that [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) sends here. The rest of the binding order stays under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*).
+- It receives the steps that [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) sends here. The rest of the binding order stays under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement).
 - It adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) sections 3 to 7 and never lowers them. It adds no new kind of consequence and does not reopen any binding order.
 - Its rules are read with **Article XXIX** (*Justice After Verified Violation*), so that no step under this file becomes revenge, cruelty, or a second punishment.
 
@@ -114,7 +114,7 @@ The same logic applies to failure. When the same kind of binding order repeatedl
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3 What Must Be Carried Out, and From When](core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when).
-- Read with: [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+- Read with: [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
 </details>
 
@@ -176,7 +176,7 @@ Different parts of the Enforcement Record have different disclosure rules.
 <a id="315-authority-and-written-reasons"></a>
 ##### 3.1.5 Authority and Written Reasons
 
-A step is taken only by an enforcement body that the Enforcement Record names, acting within its authority under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+A step is taken only by an enforcement body that the Enforcement Record names, acting within its authority under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
 Before the step, or as soon after it as safety allows, the enforcement body records in writing what it will do, the binding order it carries out, and why a less intrusive step would not work.
 

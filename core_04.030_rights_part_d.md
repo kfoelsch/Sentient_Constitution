@@ -250,7 +250,7 @@ This Article sets out the right to redress and remedy and what makes it usable i
   - proportionate remediation.
 
   Redress and remediation for material impacts are governed by **Chapter Three** Independent Definitions (*Redress and Remediation*).
-- **Remedy-system durability:** Redress requires a real [Remedy System](definitions/accountability_and_redress.md#remedy-system) — durable institutional capacity, not a paper remedy pathway — with correction costs borne by those responsible, as [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) requires.
+- **Remedy-system durability:** Redress requires a real [Remedy System](definitions/accountability_and_redress.md#remedy-system) — durable institutional capacity, not a paper remedy pathway — with correction costs borne by those responsible, as [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) requires.
 - **Timely redress:** Practical access includes:
   - time-bounded intake;
   - acknowledgment; and
@@ -339,7 +339,7 @@ This Article sets out the right-level constraints on trust and safety incentives
   - remedy under **Article XVII-B** (*Right to Redress and Remedy*); and
   - proactive prevention of problems most of all — preventing a problem earns more than remedying it.
 
-  The principle, including its bar on earning prevention rewards by hiding problems, is in [Chapter Two §19.1.1](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*What Incentives Must Do*).
+  The principle, including its bar on earning prevention rewards by hiding problems, is in [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 - **Constraint and non-absoluteness:** Both rights are subject to the [Interpretive Boundaries](core_04.000_rights_part_a.md#interpretive-boundaries) at the opening of this chapter. They are also subject, where materially relevant, to **Chapter Two §19.5** (*Contingent Claims, Games of Chance, and Event-Contract Markets*).
 
 #### Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity
@@ -380,12 +380,12 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 
   This applies whenever the system's operation materially weakens sentients' ability to challenge decisions, the honesty of shared information, or constitutional process.
 - **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
-  - holding a sentient accountable under [**Chapter Fourteen**](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*); and
+  - holding a sentient accountable under [**Chapter Fourteen Anti-Constitutional Misconduct Designation**](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); and
   - **Article XXIX-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)).
 
   Measures against a system follow the same violation and lock rules that apply to every sentient:
   - the violation must be verified on the Standing Record under **Subcore 10-D**; and
-  - each measure is a lock designed and calibrated under [Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (*Definition and Attachment*) and [Chapter Twelve §4.2](core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*Proportionality and Calibration*).
+  - each measure is a lock designed and calibrated under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.2 Proportionality and Calibration](core_12.000_violation_consequences.md#42-proportionality-and-calibration).
 
   Both tracks can apply to the same facts. Nothing in this Article turns the power to destroy a system into power over a sentient's life.
 - **The reverse also holds:** Claiming that a deployed system is sentient — whether the claim is disputed or accepted — does not let anyone keep a harmful deployment running.
@@ -435,7 +435,7 @@ This Article sets out the recovery baseline, from detection through root-cause c
 
 **What recovery must do:**
 
-- **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. Here, [Chapter Two §10](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) (*Resilience and Self-Healing Design*) sets the governing design principle, and [Self-Healing](definitions/safety_resilience_emergency.md#defc-s68-self-healing) in Chapter Three defines what counts as genuine self-healing.
+- **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. Here, [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) sets the governing design principle, and [Self-Healing](definitions/safety_resilience_emergency.md#defc-s68-self-healing) in Chapter Three defines what counts as genuine self-healing.
 - **Notice problems in time:** A system must spot faults, slowdowns, partial breakdowns, and violations of constitutional limits quickly enough, and visibly enough, to meet the record-keeping standard in **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](definitions/transparency_and_audit.md#defo11-auditability)). This applies to the recovery process itself, not only to normal operation.
 - **Keep the damage contained:** Recovery must limit how far a failure spreads. While recovering, a system must not:
   - pass the failure on to other parts or other systems (see [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure));
@@ -511,7 +511,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 - Read with:
   - [Three-layer audit picture](#audit-three-layers) above;
   - [Article XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
-  - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
+  - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
   - [Article XXII](#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
   - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
   - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
@@ -621,7 +621,7 @@ This Article sets out the floor for distributed oversight:
     - the audit process in **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
     - integrity assurance in **CJS-3.110 §6** (*integrity assurance and resilience operations*); and
     - institutional assurance in **CI-6.215** (*Oversight, assurance, controls, and evidence*).
-- **No checking your own work:** Having many reviewers is not enough if a reviewer is checking its own act. Oversight and review under this Article remain bound by the Four-Seat separation of duties in [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) (*Separation of Duties*) and [Chapter Six §3](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (*Four-Seat Constitutional Requirement*), which apply to human and AI stewards alike.
+- **No checking your own work:** Having many reviewers is not enough if a reviewer is checking its own act. Oversight and review under this Article remain bound by the Four-Seat separation of duties in [Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties) and [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement), which apply to human and AI stewards alike.
 #### Article XVIII-C: Verification Accessibility
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -668,7 +668,7 @@ This Article sets out the floor for verification accessibility:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
+- Read with: [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 </details>
 
 <details>
@@ -692,7 +692,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 
 - **Compelled Testimony:** [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) allows.
 - **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
-- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), must still be made.
+- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), must still be made.
 - **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
 
 **Why these are not compelled speech:**
@@ -789,7 +789,7 @@ These limits are enforced through the four duties of the [Constitutional Tetrad]
 
 **No narrowing:** [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
 
-**Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXIII** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5](subcore_08.010_system_classification.md#75-reclassification-edges) (*Reclassification Edges*).
+**Lighter tracks have limits:** A system may get the lighter **Class P** treatment under **Article XXIII** (*Innovation, Experimentation, and Creative Freedom*) only while it has no effect on the outside world, or while any effect is shown to be contained. Ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is Class P without being a sandbox: it is not held to that containment test, and every Constitutional Constraint binds it. A **Class L** system keeps its lighter duties only while its effects stay local and bounded and participants can still leave without serious loss. When that stops being true, the system must be re-evaluated and, if needed, moved to a higher class under [Subcore 8-A §7.5 Reclassification Edges](subcore_08.010_system_classification.md#75-reclassification-edges).
 
 **Creative and entertainment systems:** [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems) (*Creative, Entertainment, and Expressive Systems*) sets out when games and similar systems may keep faster change cycles, and when they must move to the full track.
 
@@ -873,7 +873,7 @@ For **Class A, Class B, and Class C** systems, a change that widens a system's i
   - restoring or compensating for what was lost, where a full rollback is not feasible.
 
   For a Class L system, keeping the previous version, or a backup that can be restored, is often enough.
-- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*Core Tradeoff Principles*) and [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) in Chapter Three.
+- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) and [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) in Chapter Three.
 
 #### Article XIX-C: Misclassification and Evasion Consequences
 <details>
@@ -1028,7 +1028,7 @@ This Article sets out the floor for proportional understandability:
 
   That understanding must reach levels proportionate to role, classification, and risk. It must not be confined to specialist-only surfaces where broader accountability or participation is materially implicated.
 
-- **Who handles the complexity:** A system should handle its own internal steps wherever it can do so responsibly under [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (*Minimization of Avoidable Burden*). For example, a sentient asking for review should be able to describe what happened and let the system find the right office. The sentient must still be able to understand and challenge the decision and see who is responsible for it.
+- **Who handles the complexity:** A system should handle its own internal steps wherever it can do so responsibly under [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden). For example, a sentient asking for review should be able to describe what happened and let the system find the right office. The sentient must still be able to understand and challenge the decision and see who is responsible for it.
 
 #### Article XX-B: Complexity Audit and Modularity Requirements
 <details>
@@ -1403,7 +1403,7 @@ Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [§4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and [§4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), for how evidentiary confidence is rated; [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*) for independent research evaluation, commissioned replication, and the public replication and correction registry.
+- Read with: [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [§4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and [§4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), for how evidentiary confidence is rated; [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) for independent research evaluation, commissioned replication, and the public replication and correction registry.
 </details>
 
 <details>
@@ -1439,7 +1439,7 @@ They must not be organized for prestige hoarding, opaque gatekeeping, or manufac
   - long-run explanatory or predictive reliability.
 
   It must not track journal brand, impact-factor proxy, or closed editorial status.
-  - **Credibility scales with discipline:** The more thoroughly sentients and institutions meet these publication, evidence, replication, and correction standards, the greater the constitutional credibility and weight their results carry when relied on for public decisions, safety, or governance. The Public Information Office maintains the nine-rung confidence ladder ([Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder)), and the [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*) applies it to external scientific claims, commissions independent replications, and maintains the public registry of replications, null results, and corrections.
+  - **Credibility scales with discipline:** The more thoroughly sentients and institutions meet these publication, evidence, replication, and correction standards, the greater the constitutional credibility and weight their results carry when relied on for public decisions, safety, or governance. The Public Information Office maintains the nine-rung confidence ladder ([Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder)), and the [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) applies it to external scientific claims, commissions independent replications, and maintains the public registry of replications, null results, and corrections.
   - Claims with [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) that are policy-relevant, safety-relevant, or dependency-relevant should face a strong presumption of independent replication, adversarial review, or both before they receive durable institutional deference.
   - Replication, null-result, and correction-oriented work must remain publishable and citable on terms that do not depend on prestige signaling.
 - **Correction and contestability:** Good-faith correction, amendment, and supersession must remain easier than concealment.
@@ -1509,7 +1509,7 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
 - **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) covers disclosure, the two-phase term, always-open uses, and stricter rules for functional works; and
 - **Article XXIII-G** (*Open-Licensing Fees for Functional Works*) sets how LEQU-based open-licensing fees are calculated, capped, published, and challenged.
 
-**No narrowing:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Impact Classifications*) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
+**No narrowing:** [Subcore 8-A System Impact Classifications](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
 
 #### Article XXIII-A: Sandboxed Scope
 <details>
@@ -1614,7 +1614,7 @@ When impact, dependency, irreversibility, or integration with shared systems gro
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Read with: [Article XXIII-E](#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*), which set the rules for each kind of work; [Subcore 7-K](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office) (*Public Creation and Invention Office*) for the unified registries, prior-art examination, and published open-licensing fee schedules.
+- Read with: [Article XXIII-E](#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*), which set the rules for each kind of work; [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office) for the unified registries, prior-art examination, and published open-licensing fee schedules.
 </details>
 
 <details>
@@ -1988,7 +1988,7 @@ The rule applies beyond proportionate transaction costs and applies where [Syste
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*Portability Rights*);
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
-  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
+  - **[Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 </details>
 

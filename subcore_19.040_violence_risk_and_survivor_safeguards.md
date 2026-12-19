@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 19-D** under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) — binding constitutional safeguards for any sentient seeking protection from violence, at credible risk of violence, or surviving violence, including domestic abuse, stalking, targeted threats, violent crime, trafficking, and retaliation. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
-> **Upstream:** [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
+> **Upstream:** [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Downstream:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
 
 </details>
@@ -19,10 +19,10 @@
   - [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
 - Read with:
-  - [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*);
+  - [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control);
   - [Chapter Thirteen §§3.1–3.3](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*Anti-Aggregation, Plain Statement, and Public Notice*);
-  - [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*);
-  - [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+  - [Subcore 19-A Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement);
+  - [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 - Downstream: [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*) and [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
 
 </details>
@@ -44,8 +44,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*).
-- Read with: [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*).
+- Upstream: [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement).
+- Read with: [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control).
 
 </details>
 
@@ -55,9 +55,9 @@
 
 **Purpose:** **Subcore 19-D** protects every sentient who seeks safety from threatened violence, faces a credible risk of violence, or has survived violence.
 
-**Role:** Where [Subcore 19-C](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*) addresses intimate and household coercive-control dynamics, **Subcore 19-D** covers the broader class of sentients at risk of violence or surviving violence across any setting — including domestic violence, stalking, targeted threats, violent crime, trafficking, and retaliation against protected reporters or witnesses.
+**Role:** Where [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) addresses intimate and household coercive-control dynamics, **Subcore 19-D** covers the broader class of sentients at risk of violence or surviving violence across any setting — including domestic violence, stalking, targeted threats, violent crime, trafficking, and retaliation against protected reporters or witnesses.
 
-**Subcore scope:** Every forum, record custodian, institution, and enforcer acting under [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*) and [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*) must protect requests from first contact. The safeguards below apply through post-proceeding safety and recovery.
+**Subcore scope:** Every forum, record custodian, institution, and enforcer acting under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-A Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) must protect requests from first contact. The safeguards below apply through post-proceeding safety and recovery.
 
 ### 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards
 <details>
@@ -118,7 +118,7 @@ From the moment a credible risk of violence is reported, these safety floors gov
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
 
@@ -151,8 +151,8 @@ Every holder must protect requests, contacts, locations, and safety plans under 
 Participation, evidence handling, and recovery after violence follow these rules:
 
 - **Participation and evidence:** forums and enforcers must follow [Subcore 19-E §3 Trauma-Informed Treatment and Participation](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation) and [Subcore 19-E §8 Evidence Preservation and Safe Participation in Proceedings](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#8-evidence-preservation-and-safe-participation-in-proceedings).
-- **Priority survival and restitution:** Continuity of survival essentials under **Article III-A** (*Survival*), medical and psychological care, safe housing, and enforceable restitution under [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) take priority over administrative convenience.
-  - Enforcement steps must also follow the minimal-trauma standard of [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*).
+- **Priority survival and restitution:** Continuity of survival essentials under **Article III-A** (*Survival*), medical and psychological care, safe housing, and enforceable restitution under [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) take priority over administrative convenience.
+  - Enforcement steps must also follow the minimal-trauma standard of [Subcore 19-A Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement).
 
 
 <a id="6-statistical-process-control-in-protection-services"></a>

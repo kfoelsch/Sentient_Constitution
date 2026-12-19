@@ -1258,6 +1258,9 @@
     },
     "chapter-cite-name-audit": {
       "scope": "corpus"
+    },
+    "cite-title-in-link-audit": {
+      "scope": "corpus"
     }
   }
 }

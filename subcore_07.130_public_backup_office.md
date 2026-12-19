@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-M**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-M**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Backup Office*); [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
-> **Read with:** [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*), [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+> **Read with:** [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover), [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
 > **Downstream:** adopted implementation text that sets the reserve corps size, the training curricula, the lending forms, and the cost schedules.
 
 </details>
@@ -20,7 +20,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*).
+- Read with: [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
 
 </details>
 
@@ -32,7 +32,7 @@
 
 **Role:** Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-training program**, and the **public handover register**. Where it sits:
 
-- **Handovers:** [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*) sets when work is handed over and on what terms. This office is a step in every handover line and keeps the register of handovers.
+- **Handovers:** [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) sets when work is handed over and on what terms. This office is a step in every handover line and keeps the register of handovers.
 - **Institutions' own reserves:** each institution keeps its own substitutes and emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster). This office comes after them and does not replace them.
 - **Forums:** forums keep their own reserve and succession under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession). This office may lend them staff, but never decides a case.
 
@@ -164,7 +164,7 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 **Joining the reserve:**
 
 - **By consent:** a trainee joins the reserve corps only by consent and may leave at any time. Declining a call, or leaving, carries no penalty and is never held against anyone, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
-- **Paid fairly:** a member who answers a call is paid for the work on the public pay schedule of [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*).
+- **Paid fairly:** a member who answers a call is paid for the work on the public pay schedule of [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
 
 <a id="6-readiness-support"></a>
 ### 6. Readiness Support
@@ -234,7 +234,7 @@ The office's power is limited as follows:
 The office works with other bodies as follows:
 
 - **The institutions it helps:** they pay for the help they receive, under [Subcore 20-G §7 Resources Follow the Work](subcore_20.070_public_function_handover.md#7-resources-follow-the-work). The payment never buys direction.
-- **The Public Audit Office:** the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) verifies the office's cost figures and capacity figures where they are disputed.
+- **The Public Audit Office:** the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's cost figures and capacity figures where they are disputed.
 - **Other adopters' Backup Offices:** the office may make standing agreements with them to lend and borrow capacity, under the same terms as any standing handover agreement.
 
 <a id="9-records-audit-and-challenge"></a>
@@ -244,7 +244,7 @@ The office works with other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*).
+- Read with: [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
 
 </details>
 

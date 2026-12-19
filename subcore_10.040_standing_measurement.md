@@ -12,7 +12,7 @@
 - **Upstream and subsections:**
   - Upstream:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*three-question frame*);
-    - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) through [Subcore 10-B §8](subcore_10.020_standing_assessment.md#8-handling-a-standing-record) (*Question 1 — verified facts, Standing Records, custody, and handling*);
+    - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) through [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
     - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*Chapters Eight through Sixteen chain*).
   - Subsections in this file:
     - **Measurement rules:**
@@ -48,8 +48,8 @@ Subcore 10-D is the constitutional owner of **Question 2**, which measures the f
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records*).
-- Read with: [Subcore 10-C](subcore_10.030_route_descriptor_constitutional_input_tables.md#subcore-10-c-route-descriptor-and-constitutional-input-tables) (*Route Descriptor and Constitutional Input Tables*).
+- Upstream: [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+- Read with: [Subcore 10-C Route Descriptor and Constitutional Input Tables](subcore_10.030_route_descriptor_constitutional_input_tables.md#subcore-10-c-route-descriptor-and-constitutional-input-tables).
 
 </details>
 
@@ -95,7 +95,7 @@ This file leaves:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: **Article XXVIII** (*Standing and Participation Status*).
-- Read with: [Subcore 10-A](subcore_10.010_standing_record_event_types_fields_custody.md#subcore-10-a-standing-record-event-types-fields-and-custody-gaps) (*Standing Record Event Types, Fields, and Custody Gaps*).
+- Read with: [Subcore 10-A Standing Record Event Types, Fields, and Custody Gaps](subcore_10.010_standing_record_event_types_fields_custody.md#subcore-10-a-standing-record-event-types-fields-and-custody-gaps).
 
 </details>
 
@@ -129,7 +129,7 @@ Without a shared scale, the same harm could be called minor in one place and gra
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (*Question 1 — Standing Records and verified facts*);
+  - [Subcore 10-B §4 Question 1 — Standing Records and verified facts](subcore_10.020_standing_assessment.md#4-question-1--what-happened);
   - [Subcore 10-B §4.5](subcore_10.020_standing_assessment.md#45-verified-input-gate) (*verified-input gate*);
   - [Subcore 10-B §6](subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) (*record requirements*);
   - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*three-question frame*).
@@ -165,7 +165,7 @@ The following limits apply whenever LEQU is used.
   - **Not a net-score rule:** You cannot "cancel out" violations with contributions or vice versa. Each axis stands alone.
   - **Not a mandatory human-life metric:** The LEQU is sentient-generic; it applies to any conscious being, not just humans.
   - **Not an accusation metric:** Allegations, intake tags, routing decisions, reputation, disfavored status, or moral dislike do not supply Contribution Axis benefit or Violation Axis severity without verified inputs under **Subcore 10-B section 4.5** and calibration under **section 8**.
-  - **Classification and monitoring, not coercion:** a process's yearly LEQU at risk may set a class floor under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line) and monitoring duties under [Subcore 2-A](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) (*Process Monitoring and Statistical Process Control*). Those are duties of care, review, and disclosure on the Operating Party. They restrain no sentient and are not a coercive use.
+  - **Classification and monitoring, not coercion:** a process's yearly LEQU at risk may set a class floor under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line) and monitoring duties under [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control). Those are duties of care, review, and disclosure on the Operating Party. They restrain no sentient and are not a coercive use.
 - **Not a trade, with one exception:**
   - **Not a license to trade rights:** Claims framed as efficiency, productive capacity, innovation, burden reduction, security, retaliation, emergency response, or institutional necessity must be discounted or rejected where they depend on:
     - **Coercion and burden:**
@@ -493,7 +493,7 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
 - **What does not count:** a risk that falls only on the one who took it; a risk disclosed to, and consented to by, those who bore it, and managed with care; and an honest error, which opens no actor-specific violation record.
 - **Attribution:** [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) applies. It is recorded against those who made, drove, or approved the choice, never against one who had no power to refuse it or who raised the risk, and the party that asserts it bears the burden.
 - **Calibration:** adopted implementation may publish a risk calibration (a method for converting risk into LEQU) that anyone can inspect. It may refine the estimate, and it may not exclude what this rule counts.
-- **No force from a number:** LEQU at risk sets the Standing Record, and a process's yearly LEQU at risk sets the class floor of the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line) and the monitoring duties of [Subcore 2-A](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) (*Process Monitoring and Statistical Process Control*). Neither authorizes any restraint, and the limit on coercive use in this subcore stands.
+- **No force from a number:** LEQU at risk sets the Standing Record, and a process's yearly LEQU at risk sets the class floor of the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line) and the monitoring duties of [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control). Neither authorizes any restraint, and the limit on coercive use in this subcore stands.
 
 ### 7. Constitutional Inputs to Axis Assignment
 
@@ -501,7 +501,7 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-C §5 Constitutional Input Tables](subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables).
-- Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (*Foundational Rights*).
+- Read with: [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights).
 
 </details>
 
@@ -684,7 +684,7 @@ Adopted implementation may publish LEQU estimates and keyed display labels. Thos
 
 *In plain terms: for tasks sentients do again and again, such as a litter pickup or a creek-restoration work unit, an adopter may publish a default Question 2 measurement so each verified instance does not need its own estimate. The default is a floor, not a cap: work that verifiably does more is measured on what it did, and work that falls short is measured on what was verified. Defaults are updated on a published schedule, can be contested, and never create a duty to do the task.*
 
-Adopted implementation may publish **standard contribution measures**: a default Question 2 estimate — LEQU, scope, and benefit-route descriptors — for verified performance of a defined recurring task at a defined scope, such as a litter pickup along a stated segment, a waterway-restoration work unit, a land-recovery plot, or a maintenance rotation. Standards make routine stewardship legible and worth repeating under [Chapter Two §3.2](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) (*Recognition, Reinforcement, and Aspiration*) without a bespoke estimate for every instance. A standard is a measurement helper under **Subcore 10-B section 6.5**, and:
+Adopted implementation may publish **standard contribution measures**: a default Question 2 estimate — LEQU, scope, and benefit-route descriptors — for verified performance of a defined recurring task at a defined scope, such as a litter pickup along a stated segment, a waterway-restoration work unit, a land-recovery plot, or a maintenance rotation. Standards make routine stewardship legible and worth repeating under [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) without a bespoke estimate for every instance. A standard is a measurement helper under **Subcore 10-B section 6.5**, and:
 
 - **How a standard applies**
   - It applies only to work verified under Question 1 through **Subcore 10-B section 7**; a standard never substitutes for verification that the task was done, to the stated scope, by the named subject.

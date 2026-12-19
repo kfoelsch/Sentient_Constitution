@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **timing and urgency** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **timing and urgency** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -53,7 +53,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
       - **Correction window:** the column's outer bound. The correction, or a safeguard that holds, is in place inside it. Going past it needs a documented extension under Continuation discipline ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)).
       - Both windows are compliance lines. The slower complexity settings do not apply.
       - **CU-1** requires immediate containment, coupled with safe mode or graceful degradation where feasible. "Where feasible" qualifies the coupling and never the time of containment.
-      - **Emergency setting:** where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the Emergency setting ([Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+      - **Emergency setting:** where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the Emergency setting ([Chapter Seventeen §5 Time-scale settings](../core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
     - **Rule:** Set the category and its two windows from impact, propagation risk, and irreversibility.
     - **Not a defense:** An ordinary scheduling preference does not establish correction urgency.
   - **Out of scope:**

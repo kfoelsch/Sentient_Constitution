@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **safety, resilience, and emergency** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **safety, resilience, and emergency** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -135,8 +135,8 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - documented;
   - subject to [Oversight](apex_oversight_leg.md#oversight-constitutional) and independent review; and
   - reversible or restorable where feasible under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
-- **Owner floor:** implements [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*):
+- **Owner floor:** implements [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden):
   - **Safety and review:**
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); and
@@ -252,7 +252,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - **Layers:**
       - use [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where the emergency affects authorization of governing authority itself; and
       - use [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) where it affects materially rights-affecting procedure within an already-authorized system, institution, or bounded decision domain.
-    - **Rule:** Under [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*), each measure must:
+    - **Rule:** Under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), each measure must:
       - carry a default expiry, a predefined independent review cadence, and explicit restoration and rollback conditions; and
       - obtain documented reauthorization to continue beyond default expiry or the restore-challenge window, showing continuing necessity, proportionality, and absence of a less-restrictive feasible alternative.
     - **Not a defense:** an emergency label does not displace the listed Safety, Truth, contestability, audit, or constitutional-authorization floors.
@@ -269,7 +269,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - apply [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Necessity](harm_and_proportionality.md#defa-i6-necessity);
     - preserve [Contestability](accountability_and_redress.md#defa-s17-contestability) and retrospective [Auditability](transparency_and_audit.md#defo11-auditability);
     - treat force-majeure claims under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure);
-    - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*);
+    - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden);
     - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Twenty owner requirements; and
     - owner-layer governance implementation appears in designated implementation text and must not narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="emergency-and-contingency-constitutional-c"></a>

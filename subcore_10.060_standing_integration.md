@@ -42,8 +42,8 @@ Subcore 10-F, read with Chapters Eleven to Thirteen, is the constitutional owner
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records*); [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (*Standing Measurement*).
-- Read with: [Subcore 10-E](subcore_10.050_integration_record_processing_order.md#subcore-10-e-integration-record-and-processing-order) (*Integration Record and Processing Order*).
+- Upstream: [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened); [Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it).
+- Read with: [Subcore 10-E Integration Record and Processing Order](subcore_10.050_integration_record_processing_order.md#subcore-10-e-integration-record-and-processing-order).
 
 </details>
 
@@ -98,7 +98,7 @@ Worked examples of Question 3 are kept with the other application vignettes in [
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: **Article XXVIII** (*Standing and Participation Status*).
-- Read with: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*Contribution Consequences*).
+- Read with: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences).
 
 </details>
 
@@ -280,7 +280,7 @@ The [Rights Floor](core_04.000_rights_part_a.md#chapter-four-foundational-rights
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 10-E](subcore_10.050_integration_record_processing_order.md#subcore-10-e-integration-record-and-processing-order) (*Integration Record and Processing Order*).
+- Upstream: [Subcore 10-E Integration Record and Processing Order](subcore_10.050_integration_record_processing_order.md#subcore-10-e-integration-record-and-processing-order).
 - Read with: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*forum supervision*).
 
 </details>
@@ -344,7 +344,7 @@ Every automated or manual result must preserve its inputs, rules, intermediate s
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-D §5 Route Descriptor Catalogs and Measurement Roles](subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles).
-- Read with: [Subcore 10-C](subcore_10.030_route_descriptor_constitutional_input_tables.md#subcore-10-c-route-descriptor-and-constitutional-input-tables) (*Route Descriptor and Constitutional Input Tables*).
+- Read with: [Subcore 10-C Route Descriptor and Constitutional Input Tables](subcore_10.030_route_descriptor_constitutional_input_tables.md#subcore-10-c-route-descriptor-and-constitutional-input-tables).
 
 </details>
 

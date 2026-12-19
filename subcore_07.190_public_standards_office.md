@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-S**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-S**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Standards Office*); [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
-> **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Article II](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*), and [Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) (*Public Contracting Office*).
+> **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Article II](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office), and [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
 > **Downstream:** adopted implementation text that sets division panel sizes, equivalency test procedures, open reference-design libraries, and registry formats.
 
 </details>
@@ -35,7 +35,7 @@
 - **The duties it serves:**
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) and [Article II](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*) require testable ecological and durability baselines;
   - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) calls for an independent verifying authority to check proprietary details while keeping hazards and unknowns public; and
-  - separating standard-setting from public building and public bidding strengthens [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*) and [Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) (*Public Contracting Office*).
+  - separating standard-setting from public building and public bidding strengthens [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
 - **What stays elsewhere:**
   - enacting binding general codes, market bans, or product restrictions belongs to assemblies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide);
   - adjudicating technical disputes and maintaining adjudicative evidentiary standards belong to [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains);
@@ -65,7 +65,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 - Read with: [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
 
 </details>
@@ -132,7 +132,7 @@ Every division of the office obeys six standing rules:
 - **Performance-based and neutral:** standards specify measurable safety, durability, interoperability, or ecological performance rather than prescriptive brand names or incumbent materials.
 - **Equivalency and innovation pathway:** any creator, builder, or supplier may qualify a new material, design, or method by passing the division's published performance tests on equal terms.
 - **Confidential formula verification, public hazards:** where a party submits proprietary manufacturing or formula details under [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*), the division verifies them confidentially while publishing every hazard, persistence risk, allergen, and untested gap openly.
-- **Baseline for public works, model codes for assemblies:** published standards govern publicly funded infrastructure and public systems automatically unless an assembly explicitly overrides a standard with published reasons and a [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) review. For private activity, the office's standards serve as open model codes that assemblies may enact into binding general rules under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
+- **Baseline for public works, model codes for assemblies:** published standards govern publicly funded infrastructure and public systems automatically unless an assembly explicitly overrides a standard with published reasons and a [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) review. For private activity, the office's standards serve as open model codes that assemblies may enact into binding general rules under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
 - **Scheduled review:** every standard states its review cycle and is updated openly when real-world safety or durability evidence changes.
 
 <a id="5-nine-core-technical-divisions"></a>
@@ -166,8 +166,8 @@ These three divisions set open technical baselines for physical works, energy an
 
 These three divisions set open technical baselines for networks, autonomous systems, and equal access across substrates:
 
-- **Cybersecurity, Open Protocols, and Info-Sphere Integrity:** publishes cryptographic and security baselines supporting [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*), open interoperable protocols and formats preventing lock-in under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), and cryptographic provenance and anti-spoofing standards for the info-sphere.
-- **AI, Autonomous Systems, and Critical-System Interfaces:** publishes open test harnesses, audit-log interfaces, and fail-safe shutdown standards supporting [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (*System Alignment Certification*) without acting as the certifier.
+- **Cybersecurity, Open Protocols, and Info-Sphere Integrity:** publishes cryptographic and security baselines supporting [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types), open interoperable protocols and formats preventing lock-in under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), and cryptographic provenance and anti-spoofing standards for the info-sphere.
+- **AI, Autonomous Systems, and Critical-System Interfaces:** publishes open test harnesses, audit-log interfaces, and fail-safe shutdown standards supporting [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) without acting as the certifier.
 - **Accessibility and Multi-Substrate Inclusion:** publishes open physical, digital, and multi-substrate accessibility standards so public services, buildings, and records remain usable by every sentient without proprietary barriers.
 
 <a id="53-health-pharmaceuticals-and-ecological-chemistry"></a>
@@ -224,7 +224,7 @@ The office's power is limited as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*); [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*).
+- Read with: [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 
 </details>
 
@@ -234,10 +234,10 @@ The office's power is limited as follows:
 
 The office works with other bodies as follows:
 
-- **The Public Infrastructure Office and Public Contracting Office:** verifies shelf project designs for [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*) and supplies post-build durability inspections to the performance ledger of [Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) (*Public Contracting Office*).
-- **The Public Ecology Office:** shares ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry with [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
-- **The Public Risk Office and Public Safety Office:** receives real-world incident and failure trends from [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) to update standards, and refers uncovered systemic hazards to [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*).
-- **The Public Research Evaluation Office:** coordinates empirical evidence grading on pharmaceutical and chemical claims using the confidence ladder of [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*).
+- **The Public Infrastructure Office and Public Contracting Office:** verifies shelf project designs for [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and supplies post-build durability inspections to the performance ledger of [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+- **The Public Ecology Office:** shares ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
+- **The Public Risk Office and Public Safety Office:** receives real-world incident and failure trends from [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) to update standards, and refers uncovered systemic hazards to [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
+- **The Public Research Evaluation Office:** coordinates empirical evidence grading on pharmaceutical and chemical claims using the confidence ladder of [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

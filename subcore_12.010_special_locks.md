@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen, now Chapter Twelve, as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen, now Chapter Twelve, as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
 >
 > **Upstream:** [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 > **Downstream:** [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
@@ -19,8 +19,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
-- Read with: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+- Upstream: [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+- Read with: [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 </details>
 
@@ -35,7 +35,7 @@ Subcore 12-A is the constitutional owner of the **full terms of the ten special 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
+- Upstream: [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
 - Read with: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
 
 </details>
@@ -385,7 +385,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 - **Reassessment point:**
   - The published restoration or reinstatement finding above is the checkpoint for any narrowing or lifting.
   - Under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment), keep the sentient isolated from proxy networks, successor entities, and settings shared with coordinated violators while the risk remains live.
-- **Read with:** [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*) for the extra rules on restricting liberty or imprisonment that apply only after a final anti-constitutional misconduct designation. The Trust Lock rules themselves stay in this section.
+- **Read with:** [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) for the extra rules on restricting liberty or imprisonment that apply only after a final anti-constitutional misconduct designation. The Trust Lock rules themselves stay in this section.
 
 <a id="36-dissolution-reformation-lock"></a>
 
@@ -673,9 +673,9 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 - **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
   - **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent), including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote; or
-  - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock) (*Upstream Operator Liability and Creation Lock*)).
+  - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)).
 - **Who:** the creating sentient, the Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation. It does not attach to sentients who raised the risk or lacked authority to refuse.
-- **Body-and-mind limit:** enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind ([Chapter Twelve §4.4.7](core_12.000_violation_consequences.md#body-and-mind-limit) (*Body-and-mind limit*)).
+- **Body-and-mind limit:** enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind ([Chapter Twelve §4.4.7 Body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit)).
 
 **Risk and protection:**
 

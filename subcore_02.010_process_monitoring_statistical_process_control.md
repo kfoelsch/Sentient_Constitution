@@ -43,7 +43,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 
 An institution's section may require more than this Subcore and may set its own measures, tolerances, and clocks. It may not require less.
 
-**Subcore scope:** These rules apply to every **process**, meaning a repeated way of doing a task whose results can be counted or measured over time, run by a System or Institution of Class L or higher under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*) or [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items) (*Institution Class and Evaluation Items*). A Class P Operating Party keeps only the records of its own operations that ordinary care needs, and every Constitutional Constraint still binds it.
+**Subcore scope:** These rules apply to every **process**, meaning a repeated way of doing a task whose results can be counted or measured over time, run by a System or Institution of Class L or higher under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) or [Subcore 9-A Institution Class and Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items). A Class P Operating Party keeps only the records of its own operations that ordinary care needs, and every Constitutional Constraint still binds it.
 
 <a id="2-why-variation-is-watched"></a>
 ### 2. Why Variation Is Watched
@@ -94,8 +94,8 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 **How the assessment is used:**
 
-- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials) (*Risk line*), the higher class applies until better data show otherwise.
-- **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
+- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §7.1 Risk line](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials), the higher class applies until better data show otherwise.
+- **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
 - **What the figure does and does not do:**
   - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
   - **It restricts no one:** a high figure is not by itself a reason to halt, limit, license, or penalize any sentient or Operating Party. Any such restriction needs its own showing under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*).
@@ -157,7 +157,7 @@ The duties are cumulative. Each class carries every duty of the classes below it
   - **Control charts:** keep control charts with stated control limits, stating how the limits were calculated, which signals warrant investigation, and the confidence a finding needs.
   - **Tolerance:** publish the tolerance for each measure and report, with each reading, whether the process is in control and whether it is in tolerance (§6 *Reading the Measures*).
   - **Capability:** report how much of the process's output falls within tolerance.
-  - **Verified:** the [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*) verifies the method at each certification.
+  - **Verified:** the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the method at each certification.
 - **Class A:**
   - **Sensitive detection:** add methods that detect small, sustained shifts early, such as cumulative-sum or weighted moving-average charts.
   - **As results arrive:** monitor as often as new results arrive, not only at review dates.
@@ -170,7 +170,7 @@ The duties are cumulative. Each class carries every duty of the classes below it
 - **Every event:** review every such event and every serious near miss on its own, without waiting for a statistical signal.
 - **At least Class B methods:** apply the Class B duties to the precursors, whatever the process's monitoring class.
 
-**Cadence:** reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*). They are floors: an Operating Party may watch more closely and more often, and never less.
+**Cadence:** reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Seventeen §5 Review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence). They are floors: an Operating Party may watch more closely and more often, and never less.
 
 <a id="6-reading-the-measures"></a>
 ### 6. Reading the Measures

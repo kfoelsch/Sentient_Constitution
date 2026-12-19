@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-19T07:48:45+00:00",
+  "generated_at": "2026-12-19T14:08:34+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -628,14 +628,14 @@
       ]
     },
     "core_11.000_contribution_consequences.md": {
-      "total_lines": 148,
+      "total_lines": 154,
       "sections": [
-        {"header":"CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES","level":1,"line_start":1,"line_end":148,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":50,"anchor":null},
-        {"header":"2. Why Contribution Consequences Exist","level":3,"line_start":51,"line_end":73,"anchor":"#2-why-contribution-consequences-exist"},
-        {"header":"3. Contribution Consequences","level":3,"line_start":74,"line_end":148,"anchor":null},
-        {"header":"3.1 Recency and Currentness","level":4,"line_start":97,"line_end":113,"anchor":"#31-recency-and-currentness"},
-        {"header":"3.2 Competency Bars and Clearances","level":4,"line_start":114,"line_end":148,"anchor":"#32-competency-bars-and-clearances"}
+        {"header":"CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES","level":1,"line_start":1,"line_end":154,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":56,"anchor":null},
+        {"header":"2. Why Contribution Consequences Exist","level":3,"line_start":57,"line_end":79,"anchor":"#2-why-contribution-consequences-exist"},
+        {"header":"3. Contribution Consequences","level":3,"line_start":80,"line_end":154,"anchor":null},
+        {"header":"3.1 Recency and Currentness","level":4,"line_start":103,"line_end":119,"anchor":"#31-recency-and-currentness"},
+        {"header":"3.2 Competency Bars and Clearances","level":4,"line_start":120,"line_end":154,"anchor":"#32-competency-bars-and-clearances"}
       ]
     },
     "core_12.000_violation_consequences.md": {

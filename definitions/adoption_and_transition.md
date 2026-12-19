@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **adoption and transition** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **adoption and transition** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -65,7 +65,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
         - the adopter's [Record Custodian](governance_architecture.md#defa-s36-record-custodian) for Standing Records and the office-level contact to which a [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check) from another adopter is sent;
         - the Backup Record Custodian the adopter keeps under [Subcore 10-B §9.4 Backup Record Custodian](../subcore_10.020_standing_assessment.md#94-backup-record-custodian);
         - the office that receives another adopter's decision packages for recognition;
-        - the cross-adopter liaison of the adopter's Public Consular and Treaty Office, and a pointer to its public Treaty and External-Obligations Register under [Subcore 7-O](../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) (*Public Consular and Treaty Office*);
+        - the cross-adopter liaison of the adopter's Public Consular and Treaty Office, and a pointer to its public Treaty and External-Obligations Register under [Subcore 7-O Public Consular and Treaty Office](../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office);
       - **Terms with other adopters:**
         - the [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) the adopter extends to each other adopter, with the reasons and technical advice each rests on;
         - each [Inter-Adopter Standard](inter_adopter_relations.md#defc-s113-inter-adopter-standard) the adopter has agreed with other adopters;

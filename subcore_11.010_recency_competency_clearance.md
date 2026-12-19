@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former Chapter Seventeen, now Chapter Eleven: §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former Chapter Seventeen, now Chapter Eleven: §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences), which keeps the decision order, independence from remedy, lock precedence, the definitions of competency bar and competency clearance, and one line for each guarantee in this file.
 > **Downstream:** [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement) (*appointment, competency, rotation, and removal*); [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (*retesting standards*).
@@ -19,8 +19,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*Contribution Consequences*).
-- Read with: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+- Upstream: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences).
+- Read with: [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 </details>
 
@@ -35,7 +35,7 @@ Subcore 11-A is the constitutional owner of the **detail of contribution consequ
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*Contribution Consequences*).
+- Upstream: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences).
 - Read with: **Article XXVIII-E** (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
 </details>
@@ -236,7 +236,7 @@ The integration record must say, in plain view, for each clearance result:
 - **Who finds the risk and who sets the practice level:**
   - **Risk finding (Public Risk Office):**
     - **What the finding rests on:**
-      - The [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) has published a risk finding for a named family of acts.
+      - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) has published a risk finding for a named family of acts.
       - The finding applies the shared measurement standards that [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-16.440** (*Technical specialist forums and specialist chambers*).
       - The finding states the office's confidence on the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
     - **What the finding says and does:**
@@ -267,7 +267,7 @@ The integration record must say, in plain view, for each clearance result:
         - any affected sentient, including one who must hold the license or clearance, may point out the miss, and a dispute about the handover goes to a forum; and
         - the miss is published, and where neglect or other misconduct is found, standing consequences follow for the office and its responsible role holders.
       - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
-      - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
+      - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
 
 **How it is earned and used:**
 

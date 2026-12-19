@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **community and fairness** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **community and fairness** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -206,7 +206,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder),
   - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient), and
-  - [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*).
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility).
 
 </details>
 
@@ -216,19 +216,19 @@ This file is the constitutional owner of definitions on **community and fairness
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Everyday constitutional and community participation that remains open by default to every eligible sentient without requiring a [Competency Bar](standing.md#defa32-competency-bar), a [Competency Clearance](standing.md#defa33-competency-clearance), or a prior Contribution Standing Record ([Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Silence Is the Default*)). It includes:
+    - **Covers:** Everyday constitutional and community participation that remains open by default to every eligible sentient without requiring a [Competency Bar](standing.md#defa32-competency-bar), a [Competency Clearance](standing.md#defa33-competency-clearance), or a prior Contribution Standing Record ([Subcore 10-B §4.2 Silence Is the Default](../subcore_10.020_standing_assessment.md#42-silence-is-the-default)). It includes:
       - general community life, public expression, deliberation, peaceful assembly and dissent, voluntary association, and everyday commerce or service use;
-      - **governance-voting** under published, universal eligibility rules ([Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*));
+      - **governance-voting** under published, universal eligibility rules ([Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility));
       - **stakeholder-participation** as an affected party in a system's decisions ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)); and
       - ordinary access to notice, verification, challenge, dispute resolution, and remedy — including ordinary dispute-sequencing routes before filing a Direct Case.
     - **Rule:** Keep ordinary participation open by default to eligible sentients without competency clearance or prior contribution standing.
     - **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a gate.
   - **Restriction boundary:** Ordinary participation may not be closed by a Competency Bar, credential monopoly, social ranking, or the absence of a Standing Record. It may be narrowed or suspended only through:
-    - an active [Standing Lock](standing.md#defa311-standing-lock) resting on a verified violation finding (or a final Chapter Fourteen **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*)); or
+    - an active [Standing Lock](standing.md#defa311-standing-lock) resting on a verified violation finding (or a final Chapter Fourteen **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)); or
     - a narrow, time-bounded **Interim Hold** or lawful protective restriction subject to [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*) and [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
     No restriction on ordinary participation may cut off **Article III-A** (*Survival*) essentials or constitutionally protected access to challenge and remedy.
   - **Out of scope:**
-    - **trust-sensitive or gated roles** — delegated institutional or governing authority, oversight or forum-panel seats, high-risk stewardship, or specialist functions that lawfully require a published Competency Bar and Competency Clearance under [Chapter Eleven §3.2](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*);
+    - **trust-sensitive or gated roles** — delegated institutional or governing authority, oversight or forum-panel seats, high-risk stewardship, or specialist functions that lawfully require a published Competency Bar and Competency Clearance under [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances);
     - **[Interested Party](governance_architecture.md#defa-s46-interested-party) status** — taking part in ordinary participation does not by itself make a sentient an Interested Party for recusal or conflict-of-interest purposes; and
     - **physical territorial residency or hosting at volume** — ordinary participation in a virtual or federated community does not by itself create a right to physical residency or hosting where no local physical stake exists (see [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient)).
 <a id="ordinary-participation-a"></a>
@@ -510,7 +510,7 @@ This file is the constitutional owner of definitions on **community and fairness
       - **Open texture:** any other trait or correlate that functions in context as an invidious proxy, consistent with [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) requirements.
     - **Rule:** Do not use protected traits, statuses, or classifications as grounds for disadvantage without adequate justification.
     - **Not a defense:** A role qualification requires justification and cannot serve as an invidious proxy.
-  - **Data types:** Stored or inferred protected-characteristic attributes are [Subcore 4-D **Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) where they attach to an identifiable sentient. Intimate, health, belief, or comparable inferences that reveal internal states are also [Subcore 4-D **Type N**](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data). Proxy or correlate data used to infer a characteristic takes the type of what it reveals ([Subcore 4-A §3](../subcore_04.010_data_types.md#3-determination-of-classification) (*Determination of Classification*)).
+  - **Data types:** Stored or inferred protected-characteristic attributes are [Subcore 4-D **Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) where they attach to an identifiable sentient. Intimate, health, belief, or comparable inferences that reveal internal states are also [Subcore 4-D **Type N**](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data). Proxy or correlate data used to infer a characteristic takes the type of what it reveals ([Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification)).
   - **Out of scope:** justified role or safety qualifications that do not use a trait as an invidious basis for exclusion; exploitation, trafficking, lack of [Consent, Sexual](agency_consent_expression.md#defp-s13-consent-sexual), or other independent harm predicates outside consensual adult private sexual conduct.
 <a id="protected-characteristics-constitutional-a"></a>
 - **How to measure and assess**
@@ -607,7 +607,7 @@ This file is the constitutional owner of definitions on **community and fairness
         - neutral-form circumvention of the decriminalization floor.
     - **Rule:** Apply the limits on intimate-signal gating and [Article VII-E](../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) status circumvention described here.
     - **Not a defense:** Neutral-form circumvention does not excuse disadvantage based on protected status.
-  - **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [Subcore 4-D **Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) where they attach to an identifiable sentient, and [Subcore 4-D **Type N**](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) where they infer intimate or internal states. The more protective handling governs ([Subcore 4-A §3](../subcore_04.010_data_types.md#3-determination-of-classification) (*Determination of Classification*)).
+  - **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [Subcore 4-D **Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) where they attach to an identifiable sentient, and [Subcore 4-D **Type N**](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) where they infer intimate or internal states. The more protective handling governs ([Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification)).
   - **Out of scope:**
     - narrow documented safeguarding uses that meet necessity and proportionality;
     - ordinary trait discrimination that does not use intimate signals;

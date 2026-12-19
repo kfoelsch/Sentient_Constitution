@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
-> **Downstream:** [Subcore 20-B §3](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) (*Disclosure Register and Protected-Identity Route*); [Subcore 20-D §6](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) (*Lot Drawn from an Elected Pool*); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
+> **Downstream:** [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
 
 </details>
 
@@ -23,7 +23,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*).
+- Read with: [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement).
 
 </details>
 
@@ -175,7 +175,7 @@ The office records forum-decided pending statuses, locks, and restorations witho
   - **When it becomes active:** on the day the status and count are settled and the residence period is complete.
   - **Who decides:** the forum. The office never decides a status or a count itself. It records what the forum decides.
 - **Standing locks:** the office records a [standing lock](core_12.000_violation_consequences.md#41-definition-and-attachment) on the governance-voting pathway under [Subcore 20-C §3 Governance-Voting Entitlement](subcore_20.030_voting_entitlement.md#3-governance-voting-entitlement), and its lifting, only on the record of the forum decision that sets or lifts it, on the day it takes effect.
-- **Withheld political voice:** under [Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration), a sentient's foundational voting rights (*durable political voice*) may be paused only for the gravest violations — a final forum designation of anti-constitutional misconduct at Violation Axis slot 7, 8, or 9 under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*). The office never decides this itself:
+- **Withheld political voice:** under [Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration), a sentient's foundational voting rights (*durable political voice*) may be paused only for the gravest violations — a final forum designation of anti-constitutional misconduct at Violation Axis slot 7, 8, or 9 under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation). The office never decides this itself:
   - **When it pauses:** the office marks the roll only when it receives that final forum ruling.
   - **When it restores:** the office restores full voting status on the day it receives the forum's official confirmation that required restitution is complete — or that approved partial or conditional restoration milestones have been met where full repayment is impossible despite good-faith effort.
 

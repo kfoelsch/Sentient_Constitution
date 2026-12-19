@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-B**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-B**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
-> **Read with:** [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), which prepares the long-horizon section of an evaluation; [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.7 *Proposed Amendments*).
+> **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), which prepares the long-horizon section of an evaluation; [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.7 *Proposed Amendments*).
 > **Downstream:** adopted implementation text that sets the evaluation template, the materiality threshold, the fee schedule for evaluation at cost, and the intake forms; the template and forms are in [CI-7.205](corpus_institutions/ci_07.205_public_policy_office_templates_forms.md) (*Public Policy Office templates and forms*).
 
 </details>
@@ -36,10 +36,10 @@
 
 **Role:** Subcore 7-B is the constitutional owner of **policy impact evaluation**: the evaluation of proposed binding policy before the final decision, and the review of adopted policy after it takes effect. Where it sits:
 
-- [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) keeps the power to decide. This office advises and publishes. It decides nothing.
-- Official statistics come from the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*). This office relies on them but does not produce official statistics.
+- [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) keeps the power to decide. This office advises and publishes. It decides nothing.
+- Official statistics come from the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). This office relies on them but does not produce official statistics.
 - The [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks decades ahead across all policy. This office looks at one proposal at a time. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation (§5.1 *Contents*).
-- The governing authority pays for the office under *Protected funding* in [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*What Makes a Body Independent*) and does not direct it.
+- The governing authority pays for the office under *Protected funding* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and does not direct it.
 
 **Scope:** The office:
 
@@ -92,7 +92,7 @@ Policies are often adopted on predictions that no one checks: who will benefit, 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): policies are judged by what they do for wellbeing, not by what they claim;
     - [Continuity](core_00.000_preamble.md#continuity): policies that fail are found and corrected;
-- Chapter Twenty:
+- [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship):
   - [§5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction), which requires direction to be outcome-oriented and contestable;
   - [§5.2 Ecosystem Value Orientation](core_20.000_governance.md#52-ecosystem-value-orientation), which lets proxy indicators inform decisions only while they stay traceable to real outcomes;
 - Chapter Four Articles:
@@ -268,10 +268,10 @@ A proposed amendment to this Constitution is a proposal for binding policy under
 - **What is evaluated:**
   - **When:** an amendment is evaluated when it meets the threshold in §4.1 (*The Materiality Threshold*) or is asked for under §4.2 (*Evaluation on Request*). An amendment that restricts or conditions a right under the Chapter Four Rights Floor always meets the threshold.
   - **The proposer's justification:** the justification required by Chapter Twenty-Two §5 (*Burden of Justification and Public Traceability*) serves as the sponsor's impact statement under §5.2 (*The Sponsor's Impact Statement*), and is rated in the same way.
-  - **What it adds:** besides the contents in §5.1 (*Contents*), the evaluation states the office's view of the evidence for the proposer's claims of necessity and feasibility, and of the effects bearing on the non-regression constraints of [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity).
+  - **What it adds:** besides the contents in §5.1 (*Contents*), the evaluation states the office's view of the evidence for the proposer's claims of necessity and feasibility, and of the effects bearing on the non-regression constraints of [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity).
 - **Limits:**
   - **Screen:** the screen in §4.6 (*Constitutional Alignment Screen*) tests the amendment against the text it would leave in force, never against the text it proposes to change.
-  - **Not a ruling on validity:** whether an amendment is valid under Chapters Twenty-One or Twenty-Three is decided as those chapters set out. The evaluation is evidence for that decision, and §6 (*Timing, Response, and No Veto*) applies to it in full.
+  - **Not a ruling on validity:** whether an amendment is valid under [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) or [Chapter Twenty-Two Amendment, Ratification, and Procedural Validity](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) is decided as those chapters set out. The evaluation is evidence for that decision, and §6 (*Timing, Response, and No Veto*) applies to it in full.
 
 <a id="5-what-an-evaluation-contains"></a>
 

@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-E**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.10–12.15. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-E**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.10–12.15. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
@@ -19,7 +19,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
-- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) (*Restricted and Non-Accessible Data Types*).
+- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s).
 
 </details>
 
@@ -29,7 +29,7 @@
 
 **Purpose:** **Subcore 4-E** defines the types that follow a creator's choices and sets the rules for commercial grants of a work.
 
-**Role:** [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) places these types in the *restricted by default*, *public by creator release*, and *licensed or assigned* bands; this Subcore states each type's content and duties, the rules for shared works, and the grant rules that carry out [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
+**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) places these types in the *restricted by default*, *public by creator release*, and *licensed or assigned* bands; this Subcore states each type's content and duties, the rules for shared works, and the grant rules that carry out [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
 
 **Subcore scope:** Every system and institution that holds, publishes, licenses, or acquires works that sentients create or provide, and every party to a commercial grant.
 
@@ -117,7 +117,7 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Topic routing (mandatory read-with): [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands* — restricted by default; shared consent integrity).
-- Topic routing (mandatory read-with): [Subcore 4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability) (*Continuity-critical collection and exportability*).
+- Topic routing (mandatory read-with): [Subcore 4-B §7.2 Continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability).
 - Topic routing (mandatory read-with): [Subcore 4-A §3](subcore_04.010_data_types.md#3-determination-of-classification) (*Determination of classification* — most-restrictive applicable protections).
 - Read with: [Subcore 4-D §4 Type H](subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history); [Subcore 4-D §5 Type I](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data); [Subcore 4-D §7 Type N](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data);
   - **Likeness and creative work:**

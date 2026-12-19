@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Require a linked chapter or subcore cite to carry its title inside the link (CITE-TITLE-IN-LINK-01).
+
+The corpus named linked cites two ways side by side, for example:
+
+- ``[Subcore 7-D](subcore_07.040_public_information_office.md#…) (*Public Information Office*)``
+- ``[Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#…)``
+
+Both satisfy CHAPTER-CITE-NAME-01 and SUBCORE-CITE-02, so a reader saw two styles in one
+paragraph. CITE-TITLE-IN-LINK-01 picks one: when a cite is a Markdown link, its title goes
+inside the link text, as more than two thousand section cites already do
+(``[Subcore 8-B §6.5.3 System Class Scaling and Escalation](…)``).
+
+A finding is a link whose text starts with ``Chapter <Name>`` or ``Subcore N-X`` (optionally
+bold, optionally followed by ``§…``, ``Part X`` or ``Article …``) and is followed directly by a
+capitalized italic gloss ``(*Title*)``. A lowercase gloss such as ``(*what automation may
+finish*)`` is a description, not a title, and passes. Unlinked cites (``Chapter Four
+(*Foundational Rights*)``, ``**Chapter Two §19.5** (*…*)``) have no link text to hold the
+title and keep the gloss form.
+
+``--fix`` moves the gloss into the link text (``[Subcore 7-D Public Information Office](…)``),
+or drops it when the link text already contains it. A gloss beside a link that already
+carries a different title names an item inside the cited part (``[Chapter Seven §4 The
+Bodies This Constitution Creates](…) (*Public Policy Office*)``) and passes.
+
+The corpus was brought into line when the rule was added (908 cites moved), so the
+shrink-only baseline ``tools/architecture/baselines/cite_title_in_link.json`` is not
+needed and does not exist; ``--write-baseline`` stays for AUDIT-SCOPE-01 parity.
+Headings, fenced code, inline code spans, footer navigation lines, and
+``doc_architecture.md`` are out of scope.
+
+Rule ID: CITE-TITLE-IN-LINK-01
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+_TOOLS = Path(__file__).resolve().parent
+if str(_TOOLS) not in sys.path:
+    sys.path.insert(0, str(_TOOLS))
+
+import audit_baseline  # noqa: E402
+from corpus_paths import binding_corpus_scope  # noqa: E402
+
+RULE = "CITE-TITLE-IN-LINK-01"
+BASELINE_NAME = "cite_title_in_link"
+EXEMPT = frozenset({"doc_architecture.md"})
+
+CHAPTER_WORD = (
+    r"Twenty-Four|Twenty-Three|Twenty-Two|Twenty-One|Twenty|"
+    r"Nineteen|Eighteen|Seventeen|Sixteen|Fifteen|Fourteen|Thirteen|Twelve|Eleven|Ten|"
+    r"Nine|Eight|Seven|Six|Five|Four|Three|Two|One|Zero"
+)
+# The cite label at the start of the link text, and any locator after it.
+LABEL_RE = re.compile(
+    rf"^(?P<open>[*_]*)(?P<label>(?:Chapters?\s+(?:{CHAPTER_WORD})|Subcores?\s+\d+-[A-Z]))"
+    r"(?P<loc>(?:\s*,?\s*(?:§+\s*[\d.]+[a-z]?|Part\s+[A-Z]\b|Articles?\s+[IVXL]+(?:\.\d+)*))*)"
+    r"(?P<close>[*_]*)(?P<rest>.*)$",
+    re.S,
+)
+# [text](url) followed directly by a capitalized italic gloss (*Title*) or (_Title_).
+LINK_GLOSS_RE = re.compile(
+    r"\[(?P<text>(?:[^\[\]]|\[[^\]]*\])*)\]\((?P<url>[^)\s]+)\)"
+    r"(?P<gap>\s*)\((?P<mark>\*|_)(?P<gloss>[A-Z0-9][^*_()]*?)(?P=mark)\)"
+)
+SKIP_LINE_RE = re.compile(r"^\s*(\*\*(Previous|Next) file:\*\*|#{1,6} )")
+CODE_SPAN_RE = re.compile(r"`[^`]*`")
+
+
+def _norm(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def _replacement(m: re.Match[str]) -> str | None:
+    """Return the fixed cite for one finding, or None when a person must choose."""
+    text, url, gloss = m.group("text"), m.group("url"), m.group("gloss").strip()
+    lm = LABEL_RE.match(text)
+    if lm is None:
+        return None
+    rest = lm.group("rest").strip(" —–:-")
+    if rest:
+        if _norm(gloss) in _norm(rest):
+            return f"[{text}]({url})"
+        return None
+    # Keep the title inside any bold or italic around the label: [**Chapter Two Values**](…).
+    return f"[{lm.group('open')}{lm.group('label')}{lm.group('loc')} {gloss}{lm.group('close')}]({url})"
+
+
+def _iter_findings(line: str):
+    masked = CODE_SPAN_RE.sub(lambda c: "\x00" * len(c.group(0)), line)
+    for m in LINK_GLOSS_RE.finditer(masked):
+        if "\x00" in m.group(0):
+            continue
+        lm = LABEL_RE.match(m.group("text"))
+        if lm is None:
+            continue
+        rest = lm.group("rest").strip(" —–:-")
+        if rest and _norm(m.group("gloss")) not in _norm(rest):
+            # The link already carries its title; the gloss names something inside it.
+            continue
+        yield m
+
+
+def _lines(text: str):
+    in_fence = False
+    for lineno, line in enumerate(text.splitlines(), 1):
+        stripped = line.lstrip()
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
+            yield lineno, line, False
+            continue
+        yield lineno, line, not (in_fence or SKIP_LINE_RE.match(line))
+
+
+def scan_text_detailed(rel: str, text: str) -> list[tuple[str, str, str]]:
+    if rel in EXEMPT:
+        return []
+    findings: list[tuple[str, str, str]] = []
+    seen: Counter[str] = Counter()
+    for lineno, line, active in _lines(text):
+        if not active:
+            continue
+        for m in _iter_findings(line):
+            cite = f"[{m.group('text')}](…) (*{m.group('gloss')}*)"
+            snippet = f"{m.group('text')} | {m.group('gloss')}"
+            key = audit_baseline.make_key(rel, snippet, seen)
+            fixed = _replacement(m)
+            hint = (
+                f"write '{fixed.split('](')[0]}](…)'" if fixed else "put one title inside the link text and drop the gloss"
+            )
+            msg = f"{rel}:{lineno}: {RULE}: {cite} has its title outside the link: {hint}"
+            findings.append((key, snippet, msg))
+    return findings
+
+
+def scan_text(rel: str, text: str) -> list[str]:
+    return [msg for _k, _s, msg in scan_text_detailed(rel, text)]
+
+
+def fix_text(rel: str, text: str) -> tuple[str, int]:
+    """Move each fixable gloss into its link text. Returns (new_text, fixes)."""
+    if rel in EXEMPT:
+        return text, 0
+    out: list[str] = []
+    count = 0
+    for _lineno, line, active in _lines(text):
+        if active:
+            pieces: list[str] = []
+            pos = 0
+            for m in _iter_findings(line):
+                fixed = _replacement(m)
+                if fixed is None:
+                    continue
+                pieces.append(line[pos : m.start()])
+                pieces.append(fixed)
+                pos = m.end()
+                count += 1
+            pieces.append(line[pos:])
+            line = "".join(pieces)
+        out.append(line)
+    new = "\n".join(out)
+    if text.endswith("\n"):
+        new += "\n"
+    return new, count
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--root", default=".")
+    ap.add_argument("--fix", action="store_true", help="Move fixable glosses into the link text.")
+    ap.add_argument(
+        "--write-baseline",
+        action="store_true",
+        help=f"Rewrite the shrink-only {RULE} baseline from a full scan.",
+    )
+    args = ap.parse_args(argv)
+    root = Path(args.root).resolve()
+
+    files = [
+        rel
+        for rel in binding_corpus_scope(root)
+        if rel.endswith(".md") and (root / rel).exists()
+    ]
+
+    if args.fix:
+        total = 0
+        for rel in files:
+            path = root / rel
+            text = path.read_text(encoding="utf-8")
+            new, n = fix_text(rel, text)
+            if n:
+                path.write_text(new, encoding="utf-8")
+                total += n
+                print(f"  {rel}: {n} cite(s) fixed")
+        print(f"{RULE}: moved {total} title(s) into link text.")
+        return 0
+
+    all_findings: list[tuple[str, str, str]] = []
+    for rel in files:
+        all_findings.extend(scan_text_detailed(rel, (root / rel).read_text(encoding="utf-8")))
+
+    if args.write_baseline:
+        entries = [(k, s) for k, s, _m in all_findings]
+        audit_baseline.write(root, BASELINE_NAME, RULE, entries)
+        print(f"Wrote {len(entries)} {RULE} baseline entry(ies).")
+        return 0
+
+    new_findings, stale = audit_baseline.split(root, BASELINE_NAME, all_findings)
+    failed = False
+    if new_findings:
+        failed = True
+        print(f"FAIL: {RULE} — {len(new_findings)} linked cite(s) with the title outside the link.")
+        for msg in new_findings:
+            print("  " + msg)
+    if stale:
+        failed = True
+        print(
+            f"FAIL: {RULE} — {len(stale)} stale baseline entry(ies) in "
+            f"{audit_baseline.BASELINE_DIR / (BASELINE_NAME + '.json')} (fixed; run --write-baseline to shrink)."
+        )
+        for k in stale[:20]:
+            print("  " + k)
+    if failed:
+        return 2
+    print(
+        f"PASS: {RULE} — no new linked cites with the title outside the link "
+        f"({len(all_findings)} legacy baseline entry(ies) tracked)."
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

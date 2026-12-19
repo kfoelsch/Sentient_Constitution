@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-C**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.1–12.3 (with the §12 overview, now Subcore 4-A §7). It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-C**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.1–12.3 (with the §12 overview, now Subcore 4-A §7). It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
@@ -19,7 +19,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*); [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*).
-- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); [Subcore 4-B](subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control) (*Data Governance, Type O Baseline, and Sentient Control*).
+- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control).
 
 </details>
 
@@ -29,9 +29,9 @@
 
 **Purpose:** **Subcore 4-C** defines the three types that lean toward openness and sets their access and handling duties.
 
-**Role:** [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) places these types in the *open / accessible by default* and *audit-accessible, not public* bands; this Subcore states each type's content and duties. The shared baseline that makes **Type O** release a default for high-impact systems is in [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions).
+**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) places these types in the *open / accessible by default* and *audit-accessible, not public* bands; this Subcore states each type's content and duties. The shared baseline that makes **Type O** release a default for high-impact systems is in [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions).
 
-**Subcore scope:** Every system and institution that holds **Type E**, **Type G**, or **Type O** data. Personal, non-personal history, and internal-state content inside such material is typed under [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) (*Restricted and Non-Accessible Data Types*) and handled under the more protective type.
+**Subcore scope:** Every system and institution that holds **Type E**, **Type G**, or **Type O** data. Personal, non-personal history, and internal-state content inside such material is typed under [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) and handled under the more protective type.
 
 ### 2. Why Some Data Stays Open
 <details>
@@ -153,7 +153,7 @@ Openness is a protection too. Sentients need environmental and emergency data in
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Topic routing (mandatory read-with): [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands* — audit-accessible, not public).
-- Topic routing (mandatory read-with): [Subcore 4-B §4.2](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) (*Transparency levels and audit access*).
+- Topic routing (mandatory read-with): [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access).
 - Topic routing (mandatory read-with): [Subcore 4-A §3](subcore_04.010_data_types.md#3-determination-of-classification) (*Determination of classification* — most-restrictive applicable protections).
 - Read with: [§5 Type O](#5-type-o-open-public-oversight-baseline-disclosure-data) (*Public Oversight Baseline Disclosure*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*transparency levels and audit-access terms*).
 
@@ -171,7 +171,7 @@ Openness is a protection too. Sentients need environmental and emergency data in
 - preserve audit sufficiency and publish the strongest feasible **Type O** substitute where [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) applies, when raw **Type G** disclosure is inappropriate under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) or more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)
 - **limit further restriction of audit access** so that:
   - it does **not** defeat Disclosure posture or the **audit-accessible, not public** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands))
-  - further restriction is permitted only where more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification) or [Subcore 4-B §4.2](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) (*Transparency levels and audit access*) requires it
+  - further restriction is permitted only where more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification) or [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) requires it
   - further restriction is **not** used for convenience, reputational protection, or power preservation
 
 **Handling — prohibited.** Systems managing **Type G** data must **not:**
@@ -253,7 +253,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - Topic routing (mandatory read-with): [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands* — open / accessible by default).
   - Topic routing (mandatory read-with): [Subcore 4-B §6](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) (*Type O baseline for Class A/B/C systems* — scoped by System Charter, class, and System Boundaries; verified under Chapter Eight).
 - **Transparency and classification:**
-  - Topic routing (mandatory read-with): [Subcore 4-B §4.2](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) (*Transparency levels and audit access*).
+  - Topic routing (mandatory read-with): [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access).
   - Topic routing (mandatory read-with): [Subcore 4-A §3](subcore_04.010_data_types.md#3-determination-of-classification) (*Determination of classification* — most-restrictive applicable protections).
 - **Related material:**
   - Read with:

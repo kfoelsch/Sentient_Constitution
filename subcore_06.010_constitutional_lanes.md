@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 6-A**. Until 2026-11-20 its text was the term *Constitutional lane and functional separation* in CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 6-A**. Until 2026-11-20 its text was the term *Constitutional lane and functional separation* in CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*).
 >
 > **Upstream:** [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), the chapter this file is attached to.
 > **Downstream:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*), each institution's published lane map.
@@ -72,7 +72,7 @@ The seat types a lane hosts — the four core seats plus the containment, partic
 
 #### 1.4 Assessing a Lane Map
 
-Reviewers assess each lane's published function, host institution, binding duties, independence safeguards, accountable roles, and relationship to any system-class or stewardship burden under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*), including its [stewardship levels](subcore_08.010_system_classification.md#14-stewardship-criticality-levels).
+Reviewers assess each lane's published function, host institution, binding duties, independence safeguards, accountable roles, and relationship to any system-class or stewardship burden under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), including its [stewardship levels](subcore_08.010_system_classification.md#14-stewardship-criticality-levels).
 
 #### 1.5 When a Lane Fails
 
@@ -87,7 +87,7 @@ A lane fails if it is undefined, merged, or staffed in a way that defeats requir
 
 #### 1.6 Staffing a Lane (Class A and Class B)
 
-For a system of **Class A** or **Class B** under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*), each institution that hosts a constitutional lane with materially binding duties for it must have:
+For a system of **Class A** or **Class B** under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), each institution that hosts a constitutional lane with materially binding duties for it must have:
 
 - at least **three sentients** assigned to the lane;
 - documented competency and succession coverage for the lane; and

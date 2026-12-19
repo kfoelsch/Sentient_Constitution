@@ -30,7 +30,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
   - [Chapter Three](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
 - **Rights and remedy:**
   - [Chapter Four](core_04.000_rights_part_a.md) Rights Floor themes where institutions must deliver accessible challenge and service pathways, remedy, care, health, and related floors
-  - [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) where **CI-19.210** (*Remedy systems and institutional redress capacity*) carries institutional redress capacity
+  - [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) where **CI-19.210** (*Remedy systems and institutional redress capacity*) carries institutional redress capacity
 - **Governance:**
   - [Chapter Twenty](core_20.000_governance.md) constitutional contract, legitimacy, authorization, and stewardship — institutional mechanics
 

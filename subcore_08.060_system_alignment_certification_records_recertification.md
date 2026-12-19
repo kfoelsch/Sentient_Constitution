@@ -48,7 +48,7 @@ Subcore 8-F is the constitutional owner of these parts of system alignment certi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes); [Subcore 8-B §2.2 Certification at a Glance](subcore_08.020_system_alignment_certification_evaluation.md#22-certification-at-a-glance).
-- Read with: [Subcore 8-E](subcore_08.050_system_certification_record_contents.md#subcore-8-e-system-certification-record-contents) (*System Certification Record Contents*); [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+- Read with: [Subcore 8-E System Certification Record Contents](subcore_08.050_system_certification_record_contents.md#subcore-8-e-system-certification-record-contents); [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
 

@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **stewardship and trust** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **stewardship and trust** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -167,7 +167,7 @@ See **Anti-Segmentation Principle**.
         - comprehensibility stewardship.
 
         The obligation stands whether or not every sentient uses every path.
-      - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A](../subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
+      - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
       - **What the access supports:**
         - the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
         - the **oversight** leg — auditing under [Auditability](transparency_and_audit.md#defo11-auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) is one especially large process among sibling audit modes.
@@ -254,7 +254,7 @@ See **Anti-Segmentation Principle**.
       - **Measured monitoring:** Where materially relevant behavior supports **repeated, comparable measurement** under [Verifiability](transparency_and_audit.md#defo18-verifiability) read with [Auditability](transparency_and_audit.md#defo11-auditability):
         - **statistical process control** implements those feedback loops by watching variation over time;
         - that monitoring is paired with **documented investigation and correction** when indicators warrant; and
-        - its depth scales with the risk the process puts on others, under [Subcore 2-A](../subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) (*Process Monitoring and Statistical Process Control*).
+        - its depth scales with the risk the process puts on others, under [Subcore 2-A Process Monitoring and Statistical Process Control](../subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
       - **Scale and presentation:** The discipline is scaled to:
         - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
         - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
@@ -921,7 +921,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:**
     - cherry-picking one member definition to bypass another within admission scope ([§4.1 Joint Invocation and Satisfaction](../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction); Subcore 3-B §3 (*Definition Integrity and Anti-Evasion Constraints*) through §3 (*Non-Compliance from Observable System Behavior*)); and
     - isolated formal compliance with disclosure or audit artifacts that defeats substantively informed understanding, independent verification, or effective challenge.
-  - **Secondary failure:** looking compliant in one implementation file while related duties that the same trust claim depends on remain unmet in another — see [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (*Combined Satisfaction of Jointly Applicable Incorporated Obligations*).
+  - **Secondary failure:** looking compliant in one implementation file while related duties that the same trust claim depends on remain unmet in another — see [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations).
   - **Tertiary failure:**
     - treating trust-erosion patterns as non-material where Materiality-family definitions require treating them as material; and
     - splitting evaluation so no member definition captures the full functional wrong.

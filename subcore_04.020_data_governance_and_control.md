@@ -3,23 +3,23 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§7–11. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§7–11. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
 
 <br>
 
-**Subcore 4-B** is the constitutional owner of **data governance**: proportional access and handling, cross-domain governance (reclassification and lifecycle, transparency levels and audit access, integrity of handling, accountability and attribution, proportional retention), separation of data domains, the **Type O** public baseline for Class A/B/C systems and institutions and for System Certification Records and Institutional Certification Records, and sentients' control over their own data (identity self-ownership, continuity-critical exportability, collection notice, and deletion). What each data type is, and how data is typed, stays in [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*).
+**Subcore 4-B** is the constitutional owner of **data governance**: proportional access and handling, cross-domain governance (reclassification and lifecycle, transparency levels and audit access, integrity of handling, accountability and attribution, proportional retention), separation of data domains, the **Type O** public baseline for Class A/B/C systems and institutions and for System Certification Records and Institutional Certification Records, and sentients' control over their own data (identity self-ownership, continuity-critical exportability, collection notice, and deletion). What each data type is, and how data is typed, stays in [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 ### 1. Purpose, Role, and Scope
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*); [Article VII](core_04.010_rights_part_b.md#article-vii-self-ownership) (*Self-Ownership*); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*); [Subcore 4-C](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o) (*Open and Audit-Accessible Data Types*); [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) (*Restricted and Non-Accessible Data Types*).
+- Read with: [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types); [Subcore 4-C Open and Audit-Accessible Data Types](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o); [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s).
 
 </details>
 
@@ -29,7 +29,7 @@
 
 **Purpose:** **Subcore 4-B** sets the handling rules that apply across all data types, so that typing data has real effect on how systems use it.
 
-**Role:** [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) says how data is typed and which band each type sits in; [Subcore 4-C](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o) (*Open and Audit-Accessible Data Types*), [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) (*Restricted and Non-Accessible Data Types*), and [Subcore 4-E](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t) (*Creative Works and Commercial Grants*) set the duties of each type. **Subcore 4-B** sets what every type shares: proportional access, lifecycle and audit governance, separation and attribution, the **Type O** public baseline, and sentients' control over their own data.
+**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) says how data is typed and which band each type sits in; [Subcore 4-C Open and Audit-Accessible Data Types](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o), [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s), and [Subcore 4-E Creative Works and Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t) set the duties of each type. **Subcore 4-B** sets what every type shares: proportional access, lifecycle and audit governance, separation and attribution, the **Type O** public baseline, and sentients' control over their own data.
 
 **Subcore scope:** Every system and institution that holds or processes data about sentients, the environment, or the info-sphere, with duties scaled to its class under **Subcore 8-A** (*System Classification*). The procedures for recording, disclosing, auditing, and challenging a system's handling stay in the systems corpus.
 

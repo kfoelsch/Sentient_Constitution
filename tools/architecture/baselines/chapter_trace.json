@@ -59,15 +59,15 @@
       "snippet": "[Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk)(2.000 §4.1)"
     },
     {
-      "key": "core_04.030_rights_part_d.md::d03c6333ae72",
-      "snippet": "- Read with: [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [§4.2 The Confidenc"
+      "key": "core_04.030_rights_part_d.md::cbefc26f93ce",
+      "snippet": "- Read with: [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [§4.2 The Confidence La"
     },
     {
       "key": "core_04.030_rights_part_d.md::d8e5876e2bc5",
       "snippet": "- Read with: [Article XXIII-D](#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the s"
     },
     {
-      "key": "core_04.040_rights_part_e.md::410a515bed1f",
+      "key": "core_04.040_rights_part_e.md::04ca97febae8",
       "snippet": "- Read with: [Article XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) for the no-zero-regime floor; [Article XXV-D](#article-xxv-d-recognition-re"
     },
     {
@@ -99,8 +99,8 @@
       "snippet": "[Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time"
     },
     {
-      "key": "core_04.050_rights_part_f.md::46b3172badcd",
-      "snippet": "- Downstream: [Subcore 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (*Automatic Integration, Review, and Conti"
+      "key": "core_04.050_rights_part_f.md::5490e22fc75a",
+      "snippet": "[Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)(13.000 §"
     },
     {
       "key": "core_04.050_rights_part_f.md::66dd2f8ab641",
@@ -111,8 +111,8 @@
       "snippet": "- Read with: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article VII-D](core_04.010_rights_part_b.md#article-vii-d-volun"
     },
     {
-      "key": "core_04.050_rights_part_f.md::9c2c91641838",
-      "snippet": "[Chapter Thirteen §3.3](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)(13.000 §3.3)"
+      "key": "core_04.050_rights_part_f.md::9f96536f9ee2",
+      "snippet": "- Downstream: [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continui"
     },
     {
       "key": "core_04.050_rights_part_f.md::a1d3dd173d52",
@@ -121,10 +121,6 @@
     {
       "key": "core_04.050_rights_part_f.md::a9023508f751",
       "snippet": "[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-reso"
-    },
-    {
-      "key": "core_04.050_rights_part_f.md::a9c23f6f4071",
-      "snippet": "[Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)(13.000 §3.1)"
     },
     {
       "key": "core_04.050_rights_part_f.md::b4967a115a3b",
@@ -139,8 +135,12 @@
       "snippet": "[Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-contin"
     },
     {
-      "key": "core_04.050_rights_part_f.md::e45fb24268bb",
-      "snippet": "[Chapter Thirteen §3.2](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden)(13.000 §3.2)"
+      "key": "core_04.050_rights_part_f.md::d954b0d2914d",
+      "snippet": "[Chapter Thirteen §3.2 Plain Statement of Effect and Burden](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden)(13.000"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::e5549b9a0c54",
+      "snippet": "[Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effec"
     },
     {
       "key": "core_04.050_rights_part_f.md::f0fbdbef66eb",
@@ -167,8 +167,8 @@
       "snippet": "- Downstream: [§5](#5-what-system-and-institutional-charters-must-state); [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification"
     },
     {
-      "key": "core_18.000_assemblies.md::31af9bde8f6b",
-      "snippet": "[Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders)(23.000)"
+      "key": "core_18.000_assemblies.md::d89324e34255",
+      "snippet": "[Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-"
     },
     {
       "key": "core_20.000_governance.md::248441460dbe",
@@ -263,10 +263,6 @@
       "snippet": "[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)(12.000 §3)"
     },
     {
-      "key": "subcore_04.060_integrity_triggers_enforcement.md::24b6ff0ec1ce",
-      "snippet": "[Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)(16.000 §6)"
-    },
-    {
       "key": "subcore_04.060_integrity_triggers_enforcement.md::25b9cc456636",
       "snippet": "[Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-consti"
     },
@@ -275,16 +271,20 @@
       "snippet": "[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)(17.000 §3.5)"
     },
     {
-      "key": "subcore_04.060_integrity_triggers_enforcement.md::895876e72864",
-      "snippet": "[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)(6.000)"
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::87de6ed934bd",
+      "snippet": "[Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-ju"
     },
     {
       "key": "subcore_04.060_integrity_triggers_enforcement.md::b333eccbab50",
       "snippet": "[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)(2.050 §19)"
     },
     {
-      "key": "subcore_04.070_adoption_transition_architecture.md::706d0eca9a03",
-      "snippet": "[Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)(7.000)"
+      "key": "subcore_04.060_integrity_triggers_enforcement.md::ce660537b05d",
+      "snippet": "[Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-a"
+    },
+    {
+      "key": "subcore_04.070_adoption_transition_architecture.md::9738e208bedc",
+      "snippet": "[Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)(7.000)"
     },
     {
       "key": "subcore_06.010_constitutional_lanes.md::0bc62140deb1",
@@ -707,10 +707,6 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::06816af4bcf0",
-      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
-    },
-    {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e",
       "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
     },
@@ -721,6 +717,10 @@
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e#3",
       "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::104b2b43b44c",
+      "snippet": "[Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
     },
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::3544776bc0f6",
@@ -1095,16 +1095,16 @@
       "snippet": "[Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist)(7.000 §2)"
     },
     {
-      "key": "subcore_07.190_public_standards_office.md::895876e72864",
-      "snippet": "[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)(6.000)"
-    },
-    {
       "key": "subcore_07.190_public_standards_office.md::b4b05377f62d",
       "snippet": "[Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)(17.000 §3.2)"
     },
     {
       "key": "subcore_07.190_public_standards_office.md::b4b05377f62d#2",
       "snippet": "[Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)(17.000 §3.2)"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::ce660537b05d",
+      "snippet": "[Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-a"
     },
     {
       "key": "subcore_08.010_system_classification.md::2f0a334b462f",
@@ -1275,10 +1275,6 @@
       "snippet": "[Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines)(1.000 §8)"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::93c827607e01",
-      "snippet": "[Chapter Ten](core_10.000_standing_assessment.md#chapter-ten-standing-assessment)(10.000)"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::989c6e7289fe",
       "snippet": "[Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)(1.000 §8.2)"
     },
@@ -1287,12 +1283,16 @@
       "snippet": "[Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)(1.000 §8.2)"
     },
     {
-      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::6e6cdce6d629",
-      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
+      "key": "subcore_10.020_standing_assessment.md::a1f783e3fe9e",
+      "snippet": "[Chapter Ten Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment)(10.000)"
     },
     {
-      "key": "subcore_10.040_standing_measurement.md::398a5f3da327",
-      "snippet": "[Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)"
+      "key": "subcore_10.030_route_descriptor_constitutional_input_tables.md::ed2bde4349e8",
+      "snippet": "[Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::413d33116991",
+      "snippet": "[Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::6e6cdce6d629",
@@ -1315,8 +1315,8 @@
       "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
     },
     {
-      "key": "subcore_10.060_standing_integration.md::0ec8fc460308#2",
-      "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
+      "key": "subcore_10.060_standing_integration.md::45007ba89f0f",
+      "snippet": "[Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
     },
     {
       "key": "subcore_10.060_standing_integration.md::6168d0fa2a79",
@@ -1335,12 +1335,12 @@
       "snippet": "[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)"
     },
     {
-      "key": "subcore_11.010_recency_competency_clearance.md::0ec8fc460308",
-      "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
+      "key": "subcore_11.010_recency_competency_clearance.md::45007ba89f0f",
+      "snippet": "[Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
     },
     {
-      "key": "subcore_11.010_recency_competency_clearance.md::0ec8fc460308#2",
-      "snippet": "[Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
+      "key": "subcore_11.010_recency_competency_clearance.md::45007ba89f0f#2",
+      "snippet": "[Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)"
     },
     {
       "key": "subcore_11.010_recency_competency_clearance.md::577cf0549dc2",
@@ -1351,16 +1351,16 @@
       "snippet": "[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)"
     },
     {
+      "key": "subcore_12.010_special_locks.md::43d5f02674c7",
+      "snippet": "[Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::43d5f02674c7#2",
+      "snippet": "[Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
+    },
+    {
       "key": "subcore_12.010_special_locks.md::55bef566fdf2",
       "snippet": "[Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)(13.000 §4)"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::7a3ff7184894",
-      "snippet": "[Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::7a3ff7184894#2",
-      "snippet": "[Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
     },
     {
       "key": "subcore_12.010_special_locks.md::ebba2b7fe257",
@@ -1371,8 +1371,8 @@
       "snippet": "[Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)("
     },
     {
-      "key": "subcore_12.020_protective_containment_and_stasis.md::7a3ff7184894",
-      "snippet": "[Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
+      "key": "subcore_12.020_protective_containment_and_stasis.md::43d5f02674c7",
+      "snippet": "[Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)"
     },
     {
       "key": "subcore_12.020_protective_containment_and_stasis.md::cce78f0a9d63",
@@ -1387,20 +1387,20 @@
       "snippet": "[Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)(13.000 §5.3)"
     },
     {
-      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::6168d0fa2a79",
-      "snippet": "[Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement)(13.000)"
-    },
-    {
-      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::6168d0fa2a79#2",
-      "snippet": "[Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement)(13.000)"
-    },
-    {
       "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::75dad119a5cf",
       "snippet": "[Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)(12.000 §3.4)"
     },
     {
       "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::75dad119a5cf#2",
       "snippet": "[Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)(12.000 §3.4)"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::7dac60320c3f",
+      "snippet": "[Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effec"
+    },
+    {
+      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::7dac60320c3f#2",
+      "snippet": "[Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effec"
     },
     {
       "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::c710f7551bdb",
@@ -1495,8 +1495,8 @@
       "snippet": "[Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-su"
     },
     {
-      "key": "subcore_18.010_taxation.md::06816af4bcf0",
-      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+      "key": "subcore_18.010_taxation.md::104b2b43b44c",
+      "snippet": "[Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
     },
     {
       "key": "subcore_18.010_taxation.md::6de6407d4b8e",
@@ -1543,12 +1543,12 @@
       "snippet": "[Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement)(19.000 §8)"
     },
     {
-      "key": "subcore_19.010_special_enforcement.md::895876e72864",
-      "snippet": "[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)(6.000)"
-    },
-    {
       "key": "subcore_19.010_special_enforcement.md::c710f7551bdb",
       "snippet": "[Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)(13.00"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::ce660537b05d",
+      "snippet": "[Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-a"
     },
     {
       "key": "subcore_19.010_special_enforcement.md::e6d8662837a6",
@@ -1567,8 +1567,8 @@
       "snippet": "[Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)("
     },
     {
-      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::06816af4bcf0",
-      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::104b2b43b44c",
+      "snippet": "[Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
     },
     {
       "key": "subcore_19.030_domestic_violence_and_coercive_control.md::1bbb7a940679",
@@ -1579,10 +1579,6 @@
       "snippet": "[Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment)(12.000 §4.1)"
     },
     {
-      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::a9c23f6f4071",
-      "snippet": "[Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)(13.000 §3.1)"
-    },
-    {
       "key": "subcore_19.030_domestic_violence_and_coercive_control.md::dc213c2aa230",
       "snippet": "[Chapter Twelve §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment)(12.000 §4.1)"
     },
@@ -1591,12 +1587,16 @@
       "snippet": "[Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effec"
     },
     {
-      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::06816af4bcf0",
-      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::e5549b9a0c54#2",
+      "snippet": "[Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effec"
     },
     {
-      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::06816af4bcf0#2",
-      "snippet": "[Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::104b2b43b44c",
+      "snippet": "[Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
+    },
+    {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::104b2b43b44c#2",
+      "snippet": "[Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
     },
     {
       "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::2f2a7f7a85c3",
@@ -1611,12 +1611,12 @@
       "snippet": "[Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-contin"
     },
     {
-      "key": "subcore_20.010_governance_disclosure.md::e8673292ae02",
-      "snippet": "[Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000)"
+      "key": "subcore_20.010_governance_disclosure.md::7bfe4535572e",
+      "snippet": "[Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy"
     },
     {
-      "key": "subcore_20.010_governance_disclosure.md::e8673292ae02#2",
-      "snippet": "[Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000)"
+      "key": "subcore_20.010_governance_disclosure.md::7bfe4535572e#2",
+      "snippet": "[Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy"
     },
     {
       "key": "subcore_20.010_governance_disclosure.md::f3aba7cc936b",
@@ -1675,10 +1675,6 @@
       "snippet": "[Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality)(20.000 §6.2)"
     },
     {
-      "key": "subcore_20.030_voting_entitlement.md::6e6cdce6d629",
-      "snippet": "[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)"
-    },
-    {
       "key": "subcore_20.030_voting_entitlement.md::8fccb2a4a2f9",
       "snippet": "[Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-"
     },
@@ -1689,6 +1685,10 @@
     {
       "key": "subcore_20.030_voting_entitlement.md::ebba2b7fe257",
       "snippet": "[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::ed2bde4349e8",
+      "snippet": "[Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)"
     },
     {
       "key": "subcore_20.040_sortition_integrity.md::9e3901fd578e",
@@ -1823,10 +1823,6 @@
       "snippet": "[Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster)(2.040 §15.8)"
     },
     {
-      "key": "subcore_21.010_non_regression_determinations.md::02947243fe5e",
-      "snippet": "[Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)(21.000)"
-    },
-    {
       "key": "subcore_21.010_non_regression_determinations.md::03783a52a484",
       "snippet": "[Chapter Twenty-One §6 Protective Steps While a Change Is in Doubt](core_21.000_non_regression.md#6-protective-steps-while-a-change-is-in-doubt)(21.000 §6)"
     },
@@ -1849,6 +1845,10 @@
     {
       "key": "subcore_21.010_non_regression_determinations.md::b56c16124240#3",
       "snippet": "[Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor)(21.000 §3)"
+    },
+    {
+      "key": "subcore_21.010_non_regression_determinations.md::f31f9124e775",
+      "snippet": "[Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment"
     }
   ]
 }

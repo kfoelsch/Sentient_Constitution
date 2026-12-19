@@ -48,7 +48,7 @@ Subcore 8-D is the constitutional owner of these parts of system alignment certi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-B §1 Purpose, Role, and Scope](subcore_08.020_system_alignment_certification_evaluation.md#1-purpose-role-and-scope); [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
-- Read with: [Subcore 8-C](subcore_08.030_certification_seats_forum_roles_sequence.md#subcore-8-c-certification-seats-forum-roles-and-default-sequence) (*Certification Seats, Forum Roles, and Default Sequence*); [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record).
+- Read with: [Subcore 8-C Certification Seats, Forum Roles, and Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md#subcore-8-c-certification-seats-forum-roles-and-default-sequence); [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record).
 
 </details>
 
@@ -771,7 +771,7 @@ The forum may not meet any of these by certifying, or by continuing certificatio
 Denial and revocation act on the certification status. They do not by themselves shut a system down.
 
 - **Before either takes effect:** the forum states the interim protection and the reliance limits ([§4.2 Certification Defects and Correction](#42-certification-defects-and-correction), *Protection, correction, and verification*).
-- **Class A system whose interruption would cut off survival essentials before substitutes exist:** the status changes at once. Operation continues only as separately authorized interim reliance under [Subcore 8-F §4.3.5](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance) (*Class A Reliance*), with a dated plan for substitutes or a capable steward.
+- **Class A system whose interruption would cut off survival essentials before substitutes exist:** the status changes at once. Operation continues only as separately authorized interim reliance under [Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance), with a dated plan for substitutes or a capable steward.
 
 <a id="444-process"></a>
 

@@ -18,7 +18,7 @@ Chapter Eight is the constitutional owner of **system alignment certification**:
 
 **Role:** This chapter governs system alignment certification, together with its equally binding detail subcores.
 
-**Chapter scope:** Certification depth, record burden, review intervals, stakeholder review, and contest paths scale with material stake. A system's impact class sets the depth of assurance; it does not waive a required evaluation. Classification is in [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*), and evaluation is in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md).
+**Chapter scope:** Certification depth, record burden, review intervals, stakeholder review, and contest paths scale with material stake. A system's impact class sets the depth of assurance; it does not waive a required evaluation. Classification is in [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and evaluation is in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md).
 
 ### 2. Why Certification Uses Independent, Scaled Review
 

@@ -162,7 +162,7 @@ The five system impact classes are the frame for everything below. From most to 
 - **Class L, local, limited-impact, and non-critical:** its effects reach beyond a private unit but are local, replaceable, and containable.
 - **Class P, personal, private-use, isolated, and experimental:** its effects stay inside a private unit, with no meaningful outside reliance.
 
-[Subcore 8-A §7](subcore_08.010_system_classification.md#7-system-impact-classifications) (*System Impact Classifications*) holds the full definitions. Classes A, B, C, and L must publish and Class P may, and [§3.2 Which Classes Are Covered](#32-which-classes-are-covered) says how an Institution takes its class, from the Systems it runs or from its own impact.
+[Subcore 8-A §7 System Impact Classifications](subcore_08.010_system_classification.md#7-system-impact-classifications) holds the full definitions. Classes A, B, C, and L must publish and Class P may, and [§3.2 Which Classes Are Covered](#32-which-classes-are-covered) says how an Institution takes its class, from the Systems it runs or from its own impact.
 
 <a id="31-who-must-publish"></a>
 #### 3.1 Who Must Publish
@@ -503,7 +503,7 @@ A System Charter states, in plain language that affected sentients and auditors 
     - **Never a gate on forming:** a missing or weak plan is a missing item to log and correct, and it does not stop the Chartered Party from forming or publishing.
     - **In place before operations:** an Institution has its plan in place before it begins to exercise material authority over others, and in Class A, B, or C waits for a finding of readiness. A plan found missing or not reasonable, after notice and a hearing, must be fixed by a deadline, and a plan left unfixed is grounds for dissolution ([Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)).
 
-13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to its current [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record) or the current public view of that System Data Types Record. The System Data Types Record remains independently maintained and auditable under [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*). Disclosure and protected information follow **CS-4.305 §8.2** (*Disclose the System Data Types Record*); a public view does not replace the underlying System Data Types Record.
+13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to its current [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record) or the current public view of that System Data Types Record. The System Data Types Record remains independently maintained and auditable under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types). Disclosure and protected information follow **CS-4.305 §8.2** (*Disclose the System Data Types Record*); a public view does not replace the underlying System Data Types Record.
 
 <a id="52-charter-pointers"></a>
 #### 5.2 Charter Pointers
@@ -937,7 +937,7 @@ The formation check is kept in proportion to what it protects:
 - Downstream:
   - [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (S9-D §4.5);
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*);
+  - [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution);
   - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
 - Read with: [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold); [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze); [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 </details>
@@ -1024,8 +1024,8 @@ When the standing check or the authenticity check finds that the holder of a cov
 If a failure is still not resolved when the resolution window ends:
 
 - **Not stopped:** The Chartered Party is not stopped, and the miss is a finding in its next certification.
-- **Referral:** Where the failure still stands after the resolution window and a reasonable chance to resolve it in good faith, the lead forum refers it as realignment resistance, which opens structural review under [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) and **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
-- **The ladder:** That review follows the ladder in [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*), each step only where the lighter measures cannot protect the Constitution's obligations:
+- **Referral:** Where the failure still stands after the resolution window and a reasonable chance to resolve it in good faith, the lead forum refers it as realignment resistance, which opens structural review under [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) and **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
+- **The ladder:** That review follows the ladder in [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution), each step only where the lighter measures cannot protect the Constitution's obligations:
   - directed correction;
   - constrained authority;
   - a contraction order that returns the Chartered Party to below Class L;

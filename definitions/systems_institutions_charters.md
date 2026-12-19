@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **systems, institutions, and charters** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **systems, institutions, and charters** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -338,7 +338,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - **Rule:** Identify the System or Institution that holds or must hold the applicable System Charter or Institutional Charter under the conditions listed here.
     - **Not a defense:** A name alone does not establish a chartered party.
   - **Out of scope:**
-    - a Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published a System Charter or Institutional Charter and is not required to. It is not a Chartered Party until it publishes. The rules on forming apply to it all the same, and so does the consequence procedure in [Subcore 12-C](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) on a verified trigger carrying the required risk finding;
+    - a Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published a System Charter or Institutional Charter and is not required to. It is not a Chartered Party until it publishes. The rules on forming apply to it all the same, and so does the consequence procedure in [Subcore 12-C Consequence Orders and Dissolution](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) on a verified trigger carrying the required risk finding;
     - a sentient who holds an office in a Chartered Party. The holder is a steward of the office, and a failure by the holder lands on that office, not on the Chartered Party;
     - an office, forum, or governing board inside a Chartered Party, which is one of its seats and not the party itself;
     - a political community that adopts a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter), which is a different document; and

@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Nineteen** (*Enforcement*) — how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) that the standing pipeline, forums, and certification processes produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*Standards, Routing, and Forum Cases*) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) (*Forum Families, Escalation, Timely Resolution, and Support*), which say who decides, and it is read before [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), which adds special-enforcement rules, and [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Governance*), which governs the authority that carries binding orders out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Nineteen** (*Enforcement*) — how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) that the standing pipeline, forums, and certification processes produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Chapter Seventeen Forum Families, Escalation, Timely Resolution, and Support](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), which say who decides, and it is read before [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), which adds special-enforcement rules, and [Chapter Twenty Governance](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), which governs the authority that carries binding orders out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
 >
 > - **Constitutional owner:** how a binding order becomes real: who carries it out, when, and what stops it from being dodged, delayed, or quietly dropped.
 > - **Anti-relocation rule:** this chapter does not restate how binding orders are reached or who rules on disputes. The chapters that produce them keep their rules, and [§1](#1-purpose-role-and-scope) states what this chapter covers and leaves.
@@ -53,9 +53,9 @@ Chapter Nineteen is the constitutional owner of **how [binding orders](definitio
 **Role:** Where this chapter sits:
 
 - It takes every binding order of the standing pipeline, forum review, and certification processes as fixed. It does not reopen them and it adds no new kind of consequence.
-- It applies the [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) principle to the moment of delivery. While [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) asks whether real institutions can deliver standing effects and redress, this chapter states what delivery itself requires.
-- Carrying a binding order out is not a second judgment. Whoever carries it out acts within the binding order and is bound by the separation of duties in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
-- Refusal, delay, and evasion are matters the forums can hear under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*Standards, Routing, and Forum Cases*), and failing to enforce can itself be misconduct under [Subcore 14-A §6 Shielding Misconduct and Failing to Enforce](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce).
+- It applies the [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) principle to the moment of delivery. While [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) asks whether real institutions can deliver standing effects and redress, this chapter states what delivery itself requires.
+- Carrying a binding order out is not a second judgment. Whoever carries it out acts within the binding order and is bound by the separation of duties in [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- Refusal, delay, and evasion are matters the forums can hear under [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), and failing to enforce can itself be misconduct under [Subcore 14-A §6 Shielding Misconduct and Failing to Enforce](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce).
 
 **Chapter scope:** The chapter covers:
 
@@ -73,9 +73,9 @@ How binding orders are reached stays with the chapters that produce them. Staffi
 
 No enforcement text has moved here from the chapters below — the sections in this chapter cite those rules where they stand:
 
-- [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences — Remedy, Correction, and Locks*);
-- [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*Final Standing Effect, Restoration, and Enforcement*); and
-- [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*Standards, Routing, and Forum Cases*).
+- [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks);
+- [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement); and
+- [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
 
 Money and seizure, potential violence, and root-cause evaluation are routed to [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) under [§8 Routing to Special Enforcement](#8-routing-to-special-enforcement).
 
@@ -95,7 +95,7 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients receive the remedies they are owed;
     - [Continuity](core_00.000_preamble.md#continuity): harm stops paying, which protects shared systems;
-- [Chapter Two](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (*Values and Principles*) principles:
+- [Chapter Two Values and Principles](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);
 - Chapter Four Articles:
@@ -260,13 +260,13 @@ Every body named to carry out binding orders under §4 (*Who Carries Out Binding
 **Special enforcement adds:**
 
 - **Procedure:** [Subcore 19-B §5.1 Statistical Process Control](subcore_19.020_special_enforcement_procedure.md#51-statistical-process-control);
-- **Special Enforcement Office:** [Subcore 19-A §3.5.3](subcore_19.010_special_enforcement.md#353-statistical-process-control-and-independent-checks) (*Statistical Process Control and Independent Checks*); and
-- **Domestic Enforcement Office:** [Subcore 19-C §6.3](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction) (*Statistical Process Control and Correction*).
+- **Special Enforcement Office:** [Subcore 19-A §3.5.3 Statistical Process Control and Independent Checks](subcore_19.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
+- **Domestic Enforcement Office:** [Subcore 19-C §6.3 Statistical Process Control and Correction](subcore_19.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction).
 
 **Protection for those at risk of violence adds:**
 
-- **Protection services:** [Subcore 19-D §6](subcore_19.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services) (*Statistical Process Control in Protection Services*); and
-- **Safe contact and data protection:** [Subcore 19-E §12](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection) (*Statistical Process Control for Safe Contact and Data Protection*).
+- **Protection services:** [Subcore 19-D §6 Statistical Process Control in Protection Services](subcore_19.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services); and
+- **Safe contact and data protection:** [Subcore 19-E §12 Statistical Process Control for Safe Contact and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection).
 
 **Security incidents:** each such body also watches these incidents, counting near misses beside incidents:
 

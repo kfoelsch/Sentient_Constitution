@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **agency, consent, and expression** under [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (*Foundational Definitions*); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **agency, consent, and expression** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 
@@ -698,9 +698,9 @@ See **Anti-Segmentation Principle**.
   - **Consent and harm limits** (**Article XI-C** (*Hard Content*), *Consent and harm limits on hard content*):
     - **consent of those depicted:** hard content that depicts or identifies a real sentient is in scope only when made and shared with that sentient's consent. Sexual or intimate depictions have no exception ([Consent, Sexual](agency_consent_expression.md#defp-s13-consent-sexual)). For violent depictions and depictions that risk severe psychological harm, journalism, comparable reportage, and survivor testimony follow **Article XI-E** (*Press and Journalistic Activity*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) instead;
     - **withdrawn consent:** withdrawing consent, and what happens to hard content already shared, follow [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types), as **Article XI-C** (*Hard Content*) lists:
-      - the shared consent-integrity standard in [Subcore 4-A §4](../subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands*);
-      - withdrawal and deletion of published works in [Subcore 4-E §4.1](../subcore_04.050_data_types_creative_works_and_grants.md#41-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*); and
-      - extenuating-circumstance deletion of shared works, never used to destroy evidence of harm or abuse, in [Subcore 4-E §5](../subcore_04.050_data_types_creative_works_and_grants.md#5-shared-works) (*Shared Works*);
+      - the shared consent-integrity standard in [Subcore 4-A §4 Access-posture bands](../subcore_04.010_data_types.md#4-access-posture-bands);
+      - withdrawal and deletion of published works in [Subcore 4-E §4.1 Type W Access and Handling Duties](../subcore_04.050_data_types_creative_works_and_grants.md#41-type-w-access-and-handling-duties); and
+      - extenuating-circumstance deletion of shared works, never used to destroy evidence of harm or abuse, in [Subcore 4-E §5 Shared Works](../subcore_04.050_data_types_creative_works_and_grants.md#5-shared-works);
     - **consent of those who receive it:** open, labeled publication is in scope; sending or pushing hard content directly to a sentient who has not chosen to receive it is not; and
     - **purpose of harm:** hard content made, sent, or used for the express purpose of harming a sentient is not in scope. That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern, and must not be inferred from how disturbing the content is.
   - **Conduct read-with by category:**
