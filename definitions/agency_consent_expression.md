@@ -778,14 +778,14 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: autonomy to make and refuse informed decisions about yourself and your future, and to keep volitional continuity against manipulation and capture.*
+*In plain terms: the freedom to make and refuse informed decisions about yourself and your future, and to keep your wants, goals, and commitments your own, so manipulation or someone else's control does not take them over.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** Autonomy to:
       - make and refuse informed decisions about oneself and one's future; and
-      - maintain volitional continuity against manipulation and capture,
-      within this **Def.P4** cluster and **[Article X: Self-Determination, Agency, and Participation](../core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation)**.
+      - keep one's wants, goals, and commitments one's own over time, so that manipulation or another party's control does not take them over (see [Volitional Integrity](agency_consent_expression.md#defp45-volitional-integrity)).
+      This autonomy is protected within this **Def.P4** cluster and **[Article X: Self-Determination, Agency, and Participation](../core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation)**.
     - **Rule:** Protect autonomy over the decisions and actions listed here within constitutional bounds.
     - **Not a defense:** Formal choice alone does not establish self-determination where real agency is impaired.
   - **Out of scope:**
