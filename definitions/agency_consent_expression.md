@@ -198,17 +198,21 @@ This file is the constitutional owner of definitions on **agency, consent, and e
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether choice remains informed and voluntary — not whether pressure or deception was dressed up as persuasion.
 
-    **Primary assessment:** Include repeated, scaled, and strategic use. Separate legitimate persuasion from prohibited manipulation where the distinction is material to outcomes and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency). For commercial exchanges involving:
-    - bodily integrity;
-    - private-space or in-home performance;
-    - isolated work;
-    - platform-mediated matching; or
-    - material asymmetry between parties,
-    treat the following as heightened [Risk](safety_resilience_emergency.md#defc-s65-risk) pathways:
-    - concealment;
-    - lock-in;
-    - reputation retaliation; and
-    - payment leverage.
+    **Primary assessment:**
+    - **Look at patterns, not just single acts:** include conduct that is repeated, used at scale, or used deliberately as a strategy.
+    - **Tell persuasion from manipulation:** where the difference matters to the outcome and to [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), decide which one the conduct is. Persuasion that leaves the choice informed and free is allowed; manipulation is prohibited.
+    - **Take extra care in high-risk paid exchanges:**
+      - **Settings:** a paid exchange that involves any of the following:
+        - the body (bodily integrity);
+        - work done in someone's home or another private space;
+        - work done alone, away from others;
+        - matching through a platform; or
+        - a large imbalance between the two sides (for example in power, information, or money).
+      - **Tactics treated as heightened [Risk](safety_resilience_emergency.md#defc-s65-risk):** in those settings, treat these as especially likely routes to harm:
+        - hiding information (concealment);
+        - making it hard to leave (lock-in);
+        - threatening someone's reputation or ratings (reputation retaliation); and
+        - using payment as leverage (payment leverage).
 
     Apply that assessment consistently with **Article XII-B** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
 <a id="coercion-and-manipulation-constitutional-c"></a>

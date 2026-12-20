@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1970–1977
+# Archived doc_architecture move history: moves 1970–1978
 
 Archived on 2026-12-20 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -19,3 +19,5 @@ Archived on 2026-12-20 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand nine hundred and seventy-sixth move (Spot-check independent leads for Class P and L analyses, custodian decision, 2026-12-18, changes core text, committed).** [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest) now adds a spot-check condition mirroring §8: the [Subcore 7-T](../subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) (*Public Root-Cause Evaluation Office*) draws by lot at least one in ten of the other Class P and L analyses opened per year, and each one drawn gets an independent lead. Operating Parties notify the office when they open an analysis, before naming a lead. Subcore 7-T §4 updated to match.
 
 **One thousand nine hundred and seventy-seventh move (Custodian sign-off for Subcore 2-B Root-Cause Analysis and Corrective Action, custodian decision, 2026-12-18, committed).** The custodian signed off on [Subcore 2-B — Root-Cause Analysis and Corrective Action](../subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action), recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01.
+
+**One thousand nine hundred and seventy-eighth move (Separate list for sentients that are not biological in Subcore 19-B §4.4, custodian, asked in session, 2026-12-18, layout only, committed).** In [Subcore 19-B §4.4 The Force Ladder](../subcore_19.020_special_enforcement_procedure.md#44-the-force-ladder), *Sentients that are not biological* was a bullet beside *Regular options* with its five force levels nested under it. It is now a bold paragraph of its own followed by its own numbered list (Containment to Force that risks death). Wording unchanged; no rule changes.
