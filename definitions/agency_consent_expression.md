@@ -838,7 +838,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** **[Article X-A](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*)**, read with this **Def.P4** cluster.
-    - **Rule:** Protect continuity and coherence of volitional states and decision integrity against the listed forms of degradation.
+    - **Rule:** Protect a sentient's ability to keep their wants, goals, and commitments steady and their own (volitional states), and to make decisions in their own way (decision integrity), against the kinds of interference listed below.
       - **Volitional states:** Continuity and coherence of a sentient's:
         - preferences;
         - purposes;
