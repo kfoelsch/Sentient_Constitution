@@ -514,7 +514,7 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: real capability-building and lifelong learning autonomy — skills that apply to real-world problems, not credential symbolism alone — with access sufficient to develop and exercise constitution-relevant capabilities.*
+*In plain terms: real capability-building and lifelong learning autonomy — skills that apply to real-world problems, not credential symbolism alone — with access sufficient to develop and exercise constitution-relevant capabilities, a learning environment that is healthy enough to learn in, and progress built on real mastery.*
 
 - **What it is**
   - **In scope:**
@@ -523,7 +523,9 @@ See **Anti-Segmentation Principle**.
       - **[Article IV-A: Equal Educational Access](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access)**; and
       - this **Def.P4** cluster;
       includes practical access sufficient to develop and exercise constitution-relevant capabilities that apply to real-world problems, not credential symbolism alone.
-    - **Rule:** Protect capability-building, lifelong learning, and contestable education autonomy under the conditions listed here.
+    - **Rule:** Protect capability-building, lifelong learning, and contestable education autonomy under the conditions listed here. Two conditions are critical:
+      - **Learning environment:** the place where learning happens, physical or online, is safe and healthy and helps learners focus and learn. It is free of [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying), intimidation, and neglect.
+      - **Mastery:** learners move forward by showing they can actually do what they have learned. Testing checks real-world performance and shows learners how to improve, so they build competence and justified confidence they can use outside the classroom.
     - **Not a defense:** Formal access alone does not establish educational agency.
   - **Out of scope:**
     - credential collection alone;
@@ -537,8 +539,10 @@ See **Anti-Segmentation Principle**.
     - whether what is taught applies to real-world problems sentients actually face;
     - whether sentients can get in and take part;
     - whether they are stuck in one path with no real way out;
-    - whether grading or evaluation is too opaque to challenge; and
-    - whether other real learning routes are being shut down or shoved aside.
+    - whether grading or evaluation is too opaque to challenge;
+    - whether other real learning routes are being shut down or shoved aside;
+    - whether the learning environment is safe and healthy and helps learners focus, or is undermined by harassment, bullying, intimidation, disorder, or neglect; and
+    - whether learners advance by showing mastery: testing checks what they can actually do, feedback shows them how to improve, and they come away with real-world competence and confidence, not just a passing grade.
   - **Secondary measure:** Even when credentials or enrollment exist on paper, also check whether education autonomy is hollowed out by:
     - weak [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — choice that is not real in practice;
     - [Accessibility](community_and_fairness.md#defp-i1-accessibility) barriers that keep sentients out;
@@ -554,7 +558,9 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:**
     - learning that does not apply to real-world problems;
     - symbolic-only access;
-    - credential gatekeeping that defeats capability formation; or
+    - credential gatekeeping that defeats capability formation;
+    - a learning environment so unsafe or unhealthy that it blocks learning;
+    - progression or testing that does not build real-world competence and confidence, for example moving learners on without mastery or testing only recall; or
     - splitting education into separate boxes so sentients lose any real way to challenge outcomes where **Article IV** (*Right to Sentient-Centered Education*) applies.
   - **Secondary failure:**
     - lock-in; or
