@@ -624,7 +624,7 @@ A model's output informs an evaluation but never binds a decision, and the evalu
 
 The office keeps its work open to checking and correction:
 
-- **Open publication:** each evaluation and review is published with its data, methods, assumptions, and correction history, except data that must be protected under the Chapter Four Rights Floor, which is described but withheld.
+- **Open publication:** each evaluation and review is published and corrected under *Open work and corrections* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Data that must be protected under the Chapter Four Rights Floor is described but withheld.
 - **Accuracy report:** each year the office publishes how its past estimates compared with outcomes, how Constitutional Forums decided the screening findings brought before them, and what it changed as a result.
 - **Outside review:** under *Audit of its work* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), within each method-review interval (by default, five years) a panel from outside the office reviews:
     - its methods and the accuracy of its past evaluations; and

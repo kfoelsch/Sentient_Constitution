@@ -810,9 +810,9 @@ The office coordinates with other bodies but directs none of them:
 
 The office keeps its work open to checking and correction:
 
-- **Open publication:** the outlook, register, guidance, assessments, plans, reports, reviews, incentive programs, awards, and submissions are published with their evidence, methods, and correction history.
+- **Open publication:** the outlook, register, guidance, assessments, plans, reports, reviews, incentive programs, awards, and submissions are published and corrected under *Open work and corrections* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 - **Look-back:** each outlook includes a comparison of the previous outlooks with what has happened since, and what the office changed as a result.
-- **Challenge:** any sentient may ask for a correction of an error of fact or method. Capture or manipulation of the office may be raised with an **Integrity** forum.
+- **Challenge:** capture or manipulation of the office may be raised with an **Integrity** forum.
 
 <a id="15-proportional-scaling"></a>
 

@@ -157,9 +157,7 @@ The office produces and publishes its statistics under these rules:
 - **Figures the Constitution assigns to it:** the office produces and publishes every statistic that another part of the Constitution assigns to it, on the schedule that part needs. These include:
   - **Assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay); and
   - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §8 Working with the Other Offices](subcore_07.050_public_risk_office.md#8-working-with-the-other-offices).
-- **Fixing and checking:**
-  - **Revisions and errors:** the office labels preliminary figures and revisions. It corrects errors openly, states their effect and reason, preserves the earlier version and correction history, and makes the correction accessible alongside the affected release.
-  - **Checkability:** the office makes its methods and supporting data available for checking to the extent consistent with §5 (*Information Handling and Privacy*). Where protected data cannot be public, a qualified independent audit path remains available under Chapter Seven §3 (*Information handling and privacy*).
+- **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), with §5 (*Information Handling and Privacy*) governing what supporting data can be public.
 
 <a id="41-measuring-constitutional-results"></a>
 #### 4.1 Measuring Constitutional Results
