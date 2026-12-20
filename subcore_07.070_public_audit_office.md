@@ -50,7 +50,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
   - works within firm limits on its power (§8 *Limits on Its Power*);
   - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
 - **Its own accountability:**
-  - is itself audited and can be challenged (§10 *Records, Audit of the Auditor, and Challenge*).
+  - is itself audited and can be challenged (§10 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -278,8 +278,8 @@ The office works with the other bodies as follows:
 - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), and funding floors, where a consequence turns on them, and publishes what it finds.
 - **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
 
-<a id="10-records-audit-of-the-auditor-and-challenge"></a>
-### 10. Records, Audit of the Auditor, and Challenge
+<a id="10-records-audit-and-challenge"></a>
+### 10. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -293,20 +293,15 @@ The office works with the other bodies as follows:
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, is itself audited by someone it does not choose, and can be challenged by anyone its work affects.*
 
-**Records:**
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Public trail:** the office keeps its methods, verification calendar, findings, flags, corrections, and referrals open to the public, subject to Chapter Seven §3 (*Information handling and privacy*).
-- **Yearly report:** it reports each year on the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
-
-**Audit of the auditor:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the office's methods and findings are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The same panel audits the disclosures of the office's own decision-makers and staff. The office does not choose its auditors, and the findings and its response are published. These sentients are left out of the draw:
-
-- anyone with a conflict of interest in the office or its findings;
-- the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
-- anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.
-
-**Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it under Chapter Seven §3 (*Audit and challenge*), before a forum that is not the office and has no stake in the figure. A successful challenge leads to a published correction, and the original stays visible beside it.
-
-**Scaling:** a small adopter may share or use a Public Audit Office under Chapter Seven §3 (*Scaling*), without reducing its independence from the bodies whose figures it checks or a sentient's route to challenge.
+- **Public trail:** its methods, verification calendar, findings, flags, corrections, and referrals.
+- **Yearly report:** the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
+- **Audit of the auditor:** within each method-review interval, the office's methods and findings, and the disclosures of its own decision-makers and staff, are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors. These sentients are left out of the draw:
+  - anyone with a conflict of interest in the office or its findings;
+  - the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
+  - anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.
+- **Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control
@@ -328,12 +323,12 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Verification errors:** verified figures later found wrong, and the size of the error.
 - **Backlog:** figures waiting for verification, by kind.
 
-**Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §10 (*Records, Audit of the Auditor, and Challenge*) does.
+**Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §10 (*Records, Audit, and Challenge*) does.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
 - **Information obtained:** access to identifiable or protected data obtained for a verification outside an assigned task, under §8 (*Limits on Its Power*); and
-- **Findings and flags:** verified figures, findings, and flags changed after publication outside the office's recorded correction process, under §10 (*Records, Audit of the Auditor, and Challenge*).
+- **Findings and flags:** verified figures, findings, and flags changed after publication outside the office's recorded correction process, under §10 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 

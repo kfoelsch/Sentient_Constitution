@@ -244,7 +244,7 @@ Any sentient may propose a policy of their own and have the office evaluate it, 
   - **Fee relief:** a requester who cannot pay may ask for a reduced or waived fee under a published rule. The office keeps a published share of its capacity for these evaluations (by default, one tenth of the capacity it gives to evaluations at cost).
 - **The evaluation:**
   - **Same evaluation:** the office evaluates the proposal by the same methods, template, and confidence ladder as any other (§5.1 (*Contents*) and §8 (*Even-Handedness and No Steering*)), in short form or in full as the requester chooses. Paying the fee buys the evaluation, never a finding.
-  - **Published like any other:** the proposal and the evaluation are published together, as every evaluation is under §10 (*Records, Accuracy, and Challenge*). Once submitted, a proposal cannot be withdrawn to keep its evaluation from being published.
+  - **Published like any other:** the proposal and the evaluation are published together, as every evaluation is under §10 (*Records, Audit, and Challenge*). Once submitted, a proposal cannot be withdrawn to keep its evaluation from being published.
 - **Limits:**
   - **Capacity:** evaluations required under §4.1 (*The Materiality Threshold*) through §4.4 (*Emergency Measures*) come first. The office publishes its queue and expected waiting times, and fees pay for added capacity, so that this route never slows required evaluations.
   - **What it is not:** an evaluation at cost does not put a proposal before the governing authority or any forum. A sponsor who later introduces the same proposal may rely on the evaluation, updated under §6 (*Timing, Response, and No Veto*) if the proposal has changed.
@@ -280,7 +280,7 @@ Before any full evaluation, the office screens each proposal against this Consti
 
 - **Emergency measures:** the screen never delays a measure under §4.4 (*Emergency Measures*). It is done with the evaluation before any continuation.
 - **Evaluation at cost:** for a proposal under §4.5 (*Evaluation at Cost*) found not aligned, the requester pays only the published cost of the screen.
-- **Kept honest:** every screen is published with its reasons, and the yearly accuracy report in §10 (*Records, Accuracy, and Challenge*) shows how Constitutional Forums decided the findings brought before them.
+- **Kept honest:** every screen is published with its reasons, and the yearly accuracy report in §10 (*Records, Audit, and Challenge*) shows how Constitutional Forums decided the findings brought before them.
 
 <a id="47-proposed-amendments"></a>
 
@@ -367,7 +367,7 @@ A proposal above the threshold comes with its sponsor's own account of what it w
   - **Not fit for purpose:** the sponsor may revise the statement once before the final decision. The rating and any revision are published with the evaluation, and the governing authority's response under §6 (*Timing, Response, and No Veto*) addresses a not-fit rating that stands.
 - **Checked against the office:**
   - **The office's own estimate:** the office still makes its own estimate of every effect that is material or contested, and says where it agrees or differs with the sponsor. A fit rating never replaces the office's evaluation.
-  - **Tracked over time:** the yearly accuracy report in §10 (*Records, Accuracy, and Challenge*) shows each sponsor's ratings over time, so that the quality of sponsors' analysis can be seen to improve or not.
+  - **Tracked over time:** the yearly accuracy report in §10 (*Records, Audit, and Challenge*) shows each sponsor's ratings over time, so that the quality of sponsors' analysis can be seen to improve or not.
 
 <a id="6-timing-response-and-no-veto"></a>
 
@@ -526,7 +526,7 @@ Wherever it can, the office evaluates a proposal without its evaluators knowing 
 - **Kept apart:** staff who take no part in the evaluation prepare the blind copy and hold the full record. A member who gave drafting help on a proposal under §8.3 (*Drafting Help*) does not evaluate it.
 - **Revealed after the findings:** the sponsor is revealed to the evaluators only after the findings are recorded. Any change to a finding after that is published with its reason.
 - **Where it cannot be done:** where the sponsor cannot be hidden, such as a proposal only the governing authority can make or one already debated in public, the evaluation says so and why.
-- **Reported:** the yearly accuracy report in §10 (*Records, Accuracy, and Challenge*) states how many evaluations were done blind and why the others were not.
+- **Reported:** the yearly accuracy report in §10 (*Records, Audit, and Challenge*) states how many evaluations were done blind and why the others were not.
 
 <a id="9-open-decision-making-models"></a>
 
@@ -606,9 +606,8 @@ Where a data set an evaluation needs cannot be published without harm to safety 
 
 A model's output informs an evaluation but never binds a decision, and the evaluation still states its confidence under §5 (*What an Evaluation Contains*).
 
-<a id="10-records-accuracy-and-challenge"></a>
-
-### 10. Records, Accuracy, and Challenge
+<a id="10-records-audit-and-challenge"></a>
+### 10. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -622,16 +621,14 @@ A model's output informs an evaluation but never binds a decision, and the evalu
 
 *In plain terms: everything the office publishes can be checked, and each reporting year it shows how its past predictions turned out.*
 
-The office keeps its work open to checking and correction:
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Open publication:** each evaluation and review is published and corrected under *Open work and corrections* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Data that must be protected under the Chapter Four Rights Floor is described but withheld.
-- **Accuracy report:** each year the office publishes how its past estimates compared with outcomes, how Constitutional Forums decided the screening findings brought before them, and what it changed as a result.
-- **Outside review:** under *Audit of its work* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), within each method-review interval (by default, five years) a panel from outside the office reviews:
-    - its methods and the accuracy of its past evaluations; and
-    - its access to information and its independence in practice.
-
-    The panel may include reviewers from other adopters' offices, and its findings are published with the office's response.
-- **Challenge:** any sentient may ask for a correction of an error of fact or method. Capture or manipulation of the office may be raised with an **Integrity** forum.
+- **Public trail:** each evaluation and review, with its data, methods, and assumptions. Data that must be protected under the Chapter Four Rights Floor is described but withheld.
+- **Track record:** the yearly comparison of its past estimates with outcomes also reports how Constitutional Forums decided the screening findings brought before them.
+- **Audit:** the review under *Audit of its work* is made by a panel from outside the office, which may include reviewers from other adopters' offices. It reviews:
+  - its methods and the accuracy of its past evaluations; and
+  - its access to information and its independence in practice.
+- **Challenge:** capture or manipulation of the office may also be raised with an **Integrity** forum.
 
 <a id="11-proportional-scaling"></a>
 

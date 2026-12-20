@@ -380,16 +380,13 @@ The office works with the other bodies as follows:
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, is audited by someone it does not choose, and can be challenged by anyone its work names.*
 
-**Records:**
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Public trail:** the office keeps its methods, filing calendar, reconciliations, flags, referrals, and corrections open to the public, subject to §8 (*Privacy and What It Keeps*).
-- **Yearly report:** it reports each year on the filings received and missed, the mismatches and flags raised, the referrals and their outcomes, and the major influencers listed and no longer current.
-
-**Audit:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), the Public Audit Office audits the office's methods, reconciliations, and listings, and the disclosures of its decision-makers and staff, and publishes what it finds. The office does not choose its auditors.
-
-**Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it under Chapter Seven §3 (*Audit and challenge*), before an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum that is not the office. A successful challenge leads to a published correction, and the original stays visible beside it, except for private details that §8 (*Privacy and What It Keeps*) forbids publishing.
-
-**Scaling:** a small adopter may share or use a Public Disclosure Office under Chapter Seven §3 (*Scaling*), without reducing its independence from those who file with it, the reach of the register across every covered body, or a sentient's route to challenge.
+- **Public trail:** its methods, filing calendar, reconciliations, flags, referrals, and corrections, subject to §8 (*Privacy and What It Keeps*).
+- **Yearly report:** the filings received and missed, the mismatches and flags raised, the referrals and their outcomes, and the major influencers listed and no longer current.
+- **Audit:** the Public Audit Office audits the office's methods, reconciliations, and listings, and the disclosures of its decision-makers and staff. The office does not choose its auditors.
+- **Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it before an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum. A published correction leaves out private details that §8 (*Privacy and What It Keeps*) forbids publishing.
+- **Scaling:** a shared office keeps the reach of the register across every covered body.
 
 <a id="12-statistical-process-control"></a>
 ### 12. Statistical Process Control

@@ -248,14 +248,11 @@ The office works with each of the other bodies as follows:
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, and can be challenged by anyone its work affects.*
 
-**Records:**
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Public trail:** the office keeps its methods, report forms, release rules, release log, referrals, and reasons for material decisions open to the public, subject to [Chapter Seven §3 Information handling and privacy](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- **Yearly report:** it reports each year on the reports received, the statistics published, the referrals made and their outcomes, the bodies that failed to report, data releases under §6 (*Protecting and Sharing Safety Data*), and the results of independent audits.
-
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 Audit and challenge](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). A body named in a statistic, and any sentient affected by a safety record or a release, may challenge it there. A challenge goes to a forum that is not the office and has no stake in the act challenged. A successful challenge leads to a published correction, and the original stays visible beside it.
-
-**Scaling:** a small adopter may share or use a Public Safety Office under [Chapter Seven §3 Scaling](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), without reducing its protections, its separation from the other offices under §3 (*Independence and Placement*), or a sentient's route to challenge.
+- **Public trail:** its methods, report forms, release rules, release log, referrals, and reasons for material decisions.
+- **Yearly report:** the reports received, the statistics published, the referrals made and their outcomes, the bodies that failed to report, and data releases under §6 (*Protecting and Sharing Safety Data*).
+- **Challenge:** a body named in a statistic, and any sentient affected by a safety record or a release, may challenge it.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control

@@ -247,13 +247,12 @@ The office works with other bodies as follows:
 
 *In plain terms: the treaty register and service totals are public, individual consular files stay private, and anyone denied a credential or consular help can challenge it.*
 
-**Records:** the office publishes the Treaty and External-Obligations Register, external-law conflict summaries, yearly compliance reports, aggregate consular assistance and credential-processing figures, and independent audit results, without identifying any individual sentient.
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering registered treaties and operational-annex review counts, observed treaty compliance and Chapter Twenty-Three external-law conflict mitigations, aggregate consular assistance and credential-processing service levels, and the results of independent audits.
-
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). Any sentient denied a travel or identity credential, refused consular assistance, or affected by an omission or error in the register may challenge the office's act or delay before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (or a [Sentient Forum](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) where urgent individual protection is at stake).
-
-**Scaling:** a small polity adopter may share a Public Consular and Treaty Office with other adopters, or use another adopter's office by published agreement, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing consular neutrality, privacy protections, or challenge routes.
+- **Public trail:** the Treaty and External-Obligations Register, external-law conflict summaries, yearly compliance reports, and aggregate consular assistance and credential-processing figures. Individual consular files stay private.
+- **Yearly report:** registered treaties and operational-annex review counts, observed treaty compliance, and mitigations of conflicts with external law under [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders), and aggregate consular assistance and credential-processing service levels.
+- **Challenge:** any sentient denied a travel or identity credential, refused consular assistance, or affected by an omission or error in the register may challenge the office's act or delay before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Sentient Forum](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) where urgent individual protection is at stake.
+- **Scaling:** a small polity adopter may share or use an office by published agreement, without reducing consular neutrality.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

@@ -54,7 +54,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 - **Its limits and checks:**
   - works within firm limits on its power (§7 *Limits on Its Power*);
   - works with the other offices without being under any of them (§8 *Working with the Other Offices*); and
-  - scores its own past ratings, is independently audited, and can be challenged (§9 *Records, Track Record, Audit, and Challenge*).
+  - scores its own past ratings, is independently audited, and can be challenged (§9 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -280,8 +280,8 @@ The offices are equals, none is under another, and each is kept apart from this 
 - **The Public Policy Office and Public Risk Office:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may request priority evaluations of scientific claims material to their work and use this office's published ratings and registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, replication-award compliance, and operational figures where consequences turn on them. It does not direct scientific methods or ratings.
 
-<a id="9-records-track-record-audit-and-challenge"></a>
-### 9. Records, Track Record, Audit, and Challenge
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -295,19 +295,16 @@ The offices are equals, none is under another, and each is kept apart from this 
 
 *In plain terms: the office keeps its methods and past ratings in the open, scores itself against what later replications show, is audited from outside, and can be challenged by anyone whose work it rated or who spots an error.*
 
-The office keeps its work open, scores its own past ratings, and answers to independent audit and challenge:
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Open to the public:**
-  - **Public trail:** the office keeps its priority rules, evaluation methods, replication calls, conflict disclosures, ratings, author responses, and corrections open to the public, subject to Chapter Seven §3 (*Information handling and privacy*).
-  - **Track record:** in each yearly report, the office scores its own past evaluations against later replications, corrections, and empirical outcomes, including where its earlier ratings proved too high or too low. The report also covers replication awards, null results published, and material access gaps.
-- **Outside checks:**
-  - **Audit:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), an independent reviewer outside the office reviews its evaluation methods, conflict screening, and replication selection, and publishes the findings and the office's response.
-  - **Challenge:** any author, institution, or affected sentient may challenge an evaluation, conflict screen, registry entry, or procedural failure under Chapter Seven §3 (*Audit and challenge*):
-    - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely methodological or technical;
-    - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged; and
-    - **Outcome:** a successful challenge leads to a published correction or re-evaluation, with the original kept visible beside it.
-- **Small adopters:**
-  - **Scaling:** a small adopter may share or use a Public Research Evaluation Office under Chapter Seven §3 (*Scaling*), without reducing its separation from research funders, its non-gatekeeping limits, or a sentient's route to challenge.
+- **Public trail:** its priority rules, evaluation methods, replication calls, conflict disclosures, ratings, and author responses.
+- **Yearly report:** replication awards, null results published, and material access gaps.
+- **Track record:** it scores its past evaluations against later replications, corrections, and empirical outcomes, including where its earlier ratings proved too high or too low.
+- **Audit:** the reviewer covers its evaluation methods, conflict screening, and replication selection.
+- **Challenge:** any author, institution, or affected sentient may challenge an evaluation, conflict screen, registry entry, or procedural failure, and a successful challenge may also lead to a re-evaluation:
+  - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely methodological or technical; and
+  - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
+- **Scaling:** a shared office keeps its separation from research funders and its non-gatekeeping limits.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

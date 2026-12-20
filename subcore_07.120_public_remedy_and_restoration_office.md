@@ -50,7 +50,7 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 - **Its limits and checks:**
   - works within firm limits on its power (§7 *Limits on Its Power*);
   - coordinates with forums, enforcement, and other offices without being under any of them (§8 *Working with the Other Offices and Forums*); and
-  - keeps its operations auditable, protects survivor and dependent privacy, and answers to independent audit and challenge (§9 *Records, Track Record, Audit, and Challenge*).
+  - keeps its operations auditable, protects survivor and dependent privacy, and answers to independent audit and challenge (§9 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -278,8 +278,8 @@ The offices are equals, and none is under another:
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits this office's escrow accounts, insolvency-bridge reserves, parity calculations, and backlog reports, without directing individual case files.
 - **Reports of evasion, capture, or underfunding:** a report of hidden evasion or capture of a remedy system is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger), and goes to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off). Underfunding goes through the parity alert of §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
 
-<a id="9-records-track-record-audit-and-challenge"></a>
-### 9. Records, Track Record, Audit, and Challenge
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -293,23 +293,15 @@ The offices are equals, and none is under another:
 
 *In plain terms: aggregate delivery rates, backlogs, and parity ratios stay open to the public; personal and survivor data stays protected; and anyone can challenge delay, refusal, or inaccurate verification in an independent forum.*
 
-The office keeps its performance open, guards personal and survivor privacy, and answers to independent audit and challenge:
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Open to the public:**
-  - **Public reporting with privacy floors:**
-    - **Open:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable.
-    - **Protected:** individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
-  - **Track record:** in each yearly report, the office publishes:
-    - its milestone compliance against [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
-    - the share of ordered remedies verified delivered on time, and reassessment intake wait times; and
-    - how often its verification files or administrative refusals were corrected on forum challenge.
-- **Outside checks:**
-  - **Audit:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), an independent reviewer outside the office audits its escrow accounts, verification accuracy, survivor-privacy controls, conflict screening, and parity reporting, and publishes the findings and the office's response.
-  - **Challenge:** any harmed sentient, locked sentient, Chartered Party, or affected community may challenge administrative delay, refusal of intake, disbursement error, inaccurate completion verification, or parity-funding shortfalls under Chapter Seven §3 (*Audit and challenge*):
-    - **Usual route:** before the supervising [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) or the primary-stakes forum family; or
-    - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
-- **Small adopters:**
-  - **Scaling:** a small adopter may share or use a federated Public Remedy and Restoration Office under Chapter Seven §3 (*Scaling*), without reducing its parity-funding floor, survivor-privacy safeguards, or a sentient's route to challenge.
+- **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable. Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+- **Yearly report:** its milestone compliance against [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), the share of ordered remedies verified delivered on time, and reassessment intake wait times.
+- **Audit:** the reviewer audits its escrow accounts, verification accuracy, survivor-privacy controls, conflict screening, and parity reporting.
+- **Challenge:** any harmed sentient, locked sentient, Chartered Party, or affected community may challenge administrative delay, refusal of intake, disbursement error, inaccurate completion verification, or parity-funding shortfalls:
+  - **Usual route:** before the supervising [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) or the primary-stakes forum family; or
+  - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
+- **Scaling:** a small adopter may use a federated office, which keeps its parity-funding floor.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

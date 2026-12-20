@@ -324,9 +324,10 @@ The Office of the Census plans and conducts the adopter's census on a published 
 
 *In plain terms: the office keeps a trail of its work, tells the public what went wrong, and can be checked or challenged by someone outside it.*
 
-The office keeps its programs, methods, releases, revisions, and reasons for material decisions accessible as a public record, subject to §6 (*Information Handling and Privacy*). It reports each year on releases, census coverage work, material errors and corrections, and the results of independent audits. It identifies releases withheld or delayed and explains why without exposing protected information.
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-Independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). The office publishes how to report an error or challenge its conduct, considers reports, and records the outcome. A challenge goes to a forum that is not the office and has no stake in the act challenged. A small adopter may share or use an office under Chapter Seven §3 (*Scaling*), without reducing its protections or a sentient's route to challenge.
+- **Public trail:** its programs, methods, releases, revisions, and reasons for material decisions, subject to §6 (*Information Handling and Privacy*).
+- **Yearly report:** releases, census coverage work, and material errors and corrections. It names releases withheld or delayed and explains why, without exposing protected information.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

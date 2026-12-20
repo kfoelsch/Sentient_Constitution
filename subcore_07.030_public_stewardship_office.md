@@ -792,9 +792,8 @@ The office coordinates with other bodies but directs none of them:
       - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §7.6 (*Pause in an Emergency or Recession*), and requires no one to act.
   - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 
-<a id="14-records-accuracy-and-challenge"></a>
-
-### 14. Records, Accuracy, and Challenge
+<a id="14-records-audit-and-challenge"></a>
+### 14. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -808,11 +807,11 @@ The office coordinates with other bodies but directs none of them:
 
 *In plain terms: everything the office says can be checked, and it looks back regularly at how its earlier outlooks held up.*
 
-The office keeps its work open to checking and correction:
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Open publication:** the outlook, register, guidance, assessments, plans, reports, reviews, incentive programs, awards, and submissions are published and corrected under *Open work and corrections* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- **Look-back:** each outlook includes a comparison of the previous outlooks with what has happened since, and what the office changed as a result.
-- **Challenge:** capture or manipulation of the office may be raised with an **Integrity** forum.
+- **Public trail:** the outlook, register, guidance, assessments, plans, reports, reviews, incentive programs, awards, and submissions.
+- **Track record:** each outlook compares the previous outlooks with what has happened since.
+- **Challenge:** capture or manipulation of the office may also be raised with an **Integrity** forum.
 
 <a id="15-proportional-scaling"></a>
 

@@ -297,15 +297,12 @@ The office refers a risk to the body whose duty it is to act on it:
 
 *In plain terms: the office shows how often it was right, admits when it was wrong, and can be challenged by anyone its work affects.*
 
-**Records:**
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Public trail:** the office keeps its register, methods, warnings, referrals, responses, and reasons for material decisions open to the public, subject to [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*).
-- **Track record:** it publishes its past warnings and register entries against what happened, including warnings that proved wrong and material risks it missed, scored by a published method. A missed risk is reported once it is known.
-- **Yearly report:** it reports each year on the register, warnings, referrals and their outcomes, responses and failures to respond, its track record, and the results of independent audits.
-
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A body named in a warning or a register entry, and any sentient affected by one, may challenge it there. A challenge goes to a forum that is not the office and has no stake in the act challenged. A successful challenge leads to a published correction, and the original stays visible beside it.
-
-**Scaling:** a small adopter may share or use a Public Risk Office under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections, its separation from the Public Information Office under §3 (*Independence and Placement*), or a sentient's route to challenge.
+- **Public trail:** its register, methods, warnings, referrals, responses, and reasons for material decisions.
+- **Yearly report:** the register, warnings, referrals and their outcomes, and responses and failures to respond.
+- **Track record:** it scores its past warnings and register entries against what happened, including material risks it missed. A missed risk is reported once it is known.
+- **Challenge:** a body named in a warning or a register entry, and any sentient affected by one, may challenge it.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control
