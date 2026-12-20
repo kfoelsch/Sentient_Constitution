@@ -212,7 +212,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
         - hiding information (concealment);
         - making it hard to leave (lock-in);
         - threatening someone's reputation or ratings (reputation retaliation); and
-        - using payment as leverage (payment leverage).
+        - withholding, delaying, or threatening payment to change the agreed terms, especially after the work or service has been delivered (payment leverage).
 
     Apply that assessment consistently with **Article XII-B** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
 <a id="coercion-and-manipulation-constitutional-c"></a>
