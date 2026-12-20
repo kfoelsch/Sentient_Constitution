@@ -833,7 +833,7 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: the continuity and coherence of a sentient's preferences, purposes, intentions, and identity-constitutive commitments against manipulation, coercion, external control, or unauthorized interference with internal-state processes.*
+*In plain terms: the continuity and coherence of a sentient's preferences, purposes, intentions, and the deep commitments that make them who they are, against manipulation, coercion, external control, or unauthorized interference with internal-state processes.*
 
 - **What it is**
   - **In scope:**
@@ -843,7 +843,7 @@ See **Anti-Segmentation Principle**.
         - preferences;
         - purposes;
         - intentions; and
-        - identity-constitutive commitments.
+        - the deep commitments that make them who they are, such as core values, beliefs, and relationships.
       - **Protection against:** Degradation through:
         - manipulation;
         - coercion;
@@ -868,7 +868,7 @@ See **Anti-Segmentation Principle**.
     - resistance to covert manipulation, deception, or algorithmic exploitation of cognitive vulnerabilities;
     - protection from unauthorized external shaping of internal states through surveillance, inference, or behavioral conditioning;
     - preservation of meaningful choice architecture where [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) threatens to subvert apparent voluntariness; and
-    - continuity of identity-constitutive commitments against involuntary fragmentation or dissolution.
+    - whether the deep commitments that make a sentient who they are stay intact, rather than being broken apart or dissolved against their will.
 - **What must hold**
   - **Primary failure:**
     - systematic manipulation or coercion that subverts volitional continuity;
