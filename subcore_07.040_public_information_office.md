@@ -37,35 +37,29 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
   - [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another body’s specific measurement duties.
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) protects the office from direction and sets its funding, privacy, and review safeguards.
 - **Offices that use its figures:**
-  - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates policies, and the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks ahead. Both may use this office's published statistics, and neither directs its findings.
-- **Offices kept apart from it:**
-  - The [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) keeps the electorate roll. A census is a statistical count, not that roll.
-  - The [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records incidents, injuries, near misses, and outcomes, and publishes safety statistics. It is a separate Independent Body, and neither office passes the other identifiable data. This office may use its published safety statistics.
-  - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches and warns of risks to others. It is a separate Independent Body:
-      - **Kept apart:** the two offices share no decision-makers or funding, and neither directs the other;
-      - **No personal data:** this office does not pass it personal data collected for statistics, research, or the census; and
-      - **Published figures:** it may use this office's published statistics, and its past warnings are scored against this office's outcome data.
-  - The [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates external scientific and empirical claims using this office's nine-rung confidence ladder ([§4.2 The Confidence Ladder](#42-the-confidence-ladder)). It also commissions independent replications and keeps the public replication, null-result, and correction registry.
-      - **Kept apart:** neither office directs the other; and
-      - **No personal data:** this office does not pass it personal data collected for statistics, research, or the census.
+  - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates policies, and the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks ahead. Both may use this office's published statistics.
+  - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may use its published statistics, and its past warnings are scored against this office's outcome data.
+  - The [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates external scientific and empirical claims on this office's nine-rung confidence ladder ([§5 The Confidence Ladder](#5-the-confidence-ladder)).
+- **Figures it uses:** it may use the published safety statistics of the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
+- **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 
 **Scope:** The office:
 
 - **Measuring:**
   - measures constitutional results and maps them to the principles and measurement categories (§4.1 *Measuring Constitutional Results*);
   - keeps a public statistical program and produces official statistics (§4 *Public Statistics and Methods*);
-  - maintains and applies a nine-rung confidence ladder (§4.2 *The Confidence Ladder*);
+  - maintains and applies a nine-rung confidence ladder (§5 *The Confidence Ladder*);
 - **Publishing and protecting:**
   - publishes methods, limitations, uncertainty, releases, and corrections (§4 *Public Statistics and Methods*);
-  - protects information collected for its work (§5 *Information Handling and Privacy*);
+  - protects information collected for its work (§6 *Information Handling and Privacy*);
 - **Census and reporting:**
-  - plans and conducts a recurring census through its Office of the Census (§6 *Office of the Census*); and
-  - reports on its work and provides routes to audit and challenge (§7 *Records, Audit, and Challenge*).
+  - plans and conducts a recurring census through its Office of the Census (§7 *Office of the Census*); and
+  - reports on its work and provides routes to audit and challenge (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
 - **Decide:** policy, voting entitlement, legal status, sentience status, standing, or a forum matter; or
-- **Do other offices' work:** maintain the electorate roll or issue risk warnings.
+- **Do other offices' work:** maintain the electorate roll, which the [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) keeps (a census is a statistical count, not that roll), or issue risk warnings.
 
 The census is not a condition of rights or standing.
 
@@ -118,7 +112,11 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 
 **Who sits:**
 
-- **Competency gate:** the gate covers statistics, survey and census design, research methods, and data protection.
+- **Competency gate:** the competency gate covers:
+  - **Methods:** statistics, survey and census design, research methods, and data protection; and
+  - **Fields measured:** the fields its official statistics describe, such as labor and employment, economics, agriculture and food, industry, technology and information technology, health, housing, education, and ecology, so that those who measure a field understand what its figures mean and where they mislead.
+
+  The members cover these fields together, and the office adds a field to its published competency gate when it begins producing official statistics on it.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose results its statistics report.
 - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose statistics a decision-maker produced or checked during their term.
 
@@ -131,7 +129,6 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 **Also for this office:**
 
 - **Office of the Census:** the Office of the Census works within the office under the same safeguards. It is not a separate Independent Body.
-- **Separation of production and checking:** the office publishes its seat map and separates the production and independent checking of its work under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
 
 <a id="4-public-statistics-and-methods"></a>
 ### 4. Public Statistics and Methods
@@ -155,14 +152,12 @@ The office produces and publishes its statistics under these rules:
   - **Methods:** before a first release using a method, the office publishes its definitions, sources, collection and estimation methods, and known limits. A change states its reason and effective date, and compares old and new results where feasible, so a change in method is not mistaken for a change in conditions.
 - **What it releases:**
   - **Findings:** each release identifies its reference period, sources, definitions, uncertainty, coverage, and material limitations. It distinguishes estimates from observed counts and describes uncertainty in a form suited to the figure.
-      - **Breakdowns:** where an aggregate could conceal meaningful differences, it publishes a breakdown where reliable and consistent with §5 (*Information Handling and Privacy*). Otherwise it says why it cannot.
+      - **Breakdowns:** where an aggregate could conceal meaningful differences, it publishes a breakdown where reliable and consistent with §6 (*Information Handling and Privacy*). Otherwise it says why it cannot.
   - **Equal release:** results are released to everyone at the same published time. The office records a change to the release schedule and its reason. A result's content is not a reason to suppress it or favor a recipient.
 - **Figures the Constitution assigns to it:** the office produces and publishes every statistic that another part of the Constitution assigns to it, on the schedule that part needs. These include:
   - **Assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay); and
   - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §8 Working with the Other Offices](subcore_07.050_public_risk_office.md#8-working-with-the-other-offices).
-- **Fixing and checking:**
-  - **Revisions and errors:** the office labels preliminary figures and revisions. It corrects errors openly, states their effect and reason, preserves the earlier version and correction history, and makes the correction accessible alongside the affected release.
-  - **Checkability:** the office makes its methods and supporting data available for checking to the extent consistent with §5 (*Information Handling and Privacy*). Where protected data cannot be public, a qualified independent audit path remains available under Chapter Seven §3 (*Information handling and privacy*).
+- **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
 
 <a id="41-measuring-constitutional-results"></a>
 #### 4.1 Measuring Constitutional Results
@@ -178,14 +173,36 @@ The office maintains and publishes a constitutional measurement program. It meas
   - **Traces the results:** publishes the indicator or other evidence, source, population and period covered, method, uncertainty, and limitations alongside each mapping.
     - **Proxies:** it distinguishes observed outcomes from projections and from a proxy, explains what a proxy misses, and checks whether it still tracks the outcome it is used to represent. A convenient proxy cannot substitute for constitutional performance.
 - **How it is used:**
-  - **Makes differences visible:** shows changes over time and differences among affected groups where reliable and consistent with §5 (*Information Handling and Privacy*). It identifies missing groups, inaccessible evidence, and other gaps rather than treating absence of evidence as success.
+  - **Makes differences visible:** shows changes over time and differences among affected groups where reliable and consistent with §6 (*Information Handling and Privacy*). It identifies missing groups, inaccessible evidence, and other gaps rather than treating absence of evidence as success.
   - **Keeps judgment open:** publishes the evidence and its interpretation so others can inspect and challenge them. A mapping does not itself decide whether a right was violated, confer or remove standing, or replace a forum decision. The office does not reduce the Rights Floor or trade a right away through an aggregate score.
   - **Uses shared standards:** applies the standards Technical Forum Domains develop and maintain where the Constitution requires concrete measurement rules, under [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance). Other bodies retain the measurement and decision duties their own governing text assigns them.
 
-The office includes the program's results, material gaps, and changes in its yearly report under §7 (*Records, Audit, and Challenge*), with links to the evidence and methods. It updates the mapping when evidence, methods, or constitutional text change, and preserves the history under §4 (*Public Statistics and Methods*).
+The office includes the program's results, material gaps, and changes in its yearly report under §8 (*Records, Audit, and Challenge*), with links to the evidence and methods. It updates the mapping when evidence, methods, or constitutional text change, and preserves the history under §4 (*Public Statistics and Methods*).
 
-<a id="42-the-confidence-ladder"></a>
-#### 4.2 The Confidence Ladder
+<a id="5-the-confidence-ladder"></a>
+### 5. The Confidence Ladder
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4).
+- Read with: [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*); [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
+
+</details>
+
+<br>
+
+*In plain terms: one shared scale says how well the evidence supports a finding. This office keeps the scale, and other offices rate their own findings on it.*
+
+The office keeps one evidence scale for the Constitution:
+
+- **Its rungs:** §5.1 (*The Nine Rungs*) sets out the nine rungs and what each requires; and
+- **Its use:** §5.2 (*Applying the Confidence Ladder*) sets out how evidence is assessed against them, how ratings are checked, and how they are corrected.
+
+Other offices that rate evidence, including the [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), use this ladder and these rules.
+
+<a id="51-the-nine-rungs"></a>
+#### 5.1 The Nine Rungs
 
 *In plain terms: a finding comes with a nine-step description of how well the evidence supports it. More independent confirmation, better methods, and stronger statistical evidence raise confidence; a number on its own cannot prove a claim.*
 
@@ -207,37 +224,51 @@ The ladder considers three dimensions together: **confirmation**, meaning the am
 
 The office publishes criteria before applying them, including how the three dimensions are assessed for each type of evidence and how the rungs are distinguished. It applies shared technical standards where required under [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance). Where no suitable published criteria exist, it labels the finding **not yet rated**, explains the gap, and reports its uncertainty; it does not invent a rung. It may publish an early estimate when useful, clearly labeled as early and with the rating it has earned or the reason it is not yet rated.
 
-<a id="43-applying-the-confidence-ladder"></a>
-#### 4.3 Applying the Confidence Ladder
+<a id="52-applying-the-confidence-ladder"></a>
+#### 5.2 Applying the Confidence Ladder
 
 *In plain terms: the office checks whether sources really confirm one another, uses tests suited to the kind of evidence, and explains the rating so others can challenge it.*
 
-The office applies the ladder as follows:
+The office applies the ladder under the three subsections below: §5.2.1 (*Assessing the Evidence*), §5.2.2 (*Kinds of Evidence and Findings*), and §5.2.3 (*Checking and Correcting Ratings*).
 
-- **Assessing the evidence:**
-  - **Independent confirmation:** a repeat analysis of the same data may check a method but is not an independent source. The office discloses shared data, funding, methods, and other dependencies. Separate teams alone do not establish independence. Conflicts are disclosed and evaluated rather than treated as proof that a result is wrong.
-  - **Quality and conflicting evidence:** the assessment considers design, coverage, bias, missing evidence, reproducibility, and whether results apply to the stated claim. It identifies material contrary findings and explains their effect on the rating. It may not ignore them to reach a higher rung.
-  - **Statistical strength:** report effect size and an uncertainty interval where applicable, with assumptions and relevant limits.
-    - **Significance tests:** where significance tests are used, report their results and account for multiple tests and selective analysis.
-    - **Limits of a test:** a threshold or a small p-value alone does not establish truth, importance, absence of bias, or a rung. A discovery made after looking through data is identified as exploratory until independently tested.
-- **Kinds of evidence and findings:**
-  - **Effects and counts:**
-    - **No effect:** a failure to find a statistically significant effect does not establish that there is no effect. A claim that an effect is absent or too small to matter states the relevant threshold and uses evidence precise enough to assess it.
-    - **Official statistics and census:** confirmation may come from an independent source or method. Quality includes coverage, missingness, measurement error, and audit.
-      - **Precision and error:** precision or an audited error estimate is assessed in the context of the figure. A full count is not automatically error-free, and repeated use of one source is not independent confirmation.
-  - **Predictions and observation:**
-    - **Forecasts:** a forecast states its assumptions and range. Its assessment considers a published record of past forecasts against outcomes, coverage of stated ranges, and comparison with a suitable simple benchmark. Repeating the same forecast is not independent confirmation, and a new method without a track record is identified as such.
-    - **Nonexperimental evidence:** where experiments are impossible or unethical, suitable observational and other methods may support a high rung when their design, alternative explanations, uncertainty, and independent corroboration justify it. The office explains the basis rather than treating lack of an experiment as automatic disqualification.
-  - **Combining findings:**
-    - **Combined findings:** the office identifies material inputs and their dependencies. A weak input limits the result where it materially drives the conclusion. The office explains any reason the overall assessment differs from an input's rating.
-- **Checking and correcting ratings:**
-  - **Review before release:** a qualified method reviewer in the independent check seat, outside the producing team, checks the rating and its reasons before release.
-  - **Publication and correction:** the office publishes the evidence, reasons, material disagreements, and the criteria used, subject to §5 (*Information Handling and Privacy*). It records changes to a rating and their reasons. A rating can be challenged under §7 (*Records, Audit, and Challenge*), and no one may steer it because of the result.
+<a id="521-assessing-the-evidence"></a>
+##### 5.2.1 Assessing the Evidence
+
+For each rating, the office weighs the three dimensions of the ladder as follows:
+
+- **Independent confirmation:** a repeat analysis of the same data may check a method but is not an independent source. The office discloses shared data, funding, methods, and other dependencies. Separate teams alone do not establish independence. Conflicts are disclosed and evaluated rather than treated as proof that a result is wrong.
+- **Quality and conflicting evidence:** the assessment considers design, coverage, bias, missing evidence, reproducibility, and whether results apply to the stated claim. It identifies material contrary findings and explains their effect on the rating. It may not ignore them to reach a higher rung.
+- **Statistical strength:** report effect size and an uncertainty interval where applicable, with assumptions and relevant limits.
+  - **Significance tests:** where significance tests are used, report their results and account for multiple tests and selective analysis.
+  - **Limits of a test:** a threshold or a small p-value alone does not establish truth, importance, absence of bias, or a rung. A discovery made after looking through data is identified as exploratory until independently tested.
+
+<a id="522-kinds-of-evidence-and-findings"></a>
+##### 5.2.2 Kinds of Evidence and Findings
+
+Some kinds of evidence and findings need rules of their own:
+
+- **Effects and counts:**
+  - **No effect:** a failure to find a statistically significant effect does not establish that there is no effect. A claim that an effect is absent or too small to matter states the relevant threshold and uses evidence precise enough to assess it.
+  - **Official statistics and census:** confirmation may come from an independent source or method. Quality includes coverage, missingness, measurement error, and audit.
+    - **Precision and error:** precision or an audited error estimate is assessed in the context of the figure. A full count is not automatically error-free, and repeated use of one source is not independent confirmation.
+- **Predictions and observation:**
+  - **Forecasts:** a forecast states its assumptions and range. Its assessment considers a published record of past forecasts against outcomes, coverage of stated ranges, and comparison with a suitable simple benchmark. Repeating the same forecast is not independent confirmation, and a new method without a track record is identified as such.
+  - **Nonexperimental evidence:** where experiments are impossible or unethical, suitable observational and other methods may support a high rung when their design, alternative explanations, uncertainty, and independent corroboration justify it. The office explains the basis rather than treating lack of an experiment as automatic disqualification.
+- **Combining findings:**
+  - **Combined findings:** the office identifies material inputs and their dependencies. A weak input limits the result where it materially drives the conclusion. The office explains any reason the overall assessment differs from an input's rating.
+
+<a id="523-checking-and-correcting-ratings"></a>
+##### 5.2.3 Checking and Correcting Ratings
+
+Each rating is checked before release and stays open to correction afterward:
+
+- **Review before release:** a qualified method reviewer in the independent check seat, outside the producing team, checks the rating and its reasons before release.
+- **Publication and correction:** the office publishes the evidence, reasons, material disagreements, and the criteria used, subject to §6 (*Information Handling and Privacy*). It records changes to a rating and their reasons. A rating can be challenged under §8 (*Records, Audit, and Challenge*), and no one may steer it because of the result.
 
 The rung accompanies the office's figure or finding when it is published, along with the uncertainty and limitations needed to interpret it. The ladder does not set a minimum rung for a decision; the governing rules for that decision control.
 
-<a id="5-information-handling-and-privacy"></a>
-### 5. Information Handling and Privacy
+<a id="6-information-handling-and-privacy"></a>
+### 6. Information Handling and Privacy
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -249,14 +280,14 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 <br>
 
-*In plain terms: collecting information for public statistics does not give anyone permission to expose it or use it against the sentient who gave it.*
+*In plain terms: what a sentient tells the office for statistics stays protected. The office asks only for what it needs, publishes nothing that could single out one sentient, and never lets those answers be used to decide about, or as evidence against, the sentient who gave them or anyone they identify. Census answers are not used to change anyone's entry on the electorate roll either.*
 
 The office applies [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including *Information handling and privacy*, to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
 
 The office publishes no information that identifies a sentient directly or indirectly. Before releasing a breakdown or dataset, it checks for identification through small groups or combination with other available information, and withholds or adjusts the release where needed. It records transfers and reports unauthorized access or release as Chapter Seven §3 (*What Makes a Body Independent*) requires. The census is not the electorate roll, and census responses are not used to make or amend a roll entry.
 
-<a id="6-office-of-the-census"></a>
-### 6. Office of the Census
+<a id="7-office-of-the-census"></a>
+### 7. Office of the Census
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -272,17 +303,14 @@ The office publishes no information that identifies a sentient directly or indir
 
 The Office of the Census plans and conducts the adopter's census on a published recurring schedule. It:
 
-- **Planning and reach:**
-  - **Design:** publishes in advance the population, reference date, questions, collection methods, accessibility arrangements, and timetable. It explains why the information is needed and tests questions and methods for clarity and accessibility.
-  - **Coverage:** takes reasonable steps to reach sentients who are hard to count and offers accessible ways to respond. Categories and methods are stated openly and do not exclude a sentient merely because of the kind of sentient it is. The office distinguishes the population intended to be counted from the responses it actually receives.
-- **Results and protection:**
-  - **Quality:** reviews coverage after each census, assesses omissions and duplicate counts, and publishes aggregate results, coverage estimates, methods, uncertainty, and known limitations. It explains corrections and preserves their history under §4 (*Public Statistics and Methods*).
-  - **Protection:** collects only information needed for its stated statistical purposes and applies §5 (*Information Handling and Privacy*). It publishes no identifiable responses.
-- **Limits:**
-  - **No status decision:** being counted, omitted, or described in a category does not create, deny, or determine rights, legal status, or standing. The census does not decide sentience status or subject count.
+- **Design:** publishes in advance the population, reference date, questions, collection methods, accessibility arrangements, and timetable. It explains why the information is needed and tests questions and methods for clarity and accessibility.
+- **Coverage:** takes reasonable steps to reach sentients who are hard to count and offers accessible ways to respond. Categories and methods are stated openly and do not exclude a sentient merely because of the kind of sentient it is. The office distinguishes the population intended to be counted from the responses it actually receives.
+- **Quality:** reviews coverage after each census, assesses omissions and duplicate counts, and publishes aggregate results, coverage estimates, methods, uncertainty, and known limitations. It explains corrections and preserves their history under §4 (*Public Statistics and Methods*).
+- **Protection:** collects only information needed for its stated statistical purposes and applies §6 (*Information Handling and Privacy*). It publishes no identifiable responses.
+- **No status decision:** being counted, omitted, or described in a category does not create, deny, or determine rights, legal status, or standing. The census does not decide sentience status or subject count.
 
-<a id="7-records-audit-and-challenge"></a>
-### 7. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -296,12 +324,13 @@ The Office of the Census plans and conducts the adopter's census on a published 
 
 *In plain terms: the office keeps a trail of its work, tells the public what went wrong, and can be checked or challenged by someone outside it.*
 
-The office keeps its programs, methods, releases, revisions, and reasons for material decisions accessible as a public record, subject to §5 (*Information Handling and Privacy*). It reports each year on releases, census coverage work, material errors and corrections, and the results of independent audits. It identifies releases withheld or delayed and explains why without exposing protected information.
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-Independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). The office publishes how to report an error or challenge its conduct, considers reports, and records the outcome. A challenge goes to a forum that is not the office and has no stake in the act challenged. A small adopter may share or use an office under Chapter Seven §3 (*Scaling*), without reducing its protections or a sentient's route to challenge.
+- **Public trail:** its programs, methods, releases, revisions, and reasons for material decisions, subject to §6 (*Information Handling and Privacy*).
+- **Yearly report:** releases, census coverage work, and material errors and corrections. It names releases withheld or delayed and explains why, without exposing protected information.
 
-<a id="8-statistical-process-control"></a>
-### 8. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -324,7 +353,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
-- **Identifiable data:** access to or release of identifiable data collected for statistics or the census outside an assigned task, under §5 (*Information Handling and Privacy*);
+- **Identifiable data:** access to or release of identifiable data collected for statistics or the census outside an assigned task, under §6 (*Information Handling and Privacy*);
 - **Published figures:** published figures, and the data behind them, changed outside the office's recorded revision process; and
 - **Figures seen early:** figures seen or released before their scheduled release.
 

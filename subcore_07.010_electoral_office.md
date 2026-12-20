@@ -49,7 +49,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - **Money and lots:**
   - keeps the selection-funding disclosure register and compares each gift with the caps ([§6 Selection-Funding Register](#6-selection-funding-register));
   - runs the public draws that fill seats by lot ([§7 Public Draws](#7-public-draws)); and
-- **Its own accuracy:** reports each year on turnout, access, errors found, and how each was corrected ([§8 Records, Accuracy, and Challenge](#8-records-accuracy-and-challenge)).
+- **Its own accuracy:** reports each year on turnout, access, errors found, and how each was corrected ([§8 Records, Audit, and Challenge](#8-records-audit-and-challenge)).
 
 **Out of scope:** The office does not:
 
@@ -233,7 +233,7 @@ The office runs every election, recall vote, and community referendum under thes
 
 Before polls open and while voting is underway, the office enforces equal access and pre-published rules:
 
-- **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§8 Records, Accuracy, and Challenge).
+- **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§8 Records, Audit, and Challenge).
 - **Access:** every entitled sentient can vote in a form it can use, including sentients with disabilities and non-human sentients, at no cost to it. The office publishes how each form of voting works and keeps the secrecy of each vote.
 - **Equal treatment of candidates:** every candidate and every side of a question gets the same information, the same deadlines, and the same access to observe.
 
@@ -313,9 +313,8 @@ The office runs, by the published method of [Subcore 20-D §4 Published Integrit
 
 Each body keeps its own competency gate and conflict screen; the office runs the draw from the pool the body certifies, publishes the pool size and the result together, and does not change the pool.
 
-<a id="8-records-accuracy-and-challenge"></a>
-
-### 8. Records, Accuracy, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -329,12 +328,12 @@ Each body keeps its own competency gate and conflict screen; the office runs the
 
 *In plain terms: the office says each year how many mistakes it made and how it fixed them, and anyone can challenge an entry, a result, or a draw.*
 
-The office answers for its own accuracy, and its acts can be contested:
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Yearly report:** each reporting year the office publishes turnout and access figures by tier, area, and kind of sentient, the number of corrections, removals, provisional ballots, and complaints, the results of every post-vote audit, and every error it found and how it was corrected.
-- **Challenge:** a refusal of an entry, a removal, a correction, a voting-area line, a certified result, or a draw may be challenged under *Audit and challenge* in Chapter Seven §3 *What Makes a Body Independent*.
-  - **Before certification:** a challenge to a result filed before certification is decided before the result takes effect, unless the forum finds that it could not change the outcome.
-- **Remedy:** a successful challenge to a result leads to a recount, a rerun of the affected vote, or a correction of the result, as fits.
+- **Yearly report:** turnout and access figures by tier, area, and kind of sentient, the number of corrections, removals, provisional ballots, and complaints, the results of every post-vote audit, and every error it found and how it was corrected.
+- **Challenge:** a refusal of an entry, a removal, a correction, a voting-area line, a certified result, or a draw may be challenged:
+  - **Before certification:** a challenge to a result filed before certification is decided before the result takes effect, unless the forum finds that it could not change the outcome; and
+  - **Remedy:** a successful challenge to a result leads to a recount, a rerun of the affected vote, or a correction of the result, as fits.
 
 <a id="9-proportional-scaling"></a>
 
@@ -390,11 +389,11 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 - **On its own:** the office reviews every incident and every serious near miss on its own, without waiting for a statistical signal;
 - **At least Class B methods:** it applies at least the Class B duties of that section to these measures; and
-- **No delay:** a review never delays or replaces the audit under §5.3 (*Checking the Result*) or a challenge under §8 (*Records, Accuracy, and Challenge*). An incident or signal does not by itself show that a result is wrong: that is decided under §8 (*Records, Accuracy, and Challenge*).
+- **No delay:** a review never delays or replaces the audit under §5.3 (*Checking the Result*) or a challenge under §8 (*Records, Audit, and Challenge*). An incident or signal does not by itself show that a result is wrong: that is decided under §8 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 
-**Reported with its accuracy report:** these results are published with the report under §8 (*Records, Accuracy, and Challenge*).
+**Reported with its accuracy report:** these results are published with the report under §8 (*Records, Audit, and Challenge*).
 
 ---
 

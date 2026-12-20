@@ -50,7 +50,7 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 - **Limits and checks:**
   - works within firm limits on its power (§8 *Limits on Its Power*);
   - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
-  - keeps its methods public and can be challenged (§10 *Public Trail, Audit, and Challenge*).
+  - keeps its methods public and can be challenged (§10 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -355,8 +355,8 @@ The office works with the other bodies as follows:
 - **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
 
-<a id="10-public-trail-audit-and-challenge"></a>
-### 10. Public Trail, Audit, and Challenge
+<a id="10-records-audit-and-challenge"></a>
+### 10. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -370,15 +370,13 @@ The office works with the other bodies as follows:
 
 *In plain terms: the office shows its methods, is audited by others, and can be challenged by anyone its work affects.*
 
-**Published:** the office publishes its forecasting and certification methods before it uses them, each forecast and certified figure, each early warning, each ceiling notice, each step switched on or off, each shortfall and the lines reduced, and each pause, subject to Subcore 18-A §9 (*To privacy*).
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-**Yearly report:** it reports each year on revenue collected, the cost of collection and of complying, the accuracy of its past forecasts, and the state of the brake.
-
-**Audit:** its methods and figures are audited under Chapter Seven §3 (*Audit and challenge*), and its certified figures are verified by the Public Audit Office.
-
-**Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it under Chapter Seven §3 (*Audit and challenge*) before a forum that is not the office. A step stays in effect during the challenge unless the forum orders otherwise.
-
-**Scaling:** a small adopter may share a Public Tax Office with other adopters under Chapter Seven §3 (*Scaling*), keeping each adopter's ceiling, schedule, and taxpayer rights separate.
+- **Public trail:** its forecasting and certification methods, published before it uses them, and each forecast and certified figure, early warning, ceiling notice, step switched on or off, shortfall and the lines reduced, and pause, subject to Subcore 18-A §9 (*To privacy*).
+- **Yearly report:** revenue collected, the cost of collection and of complying, and the state of the brake.
+- **Audit:** its certified figures are also verified by the Public Audit Office.
+- **Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it. A step stays in effect during the challenge unless the forum orders otherwise.
+- **Scaling:** a shared office keeps each adopter's ceiling, schedule, and taxpayer rights separate.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control
@@ -407,7 +405,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 - **Taxpayer records:** access to a taxpayer's records outside an assigned task, and release of them outside a published rule;
 - **Payments and refunds:** refunds and protected payments sent to the wrong account, false refund claims paid, and payments made on altered records; and
-- **Records altered:** assessments and ledgers changed outside the office's recorded process, under §10 (*Public Trail, Audit, and Challenge*).
+- **Records altered:** assessments and ledgers changed outside the office's recorded process, under §10 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 

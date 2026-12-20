@@ -54,7 +54,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 - **Its limits and checks:**
   - works within firm limits on its power (§7 *Limits on Its Power*);
   - works with the other offices without being under any of them (§8 *Working with the Other Offices*); and
-  - keeps its public registry open, tracks its own accuracy against challenges, and answers to independent audit and forum review (§9 *Records, Track Record, Audit, and Challenge*).
+  - keeps its public registry open, tracks its own accuracy against challenges, and answers to independent audit and forum review (§9 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -272,17 +272,16 @@ The office works within these firm limits:
 
 *In plain terms: this office coordinates with the stewardship, research evaluation, audit, and system-certification bodies where their work meets, while staying independent of all of them.*
 
-The offices are equals, and none is under another:
+The offices are equals, none is under another, and each Independent Body among them is kept apart from this office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent):
 
 - **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
-  - **Kept apart:** the two offices share no decision-makers or funding.
   - **Recorded here:** this office records any resulting public-access conversion in the registry.
-- **The Public Research Evaluation Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims. Neither directs the other.
+- **The Public Research Evaluation Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims.
 - **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, examination backlogs, and fee-schedule compliance figures where consequences turn on them. It does not direct technical examination decisions.
 
-<a id="9-records-track-record-audit-and-challenge"></a>
-### 9. Records, Track Record, Audit, and Challenge
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -296,26 +295,21 @@ The offices are equals, and none is under another:
 
 *In plain terms: every filing, disclosure, rejection, expiry date, prior-art submission, and fee schedule stays open to the public; the office publishes how often its decisions are overturned; and anyone can challenge a decision in an independent forum.*
 
-The office keeps its work open, scores its own accuracy, and answers to independent audit and challenge:
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Open to the public:**
-  - **Open machine-readable registry:** everything the office registers or decides stays open and machine-readable, subject only to narrow temporary limits under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*). This covers:
-    - registered expressive works, functional applications, and full technical disclosures;
-    - prior-art submissions and examination decisions; and
-    - expiry dates, open-licensing fee schedules, voluntary waivers, and reclassifications.
-  - **Track record:** in each yearly report, the office publishes its examination turnaround times, prior-art cancellation rates, decisions sorting expressive from functional works, and how often its grants, denials, or fee schedules were modified or overturned on forum challenge.
-- **Outside checks:**
-  - **Audit:** within each method-review interval of Chapter Seven §3 (*Audit and challenge*), an independent reviewer outside the office audits:
-    - its prior-art search coverage, including community and traditional knowledge;
-    - its disclosure-sufficiency standards and conflict screening; and
-    - its LEQU fee calculations.
-
-    The reviewer publishes the findings and the office's response.
-  - **Challenge:** any claimant, user, community, or affected sentient may challenge a classification, grant, denial, prior-art re-examination outcome, fee schedule, or reclassification under Chapter Seven §3 (*Audit and challenge*):
-    - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is technical, novelty-based, or valuation-based; or
-    - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
-- **Small adopters:**
-  - **Scaling:** a small adopter may share or use a Public Creation and Invention Office under Chapter Seven §3 (*Scaling*), without reducing its independence from filing fees, its open prior-art channel, or a sentient's route to challenge.
+- **Public trail:** everything the office registers or decides stays open and machine-readable, subject only to narrow temporary limits under [Chapter Two Values and Principles](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) and **Article XIX-A** (*Lifecycle Governance and Environment Separation*). This covers:
+  - registered expressive works, functional applications, and full technical disclosures;
+  - prior-art submissions and examination decisions; and
+  - expiry dates, open-licensing fee schedules, voluntary waivers, and reclassifications.
+- **Yearly report:** examination turnaround times, prior-art cancellation rates, and decisions sorting expressive from functional works.
+- **Audit:** the reviewer audits:
+  - its prior-art search coverage, including community and traditional knowledge;
+  - its disclosure-sufficiency standards and conflict screening; and
+  - its LEQU fee calculations.
+- **Challenge:** any claimant, user, community, or affected sentient may challenge a classification, grant, denial, prior-art re-examination outcome, fee schedule, or reclassification:
+  - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is technical, novelty-based, or valuation-based; or
+  - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
+- **Scaling:** a shared office keeps its independence from filing fees and its open prior-art channel.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

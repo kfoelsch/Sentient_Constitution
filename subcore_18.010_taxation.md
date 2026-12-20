@@ -270,7 +270,7 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
     - why its development serves the [Flourishing](core_00.000_preamble.md#flourishing) or [Continuity](core_00.000_preamble.md#continuity) aim, such as clean energy, public-health capacity, supply of what the polity cannot safely do without, or research that markets underfund;
     - why markets will not develop it enough without help, and why a tax incentive serves better than a grant, a loan, a public purchase, or a rule; and
     - the measure of success and the date by which it should be met.
-  - **Asking for an entry:** an assembly, or any sentient, may ask the office to add or withdraw an entry. The office decides, publishes its reasons, and may be asked to correct an error of fact or method under [Subcore 7-C §14 Records, Accuracy, and Challenge](subcore_07.030_public_stewardship_office.md#14-records-accuracy-and-challenge).
+  - **Asking for an entry:** an assembly, or any sentient, may ask the office to add or withdraw an entry. The office decides, publishes its reasons, and may be asked to correct an error of fact or method under [Subcore 7-C §14 Records, Audit, and Challenge](subcore_07.030_public_stewardship_office.md#14-records-audit-and-challenge).
   - **Not location alone:** drawing a business, its profits, or its headquarters to the polity, or keeping it from leaving, is never by itself a strategic purpose.
   - **Review and withdrawal:** the office reviews each entry in each Yearly Stewardship Report against its measure of success. Once an entry is withdrawn, no new incentive may rely on it, and an incentive that already relies on it ends at its own lapse under [§4.4 Tax Breaks Under Review](#44-tax-breaks-under-review) without renewal.
 - **Form:**

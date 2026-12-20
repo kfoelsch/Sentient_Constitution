@@ -97,7 +97,11 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 **Who sits:**
 
-- **Competency gate:** the gate covers risk assessment and its methods, safety engineering, health and epidemiology, ecology, finance and systemic risk, and the security of digital systems, so that no single field sets the office's view of risk.
+- **Competency gate:** the competency gate covers:
+  - **Methods:** risk assessment and its methods, forecasting under uncertainty, and safety engineering; and
+  - **Fields assessed:** the fields whose risks the office watches, such as health and epidemiology, ecology, finance and systemic risk, labor and employment, economics, agriculture and food, industry, infrastructure, and technology and information technology, including the security of digital systems, so that no single field sets the office's view of risk.
+
+  The members cover these fields together, and the office adds a field to its published competency gate when it begins keeping risks in that field on the Public Risk Register.
 - **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Seats and terms:** members serve one **stewardship term**, eight years, not renewable, and staggered, the same term as the Public Stewardship Office under [Subcore 7-C §3 Independence and Placement](subcore_07.030_public_stewardship_office.md#3-independence-and-placement). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed, no one has reason to seek favor for it.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose risk the office is assessing. *Market-moving information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies in full, because a warning can move prices.
@@ -111,13 +115,9 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 **Also for this office:**
 
-- **Kept apart:** the office shares no decision-makers or funding with the Public Information Office or the Public Safety Office:
-  - **Own seats:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in either of them. Each office has its own competency gate, pool, and draw;
-  - **Own money:** each office has its own funding floor and reserve, and none sets, cuts, or attaches conditions to another's funding, so none can use money to pressure another's warnings, records, or statistics;
-  - **No direction either way:** none directs another's methods, findings, warnings, or release;
-  - **No personal data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census. This office uses its published statistics, and may obtain other data it needs under *Access to information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent);
-  - **Safety data:** the safety data this office receives from the Public Safety Office follows §8 (*Working with the Other Offices*); and
-  - **Separate when shared:** where a small adopter shares buildings, clerks, or systems under *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data barrier above still holds.
+- **Kept apart:** the office is kept apart from the Public Information Office and the Public Safety Office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Their outcome data scores its warnings, so they also measure it, and its decision-makers stay separate from theirs even where *Scaling* there applies:
+  - **Statistics:** it uses the Public Information Office's published statistics, and obtains other data it needs under *Access to information* in the same section; and
+  - **Safety data:** the safety data it receives from the Public Safety Office follows §8 (*Working with the Other Offices*).
 
 <a id="4-watching-and-assessing-risk"></a>
 ### 4. Watching and Assessing Risk
@@ -163,7 +163,7 @@ Each assessment follows these rules:
 - **Process risk and class:** it may review the yearly LEQU at risk and monitoring class that an Operating Party publishes for a process under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk), and challenge one it finds too low, including where it would raise the class under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line).
 - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under §6 (*Referral*).
 - **Both sides:** each assessment weighs the risks of restricting, delaying, and not acting with the risks of acting, as [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Weighing both sides*) requires, and names the lightest measure it knows of that would answer the risk.
-- **How sure it is:** each finding carries a rung of the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), applied under its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), with the published criteria and independent review those rules require.
+- **How sure it is:** each finding carries a rung of the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), applied under its [§5.2 application rules](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder), with the published criteria and independent review those rules require.
 
 <a id="43-practice-license-and-clearance-findings"></a>
 #### 4.3 Practice License and Clearance Findings
@@ -297,15 +297,12 @@ The office refers a risk to the body whose duty it is to act on it:
 
 *In plain terms: the office shows how often it was right, admits when it was wrong, and can be challenged by anyone its work affects.*
 
-**Records:**
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-- **Public trail:** the office keeps its register, methods, warnings, referrals, responses, and reasons for material decisions open to the public, subject to [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*).
-- **Track record:** it publishes its past warnings and register entries against what happened, including warnings that proved wrong and material risks it missed, scored by a published method. A missed risk is reported once it is known.
-- **Yearly report:** it reports each year on the register, warnings, referrals and their outcomes, responses and failures to respond, its track record, and the results of independent audits.
-
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A body named in a warning or a register entry, and any sentient affected by one, may challenge it there. A challenge goes to a forum that is not the office and has no stake in the act challenged. A successful challenge leads to a published correction, and the original stays visible beside it.
-
-**Scaling:** a small adopter may share or use a Public Risk Office under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections, its separation from the Public Information Office under §3 (*Independence and Placement*), or a sentient's route to challenge.
+- **Public trail:** its register, methods, warnings, referrals, responses, and reasons for material decisions.
+- **Yearly report:** the register, warnings, referrals and their outcomes, and responses and failures to respond.
+- **Track record:** it scores its past warnings and register entries against what happened, including material risks it missed. A missed risk is reported once it is known.
+- **Challenge:** a body named in a warning or a register entry, and any sentient affected by one, may challenge it.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

@@ -254,11 +254,10 @@ The office works with other bodies as follows:
 
 *In plain terms: the office shows what it did and what it cost, and anyone affected can challenge it.*
 
-**Records:** the office publishes its roster by field, each request and draw, each analysis it led or supplied a lead for, the findings, the recommendations and their answers, its costs, and the results of independent audits, without identifying any sentient.
+*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
 
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An Operating Party, an evaluator, or any sentient affected by the office's acts, including a refusal or delay to assign a lead, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
-
-**Scaling:** a small adopter may share a Public Root-Cause Evaluation Office with other adopters, or use another adopter's office, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its independence or a sentient's route to challenge.
+- **Public trail:** its roster by field, each request and draw, each analysis it led or supplied a lead for, the findings, the recommendations and their answers, and its costs.
+- **Challenge:** an Operating Party, an evaluator, or any sentient affected by the office's acts, including a refusal or delay to assign a lead, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control
