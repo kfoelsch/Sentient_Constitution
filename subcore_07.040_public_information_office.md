@@ -112,7 +112,11 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 
 **Who sits:**
 
-- **Competency gate:** the gate covers statistics, survey and census design, research methods, and data protection.
+- **Competency gate:** the competency gate covers:
+  - **Methods:** statistics, survey and census design, research methods, and data protection; and
+  - **Fields measured:** the fields its official statistics describe, such as labor and employment, economics, agriculture and food, industry, technology and information technology, health, housing, education, and ecology, so that those who measure a field understand what its figures mean and where they mislead.
+
+  The members cover these fields together, and the office adds a field to its published competency gate when it begins producing official statistics on it.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose results its statistics report.
 - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose statistics a decision-maker produced or checked during their term.
 
