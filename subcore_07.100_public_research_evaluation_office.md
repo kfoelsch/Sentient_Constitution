@@ -198,7 +198,7 @@ To fulfill the strong presumption of independent replication and adversarial rev
 
 - **Funding and calls:**
   - **Dedicated replication budget:** the office's protected funding track includes a published allocation for commissioning independent replications, reanalyses, and adversarial reviews of Material Impact policy-relevant, safety-relevant, or dependency-relevant claims.
-  - **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Subcore 7-D §5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder).
+  - **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Subcore 7-D §5.2.1 Assessing the Evidence](subcore_07.040_public_information_office.md#521-assessing-the-evidence).
 - **Doing and publishing the work:**
   - **Pre-registered protocols:** where feasible, commissioned replication protocols and analysis plans are published before data collection or analysis begins, with any later deviation recorded and explained.
   - **Mandatory publication of all outcomes:** every commissioned replication or adversarial review, whether confirming, mixed, inconclusive, or null, is published in full in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*). No author, sponsor, or official may suppress or delay publication because of what the result shows.
@@ -255,7 +255,7 @@ The office works within these firm limits:
 - **No monopoly on truth or evaluation:**
   - **Ratings are not truth:** its ratings do not declare official scientific truth and do not displace plural independent review.
   - **Others stay free:** institutions, forums, and sentients remain free to produce, publish, and cite competing independent evaluations and replications alongside the office's work, under [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
-- **No minimum rung imposed by this office:** as under [Subcore 7-D §5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder), the office rates evidence. The governing rules for each public decision or forum matter control what level of confidence that decision requires.
+- **No minimum rung imposed by this office:** as under [Subcore 7-D §5.2.3 Checking and Correcting Ratings](subcore_07.040_public_information_office.md#523-checking-and-correcting-ratings), the office rates evidence. The governing rules for each public decision or forum matter control what level of confidence that decision requires.
 
 <a id="8-working-with-the-other-offices"></a>
 ### 8. Working with the Other Offices

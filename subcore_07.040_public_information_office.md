@@ -229,27 +229,41 @@ The office publishes criteria before applying them, including how the three dime
 
 *In plain terms: the office checks whether sources really confirm one another, uses tests suited to the kind of evidence, and explains the rating so others can challenge it.*
 
-The office applies the ladder as follows:
+The office applies the ladder under the three subsections below: §5.2.1 (*Assessing the Evidence*), §5.2.2 (*Kinds of Evidence and Findings*), and §5.2.3 (*Checking and Correcting Ratings*).
 
-- **Assessing the evidence:**
-  - **Independent confirmation:** a repeat analysis of the same data may check a method but is not an independent source. The office discloses shared data, funding, methods, and other dependencies. Separate teams alone do not establish independence. Conflicts are disclosed and evaluated rather than treated as proof that a result is wrong.
-  - **Quality and conflicting evidence:** the assessment considers design, coverage, bias, missing evidence, reproducibility, and whether results apply to the stated claim. It identifies material contrary findings and explains their effect on the rating. It may not ignore them to reach a higher rung.
-  - **Statistical strength:** report effect size and an uncertainty interval where applicable, with assumptions and relevant limits.
-    - **Significance tests:** where significance tests are used, report their results and account for multiple tests and selective analysis.
-    - **Limits of a test:** a threshold or a small p-value alone does not establish truth, importance, absence of bias, or a rung. A discovery made after looking through data is identified as exploratory until independently tested.
-- **Kinds of evidence and findings:**
-  - **Effects and counts:**
-    - **No effect:** a failure to find a statistically significant effect does not establish that there is no effect. A claim that an effect is absent or too small to matter states the relevant threshold and uses evidence precise enough to assess it.
-    - **Official statistics and census:** confirmation may come from an independent source or method. Quality includes coverage, missingness, measurement error, and audit.
-      - **Precision and error:** precision or an audited error estimate is assessed in the context of the figure. A full count is not automatically error-free, and repeated use of one source is not independent confirmation.
-  - **Predictions and observation:**
-    - **Forecasts:** a forecast states its assumptions and range. Its assessment considers a published record of past forecasts against outcomes, coverage of stated ranges, and comparison with a suitable simple benchmark. Repeating the same forecast is not independent confirmation, and a new method without a track record is identified as such.
-    - **Nonexperimental evidence:** where experiments are impossible or unethical, suitable observational and other methods may support a high rung when their design, alternative explanations, uncertainty, and independent corroboration justify it. The office explains the basis rather than treating lack of an experiment as automatic disqualification.
-  - **Combining findings:**
-    - **Combined findings:** the office identifies material inputs and their dependencies. A weak input limits the result where it materially drives the conclusion. The office explains any reason the overall assessment differs from an input's rating.
-- **Checking and correcting ratings:**
-  - **Review before release:** a qualified method reviewer in the independent check seat, outside the producing team, checks the rating and its reasons before release.
-  - **Publication and correction:** the office publishes the evidence, reasons, material disagreements, and the criteria used, subject to §6 (*Information Handling and Privacy*). It records changes to a rating and their reasons. A rating can be challenged under §8 (*Records, Audit, and Challenge*), and no one may steer it because of the result.
+<a id="521-assessing-the-evidence"></a>
+##### 5.2.1 Assessing the Evidence
+
+For each rating, the office weighs the three dimensions of the ladder as follows:
+
+- **Independent confirmation:** a repeat analysis of the same data may check a method but is not an independent source. The office discloses shared data, funding, methods, and other dependencies. Separate teams alone do not establish independence. Conflicts are disclosed and evaluated rather than treated as proof that a result is wrong.
+- **Quality and conflicting evidence:** the assessment considers design, coverage, bias, missing evidence, reproducibility, and whether results apply to the stated claim. It identifies material contrary findings and explains their effect on the rating. It may not ignore them to reach a higher rung.
+- **Statistical strength:** report effect size and an uncertainty interval where applicable, with assumptions and relevant limits.
+  - **Significance tests:** where significance tests are used, report their results and account for multiple tests and selective analysis.
+  - **Limits of a test:** a threshold or a small p-value alone does not establish truth, importance, absence of bias, or a rung. A discovery made after looking through data is identified as exploratory until independently tested.
+
+<a id="522-kinds-of-evidence-and-findings"></a>
+##### 5.2.2 Kinds of Evidence and Findings
+
+Some kinds of evidence and findings need rules of their own:
+
+- **Effects and counts:**
+  - **No effect:** a failure to find a statistically significant effect does not establish that there is no effect. A claim that an effect is absent or too small to matter states the relevant threshold and uses evidence precise enough to assess it.
+  - **Official statistics and census:** confirmation may come from an independent source or method. Quality includes coverage, missingness, measurement error, and audit.
+    - **Precision and error:** precision or an audited error estimate is assessed in the context of the figure. A full count is not automatically error-free, and repeated use of one source is not independent confirmation.
+- **Predictions and observation:**
+  - **Forecasts:** a forecast states its assumptions and range. Its assessment considers a published record of past forecasts against outcomes, coverage of stated ranges, and comparison with a suitable simple benchmark. Repeating the same forecast is not independent confirmation, and a new method without a track record is identified as such.
+  - **Nonexperimental evidence:** where experiments are impossible or unethical, suitable observational and other methods may support a high rung when their design, alternative explanations, uncertainty, and independent corroboration justify it. The office explains the basis rather than treating lack of an experiment as automatic disqualification.
+- **Combining findings:**
+  - **Combined findings:** the office identifies material inputs and their dependencies. A weak input limits the result where it materially drives the conclusion. The office explains any reason the overall assessment differs from an input's rating.
+
+<a id="523-checking-and-correcting-ratings"></a>
+##### 5.2.3 Checking and Correcting Ratings
+
+Each rating is checked before release and stays open to correction afterward:
+
+- **Review before release:** a qualified method reviewer in the independent check seat, outside the producing team, checks the rating and its reasons before release.
+- **Publication and correction:** the office publishes the evidence, reasons, material disagreements, and the criteria used, subject to §6 (*Information Handling and Privacy*). It records changes to a rating and their reasons. A rating can be challenged under §8 (*Records, Audit, and Challenge*), and no one may steer it because of the result.
 
 The rung accompanies the office's figure or finding when it is published, along with the uncertainty and limitations needed to interpret it. The ladder does not set a minimum rung for a decision; the governing rules for that decision control.
 
