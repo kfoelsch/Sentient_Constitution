@@ -739,7 +739,13 @@ See **Anti-Segmentation Principle**.
     - Check that the label is not being used as a pretext: adult-to-adult expression, survivor testimony, journalism, and comparable reportage stay protected.
 <a id="hard-content-c"></a>
 - **What must hold**
-  - **Primary failure:** treating hard content as outside protected expression, or erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline; or protecting as hard content a depiction of a real sentient made or shared without that sentient's consent, or hard content sent directly to a sentient who had not chosen to receive it.
+  - **Primary failure:**
+    - **Restricting too much:**
+      - treating hard content as outside protected expression; or
+      - erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline; or
+    - **Protecting too much:**
+      - protecting as hard content a depiction of a real sentient made or shared without that sentient's consent; or
+      - protecting as hard content material sent directly to a sentient who had not chosen to receive it.
   - **Secondary failure:** using a hard-content, trauma, or harm label to silence survivor testimony, journalism, or comparable reportage, or stretching hard-content audience controls to ordinary expression.
   - **Tertiary failure:** treating protected depiction or discussion as if it were the underlying act, or treating protected expression as permission for that act; or finding an express purpose of harm from how disturbing the content is rather than from verified evidence.
 
