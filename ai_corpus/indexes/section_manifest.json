@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-20T09:37:24+00:00",
+  "generated_at": "2026-12-20T09:41:31+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1403,23 +1403,23 @@
       ]
     },
     "subcore_07.050_public_risk_office.md": {
-      "total_lines": 338,
+      "total_lines": 342,
       "sections": [
-        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":338,"anchor":"#subcore-7-e-public-risk-office"},
+        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":342,"anchor":"#subcore-7-e-public-risk-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":48,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Risk Office Exists","level":3,"line_start":49,"line_end":81,"anchor":"#2-why-the-public-risk-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":82,"line_end":118,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Watching and Assessing Risk","level":3,"line_start":119,"line_end":194,"anchor":"#4-watching-and-assessing-risk"},
-        {"header":"4.1 What It Watches","level":4,"line_start":131,"line_end":148,"anchor":"#41-what-it-watches"},
-        {"header":"4.2 How It Assesses Risk","level":4,"line_start":149,"line_end":164,"anchor":"#42-how-it-assesses-risk"},
-        {"header":"4.3 Practice License and Clearance Findings","level":4,"line_start":165,"line_end":183,"anchor":"#43-practice-license-and-clearance-findings"},
-        {"header":"4.4 Where Its Information Comes From","level":4,"line_start":184,"line_end":194,"anchor":"#44-where-its-information-comes-from"},
-        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":195,"line_end":215,"anchor":"#5-the-public-risk-register-and-warnings"},
-        {"header":"6. Referral","level":3,"line_start":216,"line_end":241,"anchor":"#6-referral"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":242,"line_end":268,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":269,"line_end":291,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":292,"line_end":306,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":307,"line_end":338,"anchor":"#10-statistical-process-control"}
+        {"header":"3. Independence and Placement","level":3,"line_start":82,"line_end":122,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Watching and Assessing Risk","level":3,"line_start":123,"line_end":198,"anchor":"#4-watching-and-assessing-risk"},
+        {"header":"4.1 What It Watches","level":4,"line_start":135,"line_end":152,"anchor":"#41-what-it-watches"},
+        {"header":"4.2 How It Assesses Risk","level":4,"line_start":153,"line_end":168,"anchor":"#42-how-it-assesses-risk"},
+        {"header":"4.3 Practice License and Clearance Findings","level":4,"line_start":169,"line_end":187,"anchor":"#43-practice-license-and-clearance-findings"},
+        {"header":"4.4 Where Its Information Comes From","level":4,"line_start":188,"line_end":198,"anchor":"#44-where-its-information-comes-from"},
+        {"header":"5. The Public Risk Register and Warnings","level":3,"line_start":199,"line_end":219,"anchor":"#5-the-public-risk-register-and-warnings"},
+        {"header":"6. Referral","level":3,"line_start":220,"line_end":245,"anchor":"#6-referral"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":246,"line_end":272,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":273,"line_end":295,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":296,"line_end":310,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":311,"line_end":342,"anchor":"#10-statistical-process-control"}
       ]
     },
     "subcore_07.060_public_safety_office.md": {
@@ -1501,19 +1501,19 @@
       ]
     },
     "subcore_07.100_public_research_evaluation_office.md": {
-      "total_lines": 339,
+      "total_lines": 343,
       "sections": [
-        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":339,"anchor":"#subcore-7-j-public-research-evaluation-office"},
+        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":343,"anchor":"#subcore-7-j-public-research-evaluation-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":69,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Research Evaluation Office Exists","level":3,"line_start":70,"line_end":106,"anchor":"#2-why-the-public-research-evaluation-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":107,"line_end":139,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Evaluating Research Claims","level":3,"line_start":140,"line_end":178,"anchor":"#4-evaluating-research-claims"},
-        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":179,"line_end":204,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
-        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":205,"line_end":226,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":227,"line_end":256,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":257,"line_end":279,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Track Record, Audit, and Challenge","level":3,"line_start":280,"line_end":308,"anchor":"#9-records-track-record-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":309,"line_end":339,"anchor":"#10-statistical-process-control"}
+        {"header":"3. Independence and Placement","level":3,"line_start":107,"line_end":143,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Evaluating Research Claims","level":3,"line_start":144,"line_end":182,"anchor":"#4-evaluating-research-claims"},
+        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":183,"line_end":208,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
+        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":209,"line_end":230,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":231,"line_end":260,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":261,"line_end":283,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Track Record, Audit, and Challenge","level":3,"line_start":284,"line_end":312,"anchor":"#9-records-track-record-audit-and-challenge"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":313,"line_end":343,"anchor":"#10-statistical-process-control"}
       ]
     },
     "subcore_07.110_public_creation_and_invention_office.md": {

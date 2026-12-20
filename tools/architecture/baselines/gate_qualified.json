@@ -283,10 +283,6 @@
       "snippet": "- **Competency gate:** the gate covers evaluation methods, statistics, economics, and the social and ecological sciences, and at least one seat is held by a sen"
     },
     {
-      "key": "subcore_07.050_public_risk_office.md::7214eab37cb1",
-      "snippet": "- **Competency gate:** the gate covers risk assessment and its methods, safety engineering, health and epidemiology, ecology, finance and systemic risk, and the"
-    },
-    {
       "key": "subcore_07.060_public_safety_office.md::b5e9b0234bce",
       "snippet": "- **Competency gate:** the gate covers safety engineering, occupational and public health, epidemiology, data protection, and statistical method, so that no sin"
     },
@@ -301,6 +297,10 @@
     {
       "key": "subcore_07.090_public_disclosure_office.md::5a9f38f95568",
       "snippet": "- **Competency gate:** the gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corrupti"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::945ba44cb90a",
+      "snippet": "The members cover these fields together, and the office adds a field to its published competency gate when it begins evaluating claims in that field. The gate i"
     },
     {
       "key": "subcore_07.130_public_backup_office.md::24819462cb39",

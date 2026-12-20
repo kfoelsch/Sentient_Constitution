@@ -97,7 +97,11 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 **Who sits:**
 
-- **Competency gate:** the gate covers risk assessment and its methods, safety engineering, health and epidemiology, ecology, finance and systemic risk, and the security of digital systems, so that no single field sets the office's view of risk.
+- **Competency gate:** the competency gate covers:
+  - **Methods:** risk assessment and its methods, forecasting under uncertainty, and safety engineering; and
+  - **Fields assessed:** the fields whose risks the office watches, such as health and epidemiology, ecology, finance and systemic risk, labor and employment, economics, agriculture and food, industry, infrastructure, and technology and information technology, including the security of digital systems, so that no single field sets the office's view of risk.
+
+  The members cover these fields together, and the office adds a field to its published competency gate when it begins keeping risks in that field on the Public Risk Register.
 - **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Seats and terms:** members serve one **stewardship term**, eight years, not renewable, and staggered, the same term as the Public Stewardship Office under [Subcore 7-C §3 Independence and Placement](subcore_07.030_public_stewardship_office.md#3-independence-and-placement). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed, no one has reason to seek favor for it.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose risk the office is assessing. *Market-moving information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies in full, because a warning can move prices.

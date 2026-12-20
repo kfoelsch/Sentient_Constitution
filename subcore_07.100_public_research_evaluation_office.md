@@ -122,7 +122,11 @@ The Public Research Evaluation Office is an Independent Body and meets [Chapter 
 
 **Who sits:**
 
-- **Competency gate:** its published competency gate covers scientific methodology, experimental and observational design, statistical inference, replication, and research integrity, under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
+- **Competency gate:** its published competency gate covers:
+  - **Methods:** scientific methodology, experimental and observational design, statistical inference, replication, and research integrity; and
+  - **Fields evaluated:** the fields whose claims the office evaluates, such as medicine and health, the life sciences, the physical sciences and engineering, ecology and the earth sciences, agriculture and food, labor and economics and the other social sciences, and computing and information technology, so that those who rate a claim know how evidence is made and where it misleads in that field.
+
+  The members cover these fields together, and the office adds a field to its published competency gate when it begins evaluating claims in that field. The gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
 - **No stake:** no decision-maker, staff member, or external reviewer with an authorship, funding, institutional, or other [material stake](core_00.000_preamble.md#material-stake) in a claim or its competitors may take part in evaluating it or awarding a replication of it.
 - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every author, sponsor, and publisher whose claim a decision-maker evaluated during their term.
 
