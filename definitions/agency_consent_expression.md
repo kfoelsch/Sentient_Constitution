@@ -80,7 +80,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - abuse;
     - [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying); and
     - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in).
-    Evaluate opt-out and workable alternatives under [Feasibility](harm_and_proportionality.md#defa-i3-feasibility). Read [Participation](apex_participation_leg.md#participation-constitutional) where collective voice is materially implicated.
+    Evaluate opt-out and workable alternatives under [Feasibility](harm_and_proportionality.md#defa-i3-feasibility). Where sentients exercise agency together rather than alone (speaking, organizing, deciding, or leaving as a group) and that shared exercise is material to the outcome, also read [Participation](apex_participation_leg.md#participation-constitutional), which sets the floor for a group's say through voice, representation, and challenge, with whichever of [Assembly](collective_choice_and_association.md#defp-s21-assembly), [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization), or [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) fits the facts.
 <a id="freedom-bounded-agency-c"></a>
 - **What must hold**
   - **Primary failure:**
