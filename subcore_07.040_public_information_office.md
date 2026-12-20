@@ -280,7 +280,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 <br>
 
-*In plain terms: collecting information for public statistics does not give anyone permission to expose it or use it against the sentient who gave it.*
+*In plain terms: what a sentient tells the office for statistics stays protected. The office asks only for what it needs, publishes nothing that could single out one sentient, and never lets those answers be used to decide about, or as evidence against, the sentient who gave them or anyone they identify. Census answers are not used to change anyone's entry on the electorate roll either.*
 
 The office applies [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including *Information handling and privacy*, to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
 
