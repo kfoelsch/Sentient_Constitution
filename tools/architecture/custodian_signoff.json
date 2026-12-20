@@ -1,5 +1,5 @@
 {
-  "note": "Custodian sign-off ledger across core, subcore, implementation corpus, and support documents. All 35 core files (100%) are signed off on, plus signed-off subcore files. The custodian renewed sign-off for Subcore 19-C on 2026-12-17 in move 1949, covering moves 1946–1948, and again on 2026-12-18 in move 1982, covering move 1981. The custodian renewed sign-off for Subcore 19-A and Subcore 19-B on 2026-12-18 in move 1980, covering moves 1978–1979. The custodian signed off on Subcore 19-D and Subcore 19-E on 2026-12-18 in move 1988, covering moves 1983–1984. The custodian renewed sign-off for Subcore 7-A on 2026-12-19 in move 1992, covering moves 1989–1991. The custodian signed off on Subcores 4-B, 4-C, 4-D, and 4-E and renewed sign-off for Subcore 4-A on 2026-12-19 in move 1998, covering moves 1951 and 1996. The custodian signed off on Subcore 7-B on 2026-12-19 in move 2007, covering moves 1994–1995 and 1999–2006. The custodian signed off on definitions/adoption_and_transition.md on 2026-12-19 in move 2019, including moves 2008 and 2013–2017. The custodian signed off on Subcore 7-C on 2026-12-19 in move 2026, covering moves 2009–2012, 2020–2021, and 2023–2025.",
+  "note": "Custodian sign-off ledger across core, subcore, implementation corpus, and support documents. All 35 core files (100%) are signed off on, plus signed-off subcore files. The custodian renewed sign-off for Subcore 19-C on 2026-12-17 in move 1949, covering moves 1946–1948, and again on 2026-12-18 in move 1982, covering move 1981. The custodian renewed sign-off for Subcore 19-A and Subcore 19-B on 2026-12-18 in move 1980, covering moves 1978–1979. The custodian signed off on Subcore 19-D and Subcore 19-E on 2026-12-18 in move 1988, covering moves 1983–1984. The custodian renewed sign-off for Subcore 7-A on 2026-12-19 in move 1992, covering moves 1989–1991. The custodian signed off on Subcores 4-B, 4-C, 4-D, and 4-E and renewed sign-off for Subcore 4-A on 2026-12-19 in move 1998, covering moves 1951 and 1996. The custodian signed off on Subcore 7-B on 2026-12-19 in move 2007, covering moves 1994–1995 and 1999–2006. The custodian signed off on definitions/adoption_and_transition.md on 2026-12-19 in move 2019, including moves 2008 and 2013–2017. The custodian signed off on Subcore 7-C on 2026-12-19 in move 2026, covering moves 2009–2012, 2020–2021, and 2023–2025. The custodian signed off on definitions/agency_consent_expression.md on 2026-12-20 in move 2036, covering moves 2027–2035.",
   "signed_off": [
     "core_00.000_preamble.md",
     "core_01.000_constitutional_map.md",
@@ -38,6 +38,7 @@
     "core_24.000_incorporation.md",
     "definitions/accountability_and_redress.md",
     "definitions/adoption_and_transition.md",
+    "definitions/agency_consent_expression.md",
     "definitions/apex_accountability_leg.md",
     "definitions/apex_constitutional_performance.md",
     "definitions/apex_continuity_aim.md",

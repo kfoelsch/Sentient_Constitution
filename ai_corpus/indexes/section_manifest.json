@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-19T20:45:04+00:00",
+  "generated_at": "2026-12-20T07:31:36+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2715,23 +2715,23 @@
       ]
     },
     "definitions/agency_consent_expression.md": {
-      "total_lines": 859,
+      "total_lines": 884,
       "sections": [
-        {"header":"DEFINITIONS: AGENCY CONSENT EXPRESSION","level":1,"line_start":2,"line_end":859,"anchor":"#definitions-agency-consent-expression"},
+        {"header":"DEFINITIONS: AGENCY CONSENT EXPRESSION","level":1,"line_start":2,"line_end":884,"anchor":"#definitions-agency-consent-expression"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
         {"header":"Def.P-I4 Freedom (Bounded Agency)","level":3,"line_start":28,"line_end":101,"anchor":"#freedom-bounded-agency"},
         {"header":"Def.P-I9 Non-Imposition (Cooperative Interaction)","level":3,"line_start":102,"line_end":137,"anchor":"#non-imposition-cooperative-interaction"},
-        {"header":"Def.P-S1 Agency, Consent, and Anti-Coercion","level":3,"line_start":138,"line_end":453,"anchor":"#agency-consent-and-anti-coercion-semi-independent"},
-        {"header":"Def.P-S1.1 Coercion and Manipulation","level":4,"line_start":159,"line_end":223,"anchor":"#coercion-and-manipulation-constitutional"},
-        {"header":"Def.P-S1.2 Consent","level":4,"line_start":224,"line_end":287,"anchor":"#consent-constitutional"},
-        {"header":"Def.P-S1.3 Consent, Sexual","level":4,"line_start":288,"line_end":365,"anchor":"#consent-sexual"},
-        {"header":"Def.P-S1.4 Meaningful Agency","level":4,"line_start":366,"line_end":453,"anchor":"#meaningful-agency"},
-        {"header":"Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity","level":3,"line_start":454,"line_end":859,"anchor":"#self-determination-and-meaningful-agency-cluster"},
-        {"header":"Def.P4.1 Educational Agency","level":4,"line_start":500,"line_end":565,"anchor":"#educational-agency"},
-        {"header":"Def.P4.2 Expression","level":4,"line_start":566,"line_end":666,"anchor":"#expression-constitutional"},
-        {"header":"Def.P4.3 Hard Content","level":4,"line_start":667,"line_end":741,"anchor":"#hard-content"},
-        {"header":"Def.P4.4 Self-Determination","level":4,"line_start":742,"line_end":792,"anchor":"#self-determination-constitutional"},
-        {"header":"Def.P4.5 Volitional Integrity","level":4,"line_start":793,"line_end":859,"anchor":"#volitional-integrity"}
+        {"header":"Def.P-S1 Agency, Consent, and Anti-Coercion","level":3,"line_start":138,"line_end":457,"anchor":"#agency-consent-and-anti-coercion-semi-independent"},
+        {"header":"Def.P-S1.1 Coercion and Manipulation","level":4,"line_start":159,"line_end":227,"anchor":"#coercion-and-manipulation-constitutional"},
+        {"header":"Def.P-S1.2 Consent","level":4,"line_start":228,"line_end":291,"anchor":"#consent-constitutional"},
+        {"header":"Def.P-S1.3 Consent, Sexual","level":4,"line_start":292,"line_end":369,"anchor":"#consent-sexual"},
+        {"header":"Def.P-S1.4 Meaningful Agency","level":4,"line_start":370,"line_end":457,"anchor":"#meaningful-agency"},
+        {"header":"Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity","level":3,"line_start":458,"line_end":884,"anchor":"#self-determination-and-meaningful-agency-cluster"},
+        {"header":"Def.P4.1 Educational Agency","level":4,"line_start":504,"line_end":575,"anchor":"#educational-agency"},
+        {"header":"Def.P4.2 Expression","level":4,"line_start":576,"line_end":676,"anchor":"#expression-constitutional"},
+        {"header":"Def.P4.3 Hard Content","level":4,"line_start":677,"line_end":766,"anchor":"#hard-content"},
+        {"header":"Def.P4.4 Self-Determination","level":4,"line_start":767,"line_end":817,"anchor":"#self-determination-constitutional"},
+        {"header":"Def.P4.5 Volitional Integrity","level":4,"line_start":818,"line_end":884,"anchor":"#volitional-integrity"}
       ]
     },
     "definitions/apex_accountability_leg.md": {

@@ -80,7 +80,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - abuse;
     - [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying); and
     - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in).
-    Evaluate opt-out and workable alternatives under [Feasibility](harm_and_proportionality.md#defa-i3-feasibility). Read [Participation](apex_participation_leg.md#participation-constitutional) where collective voice is materially implicated.
+    Evaluate opt-out and workable alternatives under [Feasibility](harm_and_proportionality.md#defa-i3-feasibility). Where sentients exercise agency together rather than alone (speaking, organizing, deciding, or leaving as a group) and that shared exercise is material to the outcome, also read [Participation](apex_participation_leg.md#participation-constitutional), which sets the floor for a group's say through voice, representation, and challenge, with whichever of [Assembly](collective_choice_and_association.md#defp-s21-assembly), [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization), or [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) fits the facts.
 <a id="freedom-bounded-agency-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -198,17 +198,21 @@ This file is the constitutional owner of definitions on **agency, consent, and e
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether choice remains informed and voluntary — not whether pressure or deception was dressed up as persuasion.
 
-    **Primary assessment:** Include repeated, scaled, and strategic use. Separate legitimate persuasion from prohibited manipulation where the distinction is material to outcomes and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency). For commercial exchanges involving:
-    - bodily integrity;
-    - private-space or in-home performance;
-    - isolated work;
-    - platform-mediated matching; or
-    - material asymmetry between parties,
-    treat the following as heightened [Risk](safety_resilience_emergency.md#defc-s65-risk) pathways:
-    - concealment;
-    - lock-in;
-    - reputation retaliation; and
-    - payment leverage.
+    **Primary assessment:**
+    - **Look at patterns, not just single acts:** include conduct that is repeated, used at scale, or used deliberately as a strategy.
+    - **Tell persuasion from manipulation:** where the difference matters to the outcome and to [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), decide which one the conduct is. Persuasion that leaves the choice informed and free is allowed; manipulation is prohibited.
+    - **Take extra care in high-risk paid exchanges:**
+      - **Settings:** a paid exchange that involves any of the following:
+        - the body (bodily integrity);
+        - work done in someone's home or another private space;
+        - work done alone, away from others;
+        - matching through a platform; or
+        - a large imbalance between the two sides (for example in power, information, or money).
+      - **Tactics treated as heightened [Risk](safety_resilience_emergency.md#defc-s65-risk):** in those settings, treat these as especially likely routes to harm:
+        - hiding information (concealment);
+        - making it hard to leave (lock-in);
+        - threatening someone's reputation or ratings (reputation retaliation); and
+        - withholding, delaying, or threatening payment to change the agreed terms, especially after the work or service has been delivered (payment leverage).
 
     Apply that assessment consistently with **Article XII-B** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
 <a id="coercion-and-manipulation-constitutional-c"></a>
@@ -510,7 +514,7 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: real capability-building and lifelong learning autonomy — skills that apply to real-world problems, not credential symbolism alone — with access sufficient to develop and exercise constitution-relevant capabilities.*
+*In plain terms: real capability-building and lifelong learning autonomy — skills that apply to real-world problems, not credential symbolism alone — with access sufficient to develop and exercise constitution-relevant capabilities, a learning environment that is healthy enough to learn in, and progress built on real mastery.*
 
 - **What it is**
   - **In scope:**
@@ -519,7 +523,9 @@ See **Anti-Segmentation Principle**.
       - **[Article IV-A: Equal Educational Access](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access)**; and
       - this **Def.P4** cluster;
       includes practical access sufficient to develop and exercise constitution-relevant capabilities that apply to real-world problems, not credential symbolism alone.
-    - **Rule:** Protect capability-building, lifelong learning, and contestable education autonomy under the conditions listed here.
+    - **Rule:** Protect capability-building, lifelong learning, and contestable education autonomy under the conditions listed here. Two conditions are critical:
+      - **Learning environment:** the place where learning happens, physical or online, is safe and healthy and helps learners focus and learn. It is free of [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying), intimidation, and neglect.
+      - **Mastery:** learners move forward by showing they can actually do what they have learned. Testing checks real-world performance and shows learners how to improve, so they build competence and justified confidence they can use outside the classroom.
     - **Not a defense:** Formal access alone does not establish educational agency.
   - **Out of scope:**
     - credential collection alone;
@@ -533,8 +539,10 @@ See **Anti-Segmentation Principle**.
     - whether what is taught applies to real-world problems sentients actually face;
     - whether sentients can get in and take part;
     - whether they are stuck in one path with no real way out;
-    - whether grading or evaluation is too opaque to challenge; and
-    - whether other real learning routes are being shut down or shoved aside.
+    - whether grading or evaluation is too opaque to challenge;
+    - whether other real learning routes are being shut down or shoved aside;
+    - whether the learning environment is safe and healthy and helps learners focus, or is undermined by harassment, bullying, intimidation, disorder, or neglect; and
+    - whether learners advance by showing mastery: testing checks what they can actually do, feedback shows them how to improve, and they come away with real-world competence and confidence, not just a passing grade.
   - **Secondary measure:** Even when credentials or enrollment exist on paper, also check whether education autonomy is hollowed out by:
     - weak [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — choice that is not real in practice;
     - [Accessibility](community_and_fairness.md#defp-i1-accessibility) barriers that keep sentients out;
@@ -550,7 +558,9 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:**
     - learning that does not apply to real-world problems;
     - symbolic-only access;
-    - credential gatekeeping that defeats capability formation; or
+    - credential gatekeeping that defeats capability formation;
+    - a learning environment so unsafe or unhealthy that it blocks learning;
+    - progression or testing that does not build real-world competence and confidence, for example moving learners on without mastery or testing only recall; or
     - splitting education into separate boxes so sentients lose any real way to challenge outcomes where **Article IV** (*Right to Sentient-Centered Education*) applies.
   - **Secondary failure:**
     - lock-in; or
@@ -729,9 +739,24 @@ See **Anti-Segmentation Principle**.
     - Check that the label is not being used as a pretext: adult-to-adult expression, survivor testimony, journalism, and comparable reportage stay protected.
 <a id="hard-content-c"></a>
 - **What must hold**
-  - **Primary failure:** treating hard content as outside protected expression, or erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline; or protecting as hard content a depiction of a real sentient made or shared without that sentient's consent, or hard content sent directly to a sentient who had not chosen to receive it.
-  - **Secondary failure:** using a hard-content, trauma, or harm label to silence survivor testimony, journalism, or comparable reportage, or stretching hard-content audience controls to ordinary expression.
-  - **Tertiary failure:** treating protected depiction or discussion as if it were the underlying act, or treating protected expression as permission for that act; or finding an express purpose of harm from how disturbing the content is rather than from verified evidence.
+  - **Primary failure:**
+    - **Restricting too much:**
+      - treating hard content as outside protected expression; or
+      - erasing adult-to-adult hard content under a developing-audience pretext without satisfying least-restrictive audience-routing discipline; or
+    - **Protecting too much:**
+      - protecting as hard content a depiction of a real sentient made or shared without that sentient's consent; or
+      - protecting as hard content material sent directly to a sentient who had not chosen to receive it.
+  - **Secondary failure:**
+    - using a hard-content, trauma, or harm label to silence:
+      - survivor testimony;
+      - journalism; or
+      - comparable reportage; or
+    - stretching hard-content audience controls to ordinary expression.
+  - **Tertiary failure:**
+    - **Confusing depiction with the act:**
+      - treating protected depiction or discussion as if it were the underlying act; or
+      - treating protected expression as permission for that act; or
+    - **Inferring intent from discomfort:** finding an express purpose of harm from how disturbing the content is rather than from verified evidence.
 
 ---
 
@@ -753,14 +778,14 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: autonomy to make and refuse informed decisions about yourself and your future, and to keep volitional continuity against manipulation and capture.*
+*In plain terms: the freedom to make and refuse informed decisions about yourself and your future, and to keep your wants, goals, and commitments your own, so manipulation or someone else's control does not take them over.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** Autonomy to:
       - make and refuse informed decisions about oneself and one's future; and
-      - maintain volitional continuity against manipulation and capture,
-      within this **Def.P4** cluster and **[Article X: Self-Determination, Agency, and Participation](../core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation)**.
+      - keep one's wants, goals, and commitments one's own over time, so that manipulation or another party's control does not take them over (see [Volitional Integrity](agency_consent_expression.md#defp45-volitional-integrity)).
+      This autonomy is protected within this **Def.P4** cluster and **[Article X: Self-Determination, Agency, and Participation](../core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation)**.
     - **Rule:** Protect autonomy over the decisions and actions listed here within constitutional bounds.
     - **Not a defense:** Formal choice alone does not establish self-determination where real agency is impaired.
   - **Out of scope:**
@@ -808,17 +833,17 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: the continuity and coherence of a sentient's preferences, purposes, intentions, and identity-constitutive commitments against manipulation, coercion, external control, or unauthorized interference with internal-state processes.*
+*In plain terms: the continuity and coherence of a sentient's preferences, purposes, intentions, and the deep commitments that make them who they are, against manipulation, coercion, external control, or unauthorized interference with internal-state processes.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** **[Article X-A](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*)**, read with this **Def.P4** cluster.
-    - **Rule:** Protect continuity and coherence of volitional states and decision integrity against the listed forms of degradation.
+    - **Rule:** Protect a sentient's ability to keep their wants, goals, and commitments steady and their own (volitional states), and to make decisions in their own way (decision integrity), against the kinds of interference listed below.
       - **Volitional states:** Continuity and coherence of a sentient's:
         - preferences;
         - purposes;
         - intentions; and
-        - identity-constitutive commitments.
+        - the deep commitments that make them who they are, such as core values, beliefs, and relationships.
       - **Protection against:** Degradation through:
         - manipulation;
         - coercion;
@@ -843,7 +868,7 @@ See **Anti-Segmentation Principle**.
     - resistance to covert manipulation, deception, or algorithmic exploitation of cognitive vulnerabilities;
     - protection from unauthorized external shaping of internal states through surveillance, inference, or behavioral conditioning;
     - preservation of meaningful choice architecture where [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) threatens to subvert apparent voluntariness; and
-    - continuity of identity-constitutive commitments against involuntary fragmentation or dissolution.
+    - whether the deep commitments that make a sentient who they are stay intact, rather than being broken apart or dissolved against their will.
 - **What must hold**
   - **Primary failure:**
     - systematic manipulation or coercion that subverts volitional continuity;
