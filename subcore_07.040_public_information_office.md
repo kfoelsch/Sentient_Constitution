@@ -37,17 +37,11 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
   - [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another body’s specific measurement duties.
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) protects the office from direction and sets its funding, privacy, and review safeguards.
 - **Offices that use its figures:**
-  - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates policies, and the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks ahead. Both may use this office's published statistics, and neither directs its findings.
-- **Offices kept apart from it:**
-  - The [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) keeps the electorate roll. A census is a statistical count, not that roll.
-  - The [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records incidents, injuries, near misses, and outcomes, and publishes safety statistics. It is a separate Independent Body, and neither office passes the other identifiable data. This office may use its published safety statistics.
-  - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches and warns of risks to others. It is a separate Independent Body:
-      - **Kept apart:** the two offices share no decision-makers or funding, and neither directs the other;
-      - **No personal data:** this office does not pass it personal data collected for statistics, research, or the census; and
-      - **Published figures:** it may use this office's published statistics, and its past warnings are scored against this office's outcome data.
-  - The [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates external scientific and empirical claims using this office's nine-rung confidence ladder ([§4.2 The Confidence Ladder](#42-the-confidence-ladder)). It also commissions independent replications and keeps the public replication, null-result, and correction registry.
-      - **Kept apart:** neither office directs the other; and
-      - **No personal data:** this office does not pass it personal data collected for statistics, research, or the census.
+  - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates policies, and the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks ahead. Both may use this office's published statistics.
+  - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may use its published statistics, and its past warnings are scored against this office's outcome data.
+  - The [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates external scientific and empirical claims on this office's nine-rung confidence ladder ([§4.2 The Confidence Ladder](#42-the-confidence-ladder)).
+- **Figures it uses:** it may use the published safety statistics of the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
+- **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 
 **Scope:** The office:
 
@@ -65,7 +59,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 **Out of scope:** The office does not:
 
 - **Decide:** policy, voting entitlement, legal status, sentience status, standing, or a forum matter; or
-- **Do other offices' work:** maintain the electorate roll or issue risk warnings.
+- **Do other offices' work:** maintain the electorate roll, which the [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) keeps (a census is a statistical count, not that roll), or issue risk warnings.
 
 The census is not a condition of rights or standing.
 

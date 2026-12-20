@@ -272,12 +272,11 @@ The office works within these firm limits:
 
 *In plain terms: this office coordinates with the stewardship, research evaluation, audit, and system-certification bodies where their work meets, while staying independent of all of them.*
 
-The offices are equals, and none is under another:
+The offices are equals, none is under another, and each Independent Body among them is kept apart from this office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent):
 
 - **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
-  - **Kept apart:** the two offices share no decision-makers or funding.
   - **Recorded here:** this office records any resulting public-access conversion in the registry.
-- **The Public Research Evaluation Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims. Neither directs the other.
+- **The Public Research Evaluation Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims.
 - **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, examination backlogs, and fee-schedule compliance figures where consequences turn on them. It does not direct technical examination decisions.
 

@@ -134,7 +134,7 @@ The Public Research Evaluation Office is an Independent Body and meets [Chapter 
 
 **Also for this office:**
 
-- **Kept apart:** it shares no decision-makers or funding with the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) or with any public or private research sponsor, journal, or publisher.
+- **Kept apart:** besides being kept apart from the other Independent Bodies, among them the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) that funds basic research, it shares no decision-makers or funding with any public or private research sponsor, journal, or publisher.
 
 <a id="4-evaluating-research-claims"></a>
 ### 4. Evaluating Research Claims
@@ -268,14 +268,12 @@ The office works within these firm limits:
 
 *In plain terms: this office shares the confidence ladder with the Public Information Office, stays strictly apart from the Stewardship Office that funds basic research, and supplies evaluated evidence to policy and risk offices without taking orders from any of them.*
 
-The offices are equals, and none is under another:
+The offices are equals, none is under another, and each is kept apart from this office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent):
 
 - **The Public Information Office:**
   - **Shared ladder:** this office uses the nine-rung confidence ladder maintained by [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), so evidentiary ratings stay consistent across official statistics and external scientific claims.
-  - **Kept apart:** neither office directs the other.
-  - **No personal data:** the Public Information Office passes no personal data collected for statistics, research, or the census.
-- **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. The two offices share no decision-makers or funding. This office may independently evaluate or commission replications of research funded by the Stewardship Fund.
-- **The Public Policy Office and Public Risk Office:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may request priority evaluations of scientific claims material to their work and use this office's published ratings and registry. Neither directs this office's methods or findings.
+- **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. This office may independently evaluate or commission replications of research funded by the Stewardship Fund.
+- **The Public Policy Office and Public Risk Office:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may request priority evaluations of scientific claims material to their work and use this office's published ratings and registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, replication-award compliance, and operational figures where consequences turn on them. It does not direct scientific methods or ratings.
 
 <a id="9-records-track-record-audit-and-challenge"></a>

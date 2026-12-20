@@ -137,7 +137,7 @@ The Public Remedy and Restoration Office is an Independent Body and meets [Chapt
 
 **Also for this office:**
 
-- **Kept apart:** it shares no decision-makers, line supervision, or operational budget with [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) agencies, or the adjudicative benches that review its files.
+- **Kept apart:** besides being kept apart from the other Independent Bodies under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), it shares no decision-makers, line supervision, or operational budget with [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) agencies, or the adjudicative benches that review its files.
 
 <a id="4-post-order-remedy-execution-and-restitution-administration"></a>
 ### 4. Post-Order Remedy Execution and Restitution Administration

@@ -111,13 +111,9 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
 
 **Also for this office:**
 
-- **Kept apart:** the office shares no decision-makers or funding with the Public Information Office or the Public Safety Office:
-  - **Own seats:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in either of them. Each office has its own competency gate, pool, and draw;
-  - **Own money:** each office has its own funding floor and reserve, and none sets, cuts, or attaches conditions to another's funding, so none can use money to pressure another's warnings, records, or statistics;
-  - **No direction either way:** none directs another's methods, findings, warnings, or release;
-  - **No personal data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census. This office uses its published statistics, and may obtain other data it needs under *Access to information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent);
-  - **Safety data:** the safety data this office receives from the Public Safety Office follows §8 (*Working with the Other Offices*); and
-  - **Separate when shared:** where a small adopter shares buildings, clerks, or systems under *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data barrier above still holds.
+- **Kept apart:** the office is kept apart from the Public Information Office and the Public Safety Office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Their outcome data scores its warnings, so they also measure it, and its decision-makers stay separate from theirs even where *Scaling* there applies:
+  - **Statistics:** it uses the Public Information Office's published statistics, and obtains other data it needs under *Access to information* in the same section; and
+  - **Safety data:** the safety data it receives from the Public Safety Office follows §8 (*Working with the Other Offices*).
 
 <a id="4-watching-and-assessing-risk"></a>
 ### 4. Watching and Assessing Risk

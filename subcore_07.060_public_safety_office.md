@@ -108,11 +108,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 **Also for this office:**
 
-- **Kept apart:** the office shares no decision-makers or funding with the Public Risk Office or the Public Information Office:
-  - **Own seats:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no one may at the same time hold a decision seat in this office and a Primary Role in either of them. Each office has its own competency gate, pool, and draw;
-  - **Own money:** each office has its own funding floor and reserve, and none sets, reduces, or attaches conditions to another's funding;
-  - **No direction either way:** none directs another's methods, records, findings, or release; and
-  - **Separate when shared:** where a small adopter shares buildings, clerks, or systems under *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the offices still keep separate decision seats, competency gates, funding floors, and release calendars, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
+- **Kept apart:** the office is kept apart from the Public Risk Office and the Public Information Office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Its outcome data scores the Public Risk Office's warnings, so its decision-makers stay separate from that office's even where *Scaling* there applies, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
 
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data
