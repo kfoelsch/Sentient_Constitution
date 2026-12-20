@@ -746,8 +746,17 @@ See **Anti-Segmentation Principle**.
     - **Protecting too much:**
       - protecting as hard content a depiction of a real sentient made or shared without that sentient's consent; or
       - protecting as hard content material sent directly to a sentient who had not chosen to receive it.
-  - **Secondary failure:** using a hard-content, trauma, or harm label to silence survivor testimony, journalism, or comparable reportage, or stretching hard-content audience controls to ordinary expression.
-  - **Tertiary failure:** treating protected depiction or discussion as if it were the underlying act, or treating protected expression as permission for that act; or finding an express purpose of harm from how disturbing the content is rather than from verified evidence.
+  - **Secondary failure:**
+    - using a hard-content, trauma, or harm label to silence:
+      - survivor testimony;
+      - journalism; or
+      - comparable reportage; or
+    - stretching hard-content audience controls to ordinary expression.
+  - **Tertiary failure:**
+    - **Confusing depiction with the act:**
+      - treating protected depiction or discussion as if it were the underlying act; or
+      - treating protected expression as permission for that act; or
+    - **Inferring intent from discomfort:** finding an express purpose of harm from how disturbing the content is rather than from verified evidence.
 
 ---
 
