@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-20T09:41:31+00:00",
+  "generated_at": "2026-12-20T09:42:51+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1386,20 +1386,20 @@
       ]
     },
     "subcore_07.040_public_information_office.md": {
-      "total_lines": 335,
+      "total_lines": 334,
       "sections": [
-        {"header":"SUBCORE 7-D: PUBLIC INFORMATION OFFICE","level":1,"line_start":2,"line_end":335,"anchor":"#subcore-7-d-public-information-office"},
+        {"header":"SUBCORE 7-D: PUBLIC INFORMATION OFFICE","level":1,"line_start":2,"line_end":334,"anchor":"#subcore-7-d-public-information-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":18,"line_end":66,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Information Office Exists","level":3,"line_start":67,"line_end":96,"anchor":"#2-why-the-public-information-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":97,"line_end":134,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Public Statistics and Methods","level":3,"line_start":135,"line_end":237,"anchor":"#4-public-statistics-and-methods"},
-        {"header":"4.1 Measuring Constitutional Results","level":4,"line_start":166,"line_end":185,"anchor":"#41-measuring-constitutional-results"},
-        {"header":"4.2 The Confidence Ladder","level":4,"line_start":186,"line_end":208,"anchor":"#42-the-confidence-ladder"},
-        {"header":"4.3 Applying the Confidence Ladder","level":4,"line_start":209,"line_end":237,"anchor":"#43-applying-the-confidence-ladder"},
-        {"header":"5. Information Handling and Privacy","level":3,"line_start":238,"line_end":256,"anchor":"#5-information-handling-and-privacy"},
-        {"header":"6. Office of the Census","level":3,"line_start":257,"line_end":282,"anchor":"#6-office-of-the-census"},
-        {"header":"7. Records, Audit, and Challenge","level":3,"line_start":283,"line_end":301,"anchor":"#7-records-audit-and-challenge"},
-        {"header":"8. Statistical Process Control","level":3,"line_start":302,"line_end":335,"anchor":"#8-statistical-process-control"}
+        {"header":"3. Independence and Placement","level":3,"line_start":97,"line_end":133,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Public Statistics and Methods","level":3,"line_start":134,"line_end":236,"anchor":"#4-public-statistics-and-methods"},
+        {"header":"4.1 Measuring Constitutional Results","level":4,"line_start":165,"line_end":184,"anchor":"#41-measuring-constitutional-results"},
+        {"header":"4.2 The Confidence Ladder","level":4,"line_start":185,"line_end":207,"anchor":"#42-the-confidence-ladder"},
+        {"header":"4.3 Applying the Confidence Ladder","level":4,"line_start":208,"line_end":236,"anchor":"#43-applying-the-confidence-ladder"},
+        {"header":"5. Information Handling and Privacy","level":3,"line_start":237,"line_end":255,"anchor":"#5-information-handling-and-privacy"},
+        {"header":"6. Office of the Census","level":3,"line_start":256,"line_end":281,"anchor":"#6-office-of-the-census"},
+        {"header":"7. Records, Audit, and Challenge","level":3,"line_start":282,"line_end":300,"anchor":"#7-records-audit-and-challenge"},
+        {"header":"8. Statistical Process Control","level":3,"line_start":301,"line_end":334,"anchor":"#8-statistical-process-control"}
       ]
     },
     "subcore_07.050_public_risk_office.md": {

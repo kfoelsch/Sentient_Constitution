@@ -129,7 +129,6 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 **Also for this office:**
 
 - **Office of the Census:** the Office of the Census works within the office under the same safeguards. It is not a separate Independent Body.
-- **Separation of production and checking:** the office publishes its seat map and separates the production and independent checking of its work under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
 
 <a id="4-public-statistics-and-methods"></a>
 ### 4. Public Statistics and Methods
