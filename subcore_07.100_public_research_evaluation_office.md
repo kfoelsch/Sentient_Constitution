@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-J**. It was added on 2026-12-08.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Research Evaluation Office*); [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
-> **Read with:** [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
+> **Read with:** [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 > **Downstream:** adopted implementation text that sets the evaluation intake procedures, replication-call formats, and public registry schema; institutional local duties sit in [CI-4.270](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*).
 
 </details>
@@ -36,7 +36,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 
 - **What it does:**
   - **Evaluates, never gatekeeps:** it evaluates external claims and commissions replications. Under [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), anyone remains free to publish without prior approval, and competing independent evaluations are encouraged.
-  - **Uses the shared confidence ladder:** it rates external scientific and empirical claims using the nine-rung confidence ladder of [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and [§4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), keeping one shared evidentiary scale across the Constitution.
+  - **Uses the shared confidence ladder:** it rates external scientific and empirical claims using the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) and [§5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder), keeping one shared evidentiary scale across the Constitution.
 - **Whom it stands apart from:**
   - **Kept apart from research funding:** the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. This office is kept apart from it so that no body grades its own grants.
   - **Feeds public decision-makers without commanding them:**
@@ -147,7 +147,7 @@ The Public Research Evaluation Office is an Independent Body and meets [Chapter 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
-- Read with: [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
+- Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 </details>
 
@@ -165,7 +165,7 @@ The office evaluates external scientific and empirical claims under these rules:
       - the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); or
       - the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), on a research request under [Subcore 7-F §9 Working with the Other Offices](subcore_07.060_public_safety_office.md#9-working-with-the-other-offices); or
     - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
-  - **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+  - **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
   - **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated. A low rung reflects the current state of evidence, never a finding of misconduct or violation.
 - **Publishing and updating:**
   - **Author notice and response:** before publishing a final evaluation, the office shares its draft with the original authors or institutional custodian within a published response window.
@@ -186,7 +186,7 @@ The office evaluates external scientific and empirical claims under these rules:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
-- Read with: [Subcore 7-D §4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder).
+- Read with: [Subcore 7-D §5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder).
 
 </details>
 
@@ -198,7 +198,7 @@ To fulfill the strong presumption of independent replication and adversarial rev
 
 - **Funding and calls:**
   - **Dedicated replication budget:** the office's protected funding track includes a published allocation for commissioning independent replications, reanalyses, and adversarial reviews of Material Impact policy-relevant, safety-relevant, or dependency-relevant claims.
-  - **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Subcore 7-D §4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder).
+  - **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Subcore 7-D §5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder).
 - **Doing and publishing the work:**
   - **Pre-registered protocols:** where feasible, commissioned replication protocols and analysis plans are published before data collection or analysis begins, with any later deviation recorded and explained.
   - **Mandatory publication of all outcomes:** every commissioned replication or adversarial review, whether confirming, mixed, inconclusive, or null, is published in full in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*). No author, sponsor, or official may suppress or delay publication because of what the result shows.
@@ -223,7 +223,7 @@ To fulfill the strong presumption of independent replication and adversarial rev
 The office maintains a public, machine-readable, prestige-free registry linking scientific and empirical claims to their verification history:
 
 - **What the registry holds:** links between original claims and independent replications, adversarial reviews, null results, reanalyses, author corrections, expressions of concern, supersessions, and retractions, together with any office confidence rating.
-- **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers. The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) requires.
+- **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers. The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) requires.
 - **Permanent correction trail:** earlier versions, ratings, and claims remain visible beside later corrections, amendments, and supersessions so the scientific record cannot be quietly altered or erased.
 - **Privacy and safety limits:** the registry respects [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*) and the narrow privacy, biosafety, and security limits of **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*).
 
@@ -255,7 +255,7 @@ The office works within these firm limits:
 - **No monopoly on truth or evaluation:**
   - **Ratings are not truth:** its ratings do not declare official scientific truth and do not displace plural independent review.
   - **Others stay free:** institutions, forums, and sentients remain free to produce, publish, and cite competing independent evaluations and replications alongside the office's work, under [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
-- **No minimum rung imposed by this office:** as under [Subcore 7-D §4.3 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), the office rates evidence. The governing rules for each public decision or forum matter control what level of confidence that decision requires.
+- **No minimum rung imposed by this office:** as under [Subcore 7-D §5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder), the office rates evidence. The governing rules for each public decision or forum matter control what level of confidence that decision requires.
 
 <a id="8-working-with-the-other-offices"></a>
 ### 8. Working with the Other Offices

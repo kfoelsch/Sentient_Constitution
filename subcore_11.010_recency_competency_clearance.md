@@ -238,7 +238,7 @@ The integration record must say, in plain view, for each clearance result:
     - **What the finding rests on:**
       - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) has published a risk finding for a named family of acts.
       - The finding applies the shared measurement standards that [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-16.440** (*Technical specialist forums and specialist chambers*).
-      - The finding states the office's confidence on the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
+      - The finding states the office's confidence on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
     - **What the finding says and does:**
       - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it, and states how serious that harm is.
       - The finding assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.

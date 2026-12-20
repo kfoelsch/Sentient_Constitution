@@ -169,7 +169,7 @@ Under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_ince
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
-- Read with: [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
+- Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 </details>
 
@@ -236,7 +236,7 @@ Across these horizons, at a minimum the outlook covers:
 Every outlook says how sure it is:
 
 - **Scenarios:** more than one plausible future, including severe ones, and what would tell them apart early; and
-- **Confidence:** how sure the office is of each part, using the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder). The office rates its own findings using the published criteria and independent checking those rules require.
+- **Confidence:** how sure the office is of each part, using the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) and its [§5.2 application rules](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder). The office rates its own findings using the published criteria and independent checking those rules require.
 
 <a id="5-long-term-risk-register"></a>
 

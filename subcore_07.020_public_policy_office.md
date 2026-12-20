@@ -323,7 +323,7 @@ Where proposals before the office share elements that would be evaluated the sam
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
-- Read with: [Subcore 7-D §4.2 The Confidence Ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
+- Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 </details>
 
@@ -346,7 +346,7 @@ Every evaluation follows the published template and states, at a minimum:
       - effects on rights under the Chapter Four Rights Floor and on access to survival-floor goods and services;
       - effects on [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) and on [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); and
       - the cost to public money, now and over time.
-  - **Uncertainty:** how confident the office is in each estimate, using the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), and what evidence would change it. The office rates its own estimates using the published criteria and independent checking those rules require.
+  - **Uncertainty:** how confident the office is in each estimate, using the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) and its [§5.2 application rules](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder), and what evidence would change it. The office rates its own estimates using the published criteria and independent checking those rules require.
 - **What it compares and tracks:**
   - **Alternatives:** doing nothing, and any other options that would plausibly meet the same aim at lower cost or harm.
   - **Measurement and review:** the indicators that would show whether the policy works, and a proposed review date.

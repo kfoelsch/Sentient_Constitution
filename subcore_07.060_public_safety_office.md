@@ -152,7 +152,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
 - **Its own access:** it may obtain other information its duties need under [Chapter Seven §3 Access to information](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 
-**How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder). An unchecked report is never published as an established fact.
+**How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder). An unchecked report is never published as an established fact.
 
 <a id="5-public-incident-reporting"></a>
 ### 5. Public Incident Reporting

@@ -164,7 +164,7 @@ Implementation text may add figures to the list. It may not remove one.
 - **Before it counts:** a figure on the list above takes effect only once the office has verified it. Until then it is read as [§6 Figures It Cannot Verify](#6-figures-it-cannot-verify) provides.
 - **Access:** it may obtain the documents and data its verification needs under Chapter Seven §3 (*Access to information*).
 - **In time:** it checks a figure that triggers a consequence within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and other figures on a published calendar.
-- **How sure:** each verified figure states its method and how sure the office is, on the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder).
+- **How sure:** each verified figure states its method and how sure the office is, on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 <a id="5-audit-of-last-resort"></a>
 ### 5. Audit of Last Resort
