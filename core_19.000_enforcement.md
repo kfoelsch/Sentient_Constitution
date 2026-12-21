@@ -28,6 +28,7 @@
     - [Subcore 19-C — Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control);
     - [Subcore 19-D — Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
   - **Shared safeguards:** [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection).
+  - **Exceptional powers:** [Subcore 19-F — Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight) and [Subcore 19-G — Defense](subcore_19.070_defense.md#subcore-19-g-defense).
   - **Anti-evasion:** [Chapter Twenty-One §5](core_21.000_non_regression.md#5-anti-evasion-clause) (21.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
 - Read with:
   - **Separation and Rights Floors:**

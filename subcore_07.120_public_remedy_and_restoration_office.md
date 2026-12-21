@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-L**. It was added on 2026-12-09.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Remedy and Restoration Office*); [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*); [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*); [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment); [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Remedy and Restoration Office*); [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*); [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*); [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment); [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
 > **Read with:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions), and [Subcore 13-A Remedy-System Durability and Parity](subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity).
 > **Downstream:** institutional capacity, backlog, and parity duties sit in [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); adopted implementation text sets disbursement procedures, insolvency-bridge accounting, and supervised re-entry logistics.
 
@@ -21,7 +21,7 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 13-A §4 Remedy-System Durability and Parity](subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity).
 
 </details>
@@ -61,6 +61,14 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 - **No force, no harm to survivors:**
   - **Use force:** exercise coercive enforcement or detention; or
   - **Override survivor safety:** override survivor-privacy safeguards under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- ordered remedies and restitution are tracked through to actual delivery without shifting administrative fees onto harmed sentients, with survivor-safe handling under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors);
+- locked sentients have an accessible, free intake route to verify completed corrective conditions and coordinate required staged re-entry for independent forum review;
+- lock-to-remedy parity funding ratios and backlog tripwires are published openly by system class, and shortfalls are formally referred to forums and the Public Audit Office;
+- it serves as public baseline and fallback alongside domain-specific remedy systems rather than a single-office monopoly; and
+- it decides no case, imposes or lifts no standing lock on its own, exercises no coercive force, and shares no budget or decision-makers with enforcement or adjudicative benches.
 
 <a id="2-why-the-public-remedy-and-restoration-office-exists"></a>
 ### 2. Why the Public Remedy and Restoration Office Exists
@@ -240,7 +248,7 @@ To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.0
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement).
 
 </details>
@@ -262,7 +270,7 @@ The office works within these firm limits:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -293,7 +301,13 @@ The offices are equals, and none is under another:
 
 *In plain terms: aggregate delivery rates, backlogs, and parity ratios stay open to the public; personal and survivor data stays protected; and anyone can challenge delay, refusal, or inaccurate verification in an independent forum.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable. Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
 - **Yearly report:** its milestone compliance against [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), the share of ordered remedies verified delivered on time, and reassessment intake wait times.
@@ -324,6 +338,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Backlog:** matters waiting, by kind and age, read with the reporting under §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
 
 **Survivor privacy:** measures about survivors are published only as non-identifying totals.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

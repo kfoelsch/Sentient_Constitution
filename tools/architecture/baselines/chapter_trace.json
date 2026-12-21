@@ -35,16 +35,12 @@
       "snippet": "[Chapter Twenty-Four](core_24.000_incorporation.md)(24.000)"
     },
     {
-      "key": "core_04.020_rights_part_c.md::0012bd006594",
-      "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
+      "key": "core_04.020_rights_part_c.md::1fdc783d90b5",
+      "snippet": "- Downstream: [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information) (7.000 §6.2); [Subcore 12-A §3.4 Perjury St"
     },
     {
       "key": "core_04.020_rights_part_c.md::413d4faf910a",
       "snippet": "[Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time"
-    },
-    {
-      "key": "core_04.020_rights_part_c.md::4155d7ffd2cd",
-      "snippet": "- Downstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*); [Su"
     },
     {
       "key": "core_04.020_rights_part_c.md::ea4de46543e8",
@@ -187,20 +183,16 @@
       "snippet": "- Topic routing (primary owner): **CJS-R15** (*Contest-integrity monitoring (contest-pathway integrity, not merits)*) in **CJS-0.105 §1** (*Cross-File Routing*)"
     },
     {
-      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::1129c139ffcb",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
       "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::83b583b9f20e",
       "snippet": "[Chapter Seventeen §3.6 Constitutional Forums](../core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums)(17.000 §3.6)"
     },
     {
-      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::e5d09179b2e6",
-      "snippet": "- Upstream: [Subcore 7-B §4.2 Evaluation on Request](../subcore_07.020_public_policy_office.md#42-evaluation-on-request); [§4.3 Gap Questions](../subcore_07.020"
+      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::94d4f7a99608",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::1129c139ffcb",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::e5d09179b2e6",
+      "snippet": "- Upstream: [Subcore 7-B §4.2 Evaluation on Request](../subcore_07.020_public_policy_office.md#42-evaluation-on-request); [§4.3 Gap Questions](../subcore_07.020"
     },
     {
       "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::13738eef009d",
@@ -209,6 +201,10 @@
     {
       "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::475031b4144b",
       "snippet": "[Chapter Five §5 What System and Institutional Charters Must State](../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)(5.000 §5)"
+    },
+    {
+      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::94d4f7a99608",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::edcc3d6acd75",
@@ -323,8 +319,8 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.010_electoral_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.010_electoral_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.010_electoral_office.md::453594019e4e",
@@ -359,12 +355,12 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.020_public_policy_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.020_public_policy_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.020_public_policy_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.020_public_policy_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.020_public_policy_office.md::5c3d4bdf462d",
@@ -415,16 +411,16 @@
       "snippet": "[Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism)(20.000 §3.1.4)"
     },
     {
-      "key": "subcore_07.030_public_stewardship_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.030_public_stewardship_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
       "key": "subcore_07.030_public_stewardship_office.md::34dfe8501866",
       "snippet": "[Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests)(2.040 §1"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.030_public_stewardship_office.md::b8bb02681eae",
@@ -467,20 +463,20 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.040_public_information_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.040_public_information_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.040_public_information_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.040_public_information_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.040_public_information_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.040_public_information_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.040_public_information_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.040_public_information_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.040_public_information_office.md::e1b2b6cc2083",
@@ -499,32 +495,32 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.070_public_audit_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#5",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.070_public_audit_office.md::071611f02f8e#6",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
       "key": "subcore_07.070_public_audit_office.md::28d70bf9e4fd",
       "snippet": "[Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-ca"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::39c8b0a45c66#5",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::39c8b0a45c66#6",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.070_public_audit_office.md::5c3d4bdf462d",
@@ -555,28 +551,28 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.080_public_tax_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.080_public_tax_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.080_public_tax_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.080_public_tax_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#5",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.080_public_tax_office.md::39c8b0a45c66#5",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::071611f02f8e#6",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.080_public_tax_office.md::39c8b0a45c66#6",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.080_public_tax_office.md::5c3d4bdf462d",
@@ -607,28 +603,28 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.090_public_disclosure_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.090_public_disclosure_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.090_public_disclosure_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.090_public_disclosure_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#5",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.090_public_disclosure_office.md::39c8b0a45c66#5",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.090_public_disclosure_office.md::071611f02f8e#6",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.090_public_disclosure_office.md::39c8b0a45c66#6",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.090_public_disclosure_office.md::b333eccbab50",
@@ -647,16 +643,16 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.100_public_research_evaluation_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.100_public_research_evaluation_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.100_public_research_evaluation_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.100_public_research_evaluation_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.100_public_research_evaluation_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.100_public_research_evaluation_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.100_public_research_evaluation_office.md::902ae8b4cd93",
@@ -675,16 +671,16 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.110_public_creation_and_invention_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.110_public_creation_and_invention_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.110_public_creation_and_invention_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.110_public_creation_and_invention_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.110_public_creation_and_invention_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.110_public_creation_and_invention_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.110_public_creation_and_invention_office.md::902ae8b4cd93",
@@ -703,24 +699,24 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::104b2b43b44c",
       "snippet": "[Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)(19.000)"
     },
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::3544776bc0f6",
       "snippet": "[Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)(13.000 §5.1)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::55bef566fdf2",
@@ -751,20 +747,20 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.130_public_backup_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.130_public_backup_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.130_public_backup_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.130_public_backup_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.130_public_backup_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.130_public_backup_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.130_public_backup_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.130_public_backup_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.130_public_backup_office.md::902ae8b4cd93",
@@ -799,24 +795,24 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.140_public_compensation_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.140_public_compensation_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.140_public_compensation_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
       "key": "subcore_07.140_public_compensation_office.md::27cb2d11bdbc",
       "snippet": "[Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)(12.000 §4.4.2)"
     },
     {
       "key": "subcore_07.140_public_compensation_office.md::27cb2d11bdbc#2",
       "snippet": "[Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)(12.000 §4.4.2)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.140_public_compensation_office.md::4b5e5dcc9039",
@@ -855,20 +851,20 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.150_public_consular_and_treaty_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.150_public_consular_and_treaty_office.md::52e8a160ae0f",
@@ -931,28 +927,28 @@
       "snippet": "[Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure)(2.010 §11)"
     },
     {
-      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
-      "key": "subcore_07.160_public_infrastructure_office.md::071611f02f8e#5",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
-    },
-    {
       "key": "subcore_07.160_public_infrastructure_office.md::1e7b8e5ea32b",
       "snippet": "[Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good)(2.010 §9.1)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::39c8b0a45c66#5",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.160_public_infrastructure_office.md::6de6407d4b8e",
@@ -975,20 +971,20 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.170_public_ecology_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.170_public_ecology_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.170_public_ecology_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.170_public_ecology_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.170_public_ecology_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.170_public_ecology_office.md::88d062fca872",
@@ -1011,24 +1007,24 @@
       "snippet": "[Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure)(2.010 §11)"
     },
     {
-      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.180_public_contracting_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.180_public_contracting_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.180_public_contracting_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.180_public_contracting_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.180_public_contracting_office.md::071611f02f8e#5",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.180_public_contracting_office.md::39c8b0a45c66#5",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.180_public_contracting_office.md::52e8a160ae0f",
@@ -1055,28 +1051,28 @@
       "snippet": "[Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3)"
     },
     {
-      "key": "subcore_07.190_public_standards_office.md::071611f02f8e",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.190_public_standards_office.md::39c8b0a45c66",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#2",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.190_public_standards_office.md::39c8b0a45c66#2",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#3",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.190_public_standards_office.md::39c8b0a45c66#3",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#4",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.190_public_standards_office.md::39c8b0a45c66#4",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#5",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.190_public_standards_office.md::39c8b0a45c66#5",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
-      "key": "subcore_07.190_public_standards_office.md::071611f02f8e#6",
-      "snippet": "[Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)(7.000 §4)"
+      "key": "subcore_07.190_public_standards_office.md::39c8b0a45c66#6",
+      "snippet": "[Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)"
     },
     {
       "key": "subcore_07.190_public_standards_office.md::6de6407d4b8e",

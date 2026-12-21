@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
 
 </details>
@@ -24,7 +24,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement).
 
 </details>
@@ -60,6 +60,14 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - **Matters for a forum:**
   - decide a sentience status, a subject count, or a standing lock; or
   - decide any other matter that belongs to a forum.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- every sentient who meets the entitlement rules is on the roll, and can see and correct its own entry;
+- the roll counts residence and subjects by one published rule for every kind of sentient;
+- every result can be checked by anyone, and every vote is followed by a public audit;
+- who funds a selection is published in a searchable register; and
+- no assembly, executive, or candidate chooses who is drawn by lot.
 
 <a id="2-why-the-electoral-office-exists"></a>
 
@@ -135,7 +143,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 
 **Also for this office:**
 
-- **Access to information:** under *Access to information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
+- **Access to information:** under *Access to information* in [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
   - births, creations, arrivals, and departures;
   - branches, merges, and deaths; and
   - sentience-status decisions and standing locks.
@@ -328,7 +336,13 @@ Each body keeps its own competency gate and conflict screen; the office runs the
 
 *In plain terms: the office says each year how many mistakes it made and how it fixed them, and anyone can challenge an entry, a result, or a draw.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Yearly report:** turnout and access figures by tier, area, and kind of sentient, the number of corrections, removals, provisional ballots, and complaints, the results of every post-vote audit, and every error it found and how it was corrected.
 - **Challenge:** a refusal of an entry, a removal, a correction, a voting-area line, a certified result, or a draw may be challenged:
@@ -372,6 +386,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Register accuracy:** eligible sentients wrongly left off the register and ineligible entries wrongly added, per thousand registrations, and how long each correction takes.
 - **Access to the vote:** sentients who could not vote, or faced long waits, unreachable sites, or inaccessible ballots, per election and place.
 - **Counts and draws:** discrepancies found on recount or audit of a count, and irregularities found in a public draw.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents that could compromise the vote:** the office also watches these incidents, per vote and per place, counting near misses beside incidents:
 

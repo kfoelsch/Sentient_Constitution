@@ -264,7 +264,7 @@ A death during enforcement, whether from force that risks death or as an uninten
 
 - **Immediate steps:**
   - **Preserve:** the scene and all evidence, including recordings, are preserved, and the enforcement body that used the force does not investigate itself.
-  - **Report:** the enforcement body reports the death at once to the issuing forum and to the Enforcement Review Office (ERO) under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office).
+  - **Report:** the enforcement body reports the death at once to the issuing forum and to the Exceptional Powers Review Office (ERO) under [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office).
   - **Independent investigation:** the ERO begins investigating the death as a possible violation within the [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) for the matter's tier. It reports what it found and sends the supporting evidence to the appropriate forum for a decision.
   - **Step back:** those who used the force step back from force duties until the ERO completes its review. Stepping back is not a violation finding against them.
 - **Family, outcome, and learning:**
@@ -275,7 +275,7 @@ A death during enforcement, whether from force that risks death or as an uninten
 <a id="49-record-review-and-care"></a>
 #### 4.9 Record, Review, and Care
 
-The Enforcement Review Office (ERO) under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) reviews enforcement independently. Anyone hurt receives care at once.
+The Exceptional Powers Review Office (ERO) under [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) reviews enforcement independently. Anyone hurt receives care at once.
 
 - **Record and review of every use of force:** the enforcement body records every use or threat of force and sends it to the ERO for review, whatever the result. Force that went beyond [§4 Potential Violence and Force](#4-potential-violence-and-force) is mal-enforcement under [Chapter Nineteen §7 Delivered as Found, and No Further](core_19.000_enforcement.md#mal-enforcement).
 - **Care after force:** anyone hurt is given medical and other care at once, and later support as needed, at the cost of the enforcement body that used the force where the force went beyond [§4 Potential Violence and Force](#4-potential-violence-and-force).
@@ -311,7 +311,7 @@ The evaluator must apply [Subcore 2-B — Root-Cause Analysis and Corrective Act
 
     The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
 - **Conducting the evaluation:**
-  - **Lead evaluator:** the ERO under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) leads each evaluation and brings its own case findings and evidence to it. Where the ERO's own reviews are among the failures being evaluated, or the ERO is otherwise implicated or conflicted, an independent substitute leads under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
+  - **Lead evaluator:** the ERO under [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) leads each evaluation and brings its own case findings and evidence to it. Where the ERO's own reviews are among the failures being evaluated, or the ERO is otherwise implicated or conflicted, an independent substitute leads under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
   - **Independence:** the lead evaluator must be independent of the body being evaluated, as required by [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
   - **Methods:** apply both [§5.1 Statistical Process Control](#51-statistical-process-control) and [§5.2 Training Evaluation](#52-training-evaluation) in every evaluation.
 - **Findings and follow-up:**

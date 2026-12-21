@@ -273,6 +273,14 @@
     {
       "name": "closing window",
       "owner": "Article XVI-A"
+    },
+    {
+      "name": "covert-power term",
+      "owner": "Subcore 19-F §11"
+    },
+    {
+      "name": "deployment confirmation window",
+      "owner": "Subcore 19-G §4.2"
     }
   ],
   "scaled_windows": [

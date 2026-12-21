@@ -340,7 +340,7 @@ The Public Audit Office audits the disclosures that members and panelists of cov
 
     A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger when it publishes the result.
 - **What is checked:**
-  - **What is verified:** whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Chapter Seven §3 Information handling and privacy](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+  - **What is verified:** whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
   - **Reconciliation audits:** the office also audits whether the influence filings of covered bodies and the declarations of interested parties match the facts:
     - **by lot:** a sample drawn each year, at a published rate that rises with material stake;
     - **pinpointed:** on a mismatch or pattern flag referred by the Public Disclosure Office under [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags); and

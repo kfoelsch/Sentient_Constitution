@@ -293,7 +293,7 @@ This Article sets out the grounds for removing panelists, their periodic revalid
 - **Removal for cause and anti-pretext:** **Constitutional Forum** members and panelists are removable only under the **Removal for cause** floor of [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation), and the **Anti-pretext** floor of that Article applies to them in full. In particular, removal, restructuring, or redesign of **Constitutional Forum** panels or institutions must not be used to defeat independence, terminate pending review, retaliate for good-faith interpretive dissent, or narrow challenge rights.
 - **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be revalidated on published schedules, never left indefinite:
   - **Operational compliance:** checked on the Class A review cadence under [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (3-month certification interval and 45-day audit midpoint);
-  - **Institutional design and methods:** reviewed within each **method-review interval** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*); and
+  - **Institutional design and methods:** reviewed within each **method-review interval** under [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge); and
   - **Accelerated revalidation and revision:** accelerated immediately under [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) whenever capture risk or challenge-rights failure is materially evidenced, with mandatory revision of the design where confirmed.
 
 ### Article XXXII: Constitutional Evolution and Non-Entrenchment
@@ -347,7 +347,7 @@ Governance rules, participation mechanisms, weighting models, and funding struct
 Material governance and allocation mechanisms must be revalidated on published schedules with stakeholder-visible criteria for continuation or replacement, never left indefinite:
 
 - **Operational compliance:** checked on the class-scaled **review cadence** under [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (certification interval of 3 months for Class A, 6 months for Class B, 1 year for Class C, 2 years for Class L, and 3 years for Class P, with an audit midpoint halfway through each cycle);
-- **Institutional design and methods:** for Independent Bodies, reviewed within each **method-review interval** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*); and
+- **Institutional design and methods:** for Independent Bodies, reviewed within each **method-review interval** under [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge); and
 - **Transparent continuation criteria:** every mechanism publishes clear, stakeholder-visible criteria for continuation, revision, or replacement.
 
 **Accelerated review:**

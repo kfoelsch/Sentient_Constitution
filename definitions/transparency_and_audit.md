@@ -352,7 +352,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Information handling and privacy*).
+- Canonical owner: [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy).
 - Cluster component: none.
 - Read with:
   - [Subcore 7-D Public Information Office](../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office),
@@ -375,7 +375,7 @@ See **Anti-Segmentation Principle**.
     - published totals that identify no sentient, and totals about a named body acted on through that body's ordinary routes —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Information handling and privacy*); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy); this entry is the Chapter Three meaning only.
 <a id="one-way-statistics-rule-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*

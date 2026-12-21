@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-M**. It was added on 2026-12-12.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Backup Office*); [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Backup Office*); [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 > **Read with:** [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover), [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
 > **Downstream:** adopted implementation text that sets the reserve corps size, the training curricula, the lending forms, and the cost schedules.
 
@@ -21,7 +21,7 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
 
 </details>
@@ -55,6 +55,13 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
 - **Judge:** decide any case;
 - **Enforce:** exercise enforcement, or impose or lift a standing lock; or
 - **Direct:** direct any institution it helps.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- a public function keeps running when the institution that holds it cannot, with trained sentients ready before they are needed, and every handover at its adopter is on a public register with its cause, receiver, cost, and dates;
+- any sentient who meets the entry bar may train in the work of public institutions, free or with the fee waived, and joining the reserve or answering a call is always voluntary;
+- those it lends take no direction from it, or from whoever pays, about their findings or decisions; and
+- it decides no case, exercises no enforcement, imposes or lifts no standing lock, never takes work on its own say-so, and gains nothing when other institutions fail.
 
 <a id="2-why-the-public-backup-office-exists"></a>
 ### 2. Why the Public Backup Office Exists
@@ -135,8 +142,9 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 
 **How the corps helps:**
 
-- **Lending staff:** the office lends members to an institution that is over capacity or in handover, to work inside that institution under its rules.
-- **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under *Appointment by sortition* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Membership in the corps gives no seat by itself.
+- **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
+- **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under [Chapter Seven §3.3 Appointment by Sortition](core_07.000_independent_bodies.md#33-appointment-by-sortition). Membership in the corps gives no seat by itself.
+- **Moving to permanent staff:** where a surge persists under [Chapter Seven §5.5 Persistent Surge](core_07.000_independent_bodies.md#55-persistent-surge), a member lent to that body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 20-G §8 The Receiving Body](subcore_20.070_public_function_handover.md#8-the-receiving-body).
 
 **What it never takes on:** the office never decides a forum case, never exercises enforcement, never imposes or lifts a standing lock, and never takes on a function that checks, funds, or measures the office itself.
@@ -149,7 +157,7 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
 
 </details>
@@ -158,22 +166,41 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 
 *In plain terms: any sentient who meets the entry bar can train in the work of public institutions, rotate through them, and join the reserve if they choose. Joining and answering a call are always voluntary.*
 
-**Who may train:**
+<a id="51-who-may-train"></a>
+#### 5.1 Who May Train
+
+Training is open to every sentient on equal terms:
 
 - **Open entry:** any sentient who meets the published entry bar for a course may join it. Staff of public institutions, former members, and members of the public train on the same terms.
 - **No fee barrier:** training is free to the trainee, or carries only a fee that the office waives for anyone who cannot pay.
 - **Accessible:** courses are offered in accessible forms and in the languages the adopter's sentients use.
 
-**How it works:**
+<a id="52-how-it-works"></a>
+#### 5.2 How It Works
+
+Training runs as follows:
 
 - **Rotations:** with the agreement of host institutions, trainees rotate through their work under supervision, in roles that are not decision seats.
 - **Competence recorded:** the office records what each trainee has shown under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), so it counts toward the competency gates of any institution.
 - **Kept current:** members of the reserve corps refresh their training on a published cycle, so that their recency meets the roles they may be called to.
 
-**Joining the reserve:**
+<a id="53-joining-the-reserve"></a>
+#### 5.3 Joining the Reserve
+
+A trainee may join the reserve corps on these terms:
 
 - **By consent:** a trainee joins the reserve corps only by consent and may leave at any time. Declining a call, or leaving, carries no penalty and is never held against anyone, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
 - **Paid fairly:** a member who answers a call is paid for the work on the public pay schedule of [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
+
+<a id="54-thin-candidate-pools"></a>
+#### 5.4 Thin Candidate Pools
+
+When an Independent Body runs short of candidates, the office trains more:
+
+- **Seen without waiting:** the office learns that an Independent Body's candidate pool has fallen below its published minimum under *Thin pool* in [Chapter Seven §3.3 Appointment by Sortition](core_07.000_independent_bodies.md#33-appointment-by-sortition) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the body, and publishes that the pool is thin.
+- **Training directed to the gap:** the office at once directs training resources to the competency domains of that body's competency gate, under a published plan with a target date, so that more sentients can prepare to meet it.
+- **No shortcut to a seat:** the training prepares sentients to meet the competency gate and never lowers it. Finishing a course gives no place in the pool and no seat by itself: a trainee enters the pool by applying and passing the competency gate, and is seated only if drawn by lot.
+- **Results reported:** each yearly report lists every thin pool it found, the training given, and how many trainees then passed the competency gate.
 
 <a id="6-readiness-support"></a>
 ### 6. Readiness Support
@@ -190,18 +217,36 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 
 *In plain terms: the office helps institutions plan and test where their work would go, and keeps the public list of every handover.*
 
-The office supports readiness in these ways:
+The office supports readiness before a handover, by watching staffing, and by watching handovers.
 
-- **Before a handover:**
-  - **Handover lines:** the office helps each public institution draw up and test its handover line under [Subcore 20-G §3 The Handover Line](subcore_20.070_public_function_handover.md#3-the-handover-line), and takes part in the tests where it is named.
-  - **Standing agreements:** it keeps model standing handover agreements, including agreements with other adopters, for institutions to adopt.
-- **Watching handovers:**
-  - **Public handover register:** it keeps the public register of handovers under [Subcore 20-G §11 Records and Publication](subcore_20.070_public_function_handover.md#11-records-and-publication), and publishes each year the patterns they show.
-  - **Handover measures:** under [Subcore 20-G §10.1 Handover Measures and Tolerances](subcore_20.070_public_function_handover.md#101-handover-measures-and-tolerances), it:
-    - publishes measures of each institution's handovers against their tolerances;
-    - proposes the tolerances from its register, for each governing authority to set; and
-    - publishes the statistical method it uses, which the Public Audit Office verifies.
-  - **Chronic handovers:** when its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 20-G §10.3 When Handovers Are Chronic](subcore_20.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
+<a id="61-before-a-handover"></a>
+#### 6.1 Before a Handover
+
+Before any handover, the office helps institutions prepare:
+
+- **Handover lines:** the office helps each public institution draw up and test its handover line under [Subcore 20-G §3 The Handover Line](subcore_20.070_public_function_handover.md#3-the-handover-line), and takes part in the tests where it is named.
+- **Standing agreements:** it keeps model standing handover agreements, including agreements with other adopters, for institutions to adopt.
+
+<a id="62-watching-staffing"></a>
+#### 6.2 Watching Staffing
+
+The office watches the staffing of every public institution so that it can act before staff runs short:
+
+- **Staffing view:** every public institution, each Independent Body included, gives the office standing access to its staffing figures, kept current on a published cycle: filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity. The figures are counts, never personal data about any sentient;
+- **Acting early:** the office publishes alert thresholds for these figures and acts when a figure crosses one, without waiting to be asked: it directs training to the gap under [§5.4 Thin Candidate Pools](#54-thin-candidate-pools) and lends members of the reserve corps under §4 (*General Reserve Capacity*), so that the institution's work stays where it is and no handover is needed; and
+- **Sight without control:** the staffing view gives the office no power to direct any institution, under §7 (*Limits on Its Power*).
+
+<a id="63-watching-handovers"></a>
+#### 6.3 Watching Handovers
+
+Once handovers happen, the office tracks them in public:
+
+- **Public handover register:** it keeps the public register of handovers under [Subcore 20-G §11 Records and Publication](subcore_20.070_public_function_handover.md#11-records-and-publication), and publishes each year the patterns they show.
+- **Handover measures:** under [Subcore 20-G §10.1 Handover Measures and Tolerances](subcore_20.070_public_function_handover.md#101-handover-measures-and-tolerances), it:
+  - publishes measures of each institution's handovers against their tolerances;
+  - proposes the tolerances from its register, for each governing authority to set; and
+  - publishes the statistical method it uses, which the Public Audit Office verifies.
+- **Chronic handovers:** when its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 20-G §10.3 When Handovers Are Chronic](subcore_20.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
 
 <a id="7-limits-on-its-power"></a>
 ### 7. Limits on Its Power
@@ -209,7 +254,7 @@ The office supports readiness in these ways:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover).
 
 </details>
@@ -231,7 +276,7 @@ The office's power is limited as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 20-G §7 Resources Follow the Work](subcore_20.070_public_function_handover.md#7-resources-follow-the-work).
 
 </details>
@@ -261,7 +306,13 @@ The office works with other bodies as follows:
 
 *In plain terms: the office shows what it did, what it cost, and how ready it is, and anyone affected can challenge it.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** its capacity, its reserve corps size by field, its lending and handovers and their costs, and its training numbers and results.
 - **Yearly report:** reserve corps readiness by field, open cross-training numbers and outcomes, and every lending call and public-function handover with its cause, cost, and duration.
@@ -288,6 +339,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Training results:** how trainees perform in realistic exercises and in the field, not attendance alone.
 
 **Handovers:** the handover measures of [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns) apply in addition.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

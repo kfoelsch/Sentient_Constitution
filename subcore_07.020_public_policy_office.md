@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-B**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
 > **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), which prepares the long-horizon section of an evaluation; [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.7 *Proposed Amendments*).
 > **Downstream:** adopted implementation text that sets the evaluation template, the materiality threshold, the fee schedule for evaluation at cost, and the intake forms; the template and forms are in [CI-7.205](corpus_institutions/ci_07.205_public_policy_office_templates_forms.md) (*Public Policy Office templates and forms*).
 
@@ -25,7 +25,7 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
 
 </details>
@@ -41,7 +41,7 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 - [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) keeps the power to decide. This office advises and publishes. It decides nothing.
 - Official statistics come from the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). This office relies on them but does not produce official statistics.
 - The [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks decades ahead across all policy. This office looks at one proposal at a time. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation (§5.1 *Contents*).
-- The governing authority pays for the office under *Protected funding* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and does not direct it.
+- The governing authority pays for the office under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding) and does not direct it.
 
 **Scope:** The office:
 
@@ -67,6 +67,14 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 - decide any policy, or any matter that belongs to a forum;
 - rank political aims, or endorse or oppose a sponsor; or
 - draft legislation for one side. The drafting help in [§8 Even-Handedness and No Steering](#8-even-handedness-and-no-steering) is technical and open to every sponsor on the same terms.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- every evaluation is public, with its data, methods, and confidence;
+- the office creates and publishes open decision-making models, free for anyone to use, check, and improve;
+- the office uses the same methods for every sponsor and does not rank political aims;
+- the office may obtain from any public body and from a proposal's sponsor the information its evaluations need; and
+- the governing authority must answer every material finding in writing, and the office cannot block a decision.
 
 <a id="2-why-the-public-policy-office-exists"></a>
 
@@ -135,7 +143,7 @@ The Public Policy Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 **Also for this office:**
 
-- **Access to information:** the office has the right of access in *Access to information* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and for this office:
+- **Access to information:** the office has the right of access in *Access to information* in [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information), and for this office:
   - **What it asks for:**
     - **From whom:** any public body, and the sponsor of any proposal the office is evaluating, whether or not the sponsor is a public body;
     - **What:** the data, models, analysis, and explanations behind the proposal and its expected effects, including any analysis the sponsor relied on but did not publish;
@@ -535,7 +543,7 @@ Wherever it can, the office evaluates a proposal without its evaluators knowing 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -621,7 +629,13 @@ A model's output informs an evaluation but never binds a decision, and the evalu
 
 *In plain terms: everything the office publishes can be checked, and each reporting year it shows how its past predictions turned out.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** each evaluation and review, with its data, methods, and assumptions. Data that must be protected under the Chapter Four Rights Floor is described but withheld.
 - **Track record:** the yearly comparison of its past estimates with outcomes also reports how Constitutional Forums decided the screening findings brought before them.
@@ -674,6 +688,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Timeliness:** time from a request to a published evaluation, and from a policy taking effect to its review.
 
 **Bias watched:** forecast errors are also charted by kind of policy and by who is affected, so that errors that always lean one way are found and corrected.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

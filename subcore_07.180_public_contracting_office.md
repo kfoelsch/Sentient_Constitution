@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-R**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), and [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 > **Downstream:** adopted implementation text that sets materiality thresholds, bidding portal rules, scoring templates, beneficial-ownership disclosures, and emergency standby rosters.
 
@@ -21,7 +21,7 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 
 </details>
@@ -60,6 +60,14 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
 - **Decide budgets or projects:** choose what public bodies buy or how much they spend;
 - **Unilaterally debar or sanction:** ban a contractor from bidding on its own say-so or impose fines; or
 - **Set private contracts:** dictate commercial terms between private parties.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- every material public contract is competed openly on scoring weights published before bids open, with blind technical evaluation where feasible and pre-competed standby rosters for emergencies;
+- every contractor's real cost-overrun, schedule, and durability track record is public and follows its beneficial owners so poor performers cannot hide behind shell companies;
+- new and small contractors are never penalized for lacking prior public history and can compete through modular smaller lots;
+- standard contract templates tie bonuses and deferred warranty holdbacks to verified long-term quality and penalize unjustified post-award change orders; and
+- it decides no budgets or projects, takes no bidder fees, imposes no unilateral debarment or sanctions, and refers suspected misconduct to Integrity Forums.
 
 <a id="2-why-the-public-contracting-office-exists"></a>
 ### 2. Why the Public Contracting Office Exists
@@ -126,7 +134,7 @@ The Public Contracting Office is an Independent Body and meets [Chapter Seven §
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies).
 
 </details>
@@ -151,7 +159,7 @@ The office runs one open public bidding platform serving all public institutions
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) (*New teams and institutions*).
 
 </details>
@@ -194,7 +202,7 @@ The office publishes standard outcome-based contract templates that public bodie
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 </details>
@@ -214,7 +222,7 @@ The office's power is limited as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office); [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 
 </details>
@@ -246,7 +254,13 @@ The office works with other bodies as follows:
 
 *In plain terms: every solicitation, scoring formula, winning bid, change order, beneficial owner, and quality rating is public; only narrow trade secrets and personal data stay protected; and any bidder or sentient can challenge an unfair award or score.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications):
   - **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
@@ -275,6 +289,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Contract results:** cost and schedule overruns, and change orders, by contract and contractor.
 - **Bidding:** number of bidders, protests upheld, and time to award.
 - **Ledger accuracy:** entries in the ownership and past-performance ledger later corrected.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

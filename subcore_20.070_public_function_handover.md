@@ -105,8 +105,8 @@ This Constitution gives many institutions windows to act and says that a missed 
 Each public institution publishes a **handover line** for each function it holds. It lists, in order, who receives the work:
 
 1. **Its own reserve:** its substitutes and its emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and for a forum, the emergency succession of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession);
-2. **A body of the same kind at the same adopter:** where one exists and is outside the chain in question;
-3. **The Public Backup Office:** the office of [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), lending cross-trained staff or taking on the work within its limits; and
+2. **The Public Backup Office:** the office of [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), lending cross-trained staff or taking on the work within its limits;
+3. **A body of the same kind at the same adopter:** where one exists and is outside the chain in question; and
 4. **A body of the same kind at another adopter:** under a standing handover agreement.
 
 **Standing handover agreements:** an agreement between institutions, including institutions of different adopters, is published before it is used. It states:
@@ -120,7 +120,7 @@ Each public institution publishes a **handover line** for each function it holds
 
 - **Tested:** each institution tests its handover line with the receivers named in it at least once in each funding cycle, with the help of the Public Backup Office, and publishes the results. A forum tests it in the exercises of [CF-16.450 §10 Exercises and Testing](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-10-exercises-and-testing).
 - **Kept current:** a line that names a body that no longer exists, has no capacity, or has not been tested is a breakdown to be repaired within the institution's class repair window.
-- **Small adopters:** an adopter too small to have a second body of the same kind meets step 2 through step 3 or step 4.
+- **Small adopters:** an adopter too small to have a second body of the same kind leaves out step 3, and its line runs from step 2 to step 4.
 
 <a id="4-starting-a-handover"></a>
 ### 4. Starting a Handover
@@ -136,12 +136,16 @@ Each public institution publishes a **handover line** for each function it holds
 
 *In plain terms: a handover starts on its own when an institution misses a window, is overwhelmed, cannot act fairly, or stops existing. No one has to order it. The work goes down the published line to the first receiver that can take it, and no one gets to pick a friendlier one. The overflow rules first written for forums apply to every institution: capacity is measured and checked, a full receiver is skipped, and if everyone is full an emergency starts on its own and allows only urgent, temporary steps.*
 
+**Capacity published:** every public institution this subcore covers publishes its capacity figures, capacity threshold, and lower alert threshold, set and verified as [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) provides for Independent Bodies.
+
 **When a handover starts:** a handover starts automatically, by rule, where the institution:
 
 - **Misses a window:** a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) passes without the work done;
-- **Is over capacity:** it passes its published capacity threshold, and its own reserve cannot restore its capacity in time;
+- **Is over capacity:** it passes its published [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and neither its own reserve nor staff lent under *Backup Office help first* below can restore its capacity in time;
 - **Cannot act fairly:** recusal, conflict, or credibly alleged capture leaves no one in the institution who may act on the matter; or
 - **Stops:** it is dissolved, suspended, or loses its adopter, through withdrawal or exit from a federation, before its work is done.
+
+**Backup Office help first:** before any trigger is met, the Public Backup Office acts on its standing view of every public institution's staffing under [Subcore 7-M §6.2 Watching Staffing](subcore_07.130_public_backup_office.md#62-watching-staffing). When an institution's figures cross a published alert threshold, the office lends it members of its reserve corps at once, without waiting to be asked, so that the work stays where it is. Lent members work inside the institution under its rules, take no direction from the office, and fill a decision seat only by that institution's own draw. A handover starts only where this help cannot keep the institution within its capacity, or where the trigger is one that lent staff cannot remove, such as a conflict or the institution stopping.
 
 **Automatic and seamless:**
 
@@ -161,7 +165,7 @@ Each public institution publishes a **handover line** for each function it holds
 
 **When no receiver has capacity:** a capacity emergency begins automatically, as it does for forums under Chapter Seventeen §5.2 (*Escalation Chain, Capacity, and Emergency Succession*):
 
-- **Surge first:** the Public Backup Office and the institutions in the line draw on their reserves and surge capacity, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Protected funding*) where they are Independent Bodies.
+- **Surge first:** the Public Backup Office and the institutions in the line draw on their reserves and surge capacity, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding) where they are Independent Bodies.
 - **Preliminary steps only:** until ordinary capacity returns, those who act in the emergency take only preliminary and protective steps, such as interim protection and steps that cannot wait. The final act on each matter is left to an ordinary holder of the function.
 - **Automatic end:** the emergency ends automatically when the verified figures fall below the receivers' lower alert thresholds. No one may prolong it.
 - **Too long:** an emergency that continues past three consecutive reviews is a capacity failure of whoever funds the line, heard under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
@@ -233,7 +237,7 @@ A sentient whose matter is handed over keeps these protections:
 **Who pays:** the institution whose function it is bears the cost of the handover, as [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) provides. It pays:
 
 1. from its own funding;
-2. then from its reserve, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Protected funding*) where it is an Independent Body; and
+2. then from its reserve, down to its minimum, under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) where it is an Independent Body; and
 3. then, where both fall short, from the governing authority that funds it.
 
 **What it pays:**

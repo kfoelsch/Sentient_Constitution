@@ -241,14 +241,14 @@ The DEO compares results over time and checks whether changes address the causes
 #### 6.4 Safe Follow-Up and Independent Checks
 
 The DEO must follow [Subcore 19-E §10 Continuing Protection and Safe Follow-Up](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#10-continuing-protection-and-safe-follow-up) and [Subcore 19-E §11 Training, Evaluation, and Accountability](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#11-training-evaluation-and-accountability) throughout evaluation, including after services end.
-- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them. The [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) retains its independent investigative duties.
+- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them. The [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) retains its independent investigative duties.
 
 ### 7. Enforcement Personnel as Subjects of Allegations
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
-- Read with: [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office).
+- Read with: [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office).
 
 </details>
 
@@ -260,7 +260,7 @@ These safeguards apply as soon as enforcement personnel are implicated, without 
 
 - **Bypass the implicated office:** the DEO or its external backup takes the request directly. The implicated sentient, their colleagues, and their command must never access the request, location, or operational arrangements, select responders, direct the response, or delay it.
 - **External protection:** if DEO personnel are implicated or the DEO cannot act independently, an external DEO outside the implicated office's Material Control Line takes over immediately. It accepts direct requests without local approval and continues protection without requiring a new application.
-- **Independent investigation:** the DEO handling protection refers the allegation securely to the Enforcement Review Office (ERO) under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office). The ERO investigates, using its independent substitute if implicated or conflicted. Protection proceeds independently of the investigation.
+- **Independent investigation:** the DEO handling protection refers the allegation securely to the Exceptional Powers Review Office (ERO) under [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office). The ERO investigates, using its independent substitute if implicated or conflicted. Protection proceeds independently of the investigation.
 - **Fair proceedings:** the forum preserves the right to answer allegations through protected disclosure that keeps the request, safe contacts, destination, and response arrangements confidential.
 
 ---

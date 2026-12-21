@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-D**.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Information Office*).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Information Office*).
 > **Read with:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
@@ -20,7 +20,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview).
 
 </details>
@@ -63,13 +63,20 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 
 The census is not a condition of rights or standing.
 
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- constitutional measurements are mapped to the principles and outcomes they address, with gaps and limits made visible;
+- statistics and census results are published with their methods, uncertainty, and corrections;
+- the census seeks to include every sentient in its stated population without making a count a condition of rights or standing; and
+- information collected for statistics is protected under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule): it is never used against the sentient who gave it or anyone it identifies.
+
 <a id="2-why-the-public-information-office-exists"></a>
 ### 2. Why the Public Information Office Exists
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -136,7 +143,7 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance).
 
 </details>
@@ -157,7 +164,7 @@ The office produces and publishes its statistics under these rules:
 - **Figures the Constitution assigns to it:** the office produces and publishes every statistic that another part of the Constitution assigns to it, on the schedule that part needs. These include:
   - **Assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay); and
   - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §8 Working with the Other Offices](subcore_07.050_public_risk_office.md#8-working-with-the-other-offices).
-- **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
+- **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
 
 <a id="41-measuring-constitutional-results"></a>
 #### 4.1 Measuring Constitutional Results
@@ -185,7 +192,7 @@ The office includes the program's results, material gaps, and changes in its yea
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*); [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
 
 </details>
@@ -282,7 +289,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 *In plain terms: what a sentient tells the office for statistics stays protected. The office asks only for what it needs, publishes nothing that could single out one sentient, and never lets those answers be used to decide about, or as evidence against, the sentient who gave them or anyone they identify. Census answers are not used to change anyone's entry on the electorate roll either.*
 
-The office applies [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including *Information handling and privacy*, to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
+The office applies [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
 
 The office publishes no information that identifies a sentient directly or indirectly. Before releasing a breakdown or dataset, it checks for identification through small groups or combination with other available information, and withholds or adjusts the release where needed. It records transfers and reports unauthorized access or release as Chapter Seven §3 (*What Makes a Body Independent*) requires. The census is not the electorate roll, and census responses are not used to make or amend a roll entry.
 
@@ -292,7 +299,7 @@ The office publishes no information that identifies a sentient directly or indir
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-A §4 The Electorate Roll](subcore_07.010_electoral_office.md#4-the-electorate-roll).
 
 </details>
@@ -324,7 +331,13 @@ The Office of the Census plans and conducts the adopter's census on a published 
 
 *In plain terms: the office keeps a trail of its work, tells the public what went wrong, and can be checked or challenged by someone outside it.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** its programs, methods, releases, revisions, and reasons for material decisions, subject to §6 (*Information Handling and Privacy*).
 - **Yearly report:** releases, census coverage work, and material errors and corrections. It names releases withheld or delayed and explains why, without exposing protected information.
@@ -350,6 +363,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Census coverage:** estimated undercount and overcount, by place and by group.
 
 **Methods kept apart:** the office applies to its own figures the same statistical methods it publishes for others, and does not certify its own monitoring.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

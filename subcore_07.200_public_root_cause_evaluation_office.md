@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-T**. It was added on 2026-12-18.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 > **Read with:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
 > **Downstream:** adopted implementation text that sets the roster's competency gate, the published rates, and the request forms.
 
@@ -23,7 +23,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action).
 
 </details>
@@ -37,7 +37,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 **Role:** Where it sits:
 
 - **The procedure:** [Subcore 2-B Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) sets how every analysis is done. This office supplies independent leads for it and does not change it.
-- **Enforcement:** the Enforcement Review Office keeps its own duties under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office). An enforcement evaluation may draw its independent lead from this office's roster.
+- **Enforcement and other exceptional powers:** the Exceptional Powers Review Office keeps its own duties under [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office). An evaluation of enforcement or another exceptional power may draw its independent lead from this office's roster.
 - **Misconduct:** an investigation of misconduct stays with the investigative service and the forums under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation). This office looks for causes, not culprits.
 
 **Subcore scope:** The office:
@@ -56,6 +56,15 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 - **Judge:** decide whether a violation or misconduct took place, or who is at fault;
 - **Sanction:** impose any penalty, lock, or restriction; or
 - **Direct:** order any correction. Corrections are ordered by those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*) and by forums.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- no body chooses who leads the independent analysis of its own failure, and every lead names their conflicts before work starts;
+- any sentient affected by a failure may ask the office for an independent lead, and gets a public answer with reasons;
+- the lead controls the findings, which the body may answer in public but may not edit or delay;
+- a correction that meets the audit bar is declared fixed only by an independent auditor, never by the body that made it;
+- lessons from one body's failure are published where every other body can learn from them, and each body says in public how it responds; and
+- the office punishes no one, decides no misconduct case, and orders no correction itself: it finds causes and hands what it finds to the bodies and forums that can act.
 
 <a id="2-why-the-public-root-cause-evaluation-office-exists"></a>
 ### 2. Why the Public Root-Cause Evaluation Office Exists
@@ -200,7 +209,7 @@ The office shares what analyses find on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
 
 </details>
@@ -213,7 +222,7 @@ The office's power is limited as follows:
 
 - **No blame:** its root-cause findings are not violation findings or misconduct findings and are not entries in anyone's Standing Record. Whether anyone is at fault is for a forum.
 - **No orders:** a recommendation binds no one. A forum may order a correction on the evidence the office publishes. An auditor's verdict has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there.
-- **No compulsion beyond access:** it has the access to information that Chapter Seven §3 (*Access to information*) gives an Independent Body, and no other power to compel.
+- **No compulsion beyond access:** it has the access to information that [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information) gives an Independent Body, and no other power to compel.
 - **Accounts protected:** an account given to it in good faith is not used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 - **Misconduct goes elsewhere:** where an analysis turns up evidence of misconduct, the office refers it to the investigative service or a forum and keeps looking only for causes.
 
@@ -223,7 +232,7 @@ The office's power is limited as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 
 </details>
@@ -254,7 +263,13 @@ The office works with other bodies as follows:
 
 *In plain terms: the office shows what it did and what it cost, and anyone affected can challenge it.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** its roster by field, each request and draw, each analysis it led or supplied a lead for, the findings, the recommendations and their answers, and its costs.
 - **Challenge:** an Operating Party, an evaluator, or any sentient affected by the office's acts, including a refusal or delay to assign a lead, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
@@ -280,6 +295,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Audit verdicts:** the share of audited corrections found verified, not yet shown, or failed, and of spot checks that find a correction failed; and
 - **Lessons that hold:** recurrence of a cause after the recommendation addressing it was accepted and carried out.
 
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
 - **Draws:** draws of leads, auditors, and spot checks that were altered, predicted in advance, or not published, under §4 (*The Evaluator Roster*);
@@ -292,4 +309,4 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Previous file:** [subcore_07.190_public_standards_office.md](subcore_07.190_public_standards_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.210_public_reserve_office.md](subcore_07.210_public_reserve_office.md)
