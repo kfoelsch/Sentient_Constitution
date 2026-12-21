@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-O**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Consular and Treaty Office*); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Consular and Treaty Office*); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
 > **Read with:** [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders), [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), and [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 > **Downstream:** adopted implementation text that sets consular service procedures, credential formats, treaty register schemas, and cross-adopter liaison channels.
 
@@ -21,7 +21,7 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
 - Read with: [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
 
 </details>
@@ -62,6 +62,14 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
 - **Direct foreign policy:** set foreign policy, negotiate treaties, recognize governments, impose sanctions, or speak for the polity on diplomatic strategy;
 - **Decide cases:** adjudicate disputes, interpret treaties with binding force over forums, or impose sanctions; or
 - **Conduct covert operations:** engage in intelligence gathering, covert action, or security policing.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- travel and identity credentials and consular assistance abroad are provided on equal published rules and can never be withheld by an executive for political retaliation;
+- every binding treaty, reservation, amendment, withdrawal, and documented external-law conflict under Chapter Twenty-Three (*Expansion, Supremacy, and External Legal Orders*) is published in one searchable public register, and unregistered side agreements have no domestic legal force;
+- narrow, time-limited operational annexes are still reviewed by the office so that no secret Rights-Floor waiver can be hidden inside them;
+- consular case files stay confidential and protected against exposure to hostile foreign prohibitions on protected characteristics; and
+- it sets no foreign policy, negotiates no treaties, conducts no intelligence work, and decides no cases.
 
 <a id="2-why-the-public-consular-and-treaty-office-exists"></a>
 ### 2. Why the Public Consular and Treaty Office Exists
@@ -146,7 +154,7 @@ The office administers neutral consular services and travel or identity credenti
 - **Equal travel and identity credentials:** the office issues, renews, and verifies travel and identity credentials on published, uniform eligibility rules. It may withhold or restrict a credential only on a lawful forum order or a narrow, published identity-verification failure, never on an executive directive or political ground.
 - **Assistance abroad:** the office provides neutral consular assistance to covered sentients who are detained, injured, displaced, or threatened in foreign jurisdictions, including access to independent counsel, contact with trusted contacts, and emergency return support on equal terms.
 - **External-prohibition protection:** where a foreign legal order prohibits or penalizes a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, the office applies the non-assistance and exposure-risk data protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) and [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
-- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under Chapter Seven §3 (*Information handling and privacy*) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Three.
+- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Three.
 
 <a id="5-public-treaty-and-external-obligations-register"></a>
 ### 5. Public Treaty and External-Obligations Register
@@ -176,7 +184,7 @@ The office maintains the public **Treaty and External-Obligations Register** as 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability).
 
 </details>
@@ -196,7 +204,7 @@ The office supports transparency across borders without setting political policy
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
 
 </details>
 
@@ -216,7 +224,7 @@ The office's power is limited as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -247,7 +255,13 @@ The office works with other bodies as follows:
 
 *In plain terms: the treaty register and service totals are public, individual consular files stay private, and anyone denied a credential or consular help can challenge it.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** the Treaty and External-Obligations Register, external-law conflict summaries, yearly compliance reports, and aggregate consular assistance and credential-processing figures. Individual consular files stay private.
 - **Yearly report:** registered treaties and operational-annex review counts, observed treaty compliance, and mitigations of conflicts with external law under [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders), and aggregate consular assistance and credential-processing service levels.
@@ -273,6 +287,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Credentials:** time to issue travel and identity credentials, and credentials issued wrongly or refused wrongly.
 - **Help abroad:** time from a request for consular help to a response, especially in emergencies.
 - **Treaty register:** time from a change in an obligation to its entry in the register.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

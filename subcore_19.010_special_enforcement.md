@@ -222,7 +222,7 @@ Every step is open to notice, challenge, and review, and harm it causes is cared
   - **Reports about how the binding order was carried out:**
     - **What can be reported:** a report may allege that the enforcement body failed to meet a minimum safeguard in this file, such as recording its reasons in writing or observing the limits on force. The same conduct may also violate a Rights Floor under [Chapter Four §2.1 Practical Enforcement](core_04.000_rights_part_a.md#21-practical-enforcement).
     - **Who reviews the report:** the report goes to the forum that issued the binding order ([Chapter Nineteen §7 Delivered as Found, and No Further](core_19.000_enforcement.md#7-delivered-as-found-and-no-further)). That forum reviews it within the [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) for the matter's tier.
-    - **Independent investigation:** the issuing forum also sends complaints of mal-enforcement, excessive force, or a Rights Floor violation during enforcement to the [Enforcement Review Office](#51-enforcement-review-office). Its investigation does not delay the forum's review.
+    - **Independent investigation:** the issuing forum also sends complaints of mal-enforcement, excessive force, or a Rights Floor violation during enforcement to the [Exceptional Powers Review Office](#51-exceptional-powers-review-office). Its investigation does not delay the forum's review.
     - **When an Integrity Forum may also hear a dispute:** an Integrity Forum hears disputes where the integrity of the enforcement process is the primary stake ([Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)). For example, the dispute may concern whether the enforcement body concealed evidence or obstructed a challenge. This does not replace the issuing forum's review or extend its deadline.
 - **Record and review:**
   - **Recording:** each step is recorded on the Forum Case Record of the matter.
@@ -330,18 +330,17 @@ This section governs any use or threat of physical force, and any carrying out o
 
 **Review:**
 
-- **A death is reviewed independently:** evidence is preserved, the body that used force does not investigate itself, the Enforcement Review Office (ERO) investigates the death, and the family is told and supported ([Subcore 19-B §4.8 When Someone Dies](subcore_19.020_special_enforcement_procedure.md#48-when-someone-dies)).
+- **A death is reviewed independently:** evidence is preserved, the body that used force does not investigate itself, the Exceptional Powers Review Office (ERO) investigates the death, and the family is told and supported ([Subcore 19-B §4.8 When Someone Dies](subcore_19.020_special_enforcement_procedure.md#48-when-someone-dies)).
 - **Every use of force is reviewed:** every use or threat of force is recorded and reviewed by the ERO, and anyone hurt is cared for ([Subcore 19-B §4.9 Record, Review, and Care](subcore_19.020_special_enforcement_procedure.md#49-record-review-and-care)).
 
-<a id="51-enforcement-review-office"></a>
-#### 5.1 Enforcement Review Office
+<a id="51-exceptional-powers-review-office"></a>
+#### 5.1 Exceptional Powers Review Office
 
-Each adopter must provide an **Enforcement Review Office (ERO)** within the independent investigative service under the Integrity or independent assurance line. Adopters may share a qualified service if it meets the same safeguards for each of them.
+The independent review of force in enforcement is carried out by the **Exceptional Powers Review Office (ERO)**, an Independent Body under [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office), which reviews every exceptional-powers body under [Subcore 19-F Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight). For enforcement:
 
-- **Independence:** the ERO sits outside the enforcement body's Material Control Line and is separate from charging authorities and the forum deciding the case. If the ERO is implicated or conflicted, an independent substitute takes over under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
-- **Case review:** the ERO reviews every use or threat of force. It investigates every death during enforcement and any death or serious bodily injury caused by enforcement. It also investigates complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement. Its duties extend to allegations under [Subcore 19-C §7 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#7-enforcement-personnel-as-subjects-of-allegations), including conduct outside official duties.
-- **Authority:** the ERO preserves and examines evidence and reports what it found to the appropriate forum. It cannot impose sanctions or decide whether a violation occurred. The issuing forum keeps its own review duties under [§3.3 Checks and Care](#33-checks-and-care).
-- **Prevention:** the ERO publishes findings with privacy protections and refers recurring failures for [§6 Root-Cause Evaluation](#6-root-cause-evaluation).
+- **What it reviews:** every use or threat of force, every death during enforcement, any death or serious bodily injury caused by enforcement, complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement, and allegations under [Subcore 19-C §7 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#7-enforcement-personnel-as-subjects-of-allegations), including conduct outside official duties;
+- **Forum duties kept:** the issuing forum keeps its own review duties under [§3.3 Checks and Care](#33-checks-and-care); and
+- **Prevention:** recurring failures go to [§6 Root-Cause Evaluation](#6-root-cause-evaluation).
 
 <a id="6-root-cause-evaluation"></a>
 ### 6. Root-Cause Evaluation
@@ -360,7 +359,7 @@ Each adopter must provide an **Enforcement Review Office (ERO)** within the inde
 Enforcement evaluations follow [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) with the additional safeguards in [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation). They apply whenever the enforcement rules require an evaluation, regardless of the enforcement body's class.
 
 - **Opening:** any affected party or protected reporter may ask a forum to refer a pattern. An evaluation opens automatically when failures exceed the published threshold or enforcement causes death or serious bodily injury.
-- **Independence and correction:** the ERO under [§5.1 Enforcement Review Office](#51-enforcement-review-office), or an independent substitute where the ERO is implicated or conflicted, leads the inquiry, checks training and performance, and publishes findings with personal information protected. The referring forum orders a corrective plan with deadlines where a cause is found.
+- **Independence and correction:** the ERO under [§5.1 Exceptional Powers Review Office](#51-exceptional-powers-review-office), or an independent substitute where the ERO is implicated or conflicted, leads the inquiry, checks training and performance, and publishes findings with personal information protected. The referring forum orders a corrective plan with deadlines where a cause is found.
 
 ---
 

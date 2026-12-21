@@ -416,7 +416,7 @@ Proxy indicators (financial or otherwise) may inform decisions only where they r
   - [§5.1](#51-stewardship-direction);
   - [§5.2](#52-ecosystem-value-orientation);
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Downstream: the Independent Bodies listed in [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4) and their subcore files, including [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
+- Downstream: the Independent Bodies listed in [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7) and their subcore files, including [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 - Read with: [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty); [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation); [*Proxy Divergence*](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence).
 </details>
 
@@ -424,7 +424,7 @@ Proxy indicators (financial or otherwise) may inform decisions only where they r
 
 *In plain terms: those who steer must not be the only ones who check the map. Independent public offices look far ahead, test proposals before they are decided, check them again afterward, and keep the official numbers honest. The governing authority still decides, but it has to use their work and say in public where it departs from it.*
 
-Stewardship direction under this section draws on public institutions that the governing authority does not control. Where [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) lists an Independent Body for one of the following functions, the governing authority uses that body's work as stated:
+Stewardship direction under this section draws on public institutions that the governing authority does not control. Where [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) lists an Independent Body for one of the following functions, the governing authority uses that body's work as stated:
 
 - **Long-horizon outlook and guidance:** the body that publishes the long-term outlook and stewardship guidance, the Public Stewardship Office of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here). The governing authority's published strategy under this section takes account of the outlook, and the authority publishes a reasoned response to the guidance.
 - **Policy impact evaluation:** the body that evaluates proposed binding policy before the final decision and reviews it after adoption, the Public Policy Office of [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do). Its reviews are an input to the [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty), and the authority answers each material finding as that body's subcore file requires.
@@ -438,7 +438,7 @@ These institutions are bounded:
 
 - **They advise; the authority directs:** none of them sets direction, which stays with the governing authority within its authorization under [§3 Authorization and Legitimacy of Governing Authority](#3-authorization-and-legitimacy-of-governing-authority). The authority may depart from their findings, with published reasons.
 - **They do not replace stewardship duties:** their work informs the duties named in this section, and never takes the place of the authority's own duties under Chapter Three.
-- **Where no body is listed:** where [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) lists no body for a function, the authority still meets the duties of this section, using the best independent sources available, and publishes which sources it used.
+- **Where no body is listed:** where [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) lists no body for a function, the authority still meets the duties of this section, using the best independent sources available, and publishes which sources it used.
 
 ### 6. Voting and Binding Collective Choice Protocols
 <details>
@@ -673,8 +673,9 @@ A public function never lapses because the institution that holds it cannot carr
 **The floor every handover meets:**
 
 - **Before anything goes wrong:**
-  - **A published line:** each public institution publishes in advance, for each function, who receives its work and in what order: its own reserve, a body of the same kind at the same adopter, the Public Backup Office, and a body of the same kind at another adopter under a standing agreement.
+  - **A published line:** each public institution publishes in advance, for each function, who receives its work and in what order: its own reserve, the Public Backup Office, a body of the same kind at the same adopter, and a body of the same kind at another adopter under a standing agreement.
   - **Tested:** each line is tested before it is needed, and a line that cannot work is a breakdown to be repaired.
+  - **Backup Office help first:** the Public Backup Office watches the staffing of every public institution and lends trained staff as soon as an institution nears its capacity, so that the work stays where it is. A handover starts only where that help cannot keep the institution within its capacity, or cannot remove the cause, as [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover) sets out.
 - **Starting a handover:**
   - **No chosen receiver:** the work goes to the first receiver in the line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body.
   - **Overflow:** capacity is measured and verified as it is for forums under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession). Where no receiver has capacity, a capacity emergency starts automatically and allows only preliminary and protective steps until ordinary capacity returns.
@@ -694,6 +695,6 @@ A public function never lapses because the institution that holds it cannot carr
 
 ---
 
-**Previous file:** [subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md)
+**Previous file:** [subcore_19.070_defense.md](subcore_19.070_defense.md)
 
 **Next file:** [subcore_20.010_governance_disclosure.md](subcore_20.010_governance_disclosure.md)

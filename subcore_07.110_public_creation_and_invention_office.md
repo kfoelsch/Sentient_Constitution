@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-K**. It was added on 2026-12-08.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 > **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
 > **Downstream:** adopted implementation text that sets filing formats, prior-art search standards, and open-licensing fee tables; institutional local duties sit in [CI-4.265](corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure) (*Innovation reward, disclosure, and anti-enclosure*).
 
@@ -21,7 +21,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
 
 </details>
@@ -62,6 +62,14 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 - **Judge or punish:** adjudicate infringement or issue injunctions, fines, or sanctions;
 - **Enclose the unprotectable:** grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules, or undisclosed secrets; or
 - **Fund:** fund inventions or operate public buyouts.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- expressive registration is voluntary and never required to hold copyright-like rights or attribution, while functional exclusion requires full public disclosure and real novelty over technical, public, oral, traditional, and community-held prior art;
+- raw algorithms, mathematical methods, abstract ideas, and game rules are never enclosed, and software code, interfaces, file formats, protocols, and AI models stay under functional-work limits;
+- anyone may submit prior art before or after a claim is granted, triggering published re-examination without costly litigation;
+- open-licensing fee schedules are published, equal for comparable users, and honor any inventor who chooses a lower fee or waives it; and
+- the office is funded on a protected public track rather than filing or grant fees, and cannot block creation, repair, or research, decide infringement disputes, or impose sanctions.
 
 <a id="2-why-the-public-creation-and-invention-office-exists"></a>
 ### 2. Why the Public Creation and Invention Office Exists
@@ -239,7 +247,7 @@ To administer [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-ope
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
 
 </details>
@@ -263,7 +271,7 @@ The office works within these firm limits:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
@@ -295,7 +303,13 @@ The offices are equals, none is under another, and each Independent Body among t
 
 *In plain terms: every filing, disclosure, rejection, expiry date, prior-art submission, and fee schedule stays open to the public; the office publishes how often its decisions are overturned; and anyone can challenge a decision in an independent forum.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** everything the office registers or decides stays open and machine-readable, subject only to narrow temporary limits under [Chapter Two Values and Principles](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) and **Article XIX-A** (*Lifecycle Governance and Environment Separation*). This covers:
   - registered expressive works, functional applications, and full technical disclosures;
@@ -330,6 +344,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Examination time:** time from filing to a decision, by kind of work.
 - **Grant errors:** claims later found invalid over prior art or insufficient disclosure, and rejections later reversed.
 - **Registry accuracy:** registry entries corrected, and fee schedules changed after a successful challenge.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

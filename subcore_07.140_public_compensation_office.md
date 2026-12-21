@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-N**. It was added on 2026-12-13.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Compensation Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Compensation Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), and [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay).
 > **Downstream:** adopted implementation text that sets the pay schedule forms, the outcome measure templates, the scoring rule catalog, and the deferred reward account rules.
 
@@ -21,7 +21,7 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 
 </details>
@@ -60,6 +60,13 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
 - **Cases:** decide any case, find a violation, or order forfeiture;
 - **Funding:** set any body's funding floor; or
 - **Direction:** direct any institution's work.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- every public role is paid on one published schedule, by the kind of work, the competency it needs, and the responsibility it carries, and base pay alone meets the Fair Compensation standard of **Article III-C** (*Labor and Economic Floor*);
+- no public body sets its own pay, and pay changes only from the next funding cycle and never single out a body for what it found or decided;
+- outcome rewards rest on published measures scored so that honesty pays best, never on the volume of acts against others, how a case is decided, or whether a finding is welcome, and measures that stop tracking their outcomes are retired; and
+- it sets no private pay, judges no one's conduct, orders no forfeiture, and directs no body's work.
 
 <a id="2-why-the-public-compensation-office-exists"></a>
 ### 2. Why the Public Compensation Office Exists
@@ -226,7 +233,7 @@ Outcome rewards are deferred and held as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 </details>
@@ -248,7 +255,7 @@ The office's power is limited as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -279,7 +286,13 @@ The office works with other bodies as follows:
 
 *In plain terms: everything about public pay is public except what would identify a sentient, and anyone affected can challenge it.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, and totals of deferred rewards held and paid. Each role holder may see their own account in full.
 - **Yearly report:** the current public pay schedule, every outcome measure added, reviewed, or retired for proxy divergence, and totals of deferred rewards held, adjusted, and paid.
@@ -306,6 +319,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Formula results:** whether outcomes tied to pay move as the formula expected, charted over time.
 
 **Not a ranking:** these measures describe the office's processes. They never rank individual role holders, under [Subcore 2-A §7 Comparable Measures and Guardrails](subcore_02.010_process_monitoring_statistical_process_control.md#7-comparable-measures-and-guardrails).
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

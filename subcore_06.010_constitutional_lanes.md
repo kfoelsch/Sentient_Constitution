@@ -426,7 +426,7 @@ This subsection sets out the non-forum investigative, security-support, and enfo
 **Investigation and protection:**
 
 - **Investigators** develop, preserve, analyze, and explain facts. They may recommend referral, closure, remediation, or further lawful process, but they do not decide charges, sanctions, final liability, final constitutional meaning, or final standing effects.
-- **Enforcement Review Office (ERO):** this specialized part of the independent investigative service investigates enforcement conduct under [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office). It has the same limits as other investigators.
+- **Exceptional Powers Review Office (ERO):** this Independent Body investigates the conduct of every exceptional-powers body, including enforcement, under [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office). It has the same limits as other investigators.
 - **Independent security-support providers** may protect sentients, evidence, records, facilities, or forum access; assess security risk; advise on stabilization; and support lawful protective measures. They must not become ordinary local enforcement, constitutional enforcement command, detention command, private coercive enforcement, or a way to bypass public authorization and review.
 
 **Enforcement and charging:**
@@ -449,7 +449,7 @@ Each of the following offices must remain outside the other two offices' Materia
 
 - [Subcore 19-A §3.4 Special Enforcement Office](subcore_19.010_special_enforcement.md#34-special-enforcement-office) (SEO)
 - [Subcore 19-C §5.1 Domestic Enforcement Office](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office) (DEO)
-- [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-enforcement-review-office) (ERO)
+- [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) (ERO)
 
 **Required safeguards:**
 

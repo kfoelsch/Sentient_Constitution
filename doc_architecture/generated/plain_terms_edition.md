@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **517** of **807** headings carry a gloss (64%).
+Coverage: **535** of **846** headings carry a gloss (63%).
 
 ## Contents
 
@@ -28,7 +28,7 @@ Coverage: **517** of **807** headings carry a gloss (64%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/65 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/22 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (4/5 glossed)
+- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (22/44 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
@@ -2386,7 +2386,7 @@ constitutional change must happen in the open, with stated reasons — not throu
 
 ##### Article XXXIII-A: Phased Adoption and Rights-Floor Continuity
 
-Adoption Transitions move forward by meeting published, verified gates — never by clocks or political pressure — and one live public Adoption Transition Record tracks the whole handoff until the Adoption Charter settles the steady state.
+A single institution may go through many Adoption Transition gates as it builds and introduces new systems and processes. At each checkpoint, verified evidence must show that the published tests for that step have been met. A deadline or political pressure cannot take the place of evidence. One public Adoption Transition Record shows which gates each institution has passed and which it still needs to pass until the Adoption Charter takes over.
 
 [Source](../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)
 
@@ -2952,7 +2952,7 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT BODIES
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 4/5 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 22/44 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -2968,15 +2968,249 @@ some public jobs (keeping money sound, publishing honest findings, supervising b
 
 #### 3. What Makes a Body Independent
 
-some bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. Whoever pays a body can steer it, so its funding is protected too, it keeps a reserve so that a political fight over a budget cannot shut it down, and any cut in hard times follows a rule published in advance. Its members are drawn by lot from everyone who passes a published competency test, so no one who wants to steer it can choose who sits on it. It can demand the information its job needs from the bodies it checks, and a refusal is published. Because it often sees personal data, it publishes patterns about groups, never details about individuals, and never turns that data against those who gave it. Outside auditors check its books and its work, and anyone it harms can challenge it before a forum that is not itself affected. It decides in the open, with votes, minutes, and later transcripts published, and no one may order it what to do, even in an emergency. A small community may share or borrow such a body, but none of these protections shrink when it does. Rather than repeat the same protections in every chapter, this section sets them once. A chapter that creates such a body cites this section and adds only what is special to that body.
+some bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. This section, §4 *Protected Funding*, §5 *Emergency Capacity and Surge*, and §6 *Information, Openness, and Accountability* set, once for all of them, the protections that make that true: funding with a reserve that a budget fight cannot cut off, members drawn by lot from those who pass a published test, the power to demand the information their job needs, no shared decision-makers or money with one another, privacy for the personal data they see, open decisions and public correction of mistakes, outside audit and challenge, and no one who may give them orders, even in an emergency. A chapter that creates such a body cites this section and adds only what is special to that body.
 
 [Source](../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)
 
-#### 4. The Bodies This Constitution Creates
+##### 3.1 Naming a Body
 
-this is the list of the Independent Bodies every adopter must have, with what each one promises. Each body's full operating rules are in its own subcore file.
+a body counts as independent when the Constitution names it as one, and it must then meet every requirement below.
 
-[Source](../../core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates)
+[Source](../../core_07.000_independent_bodies.md#31-naming-a-body)
+
+##### 3.2 Independence from Control
+
+no one outside the body can direct it, and punishing it for an unwelcome result counts as interference.
+
+[Source](../../core_07.000_independent_bodies.md#32-independence-from-control)
+
+##### 3.3 Appointment by Sortition
+
+members are drawn by lot from everyone who passes a published competency test, so no one who wants to steer the body can choose who sits on it.
+
+[Source](../../core_07.000_independent_bodies.md#33-appointment-by-sortition)
+
+##### 3.4 Removal, Seats, and Dual Roles
+
+members cannot be removed for their decisions, and they may not hold another public role at the same time.
+
+[Source](../../core_07.000_independent_bodies.md#34-removal-seats-and-dual-roles)
+
+##### 3.5 Separation from Other Independent Bodies
+
+independent bodies share no decision-makers or money, none directs another, and none passes another personal data gathered for statistics, though each may use what the others publish.
+
+[Source](../../core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies)
+
+##### 3.6 Monitoring Its Own Work
+
+each body tracks its own work processes with the statistical methods of Subcore 2-A, names in its governing text which processes it tracks (always including how much work it can carry), and has the Public Audit Office confirm that it does so; the Public Audit Office's own tracking is confirmed by an auditor independent of it.
+
+[Source](../../core_07.000_independent_bodies.md#36-monitoring-its-own-work)
+
+##### 3.7 Forum Families
+
+where the body is a forum family that judges cases, its rulings are reviewed on appeal rather than by challenge, each case panel is formed from its drawn members and never chosen by a party, each ruling is published with its reasons and every panel member's vote, the body does not discuss a pending case or defend a ruling beyond its published reasons, and a challenge or appeal about an Integrity Forum's own act goes to an independent backup forum.
+
+[Source](../../core_07.000_independent_bodies.md#37-forum-families)
+
+##### 3.8 Scaling and Shared Bodies
+
+a small community may share or borrow such a body, but none of these protections shrink when it does.
+
+[Source](../../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies)
+
+###### 3.8.1 Sharing and Borrowing
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#381-sharing-and-borrowing)
+
+###### 3.8.2 Seats and Appointment
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#382-seats-and-appointment)
+
+###### 3.8.3 Protections in Full
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#383-protections-in-full)
+
+#### 4. Protected Funding
+
+whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve, of at least one cycle's floor and built up to three by default, keeps the body paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act, and also pays for surges in its work, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
+
+[Source](../../core_07.000_independent_bodies.md#4-protected-funding)
+
+##### 4.1 Setting the Floor
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#41-setting-the-floor)
+
+##### 4.2 The Reserve
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#42-the-reserve)
+
+##### 4.3 Shortfalls
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#43-shortfalls)
+
+#### 5. Emergency Capacity and Surge
+
+every body publishes how much work it can carry. When an emergency or a sudden rise in work passes that limit, it adds capacity at once, paid first from its reserve down to its minimum and then by whoever funds it; the surge ends when the figures fall, and a surge that lasts raises the body's permanent capacity.
+
+[Source](../../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge)
+
+##### 5.1 Capacity Figures and Thresholds
+
+every body says in public how much work it can carry, measured the same way each time, so that lent staff, surge money, or a handover start by rule when it is overwhelmed, not when someone decides it is.
+
+[Source](../../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds)
+
+##### 5.2 Starting and Ending a Surge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#52-starting-and-ending-a-surge)
+
+##### 5.3 Paying for a Surge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#53-paying-for-a-surge)
+
+##### 5.4 Staffing a Surge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#54-staffing-a-surge)
+
+##### 5.5 Persistent Surge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#55-persistent-surge)
+
+#### 6. Information, Openness, and Accountability
+
+an Independent Body protects the personal data it sees, can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
+
+[Source](../../core_07.000_independent_bodies.md#6-information-openness-and-accountability)
+
+##### 6.1 Information Handling and Privacy
+
+the body publishes patterns about groups, never details about individuals, and never turns data against those who gave it.
+
+[Source](../../core_07.000_independent_bodies.md#61-information-handling-and-privacy)
+
+###### 6.1.1 Collecting and Passing On
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#611-collecting-and-passing-on)
+
+###### 6.1.2 Publishing
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#612-publishing)
+
+###### 6.1.3 One-Way Statistics
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#613-one-way-statistics)
+
+##### 6.2 Access to Information
+
+the body can demand the information its job needs from those it checks, and a refusal is published.
+
+[Source](../../core_07.000_independent_bodies.md#62-access-to-information)
+
+###### 6.2.1 Feeds, Requests, and Response Times
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#621-feeds-requests-and-response-times)
+
+###### 6.2.2 Refusal and Delay
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#622-refusal-and-delay)
+
+##### 6.3 Open Work and Corrections
+
+the body publishes the basis for its work, corrects mistakes in public with the earlier version left visible, and shows each year how its past work held up.
+
+[Source](../../core_07.000_independent_bodies.md#63-open-work-and-corrections)
+
+##### 6.4 Audit and Challenge
+
+outside auditors check the body's books and work, and anyone it harms can challenge it before a forum that is not itself affected.
+
+[Source](../../core_07.000_independent_bodies.md#64-audit-and-challenge)
+
+###### 6.4.1 Audits
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#641-audits)
+
+###### 6.4.2 Challenges
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#642-challenges)
+
+###### 6.4.3 Outcome of a Challenge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#643-outcome-of-a-challenge)
+
+##### 6.5 Open Decisions
+
+the body decides in the open, with votes, minutes, and later transcripts published.
+
+[Source](../../core_07.000_independent_bodies.md#65-open-decisions)
+
+##### 6.6 Market-Moving Information, Gifts, and Conflicts
+
+no one in the body may profit from what it knows before the public does, or accept favors that could bend its work.
+
+[Source](../../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts)
+
+#### 7. The Bodies This Constitution Creates
+
+this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which other bodies it works with most closely.
+
+[Source](../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)
+
+##### 7.1 How the Bodies Connect
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#71-how-the-bodies-connect)
+
+##### 7.2 The Forum Families
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#72-the-forum-families)
+
+##### 7.3 The Offices
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#73-the-offices)
 
 ## CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION
 
@@ -3508,7 +3742,7 @@ once restoration is complete and nothing remains open, most violation records le
 
 #### 5. Enforcement Realism and Remedy Systems
 
-standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1](../../core_02.000_values_principles.md#61-correction-and-remedy) (*Correction and Remedy*) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.
+standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1 Correction and Remedy](../../core_02.000_values_principles.md#61-correction-and-remedy) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.
 
 [Source](../../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)
 

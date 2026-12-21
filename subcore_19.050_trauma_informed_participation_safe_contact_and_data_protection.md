@@ -292,4 +292,4 @@ Each body with duties under this Subcore applies [Subcore 2-A — Process Monito
 
 **Previous file:** [subcore_19.040_violence_risk_and_survivor_safeguards.md](subcore_19.040_violence_risk_and_survivor_safeguards.md)
 
-**Next file:** [core_20.000_governance.md](core_20.000_governance.md)
+**Next file:** [subcore_19.060_exceptional_powers_oversight.md](subcore_19.060_exceptional_powers_oversight.md)

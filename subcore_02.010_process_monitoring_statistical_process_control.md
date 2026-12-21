@@ -36,7 +36,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 
 **Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
 
-- **Independent Bodies:** each Subcore 7-A through 7-T, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*);
+- **Independent Bodies:** each Subcore 7-A through 7-X, under [Chapter Seven §3.6 Monitoring Its Own Work](core_07.000_independent_bodies.md#36-monitoring-its-own-work);
 - **Forums:** [Subcore 17-B §5 Statistical Process Control in Forums](subcore_17.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
 - **Assemblies:** [Chapter Eighteen §12 Statistical Process Control in Assemblies](core_18.000_assemblies.md#12-statistical-process-control-in-assemblies); and
 - **Enforcement:** [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.
@@ -169,6 +169,12 @@ The duties are cumulative. Each class carries every duty of the classes below it
 - **Precursors:** track near misses and early warning signs of that outcome, and chart them where the data support it.
 - **Every event:** review every such event and every serious near miss on its own, without waiting for a statistical signal.
 - **At least Class B methods:** apply the Class B duties to the precursors, whatever the process's monitoring class.
+
+**Capacity of public institutions:** a public institution's capacity figures under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
+
+- **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
+- **Trend toward the threshold:** treats a sustained trend toward its capacity threshold as a special-cause signal, investigates it under §6 (*Reading the Measures*) before the threshold is reached, and reports it at once to the Public Backup Office; and
+- **Steadily near the threshold:** treats figures that are in control but stay near or past the threshold as in control but out of tolerance under §6 (*Reading the Measures*), so that the fix goes to staffing or funding, not to the staff who do the work.
 
 **Cadence:** reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Seventeen §5 Review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence). They are floors: an Operating Party may watch more closely and more often, and never less.
 

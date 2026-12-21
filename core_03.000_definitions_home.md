@@ -251,7 +251,7 @@ The letter after `Def.` identifies the band. An apex ID ends in `^`. Within each
 | [Adoption and transition](definitions/adoption_and_transition.md) | Def.C-I1, Def.C-I2, Def.C-I3 |
 | [Capture and resistance](definitions/capture_and_resistance.md) | Def.C-S10 |
 | [Ecology and sustainability](definitions/ecology_and_sustainability.md) | Def.C-S4 |
-| [Efficiency capacity dependency](definitions/efficiency_capacity_dependency.md) | Def.C-I17, Def.C-I33, Def.C-S2, Def.C-S3 |
+| [Efficiency capacity dependency](definitions/efficiency_capacity_dependency.md) | Def.C-I17, Def.C-I33, Def.C-I44, Def.C-S2, Def.C-S3 |
 | [Forums and routing](definitions/forums_and_routing.md) | Def.C-I10, Def.C-I26 |
 | [Institutional certification](definitions/institutional_certification.md) | Def.C-I20, Def.C-I21, Def.C-I22, Def.C-I23 |
 | [Inter-adopter relations](definitions/inter_adopter_relations.md) | Def.C-S11 |
@@ -349,6 +349,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Burden-Reduction Duty](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
 - [Business Creation](definitions/collective_choice_and_association.md#defp-s22-business-creation)
 - [Capability Requirement](definitions/materiality_and_scrutiny.md#defo-i4-capability-requirement)
+- [Capacity Threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold)
 - [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)
 - [Cause Finding](definitions/reopening_and_review.md#defc-i5-cause-finding)
 - [Certification Condition](definitions/system_certification.md#defc-i6-certification-condition)
@@ -425,6 +426,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Evaluation Completeness Constraint](definitions/transparency_and_audit.md#defo12-evaluation-completeness-constraint)
 - [Event-Contract Market](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market)
 - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- [Exceptional Powers Oversight](definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)
 - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)
 - [Expression](definitions/agency_consent_expression.md#defp42-expression)
 - [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation)

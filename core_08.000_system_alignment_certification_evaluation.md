@@ -74,6 +74,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.200_public_root_cause_evaluation_office.md](subcore_07.200_public_root_cause_evaluation_office.md)
+**Previous file:** [subcore_07.240_public_intelligence_office.md](subcore_07.240_public_intelligence_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)

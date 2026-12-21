@@ -196,7 +196,7 @@ A conflicted sentient may still give evidence and help reconstruct events.
 
 **How an independent lead is chosen:** whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
 
-- **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Access to information*);
+- **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information);
 - **Is paid at arm's length:** is paid by the office at its published rate. The Operating Party repays the office's cost and may not withhold or vary it because of the findings; and
 - **Controls the findings:** writes and publishes the findings. The Operating Party may answer, and its answer is published beside them, but it may not edit or delay them.
 

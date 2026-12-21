@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-I**. It was added on 2026-12-06.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 > **Read with:** [Subcore 4-F Integrity Triggers and Enforcement](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement), [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 > **Downstream:** adopted implementation text that sets the filing forms, the register's published format, and the adopter's major-influencer thresholds.
 
@@ -21,7 +21,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 
 </details>
@@ -59,6 +59,14 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 - **Punish:** order, fine, sanction, bar, or punish anyone;
 - **Make rules:** set the rules for influence contact, gifts, funding, or selection funding, which stay with their owners; or
 - **Audit members:** audit members' and panelists' own disclosures.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- every influence contact, campaign, gift, funding change, selection-funding entry, and later role that covered bodies record about an interested party can be seen in one place, keyed by that party;
+- what a party declares is checked against what the bodies recorded, and a mismatch or a pattern of hidden or coordinated influence goes to the integrity process as an integrity trigger;
+- a sentient who speaks only for their own stake never has to file anything, and no one's private contact details are published;
+- the record of every major influencer is an Essential Record, with physical backups in several regions that no one disaster, seizure, or capture can reach; and
+- the office collects, publishes, and refers only: it decides no case and sanctions no one.
 
 <a id="2-why-the-public-disclosure-office-exists"></a>
 ### 2. Why the Public Disclosure Office Exists
@@ -188,7 +196,7 @@ An adopter may set lower thresholds, and never higher ones. An institution below
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register).
 
 </details>
@@ -213,7 +221,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
 
 </details>
@@ -246,7 +254,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Major Influencer](definitions/governance_architecture.md#defa-s47-major-influencer).
 
 </details>
@@ -301,7 +309,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 
 *In plain terms: the register shows who is pushing, for whom, and with how much. It never shows home addresses or private contact details, and it does not profile sentients who only spoke for themselves, unless they are public figures, such as anyone who holds or has held public office.*
 
-The office keeps identifiable data under Chapter Seven §3 (*Information handling and privacy*), and in addition:
+The office keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), and in addition:
 
 - **Published or not:**
   - **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
@@ -318,7 +326,7 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
 
 </details>
@@ -329,7 +337,7 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 
 **What it can do:**
 
-- **Require a filing:** it may require a covered body or interested party to file what §4 (*What It Collects*) requires, by a published deadline, and obtain the documents its reconciliation needs under Chapter Seven §3 (*Access to information*).
+- **Require a filing:** it may require a covered body or interested party to file what §4 (*What It Collects*) requires, by a published deadline, and obtain the documents its reconciliation needs under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
 - **Refer:** it refers mismatches, pattern flags, and missed filings under §6 (*Reconciliation and Pattern Flags*).
 
 **What it cannot do:**
@@ -349,7 +357,7 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -380,7 +388,13 @@ The office works with the other bodies as follows:
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, is audited by someone it does not choose, and can be challenged by anyone its work names.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** its methods, filing calendar, reconciliations, flags, referrals, and corrections, subject to §8 (*Privacy and What It Keeps*).
 - **Yearly report:** the filings received and missed, the mismatches and flags raised, the referrals and their outcomes, and the major influencers listed and no longer current.
@@ -407,6 +421,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Filing timeliness:** influence records received late from each body.
 - **Reconciliation:** mismatches found between the records of different bodies, and time to resolve them.
 - **Publication:** time from receipt to publication, and privacy incidents.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

@@ -561,7 +561,7 @@ The Adoption Charter is published at the final gate:
 - **Contents:** the Adoption Charter states:
   - **Who the adopter is and what it runs:**
     - a pointer to the adopter's adoption document under [§12.2 Adoption Document](#122-adoption-document), so a reader can see who adopted and what the adoption covers;
-    - the institutions roster: each Independent Body that [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
+    - the institutions roster: each Independent Body that [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
     - a [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions;
   - **Who decides and whom other adopters contact:**
     - the [Forum Authority Assignment](definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment);

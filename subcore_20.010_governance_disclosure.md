@@ -114,7 +114,7 @@ In addition to the Governance Disclosure Report above, every public institution 
   - its measured outcomes against published benchmarks, including material errors, delays, or unmet targets and how each was corrected; and
   - the results of independent financial and operational audits.
 
-Where the public institution is an Independent Body under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), it also presents its yearly report in open public session under *Open decisions* (*Reports and hearings*).
+Where the public institution is an Independent Body under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), it also presents its yearly report in open public session under *Reports and hearings* in [Chapter Seven §6.5 Open Decisions](core_07.000_independent_bodies.md#65-open-decisions).
 
 ---
 

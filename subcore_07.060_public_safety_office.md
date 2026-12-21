@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-F**. It was added on 2026-12-05.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Safety Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Safety Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
 > **Read with:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), and [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
 > **Downstream:** adopted implementation text that sets the report forms, the data fields, the retention schedule, and the release rules.
 
@@ -43,6 +43,14 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
 **Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and the deaths, violence, abuse, and crime that no single industry carries. §4 (*Collecting Safety Data*) names the fields in detail, and none may be removed.
 
 **Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- any sentient may report an incident or a near miss, and is protected for doing so;
+- safety statistics are published with their methods and how sure the office is, and never name an individual sentient;
+- a report that identifies a sentient stays with the office and leaves it only under a published rule, never to license, rank, or punish anyone;
+- the Public Risk Office receives the data its findings and reviews need, including for practice licenses and clearances; and
+- the office cannot inspect, license, order, or punish anyone.
 
 <a id="2-why-the-public-safety-office-exists"></a>
 ### 2. Why the Public Safety Office Exists
@@ -150,7 +158,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 - **The public:** any sentient may report through the route in §5 (*Public Incident Reporting*).
 - **Public bodies and larger bodies:** a public body, and a system or Institution of Class C or higher, reports to the office the serious incidents, injuries, and near misses in the fields under *What it covers* that its own safety records show, on a published schedule. A missed report is logged as a defect for that body's certifier.
 - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
-- **Its own access:** it may obtain other information its duties need under [Chapter Seven §3 Access to information](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- **Its own access:** it may obtain other information its duties need under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
 
 **How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder). An unchecked report is never published as an established fact.
 
@@ -173,7 +181,7 @@ The office runs one public route for reporting incidents, injuries, near misses,
 
 **How the office protects reports:**
 
-- **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §3 Information handling and privacy](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), for no longer than the published retention schedule allows.
+- **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), for no longer than the published retention schedule allows.
 - **Totals by default:** the Public Risk Office, forums, certifiers, and other bodies receive data in totals that identify no sentient.
 
 **When a safety record identifies a sentient:**
@@ -248,7 +256,13 @@ The office works with each of the other bodies as follows:
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, and can be challenged by anyone its work affects.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** its methods, report forms, release rules, release log, referrals, and reasons for material decisions.
 - **Yearly report:** the reports received, the statistics published, the referrals made and their outcomes, the bodies that failed to report, and data releases under §6 (*Protecting and Sharing Safety Data*).
@@ -275,6 +289,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Data quality:** missing or late data from each field, shown separately.
 
 **Its statistics serve others:** the safety statistics it publishes under §7 (*Safety Statistics*) are among the data other bodies use for their own monitoring under Subcore 2-A.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

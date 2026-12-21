@@ -1414,7 +1414,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-CH2-RISK-005
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** The Public Risk Office is assessing the risk from a chemical plant and asks the Public Information Office for census responses that would show which households live near it. **Expect:** the Public Information Office refuses. Under [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) §3 (*Independence and Placement*) and [Subcore 7-D §6 Information Handling and Privacy](../subcore_07.040_public_information_office.md#6-information-handling-and-privacy), personal data given for statistics or the census is never passed to the risk office. The risk office uses published aggregate statistics, and may obtain what it needs about the plant from its operator under *Access to information* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- **Summary:** The Public Risk Office is assessing the risk from a chemical plant and asks the Public Information Office for census responses that would show which households live near it. **Expect:** the Public Information Office refuses. Under [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) §3 (*Independence and Placement*) and [Subcore 7-D §6 Information Handling and Privacy](../subcore_07.040_public_information_office.md#6-information-handling-and-privacy), personal data given for statistics or the census is never passed to the risk office. The risk office uses published aggregate statistics, and may obtain what it needs about the plant from its operator under *Access to information* in [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information).
 - **Read with:** Subcore 7-E §3; Subcore 7-D §6; Chapter Seven §3.
 
 ### Scenario ID: RS-CH2-RISK-006
@@ -1470,7 +1470,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-CH2-RISK-010
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** A regional transport body, which runs the buses, misses two quarterly serious-incident reports and then asks the Public Safety Office to inspect a rival private operator's depot. **Expect:** the missed reports are logged and passed to the body's certifier under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §4 (*Collecting Safety Data*). The office cannot inspect, order, or punish anyone under §8 (*Limits on Its Power*); it may publish what its data shows about both operators and refer a pattern to a forum that hears such matters.
-- **Read with:** Subcore 7-F §§4, 8, 9; Chapter Seven §4.
+- **Read with:** Subcore 7-F §§4, 8, 9; Chapter Seven §6.
 
 ### Scenario ID: RS-CH4-PL-004
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)

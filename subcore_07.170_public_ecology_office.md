@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Q**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 > **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), and [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
 > **Downstream:** adopted implementation text that sets ecological monitoring protocols, restoration-shelf readiness checklists, the countercyclical throttle curve, harm-tax reserve shares, and local consultation rules.
 
@@ -21,7 +21,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
 
 </details>
@@ -60,6 +60,14 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 - **Regulate or ban:** enact environmental regulations, issue bans, set harm-tax rates, or seize private land;
 - **Judge or sanction:** decide whether an ecological violation occurred, impose fines, or order remedies; or
 - **Compel labor:** require any sentient to perform conservation work as a condition of survival-floor access.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- ecological monitoring, urgent irreversible-threshold intervention, and multi-year upkeep of already-restored sites never pause during economic booms;
+- large-scale restoration projects sit pre-approved and locally consulted on a ready shelf and automatically ramp up during verified economic slowdowns, using voluntary work paid at or above the Fair Compensation floor;
+- a dedicated share of pro-cyclical ecological harm taxes feeds an unraidable Countercyclical Ecology Reserve during booms and deploys automatically for ecological recovery during downturns;
+- restoration success is judged by independently verified ecological survival and recovery outcomes rather than busywork proxies; and
+- it sets no environmental bans or taxes, compels no labor, and decides no ecological or integrity disputes.
 
 <a id="2-why-the-public-ecology-office-exists"></a>
 ### 2. Why the Public Ecology Office Exists
@@ -149,7 +157,7 @@ The office prepares ecological evidence and restoration work across all phases o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
 
 </details>
@@ -184,7 +192,7 @@ Beyond that steady ecological baseline, how fast the office launches large-scale
 <a id="53-countercyclical-ecology-reserve-and-harm-tax-link"></a>
 #### 5.3 Countercyclical Ecology Reserve and Harm-Tax Link
 
-The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate from its running costs and protected under Chapter Seven §3 (*Protected funding*):
+The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate from its running costs and protected under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding):
 
 - **Pro-cyclical harm-tax feed:** assemblies fund the office through a published baseline formula plus a dedicated share of revenue from ecological harm taxes enacted under [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm) (after the low-income offset required by that subsection). Because harm-tax receipts naturally rise during booms, booms automatically fill the reserve.
 - **Unraidable in booms:** unspent inflows accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept into general spending.
@@ -217,7 +225,7 @@ Every restoration project meets three substantive integrity floors:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums).
 
 </details>
@@ -238,7 +246,7 @@ The office's power is limited as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here); [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 
 </details>
@@ -271,7 +279,13 @@ The office works with other bodies as follows:
 
 *In plain terms: ecological baselines, restoration plans, survival results, reserve balances, and every contract or grant are public; only narrow poaching-sensitive locations and personal data stay protected; and anyone affected can challenge the office.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications):
   - **Open:** the ecological baseline register, restoration shelf queue, consultation records, countercyclical throttle inputs, reserve balance and draws, grants and contracts, and multi-year ecological survival audits are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
@@ -300,6 +314,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Monitoring coverage:** gaps in ecological monitoring data, by place.
 - **Response time:** time from a threshold signal to protective action.
 - **Restoration results:** restored sites that hold, and those that fail, over time.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 

@@ -1,0 +1,323 @@
+<a id="subcore-7-u-public-reserve-office"></a>
+# SUBCORE 7-U: PUBLIC RESERVE OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-U**. It was added on 2026-12-20.
+>
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Reserve Office*); [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding).
+> **Read with:** [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first) and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+> **Downstream:** adopted implementation text that sets the investment policy, the release forms, and the payment dates.
+
+</details>
+
+<br>
+
+Subcore 7-U is the constitutional owner of the **custody of every Independent Body's reserve**, the **receipt and tracking of reserve contributions**, and the **release of reserve funds by rule**.
+
+---
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding) (7.000 §4).
+
+</details>
+
+<br>
+
+*In plain terms: every Independent Body keeps a reserve so that a fiscal failure by whoever pays it cannot starve it. One office holds all of them together, invests them as one safe pool, keeps a separate account for each body, and pays each body its own money when the rules say it may draw. It never decides whether a body deserves its money.*
+
+**Purpose:** The Public Reserve Office holds the reserve of every Independent Body under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), so that those reserves are kept safe at the lower cost and greater skill that one pooled holder brings, and stay out of reach of whoever pays the bodies.
+
+**Role:** Where it sits:
+
+- **The rules on reserves:** Chapter Seven §4 (*Protected Funding*) sets how large each reserve is, how it is built up, and what it may be drawn for. This office holds the money under those rules and does not change them.
+- **The payer:** the governing authority, through [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), pays each scheduled contribution to this office. A self-funded body pays its own contributions to this office.
+- **The verifier:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's balances, contributions, returns, and releases.
+
+**Subcore scope:** The office:
+
+- **Its work:**
+  - holds each body's reserves in its own account within one pool (§4 *Holding the Reserves*);
+  - receives and tracks each scheduled contribution (§5 *Receiving Contributions*); and
+  - releases reserve funds to a body by rule (§6 *Releasing Funds*);
+- **Its bounds:**
+  - works within firm limits on its power (§7 *Limits on Its Power*);
+  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+
+**Out of scope:** The office does not:
+
+- **Set amounts:** set any body's funding floor, reserve target, or contribution schedule;
+- **Judge need:** decide whether a body's work justifies a draw, or how a body spends what it draws;
+- **Hold other money:** hold a body's operating funds, or a reserve that another subcore places elsewhere, unless the designating text places it here; or
+- **Lend:** lend to, borrow for, or invest on behalf of the governing authority or any other body.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- each Independent Body's reserve is held outside the governing authority's accounts, is never counted as its assets or pledged for its debts, and cannot be borrowed or frozen by whoever pays the body;
+- one body's reserve never pays for another body's draw or loss;
+- a body allowed to draw on its reserve is paid within a short published time, with no conditions and no questions about its work;
+- every missed or short contribution is published at once; and
+- every account, contribution, release, investment, and cost is public and verified by the Public Audit Office.
+
+<a id="2-why-the-public-reserve-office-exists"></a>
+### 2. Why the Public Reserve Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
+- Read with: [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*).
+
+</details>
+
+<br>
+
+*In plain terms: a reserve held by whoever pays the body can be borrowed, frozen, or spent in a crisis. A reserve held by each body alone costs more to manage and invites each one to chase returns. One independent holder avoids both.*
+
+A reserve is only a buffer if it is there when the money from the payer stops. A reserve kept in the payer's own accounts can be counted against its debts, frozen in a dispute, or quietly borrowed in a crisis, which is exactly when the body needs it. A reserve kept by each body alone is small, costly to invest well, and tempts each body to take risks with it or to treat it as spending money. Experience with pooled public trust funds and independent custodians shows that one holder, bound by a published investment policy and a separate account for each owner, keeps money safer at lower cost and makes every movement visible.
+
+**Grounded in:**
+
+- Preamble: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) (**oversight** and **accountability** legs) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Continuity**).
+- Principles: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
+- Chapter Four (*Foundational Rights*): [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
+*In plain terms: the office meets every test for an Independent Body, no one is paid for chasing returns, and the office never holds its own reserve.*
+
+The Public Reserve Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+The competency gate and the conflict rules are set for custody of money:
+
+- **Competency gate:** the competency gate covers custody of public funds, investment risk, accounting, payment systems, and statistics including statistical process control.
+- **No stake:** no decision-maker or staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any issuer, bank, manager, or other firm whose assets or services the office uses.
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every firm the office dealt with during a decision-maker's term.
+
+<a id="32-free-from-pressure-and-conflict"></a>
+#### 3.2 Free from Pressure and Conflict
+
+The office answers to no one about how it invests or releases funds:
+
+- **No direction:** no one, including the governing authority or any body whose reserve the office holds, directs how the office invests or whether it releases funds the rules allow.
+- **No pay tied to returns:** no decision-maker or staff member is paid or ranked by investment returns, so that no one gains from taking risk with the reserves.
+- **Costs kept apart:** the office's own costs are paid from its own funding floor, never charged against the reserves it holds.
+- **Kept apart:** the office shares no budget, accounts, or decision-makers with the Public Tax Office, the governing authority's treasury, or any body whose reserve it holds.
+- **Its own reserve:** the office's own reserve is held by another adopter's Public Reserve Office or by an independent custodian named in advance, never by this office.
+
+<a id="4-holding-the-reserves"></a>
+### 4. Holding the Reserves
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) (7.000 §4.2).
+- Read with: [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge) (7.000 §5.3).
+
+</details>
+
+<br>
+
+*In plain terms: the money is invested together but owned separately. Each body has its own account, shares the pool's gains and losses in proportion to its balance, and never pays for another body's draw.*
+
+The office holds the reserves under the three subsections below.
+
+<a id="41-who-owns-what"></a>
+#### 4.1 Who Owns What
+
+Each body owns its own reserves, even inside the pool:
+
+- **One account for each body:** each body's reserve is kept in a separate account in the body's name, held by the office in trust for that body;
+- **Pooled, not merged:** the office may invest all accounts together as one pool, and credits each account with its share of the pool's returns and losses in proportion to its balance; and
+- **No cross-cover:** no body's account is used to pay another body's draw, cover another account's loss, or meet any cost of the office.
+
+<a id="42-out-of-the-payers-reach"></a>
+#### 4.2 Out of the Payer's Reach
+
+The reserves stay beyond the reach of whoever pays the bodies:
+
+- **Outside the treasury:** the accounts are held outside the governing authority's own accounts and are never counted as its assets, pledged for its debts, lent to it, or open to its creditors; and
+- **Not the payer's debt:** the pool holds no debt or other asset issued by the governing authority that pays any body whose reserve it holds, or by anyone those bodies fund, check, measure, or decide about.
+
+<a id="43-how-it-is-invested"></a>
+#### 4.3 How It Is Invested
+
+The pool is invested for safety, not for gain:
+
+- **Published policy:** the pool is invested under a published investment policy chosen for safety first, ready access second, and kept purchasing power third. The policy is changed only by a published change that takes effect no earlier than the next [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle);
+- **Ready money:** the office keeps enough of each account in ready form to pay every draw that account may face within the release window of §6 (*Releasing Funds*); and
+- **No say over others:** the pool holds no asset that gives the office a vote or other say in any enterprise.
+
+<a id="5-receiving-contributions"></a>
+### 5. Receiving Contributions
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) (7.000 §4.2).
+- Read with: [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first).
+
+</details>
+
+<br>
+
+*In plain terms: the office watches every monthly payment into every reserve, says at once in public when one is missed or short, and tells the Public Tax Office when an account reaches its target, so that no more is collected for it.*
+
+The office tracks each contribution on these terms:
+
+- **Against the schedule:** it records each body's published contribution schedule, minimum, and target, and credits each monthly contribution to the right account on the day it arrives;
+- **Missed or short:** where a scheduled contribution does not arrive in full by its due date, the office publishes the shortfall at once and notifies the body, the Public Tax Office, and the Public Audit Office. The shortfall is a missed window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
+- **No lump sums in place of months:** a later lump sum is credited, but the office still reports the months it replaced as missed; and
+- **At target:** it tells the Public Tax Office at once when an account reaches its target, so that scheduled contributions stop, and when a draw or a rise in the floor puts it back below target, so that they resume.
+
+<a id="6-releasing-funds"></a>
+### 6. Releasing Funds
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls) (7.000 §4.3).
+- Read with: [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) (7.000 §5).
+
+</details>
+
+<br>
+
+*In plain terms: when a body is allowed to draw, the office pays it quickly and checks only that the draw is of an allowed kind. It does not ask what the body is doing with its work or add conditions.*
+
+The office releases reserve funds on these terms:
+
+- **What it checks:** on a body's request, the office checks only that:
+  - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures for a draw that leaves the reserve at or above its minimum; and
+  - the account holds enough.
+- **How fast:** it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A surge draw is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
+- **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the body's decisions or work.
+- **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §5.2 Starting and Ending a Surge](core_07.000_independent_bodies.md#52-starting-and-ending-a-surge).
+- **When a body ends:** where a body is dissolved or merged, its accounts pass to the body that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
+
+<a id="7-limits-on-its-power"></a>
+### 7. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
+
+</details>
+
+<br>
+
+*In plain terms: the office holds and pays out money it does not own. It cannot use that money to steer anyone.*
+
+The office's power is limited as follows:
+
+- **Custody only:** it owns none of the reserves it holds and may not spend, lend, pledge, or move them except as §4 (*Holding the Reserves*) and §6 (*Releasing Funds*) allow.
+- **No leverage:** a release, a delay, or the office's view of a body's work is never used to reward, penalize, or steer a body, and the office may not hint that it might be.
+- **No orders:** it orders no body or payer to do anything. A missed contribution goes to the escalation of Chapter Two §15.7 (*Missed Windows Escalate*), not to the office.
+- **Interference:** withholding or delaying a release the rules allow, or using reserve funds for any other purpose, is interference under *Pattern evidence* in [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control).
+
+<a id="8-working-with-other-bodies"></a>
+### 8. Working with Other Bodies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+
+</details>
+
+<br>
+
+*In plain terms: the office serves every Independent Body and answers to none of them. Small adopters may share one office.*
+
+The office works with other bodies as follows:
+
+- **The Public Tax Office:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) pays each scheduled contribution and refill to the office as a protected commitment, and the office tells it at once of any contribution missed or short.
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies each funding cycle the office's balances, contributions, returns, releases, and costs, and verifies the surge figures a surge draw relied on.
+- **The Public Backup Office:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) may see each body's reserve balance as part of its staffing view, so that it can see where a body's money for surge staff is running low.
+- **Other adopters' offices:** adopters may share one Public Reserve Office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may hold one another's own reserves under §3 (*Independence and Placement*).
+
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+
+</details>
+
+<br>
+
+*In plain terms: anyone can see every account, every payment in and out, and what the pool earned and cost, and any body or sentient affected can challenge the office.*
+
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
+
+- **Public trail:** each account's balance, minimum, target, and schedule; each contribution, missed month, and release; the investment policy and what the pool holds; the pool's returns; and the office's costs.
+- **Challenge:** a body whose reserve the office holds, a payer, or any sentient affected by the office's acts, including a refusal or delay to release funds, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
+
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how fast it pays out, how often contributions arrive late or short, and whether the pool keeps its value.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Release time:** time from a request to payment, by kind of draw, and releases paid late;
+- **Contributions:** the share of scheduled contributions that arrive late, short, or as lump sums, by payer;
+- **Ready money:** the share of each account held in ready form against the draws it may face; and
+- **Kept value:** the pool's purchasing power after costs, against the published policy.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Payments:** payments made to the wrong account, altered, or attempted without a valid request; and
+- **Access:** access to account or payment systems outside an assigned task.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+---
+
+**Previous file:** [subcore_07.200_public_root_cause_evaluation_office.md](subcore_07.200_public_root_cause_evaluation_office.md)
+
+**Next file:** [subcore_07.220_public_education_office.md](subcore_07.220_public_education_office.md)

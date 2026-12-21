@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-C**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).
 > **Downstream:** adopted implementation text that sets the outlook template, the risk-register fields, the plan and report templates, the form of the strategic-development list, the fund's share of public spending, the incentive and grant rules, and the submission procedure; the templates, register fields, list form, and submission procedure are in [CI-7.210](corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md) (*Public Stewardship Office templates and forms*).
 
@@ -25,7 +25,7 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 
 </details>
@@ -73,6 +73,14 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
   - allocate resources beyond its own Stewardship Fund;
   - impose penalties; or
   - decide any matter that belongs to a forum.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- the outlook and guidance are public, with their evidence and confidence;
+- public bodies, and every system or institution of Class C or higher, public or private, submit stewardship plans that answer the outlook and report progress, with the burden scaled by class, and the office reviews, rates, and publishes them;
+- the office runs a Stewardship Fund, with its own protected budget, for incentives for technological, ecological, and social improvement, for public education and advocacy on the long term, and for basic research decided by peer review;
+- the governing authority must say in public how its strategy responds, and the office cannot write anyone's plan, command, or block; and
+- members serve terms longer than the political cycle and cannot be removed for the content of their advice.
 
 <a id="2-why-the-public-stewardship-office-exists"></a>
 
@@ -149,7 +157,7 @@ These rules keep the office free from pressure by those it advises:
 
 - **No direction:** no assembly, executive, or other body may direct the office's outlook, risk register, guidance, or submissions, or the award of Stewardship Fund money.
 - **No removal for advice:** a member may be removed only for a published cause under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The content of the office's outlook, guidance, or submissions is never a cause.
-- **Not paid by those it advises:** the office's running costs come under *Protected funding* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), through a published floor that may not be cut in response to the office's advice, and no part of that funding comes from fees, charges, or gifts from a body whose plan it reviews. The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
+- **Not paid by those it advises:** the office's running costs come under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), through a published floor that may not be cut in response to the office's advice, and no part of that funding comes from fees, charges, or gifts from a body whose plan it reviews. The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
 <a id="33-rewarded-for-accuracy"></a>
 
@@ -532,7 +540,7 @@ A rating below 3 opens the body to forum contest:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
 - Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 
 </details>
@@ -629,7 +637,7 @@ The fund gives the office money to spend, not power over those it pays:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1).
 
 </details>
@@ -807,7 +815,13 @@ The office coordinates with other bodies but directs none of them:
 
 *In plain terms: everything the office says can be checked, and it looks back regularly at how its earlier outlooks held up.*
 
-*Open work and corrections*, *Track record*, *Audit and challenge*, and *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), and the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section), apply in full. For this office:
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
 
 - **Public trail:** the outlook, register, guidance, assessments, plans, reports, reviews, incentive programs, awards, and submissions.
 - **Track record:** each outlook compares the previous outlooks with what has happened since.
@@ -855,6 +869,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Warnings scored as they come due:** how often its warnings and outlooks proved right, early, late, or wrong.
 - **Reports on time:** required plans, reports, and alignment ratings published late against their published dates.
 - **Fund decisions:** time to decide on Stewardship Fund applications, and awards later found to have been made in error.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
