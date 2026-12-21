@@ -1,0 +1,409 @@
+<a id="subcore-7-y-public-health-office"></a>
+# SUBCORE 7-Y: PUBLIC HEALTH OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Y**. It was added on 2026-12-21.
+>
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Health Office*); [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
+> **Read with:** [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies).
+> **Downstream:** adopted implementation text that sets the essential medicines list, the pricing method, the allocation rules, and the reporting formats; institutional local duties sit in [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*).
+
+</details>
+
+<br>
+
+Subcore 7-Y is the constitutional owner of **population health monitoring and early warning**, **the purchase and distribution of vaccines and other medical countermeasures**, **the affordability and supply of essential medicines**, and **public health guidance and emergency advice**.
+
+---
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
+
+</details>
+
+<br>
+
+*In plain terms: one independent office watches the health of the whole population, warns early when a disease spreads, gets vaccines to those who need them first, and keeps essential medicines affordable and in supply. It advises the assembly in a health emergency, but it cannot lock anyone down or force anyone to take a medicine.*
+
+**Purpose:** The Public Health Office makes sure that threats to the health of the population are seen early, that vaccines and other medical countermeasures reach sentients fairly and free at the point of use, that essential medicines stay affordable and in supply, and that decisions in a health emergency rest on honest evidence.
+
+**Role:** Where it sits:
+
+- **The rights:** [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) and **Article VII** (*Self-Ownership*)-C (*Health Crisis and Involuntary-Intervention Floor*) set what care every sentient is owed and the limits on care without consent. The office serves those rights and does not narrow them.
+- **The providers:** hospitals, clinics, pharmacies, and other providers give care. The office buys and distributes countermeasures and keeps medicines affordable; it does not run hospitals or give individual treatment.
+- **Emergencies:** the assembly declares a public health emergency and chooses its measures under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The office advises, and does not declare or impose.
+
+**Subcore scope:** The office:
+
+- **Its work:**
+  - watches population health and warns early (§4 *Watching Population Health*);
+  - buys, stores, and distributes vaccines and other medical countermeasures (§5 *Vaccines and Countermeasures*);
+  - keeps essential medicines affordable and in supply (§6 *Affordable Medicines*); and
+  - publishes health guidance and advises in emergencies (§7 *Guidance and Emergency Advice*);
+- **Its bounds:**
+  - works within firm limits on its power (§8 *Limits on Its Power*);
+  - works with other bodies as an equal (§9 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§10 *Records, Audit, and Challenge*).
+
+**Out of scope:** The office does not:
+
+- **Give care:** run hospitals or clinics, employ treating clinicians, or decide any sentient's treatment;
+- **Compel:** order isolation, quarantine, closure, vaccination, or treatment, which only the procedures of Chapter Eighteen §8 (*Emergencies*) and **Article VII** (*Self-Ownership*)-C (*Health Crisis and Involuntary-Intervention Floor*) may do;
+- **Set standards:** set the technical standards for medicines and medical products, which the Public Standards Office sets; or
+- **Grant rights in inventions:** examine or license functional works, which the Public Creation and Invention Office does.
+
+**Guarantees to every sentient:** The office guarantees every sentient that:
+
+- vaccines and other countermeasures the office buys are free at the point of use, allocated by a published rule based on risk and need, and never by wealth, status, or connections;
+- every medicine on the essential medicines list is affordable at a published price, and the office acts at once to restore supply when one runs short;
+- health data about a sentient is used only for health, leaves the office only as statistics or under a published rule for care, and never reaches enforcement, intelligence, immigration, or an employer;
+- taking a vaccine or treatment the office supplies stays the sentient's own choice, within the limits of **Article III** (*Survival and Essential Access*)-B (*Bodily-Maintenance and Healthcare Access*); and
+- the office's warnings, guidance, and advice are public, with their evidence and confidence, and no one who gains from the answer can direct them.
+
+<a id="2-why-the-public-health-office-exists"></a>
+### 2. Why the Public Health Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
+- Read with: [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*).
+
+</details>
+
+<br>
+
+*In plain terms: disease does not wait for budgets or elections, and the price of a medicine can decide who lives. An independent office with a steady budget can see an outbreak early, get vaccines out fairly, and keep medicines within reach.*
+
+Epidemics spread faster than ordinary politics moves, and the first days decide how many fall ill. Health warnings are tempting to soften when they are bad news for those in power, and vaccines are tempting to steer toward the connected. Essential medicines can be priced beyond reach when one supplier controls them, and they run short when no one watches supply. Experience with independent public health agencies, pooled vaccine purchasing, essential medicines lists, and reference pricing shows that one office, independent of those who gain from the answer and with steady funding, protects health better and more fairly than ad hoc responses.
+
+**Grounded in:**
+
+- Preamble: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Flourishing** and **Continuity**).
+- Principles: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
+- Chapter Four (*Foundational Rights*):
+  - **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
+  - **Article III-F** (*Safe Products and Health Information*); and
+  - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
+*In plain terms: the office meets every test for an Independent Body, and no one in it has a stake in any company whose products it buys or prices.*
+
+The Public Health Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+The competency gate and the conflict rules are set for public health:
+
+- **Competency gate:** the competency gate covers epidemiology, public health practice, pharmacology and health economics, supply logistics, health equity, and statistics including statistical process control;
+- **No stake:** no decision-maker or staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any maker, seller, or distributor of medicines, vaccines, or medical products; and
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every firm the office bought from or set a price for during a decision-maker's term.
+
+<a id="32-free-from-pressure-and-conflict"></a>
+#### 3.2 Free from Pressure and Conflict
+
+The office answers to no one about what it finds or how it allocates:
+
+- **No direction:** no assembly, executive, maker, or interest group directs a warning, an assessment, an allocation, or a price, and a request to change one is recorded and published;
+- **No gifts or sponsorship:** the office takes no gift, sponsorship, or paid service from a maker or seller of medical products;
+- **Purchases kept apart:** money for purchases comes from a budget line the assembly adopts and the Public Tax Office pays as a protected commitment, kept apart from the office's own running costs; and
+- **Not paid by results:** no one is paid or ranked by how much the office buys or saves on a single purchase.
+
+<a id="4-watching-population-health"></a>
+### 4. Watching Population Health
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
+- Read with: [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks disease and health across the population, warns as soon as something changes, and keeps the health information it holds away from anyone who could use it against a sentient.*
+
+The office watches population health under the three subsections below.
+
+<a id="41-what-it-watches"></a>
+#### 4.1 What It Watches
+
+The office keeps a continuous watch on:
+
+- **Disease:** infectious disease, outbreaks, and resistance to treatment;
+- **Lasting conditions:** chronic disease, mental health, and substance use and its harms;
+- **Exposures:** contaminated food, water, and air, and other environmental exposures, with the Public Ecology Office;
+- **Access and gaps:** access to care and medicines, and gaps in health between groups and places; and
+- **Supply:** stocks and shortages of essential medicines and countermeasures.
+
+<a id="42-early-warning"></a>
+#### 4.2 Early Warning
+
+The office warns on these terms:
+
+- **As soon as it is seen:** it publishes a warning as soon as its charts show a real change rather than chance variation, with its evidence, its confidence, and what it does not yet know;
+- **To those who can act:** it tells the assembly, the executive, providers, and the Public Risk Office at the same time it publishes; and
+- **No softening:** a warning is never delayed or softened because it is unwelcome, and any request to do so is recorded and published.
+
+<a id="43-health-data-kept-apart"></a>
+#### 4.3 Health Data Kept Apart
+
+The office handles health data about sentients on these terms:
+
+- **Only what is needed:** it collects identifiable health data only where a published rule shows it is needed for population health, and keeps it no longer than that rule allows;
+- **One way:** it publishes and passes on health data only as statistics, under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), except to a provider for a sentient's own care under a published rule;
+- **Contact tracing:** where contact tracing is used, it rests on consent where possible, uses data only for tracing, and deletes it when the published period ends; and
+- **Never to enforcement:** no health data the office holds reaches enforcement, intelligence, immigration, an employer, or an insurer, and no exceptional-powers body may require it.
+
+<a id="5-vaccines-and-countermeasures"></a>
+### 5. Vaccines and Countermeasures
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
+- Read with: [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+
+</details>
+
+<br>
+
+*In plain terms: the office buys vaccines and other medical supplies openly, keeps a reserve for emergencies, and gives them out free, first to those at most risk, by a rule anyone can read.*
+
+The office handles vaccines and countermeasures under the three subsections below.
+
+<a id="51-buying-and-stockpiles"></a>
+#### 5.1 Buying and Stockpiles
+
+The office buys and holds countermeasures on these terms:
+
+- **What it buys:** vaccines, antivirals, tests, protective equipment, and other countermeasures on its published list;
+- **Open buying:** it buys through the Public Contracting Office, and may join pooled purchasing with other adopters on the same open terms;
+- **Ready stocks:** it keeps published reserve stocks for the threats its watch shows most likely, rotates them before they expire, and publishes how much it holds; and
+- **Ready supply:** it keeps standby agreements so that supply can grow quickly in an emergency without new contracts.
+
+<a id="52-allocation-and-distribution"></a>
+#### 5.2 Allocation and Distribution
+
+The office gives out countermeasures on these terms:
+
+- **Free at the point of use:** every countermeasure the office supplies is free to the sentient who receives it;
+- **Published rule:** when supply is short, it allocates by a rule published in advance, based on risk of severe harm, exposure, and need, and never by wealth, status, connections, or political favor;
+- **Reaching everyone:** it delivers through providers, pharmacies, and mobile and community sites so that distance, disability, language, or work hours do not keep a sentient from access; and
+- **Across borders:** it may share surplus countermeasures with other adopters once its published reserve is met.
+
+<a id="53-safety-watch-and-free-choice"></a>
+#### 5.3 Safety Watch and Free Choice
+
+The office watches safety and respects choice on these terms:
+
+- **Safety watch:** it watches for adverse effects with the Public Safety Office, publishes what it finds, and stops or changes distribution as soon as a real safety signal appears;
+- **Honest information:** it publishes what each countermeasure does, how well it works, its known risks, and what is not yet known, as **Article III** (*Survival and Essential Access*)-F (*Safe Products and Health Information*) requires;
+- **Free choice:** taking a countermeasure is the sentient's own choice. Any requirement to take one is valid only within **Article III** (*Survival and Essential Access*)-B (*Bodily-Maintenance and Healthcare Access*), never by the office's own act; and
+- **Harm cared for:** a sentient harmed by a countermeasure the office supplied gets care and compensation without having to prove fault.
+
+<a id="6-affordable-medicines"></a>
+### 6. Affordable Medicines
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
+- Read with: [Subcore 7-K §6 Open-Licensing Fee Schedules](subcore_07.110_public_creation_and_invention_office.md#6-open-licensing-fee-schedules).
+
+</details>
+
+<br>
+
+*In plain terms: the office keeps a list of medicines every sentient must be able to get, sets fair prices for them by a published method, and steps in when supply runs short.*
+
+The office keeps medicines affordable under the three subsections below.
+
+<a id="61-the-essential-medicines-list"></a>
+#### 6.1 The Essential Medicines List
+
+The office keeps an essential medicines list on these terms:
+
+- **What it holds:** the medicines needed for the most important health needs, chosen on published evidence of benefit, safety, and cost, using the ratings of the Public Research Evaluation Office where they exist;
+- **Revised in public:** each draft change is published for comment, with a reasoned answer; and
+- **No influence for sale:** no maker may pay for, sponsor, or lobby privately for a listing, and every contact about the list is recorded in the Public Disclosure Office's register.
+
+<a id="62-prices-and-purchasing"></a>
+#### 6.2 Prices and Purchasing
+
+The office keeps listed medicines affordable on these terms:
+
+- **Published method:** it sets the price the public pays for each listed medicine by a published method that weighs benefit, the cost of making it, and prices paid elsewhere;
+- **Pooled buying:** it may buy listed medicines for the whole adopter, alone or with other adopters, and passes the price it pays on to providers and pharmacies;
+- **Prices public:** every price it pays or sets, and the method behind it, is published; and
+- **Affordable to the sentient:** what a sentient pays out of pocket for a listed medicine stays within a published share of the survival floor, or is nothing.
+
+<a id="63-shortages-and-supply-of-last-resort"></a>
+#### 6.3 Shortages and Supply of Last Resort
+
+When a listed medicine runs short or is priced out of reach, the office acts on these terms:
+
+- **Watch and warn:** it publishes each shortage at once, with its cause and expected length;
+- **More makers:** it asks the Public Creation and Invention Office to make any functional-work exclusion on the medicine available to other makers at its published open-licensing fee, and invites other makers to supply;
+- **Public supply of last resort:** where no maker will supply at the published price, the office may contract for supply or for public manufacture through the Public Contracting Office; and
+- **No hoarding:** it allocates scarce stock by the same published rule of §5.2 (*Allocation and Distribution*).
+
+<a id="7-guidance-and-emergency-advice"></a>
+### 7. Guidance and Emergency Advice
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+- Read with: [CJS-3.125 §12](corpus_joint_structure/cjs_03.125_accountability_operations.md#collective-health-and-emergency-support-bundle-minimum) (*Collective-health and emergency support-bundle minimum*).
+
+</details>
+
+<br>
+
+*In plain terms: the office tells everyone what it knows about staying healthy and how sure it is. In an emergency it tells the assembly what would help, what support must come with any restriction, and when a measure is no longer needed.*
+
+The office guides and advises on these terms:
+
+- **Public guidance:** it publishes health guidance in plain language and in the languages its population uses, with its evidence and confidence, and corrects it in public as evidence changes;
+- **Care first:** its guidance on substance use and addiction favors care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires;
+- **Emergency advice:** before an assembly declares or renews a public health emergency, the office publishes its assessment of the threat, the measures likely to help, the least restrictive ones that would work, and the support each restriction needs;
+- **When to stop:** it tells the assembly and the public as soon as its evidence shows that a measure is no longer needed; and
+- **No stigma:** its guidance never blames a group for a disease, and it publishes a correction when others do so in the name of public health.
+
+<a id="8-limits-on-its-power"></a>
+### 8. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
+
+</details>
+
+<br>
+
+*In plain terms: the office watches, buys, prices, and advises. It cannot restrict anyone, treat anyone, or punish anyone.*
+
+The office's power is limited as follows:
+
+- **No restrictions:** it orders no isolation, quarantine, closure, travel limit, or other restriction on any sentient or place;
+- **No compelled treatment:** it compels no sentient to take any vaccine, test, or treatment;
+- **No sanctions:** it fines, licenses, and punishes no one, and refers suspected wrongdoing to the forums and the bodies that can act; and
+- **No market power for itself:** it sells nothing for profit, and it may manufacture only as a supplier of last resort under §6.3 (*Shortages and Supply of Last Resort*).
+
+<a id="9-working-with-other-bodies"></a>
+### 9. Working with Other Bodies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+
+</details>
+
+<br>
+
+*In plain terms: the office draws on other offices for data, standards, evidence, and buying, and supplies its warnings to those who plan for risk.*
+
+The office draws on these bodies:
+
+- **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes health statistics from the office's data.
+- **Safety data:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) shares adverse-event and incident data.
+- **Evidence:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence behind its guidance and its medicines list.
+- **Standards:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the standards for medicines, vaccines, and medical products.
+- **Buying:** [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) runs its purchases.
+- **Licenses:** [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office) makes functional-work exclusions on medicines available at published fees.
+- **Exposures:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) shares data on environmental exposures.
+
+It supplies and shares with these:
+
+- **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its warnings into the Public Risk Register.
+- **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks.
+- **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
+
+<a id="10-records-audit-and-challenge"></a>
+### 10. Records, Audit, and Challenge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+
+</details>
+
+<br>
+
+*In plain terms: anyone can see what the office bought, at what price, how it allocated, and what it warned, and anyone affected can challenge its acts.*
+
+These apply in full:
+
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+
+For this office:
+
+- **Public trail:** warnings and their outcomes; every purchase, price, and allocation rule; reserve stock levels; the essential medicines list and its changes; shortages and what was done; and every recorded request to change a finding, an allocation, or a price.
+- **Challenge:** a sentient, provider, maker, or any sentient affected by the office's acts, including an allocation or a price, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to the evidence.
+
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+- Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
+
+</details>
+
+<br>
+
+*In plain terms: the office tracks how fast it warns, how fairly and quickly countermeasures reach sentients, what medicines cost, and how often they run short.*
+
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+
+- **Warning time:** time from the first signal of a health threat to a published warning;
+- **Reach:** time from receipt to delivery of countermeasures, and coverage by group and place;
+- **Prices and spending:** prices paid and charged for listed medicines, and out-of-pocket costs;
+- **Shortages:** shortages of listed medicines, and time to restore supply; and
+- **Health gaps:** gaps in health and access between groups and places.
+
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+
+**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+
+- **Health data:** access to identifiable health data outside an assigned task, and any disclosure outside a published rule; and
+- **Stocks:** countermeasures lost, diverted, or spoiled.
+
+**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+---
+
+**Previous file:** [subcore_07.240_public_intelligence_office.md](subcore_07.240_public_intelligence_office.md)
+
+**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
