@@ -61,8 +61,8 @@ This family operationalizes the **Accountability** leg of the [Constitutional Te
     - [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*)
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-    - Topic routing (mandatory read-with): **CJS-R14** (*Institutional functional lanes and non-delegable splits*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*).
-    - Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in
+    - Topic routing (mandatory read-with): **CJS-R14** (*Institutional functional separation and non-delegable splits*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*).
+    - Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled seat staffing and competency redundancy for materially bin…*) in
       - **CJS-0.105 §1** (*Cross-File Routing*); primary owners
       - **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*),
       - **CI-20.205** (*Appointment, Competency, Rotation, and Removal*),
@@ -317,7 +317,7 @@ Classification-scaled governance burden
 - **What must hold**
   - **Primary failure:** Apply a lower institutional burden than the highest applicable class or stewardship level for affected duties, or to treat multiple classes or stewardship levels as if the lowest burden governs when a burden with the [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) applies.
 
-*The term Constitutional lane and functional separation moved on 2026-11-20 to [Subcore 6-A](../subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes), part of the Sentient Constitution.*
+*The term Constitutional lane and functional separation moved on 2026-11-20 to [Subcore 6-A Seats and Functional Separation](../subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation), part of the Sentient Constitution.*
 
 <a id="contextual-and-systemic-evaluation-discipline"></a>
 Contextual and systemic evaluation discipline

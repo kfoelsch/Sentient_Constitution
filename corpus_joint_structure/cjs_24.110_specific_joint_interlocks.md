@@ -20,7 +20,7 @@
 - Downstream:
   - [CJS-24.110 §1](#cjs-24110-1-hybrid-delegated-authority-delegated-binding-bodies) (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
   - [CJS-24.110 §3](#cjs-24110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-Implementation Trust Integrity (Joint Operation Model)*);
-  - [CJS-24.110 §4](#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*);
+  - [CJS-24.110 §4](#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*);
   - [CJS-24.110 §5](#cjs-24110-5-shared-procedural-abstractions-for-delegated-bodies-and-forum-routing) (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*);
   - [CJS-6.105 §9](cjs_06.105_support_hosting_classification.md#cjs-6105-9-boundary-between-support-roles-and-merits-decisions) (*Boundary between Support Roles and Merits Decisions*) through
   - [CJS-6.105 §11](cjs_06.105_support_hosting_classification.md#cjs-6105-11-classification-alignment-for-supervised-scope) (*Classification Alignment for Supervised Scope*).
@@ -61,7 +61,7 @@
 
 Core home: 24
 
-This file is the joint-structure implementation home for **CJS-24.110** (*Specific joint interlocks and shared abstractions*), including **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*), **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*), and **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*).
+This file is the joint-structure implementation home for **CJS-24.110** (*Specific joint interlocks and shared abstractions*), including **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*), **CJS-24.110 §4** (*Class-Scaled Seat Staffing and Competency Redundancy*), and **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*).
 
 *In plain terms: this is the joint-structure adopted implementation text in [Corpus](../definitions/corpus_and_authority.md#defi13-corpus) — the shared glue when systems, institutions, and forums have to be read together. It is not [Chapter Twenty](../core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (who may govern). Open the section you were sent to — not this file front to back.*
 
@@ -87,7 +87,7 @@ The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_im
 |---|---|
 | [**CJS-24.110 §1**](#cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies) (*Hybrid delegated authority*) | Who sits on delegated binding bodies, and how attachment durations are published |
 | [**CJS-24.110 §3**](#cjs-24110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-implementation trust integrity*) | A trust claim fails if any file in the same chain still blocks observation, verification, or challenge |
-| [**CJS-24.110 §4**](#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-scaled lane staffing*) | High-impact lanes need enough qualified sentients, backup, and spread of knowledge |
+| [**CJS-24.110 §4**](#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-scaled seat staffing*) | High-impact seats need enough qualified sentients, backup, and spread of knowledge |
 | [**CJS-24.110 §5**](#cjs-24110-5-shared-procedural-abstractions-for-delegated-bodies-and-forum-routing) (*Shared procedural abstractions*) | Shared baseline words for delegated bodies, lawful independent forums, backup routing, and representative treatment |
 | [**CJS-6.105 §9**](cjs_06.105_support_hosting_classification.md#cjs-6105-9-boundary-between-support-roles-and-merits-decisions)–[**CJS-6.105 §11**](cjs_06.105_support_hosting_classification.md#cjs-6105-11-classification-alignment-for-supervised-scope) (*Support, hosting, classification*) | Support roles must not decide merits; hosting a forum does not control it; published class must match how the system is run |
 
@@ -126,7 +126,7 @@ A hybrid design that names home and rotating roles but omits **CJS-24.110 §1.2*
 - **Institution decision bodies** — committees, divisions, and similar bodies below a parent institution that make binding decisions, within the **Class C and above** applicability of **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*). Owner detail: **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*). Router topic: **CJS-R01** in **CJS-0.105 §1** (*Cross-File Routing*).
 - **Forum chambers and panels** — chambers, divisions, and designated panels under **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*) through **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*). Router topic: **CJS-R02** in **CJS-0.105 §1** (*Cross-File Routing*). The **Class C** institutional design minimum in **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*) applies even where other governed systems are below Class C.
 
-The composition rule itself (the hybrid mix, home-based members as a minority, alternative designs, single deciders, publication of terms, and emergency departures) is in [Subcore 6-A §3 Composition of Delegated Binding Bodies](../subcore_06.010_constitutional_lanes.md#3-composition-of-delegated-binding-bodies). This subsection routes it to the owner files.
+The composition rule itself (the hybrid mix, home-based members as a minority, alternative designs, single deciders, publication of terms, and emergency departures) is in [Subcore 6-A §4 Composition of Delegated Binding Bodies](../subcore_06.010_constitutional_lanes.md#4-composition-of-delegated-binding-bodies). This subsection routes it to the owner files.
 
 Institutional alternatives must also meet **CI-8.210 §3.2** (*Authority composition*), including published substitute capture safeguards and the independent assurance or review required for Class A and Class B scope.
 
@@ -189,34 +189,34 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*)
 - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*)
 
-## CJS-24.110 §4 Class-Scaled Lane Staffing and Competency Redundancy
+## CJS-24.110 §4 Class-Scaled Seat Staffing and Competency Redundancy
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §16.6 Portable Competence](../core_02.040_stewardship_capacity_principles.md#166-portable-competence) (2.040 §16.6) (*the principle this subsection carries out*).
 - Read with: **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
-- Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*), **CI-20.205** (*Appointment, Competency, Rotation, and Removal*), **CI-4.215** (*Resource Stewardship and Incentive Integrity*), **CI-16.210** (*Cross-Institution Coordination and Escalation*).
+- Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled seat staffing and competency redundancy for materially bin…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*), **CI-20.205** (*Appointment, Competency, Rotation, and Removal*), **CI-4.215** (*Resource Stewardship and Incentive Integrity*), **CI-16.210** (*Cross-Institution Coordination and Escalation*).
 
 </details>
 
 <br>
 
-*In plain terms: high-impact roles cannot depend on one sentient. For materially binding constitutional lanes — especially under higher-risk system classes — institutions need enough qualified sentients, documented backup and succession, and real spread of knowledge so the lane stays competent without becoming fragile or captured.*
+*In plain terms: high-impact roles cannot depend on one sentient. For materially binding seats — especially under higher-risk system classes — institutions need enough qualified sentients, documented backup and succession, and real spread of knowledge so each seat stays competent without becoming fragile or captured.*
 
 This rule covers roles with materially binding effect where [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) or **CS-20.305 — Critical system stewardship** scales the burden. Router topic: **CJS-R18** in **CJS-0.105 §1** (*Cross-File Routing*).
 
-Before using role, role-holder, stewardship, operator, accountable-role, or lane terms in this subsection, apply **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*), [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), and any controlling standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
+Before using role, role-holder, stewardship, operator, accountable-role, or seat terms in this subsection, apply **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*), [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), and any controlling standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
 
-For **constitutional lane** and functional-separation meaning, apply [Subcore 6-A Constitutional Lanes](../subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes) with **CI-6.205** (*Institutional design, separation of powers, and authority custody*).
+For **seat placement** and functional-separation meaning, apply [Subcore 6-A Seats and Functional Separation](../subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation) with **CI-6.205** (*Institutional design, separation of powers, and authority custody*).
 
-The staffing floor for **Class A** and **Class B** lanes (at least three sentients, documented competency and succession coverage, and no sole qualified actor) is in [Subcore 6-A §1.6 Staffing a Lane (Class A and Class B)](../subcore_06.010_constitutional_lanes.md#16-staffing-a-lane-class-a-and-class-b).
+The staffing floor for **Class A** and **Class B** seats (at least three sentients, documented competency and succession coverage, and no sole qualified actor) is in [Subcore 6-A §3.5 Staffing a Seat (Class A and Class B)](../subcore_06.010_constitutional_lanes.md#35-staffing-a-seat-class-a-and-class-b).
 
-Role-boundary design must balance sustained engagement with community redundancy. Role holders need enough recurring, bounded responsibility to develop and retain competence, while the lane keeps cross-training, backup coverage, and cross-functional familiarity sufficient for continuity, review, and succession.
+Role-boundary design must balance sustained engagement with community redundancy. Role holders need enough recurring, bounded responsibility to develop and retain competence, while each seat keeps cross-training, backup coverage, and cross-functional familiarity sufficient for continuity, review, and succession.
 
-Staffing must be real, not just numerical. Responsibility cannot be spread so thin that nobody is competent, and knowledge cannot be concentrated so tightly that the lane becomes fragile, captured, or unable to replace itself.
+Staffing must be real, not just numerical. Responsibility cannot be spread so thin that nobody is competent, and knowledge cannot be concentrated so tightly that the seat becomes fragile, captured, or unable to replace itself.
 
-Coverage counts only as [Subcore 6-A §1.6 Staffing a Lane](../subcore_06.010_constitutional_lanes.md#16-staffing-a-lane-class-a-and-class-b) allows. Rotation remains a tool, not a duty to move every steward through every role.
+Coverage counts only as [Subcore 6-A §3.5 Staffing a Seat (Class A and Class B)](../subcore_06.010_constitutional_lanes.md#35-staffing-a-seat-class-a-and-class-b) allows. Rotation remains a tool, not a duty to move every steward through every role.
 
 The constitutional requirements for authorized roles, competency, and succession are in [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](../core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution). Domain detail remains in **CI-6.205** (*Institutional design, separation of powers, and authority custody*), **CI-20.205** (*Appointment, competency, rotation, and removal*), **CI-4.215** (*Resource stewardship and incentive integrity*), **CI-16.210** (*Cross-institution coordination and escalation*), and [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-20.305 — Critical system stewardship**.
 

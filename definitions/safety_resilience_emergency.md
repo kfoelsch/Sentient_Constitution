@@ -146,10 +146,13 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
 **Topic group members.** This group comprises:
-- [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency) — the cluster head governing all emergency frameworks;
-- [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) — emergencies affecting the authorization of governing authority itself under the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer);
-- [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) — emergencies within already-authorized systems under the Stakeholder System Participation layer;
-- [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — narrow exceptions for binding action before full deliberation where delay would cause imminent harm.
+- **Emergency frameworks:**
+  - [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency) — the cluster head governing all emergency frameworks;
+  - [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) — emergencies affecting the authorization of governing authority itself under the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer);
+  - [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) — emergencies within already-authorized systems under the Stakeholder System Participation layer;
+- **Emergency actions and authority:**
+  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — narrow exceptions for binding action before full deliberation where delay would cause imminent harm;
+  - [Temporary Continuity Authority](safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) — bounded, sunsetted authority granted during compromised governance, capacity breakdown, or emergency succession, strictly for containment, continuity, and restoration.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
 
@@ -404,6 +407,73 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - deferring participation indefinitely;
     - emergency weighting or representation converted into a standing model; or
     - stakeholder-system process substituted for [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where authorization of governing authority is implicated.
+
+---
+
+
+<a id="temporary-continuity-authority"></a>
+
+#### Def.C-S5.5 Temporary Continuity Authority
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - [Subcore 6-A §5 Governance Continuity When Governance Bodies Are Compromised](../subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (S6-A §5) (*no lasting power, landscape response, steward of last resort, and quorum exclusion*);
+  - [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8) (*seat ownership and separation under emergency action*);
+  - [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1) and [§5.2 Escalation Chain, Capacity, and Emergency Succession](../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (17.000 §5.2) (*emergency clocks, continuation discipline, and emergency panels*);
+  - [Chapter Eighteen §8 Emergencies](../core_18.000_assemblies.md#8-emergencies) (18.000 §8) (*assembly emergency rules*); and
+  - [Subcore 19-F §11 Powers That Expire](../subcore_19.060_exceptional_powers_oversight.md#11-powers-that-expire) (S19-F §11) (*expiring exceptional powers*).
+- Cluster component: [Emergency and Contingency Cluster](safety_resilience_emergency.md#defc-s5-emergency-and-contingency-cluster).
+- Read with:
+  - [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency),
+  - [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency),
+  - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
+  - [System Capture](capture_and_resistance.md#defc-s102-system-capture), and
+  - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act).
+- Rights-Floor homes:
+  - [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*);
+  - [Article XXX-A](../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*); and
+  - [Article XXXI](../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+
+</details>
+
+<br>
+
+*In plain terms: temporary continuity authority is strictly limited emergency power used when normal governance bodies are compromised or unavailable. It exists only to contain harm, preserve constitutional floors, and restore ordinary governance — never to suspend healthy offices, bypass review, or turn a crisis into lasting power.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** Bounded, time-limited authority activated under a verified emergency or compromise predicate when ordinary governance bodies, offices, or forums are compromised or unavailable, solely to:
+      - contain imminent or cascading harm;
+      - preserve constitutional floors and reconstructable records; and
+      - restore ordinary, independent governance.
+    - **Rule:** Temporary continuity authority must obey four ceilings across every chapter that invokes it:
+      - **Uncompromised functions stay active:** every regular body, office, and process stays active unless credible evidence shows it is compromised or unavailable; any suspension is scoped strictly to the affected unit, and compromised challenge or reporting channels reroute to an uncompromised backup rather than closing.
+      - **No lasting power:** it cannot permanently redesign this Constitution or any institution, concentrate lasting control, or merge the four seats for a Class A institution or system.
+      - **Sunset and continuation burden:** it carries a set default expiry and restore-challenge window under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); continuing past expiry requires independent reauthorization under Continuation discipline.
+      - **Prompt and retrospective review:** independent secondary review begins inside the prompt-review window, any restriction meets [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), and retrospective review and disclosure follow [Article XXX-A](../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*).
+    - **Not a defense:** a published contingency plan, a staffing shortage, a deadline, a release target, or a reputational concern does not establish temporary continuity authority, and invoking crisis or existential risk never excuses bypassing sunset, review, or restoration duties.
+  - **Out of scope:**
+    - ordinary delegated authority under a valid System Charter or Institutional Charter outside a verified emergency or compromise predicate;
+    - capacity-surge staffing for an uncompromised Independent Body under [Chapter Seven §5 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge); or
+    - permanent constitutional or institutional redesign, which belongs only to ordinary [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) and amendment procedures.
+<a id="temporary-continuity-authority-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Verify that every activation:
+    - records trigger evidence, uncertainty bounds, scope, default expiry, and restore-challenge window at activation;
+    - leaves all uncompromised bodies and processes active and keeps challenge and reporting routes open or rerouted;
+    - begins independent secondary review inside the prompt-review window and obtains independent reauthorization before any continuation past expiry; and
+    - completes exit, restoration of normal governance, and retrospective review under [Article XXX-A](../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*).
+<a id="temporary-continuity-authority-c"></a>
+- **What must hold**
+  - **Primary failure:** The following are non-compliant:
+    - using temporary continuity authority to concentrate lasting power or permanently redesign an institution or this Constitution;
+    - suspending uncompromised bodies or closing challenge or protected reporting channels instead of rerouting them;
+    - continuing past default expiry without independent reauthorization under Continuation discipline, or verifying one's own continuation; or
+    - invoking temporary continuity authority on pretext, convenience, staffing shortage, or deadline pressure.
 
 ---
 

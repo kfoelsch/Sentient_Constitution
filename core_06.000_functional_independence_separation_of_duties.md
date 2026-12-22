@@ -5,10 +5,10 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Six**: the cross-process requirement for functional independence and separation of duties. It follows [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters), which states the System Charter or Institutional Charter that carries the published seat map, and precedes the constitutional process chapters beginning with [Subcore 8-B — system alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 >
-> - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record); independence from the actor and the actor's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); published lane and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven on 2026-11-20.
+> - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record); independence from the actor and the actor's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); published seat and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven on 2026-11-20.
 > - **Principle-layer source:** [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) requires governance to preserve functional independence and routes the operative seat architecture here.
-> - **Constitutional lanes:** [Subcore 6-A Constitutional Lanes](subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes), attached to this chapter, states the required lanes the seats are hosted in and how a lane map is assessed.
-> - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*), and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
+> - **Seats and functional separation:** [Subcore 6-A Seats and Functional Separation](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation), attached to this chapter, states institutional seat placement on the Charter Role Map, seat staffing floors, the nine seat types, delegated body composition, and investigation separations.
+> - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), and [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
 > - **Process-specific application remains downstream:** Chapter Eight applies this requirement to system alignment certification and to institutional alignment certification; [Subcore 10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) applies it to Standing Records; Chapter Sixteen and [corpus_forum.md](corpus_forum.md) apply it to forum process. Those chapters may add safeguards required by their subject matter; they may not create a weaker substitute.
 >
 > Reading order: §1 purpose and scope → §2 why the jobs are separated → §3 Four-Seat Requirement → §4 independence and conflicts → §5 wrong-seat routing → §6 published placement, substitutes, and delegation → §7 proportional scaling → §8 emergencies → §9 Act Records and handoffs → §10 downstream application.
@@ -163,7 +163,7 @@ This subsection explains the reasons for the number four. It is non-operative: t
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§1](#1-purpose-role-and-scope); [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3); [Chapter Two §16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1).
-- Downstream: [§4](#4-independence-conflict-and-control-lines) through [§10](#10-relationship-to-later-processes); [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries).
+- Downstream: [§4](#4-independence-conflict-and-control-lines) through [§10](#10-relationship-to-later-processes); [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Read with: [§7](#7-proportional-scaling-and-merged-hosting) for the only permitted merged-hosting path.
 </details>
 
@@ -286,7 +286,7 @@ Independence is not satisfied by a second signature, a nominal committee, an int
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines).
-- Downstream: [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); [Subcore 6-A §5 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules).
+- Downstream: [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); [Subcore 6-A §6 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules).
 - Read with: [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5).
 </details>
 
@@ -332,7 +332,7 @@ That response is performance of duty, not abandonment of the act. The act procee
   - [§4](#4-independence-conflict-and-control-lines);
   - [Transparency](definitions/transparency_and_audit.md#defo17-transparency);
   - [Auditability](definitions/transparency_and_audit.md#defo11-auditability).
-- Downstream: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*); [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*); Chapter Eight and Chapter Fourteen records.
+- Downstream: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*); [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*); Chapter Eight and Chapter Fourteen records.
 - Read with:
   - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter),
   - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
@@ -349,7 +349,7 @@ That response is performance of duty, not abandonment of the act. The act procee
 
 Every adopter of Class L or higher that takes materially binding acts must maintain a published, auditable, and contestable [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that identifies:
 
-- which lane, office, role, or process hosts each seat;
+- which office, role, or process hosts each seat;
 - the acts and scope for which that seat placement applies;
 - every permitted merged-hosting arrangement and its independence safeguard;
 - each deputy or substitute who may act in a seat, including for an absent, excluded, captured, or conflicted holder;
@@ -407,7 +407,7 @@ A holder may use staff or tools to help with the seat's work, such as gathering 
   - [material stake](core_00.000_preamble.md#material-stake);
   - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity);
   - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- Downstream: [Subcore 10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records) (S10-B §7.9); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*).
+- Downstream: [Subcore 10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records) (S10-B §7.9); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*).
 - Read with: [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process).
 </details>
 
@@ -518,7 +518,12 @@ The more harm that could follow and the more others depend on the work, the hard
   - [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)
   - [default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Downstream: incident, containment, release, continuation, and post-event review processes in designated implementation text.
-- Read with: [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
+- Read with:
+  - [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional);
+  - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Temporary Continuity Authority](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [Subcore 6-A §5 Governance Continuity When Governance Bodies Are Compromised](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*landscape-scale compromise and steward of last resort*); and
+  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>
 
 <br>
@@ -561,7 +566,7 @@ None of the following is by itself an emergency:
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action);
   - [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
   - [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity).
-- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [Subcore 6-A §5 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
+- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [Subcore 6-A §6 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Read with: [§5 Wrong-Seat Routing](#5-wrong-seat-routing) and [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7).
 </details>
 

@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-T**. It was added on 2026-12-18.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
-> **Read with:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
+> **Read with:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
 > **Downstream:** adopted implementation text that sets the roster's competency gate, the published rates, and the request forms.
 
 </details>
@@ -38,7 +38,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 
 - **The procedure:** [Subcore 2-B Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) sets how every analysis is done. This office supplies independent leads for it and does not change it.
 - **Enforcement and other exceptional powers:** the Exceptional Powers Review Office keeps its own duties under [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office). An evaluation of enforcement or another exceptional power may draw its independent lead from this office's roster.
-- **Misconduct:** an investigation of misconduct stays with the investigative service and the forums under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation). This office looks for causes, not culprits.
+- **Misconduct:** an investigation of misconduct stays with the investigative service and the forums under [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation). This office looks for causes, not culprits.
 
 **Subcore scope:** The office:
 
@@ -210,7 +210,7 @@ The office shares what analyses find on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
+- Read with: [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
 
 </details>
 

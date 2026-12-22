@@ -564,9 +564,9 @@ Some parts of a System Charter or Institutional Charter scale with class and som
   - [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) (6.000 §6);
   - [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) (S8-D §3.1.1);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - **CI-6.205 §2** (*Functional Separation Lanes*);
+  - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*);
-  - [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries).
+  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Read with: [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); [Standing Record](definitions/standing.md#defa312-standing-record).
 </details>
 
@@ -715,7 +715,7 @@ If something nobody could have foreseen leaves one of those seats without a qual
 The same clock applies to certification seats. If the map does not name who starts, who keeps the record of, or who handles contests for a system alignment certification or an institutional alignment certification, that is a defect to log and correct. It does not make the System Charter or Institutional Charter invalid at once.
 
 - **What the institution can do:**
-  - **Keep operating and keep certifying:** The **CI-6.205 §2** (*Functional Separation Lanes*) lane map places the seat in the meantime, so no certification pass stops.
+  - **Keep operating and keep certifying:** The institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) places the seat in the meantime, so no certification pass stops.
   - **Fix the defect:** It places the seat by a dated amendment of the map. It has the usual response window and resolution window ([Subcore 12-C §5 Notice, Response, and Resolution](subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution), [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)), counted from the logged notice of the gap.
 - **What the institution cannot do:**
   - **Use the gap to stop a certification:** An unplaced certification seat is never a reason to pause, delay, or block a certification pass.

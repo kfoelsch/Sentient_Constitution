@@ -304,7 +304,7 @@ The institution class scales the depth of evidence, the independence of the revi
 - **Class L:** the same eight items, simplified, with simpler records and a longer default certification interval where [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) allows. The core of a Class L pass is the Institutional Charter against practice, the Role Map, the formation check statement, and the currency of the cited System certifications. No item may be omitted, and an item with nothing to find is stated in a line.
 - **Class P:** voluntary, as [§2.1 Who Is Certified](#21-who-is-certified) states.
 
-**A host in a joint professional practice.** Where an Institution is a host ([Subcore 6-A §5 advisory seat](subcore_06.010_constitutional_lanes.md#ci-46-seat-advisory) (*Practice License, Practice Clearance, and Joint Professional Practice*)), its certification also samples members' acts against the seats the host carries and reads the members' adoption notices against what the host does. A finding about one member's act is a finding about that member, and it reaches the host only where a seat the host carries failed.
+**A host in a joint professional practice.** Where an Institution is a host ([Subcore 6-A §6 advisory seat](subcore_06.010_constitutional_lanes.md#ci-46-seat-advisory) (*Practice License, Practice Clearance, and Joint Professional Practice*)), its certification also samples members' acts against the seats the host carries and reads the members' adoption notices against what the host does. A finding about one member's act is a finding about that member, and it reaches the host only where a seat the host carries failed.
 
 <a id="4-whole-institution-certification-evaluation"></a>
 

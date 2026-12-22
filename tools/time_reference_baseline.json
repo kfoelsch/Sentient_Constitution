@@ -131,11 +131,11 @@
       "snippet": "CI-6.215 §1 — routine controls attestation plus urgency-scaled incident notice when something breaks (violations, corruption, control failur"
     },
     {
-      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::08792d41cf8c",
-      "snippet": "Class A — the one-year ordinary maximum and its external-assurance condition are in [Subcore 6-A §3.5 Bounds Every Adopter Keeps], part of t"
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::319d6eee87a3",
+      "snippet": "Class A — the one-year ordinary maximum and its external-assurance condition are in [Subcore 6-A §4.5 Bounds Every Adopter Keeps], part of t"
     },
     {
-      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::7b244b9a34fe",
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::b2878df3926c",
       "snippet": "For Class C, one calendar year is a suggested ordinary maximum; for Class B, publish minimum and maximum terms; for Class A, the bound is se"
     },
     {
@@ -239,12 +239,12 @@
       "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
     },
     {
-      "key": "subcore_06.010_constitutional_lanes.md::duration::92277e26d6ee",
-      "snippet": "*In plain terms: every forum chamber is treated as at least Class C, and in a Class A body a rotating member ordinarily serves no more than "
+      "key": "subcore_06.010_constitutional_lanes.md::duration::32ddc9d2956a",
+      "snippet": "Forum chambers: for a forum chamber, one calendar year is treated as the ordinary maximum for a single rotating attachment spell unless the "
     },
     {
-      "key": "subcore_06.010_constitutional_lanes.md::duration::ad9621bf347a",
-      "snippet": "Forum chambers, rotating spells: for a forum chamber, one calendar year is treated as the ordinary maximum for a single rotating attachment "
+      "key": "subcore_06.010_constitutional_lanes.md::duration::6c6ed6303f7c",
+      "snippet": "*In plain terms: rotation limits apply to voting and deciding members rather than support staff; every forum chamber and public institution "
     },
     {
       "key": "subcore_10.020_standing_assessment.md::duration::0611efa5d411",

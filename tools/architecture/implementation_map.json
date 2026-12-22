@@ -702,7 +702,7 @@
     },
     {
       "file": "subcore_06.010_constitutional_lanes.md",
-      "heading": "1. Constitutional Lanes and Functional Separation",
+      "heading": "3. Seat Placement and Functional Separation",
       "owners": [
         "CI-6.205",
         "CI-20.205"
@@ -711,7 +711,7 @@
     },
     {
       "file": "subcore_06.010_constitutional_lanes.md",
-      "heading": "3. Composition of Delegated Binding Bodies",
+      "heading": "4. Composition of Delegated Binding Bodies",
       "owners": [
         "CJS-24.110",
         "CI-8.210"
@@ -720,7 +720,7 @@
     },
     {
       "file": "subcore_06.010_constitutional_lanes.md",
-      "heading": "4. Governance Continuity When Governance Bodies Are Compromised",
+      "heading": "5. Governance Continuity When Governance Bodies Are Compromised",
       "owners": [
         "CS-4.355"
       ],

@@ -21,16 +21,16 @@ class StructureDensityTests(unittest.TestCase):
         self.assertEqual(self.count("#### A\n\n" + run(MANY - 1)), 0)
 
     def test_fewer_provisions_with_many_items_flag(self) -> None:
-        self.assertEqual(self.count(run(5, 4)), 1)
-        self.assertEqual(self.count(run(5, 3)), 0)
-        self.assertEqual(self.count(run(4, 6)), 0)
+        self.assertEqual(self.count(run(4, 4)), 1)
+        self.assertEqual(self.count(run(4, 3)), 0)
+        self.assertEqual(self.count(run(3, 4)), 0)
 
     def test_groups_and_headings_break_the_run(self) -> None:
-        self.assertEqual(self.count(run(5) + "\n**Limits:**\n\n" + run(5)), 0)
-        self.assertEqual(self.count(run(5) + "\n#### B\n\n" + run(5)), 0)
+        self.assertEqual(self.count(run(4) + "\n**Limits:**\n\n" + run(4)), 0)
+        self.assertEqual(self.count(run(4) + "\n#### B\n\n" + run(4)), 0)
 
     def test_paragraph_inside_an_item_does_not_break_the_run(self) -> None:
-        self.assertEqual(self.count(run(4) + "\n  More text.\n" + run(4)), 1)
+        self.assertEqual(self.count(run(3) + "\n  More text.\n" + run(2)), 1)
 
     def test_skips_widgets_fences_marker_and_move_log(self) -> None:
         self.assertEqual(self.count("<details>\n" + run(9) + "</details>\n"), 0)
