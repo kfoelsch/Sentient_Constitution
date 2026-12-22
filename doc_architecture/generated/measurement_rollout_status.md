@@ -329,7 +329,7 @@ Approved progress: **337/337** terms pass tier audit.
 | Non-Compliance | approved | primary_only | independent | `definitions/interpretation_and_compliance.md` | yes | pass |
 | Non-Compliance Finding Profile | approved | primary_only | cluster_member | `definitions/forums_and_routing.md` | yes | pass |
 | Obstruction | approved | primary_only | cluster_member | `definitions/accountability_and_redress.md` | yes | pass |
-| Outcome-Resolution Source | approved | primary_only | cluster_member | `definitions/markets_incentives_innovation.md` | yes | pass |
+| Settlement Source | approved | primary_only | cluster_member | `definitions/markets_incentives_innovation.md` | yes | pass |
 | Participant Standing | approved | primary_only | cluster_member | `definitions/standing.md` | yes | pass |
 | Primary Role | approved | primary_only | cluster_member | `definitions/governance_architecture.md` | yes | pass |
 | Primary-Stakes Routing | approved | primary_only | cluster_member | `definitions/forums_and_routing.md` | yes | pass |

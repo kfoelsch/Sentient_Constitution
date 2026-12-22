@@ -435,7 +435,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - lower participation status; or
     - fewer benefits.
   - **Secondary failure:** pretextual neutrality or proxy features that replicate historical disadvantage contrary to [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and **Article VI-C** (*Nondiscrimination*).
-  - **Tertiary failure:** treating “we didn’t name a protected trait” as proof of nondiscrimination when [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable.
+  - **Tertiary failure:** treating “we didn’t name a protected trait” as proof of nondiscrimination when material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
 
@@ -744,7 +744,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - favoritism;
     - selective enforcement; or
     - hidden cost-shifting.
-  - **Tertiary failure:** treating a good-looking score, ranking, or average as proof of fairness when [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable.
+  - **Tertiary failure:** treating a good-looking score, ranking, or average as proof of fairness when material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
 

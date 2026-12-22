@@ -228,7 +228,7 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Operating Party | `definitions/materiality_and_scrutiny.md` | independent | cross-cutting | Oversight | 3.5 Oversight | — |
 | Operator | `definitions/systems_institutions_charters.md` | independent | cross-cutting | Continuity | 3.3 Continuity | — |
 | Ordinary Participation | `definitions/community_and_fairness.md` | independent | cross-cutting | Participation | 3.4 Participation | — |
-| Outcome-Resolution Source | `definitions/markets_incentives_innovation.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
+| Settlement Source | `definitions/markets_incentives_innovation.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
 | Oversight | `definitions/apex_oversight_leg.md` | tetrad_leg_head | Flourishing | Oversight | 3.5 Oversight | — |
 | Parent-System Relationship | `definitions/development_family_care.md` | cluster_member | cross-cutting | Participation | 3.4 Participation | — |
 | Participant Standing | `definitions/standing.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |

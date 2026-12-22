@@ -278,7 +278,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - participation.
   - **Tertiary failure:**
     - incentives that reward burden creation or maintenance contrary to [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment) and Chapter Two §19.1 (*Alignment Requirement*); or
-    - treating proxy necessity claims as dispositive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable.
+    - treating proxy necessity claims as dispositive where material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
 
@@ -448,7 +448,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - narrow Rights-Floor protections;
     - bypass the [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) requirements; or
     - weaken audit, contestability, or retrospective-review obligations.
-  - **Tertiary failure:** treating as dispositive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable:
+  - **Tertiary failure:** treating as dispositive where material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable:
     - throughput;
     - utilization; or
     - comparable proxy satisfaction.
@@ -529,7 +529,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
     - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); or
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
-  - **Tertiary failure:** proxy-driven measurement regimes offered as dispositive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable, or ignoring whether sentients can:
+  - **Tertiary failure:** proxy-driven measurement regimes offered as dispositive where material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable, or ignoring whether sentients can:
     - meaningfully participate in productive activity; and
     - derive wellbeing from it.
 

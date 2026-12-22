@@ -3353,9 +3353,9 @@
       "notes": ""
     },
     {
-      "term": "Outcome-Resolution Source",
+      "term": "Settlement Source",
       "canonical_file": "definitions/markets_incentives_innovation.md",
-      "anchor": "#outcome-resolution-source",
+      "anchor": "#settlement-source",
       "line_start": 470,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",

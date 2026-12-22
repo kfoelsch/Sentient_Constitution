@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-22T06:04:19+00:00",
+  "generated_at": "2026-12-22T08:35:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3030,17 +3030,17 @@
       ]
     },
     "definitions/capture_and_resistance.md": {
-      "total_lines": 443,
+      "total_lines": 458,
       "sections": [
-        {"header":"DEFINITIONS: CAPTURE AND RESISTANCE","level":1,"line_start":2,"line_end":443,"anchor":"#definitions-capture-and-resistance"},
+        {"header":"DEFINITIONS: CAPTURE AND RESISTANCE","level":1,"line_start":2,"line_end":458,"anchor":"#definitions-capture-and-resistance"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.A-I2 Duty to Resist","level":3,"line_start":27,"line_end":70,"anchor":"#duty-to-resist"},
-        {"header":"Def.A-I8 Subversion","level":3,"line_start":71,"line_end":132,"anchor":"#subversion"},
-        {"header":"Def.C-S10 Systemic Effects and Capture","level":3,"line_start":133,"line_end":443,"anchor":"#systemic-effects-and-capture-semi-independent"},
-        {"header":"Def.C-S10.1 Anti-Capture","level":4,"line_start":154,"line_end":239,"anchor":"#anti-capture"},
-        {"header":"Def.C-S10.2 System Capture","level":4,"line_start":240,"line_end":314,"anchor":"#system-capture"},
-        {"header":"Def.C-S10.3 Systemic","level":4,"line_start":315,"line_end":378,"anchor":"#systemic"},
-        {"header":"Def.C-S10.4 Systemic Materiality","level":4,"line_start":379,"line_end":443,"anchor":"#systemic-materiality"}
+        {"header":"Def.A-I2 Duty to Resist","level":3,"line_start":27,"line_end":74,"anchor":"#duty-to-resist"},
+        {"header":"Def.A-I8 Subversion","level":3,"line_start":75,"line_end":136,"anchor":"#subversion"},
+        {"header":"Def.C-S10 Systemic Effects and Capture","level":3,"line_start":137,"line_end":458,"anchor":"#systemic-effects-and-capture-semi-independent"},
+        {"header":"Def.C-S10.1 Anti-Capture","level":4,"line_start":158,"line_end":241,"anchor":"#anti-capture"},
+        {"header":"Def.C-S10.2 System Capture","level":4,"line_start":242,"line_end":329,"anchor":"#system-capture"},
+        {"header":"Def.C-S10.3 Systemic","level":4,"line_start":330,"line_end":393,"anchor":"#systemic"},
+        {"header":"Def.C-S10.4 Systemic Materiality","level":4,"line_start":394,"line_end":458,"anchor":"#systemic-materiality"}
       ]
     },
     "definitions/collective_choice_and_association.md": {
@@ -3319,7 +3319,7 @@
         {"header":"Def.A-S6.2 Event-Contract Market","level":4,"line_start":326,"line_end":377,"anchor":"#event-contract-market"},
         {"header":"Def.A-S6.3 Game of Chance","level":4,"line_start":378,"line_end":418,"anchor":"#game-of-chance"},
         {"header":"Def.A-S6.4 Insider Advantage","level":4,"line_start":419,"line_end":469,"anchor":"#insider-advantage"},
-        {"header":"Def.A-S6.5 Outcome-Resolution Source","level":4,"line_start":470,"line_end":519,"anchor":"#outcome-resolution-source"},
+        {"header":"Def.A-S6.5 Settlement Source","level":4,"line_start":470,"line_end":519,"anchor":"#settlement-source"},
         {"header":"Def.I-I9 Innovation Reward and Anti-Enclosure","level":3,"line_start":520,"line_end":609,"anchor":"#innovation-reward-and-anti-enclosure"},
         {"header":"Def.I-I12 Prior Art","level":3,"line_start":610,"line_end":654,"anchor":"#prior-art"},
         {"header":"Def.I-S1 Incentive Alignment, Proxy Integrity, and Contingent Settlement","level":3,"line_start":655,"line_end":1057,"anchor":"#incentive-alignment-proxy-integrity-and-contingent-settlement"},

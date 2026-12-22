@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **338** registry terms carry a source gloss.
+Coverage: **0** of **346** registry terms carry a source gloss.
 
 ## Start here
 
@@ -63,6 +63,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Burden-Reduction Duty | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) |
 | Business Creation | *(no plain-terms gloss in source)* | [Source](../../definitions/collective_choice_and_association.md#defp-s22-business-creation) |
 | Capability Requirement | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defo-i4-capability-requirement) |
+| Capacity Threshold | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) |
 | Cascading Failure | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) |
 | Cause Finding | *(no plain-terms gloss in source)* | [Source](../../definitions/reopening_and_review.md#defc-i5-cause-finding) |
 | Certification Condition | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i6-certification-condition) |
@@ -83,6 +84,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Collective Organization | *(no plain-terms gloss in source)* | [Source](../../definitions/collective_choice_and_association.md#defp-s23-collective-organization) |
 | Combatant / Non-Combatant Distinction | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa43-combatant--non-combatant-distinction) |
 | Commercial Compliance | *(no plain-terms gloss in source)* | [Source](../../definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) |
+| Communication Confidence | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo29-communication-confidence) |
 | Compelled Testimony | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defa-i1-compelled-testimony) |
 | Competency Bar | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa32-competency-bar) |
 | Competency Clearance | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa33-competency-clearance) |
@@ -139,6 +141,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Evaluation Completeness Constraint | *(no plain-terms gloss in source)* | [Source](../../definitions/transparency_and_audit.md#defo12-evaluation-completeness-constraint) |
 | Event-Contract Market | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) |
 | Evidence Preservation | *(no plain-terms gloss in source)* | [Source](../../definitions/transparency_and_audit.md#defo13-evidence-preservation) |
+| Exceptional Powers Oversight | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa47-exceptional-powers-oversight) |
 | Existential Risk | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s63-existential-risk) |
 | Expression | *(no plain-terms gloss in source)* | [Source](../../definitions/agency_consent_expression.md#defp42-expression) |
 | Fair Compensation | *(no plain-terms gloss in source)* | [Source](../../definitions/labor_and_economic_floor.md#defc13-fair-compensation) |
@@ -148,6 +151,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Force Majeure | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s110-force-majeure) |
 | Foreseeability | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo22-foreseeability) |
 | Formation Check | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s111-formation-check) |
+| Forum Authority Assignment | *(no plain-terms gloss in source)* | [Source](../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) |
 | Forum Case Record | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa25-forum-case-record) |
 | Forum Family, Constitutional | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa26-forum-family-constitutional) |
 | Forum Family, Environment | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa27-forum-family-environment) |
@@ -164,6 +168,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Funding Cycle | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) |
 | Game of Chance | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defa-s63-game-of-chance) |
 | Gated Pathway | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa35-gated-pathway) |
+| Gatekeeper Check | *(no plain-terms gloss in source)* | [Source](../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) |
 | Go-Live | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i18-go-live) |
 | Good Faith | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defa-i4-good-faith) |
 | Governance | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s43-governance) |
@@ -199,6 +204,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Institutional Development | *(no plain-terms gloss in source)* | [Source](../../definitions/stewardship_and_trust.md#defc32-institutional-development) |
 | Intake Target | *(no plain-terms gloss in source)* | [Source](../../definitions/timing_and_urgency.md#defc-i24-intake-target) |
 | Integrity Trigger | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s45-integrity-trigger) |
+| Inter-Adopter Standard | *(no plain-terms gloss in source)* | [Source](../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) |
 | Interested Party | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s46-interested-party) |
 | Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) |
 | Interim Hold | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s113-interim-hold) |
@@ -209,6 +215,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Language, Culture, and Heritage | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage) |
 | Lead Forum | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defc-i26-lead-forum) |
 | Leisure and Rest | *(no plain-terms gloss in source)* | [Source](../../definitions/labor_and_economic_floor.md#defc14-leisure-and-rest) |
+| Level of Trust | *(no plain-terms gloss in source)* | [Source](../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust) |
 | Lifespan Equivalent Unit (LEQU) | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) |
 | Likeness and Documentary Depiction Interface | *(no plain-terms gloss in source)* | [Source](../../definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) |
 | Major Influencer | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s47-major-influencer) |
@@ -252,7 +259,6 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Operating Party | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defo-i7-operating-party) |
 | Operator | *(no plain-terms gloss in source)* | [Source](../../definitions/systems_institutions_charters.md#defc-i31-operator) |
 | Ordinary Participation | *(no plain-terms gloss in source)* | [Source](../../definitions/community_and_fairness.md#defp-i10-ordinary-participation) |
-| Outcome-Resolution Source | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defa-s65-outcome-resolution-source) |
 | Parent-System Relationship | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp-s45-parent-system-relationship) |
 | Participant Standing | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa38-participant-standing) |
 | Personhood | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp-i11-personhood) |
@@ -315,6 +321,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Sentience Status Adjudication | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) |
 | Sentience-Status Adjudication Record | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record) |
 | Sentient | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp17-sentient) |
+| Settlement Source | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defa-s65-settlement-source) |
 | Shared-System Capacity | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-s25-shared-system-capacity) |
 | Short-Horizon Governance Failure | *(no plain-terms gloss in source)* | [Source](../../definitions/stewardship_and_trust.md#defc35-short-horizon-governance-failure) |
 | Single Catastrophic Incident | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa39-single-catastrophic-incident) |
@@ -371,3 +378,4 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Voluntary Discontinuation | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i43-voluntary-discontinuation) |
 | Weapons of Mass Harm | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa46-weapons-of-mass-harm) |
 | Wellbeing | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s69-wellbeing) |
+| Youth Seat | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp34-youth-seat) |

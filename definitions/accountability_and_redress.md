@@ -1454,7 +1454,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
     A timely-resolution label or deadline that has no real effect in the situation being evaluated is also non-compliant.
   - **Secondary failure:** Forum shopping or splitting records to prolong resolution; or efficiency claims used to skip verification, individual attribution, or appeal rights.
-  - **Tertiary failure:** Treating a met pipeline target or deadline as decisive when [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable, or delaying repair after notice when correction was feasible.
+  - **Tertiary failure:** Treating a met pipeline target or deadline as decisive when material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable, or delaying repair after notice when correction was feasible.
 
 ---
 

@@ -1245,7 +1245,7 @@ Incentive structures for such systems must not:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Outcome-Resolution Source](definitions/markets_incentives_innovation.md#defa-s65-outcome-resolution-source) (Chapter Three definition).
+- Downstream: [Settlement Source](definitions/markets_incentives_innovation.md#defa-s65-settlement-source) (Chapter Three (*Foundational Definitions*) definition).
 - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability).
 </details>
 
@@ -1253,7 +1253,7 @@ Incentive structures for such systems must not:
 
 *In plain terms: whoever decides whether the bet paid out cannot be captured.*
 
-**Outcome-resolution sources** (defined in [Chapter Three](definitions/markets_incentives_innovation.md#defa-s65-outcome-resolution-source)):
+**Settlement sources** (defined in [Chapter Three Foundational Definitions](definitions/markets_incentives_innovation.md#defa-s65-settlement-source)):
 
 - **What they are:** the actors, processes, data feeds, or authorities — such as official results, certified measurements, designated committees, or documented third-party feeds — that decide whether and how a contingent claim settles.
 - **What must hold:** authorization, design, and operation keep them independent, contestable, and resistant to capture where materially relevant.
@@ -1309,7 +1309,7 @@ This subsection sets out why market signals are not constitutional proof:
 Authorization, design, and operation must do four things:
 
 - **Limit the events that can be staked on:** apply [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) to each underlying event the system permits, so that no permitted event rewards unlawful harm or distorts fiduciary, public, or rights-relevant decisions.
-- **Control how outcomes are resolved:** write down the resolution procedure and name every outcome-resolution source it relies on. Require:
+- **Control how outcomes are resolved:** write down the resolution procedure and name every settlement source it relies on. Require:
   - independence from parties with a material stake;
   - more than one source where feasible; and
   - dispute pathways that stay open to challenge.

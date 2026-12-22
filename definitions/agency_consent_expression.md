@@ -446,7 +446,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation); or
     - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in)
     without justified exception under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
-  - **Tertiary failure:** treating proxy satisfaction as dispositive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable.
+  - **Tertiary failure:** treating proxy satisfaction as dispositive where material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
 
