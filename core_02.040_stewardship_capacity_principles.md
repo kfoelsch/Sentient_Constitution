@@ -1372,7 +1372,7 @@ flowchart TB
   - [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
 - Downstream:
   - [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)(*no single point of sentient-level failure*);
-  - [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*);
+  - [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*);
   - [CI-20.205 §1](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement) (*Shared Staffing and Competency Requirement*);
   - [CS-20.305 §10](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-10-competency-succession-inspectable-action-and-oversight-effectiveness) (*Competency, Succession, Inspectable Action, and Oversight Effectiveness*).
 </details>
@@ -1416,7 +1416,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Shared Staffing and Competency Requirement](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement)
-- [Class-Scaled Lane Staffing and Competency Redundancy](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy)
+- [Class-Scaled Seat Staffing and Competency Redundancy](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy)
 - [Competency, Succession, Inspectable Action, and Oversight Effectiveness](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-10-competency-succession-inspectable-action-and-oversight-effectiveness)
 
 </details>

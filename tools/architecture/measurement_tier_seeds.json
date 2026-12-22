@@ -1158,6 +1158,11 @@
       "tier_depth": "primary_only",
       "status": "approved"
     },
+    "Temporary Continuity Authority": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
     "Stakeholder Weight": {
       "ch00_category": "3.4 Participation",
       "tier_depth": "primary_only",
@@ -1690,6 +1695,46 @@
     },
     "Promptly": {
       "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Capacity Threshold": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Communication Confidence": {
+      "ch00_category": "3.5 Oversight",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Exceptional Powers Oversight": {
+      "ch00_category": "3.6 Accountability",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Forum Authority Assignment": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Gatekeeper Check": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Inter-Adopter Standard": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Level of Trust": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Youth Seat": {
+      "ch00_category": "3.4 Participation",
       "tier_depth": "primary_only",
       "status": "approved"
     }

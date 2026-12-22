@@ -67,16 +67,16 @@ Full router: [corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md](.
 | CJS-R11B | Emergency adjudication | [**CF-16.460**](../../corpus_forum/cf_16.460_emergency_adjudication.md) |
 | CJS-R12 | Standard forum records, forms, and evidence artifacts | [**CF-16.465**](../../corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md) |
 | CJS-R13 | Forum staffing, shared administration, structural review, structural records | [**CF-16.470**](../../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md) |
-| CJS-R14 | Institutional functional lanes and non-delegable splits | [**CI-6.205**](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) |
+| CJS-R14 | Institutional functional separation and non-delegable splits | [**CI-6.205**](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) |
 | CJS-R15 | Contest-integrity monitoring (contest-pathway integrity, not merits) | [**CI-6.215 §3**](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) |
 | CJS-R16 | Cross-institution coordination, deadlock, and escalation | [**CI-16.210**](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) |
 | CJS-R17 | Cross-implementation trust integrity (joint operation model) | **CJS-24.110 §3 — Cross-implementation trust integrity** |
-| CJS-R18 | Class-scaled lane staffing and competency redundancy for materially binding stewardship | [**CI-6.205**](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md), **CI-20.205**, **CI-4.215**, **CI-16.210** |
+| CJS-R18 | Class-scaled seat staffing and competency redundancy for materially binding stewardship | [**CI-6.205**](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md), **CI-20.205**, **CI-4.215**, **CI-16.210** |
 | CJS-R19 | integrity assurance and resilience operations | **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) |
 | CJS-R20 | Remedy parity and lock-to-remedy capacity | [**CI-19.210**](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) |
 | CJS-R21 | Capacity-failure routing | [**CF-16.415**](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) |
-| CJS-R22 | Standing-Record custody, opening authority, and separation of duties | [**CI-6.205**](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) (*CI-6.205 §2 published lane map; CI-6.205 §6 System Charter or Institutional Charter field — Standing-Record custody*) |
-| CJS-R23 | Seat types, local role maps, and wrong-seat routing | [**CI-20.205**](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) (*Subcore 6-A §5 seat catalog — the nine seat types, their operational boundaries, and the wrong-seat rule; CI-20.205 §5 role maps instantiate them*) |
+| CJS-R22 | Standing-Record custody, opening authority, and separation of duties | [**CI-6.205**](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) (*CI-6.205 §2 published seat placement; CI-6.205 §6 System Charter or Institutional Charter field — Standing-Record custody*) |
+| CJS-R23 | Seat types, local role maps, and wrong-seat routing | [**CI-20.205**](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) (*Subcore 6-A §6 seat catalog — the nine seat types, their operational boundaries, and the wrong-seat rule; CI-20.205 §5 role maps instantiate them*) |
 
 ## Chapter Four articles
 

@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-18T01:39:47+00:00
+Generated: 2026-12-22T14:40:30+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **337/337** terms pass tier audit.
+Approved progress: **346/346** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -50,6 +50,7 @@ Approved progress: **337/337** terms pass tier audit.
 | Adoption Transition Record | approved | primary_only | independent | `definitions/adoption_and_transition.md` | yes | pass |
 | Anti-Capture | approved | primary_only | cluster_member | `definitions/capture_and_resistance.md` | yes | pass |
 | Asset Remediation | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
+| Capacity Threshold | approved | primary_only | independent | `definitions/efficiency_capacity_dependency.md` | yes | pass |
 | Cascading Failure | approved | primary_secondary | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Cause Finding | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Certification Condition | approved | primary_only | independent | `definitions/system_certification.md` | yes | pass |
@@ -75,9 +76,11 @@ Approved progress: **337/337** terms pass tier audit.
 | Emergency Pre-Deliberation Action (Binding Collective Choice) | approved | primary_only | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Essential-Environment Non-Commodification | approved | primary_only | independent | `definitions/living_conditions_and_belonging.md` | yes | pass |
 | Existential Risk | approved | primary_only | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
+| Forum Authority Assignment | approved | primary_only | cluster_member | `definitions/inter_adopter_relations.md` | yes | pass |
 | Fresh Review | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Full Certification | approved | primary_only | independent | `definitions/system_certification.md` | yes | pass |
 | Funding Cycle | approved | primary_only | independent | `definitions/efficiency_capacity_dependency.md` | yes | pass |
+| Gatekeeper Check | approved | primary_only | cluster_member | `definitions/inter_adopter_relations.md` | yes | pass |
 | Go-Live | approved | primary_only | independent | `definitions/system_certification.md` | yes | pass |
 | Governance Violation | approved | primary_only | independent | `definitions/standing.md` | yes | pass |
 | Indigenous Continuity | approved | primary_only | cluster_member | `definitions/living_conditions_and_belonging.md` | yes | pass |
@@ -89,10 +92,12 @@ Approved progress: **337/337** terms pass tier audit.
 | Institutional Data Types and Handling | approved | primary_only | independent | `definitions/institutional_certification.md` | yes | pass |
 | Institutional Development | approved | primary_secondary | cluster_member | `definitions/stewardship_and_trust.md` | yes | pass |
 | Intake Target | approved | primary_only | independent | `definitions/timing_and_urgency.md` | yes | pass |
+| Inter-Adopter Standard | approved | primary_only | cluster_member | `definitions/inter_adopter_relations.md` | yes | pass |
 | Intergenerational Responsibility | approved | primary_only | cluster_member | `definitions/ecology_and_sustainability.md` | yes | pass |
 | Interim Protection | approved | primary_only | independent | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Language, Culture, and Heritage | approved | primary_only | cluster_member | `definitions/living_conditions_and_belonging.md` | yes | pass |
 | Lead Forum | approved | primary_only | independent | `definitions/forums_and_routing.md` | yes | pass |
+| Level of Trust | approved | primary_only | cluster_member | `definitions/inter_adopter_relations.md` | yes | pass |
 | Materiality Tier | approved | primary_only | independent | `definitions/materiality_and_scrutiny.md` | yes | pass |
 | New Material Authority | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Notification Urgency | approved | primary_only | independent | `definitions/timing_and_urgency.md` | yes | pass |
@@ -132,6 +137,7 @@ Approved progress: **337/337** terms pass tier audit.
 | Systemic | approved | primary_only | cluster_member | `definitions/capture_and_resistance.md` | yes | pass |
 | Systemic Lock-In | approved | primary_only | cluster_member | `definitions/systems_institutions_charters.md` | yes | pass |
 | Systemic Materiality | approved | primary_only | cluster_member | `definitions/capture_and_resistance.md` | yes | pass |
+| Temporary Continuity Authority | approved | primary_only | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Tier Window | approved | primary_only | independent | `definitions/timing_and_urgency.md` | yes | pass |
 | Urgent Protection | approved | primary_only | independent | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Voluntary Discontinuation | approved | primary_only | independent | `definitions/system_certification.md` | yes | pass |
@@ -201,6 +207,7 @@ Approved progress: **337/337** terms pass tier audit.
 | Surveillance Boundary | approved | primary_secondary | cluster_member | `definitions/privacy_and_information.md` | yes | pass |
 | System Creation | approved | primary_only | cluster_member | `definitions/collective_choice_and_association.md` | yes | pass |
 | Volitional Integrity | approved | primary_only | cluster_member | `definitions/agency_consent_expression.md` | yes | pass |
+| Youth Seat | approved | primary_only | cluster_member | `definitions/development_family_care.md` | yes | pass |
 
 ## 3.5 Oversight
 
@@ -213,6 +220,7 @@ Approved progress: **337/337** terms pass tier audit.
 | Authority Stack and Internal Hierarchy | approved | primary_only | cluster_member | `definitions/corpus_and_authority.md` | yes | pass |
 | Capability Requirement | approved | primary_only | independent | `definitions/materiality_and_scrutiny.md` | yes | pass |
 | Classification-Scaled Governance | approved | primary_only | independent | `definitions/materiality_and_scrutiny.md` | yes | pass |
+| Communication Confidence | approved | primary_only | cluster_member | `definitions/truth_and_publication.md` | yes | pass |
 | Corpus | approved | primary_only | cluster_member | `definitions/corpus_and_authority.md` | yes | pass |
 | Domain-Specific Materiality | approved | primary_secondary | cluster_member | `definitions/materiality_and_scrutiny.md` | yes | pass |
 | Epistemic Integrity | approved | full | cluster_member | `definitions/truth_and_publication.md` | yes | pass |
@@ -282,6 +290,7 @@ Approved progress: **337/337** terms pass tier audit.
 | Enforcement Record | approved | primary_only | cluster_member | `definitions/accountability_and_redress.md` | yes | pass |
 | Essential Record | approved | primary_only | cluster_member | `definitions/forums_and_routing.md` | yes | pass |
 | Event-Contract Market | approved | primary_only | cluster_member | `definitions/markets_incentives_innovation.md` | yes | pass |
+| Exceptional Powers Oversight | approved | primary_only | cluster_member | `definitions/force_and_coercion.md` | yes | pass |
 | Feasibility | approved | primary_only | independent | `definitions/harm_and_proportionality.md` | yes | pass |
 | Force Majeure | approved | primary_only | cluster_member | `definitions/accountability_and_redress.md` | yes | pass |
 | Formation Check | approved | primary_only | cluster_member | `definitions/accountability_and_redress.md` | yes | pass |
@@ -329,7 +338,6 @@ Approved progress: **337/337** terms pass tier audit.
 | Non-Compliance | approved | primary_only | independent | `definitions/interpretation_and_compliance.md` | yes | pass |
 | Non-Compliance Finding Profile | approved | primary_only | cluster_member | `definitions/forums_and_routing.md` | yes | pass |
 | Obstruction | approved | primary_only | cluster_member | `definitions/accountability_and_redress.md` | yes | pass |
-| Settlement Source | approved | primary_only | cluster_member | `definitions/markets_incentives_innovation.md` | yes | pass |
 | Participant Standing | approved | primary_only | cluster_member | `definitions/standing.md` | yes | pass |
 | Primary Role | approved | primary_only | cluster_member | `definitions/governance_architecture.md` | yes | pass |
 | Primary-Stakes Routing | approved | primary_only | cluster_member | `definitions/forums_and_routing.md` | yes | pass |
@@ -348,6 +356,7 @@ Approved progress: **337/337** terms pass tier audit.
 | Remedy System | approved | primary_only | cluster_member | `definitions/accountability_and_redress.md` | yes | pass |
 | Restorative Justice | approved | primary_only | cluster_member | `definitions/accountability_and_redress.md` | yes | pass |
 | Review Case | approved | primary_only | cluster_member | `definitions/forums_and_routing.md` | yes | pass |
+| Settlement Source | approved | primary_only | cluster_member | `definitions/markets_incentives_innovation.md` | yes | pass |
 | Single Catastrophic Incident | approved | primary_only | cluster_member | `definitions/standing.md` | yes | pass |
 | Standardization | approved | primary_secondary | cluster_member | `definitions/governance_architecture.md` | yes | pass |
 | Standing Effect | approved | primary_only | cluster_member | `definitions/standing.md` | yes | pass |

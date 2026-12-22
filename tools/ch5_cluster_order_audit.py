@@ -124,7 +124,8 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                     'Def.C-S5.2 Emergency and Contingency',
                                                     'Def.C-S5.3 Emergency Pre-Deliberation Action (Binding '
                                                     'Collective Choice)',
-                                                    'Def.C-S5.4 Stakeholder Emergency and Contingency'],
+                                                    'Def.C-S5.4 Stakeholder Emergency and Contingency',
+                                                    'Def.C-S5.5 Temporary Continuity Authority'],
  '### Def.C-S6 Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing': ['Def.C-S6.1 '
                                                                                                                                                    'Cascading '
                                                                                                                                                    'Failure',

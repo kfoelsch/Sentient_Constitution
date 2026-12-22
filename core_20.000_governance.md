@@ -598,12 +598,12 @@ Adopters must maintain documented, auditable, and challengeable role definitions
 - set participation terms; or
 - release evidence.
 
-The seat types and boundaries are fixed in [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
+The seat types and boundaries are fixed in [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
 
-Staffing and backup scale with the class of the system, through class-scaled lane staffing and competency-redundancy interlocks:
+Staffing and backup scale with the class of the system, through class-scaled seat staffing and competency-redundancy interlocks:
 
-- **What they combine:** the system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, with the lane design under **[CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); and
-- **Where they are applied:** through **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*) and its routed owner hooks.
+- **What they combine:** the system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, with the seat design under **[CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); and
+- **Where they are applied:** through **CJS-24.110 §4** (*Class-Scaled Seat Staffing and Competency Redundancy*) and its routed owner hooks.
 
 <a id="72-development-pathways-and-incentives"></a>
 

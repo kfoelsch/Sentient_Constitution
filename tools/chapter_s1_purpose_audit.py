@@ -111,7 +111,16 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--write-baseline", action="store_true", help="Remove resolved legacy findings")
+    parser.add_argument("--ignore-baseline", action="store_true", help="Report every finding, ignoring the baseline")
     return parser.parse_args()
+
+
+def _is_heading_finding(finding: Finding) -> bool:
+    return (
+        finding.message == "no `### 1.` section"
+        or finding.message.startswith("first numbered section is not §1:")
+        or finding.message.startswith("§1 heading is not ")
+    )
 
 
 def main() -> int:
@@ -120,6 +129,15 @@ def main() -> int:
     scope = binding_corpus_scope(root)
     continuations = subcore_continuation_files(root)
     findings = [f for rel in scope for f in scan_file(root, rel, continuations)]
+    if args.ignore_baseline:
+        if not findings:
+            leads = sum(in_scope(rel, continuations) for rel in scope)
+            print(f"PASS: {RULE} — checked {leads} chapter leads and subcores across {len(scope)} files (0 findings).")
+            return 0
+        print(f"FAIL: {RULE} — {len(findings)} finding(s) (baseline ignored).")
+        for f in findings:
+            print(f"  {f.file}:{f.line}: {RULE}: {f.message}")
+        return 1
     seen = Counter()
     keyed = [(audit_baseline.make_key(f.file, f.message, seen), f.message, f) for f in findings]
     new, stale = audit_baseline.split(root, BASELINE, keyed)
@@ -128,8 +146,14 @@ def main() -> int:
         stale = []
     if not new and not stale:
         leads = sum(in_scope(rel, continuations) for rel in scope)
+        heading_gaps = [f.file for f in findings if _is_heading_finding(f)]
+        gap_note = (
+            f"; {len(heading_gaps)} missing/non-standard §1 heading(s): {', '.join(heading_gaps)}"
+            if heading_gaps
+            else ""
+        )
         print(f"PASS: {RULE} — checked {leads} chapter leads and subcores "
-              f"across {len(scope)} files ({len(findings)} legacy findings).")
+              f"across {len(scope)} files ({len(findings)} legacy findings{gap_note}).")
         return 0
     print(f"FAIL: {RULE} — {len(new)} new finding(s), {len(stale)} stale baseline entry(ies).")
     for f in new:

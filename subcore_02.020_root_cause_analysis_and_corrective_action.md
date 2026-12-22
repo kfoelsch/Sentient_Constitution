@@ -189,7 +189,7 @@ A conflicted sentient may still give evidence and help reconstruct events.
 
 - **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;
 - **Failed correction:** an earlier internal analysis of the same problem was followed by recurrence or a failed correction;
-- **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation);
+- **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation);
 - **No one unconflicted inside:** no unconflicted lead is available within the Operating Party;
 - **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted; or
 - **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws the analysis by lot in its published sample of at least one in ten of the other Class P and L analyses opened per year. So that every analysis can be drawn, the Operating Party notifies the office when it opens one, before it names a lead.

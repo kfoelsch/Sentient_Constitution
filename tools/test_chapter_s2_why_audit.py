@@ -40,6 +40,17 @@ class ChapterS2WhyTests(unittest.TestCase):
         text += "\n**Grounded in:**\n\n- y\n"
         self.assertEqual(len(scan_text("x.md", text)), 1)
 
+    def test_flags_section_2_without_preceding_section_1(self) -> None:
+        text = GOOD.replace("### 1. Purpose, Role, and Scope\n\nText.\n\n", "")
+        self.assertIn("preceding `### 1.`", scan_text("x.md", text)[0].message)
+
+    def test_ignores_details_widgets(self) -> None:
+        text = GOOD.replace(
+            "**Grounded in:**\n\n- Chapter Two principles: [§1](a.md#1-x);",
+            "<details>\n**Grounded in:**\n\n- Chapter Two principles: [§1](a.md#1-x);\n</details>",
+        )
+        self.assertIn("no `**Grounded in:**` label", scan_text("x.md", text)[0].message)
+
     def test_scope(self) -> None:
         self.assertTrue(in_scope("core_05.000_x.md"))
         self.assertTrue(in_scope("subcore_03.010_x.md"))

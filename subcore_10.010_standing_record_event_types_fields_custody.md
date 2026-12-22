@@ -268,7 +268,7 @@ A System Charter or Institutional Charter that leaves a required record seat or 
 For Standing Records, this section adds:
 
 - **Who may not act:** While a required seat is vacant and the System Charter or Institutional Charter names no valid replacement, no one may perform that seat's function, except by the route in the next provision.
-- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), as [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) provides, and the lane map does not stand in. Each Standing Record stays whole with one custodian.
+- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), as [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) provides. Each Standing Record stays whole with one custodian.
 - **Standing Records already held:**
   - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's Material Control Line moves to the Backup Record Custodian with its full trail.
   - Until then that office holds it read-only, enters no version, and gives the Backup Record Custodian a complete copy with its full trail at once.
@@ -312,7 +312,7 @@ On such a Standing Record:
       - **Verify seat:** Any independent body with published authority to rely on the Standing Record (the verifying authority).
       - **Entry and custody:** A separate record custodian enters and holds the Standing Record.
     - **Contest and fallback:**
-      - **If someone contests it:** The contest goes to the challenge lane or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
+      - **If someone contests it:** The contest goes to the Contest Seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
       - **No relying body available:** Where no such relying body is available, the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
     - **Example:**
       - **Example, a retired plumber:** A retired plumber who has repaired neighbors' pipes unpaid for years, with no group behind them, can ask a **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority to open a Standing Record:
@@ -329,7 +329,7 @@ On such a Standing Record:
     - **The group's own log:** The sentient who kept it is the recorder and a witness under [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
   - the relying body's record custodian enters and holds what a separate verifying authority has verified:
     - **Who may not hold either seat:** Neither the record custodian nor the verifying authority may be a claimant or in a claimant's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
-    - **One body, two seats:** The same relying body may host both seats under a published lane map with auditable, contestable independence safeguards.
+    - **One body, two seats:** The same relying body may host both seats under a published Charter Role Map with auditable, contestable independence safeguards.
     - **Never the same one:** No authority, custodian, or sentient may perform both duties on the same Standing Record.
 - **Groups and violations:**
   - a group's own status does not condition a member's claim:
@@ -345,7 +345,7 @@ On such a Standing Record:
         - **The sentient on the video:** They are the subject. They are told when a Standing Record opens, and they may not fill any seat ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **The seats:**
         - **Verify seat:** An independent body with published authority to rely on the Standing Record, such as a local licensing or safety body, or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary). The sentient who filmed and the bar's owner are excluded from it if either is a claimant or in a claimant's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
-        - **Entry, custody, and contest:** A separate record custodian enters and holds the Standing Record, and a contest goes to the challenge lane or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not back to the verifying body.
+        - **Entry, custody, and contest:** A separate record custodian enters and holds the Standing Record, and a contest goes to the Contest Seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not back to the verifying body.
 - **Gatekeeping:**
   - a bar or process that requires verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) arbitrary-gatekeeping pattern, not separation of duties.
 

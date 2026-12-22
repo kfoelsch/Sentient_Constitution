@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T01:39:47+00:00",
+  "generated_at": "2026-12-22T14:39:20+00:00",
   "source": "ai_corpus/indexes/definition_registry.json",
   "overrides": "tools/architecture/hierarchy_overrides.json",
-  "entry_count": 339,
+  "entry_count": 348,
   "entries": [
     {
       "term": "Abstract Strictness",
@@ -84,7 +84,7 @@
       "term": "Adoption Transition",
       "canonical_file": "definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition",
-      "line_start": 102,
+      "line_start": 110,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -99,7 +99,7 @@
       "term": "Adoption Transition Gate",
       "canonical_file": "definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition-gate",
-      "line_start": 234,
+      "line_start": 258,
       "definition_class": "independent",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -114,7 +114,7 @@
       "term": "Adoption Transition Gate Criteria",
       "canonical_file": "definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition-gate-criteria",
-      "line_start": 301,
+      "line_start": 327,
       "definition_class": "independent",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -129,7 +129,7 @@
       "term": "Adoption Transition Record",
       "canonical_file": "definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition-record",
-      "line_start": 161,
+      "line_start": 176,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -190,7 +190,7 @@
       "term": "Anti-Capture",
       "canonical_file": "definitions/capture_and_resistance.md",
       "anchor": "#anti-capture",
-      "line_start": 154,
+      "line_start": 158,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -361,7 +361,7 @@
       "term": "Avoidable Burden",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#avoidable-burden",
-      "line_start": 152,
+      "line_start": 194,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -377,7 +377,7 @@
       "term": "Best-Interest Standard",
       "canonical_file": "definitions/development_family_care.md",
       "anchor": "#best-interest-standard-constitutional",
-      "line_start": 475,
+      "line_start": 476,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -439,7 +439,7 @@
       "term": "Burden-Reduction Duty",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#burden-reduction-duty-constitutional",
-      "line_start": 247,
+      "line_start": 289,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -482,17 +482,30 @@
       "notes": ""
     },
     {
-      "term": "Cascading Failure",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
-      "anchor": "#cascading-failure",
-      "line_start": 442,
-      "definition_class": "semi_independent",
+      "term": "Capacity Threshold",
+      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "anchor": "#capacity-threshold",
+      "line_start": 118,
+      "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
-      "aim_role": "cluster_member",
+      "aim_role": "independent",
       "ch00_measurement": [
         "3.3 Continuity"
       ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
+      "term": "Cascading Failure",
+      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "anchor": "#cascading-failure",
+      "line_start": 510,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "cross-leg",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -786,6 +799,21 @@
       "notes": ""
     },
     {
+      "term": "Communication Confidence",
+      "canonical_file": "definitions/truth_and_publication.md",
+      "anchor": "#communication-confidence",
+      "line_start": 578,
+      "definition_class": "dependent_cluster",
+      "tetrad_leg": "Oversight",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [
+        "3.5 Oversight"
+      ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
       "term": "Compelled Testimony",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#compelled-testimony",
@@ -835,7 +863,7 @@
       "term": "Consent",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#consent-constitutional",
-      "line_start": 224,
+      "line_start": 228,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -850,7 +878,7 @@
       "term": "Consent, Sexual",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#consent-sexual",
-      "line_start": 288,
+      "line_start": 292,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -987,7 +1015,7 @@
       "term": "Constitutional Efficiency",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#constitutional-efficiency",
-      "line_start": 326,
+      "line_start": 368,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -1002,14 +1030,12 @@
       "term": "Constitutional Emergency and Contingency",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#constitutional-emergency-and-contingency",
-      "line_start": 161,
+      "line_start": 162,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.3 Continuity"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -1189,7 +1215,7 @@
       "term": "Cross-System Extraction",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#cross-system-extraction",
-      "line_start": 598,
+      "line_start": 640,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -1236,7 +1262,7 @@
       "term": "Dependency",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#dependency",
-      "line_start": 670,
+      "line_start": 712,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "Continuity",
@@ -1281,7 +1307,7 @@
       "term": "Developing Sentient",
       "canonical_file": "definitions/development_family_care.md",
       "anchor": "#developing-sentient-constitutional",
-      "line_start": 532,
+      "line_start": 533,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -1450,7 +1476,7 @@
       "term": "Educational Agency",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#educational-agency",
-      "line_start": 500,
+      "line_start": 504,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -1480,14 +1506,12 @@
       "term": "Emergency and Contingency",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#emergency-and-contingency-constitutional",
-      "line_start": 221,
+      "line_start": 222,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.3 Continuity"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -1495,14 +1519,12 @@
       "term": "Emergency Pre-Deliberation Action (Binding Collective Choice)",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#emergency-pre-deliberation-action-binding-collective-choice",
-      "line_start": 284,
+      "line_start": 285,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.3 Continuity"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -1526,9 +1548,9 @@
       "term": "Environmental Preconditions",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#environmental-preconditions-constitutional",
-      "line_start": 500,
+      "line_start": 568,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
       "ch00_measurement": [
@@ -1542,7 +1564,7 @@
       "term": "Epistemic Integrity",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#epistemic-integrity",
-      "line_start": 230,
+      "line_start": 231,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "Flourishing",
@@ -1631,17 +1653,31 @@
       "notes": ""
     },
     {
-      "term": "Existential Risk",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
-      "anchor": "#existential-risk",
-      "line_start": 565,
-      "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "term": "Exceptional Powers Oversight",
+      "canonical_file": "definitions/force_and_coercion.md",
+      "anchor": "#exceptional-powers-oversight",
+      "line_start": 548,
+      "definition_class": "dependent_cluster",
+      "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
       "ch00_measurement": [
-        "3.3 Continuity"
+        "3.6 Accountability",
+        "3.7 Timeliness"
       ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
+      "term": "Existential Risk",
+      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "anchor": "#existential-risk",
+      "line_start": 633,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "cross-leg",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -1649,7 +1685,7 @@
       "term": "Expression",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#expression-constitutional",
-      "line_start": 566,
+      "line_start": 576,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -1742,7 +1778,7 @@
       "term": "Foreseeability",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#foreseeability-diligence",
-      "line_start": 289,
+      "line_start": 290,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -1765,6 +1801,21 @@
       "ch00_measurement": [
         "3.6 Accountability",
         "3.7 Timeliness"
+      ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
+      "term": "Forum Authority Assignment",
+      "canonical_file": "definitions/inter_adopter_relations.md",
+      "anchor": "#forum-authority-assignment",
+      "line_start": 55,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "Continuity",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [
+        "3.3 Continuity"
       ],
       "cluster_id": null,
       "notes": ""
@@ -1976,7 +2027,7 @@
       "term": "Funding Cycle",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#funding-cycle",
-      "line_start": 28,
+      "line_start": 29,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -2016,6 +2067,21 @@
         "3.6 Accountability"
       ],
       "cluster_id": "Def.A3 Standing State, Contribution, and Violation",
+      "notes": ""
+    },
+    {
+      "term": "Gatekeeper Check",
+      "canonical_file": "definitions/inter_adopter_relations.md",
+      "anchor": "#gatekeeper-check",
+      "line_start": 118,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "Continuity",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [
+        "3.3 Continuity"
+      ],
+      "cluster_id": null,
       "notes": ""
     },
     {
@@ -2084,7 +2150,7 @@
       "term": "Graduated Capability",
       "canonical_file": "definitions/development_family_care.md",
       "anchor": "#graduated-capability-constitutional",
-      "line_start": 586,
+      "line_start": 587,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -2115,7 +2181,7 @@
       "term": "Hard Content",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#hard-content",
-      "line_start": 667,
+      "line_start": 677,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -2176,7 +2242,7 @@
       "term": "High-Impact and Systemic Harm Publication Constraint",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#high-impact-and-systemic-harm-publication-constraint",
-      "line_start": 347,
+      "line_start": 348,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -2554,6 +2620,21 @@
       "notes": ""
     },
     {
+      "term": "Inter-Adopter Standard",
+      "canonical_file": "definitions/inter_adopter_relations.md",
+      "anchor": "#inter-adopter-standard",
+      "line_start": 181,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "Continuity",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [
+        "3.3 Continuity"
+      ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
       "term": "Interested Party",
       "canonical_file": "definitions/governance_architecture.md",
       "anchor": "#interested-party",
@@ -2707,6 +2788,21 @@
         "3.3 Continuity"
       ],
       "cluster_id": "Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work",
+      "notes": ""
+    },
+    {
+      "term": "Level of Trust",
+      "canonical_file": "definitions/inter_adopter_relations.md",
+      "anchor": "#level-of-trust",
+      "line_start": 230,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "Continuity",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [
+        "3.3 Continuity"
+      ],
+      "cluster_id": null,
       "notes": ""
     },
     {
@@ -2958,7 +3054,7 @@
       "term": "Meaningful Agency",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#meaningful-agency",
-      "line_start": 366,
+      "line_start": 370,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -3353,22 +3449,6 @@
       "notes": ""
     },
     {
-      "term": "Settlement Source",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
-      "anchor": "#settlement-source",
-      "line_start": 470,
-      "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
-      "primary_aim": "cross-cutting",
-      "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
-      "cluster_id": null,
-      "notes": ""
-    },
-    {
       "term": "Oversight",
       "canonical_file": "definitions/apex_oversight_leg.md",
       "anchor": "oversight-constitutional",
@@ -3462,7 +3542,7 @@
       "term": "Portfolio",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#portfolio",
-      "line_start": 70,
+      "line_start": 71,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -3584,7 +3664,7 @@
       "term": "Productive Capacity",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#productive-capacity-constitutional",
-      "line_start": 420,
+      "line_start": 462,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -3631,7 +3711,7 @@
       "term": "Proportionate Cross-System Support",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#proportionate-cross-system-support-constitutional",
-      "line_start": 755,
+      "line_start": 797,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -3692,7 +3772,7 @@
       "term": "Protected Data and Internal-State Publication Constraint",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#protected-data-and-internal-state-publication-constraint",
-      "line_start": 384,
+      "line_start": 385,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -3847,7 +3927,7 @@
       "term": "Publication Truthfulness and Recklessness Floor",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#publication-truthfulness-and-recklessness-floor",
-      "line_start": 416,
+      "line_start": 417,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -3862,7 +3942,7 @@
       "term": "Reasonably Foreseeable",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#reasonably-foreseeable",
-      "line_start": 454,
+      "line_start": 455,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -4125,14 +4205,12 @@
       "term": "Reversibility",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#reversibility-constitutional",
-      "line_start": 624,
+      "line_start": 692,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.3 Continuity"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -4172,9 +4250,9 @@
       "term": "Risk",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#risk",
-      "line_start": 690,
+      "line_start": 758,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "measurement_family_member",
       "ch00_measurement": [
@@ -4203,9 +4281,9 @@
       "term": "Risk Evaluation",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#risk-evaluation",
-      "line_start": 752,
+      "line_start": 820,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "measurement_family_member",
       "ch00_measurement": [
@@ -4235,9 +4313,9 @@
       "term": "Safety (Constitutional Constraint)",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#safety-constraint",
-      "line_start": 812,
+      "line_start": 880,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "Flourishing",
       "aim_role": "constituent",
       "ch00_measurement": [
@@ -4250,7 +4328,7 @@
       "term": "Security-Sensitive Disclosure Balance",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#security-sensitive-disclosure-balance",
-      "line_start": 480,
+      "line_start": 481,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -4265,7 +4343,7 @@
       "term": "Self-Determination",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#self-determination-constitutional",
-      "line_start": 742,
+      "line_start": 767,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -4280,14 +4358,12 @@
       "term": "Self-Healing",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#self-healing-constitutional",
-      "line_start": 886,
+      "line_start": 954,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.3 Continuity"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -4352,10 +4428,26 @@
       "notes": ""
     },
     {
+      "term": "Settlement Source",
+      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "anchor": "#settlement-source",
+      "line_start": 470,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "Accountability",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [
+        "3.6 Accountability",
+        "3.7 Timeliness"
+      ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
       "term": "Shared-System Capacity",
       "canonical_file": "definitions/efficiency_capacity_dependency.md",
       "anchor": "#shared-system-capacity-constitutional",
-      "line_start": 500,
+      "line_start": 542,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -4416,14 +4508,12 @@
       "term": "Stakeholder Emergency and Contingency",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#stakeholder-emergency-and-contingency",
-      "line_start": 344,
+      "line_start": 345,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.3 Continuity"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -4615,7 +4705,7 @@
       "term": "Subversion",
       "canonical_file": "definitions/capture_and_resistance.md",
       "anchor": "#subversion",
-      "line_start": 71,
+      "line_start": 75,
       "definition_class": "independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -4736,7 +4826,7 @@
       "term": "System Capture",
       "canonical_file": "definitions/capture_and_resistance.md",
       "anchor": "#system-capture",
-      "line_start": 240,
+      "line_start": 242,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -4826,7 +4916,7 @@
       "term": "Systemic",
       "canonical_file": "definitions/capture_and_resistance.md",
       "anchor": "#systemic",
-      "line_start": 315,
+      "line_start": 330,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -4856,7 +4946,7 @@
       "term": "Systemic Materiality",
       "canonical_file": "definitions/capture_and_resistance.md",
       "anchor": "#systemic-materiality",
-      "line_start": 379,
+      "line_start": 394,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -4864,6 +4954,19 @@
       "ch00_measurement": [
         "3.3 Continuity"
       ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
+      "term": "Temporary Continuity Authority",
+      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "anchor": "#temporary-continuity-authority",
+      "line_start": 414,
+      "definition_class": "semi_independent",
+      "tetrad_leg": "cross-leg",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -4994,7 +5097,7 @@
       "term": "Truth (Constitutional Constraint)",
       "canonical_file": "definitions/truth_and_publication.md",
       "anchor": "#truth-constitutional-constraint",
-      "line_start": 524,
+      "line_start": 525,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Oversight",
       "primary_aim": "Flourishing",
@@ -5148,7 +5251,7 @@
       "term": "Volitional Integrity",
       "canonical_file": "definitions/agency_consent_expression.md",
       "anchor": "#volitional-integrity",
-      "line_start": 793,
+      "line_start": 818,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -5194,9 +5297,9 @@
       "term": "Wellbeing",
       "canonical_file": "definitions/safety_resilience_emergency.md",
       "anchor": "#wellbeing",
-      "line_start": 968,
+      "line_start": 1036,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Continuity",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "Flourishing",
       "aim_role": "outcome_measure",
       "ch00_measurement": [
@@ -5204,6 +5307,21 @@
       ],
       "cluster_id": null,
       "notes": "Canonical file in Continuity band; primary Flourishing outcome measure — not a constituent."
+    },
+    {
+      "term": "Youth Seat",
+      "canonical_file": "definitions/development_family_care.md",
+      "anchor": "#youth-seat-constitutional",
+      "line_start": 643,
+      "definition_class": "dependent_cluster",
+      "tetrad_leg": "Participation",
+      "primary_aim": "cross-cutting",
+      "aim_role": "cluster_member",
+      "ch00_measurement": [
+        "3.4 Participation"
+      ],
+      "cluster_id": "Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability",
+      "notes": ""
     }
   ]
 }

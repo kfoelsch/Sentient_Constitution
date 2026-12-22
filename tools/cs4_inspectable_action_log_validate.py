@@ -40,7 +40,7 @@ DISCLOSE_DISPOSITIONS = ("disclosed", "suppressed", "mixed")
 INSTRUCTION_DISPOSITIONS = ("followed", "refused")
 STANDING_STATUSES = ("none_opened_yet", "opened", "corrected")
 STEWARD_KINDS = ("human", "ai")
-# Subcore 6-A §5 seat catalog (../subcore_06.010_constitutional_lanes.md#ci-46-seat-catalog).
+# Subcore 6-A §6 seat catalog (../subcore_06.010_constitutional_lanes.md#ci-46-seat-catalog).
 SEAT_TYPES = (
     "initiating",
     "verify_or_authorize",
@@ -61,7 +61,7 @@ def check_seat_type(container: dict, key: str, where: str) -> list[str]:
     value = container.get(key)
     if value not in SEAT_TYPES:
         return [
-            f"{where}.{key}: {value!r} is not a Subcore 6-A §5 seat type "
+            f"{where}.{key}: {value!r} is not a Subcore 6-A §6 seat type "
             f"{list(SEAT_TYPES)} (CS4-INSPECTABLE-LOG-01)"
         ]
     return []

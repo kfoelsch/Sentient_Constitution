@@ -642,6 +642,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Systemic](definitions/capture_and_resistance.md#defc-s103-systemic)
 - [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in)
 - [Systemic Materiality](definitions/capture_and_resistance.md#defc-s104-systemic-materiality)
+- [Temporary Continuity Authority](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)
 - [Tier Window](definitions/timing_and_urgency.md#defc-i41-tier-window)
 - [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional)
 - [Timely Resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution)

@@ -87,19 +87,27 @@ def in_scope(rel_path: str, continuations: set[str] | None = None) -> bool:
 def scan_text(rel_path: str, text: str) -> list[Finding]:
     lines = text.splitlines()
     in_fence = False
+    depth = 0
+    saw_s1 = False
     start = None
     title = ""
     end = len(lines)
     for i, line in enumerate(lines):
-        if FENCE_RE.match(line.strip()):
+        stripped = line.strip()
+        if FENCE_RE.match(stripped):
             in_fence = not in_fence
             continue
         if in_fence:
             continue
+        if depth or stripped.startswith("<details"):
+            depth += stripped.count("<details") - stripped.count("</details>")
+            continue
         m = TOP_RE.match(line)
         if not m:
             continue
-        if start is None and m.group(1) == "2":
+        if start is None and m.group(1) == "1":
+            saw_s1 = True
+        elif start is None and m.group(1) == "2":
             start, title = i, m.group(2)
         elif start is not None:
             end = i
@@ -107,12 +115,29 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
     if start is None:
         return [Finding(rel_path, 1, "no `### 2.` section")]
     findings: list[Finding] = []
+    if not saw_s1:
+        findings.append(Finding(rel_path, start + 1, "§2 appears without a preceding `### 1.` section"))
     if not title.startswith("Why "):
         findings.append(
             Finding(rel_path, start + 1, f"§2 heading does not start with 'Why': '{title}'")
         )
     body = lines[start + 1 : end]
-    label = next((j for j, line in enumerate(body) if GROUNDED_RE.match(line.strip())), None)
+    label = None
+    body_fence = False
+    body_depth = 0
+    for j, line in enumerate(body):
+        stripped = line.strip()
+        if FENCE_RE.match(stripped):
+            body_fence = not body_fence
+            continue
+        if body_fence:
+            continue
+        if body_depth or stripped.startswith("<details"):
+            body_depth += stripped.count("<details") - stripped.count("</details>")
+            continue
+        if GROUNDED_RE.match(stripped):
+            label = j
+            break
     if label is None:
         findings.append(Finding(rel_path, start + 1, "§2 has no `**Grounded in:**` label"))
         return findings

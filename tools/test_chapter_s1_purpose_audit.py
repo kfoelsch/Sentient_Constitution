@@ -93,6 +93,10 @@ class ChapterS1PurposeTests(unittest.TestCase):
                 self.assertEqual(result.returncode, 1)
                 self.assertIn(path.name, result.stdout)
                 self.assertIn("has no `**Role:**`", result.stdout)
+            ignored = subprocess.run(command + ["--ignore-baseline"], capture_output=True, text=True)
+            self.assertEqual(ignored.returncode, 1)
+            self.assertIn("baseline ignored", ignored.stdout)
+            self.assertIn(path.name, ignored.stdout)
 
     def test_scope(self) -> None:
         self.assertTrue(in_scope("core_05.000_x.md"))

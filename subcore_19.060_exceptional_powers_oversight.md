@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 19-F** under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement). It was added on 2026-12-21.
 >
 > **Upstream:** [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) and [Article XXVII-F](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) (*Covert-Power Accountability and Remedy*).
-> **Read with:** [Subcore 6-A §6.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#63-separation-of-enforcement-offices) and [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
+> **Read with:** [Subcore 6-A §7.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#73-separation-of-enforcement-offices) and [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
 > **Downstream:** adopted implementation text that names each body's commanding authority, seats the oversight panel, and sets the authorization forms, the release schedules, and the renewal dates.
 
 </details>
@@ -236,7 +236,7 @@ Intrusive steps are approved on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
+- Upstream: [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
 - Read with: [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
 
 </details>
@@ -262,7 +262,7 @@ The [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_po
 Audit and the rule against self-investigation work beside the review office:
 
 - **Money and figures:** the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits each covered body's spending, assets, contracts, and the figures in its reports, with the same access as the panel; and
-- **No self-investigation:** no covered body investigates an allegation against itself or its members, under Subcore 6-A §7 (*No Self-Investigation*).
+- **No self-investigation:** no covered body investigates an allegation against itself or its members, under Subcore 6-A §8 (*No Self-Investigation*).
 
 <a id="73-who-reviews-the-reviewer"></a>
 #### 7.3 Who Reviews the Reviewer

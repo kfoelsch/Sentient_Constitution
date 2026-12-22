@@ -197,7 +197,7 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
   - [Recertification](definitions/system_certification.md#defc-i36-recertification);
   - [Provisional Certification](definitions/system_certification.md#defc-i35-provisional-certification);
   - [Full Certification](definitions/system_certification.md#defc-i16-full-certification);
-  - [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
+  - [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
 
 </details>
 

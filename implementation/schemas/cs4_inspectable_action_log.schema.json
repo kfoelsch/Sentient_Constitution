@@ -36,7 +36,7 @@
         "role": { "type": "string" },
         "seat_type": {
           "$ref": "#/$defs/seat_type",
-          "description": "Optional Subcore 6-A §5 seat type the steward held on this act."
+          "description": "Optional Subcore 6-A §6 seat type the steward held on this act."
         }
       }
     },
@@ -101,11 +101,11 @@
             "role": { "type": "string" },
             "seat_type": {
               "$ref": "#/$defs/seat_type",
-              "description": "Optional Subcore 6-A §5 seat type under which the act was authorized."
+              "description": "Optional Subcore 6-A §6 seat type under which the act was authorized."
             },
             "routed_to_seat_type": {
               "$ref": "#/$defs/seat_type",
-              "description": "Optional. When the step was declined as outside the steward's seat (Subcore 6-A §5 wrong-seat rule), the seat type it was routed to."
+              "description": "Optional. When the step was declined as outside the steward's seat (Subcore 6-A §6 wrong-seat rule), the seat type it was routed to."
             },
             "timestamp": { "type": "string", "minLength": 1 }
           }
@@ -161,7 +161,7 @@
   "$defs": {
     "seat_type": {
       "type": "string",
-      "description": "Subcore 6-A §5 seat catalog: subcore_06.010_constitutional_lanes.md#ci-46-seat-catalog.",
+      "description": "Subcore 6-A §6 seat catalog: subcore_06.010_constitutional_lanes.md#ci-46-seat-catalog.",
       "enum": [
         "initiating",
         "verify_or_authorize",

@@ -2130,7 +2130,7 @@
       "display_id": "CI-6.205 \u00a72",
       "old_anchor": "ci-32-functional-separation-lanes",
       "new_anchor": "ci-6205-2-functional-separation-lanes",
-      "header": "CI-3.2: Functional separation lanes"
+      "header": "CI-3.2: Functional Separation and Seat Placement"
     },
     {
       "source_file": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md",
@@ -4840,7 +4840,7 @@
       "display_id": "CJS-31.110 \u00a74",
       "old_anchor": "cjs-24-class-scaled-lane-staffing-and-competency-redundancy",
       "new_anchor": "cjs-31110-4-class-scaled-lane-staffing-and-competency-redundancy",
-      "header": "CJS-2.4 Class-scaled lane staffing and competency redundancy"
+      "header": "CJS-2.4 Class-scaled seat staffing and competency redundancy"
     },
     {
       "source_file": "corpus_joint_structure/cjs_31.110_specific_joint_interlocks.md",

@@ -55,7 +55,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Who may verify and enter the correction, and who may not:**  
 
@@ -79,7 +79,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -99,7 +99,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -173,7 +173,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -193,7 +193,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -213,7 +213,7 @@
 
 **Preferred pack:** A / B / C  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **If A and C both look acceptable, what (if anything) distinguishes them?**  
 
@@ -263,7 +263,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -283,7 +283,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -321,7 +321,7 @@
 
 **Named collision:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Reading A:**  
 
@@ -347,7 +347,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -369,7 +369,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -393,7 +393,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 
@@ -415,7 +415,7 @@
 
 **Owner / home:**  
 
-**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**  
+**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**  
 
 **Next step:**  
 

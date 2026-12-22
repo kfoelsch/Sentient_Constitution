@@ -48,9 +48,9 @@ from corpus_paths import binding_corpus_scope  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "STRUCTURE-DENSITY-01"
 BASELINE_NAME = "structure_density"
-MANY = 8
-SOME = 5
-LONG = 25
+MANY = 5
+SOME = 4
+LONG = 20
 WORDS = 120
 MARKER = "<!-- structure-density: keep -->"
 EXEMPT = frozenset({"doc_architecture.md"})
