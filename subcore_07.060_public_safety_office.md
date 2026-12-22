@@ -102,20 +102,7 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 
 The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** the gate covers safety engineering, occupational and public health, epidemiology, data protection, and statistical method, so that no single field sets how the office counts.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose incidents the office is recording.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose safety records a decision-maker handled during their term.
-
-**Free from pressure:**
-
-- **No direction:** no assembly, executive, or body whose incidents the office records may direct what it records, how it counts, or when it publishes.
-- **No removal for a safety record:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing a safety record or a statistic that a body dislikes is never a cause.
-- **Not paid by those it records:** no part of the office's funding comes from fees, charges, or gifts from a body whose incidents it records.
-
-**Also for this office:**
-
 - **Kept apart:** the office is kept apart from the Public Risk Office and the Public Information Office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Its outcome data scores the Public Risk Office's warnings, so its decision-makers stay separate from that office's even where *Scaling* there applies, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
 
 <a id="4-collecting-safety-data"></a>

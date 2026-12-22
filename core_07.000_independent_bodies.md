@@ -289,7 +289,8 @@ The floor is set on its own track, apart from those the body checks:
 - **Not set by those it checks:** no body it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding;
 - **Mutual checks:** where two Independent Bodies check or fund each other, neither sets the other's floor;
 - **Cycle protection:** its floor may not be reduced during a [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§4.3 Shortfalls](#43-shortfalls), and a change to the formula takes effect no earlier than the next cycle;
-- **Funding integrity:** the funding-integrity floor of [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the body decides for others; and
+- **Funding integrity:** the funding-integrity floor of [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the body decides for others;
+- **Not paid by those it deals with:** no part of the body's funding comes from fees, charges, or gifts from a body or party it serves, funds, checks, measures, or decides about, except where its designating text provides for operating income under *Self-funded bodies*; and
 - **Self-funded bodies:** a body paid from its own operating income under a published budget meets this requirement where no one may seize, redirect, or condition that income except by a published rule set in advance. It builds its reserve from that income.
 
 <a id="42-the-reserve"></a>
@@ -428,7 +429,8 @@ An Independent Body sees personal data that others cannot, so it publishes patte
 The body takes in and gives out personal data only as follows:
 
 - **Typed on intake:** it types each item of data it collects under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification), and handles each type by the access, storage, and transfer rules of its band under [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands);
-- **Only what its duties need:** it collects only the personal data its published duties need, keeps it no longer than a published retention period, and uses it only for the duty it was collected for; and
+- **Only what its duties need:** it collects only the personal data its published duties need, keeps it no longer than a published retention period, and uses it only for the duty it was collected for;
+- **Clear notice:** when it collects personal data from a sentient, it explains the purpose and handling of the information when it collects it; and
 - **Not passed on:** it does not give personal data to the governing authority, to any body or party it serves, funds, checks, measures, or decides about, or to anyone else, except where its designating text or a published lawful exception requires it, and each such transfer is logged and its kind and number published.
 
 <a id="612-publishing"></a>
@@ -436,7 +438,7 @@ The body takes in and gives out personal data only as follows:
 
 What the body publishes protects sentients without hiding the body itself:
 
-- **No identification:** it never publishes personal data in a form that identifies a sentient without that sentient's consent or a published lawful exception. What it publishes about its own acts, and about the bodies it funds, checks, measures, or decides about, is not personal data for this purpose;
+- **No identification:** it never publishes personal data in a form that identifies a sentient directly or indirectly without that sentient's consent or a published lawful exception. Before releasing a breakdown or dataset, it checks for identification through small groups or combination with other available information, and withholds or adjusts the release where needed. What it publishes about its own acts, and about the bodies it funds, checks, measures, or decides about, is not personal data for this purpose;
 - **Withheld, but still checkable:** where data cannot be public, a qualified independent audit path still exists, and the body publishes that the data was withheld and why; and
 - **No shield:** privacy never hides the body's own acts. The trail rule in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) applies, and any unauthorized access to or release of personal data is reported to those affected and published.
 
@@ -572,7 +574,11 @@ No decision-maker, staff member, or contractor of the body may trade on, or pass
 - **Quiet period:** its decision-makers do not speak in public about a pending decision or release for the pre-release quiet period before it (by default, one week) until it is published; and
 - **No holdings in what it moves:** its decision-makers and senior staff may not hold or trade individual assets whose price its decisions or releases directly move. They may hold broad funds cleared in advance, and their holdings and trades are disclosed and published.
 
-**Gifts and apparent conflicts:** its decision-makers and staff follow the gifts-and-benefits and apparent-conflict floors of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+**Conflicts, gifts, and cooling-off:** its decision-makers and staff also keep these conflict floors:
+
+- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body or party that the Independent Body serves, funds, checks, measures, or decides about;
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body or party that a decision-maker's work in the Independent Body served, funded, checked, measured, or decided about during their term; and
+- **Gifts and apparent conflicts:** its decision-makers and staff follow the gifts-and-benefits and apparent-conflict floors of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 <a id="7-the-bodies-this-constitution-creates"></a>
 ### 7. The Bodies This Constitution Creates

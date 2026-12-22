@@ -85,7 +85,11 @@ The census is not a condition of rights or standing.
 
 *In plain terms: numbers used to make public decisions must not depend on what those in power wish the numbers to say.*
 
-The Constitution must be judged by what happens in the world, not only by what its text promises. The office gives sentients a public, independent account of those results and how they relate to constitutional principles. Public decisions and private choices need shared evidence that can be checked. Statistics can conceal as well as reveal: an average may hide groups left out, a changing definition may look like progress, and a delayed release may serve a decision-maker. The office publishes its methods, limits, and corrections independently, so that anyone can see what its numbers do and do not say. The census gives a picture of the population without making its categories a test of anyone's rights.
+The Constitution must be judged by what happens in the world, not only by what its text promises:
+
+- **Shared, independent evidence of results:** public decisions and private choices need shared evidence that anyone can check. The office gives sentients a public, independent account of real-world results and how they relate to constitutional principles.
+- **Transparent methods, limits, and corrections:** statistics can conceal as well as reveal. An average may hide groups left out, a changing definition may look like progress, and a delayed release may serve a decision-maker. The office publishes its methods, limits, and corrections independently, so that anyone can see what its numbers do and do not say.
+- **A population count that never gates rights:** the census gives a picture of the population without making its categories a test of anyone's rights.
 
 **Grounded in:**
 
@@ -113,28 +117,15 @@ The Constitution must be judged by what happens in the world, not only by what i
 
 <br>
 
-*In plain terms: the office is protected from direction, and its funding and decisions cannot be controlled by those who like or dislike its figures.*
+*In plain terms: the office meets every test for an Independent Body, sets its own competency gate for statistics, and houses the Office of the Census under those same safeguards.*
 
 The Public Information Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
-
-**Who sits:**
 
 - **Competency gate:** the competency gate covers:
   - **Methods:** statistics, survey and census design, research methods, and data protection; and
   - **Fields measured:** the fields its official statistics describe, such as labor and employment, economics, agriculture and food, industry, technology and information technology, health, housing, education, and ecology, so that those who measure a field understand what its figures mean and where they mislead.
 
   The members cover these fields together, and the office adds a field to its published competency gate when it begins producing official statistics on it.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose results its statistics report.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose statistics a decision-maker produced or checked during their term.
-
-**Free from pressure:**
-
-- **No direction:** no governing authority, funder, or other body may direct the office's methods, findings, corrections, or release because of what a result shows.
-- **No removal for a figure:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A figure, correction, or census count that a governing authority, funder, or other body dislikes is never a cause.
-- **Not paid by those it measures:** no part of the office's funding comes from fees, charges, or gifts from a body whose results its statistics report.
-
-**Also for this office:**
-
 - **Office of the Census:** the Office of the Census works within the office under the same safeguards. It is not a separate Independent Body.
 
 <a id="4-public-statistics-and-methods"></a>
@@ -162,7 +153,7 @@ The office produces and publishes its statistics under these rules:
       - **Breakdowns:** where an aggregate could conceal meaningful differences, it publishes a breakdown where reliable and consistent with §6 (*Information Handling and Privacy*). Otherwise it says why it cannot.
   - **Equal release:** results are released to everyone at the same published time. The office records a change to the release schedule and its reason. A result's content is not a reason to suppress it or favor a recipient.
 - **Figures the Constitution assigns to it:** the office produces and publishes every statistic that another part of the Constitution assigns to it, on the schedule that part needs. These include:
-  - **Assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay); and
+  - **Wage and income benchmarks for assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay); and
   - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §8 Working with the Other Offices](subcore_07.050_public_risk_office.md#8-working-with-the-other-offices).
 - **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
 
@@ -181,7 +172,10 @@ The office maintains and publishes a constitutional measurement program. It meas
     - **Proxies:** it distinguishes observed outcomes from projections and from a proxy, explains what a proxy misses, and checks whether it still tracks the outcome it is used to represent. A convenient proxy cannot substitute for constitutional performance.
 - **How it is used:**
   - **Makes differences visible:** shows changes over time and differences among affected groups where reliable and consistent with §6 (*Information Handling and Privacy*). It identifies missing groups, inaccessible evidence, and other gaps rather than treating absence of evidence as success.
-  - **Keeps judgment open:** publishes the evidence and its interpretation so others can inspect and challenge them. A mapping does not itself decide whether a right was violated, confer or remove standing, or replace a forum decision. The office does not reduce the Rights Floor or trade a right away through an aggregate score.
+  - **Keeps judgment open:**
+    - **Open to challenge:** publishes the evidence and its interpretation so others can inspect and challenge them;
+    - **Not a forum decision:** a mapping does not itself decide whether a right was violated, confer or remove standing, or replace a forum decision; and
+    - **No trading rights away:** the office does not reduce the Rights Floor or trade a right away through an aggregate score.
   - **Uses shared standards:** applies the standards Technical Forum Domains develop and maintain where the Constitution requires concrete measurement rules, under [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance). Other bodies retain the measurement and decision duties their own governing text assigns them.
 
 The office includes the program's results, material gaps, and changes in its yearly report under §8 (*Records, Audit, and Challenge*), with links to the evidence and methods. It updates the mapping when evidence, methods, or constitutional text change, and preserves the history under §4 (*Public Statistics and Methods*).
@@ -215,7 +209,15 @@ Other offices that rate evidence, including the [Subcore 7-J Public Research Eva
 
 The office maintains and publishes a **confidence ladder**, numbered 1 (weakest) to 9 (strongest). It rates each substantive figure or finding it publishes against the specific claim, population, place, period, and conditions stated with it. The rating describes confidence in the evidence for that claim; it is not a probability that the claim is true, a measure of its importance, or a decision about a right. When a publication reports someone else's unrated claim, the office identifies the source and says that it is not rated; it does not present it as its own finding.
 
-The ladder considers three dimensions together: **confirmation**, meaning the amount and independence of evidence; **quality**, meaning the suitability, execution, coverage, and review of the methods; and **statistical strength**, meaning precision and other evidence suited to the claim. Higher rungs call for stronger evidence across all three, assessed by the rules for the type of finding. An impressive result on one dimension cannot erase a material weakness in another. Meeting the publication, evidence, replication, and correction standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) is how scientific and scholarly evidence earns higher rungs; early, exploratory, or preliminary work belongs on lower rungs rather than being treated as a violation.
+The ladder considers three dimensions together:
+
+- **The three dimensions:**
+  - **Confirmation:** the amount and independence of evidence;
+  - **Quality:** the suitability, execution, coverage, and review of the methods; and
+  - **Statistical strength:** precision and other evidence suited to the claim.
+- **How they work together:**
+  - **All three required:** higher rungs call for stronger evidence across all three dimensions, assessed by the rules for the type of finding. An impressive result on one dimension cannot erase a material weakness in another; and
+  - **Earning higher rungs:** meeting the publication, evidence, replication, and correction standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) is how scientific and scholarly evidence earns higher rungs. Early, exploratory, and preliminary work is a normal part of inquiry: it sits on the lower rungs and climbs as replication and review build the evidence, and a lower rung is never a mark against honest work.
 
 | Rung | Name | What the evidence shows |
 |---:|---|---|
@@ -287,11 +289,11 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 <br>
 
-*In plain terms: what a sentient tells the office for statistics stays protected. The office asks only for what it needs, publishes nothing that could single out one sentient, and never lets those answers be used to decide about, or as evidence against, the sentient who gave them or anyone they identify. Census answers are not used to change anyone's entry on the electorate roll either.*
+*In plain terms: every Independent Body privacy and One-Way Statistics safeguard applies to the census as well as the office's other work, and census answers are never used to change anyone's entry on the electorate roll.*
 
-The office applies [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
+[Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (including [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) applies in full to the census as well as the office's other work. In addition:
 
-The office publishes no information that identifies a sentient directly or indirectly. Before releasing a breakdown or dataset, it checks for identification through small groups or combination with other available information, and withholds or adjusts the release where needed. It records transfers and reports unauthorized access or release as Chapter Seven §3 (*What Makes a Body Independent*) requires. The census is not the electorate roll, and census responses are not used to make or amend a roll entry.
+- **Not the electorate roll:** the census is not the electorate roll, and census responses are not used to make or amend a roll entry.
 
 <a id="7-office-of-the-census"></a>
 ### 7. Office of the Census

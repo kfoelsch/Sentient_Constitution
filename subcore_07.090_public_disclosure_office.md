@@ -124,20 +124,8 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 
 The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** the gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
-- **No stake:** no decision-maker or senior staff member may be, work for, or hold a [material stake](core_00.000_preamble.md#material-stake) in an interested party that files with the office, or make influence contact for pay.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every interested party whose filings a decision-maker handled during their term.
-
-**Free from pressure:**
-
-- **No direction:** no covered body, interested party, assembly, or executive may direct what the office registers, flags, or lists, or delay a publication.
-- **No removal for a listing:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A flag or a listing that a party dislikes is never a cause.
-- **Not paid by filers:** no part of the office's funding comes from fees, charges, or gifts from those who must file with it.
-
-**Also for this office:**
-
+- **No paid influence contact:** no decision-maker or senior staff member may be an interested party that files with the office or make influence contact for pay.
 - **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](definitions/governance_architecture.md#defa-s41-covered-body) is, and its members and staff are bound as a covered body's members and staff.
 - **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
 
