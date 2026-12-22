@@ -102,9 +102,12 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 *In plain terms: the office meets every test for an Independent Body. It shares no decision-makers, money, or data about individuals with the Public Information Office, and its members hold no stake in the bodies they watch.*
 
-The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+The competency gate, youth seat, and terms are set for risk assessment:
 
 - **Competency gate:** the competency gate covers:
   - **Methods:** risk assessment and its methods, forecasting under uncertainty, and safety engineering; and
@@ -113,17 +116,14 @@ The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What 
   The members cover these fields together, and the office adds a field to its published competency gate when it begins keeping risks in that field on the Public Risk Register.
 - **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Seats and terms:** members serve one **stewardship term**, eight years, not renewable, and staggered, the same term as the Public Stewardship Office under [Subcore 7-C §3 Independence and Placement](subcore_07.030_public_stewardship_office.md#3-independence-and-placement). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed, no one has reason to seek favor for it.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any body whose risk the office is assessing. *Market-moving information* in [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose risk a decision-maker assessed during their term.
 
-**Free from pressure:**
+<a id="32-safeguards-and-separation"></a>
+#### 3.2 Safeguards and Separation
 
-- **No direction:** no assembly, executive, or body whose risk the office assesses may direct its assessments, warnings, or register, or delay a warning.
-- **No removal for a warning:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Issuing a warning, declining to issue one, or a warning that turned out wrong is never a cause. Careless method is answered through audit under §9 (*Records, Audit, and Challenge*).
-- **Not paid by those it watches:** no part of the office's funding comes from fees, charges, or gifts from a body whose risk it assesses.
+The office adds these safeguards for warnings and separation from the statistics offices:
 
-**Also for this office:**
-
+- **Market-moving information:** [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
+- **No removal for a warning:** issuing a warning, declining to issue one, or a warning that turned out wrong is never a cause for removal. Careless method is answered through audit under §9 (*Records, Audit, and Challenge*).
 - **Kept apart:** the office is kept apart from the Public Information Office and the Public Safety Office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Their outcome data scores its warnings, so they also measure it, and its decision-makers stay separate from theirs even where *Scaling* there applies:
   - **Statistics:** it uses the Public Information Office's published statistics, and obtains other data it needs under *Access to information* in the same section; and
   - **Safety data:** the safety data it receives from the Public Safety Office follows §8 (*Working with the Other Offices*).

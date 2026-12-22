@@ -320,4 +320,4 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Previous file:** [subcore_07.230_exceptional_powers_review_office.md](subcore_07.230_exceptional_powers_review_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.250_public_health_office.md](subcore_07.250_public_health_office.md)

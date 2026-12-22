@@ -74,6 +74,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.240_public_intelligence_office.md](subcore_07.240_public_intelligence_office.md)
+**Previous file:** [subcore_07.250_public_health_office.md](subcore_07.250_public_health_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)
