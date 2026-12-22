@@ -874,7 +874,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - safety as purely nominal.
   - **Secondary failure:** preserving safety indicators while materially increasing [Harm](harm_and_proportionality.md#defa15-harm), [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), or systemic propagation inconsistent with the Ontological component.
   - **Tertiary failure:**
-    - treating classification or proxy satisfaction as dispositive where [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) or [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable; or
+    - treating classification or proxy satisfaction as dispositive where [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) or material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable; or
     - refusing correction after divergence between reported safety and constitutional outcomes.
 
 ---
@@ -1052,7 +1052,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
       - incurring material [Harm](harm_and_proportionality.md#defa15-harm) or [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm); or
       - permitting patterned [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying) that materially degrades those conditions.
   - **Tertiary failure:**
-    - treating proxy satisfaction as dispositive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable; or
+    - treating proxy satisfaction as dispositive where material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable; or
     - refusing correction after divergence between reported wellbeing and constitutional outcomes.
 
 ---

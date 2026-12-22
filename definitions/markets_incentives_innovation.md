@@ -251,7 +251,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - **What must hold**
   - **Primary failure:** A market-structuring arrangement foreseeably degrades wellbeing, meaningful agency, dignity, ecological integrity, Contestability, or constitutional review. A market-structure label or formal arrangement that has no real effect in the situation being evaluated is also non-compliant.
   - **Secondary failure:** Concentration or domination is defended only by claims about efficiency, competitiveness, emergency, security, or productive capacity without traceable constitutional outcomes; or a threshold or ceiling regime nullifies the [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) requirements.
-  - **Tertiary failure:** An arrangement passes non-concentration tests on paper but fails applicable Rights-Floor protections, or proxy satisfaction is treated as decisive when [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable.
+  - **Tertiary failure:** An arrangement passes non-concentration tests on paper but fails applicable Rights-Floor protections, or proxy satisfaction is treated as decisive when material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
 
@@ -271,9 +271,9 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) — a kind of Contingent Claim: external-event settlement venues.
 - [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance) — a kind of Contingent Claim: chance-based payouts.
 - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) — the integrity overlay for non-public or role-based edges in staking, trading, settlement, or influence over those structures.
-- [Outcome-Resolution Source](markets_incentives_innovation.md#defa-s65-outcome-resolution-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
+- [Settlement Source](markets_incentives_innovation.md#defa-s65-settlement-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
 
-*Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim), [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market), [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance), [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and [Outcome-Resolution Source](markets_incentives_innovation.md#defa-s65-outcome-resolution-source) below.
+*Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim), [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market), [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance), [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and [Settlement Source](markets_incentives_innovation.md#defa-s65-settlement-source) below.
 
 ---
 
@@ -313,7 +313,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Identify the event that settles the payout, who or what decides that outcome (the outcome-resolution source under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)), and how much [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and concentration the structure creates. Where many such claims together could sway fiduciary, public, or rights-relevant decisions, also apply [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and [System Capture](capture_and_resistance.md#defc-s102-system-capture).
+    **Primary assessment:** Identify the event that settles the payout, who or what decides that outcome (the settlement source under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)), and how much [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and concentration the structure creates. Where many such claims together could sway fiduciary, public, or rights-relevant decisions, also apply [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and [System Capture](capture_and_resistance.md#defc-s102-system-capture).
 <a id="contingent-claim-c"></a>
 - **What must hold**
   - **Primary failure:** Structures that reliably pay for unlawful [Harm](harm_and_proportionality.md#defa15-harm), for twisting rights-relevant decisions, or for [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) — without proportionate safeguards — are non-compliant. A contingent-claim label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
@@ -360,7 +360,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
     **Primary assessment:** Check:
-    - that whoever decides the outcome (the outcome-resolution source) is independent;
+    - that whoever decides the outcome (the settlement source) is independent;
     - that more than one source is used where feasible;
     - privileged-information pathways, [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and coordination risk; and
     - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
@@ -465,9 +465,9 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 ---
 
 
-<a id="outcome-resolution-source"></a>
+<a id="settlement-source"></a>
 
-#### Def.A-S6.5 Outcome-Resolution Source
+#### Def.A-S6.5 Settlement Source
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -496,7 +496,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - **Rule:** Identify the actors, processes, data feeds, or authorities that determine settlement.
     - **Not a defense:** Prices, odds, or pool sizes alone do not establish settlement or truth.
   - **Out of scope:** prices, odds, or pool sizes as market signals alone — they do not decide settlement and are not proof of truth or compliance.
-<a id="outcome-resolution-source-a"></a>
+<a id="settlement-source-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the source that decides settlement stays independent of parties with a material stake.
 
@@ -505,7 +505,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - more than one source where feasible;
     - contestable dispute pathways; and
     - resistance to [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) and [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) where materially relevant.
-<a id="outcome-resolution-source-c"></a>
+<a id="settlement-source-c"></a>
 - **What must hold**
   - **Primary failure:** Authorization, design, or operation leaves the source:
     - not independent;
@@ -771,7 +771,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - failure to actively detect, disclose, and correct such misalignments (Chapter Two §19.3 (*Misalignment Detection*)–§19.4 (*Misalignment Correction and Capture Response*));
     - [System Capture](capture_and_resistance.md#defc-s102-system-capture) (concentrated or obscured control structures defeating challenge or oversight); or
     - claiming constitutional Incentive Alignment while ignoring adopted implementation requirements that govern incentive integrity for the system under review.
-  - **Tertiary failure:** treating proxy or compliance-indicator satisfaction as dispositive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable.
+  - **Tertiary failure:** treating proxy or compliance-indicator satisfaction as dispositive where material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
 

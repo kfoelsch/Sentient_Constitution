@@ -998,7 +998,7 @@ See **Anti-Segmentation Principle**.
     - obscuring behavior, risks, or dependencies that impair informed trust; and
     - persistently destabilizing or manipulative behavior constituting [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm) or [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation).
   - **Tertiary failure:**
-    - treating proxy or endorsement satisfaction as dispositive where [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is reasonably observable; and
+    - treating proxy or endorsement satisfaction as dispositive where material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable; and
     - cherry-picking one assessment element to bypass another where joint satisfaction is required.
 
 ---

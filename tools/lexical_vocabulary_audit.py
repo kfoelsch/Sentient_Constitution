@@ -168,6 +168,7 @@ _BREACH_FAMILY = re.compile(
 _MINIMA_WORD = re.compile(r"\bminima\b", re.IGNORECASE)
 _SERIOUSLY_WORD = re.compile(r"\bseriously\b", re.IGNORECASE)
 _REASONABLY_WELL = re.compile(r"\breasonably\s+(?:well|effective(?:ly)?)\b", re.IGNORECASE)
+_REASONABLY_OBSERVABLE = re.compile(r"\breasonably\s+observable\b", re.IGNORECASE)
 # "competent" reads as skilled, not as having jurisdiction. Name the jurisdiction instead.
 _COMPETENT_FORUM = re.compile(r"\bcompetent\s+(?:forums?|famil(?:y|ies)|tracks?)\b", re.IGNORECASE)
 _COURT_FAMILY = re.compile(r"\bcourts?\b", re.IGNORECASE)
@@ -2167,6 +2168,34 @@ def scan_avoid_reasonably_well(rel_path: str, text: str) -> list[Finding]:
     return findings
 
 
+def scan_avoid_reasonably_observable(rel_path: str, text: str) -> list[Finding]:
+    """Reject **reasonably observable**; undefined threshold. Use the defined **material** standard (e.g. **when material Proxy Divergence is observable**)."""
+    if rel_path == "doc_architecture.md":
+        return []
+    findings: list[Finding] = []
+    lines = text.splitlines()
+    in_fence = False
+
+    for idx, raw in enumerate(lines, start=1):
+        if raw.strip().startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+
+        if _REASONABLY_OBSERVABLE.search(_mask_inline_code_and_link_targets(raw)):
+            findings.append(
+                Finding(
+                    file=rel_path,
+                    line=idx,
+                    rule="avoid-reasonably-observable",
+                    text=raw.strip(),
+                ),
+            )
+
+    return findings
+
+
 def scan_avoid_competent_forum(rel_path: str, text: str) -> list[Finding]:
     """Reject **competent forum** (also **competent family** / **competent track**); ambiguous between skilled and authorized. Say **forum with jurisdiction** (or family / track with jurisdiction over the matter)."""
     findings: list[Finding] = []
@@ -2510,6 +2539,7 @@ def report_markdown(run_date: str, scope: list[str], findings: list[Finding]) ->
         "- **`avoid-undefined-breach-family`:** reject standalone **breach** / **breaches** / **breached** / **breaching**, **duty breach**, and **duty-breaching** → prefer **violation**, **non-compliance**, **unmet duties**, or defined Chapter Ten typing (see `.cursor/rules/clarity.mdc`). *Enforced on every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01).*",
         "- **`avoid-seriously`:** reject **seriously** → use **materially** / **material** (the defined [Subcore 3-N — Materiality](definitions/materiality_and_scrutiny.md#materiality-determination) threshold), not an intensity adverb.",
         "- **`avoid-reasonably-well-or-effective`:** reject **reasonably well** / **reasonably effective** / **reasonably effectively** (undefined threshold) → name the purpose the alternative must serve, e.g. **would still prevent the material harm or systemic risk**.",
+        "- **`avoid-reasonably-observable`:** reject **reasonably observable** (undefined threshold) → use the defined **material** standard, e.g. **when material Proxy Divergence is observable**. *Enforced on every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01).*",
         "- **`avoid-instrument`:** reject **instrument** / **instruments** → name the thing (**System Charter**, **Institutional Charter**, **rule set**, **record**, **act**), or use **document** / **text**. *Currently enforced on the numbered `core_*` and `corpus_*` files, `implementation/`, the front doors, guides, docs, `evaluation/` and `project/` (`_INSTRUMENT_SCOPE` and `_INSTRUMENT_SCOPE_PREFIXES`), except dated records and translation drafts, inside `tools/lexical_vocabulary_audit.py`.*",
         "- **`avoid-segregation`:** reject **segregation** / **segregate** / **segregated** / **segregating** → the seat rule is **separation of duties**; for holding things apart say **separate holding** (funds, weights, keys), **isolation** (information, data), or **separation**. *Enforced on the same files as `avoid-instrument`.*",
         "- **`avoid-disinterested`:** reject **disinterested** → say **independent** (defined in Chapter Three, *Independence*: outside the Material Control Line of the party whose act is at issue and of every Interested Party), usually **independent of** the party or act; use **impartial** only when the sense is unbiased. *Enforced on the same files as `avoid-instrument`.*",
@@ -2610,6 +2640,7 @@ def main() -> int:
         findings.extend(scan_avoid_minima(rel_path, text))
         findings.extend(scan_avoid_seriously(rel_path, text))
         findings.extend(scan_avoid_reasonably_well(rel_path, text))
+        findings.extend(scan_avoid_reasonably_observable(rel_path, text))
         findings.extend(scan_avoid_competent_forum(rel_path, text))
         findings.extend(scan_avoid_court_family(rel_path, text))
         findings.extend(scan_avoid_tribunal_family(rel_path, text))

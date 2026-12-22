@@ -49,7 +49,9 @@ This file is the constitutional owner of definitions on **capture and resistance
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The duty of a sentient exercising material stewardship or operational authority, with material capacity to refuse, contest, document, or escalate, to resist an instruction that requires unlawful or unconstitutional conduct. No instruction, order, policy, or contract requiring that conduct is a valid compliance defense, and a principal's statement that they will take responsibility does not transfer the duty. Resistance is proportionate and in good faith, uses [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and forum routes where they apply, and keeps contest routes open.
+    - **Covers:** The duty of a sentient exercising material stewardship or operational authority, with material capacity to refuse, contest, document, or escalate, to resist an instruction that requires unlawful or unconstitutional conduct:
+      - **No compliance defense:** no instruction, order, policy, or contract requiring that conduct is a valid compliance defense, and a principal's statement that they will take responsibility does not transfer the duty; and
+      - **How resistance works:** resistance is proportionate and in good faith, uses [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and forum routes where they apply, and keeps contest routes open.
     - **Rule:** A materially capable steward or operator must resist instructions requiring unlawful or unconstitutional conduct.
     - **Not a defense:** An instruction, contract, or principal’s offer to accept responsibility does not excuse compliance.
   - **Out of scope:** an instruction that is merely unwelcome, inconvenient, or disliked for its tone or timing; and a role with no material capacity to refuse, contest, document, or escalate.
@@ -60,7 +62,9 @@ This file is the constitutional owner of definitions on **capture and resistance
     **Primary assessment:** Look for a refusal, and a record of it under [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), wherever an instruction would have required unlawful or unconstitutional conduct. A steward's own account of how they would act is not a measurement; verified instances are. Apply the same test to human and AI stewards.
 <a id="duty-to-resist-c"></a>
 - **What must hold**
-  - **Primary failure:** Carrying out an instruction that requires unlawful or unconstitutional conduct and relying on the instruction, a contract, or a principal's offer to take responsibility as the defense. A duty-to-resist label or policy that does not change what stewards do when instructed is also non-compliant.
+  - **Primary failure:**
+    - **Complying and blaming the order:** carrying out an instruction that requires unlawful or unconstitutional conduct and relying on the instruction, a contract, or a principal's offer to take responsibility as the defense; and
+    - **Paper-only policy:** keeping a duty-to-resist label or policy that does not change what stewards do when instructed.
   - **Secondary failure:** Using the duty to refuse an instruction that is merely disliked, so that refusal is no longer tied to unlawful or unconstitutional conduct.
 
 ---
@@ -185,17 +189,15 @@ This file is the constitutional owner of definitions on **capture and resistance
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The duty to install and keep in force foreseeable structural safeguards that prevent [System Capture](capture_and_resistance.md#defc-s102-system-capture) of:
-      - [Governance](governance_architecture.md#defa-s43-governance);
-      - [Oversight](apex_oversight_leg.md#oversight-constitutional); or
-      - [Contestability](accountability_and_redress.md#defa-s17-contestability).
-
-      Safeguards are foreseeable when [Foreseeability](truth_and_publication.md#defo22-foreseeability) would identify the capture pathway under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), scaled to [material stake](../core_00.000_preamble.md#material-stake). Where that duty is met, Anti-Capture includes:
-      - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
-      - keeping plural, structurally independent detection and review paths ([Chapter Two §19.3 Misalignment Detection](../core_02.050_governance_incentive_application.md#193-misalignment-detection));
-      - disclosing beneficial control and influence routes in an [Auditability](transparency_and_audit.md#defo11-auditability)-compatible form;
-      - keeping [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment) from letting rewards buy the referee; and
-      - keeping contest and independent review real, including the interpretive-body floors in [Article XXXI](../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+    - **Covers:** The duty to install and keep in force foreseeable structural safeguards that prevent [System Capture](capture_and_resistance.md#defc-s102-system-capture) of [Governance](governance_architecture.md#defa-s43-governance), [Oversight](apex_oversight_leg.md#oversight-constitutional), or [Contestability](accountability_and_redress.md#defa-s17-contestability):
+      - **When a safeguard is foreseeable:** thinking ahead about how bad actors could game or pressure the system at scale would reveal that way of taking it over ([Foreseeability](truth_and_publication.md#defo22-foreseeability) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions));
+      - **Scaled to the stakes:** the depth of the safeguard matches what is at stake ([material stake](../core_00.000_preamble.md#material-stake)); and
+      - **What it includes:** where that duty is met, Anti-Capture includes:
+        - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
+        - keeping plural, structurally independent detection and review paths ([Chapter Two §19.3 Misalignment Detection](../core_02.050_governance_incentive_application.md#193-misalignment-detection));
+        - showing who really controls decisions and who is trying to influence them, in a form outsiders can check ([Auditability](transparency_and_audit.md#defo11-auditability));
+        - keeping [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment) from letting rewards buy the referee; and
+        - keeping real ways to challenge decisions and get an independent review, including the safeguards for bodies that interpret this Constitution in [Article XXXI](../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
     - **Rule:** Install and keep in force foreseeable structural safeguards against System Capture.
     - **Not a defense:** A safeguard on paper alone does not establish an effective anti-capture duty.
   - **Out of scope:**
@@ -203,12 +205,12 @@ This file is the constitutional owner of definitions on **capture and resistance
     - after-the-fact correction once capture is verified — that is [Chapter Two §19.4 Misalignment Correction and Capture Response](../core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) and [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty);
     - ordinary disclosed legitimate authority that does not distort governance, oversight, or contestability;
     - paper policies, labels, or “best practice” claims that do not actually prevent capture; and
-    - unbounded speculative controls on non-material stakes — depth scales under [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+    - heavy controls built for far-fetched risks where little is at stake — safeguards stay proportional to the size and risk of the system ([Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)).
 <a id="anti-capture-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Ask whether foreseeable capture pathways were identified before they hardened, and whether installed safeguards would still work under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), including the named form’s settlement and rights-relevant resolution sources. Check, scaled to [material stake](../core_00.000_preamble.md#material-stake):
+    **Primary assessment:** Ask whether foreseeable capture pathways were identified before they hardened, and whether installed safeguards would still work under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), including the bodies and channels that settle disputes and decide rights claims for it. Check, scaled to [material stake](../core_00.000_preamble.md#material-stake):
     - whether acting and checking remain separated on [materially binding acts](governance_architecture.md#defa-s33-materially-binding-act);
     - whether more than one independent path can detect, review, and challenge;
     - whether beneficial control and influence routes are disclosed and auditable; and
@@ -276,8 +278,11 @@ This file is the constitutional owner of definitions on **capture and resistance
       - [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - **Rule:** Assess whether concentrated power or incentives distort the functions listed here.
     - **Not a defense:** Disclosed legitimate authority without distortion does not establish capture.
-  - **Named form — Capture of Resolution Pathways:** Concentrated incentives, control, or privileged information bias the actors, processes, data feeds, or authorities that decide Contingent Claim settlements or similar rights-relevant outcomes. These decision-makers are called “outcome-resolution sources” in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Ordinary market competition, disclosed advocacy, or non-controlling participation without such bias is out of scope.
-  - **Out of scope:** ordinary concentrated influence, or disclosed legitimate authority that does not distort governance, oversight, contestability, or outcome-resolution sources.
+  - **Named form — Capture of Resolution Pathways:**
+    - **What it covers:** concentrated incentives, control, or privileged information bias the actors, processes, data feeds, or authorities that decide Contingent Claim settlements or similar rights-relevant outcomes;
+    - **Defined term:** these decision-makers are called [Settlement Sources](markets_incentives_innovation.md#defa-s65-settlement-source) in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets); and
+    - **Out of scope:** ordinary market competition, disclosed advocacy, or non-controlling participation without such bias is out of scope.
+  - **Out of scope:** ordinary concentrated influence, or disclosed legitimate authority that does not distort governance, oversight, contestability, or settlement sources.
 <a id="system-capture-a"></a>
 <a id="capture-of-resolution-pathways-a"></a>
 - **How to measure and assess**
@@ -288,7 +293,11 @@ This file is the constitutional owner of definitions on **capture and resistance
     - control of critical gateways that others must pass through;
     - one-sided dependency that makes switching away costly or impractical; and
     - hidden routes by which beneficial control is actually held or exercised;
-    - for the named form, whether outcome-resolution sources are independent of parties with a material stake, whether multiple sources are used where feasible, whether dispute pathways are contestable, and whether market-making, settlement, and adjudication roles are separated where conflicts could distort outcomes.
+    - **For the named form (Capture of Resolution Pathways):**
+      - whether settlement sources are independent of parties with a material stake;
+      - whether multiple sources are used where feasible;
+      - whether dispute pathways are contestable; and
+      - whether market-making, settlement, and adjudication roles are separated where conflicts could distort outcomes.
   - **Secondary measure:** co-measures that expose capture even where formal governance appears intact:
     - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment);
     - [Systemic](capture_and_resistance.md#defc-s103-systemic);
@@ -296,7 +305,10 @@ This file is the constitutional owner of definitions on **capture and resistance
     - [Trust Degradation and Misleading Reliance](stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance);
     - for the named form, [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Oversight](apex_oversight_leg.md#oversight-constitutional), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), which tests whether settlement prices, odds, or resolution metrics substitute for independent outcome-resolution discipline.
 
-    **Secondary assessment:** When evaluating the primary trace, read with [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture) for whether foreseeable safeguards were missing, and with [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) where outcome-resolution pathways are [materially implicated](materiality_and_scrutiny.md#materially-implicated) (where those outcome-resolution pathways are materially in play), and test whether distortion persists behind formally compliant governance structures.
+  - **Secondary assessment:** When evaluating the primary trace:
+    - **Missing safeguards:** read with [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture) to check whether foreseeable safeguards were missing;
+    - **Resolution routes:** read with [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) where settlement routes are [materially implicated](materiality_and_scrutiny.md#materially-implicated) (where those routes are materially in play); and
+    - **Hidden distortion:** test whether distortion persists behind formally compliant governance structures.
 <a id="system-capture-c"></a>
 <a id="capture-of-resolution-pathways-c"></a>
 - **What must hold**
@@ -305,7 +317,10 @@ This file is the constitutional owner of definitions on **capture and resistance
     - adjudication; or
     - resource allocation.
   - **Secondary failure:** failure to detect, disclose, and mitigate capture where [materially implicated](materiality_and_scrutiny.md#materially-implicated) (where capture is materially in play).
-  - **Named-form failure:** parties with a material stake control or bias an outcome-resolution source, or make the resolution system impossible to audit; a capture label that does not reflect actual bias or control is also non-compliant. Where materially implicated, the system must satisfy this definition's obligations. Treating settlement prices, odds, or resolution metrics as decisive when Proxy Divergence is reasonably observable is also a failure.
+  - **Named-form failure:** where materially implicated, the system must satisfy this definition's obligations, and any of the following is a failure:
+    - **Biased or unauditable settlement:** parties with a material stake control or bias a settlement source, or make the resolution system impossible to audit;
+    - **False capture label:** applying a capture label that does not reflect actual bias or control; and
+    - **Relying on diverged proxies:** treating settlement prices, odds, or resolution metrics as decisive when material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
 

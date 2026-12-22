@@ -57,7 +57,7 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                                                  'Insider '
                                                                                                  'Advantage',
                                                                                                  'Def.A-S6.5 '
-                                                                                                 'Outcome-Resolution '
+                                                                                                 'Settlement '
                                                                                                  'Source'],
  '### Def.A-S3 Governance Seats, Records, and Binding Acts': ['Def.A-S3.1 Contest Seat',
                                                               'Def.A-S3.2 Initiating Seat',
