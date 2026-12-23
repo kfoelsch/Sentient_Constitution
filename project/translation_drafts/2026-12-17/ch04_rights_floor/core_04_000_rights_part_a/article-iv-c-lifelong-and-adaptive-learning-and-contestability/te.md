@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e -->
-<!-- canonical-section-sha256: 25c31796f4837927f8d339d806b3dccf6b333ebf51e22778924781486693404f -->
+<!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
+<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
 - [విద్యా స్వీయ నిర్ణయాధికారం](definitions/agency_consent_expression.md#defp41-educational-agency) · [O](definitions/agency_consent_expression.md#defp41-educational-agency) · [M](definitions/agency_consent_expression.md#educational-agency-a) · [A](definitions/agency_consent_expression.md#educational-agency-a) · [C](definitions/agency_consent_expression.md#educational-agency-c)
-- [సవాలు చేసే హక్కు](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [సవాలు చేసే హక్కు](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 - [సార్థక స్వీయ నిర్ణయాధికారం](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
 - [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [తనిఖీ చేయగలగడం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)

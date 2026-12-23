@@ -4221,125 +4221,105 @@
       "source_file_sha256": "2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b",
       "source_section_sha256": "b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a",
       "historical_review": "Search of October 25 legacy Part A translations found no direct translation of Article IV-C. Fresh work. Prior 19-locale drafts match section SHA-256 25c31796f4837927f8d339d806b3dccf6b333ebf51e22778924781486693404f; current source section changed to b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ar.md",
-          "draft_sha256": "21eb5ec98ebb6e49c4f0ab8eda6cc8cdfe560f0c1add74cee1f638cf44590ac0"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ar.md",
+          "draft_sha256": "80dc4325fabdf13de11c3339f3f7cc66a9a97587bf8850ac05d9b3de0e988a97"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/bn.md",
-          "draft_sha256": "554ea9be7107ba9c9de8fd5a9470ab544b0efa204c2e26956901b21edbee0f5d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/bn.md",
+          "draft_sha256": "4b55cda2d6f33d446fbca7840f17ac92d0a94e77de76abc0746f10e75aa930e9"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/es.md",
-          "draft_sha256": "5c11b94e4e60cdd7e2dba75399317246ca93f5d39bd0382bbb4b07250926ba8c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/es.md",
+          "draft_sha256": "d556ff6f99f4dbec04d72ee435a0b1b15b4de93bb68980c30f88cf436833dc42"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/fa.md",
-          "draft_sha256": "52218c1dfde66e03f601cba53213a20475f77f825aea6ba9d16b1450921caff4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/fa.md",
+          "draft_sha256": "ad84204ff8a1e7724695c3b79d835f8cb94f13eebb341bfafe7fc6d9aec618bb"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/fr.md",
-          "draft_sha256": "a497a77dbc498770603e4c710c7945c6dd1b5f3f25090172272f7afdfcec380b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/fr.md",
+          "draft_sha256": "763871d820ea5865f0ddd38f177a6ffcf91a035474a44c8ec3f98d02f8ce07a1"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/hi.md",
-          "draft_sha256": "52cfbb6d73ca093ca02f7305573f3fe2a150dbd3e7a39719a268452104462242"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/hi.md",
+          "draft_sha256": "1ae7008660ddfa331e55a35c69d330997b46201015c6ac4d653bc65a51f9ed36"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/id.md",
-          "draft_sha256": "1ab64384c8d0df784cc78d18728c724ab43a9323f0f3b01e4102d51d922f6ca6"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/id.md",
+          "draft_sha256": "74f11b765f019ca85190c63a6cca50cfc33a81f0a94559bdf3053d56bc0d7ed7"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ja.md",
-          "draft_sha256": "741cac44ced66f110dc3617a318e85adb44fb8d8513067e4a87c09d4f7be38c4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ja.md",
+          "draft_sha256": "03907b123d6e083a826f0ee8d8830d481acb58d3b2094d016c12fc9b1d38d3a5"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ko.md",
-          "draft_sha256": "c1ea96d96daf098d99fbaa670d8d694c00f66864a62b6c1ffcbde2cd5ea7cf73"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ko.md",
+          "draft_sha256": "dd6b97d87ebe9230c0c77515692e4fc71022c64413cf6f96829af6ff87c7a3c4"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/mr.md",
-          "draft_sha256": "4fdff3df0deaaefcfab93beadb1f389790afc0e57a1b6c522eef8efc4507501d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/mr.md",
+          "draft_sha256": "1183d8320a7ef909ab49bddc439ef1dedae90d2f8986a9650b77051d74194f06"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/pt.md",
-          "draft_sha256": "181ec9730065062e6d87b58b415ef09f7d86236ddab9a75f13fe363df9120c29"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/pt.md",
+          "draft_sha256": "a7ecd1876659bd8edf0461bffd1b386d1cb461259012339c4b29f918854e4584"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ru.md",
-          "draft_sha256": "21c60549c6c4d01740c0e8ad21efa98336ff960c1aa6af1bd5b3d54117a70e05"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ru.md",
+          "draft_sha256": "5ad6458abcf6f075ad836fc044e52241aa4ae37ae95f819d0beb4a01abcec3c6"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ta.md",
-          "draft_sha256": "2125038164299f0fc78e10baa939ff124df3ad8cf4bcae06faa80b7cf9739d2b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ta.md",
+          "draft_sha256": "f397600ac075f33f711c413f14f0741c95b677ff9aabe513a4a8ad0bd0dc2c20"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/te.md",
-          "draft_sha256": "b9adb8fd571ddd8af095aa282c35dc5be12bf872a59d798b0ca3561009adb986"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/te.md",
+          "draft_sha256": "2d76a03e21584336ccc98f0e6e6e7eb6ff0358666ac24dc971d9382453d36959"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/th.md",
-          "draft_sha256": "dfeeb3668341416bda19013c5f7ce19f4af1082396677a9d0155dfba9e64b3f0"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/th.md",
+          "draft_sha256": "7b826b74b008f32850231929aeaae6781baece8efb9f4ba5a888c61becbce9a5"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/tr.md",
-          "draft_sha256": "f3c30c1c3bc5c46529d04fe812a60326b988ceead8f7aef2396e0eee460cfd62"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/tr.md",
+          "draft_sha256": "db3e716d28a108243d0ad5647815e7bd5f935171b95a09fd0af7b7554c3acbcd"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ur.md",
-          "draft_sha256": "5a1ca61d332554c18e8f4a70b0da2150c612f88f5c78f9a4b42821b08fc9ef7e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/ur.md",
+          "draft_sha256": "c5a6023706415e15bd74f0a39ba966f6c97886fa0f454158f913ce63f909337f"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/vi.md",
-          "draft_sha256": "a508f446234214079f1a06ee8b85296afc70c2d0fd2b2db008c93d91c35cabfa"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/vi.md",
+          "draft_sha256": "11e3315751f6600f32eee989220a7fa26c13f56f320cabb6d3ca9aeaa6da4ed4"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/zh.md",
-          "draft_sha256": "6160258afdaf7daa71a9f621525fd86796f8b0a12ee70058fe1293067d868742"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-c-lifelong-and-adaptive-learning-and-contestability/zh.md",
+          "draft_sha256": "2ea53059a18d5febc784f9dfcf1e4da12c88adc88af73c31ebced5244ad1d6ea"
         }
       },
       "historical_locale_count": 19,
