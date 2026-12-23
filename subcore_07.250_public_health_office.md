@@ -38,12 +38,12 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - **The rights:** [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) set what care every sentient is owed and the limits on care without consent. The office serves those rights and does not narrow them.
 - **The providers:** hospitals, clinics, pharmacies, and other providers give care. The office buys and distributes countermeasures and keeps medicines affordable; it does not run hospitals or give individual treatment.
-- **Emergencies:** the assembly declares a public health emergency and chooses its measures under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The office advises, and does not declare or impose.
+- **Emergencies:** a public health emergency starts automatically when the office certifies that a published threshold is crossed (§4.4 *Emergency Thresholds*), and an assembly may also declare one under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The executive and the assembly choose any restrictive measures; the office certifies and advises, and imposes nothing.
 
 **Subcore scope:** The office:
 
 - **Its watch and advice:**
-  - watches population health and warns early (§4 *Watching Population Health*); and
+  - watches population health, warns early, and certifies emergency thresholds (§4 *Watching Population Health*); and
   - publishes health guidance and advises in emergencies (§8 *Guidance and Emergency Advice*);
 - **Its services:**
   - buys, stores, and distributes vaccines and other medical countermeasures (§5 *Vaccines and Countermeasures*);
@@ -148,7 +148,7 @@ The office answers to no one about what it finds or how it allocates:
 
 *In plain terms: the office tracks disease and health across the population, warns as soon as something changes, and keeps the health information it holds away from anyone who could use it against a sentient.*
 
-The office watches population health under the three subsections below.
+The office watches population health under the four subsections below.
 
 <a id="41-what-it-watches"></a>
 #### 4.1 What It Watches
@@ -179,6 +179,21 @@ The office handles health data about sentients on these terms:
 - **One way:** it publishes and passes on health data only as statistics, under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), except to a provider for a sentient's own care under a published rule;
 - **Contact tracing:** where contact tracing is used, it rests on consent where possible, uses data only for tracing, and deletes it when the published period ends; and
 - **Never to enforcement:** no health data the office holds reaches enforcement, intelligence, immigration, an employer, or an insurer, and no exceptional-powers body may require it.
+
+<a id="44-emergency-thresholds"></a>
+#### 4.4 Emergency Thresholds
+
+The office sets and certifies the thresholds that start a public health emergency on these terms:
+
+- **The thresholds:**
+  - **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
+  - **What they measure:** the thresholds combine at least the rate of spread, the number of known cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, and a threat new to medicine that spreads between sentients meets a lower threshold; and
+  - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip;
+- **Certifying a crossing:**
+  - **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread;
+  - **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
+  - **Fixed while in force:** no threshold may change while an emergency it governs is in force, except to correct a published error that the Public Audit Office verifies; and
+  - **Open to challenge:** the Public Audit Office verifies the data behind each certification, and anyone affected may challenge a certification in a forum.
 
 <a id="5-vaccines-and-countermeasures"></a>
 ### 5. Vaccines and Countermeasures
@@ -358,7 +373,7 @@ The office guides and advises on these terms:
 
 - **Public guidance:** it publishes health guidance in plain language and in the languages its population uses, with its evidence and confidence, and corrects it in public as evidence changes;
 - **Care first:** its guidance on substance use and addiction favors care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires;
-- **Emergency advice:** before an assembly declares or renews a public health emergency, the office publishes its assessment of the threat, the measures likely to help, the least restrictive ones that would work, and the support each restriction needs;
+- **Emergency advice:** as soon as a public health emergency starts, and before any restrictive measure under it is confirmed or renewed, the office publishes its assessment of the threat, the measures likely to help, the least restrictive ones that would work, and the support each restriction needs;
 - **When to stop:** it tells the assembly and the public as soon as its evidence shows that a measure is no longer needed; and
 - **No stigma:** its guidance never blames a group for a disease, and it publishes a correction when others do so in the name of public health.
 
@@ -455,15 +470,20 @@ For this office:
 
 *In plain terms: the office tracks how fast it warns, how fairly and quickly countermeasures reach sentients, what medicines cost, and how often they run short.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least the processes below.
 
-- **Warning time:** time from the first signal of a health threat to a published warning;
+For watching and warning:
+
+- **Warning time:** time from the first signal of a health threat to a published warning, and from a threshold crossing to its certification;
+- **Health gaps:** gaps in health and access between groups and places; and
+- **Prevention:** coverage of listed preventive services by group and place, and the measured results of each community program.
+
+For its services:
+
 - **Reach:** time from receipt to delivery of countermeasures, and coverage by group and place;
 - **Prices and spending:** prices paid and charged for listed medicines, and out-of-pocket costs;
-- **Shortages:** shortages of listed medicines, and time to restore supply;
-- **Prevention:** coverage of listed preventive services by group and place, and the measured results of each community program;
-- **Crisis response:** time to answer the crisis line, time for a crisis team to arrive, and how often enforcement attends a mental-health crisis; and
-- **Health gaps:** gaps in health and access between groups and places.
+- **Shortages:** shortages of listed medicines, and time to restore supply; and
+- **Crisis response:** time to answer the crisis line, time for a crisis team to arrive, and how often enforcement attends a mental-health crisis.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
