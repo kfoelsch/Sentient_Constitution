@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,7 +43,7 @@
 - **ప్రజారోగ్య అవసరాలు:** టీకా అవసరం లేదా నివారణ చికిత్స/పరీక్షకు ఇలాంటి అవసరం, సంరక్షణను నిరాకరించే హక్కును పరిమితం చేస్తుంది. ఇది [అధ్యాయం రెండు §7.1 పరిమితి క్రమశిక్షణ](core_02.000_values_principles.md#71-limitation-discipline)లో ఉత్తీర్ణమై, ప్రతి షరతును నెరవేర్చినప్పుడే అనుమతించబడుతుంది:
 +  - **హాని తులన అవసరానికి అనుకూలం:** ఇతర sentients‌కు నివారించగలమని అంచనా వేసిన హాని, [జీవితకాల సమాన యూనిట్లు (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)లో కొలిస్తే, తప్పనిసరిగా పాటించాల్సిన sentients‌కు కలిగే అంచనా హానికంటే స్పష్టంగా ఎక్కువగా ఉండాలి. ఆ రెండో సంఖ్యలో చర్య వల్ల వచ్చే ఆరోగ్య ప్రమాదం, స్వశరీరంపై నియంత్రణ కోల్పోవడం రెండూ ఉంటాయి; [సబ్‌కోర్ 10-D §3.2 LEQU వాడకంపై పరిమితులు](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) వర్తిస్తాయి. ప్రమాదం ఆ sentient‌కే పడితే అది అవసరాన్ని సమర్థించదు.
 +  - **మినహాయింపులూ అదే తులనను అనుసరించాలి:** చర్య వల్ల కలిగే అంచనా హాని, ఆ వ్యక్తి నివారించే హానిలో తన వాటాకన్నా ఎక్కువైతే అతనికి మినహాయింపు ఇవ్వాలి; ఏ sentient‌నూ నికర నష్టం మోయమని బలవంతం చేయరాదు. [**అధికరణం XI-A** (*మనస్సాక్షి, మతం, సమాన ప్రపంచదృష్టి స్వేచ్ఛ*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) కింద మనస్సాక్షి విషయాలకు స్థలం ఉండాలి, [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality) పాటించాలి.
-+  - **అభివృద్ధి చెందుతున్న sentients:** సమాచారం తెలిసి సమ్మతి ఇవ్వలేని అభివృద్ధి చెందుతున్న sentient తరఫున సంరక్షకుడు [**అధికరణం VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*అభివృద్ధి చెందుతున్న Sentients, ఉత్తమ ప్రయోజనం, దశలవారీ సామర్థ్యం*)లోని ఉత్తమ ప్రయోజన ప్రమాణంతో నిర్ణయిస్తాడు.
++  - **అభివృద్ధి చెందుతున్న sentients:** సమాచారం తెలిసి సమ్మతి ఇవ్వలేని అభివృద్ధి చెందుతున్న sentient తరఫున సంరక్షకుడు [**అధికరణం VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*అభివృద్ధి చెందుతున్న Sentients, ఉత్తమ ప్రయోజనం, దశలవారీ సామర్థ్యం*)లోని ఉత్తమ ప్రయోజన ప్రమాణంతో నిర్ణయిస్తాడు.
 +    - ఆ చర్య అభివృద్ధి చెందుతున్న sentient‌కే ఇచ్చే రక్షణను నిర్ణయంలో లెక్కించాలి; కానీ అది ప్రజారోగ్య అవసరాన్ని సమర్థించే హానిలో లెక్కించబడదు.
 +    - సంరక్షకుడి మనస్సాక్షి లేదా సౌలభ్యం అభివృద్ధి చెందుతున్న sentient‌కు బదిలీగా నిర్ణయించలేడు.
 +    - ఉత్తమ ప్రయోజన ప్రమాణాన్ని తీరచని నిరాకరణను ఆ అధికరణం కింద సమీక్షించాలి; ఈ ప్రజారోగ్య నియమం కింద అమలు చేయరాదు.

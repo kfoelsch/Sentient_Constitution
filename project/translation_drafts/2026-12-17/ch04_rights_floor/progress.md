@@ -49,6 +49,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVIII-D: Duties to Give Facts](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-C: Standing Forums and Record Supervision](core_04.050_rights_part_f.md#article-xxviii-c-standing-forums-and-record-supervision) | 19/19 | drafted_unreviewed |
 | [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) | 19/19 | drafted_unreviewed |
-| [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | 0/19 | refresh_needed |
+| [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | 19/19 | drafted_unreviewed |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.

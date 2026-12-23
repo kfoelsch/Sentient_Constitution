@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -45,7 +45,7 @@ Cet article protège l’autopropriété du corps et de la composition génétiq
 - **Exigences de santé publique :** une obligation de vaccination, de traitement préventif ou de dépistage limite le droit de refuser les soins. Elle n’est autorisée que si elle satisfait au [Chapitre Deux §7.1 Discipline des limitations](core_02.000_values_principles.md#71-limitation-discipline) et remplit chacune des conditions suivantes :
   - **La balance des préjudices lui est favorable :** le préjudice qu’elle devrait prévenir pour les autres êtres sentients, mesuré en [Unités équivalentes de durée de vie (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ), dépasse clairement le préjudice qu’elle devrait causer aux êtres sentients tenus de s’y conformer, également mesuré en LEQU. Ce second chiffre compte le risque sanitaire de la mesure et la perte de contrôle sur son corps, selon les limites du [Sous-cœur 10-D §3.2 Limites à l’utilisation des LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ). Le risque qui ne pèse que sur l’être sentient lui-même ne compte pas en faveur de l’obligation.
   - **Les exemptions suivent la même balance :** toute personne pour qui le préjudice attendu de la mesure dépasse sa part du préjudice évité en est exemptée, afin qu’aucun être sentient ne subisse une perte nette. Une place reste réservée aux questions de conscience au titre de l’[**Article XI-A** (*Liberté de conscience, de religion et de vision du monde comparable*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview), conformément à la [Proportionnalité](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-  - **Êtres sentients en développement :** lorsqu’un être sentient en développement ne peut pas encore donner un consentement éclairé, la personne qui en prend soin décide selon la norme de l’intérêt supérieur prévue à l’[**Article VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Êtres sentients en développement, intérêt supérieur et capacité graduelle*).
+  - **Êtres sentients en développement :** lorsqu’un être sentient en développement ne peut pas encore donner un consentement éclairé, la personne qui en prend soin décide selon la norme de l’intérêt supérieur prévue à l’[**Article VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Êtres sentients en développement, intérêt supérieur et capacité graduelle*).
     - La protection que la mesure apporte à l’être en développement lui-même compte dans cette décision, mais pas pour justifier une exigence de santé publique.
     - La conscience ou la commodité de la personne qui en prend soin ne se substitue pas à celle de l’être en développement.
     - Un refus contraire à la norme de l’intérêt supérieur est examiné au titre de cet article, et non imposé au titre de la présente règle de santé publique.

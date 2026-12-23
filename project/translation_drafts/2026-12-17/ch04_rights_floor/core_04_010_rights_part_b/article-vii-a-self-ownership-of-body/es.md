@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -45,7 +45,7 @@ Este artículo protege la autopropiedad corporal y la composición genética —
 - **Requisitos de salud pública:** exigir vacunación u otro tratamiento o prueba preventiva limita el derecho a rechazar atención. Solo se permite si supera [Capítulo Dos §7.1 Disciplina de las limitaciones](core_02.000_values_principles.md#71-limitation-discipline) y cumple todas estas condiciones:
   - **El balance de daños la favorece:** el daño a otros seres sintientes que se espera prevenir, medido en [Unidades Equivalentes de Vida (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ), supera claramente el daño esperado para quienes deben cumplir, también medido en LEQU. La segunda cifra incluye tanto el riesgo sanitario de la medida como la pérdida de control sobre el propio cuerpo, con los límites de [Subcore 10-D §3.2 Límites al uso de LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ). El riesgo que solo recae en el propio ser sintiente no cuenta a favor del requisito.
   - **Las exenciones siguen el mismo balance:** queda exenta toda persona para quien el daño esperado de la medida supere su propia parte del daño que previene; así nadie debe soportar una pérdida neta. Se mantiene el espacio para asuntos de conciencia conforme al [**Artículo XI-A** (*Libertad de conciencia, religión y cosmovisión comparable*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview), de acuerdo con [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-  - **Seres sintientes en desarrollo:** cuando un ser sintiente en desarrollo aún no pueda dar consentimiento informado, decide una persona cuidadora según el criterio del interés superior del [**Artículo VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Seres sintientes en desarrollo, interés superior y capacidad gradual*).
+  - **Seres sintientes en desarrollo:** cuando un ser sintiente en desarrollo aún no pueda dar consentimiento informado, decide una persona cuidadora según el criterio del interés superior del [**Artículo VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Seres sintientes en desarrollo, interés superior y capacidad gradual*).
     - La protección que la medida ofrece al propio ser en desarrollo cuenta para esa decisión, aunque no cuenta para el requisito de salud pública.
     - La conciencia o conveniencia de la persona cuidadora no sustituye la del ser en desarrollo.
     - El rechazo que no cumpla el criterio del interés superior se revisa conforme a ese artículo, no se aplica por la fuerza bajo esta regla de salud pública.
