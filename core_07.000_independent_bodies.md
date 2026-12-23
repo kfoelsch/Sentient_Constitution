@@ -195,7 +195,9 @@ An Independent Body's decision-makers are chosen by lot from the sentients who p
 
 Once seated, an Independent Body's decision-makers are protected and kept free of conflicting roles:
 
-- **Removal:** a decision-maker may be removed mid-term only for a published cause, through a removal pathway under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), and the removal is open to challenge. Removal, reassignment, or loss of pay because of a decision, finding, published figure, or dissent is barred.
+- **Removal:**
+  - **Cause and challenge:** a decision-maker may be removed mid-term only for a published cause, through a removal pathway under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), and the removal is open to challenge.
+  - **Protected good-faith work:** removing, reassigning, or cutting the pay of any decision-maker or staff sentient because of a decision, finding, published figure, warning, forecast, dissent, or good-faith judgment that later proves wrong — or for declining to issue one — is barred. Errors in method are answered through open correction and audit under [§6.3 Open Work and Corrections](#63-open-work-and-corrections) and [§6.4 Audit and Challenge](#64-audit-and-challenge).
 - **Seats:** it publishes a seat map that places all four seats under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) for each of its materially binding acts.
 - **No dual roles:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no holder of a decision seat in the body may at the same time hold a Primary Role in another public institution, and never in a body it funds, checks, or measures, or hold a [material stake](core_00.000_preamble.md#material-stake) in a matter before it. No one may at the same time hold a seat in the Independent Body and a seat in any assembly, executive, or forum whose members are elected or drawn by that body.
 
@@ -504,13 +506,16 @@ A refusal, a late answer, or a broken feed is published and can be overcome:
 
 *In plain terms: the body publishes the basis for its work, corrects mistakes in public with the earlier version left visible, and shows each year how its past work held up.*
 
-Others can check an Independent Body's work, and its mistakes are fixed in the open:
+Others can check an Independent Body's work, and its mistakes are fixed in the open (applying the public-institution floor in [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record)):
 
-- **Published with its basis:** each result, finding, rating, or release is published with the evidence, data, methods, assumptions, and uncertainty behind it, subject to [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy). *Withheld, but still checkable* in [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy) applies to what cannot be public;
-- **Corrected openly:** preliminary results and revisions are labeled as such. The body corrects errors openly, states each error's effect and the reason for the correction, and publishes the correction alongside the affected work;
-- **History kept:** the earlier version and the correction history stay visible beside the corrected work;
-- **Anyone may point out an error:** any sentient may ask the body to correct an error of fact or method, and the body publishes its answer; and
-- **Track record:** each yearly report shows how the body's past work held up. A body whose work forecasts, warns, rates, or estimates scores that work against what later happened, by a published method, including where it was wrong in either direction. Every body reports how often its materially binding acts were corrected on audit or challenge, and what it changed as a result.
+- **Basis, reply, and track record:**
+  - **Published with its basis:** each result, finding, rating, or release is published with the evidence, data, methods, assumptions, and uncertainty behind it, subject to [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy). *Withheld, but still checkable* in [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy) applies to what cannot be public;
+  - **Public reply when named:** when an Independent Body names a body or sentient in an adverse finding, rating, or warning, it gives that named party the draft and a published window to answer — or invites a simultaneous reply where an urgent warning cannot wait — and publishes the answer alongside the finding; and
+  - **Track record:** each yearly report shows how the body's past work held up. A body whose work forecasts, warns, rates, or estimates scores that work against what later happened, by a published method, including where it was wrong in either direction. Every body reports how often its materially binding acts were corrected on audit or challenge, and what it changed as a result.
+- **Corrections and error reports:**
+  - **Corrected openly:** preliminary results and revisions are labeled as such. The body corrects errors openly, states each error's effect and the reason for the correction, and publishes the correction alongside the affected work;
+  - **History kept:** the earlier version and the correction history stay visible beside the corrected work; and
+  - **Anyone may point out an error:** any sentient may ask the body to correct an error of fact or method, and the body publishes its answer.
 
 <a id="64-audit-and-challenge"></a>
 #### 6.4 Audit and Challenge
@@ -706,7 +711,7 @@ Every adopter has these offices, grouped as in the chart:
 
 **Technical:**
 
-- **Public Risk Office** ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)): watches material risks to others in every field, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Research Evaluation, Compensation, Standards, Root-Cause Evaluation.
+- **Public Risk Office** ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)): watches material risks to others in every field, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Policy, Research Evaluation, Compensation, Standards, Root-Cause Evaluation, Health.
 - **Public Research Evaluation Office** ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)): rates the research claims that public decisions rely on, commissions replications, and keeps the public registry of replications and corrections. *Works with:* Policy, Stewardship, Information, Risk, Safety, Creation and Invention, Ecology, Standards, Education.
 - **Public Root-Cause Evaluation Office** ([Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office)): assigns independent leads for root-cause analyses and keeps the public register of lessons across bodies. *Works with:* Risk, Safety, and any body whose failure it analyzes.
 - **Public Standards Office** ([Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office)): publishes free, open, vendor-neutral technical standards, reference designs, and verification registries. *Works with:* Risk, Safety, Research Evaluation, Infrastructure, Ecology, Contracting, Education.

@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import unittest
 
-from structure_density_audit import MANY, WORDS, scan_text
+from structure_density_audit import MANY, SEMICOLONS, WORDS, scan_text
 
 
 def run(n: int, sub: int = 0) -> str:
@@ -55,7 +55,21 @@ class StructureDensityTests(unittest.TestCase):
         self.assertEqual(self.count("<details>\n- x\n  - " + long + "\n</details>\n"), 0)
 
     def test_link_targets_are_not_counted(self) -> None:
-        self.assertEqual(self.count("- **R:** Text.\n  - " + "[word](file-a-b.md#c-d) " * 100), 0)
+        self.assertEqual(self.count("- **R:** Text.\n  - " + "[word](file-a-b.md#c-d) " * WORDS), 0)
+
+    def test_inline_semicolon_lists_flag_in_bullets_and_prose(self) -> None:
+        packed_bullet = "- **May not:** a; b; c; d.\n"
+        found = scan_text("core_x.md", "#### A\n\n" + packed_bullet)
+        self.assertEqual([(f.semicolons, f.provisions, f.items) for f in found], [(SEMICOLONS, 1, 1)])
+        self.assertEqual(self.count("#### A\n\n- **May not:** a; b; c.\n"), 0)
+        self.assertEqual(self.count("#### A\n\n- **May not:** a; b; c; d. <!-- structure-density: keep -->\n"), 0)
+        self.assertEqual(self.count("#### A\n\n- **May:** a &nbsp; b &amp; c &lt; d.\n"), 0)
+
+        packed_prose = "Held by, for example: a; b; c; d.\n"
+        found_prose = scan_text("core_x.md", "#### A\n\n" + packed_prose)
+        self.assertEqual([(f.semicolons, f.provisions, f.items) for f in found_prose], [(SEMICOLONS, 0, 0)])
+        self.assertEqual(self.count("#### A\n\n| a; b; c; d | e |\n"), 0)
+        self.assertEqual(self.count("<details>\n" + packed_prose + "</details>\n"), 0)
 
     def test_unlabeled_top_level_lists_and_overlong_items_flag(self) -> None:
         plain = "".join(f"- plain item {i};\n" for i in range(MANY))

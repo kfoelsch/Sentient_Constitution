@@ -170,7 +170,7 @@ The office publishes one **public pay schedule** for its adopter, by formula:
 Wherever outcomes can be measured, the office designs, with each institution, the outcome rewards for its kinds of work:
 
 - **Measures:** each reward rests on published measures of the long-term results the work exists to produce, under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do), not on activity, volume, or short-term targets.
-- **Scoring:** where a role makes forecasts or estimates, they are scored by a proper scoring rule, one under which stating one's honest estimate always scores best, as in [Subcore 7-E §7 Limits on Its Power](subcore_07.050_public_risk_office.md#7-limits-on-its-power) (*Rewarded for accuracy, not volume*).
+- **Scoring:** where a role makes forecasts or estimates, they are scored by a proper scoring rule, one under which stating one's honest estimate always scores best, as in [Subcore 7-E §3.3 Limits on Power and Accuracy Incentives](subcore_07.050_public_risk_office.md#33-limits-on-power-and-accuracy-incentives) (*Rewarded for accuracy, not volume*).
 - **Share:** the outcome reward is a published share of pay on top of base pay, never so large that a role holder depends on it to live.
 - **Where outcomes cannot be measured:** the role is paid base pay only, and the office says why no outcome reward is used.
 

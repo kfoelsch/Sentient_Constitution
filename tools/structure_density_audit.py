@@ -17,6 +17,10 @@ unindented text between them. A run is reported when it has
 Overlong item. A top-level list item, or a sub-item at any depth, whose own line has more than
 WORDS words should be broken up, usually into sub-items. Having sub-items does not excuse it.
 
+Inline semicolon list. A list item or prose line with at least SEMICOLONS semicolons (4+ clauses
+packed onto one line) should be broken into bullets or sub-items. Semicolons inside Markdown link
+targets or HTML entities are not counted.
+
 Not read: fenced code, the Trace and Definitions widgets (the ``<details>`` blocks), tables,
 and ``doc_architecture.md``. A run that reads better ungrouped, or a provision that reads better whole, can carry the
 marker ``<!-- structure-density: keep -->`` (on the run's first provision, or on that line).
@@ -51,7 +55,8 @@ BASELINE_NAME = "structure_density"
 MANY = 5
 SOME = 4
 LONG = 20
-WORDS = 120
+WORDS = 70
+SEMICOLONS = 3
 MARKER = "<!-- structure-density: keep -->"
 EXEMPT = frozenset({"doc_architecture.md"})
 
@@ -68,16 +73,27 @@ class Finding:
     provisions: int
     items: int
     words: int = 0  # set for an overlong provision or sub-item
+    semicolons: int = 0  # set for an inline semicolon list in a bullet or prose line
     snippet: str = ""
 
 
 _TARGET = re.compile(r"\]\([^)\s]+\)")
+_ENTITY = re.compile(r"&[A-Za-z0-9#]+;")
 
 
 def overlong(line: str) -> int:
     """Word count of the list item on this line when it is overlong, else 0."""
     words = len(re.findall(r"[A-Za-z0-9][\w'’-]*", _TARGET.sub("]", line)))
     return 0 if words <= WORDS or MARKER in line else words
+
+
+def inline_semicolons(line: str) -> int:
+    """Semicolon count on this line when it packs an inline list (>= SEMICOLONS), else 0."""
+    if MARKER in line:
+        return 0
+    clean = _ENTITY.sub("", _TARGET.sub("]", line))
+    count = clean.count(";")
+    return count if count >= SEMICOLONS else 0
 
 
 def scan_text(rel_path: str, text: str) -> list[Finding]:
@@ -94,13 +110,13 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         while nested and int(nested[-1][0]) >= min_indent:
             _ind, n_start, n_count, n_kept, n_snip = nested.pop()
             if not n_kept and int(n_count) >= MANY:
-                findings.append(Finding(rel_path, int(n_start), section, int(n_count), int(n_count), 0, str(n_snip)))
+                findings.append(Finding(rel_path, int(n_start), section, int(n_count), int(n_count), 0, 0, str(n_snip)))
 
     def close() -> None:
         nonlocal start, provisions, items, flat, start_snippet
         flush_nested(0)
         if not flat and (provisions >= MANY or (provisions >= SOME and items >= LONG)):
-            findings.append(Finding(rel_path, start, section, provisions, items, 0, start_snippet))
+            findings.append(Finding(rel_path, start, section, provisions, items, 0, 0, start_snippet))
         start = provisions = items = 0
         start_snippet = ""
         flat = False
@@ -142,7 +158,10 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
             items += 1
             words = overlong(raw)
             if words:
-                findings.append(Finding(rel_path, idx, section, 1, 1, words, stripped[:100]))
+                findings.append(Finding(rel_path, idx, section, 1, 1, words, 0, stripped[:100]))
+            semis = inline_semicolons(raw)
+            if semis:
+                findings.append(Finding(rel_path, idx, section, 1, 1, 0, semis, stripped[:100]))
         elif raw[0].isspace():
             indent = len(raw) - len(raw.lstrip(" "))
             if _ITEM.match(raw):
@@ -154,23 +173,32 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
                 items += bool(provisions)
                 words = overlong(raw)
                 if words:
-                    findings.append(Finding(rel_path, idx, section, 0, 1, words, stripped[:100]))
+                    findings.append(Finding(rel_path, idx, section, 0, 1, words, 0, stripped[:100]))
+                semis = inline_semicolons(raw)
+                if semis:
+                    findings.append(Finding(rel_path, idx, section, 0, 1, 0, semis, stripped[:100]))
             else:
                 flush_nested(indent + 1)
         elif stripped.startswith("<a id="):
             continue
         else:
             close()
+            if not stripped.startswith("|"):
+                semis = inline_semicolons(raw)
+                if semis:
+                    findings.append(Finding(rel_path, idx, section, 0, 0, 0, semis, stripped[:100]))
     close()
     return findings
 
 
 def _format_finding(f: Finding) -> str:
-    what = (
-        f"one {'top-level item' if f.provisions else 'sub-item'} of {f.words} words"
-        if f.words
-        else f"{f.provisions} top-level items, {f.items} list items, no group headings"
-    )
+    if f.words:
+        what = f"one {'top-level item' if f.provisions else 'sub-item'} of {f.words} words"
+    elif f.semicolons:
+        kind = "top-level item" if f.provisions else ("sub-item" if f.items else "prose line")
+        what = f"inline semicolon list ({f.semicolons} semicolons) in {kind}"
+    else:
+        what = f"{f.provisions} top-level items, {f.items} list items, no group headings"
     return f"{f.file}:{f.line}: {RULE}: {what}: {f.section}"
 
 
@@ -179,7 +207,7 @@ def _detailed_findings(findings: list[Finding]) -> list[tuple[str, str, str]]:
     out: list[tuple[str, str, str]] = []
     for f in findings:
         seen = seen_by_file.setdefault(f.file, Counter())
-        kind = "overlong" if f.words else "ungrouped"
+        kind = "overlong" if f.words else ("inline-list" if f.semicolons else "ungrouped")
         snippet = f"{kind} | {f.section} | {f.snippet}"
         key = audit_baseline.make_key(f.file, snippet, seen)
         out.append((key, snippet, _format_finding(f)))
@@ -221,12 +249,13 @@ def main() -> int:
         )
         return 0
     if args.paths or args.strict:
-        for f in sorted(findings, key=lambda f: (-f.items, -f.words)):
+        for f in sorted(findings, key=lambda f: (-f.items, -f.words, -f.semicolons)):
             print("  " + _format_finding(f))
         verdict = "PASS" if not findings else ("FAIL" if args.strict else "ADVISORY")
         print(
-            f"{verdict}: {RULE}: {sum(not f.words for f in findings)} ungrouped list(s), "
-            f"{sum(bool(f.words) for f in findings)} overlong top-level item(s) or sub-item(s)."
+            f"{verdict}: {RULE}: {sum(not f.words and not f.semicolons for f in findings)} ungrouped list(s), "
+            f"{sum(bool(f.words) for f in findings)} overlong item(s), "
+            f"{sum(bool(f.semicolons) for f in findings)} inline semicolon list(s)."
         )
         return 1 if findings and args.strict else 0
 
@@ -235,7 +264,7 @@ def main() -> int:
     failed = False
     if new_findings:
         failed = True
-        print(f"FAIL: {RULE} — {len(new_findings)} new ungrouped list(s) or overlong item(s).")
+        print(f"FAIL: {RULE} — {len(new_findings)} new ungrouped list(s), overlong item(s), or inline semicolon list(s).")
         for msg in new_findings:
             print("  " + msg)
     if stale:
@@ -248,15 +277,17 @@ def main() -> int:
             print("  " + k)
     if failed:
         return 2
-    ungrouped = sum(not f.words for f in findings)
+    ungrouped = sum(not f.words and not f.semicolons for f in findings)
     overlong_n = sum(bool(f.words) for f in findings)
+    inline_n = sum(bool(f.semicolons) for f in findings)
     print(
-        f"PASS: {RULE} — no new ungrouped lists or overlong items "
+        f"PASS: {RULE} — no new ungrouped lists, overlong items, or inline semicolon lists "
         f"({len(findings)} legacy baseline entry(ies) tracked)."
     )
     print(
         f"ADVISORY: {RULE}: {ungrouped} ungrouped list(s), "
-        f"{overlong_n} overlong top-level item(s) or sub-item(s) in shrink-only baseline."
+        f"{overlong_n} overlong item(s), "
+        f"{inline_n} inline semicolon list(s) in shrink-only baseline."
     )
     return 0
 
