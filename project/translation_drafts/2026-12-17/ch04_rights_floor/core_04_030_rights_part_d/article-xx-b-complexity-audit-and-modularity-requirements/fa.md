@@ -1,0 +1,46 @@
+<!-- locale: fa -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 4b29e77e34425fca46ed92267bcb8353c9c9c98b783213dd74b8d6f864a342cb -->
+<!-- source-title: Article XX-B: Complexity Audit and Modularity Requirements -->
+<!-- source-anchor: #article-xx-b-complexity-audit-and-modularity-requirements -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### ماده XX-B: ممیزی پیچیدگی و الزامات ماژولار بودن
+<details>
+<summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
+
+- مبانی بالادستی: اصول فصل دوم
+  - [§4 ایمنی](core_02.000_values_principles.md#4-safety-harm-constraint)،
+  - [زیرمجموعه 8-B §4 ارزیابی گواهی کل سامانه](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4)، از طریق
+  - [زیرمجموعه 8-B §6 ارزیابی‌های کف حقوق و حوزه‌ها](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)، و
+  - [فصل دوم §17.5 معماری ماژولار و انضباط وابستگی](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5)، و
+  - [فصل دوم §20 کاربرد یکپارچه](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
+
+- [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [وابستگی](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [یکپارچگی مرز سامانه](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
+
+</details>
+
+<strong><span style="color: #2563eb;">اجرا:</span></strong> [فهم‌پذیری و سرپرستی پیچیدگی](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
+
+*به زبان ساده: پیچیدگی را نمی‌توان — از راه‌های فنی، سازمانی، قراردادی یا رویه‌ای — به دیواری در برابر ممیزی، اعتراض یا اصلاح تبدیل کرد.*
+
+این ماده حداقل‌های ممیزی پیچیدگی، ماژولار بودن، منع لایه‌گذاریِ مانع و هم‌ترازی پروتکل را تعیین می‌کند:
+
+- **ممیزی پیچیدگی و ماژولار بودن:** سامانه‌های حیاتی باید امکان ارزیابی مستقل موارد زیر را فراهم کنند:
+  - پیچیدگی؛
+  - درهم‌تنیدگی وابستگی‌ها؛
+  - شیوه‌های شکست؛
+  - مرزهایی که در آن مسئولیت یا مشاهده‌پذیری واگذار می‌شود.
+- **معماری ماژولار:** سامانه‌های حیاتی **باید** چنان ساختاربندی شوند که مؤلفه‌ها، مسئولیت هر مؤلفه و وابستگی میان مؤلفه‌ها مستقلاً قابل شناسایی و بررسی باشند. وابستگی‌ها باید در رابط‌ها اعلام شوند، از آنچه کارکرد لازم دارد گسترده‌تر نباشند و با همان مرزهای مورد ممیزی نقشه‌برداری شوند. مسئولیت و مشاهده‌پذیری باید در هر مرز داخلی حفظ شود. ساختار ماژولاری که مسئولیت را پنهان کند یا ممیزی کل سامانه را ناکام بگذارد، طبق بند بعدی لایه‌گذاریِ مانع است و این الزام را برآورده نمی‌کند.
+- **منع لایه‌گذاریِ مانع:** پیچیدگی را نمی‌توان از طریق لایه‌گذاری فنی، سازمانی، قراردادی یا رویه‌ای برای ناکام گذاشتن ممیزی، اعتراض یا اصلاح به کار برد. این کف حقوق برای انضباط سطح اصول در [فصل دوم §5.2.4 (*انضباط منع استفاده از پیچیدگی برای ناکام گذاشتن حقوق*)](core_02.000_values_principles.md#524-complexity-as-defeat-discipline) است.
+- **هم‌ترازی پروتکل:** ارزیابی باید با موارد زیر سازگار باشد:
+  - **[CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*فهم‌پذیری و سرپرستی پیچیدگی*) — *فهم‌پذیری و سرپرستی پیچیدگی***؛
+  - الزامات پذیرفته‌شده برای پیاده‌سازی ارائه و معماری.
+
+  هرگاه CS-4.315 (*فهم‌پذیری و سرپرستی پیچیدگی*) و پیاده‌سازیِ گنجانده‌شده تعارض داشته باشند، الزام دارای [کامل‌ترین اثر حمایتی](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) حاکم است.

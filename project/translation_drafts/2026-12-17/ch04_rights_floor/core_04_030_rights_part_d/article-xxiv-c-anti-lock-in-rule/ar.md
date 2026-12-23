@@ -1,0 +1,40 @@
+<!-- locale: ar -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 931727a3430f5d96f16cc488075d328be6ffb54b37002683ea2e8bafbfcad46c -->
+<!-- source-title: Article XXIV-C: Anti-Lock-In Rule -->
+<!-- source-anchor: #article-xxiv-c-anti-lock-in-rule -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### المادة XXIV-C: قاعدة مكافحة الاحتجاز
+<details>
+<summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
+
+- المبادئ المرجعية:
+  - [الفصل الثاني §7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)،
+  - [النواة الفرعية 8-B §4 تقييم اعتماد النظام ككل](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) حتى
+  - [النواة الفرعية 8-B §6 تقييمات أرضية الحقوق والمجالات](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)، و
+  - [الفصل الثاني §17 الحوكمة في ظل الانضباط بالوصاية](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
+
+- [الاحتجاز المنظومي](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
+- [الاعتمادية](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [القدرة الفعلية على الاختيار والتصرف](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+
+</details>
+
+<br>
+
+*بعبارة مبسطة: «الميزات» التي يكون غرضها الأساسي جعل المغادرة صعبة هي مخالفات، وليست استراتيجية أعمال.*
+
+الحواجز المصطنعة التي يتمثل أثرها الأساسي في منع حقوق الخروج أو التبديل أو الاستعاضة أو الاعتراض تتعارض مع هذه المادة. ويشمل نطاقها:
+
+- غموض صيغ الملفات؛
+- عدم التوافق غير المبرر؛
+- شروط التبديل القسرية؛
+- حجب المعلومات اللازمة بدرجة جوهرية لإجراء انتقال عملي؛
+- الاعتماد على صيغ أو واجهات أو بروتوكولات مغلقة، عندما يفي بديل مفتوح بالمتطلبات ويعتمد آخرون على النظام، من دون مبرر بموجب **المادة XXIV-D** (*الصيغ والمعايير المفتوحة*).
+
+تنطبق القاعدة بما يتجاوز تكاليف المعاملات المتناسبة، وتنطبق عندما تكون [الاحتجاز المنظومي](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**الفصل الثالث**) متحققة.

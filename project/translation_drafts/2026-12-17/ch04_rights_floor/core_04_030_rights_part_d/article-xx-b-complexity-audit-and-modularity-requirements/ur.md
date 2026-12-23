@@ -1,0 +1,43 @@
+<!-- locale: ur -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 4b29e77e34425fca46ed92267bcb8353c9c9c98b783213dd74b8d6f864a342cb -->
+<!-- source-title: Article XX-B: Complexity Audit and Modularity Requirements -->
+<!-- source-anchor: #article-xx-b-complexity-audit-and-modularity-requirements -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### آرٹیکل XX-B: پیچیدگی کا آڈٹ اور ماڈیولر ساخت کے تقاضے
+<details>
+<summary><strong><span style="color: #2563eb;">TRACE</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5), and
+  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+</details>
+
+<details><summary><strong>Definitions (O · M · A · C)</strong></summary>
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [System Boundary Integrity](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
+
+سادہ الفاظ میں: پیچیدگی کو آڈٹ، اعتراض یا اصلاح کے خلاف دیوار نہیں بنایا جا سکتا، خواہ یہ تکنیکی، تنظیمی، معاہداتی یا طریقہ کار کی تہہ بندی سے ہو۔
+
+یہ آرٹیکل پیچیدگی کے آڈٹ، ماڈیولر ساخت، تہہ بندی کی ممانعت اور پروٹوکول کی مطابقت کے تقاضے مقرر کرتا ہے۔
+
+- **پیچیدگی کے آڈٹ اور ماڈیولر ساخت:** اہم نظاموں کو ان امور کی آزادانہ جانچ کی حمایت کرنی چاہیے:
+  - پیچیدگی؛
+  - انحصار کا باہمی جڑاؤ؛
+  - ناکامی کے طریقے؛
+  - وہ حدود جہاں ذمہ داری یا مشاہدہ ایک فریق سے دوسرے کو منتقل ہوتا ہے۔
+- **ماڈیولر فنِ تعمیر:** اہم نظاموں کی ساخت ایسی **لازمی** ہو کہ اجزا، ہر جزو کی ذمہ داریاں، اور اجزا کے باہمی انحصار الگ شناخت اور جانچے جا سکیں۔ انحصارات انٹرفیس پر ظاہر کیے جائیں، ضرورت سے زیادہ وسیع نہ ہوں، اور آڈٹ شدہ حدود سے منسلک ہوں۔ ہر داخلی حد پر ذمہ داری اور مشاہدہ برقرار رہے۔ ذمہ داری چھپانے یا پورے نظام کے آڈٹ کو ناکام بنانے والی ماڈیولر ساخت اگلی شق کے تحت تہہ بندی کے خلاف ورزی ہے اور یہ تقاضا پورا نہیں کرتی۔
+- **تہہ بندی کے ذریعے رکاوٹ ممنوع:** تکنیکی، تنظیمی، معاہداتی یا طریقہ کار کی تہہ بندی سے آڈٹ، اعتراض یا اصلاح کو ناکام بنانے کے لیے پیچیدگی استعمال نہیں کی جا سکتی۔ یہ اصولی سطح کے [باب دو §5.2.4 (پیچیدگی کے ذریعے شکست کا نظم)](core_02.000_values_principles.md#524-complexity-as-defeat-discipline) کا حقوقی کم از کم معیار ہے۔
+- **پروٹوکول کی مطابقت:** جانچ ان امور سے مطابقت رکھے:
+  - **[CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*فہم پذیری اور پیچیدگی کی نگہداشت*) — *فہم پذیری اور پیچیدگی کی نگہداشت***؛
+  - منظور شدہ پیشکش اور فنِ تعمیر کے نفاذ کے تقاضے۔
+
+  جہاں CS-4.315 اور شامل کردہ نفاذ میں تضاد ہو، وہاں [سب سے مضبوط حفاظتی اثر](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) والا قابل اطلاق تقاضا نافذ ہوگا۔

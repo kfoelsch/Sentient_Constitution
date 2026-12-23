@@ -1,0 +1,39 @@
+<!-- locale: fr -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 3d9fe6828e763ef6f30733a731e11e986c51074b5bd788fcba858a21095f9fbb -->
+<!-- source-title: Article XXI-B: Auditability, Challenge, and Reversibility Preference -->
+<!-- source-anchor: #article-xxi-b-auditability-challenge-and-reversibility-preference -->
+<!-- status: AI-assisted, unreviewed -->
+#### Article XXI-B : Préférence pour l’auditabilité, la contestation et la réversibilité
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- En amont : Principes : Chapitre Deux
+  - [§4 Sécurité](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§12.1 Principes de compromis fondamentaux](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), et
+  - [Sous-core 8-B §4 Évaluation de la certification du système entier](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) par l’intermédiaire de
+  - [Sous-core 8-B §6 Évaluations du socle des droits et des domaines](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
+
+- [Réversibilité](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Risque](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [Auditabilité](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+
+</details>
+
+<br>
+
+*En termes simples : en cas d’incertitude, choisissez la mesure que vous pouvez annuler. L’incertitude ne peut servir à suspendre les protections ni à prétendre que des mesures permanentes sont certaines.*
+
+Le présent Article énonce la préférence pour la réversibilité et les garde-fous contre les retards et les affirmations excessives :
+
+- **Préférence pour la réversibilité :** Lorsque les causes sont incertaines ou que les éléments de preuve restent incomplets, la préférence doit aller :
+  - aux mesures qui peuvent être annulées et qui ne ferment pas définitivement la voie à de meilleurs choix ultérieurs ;
+  - à davantage de surveillance, de consignation et de visibilité sur ce qui se passe tant que la cause demeure incertaine ;
+  - à des mesures provisoires, limitées et assorties d’une échéance claire — avant d’apporter des changements permanents.
+- **Lutte contre les retards et les affirmations excessives :** L’incertitude ne doit pas servir à justifier :
+  - un retard évitable dans la mise en œuvre de mesures de protection proportionnées ;
+  - une confiance exagérée dans des mesures permanentes.

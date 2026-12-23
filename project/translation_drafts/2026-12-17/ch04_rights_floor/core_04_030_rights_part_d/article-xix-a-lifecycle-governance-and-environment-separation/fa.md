@@ -1,0 +1,49 @@
+<!-- locale: fa -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: d9586b80d3a99e83e751f58194ac9aad075c63f315060271ec6c5235009115b2 -->
+<!-- source-title: Article XIX-A: Lifecycle Governance and Environment Separation -->
+<!-- source-anchor: #article-xix-a-lifecycle-governance-and-environment-separation -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### ماده XIX-A: حکمرانی چرخهٔ عمر و جداسازی محیط‌ها
+<details>
+<summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
+
+- مبانی بالادستی: اصول فصل دو
+  - [§4 ایمنی](core_02.000_values_principles.md#4-safety-harm-constraint)،
+  - [زیرهستهٔ 8-B §4 ارزیابی گواهی‌سازی کل‌سامانه](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4)، از طریق
+  - [زیرهستهٔ 8-B §6 ارزیابی‌های کف حقوق و حوزه‌ای](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)، و
+  - [فصل دو §20 کاربرد یکپارچه](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
+
+- [حکمرانی متناسب با طبقه‌بندی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [ریسک](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+
+</details>
+
+<br>
+
+*به زبان ساده: هرچه یک سامانه اهمیت بیشتری داشته باشد، نسخه‌هایی که ساخته، آزمایش و در واقعیت استفاده می‌شوند باید سخت‌گیرانه‌تر از هم جدا بمانند. برای سامانه‌های مهم‌تر، این یعنی زنجیره‌ای کامل از محیط‌های جداگانه. برای سامانه‌های محلی کوچک، جداسازی باید آن‌قدر باشد که یک تغییر بد نتواند آنچه مشارکت‌کنندگان در سامانه دارند خراب کند. در هر حال، هیچ چیزی که بیرون از نسخهٔ زنده اجرا می‌شود نباید برای دور زدن تدابیر حفاظتی آن به کار رود.*
+
+این ماده کفِ یکپارچگی محیط‌ها را تعیین می‌کند:
+
+- **سامانه‌های طبقهٔ A، طبقهٔ B و طبقهٔ C — جداسازی کامل:** این سامانه‌ها، بر اساس طبقه‌بندی در **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*سازوکار طبقه‌بندی سامانه‌ها*) و [زیرهستهٔ 8-A — طبقه‌بندی سامانه](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**، باید در محیط‌های جداگانه اجرا شوند؛ برای نمونه:
+  - توسعه؛
+  - آزمایش؛
+  - آماده‌سازی؛
+  - استفادهٔ زنده («تولید»); و
+  - پایلوت‌ها، در صورت اقتضا.
+
+  این محیط‌ها باید دارای موارد زیر باشند:
+  - قواعد مکتوب برای انتقال تغییر از یک محیط به محیط بعدی؛
+  - جداسازی واقعی میان محیط‌ها؛ و
+  - کنترل‌هایی که مانع شوند چیزی که بیرون از محیط زنده اجرا می‌شود تدابیر حفاظتی محیط زنده را دور بزند.
+- **سامانه‌های طبقهٔ L — جداسازی متناسب:** سامانهٔ طبقهٔ L به زنجیرهٔ کامل محیط‌های جداگانه نیاز ندارد. گردانندگان آن می‌توانند سامانه را در همان محل بسازند، آزمایش کنند و تغییر دهند، از جمله تغییرهای مکرر در قواعد، محتوا، تنظیمات و کد. اما باید:
+  - هر تغییر را پیش از زنده‌شدن یا هم‌زمان با آن به اندازه‌ای بررسی کنند که آسیبی را که به‌طور معقول برای مشارکت‌کنندگان قابل پیش‌بینی است شناسایی کند؛
+  - داده‌ها، هویت‌ها و هر چیز باارزشی را که مشارکت‌کنندگان در سامانه دارند از آسیب ناشی از تغییر بد یا آزمایشی ایمن نگه دارند؛ برای نمونه با پشتیبان‌هایی که قابل بازیابی باشند؛ و
+  - از نسخهٔ آزمایشی یا تجربی برای دور زدن تدابیر حفاظتیِ لازم‌الاجرا برای سامانهٔ زنده استفاده نکنند.
+- **سامانه‌های طبقهٔ P:** سامانه‌های دارای طبقه‌بندی معتبر **طبقهٔ P** تا زمانی که مهار شده‌اند از **مادهٔ XXIII** (*نوآوری، آزمایش و آزادی خلاق*) پیروی می‌کنند.

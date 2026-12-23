@@ -1,0 +1,43 @@
+<!-- locale: zh -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 4b29e77e34425fca46ed92267bcb8353c9c9c98b783213dd74b8d6f864a342cb -->
+<!-- source-title: Article XX-B: Complexity Audit and Modularity Requirements -->
+<!-- source-anchor: #article-xx-b-complexity-audit-and-modularity-requirements -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### Article XX-B：复杂性审计与模块化要求
+<details>
+<summary><strong><span style="color: #2563eb;">TRACE</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5), and
+  - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+</details>
+
+<details><summary><strong>Definitions (O · M · A · C)</strong></summary>
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [System Boundary Integrity](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Comprehensibility and Complexity Stewardship](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
+
+简而言之，复杂性不得被用于——无论通过技术、组织、合同还是程序层级——阻碍审计、质疑或纠正。
+
+本条规定复杂性审计、模块化、反层化和协议一致性的底线：
+
+- **复杂性审计与模块化：**关键系统必须支持对以下事项进行独立评估：
+  - 复杂性；
+  - 依赖耦合；
+  - 失效模式；
+  - 责任或可观察性发生交接的边界。
+- **模块化架构：**关键系统**必须**采用这样的结构，使其组成部分、各部分的责任以及部分之间的依赖关系都能被识别并独立审查。依赖关系必须在接口处声明，不得超出功能所需范围，并须映射到受审计的同一边界。责任和可观察性必须贯穿每个内部边界。隐藏责任或妨碍全系统审计的模块结构属于下一款所禁止的层化，且不符合本要求。
+- **反层化：**不得通过技术、组织、合同或程序层级利用复杂性来阻碍审计、质疑或纠正。这是原则层面[第二章 §5.2.4（复杂性挫败纪律）](core_02.000_values_principles.md#524-complexity-as-defeat-discipline)在权利底线中的体现。
+- **协议一致性：**评估必须符合：
+  - **[CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship)（《可理解性与复杂性管理》）——*可理解性与复杂性管理***；
+  - 已采纳的展示和架构实施要求。
+
+  若 CS-4.315 与纳入的实施要求发生冲突，应适用具有[最充分保护效力](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect)的要求。

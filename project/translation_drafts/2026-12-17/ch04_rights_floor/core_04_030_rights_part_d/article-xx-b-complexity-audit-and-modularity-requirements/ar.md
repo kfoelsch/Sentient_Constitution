@@ -1,0 +1,33 @@
+<!-- locale: ar -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 4b29e77e34425fca46ed92267bcb8353c9c9c98b783213dd74b8d6f864a342cb -->
+<!-- source-title: Article XX-B: Complexity Audit and Modularity Requirements -->
+<!-- source-anchor: #article-xx-b-complexity-audit-and-modularity-requirements -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### المادة XX-B: متطلبات تدقيق التعقيد والبنية المعيارية
+<details>
+<summary><strong><span style="color: #2563eb;">الأثر</span></strong></summary>
+
+- المنبع: مبادئ الفصل الثاني: [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) [Auditability](definitions/transparency_and_audit.md#defo11-auditability) [O](definitions/transparency_and_audit.md#defo11-auditability) [M](definitions/transparency_and_audit.md#auditability-a) [A](definitions/transparency_and_audit.md#auditability-a) [C](definitions/transparency_and_audit.md#auditability-c).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
+
+- قابلية التدقيق · [O](definitions/transparency_and_audit.md#defo11-auditability) [M](definitions/transparency_and_audit.md#auditability-a) [A](definitions/transparency_and_audit.md#auditability-a) [C](definitions/transparency_and_audit.md#auditability-c)
+- [الاعتماد](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [سلامة حدود النظام](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
+
+</details>
+
+<strong><span style="color: #2563eb;">التنفيذ:</span></strong> [إدارة الفهم والتعقيد](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship).
+
+*بعبارات بسيطة: لا يجوز استخدام التعقيد، تقنياً أو تنظيمياً أو تعاقدياً أو إجرائياً، حاجزاً يمنع التدقيق أو الاعتراض أو التصحيح.*
+
+تحدد هذه المادة الحدود الدنيا لتدقيق التعقيد، والبنية المعيارية، ومنع التمويه بالطبقات، ومواءمة البروتوكولات:
+
+- **تدقيق التعقيد والبنية المعيارية:** يجب أن تتيح الأنظمة الحرجة تقييماً مستقلاً للتعقيد، وترابط التبعيات، وأنماط الإخفاق، والحدود التي تنتقل عبرها المسؤولية أو قابلية الرصد.
+- **البنية المعيارية:** يجب تنظيم الأنظمة الحرجة بحيث يمكن تحديد مكوناتها ومسؤولياتها وتبعياتها وفحصها باستقلال. يجب إعلان التبعيات عند الواجهات وحصرها في القدر الوظيفي اللازم وربطها بالحدود المدققة. ويجب حفظ المسؤولية وقابلية الرصد عبر كل حد داخلي. البنية التي تخفي المسؤولية أو تعطل تدقيق النظام كله تُعد تمويهاً بالطبقات ولا تفي بهذا المتطلب.
+- **منع التمويه بالطبقات:** لا يجوز استعمال طبقات تقنية أو تنظيمية أو تعاقدية أو إجرائية لإحباط التدقيق أو الاعتراض أو التصحيح. وهذا هو حد الحقوق لتأديب التعقيد الوارد في [§5.2.4 من الفصل الثاني (التعقيد بوصفه أداة إحباط)](core_02.000_values_principles.md#524-complexity-as-defeat-discipline).
+- **مواءمة البروتوكولات:** يجب أن يتسق التقييم مع [CS-4.315 (إدارة الفهم والتعقيد)](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) ومتطلبات التنفيذ المعتمدة للعرض والبنية. عند التعارض، يسري الشرط ذو [الأثر الوقائي الأكمل](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect).
