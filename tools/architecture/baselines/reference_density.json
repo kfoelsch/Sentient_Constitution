@@ -1663,10 +1663,6 @@
       "snippet": "A [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state **both** the **impact class** ([§9 Class "
     },
     {
-      "key": "subcore_08.010_system_classification.md::0b2671f74ebe",
-      "snippet": "Whole-system evaluation under **[Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-syste"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::1c2b6ffd750b",
       "snippet": "Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal"
     },

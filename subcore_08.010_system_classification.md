@@ -110,7 +110,7 @@ If every system carried the full weight of every duty, small and private systems
 *In plain terms: this is where the Constitution says how big a system's stakes are. Assess dependency, risk, and impact together, apply that assessment to real operating conditions, and escalate to the highest class those conditions require. Every system gets an impact class and a dependency type, and the class sets how much scrutiny and duty the system carries everywhere else in the Constitution.*
 
 <a id="31-classification-dimensions"></a>
-**3.1. Classification dimensions.**
+#### 3.1 Classification Dimensions
 
 *In plain terms: rate the system on dependency, risk, and impact together — including dependency chains, interactions, and scale effects — not one dial at a time.*
 
@@ -136,7 +136,7 @@ These labels apply the [Chapter Three Foundational Definitions](core_03.000_defi
 Where any of those factors materially change the picture, the classification must reflect that change.
 
 <a id="32-real-world-application"></a>
-**3.2. Real-world application.**
+#### 3.2 Real-World Application
 
 *In plain terms: read the dimensions against how the system actually runs — then escalate or reclassify when real conditions raise the stakes.*
 
@@ -163,7 +163,7 @@ Use the **highest applicable** classification where credible risk touches **surv
 *In plain terms: watch time-sensitive harm, concentration of control, delayed tipping points, and adversarial misuse — and reclassify when any of those change the picture.*
 
 <a id="41-concentration-thresholds-and-mitigation-triggers"></a>
-**4.1. Concentration thresholds and mitigation triggers.**
+#### 4.1 Concentration Thresholds and Mitigation Triggers
 
 **Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations, including the following:
 
@@ -180,7 +180,7 @@ Use the **highest applicable** classification where credible risk touches **surv
   - Failure to define thresholds, disclose concentration status, or implement triggered mitigation is **classification-governance non-compliance** and may require **stricter** reclassification
 
 <a id="42-operational-criticality-threshold"></a>
-**4.2. Operational criticality threshold.**
+#### 4.2 Operational Criticality Threshold
 
 **Critical** vs **non-critical** depends on **time sensitivity** of harm and **viable substitutes under stress**:
 
@@ -188,7 +188,7 @@ Use the **highest applicable** classification where credible risk touches **surv
 - Where substitution is feasible but **constrained, delayed, or degraded**, classification must reflect the **highest** dependency and risk present under those conditions
 
 <a id="43-temporal-and-systemic-effects"></a>
-**4.3. Temporal and systemic effects.**
+#### 4.3 Temporal and Systemic Effects
 
 Assessments must account for the following where they materially alter classification or risk:
 
@@ -196,7 +196,7 @@ Assessments must account for the following where they materially alter classific
 - **threshold, tipping-point, or phase-transition** behavior, with classification reflecting **post-threshold** conditions when they materially increase harm, systemic instability, or irreversibility
 
 <a id="44-adversarial-and-strategic-dynamics"></a>
-**4.4. Adversarial and strategic dynamics.**
+#### 4.4 Adversarial and Strategic Dynamics
 
 Risk assessment must include the following where they materially alter impact, dependency, or risk:
 
@@ -205,9 +205,9 @@ Risk assessment must include the following where they materially alter impact, d
 - **coordinated misuse**
 
 <a id="45-reclassification-requirement"></a>
-**4.5. Reclassification requirement.**
+#### 4.5 Reclassification Requirement
 
-Systems must undergo **continuous or regularly scheduled** evaluation sufficient to detect material changes within timeframes appropriate to class and risk profile. Whole-system evaluation under **[Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), and [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)** is:
+Systems must undergo **continuous or regularly scheduled** evaluation sufficient to detect material changes within timeframes appropriate to system class and risk profile. In [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
 
 - **mandatory at full depth** for **Class A**, **Class B**, and **Class C**
 - **mandatory but proportionate** for **Class L** (including a lighter default schedule and simplified records where permitted)
@@ -230,8 +230,9 @@ For a system claimed to remain **Class P**, that evaluation becomes mandatory up
 
 Classification reassessment under this subsection must be:
 
-- **verified** on each materially impactful [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) or recertification cycle under **[Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** (*System Class Evaluation*) and recorded under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
-- **reopened** under **[Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers)** where a material reassess trigger fires, or where a prior class is retained after underlying conditions no longer support it
+- **verified** on each materially impactful [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) or recertification cycle under **[Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** (*System Class Evaluation*) and recorded under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
+- **reopened** under **[Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers)** where a material reassess trigger fires, or where a prior system class is retained after underlying conditions no longer support it
+- **carried through to [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) (IAC)** where an Institution operates the reclassified System and the higher system class raises the Institution's class or triggers system-linked reopening under [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
 
 Governance timing for acting on these triggers — including reclassification inside the intake target of the matching tier, pre-deployment reassessment where feasible, the classification check at each certification interval, and failure-to-reclassify non-compliance — is in [CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-reclassification-and-continuous-update).
 
@@ -268,8 +269,8 @@ All system classifications must:
 
 **Resilience** requirements scale with classification so systems maintain acceptable function under stress, degradation, and partial failure proportional to impact and dependency.
 
-<a id="51-dependency-types-standardized"></a>
-**5.1. Dependency types (standardized reliance categories).**
+<a id="51-dependency-types-standardized-reliance-categories"></a>
+#### 5.1 Dependency Types (Standardized Reliance Categories)
 
 Standardized reliance categories:
 
@@ -334,8 +335,8 @@ This subsection sets out how system boundaries, timeframes, and resilience are a
 
 *In plain terms: publish a map of real-world domains so sentients can find what is governed, apply ordinary market and intermediary examples honestly, and when capacity is scarce put survival-critical traffic first.*
 
-<a id="71-published-domain-taxonomy-for-regulatory-mapping"></a>
-**7.1. Published domain map.**
+<a id="71-published-domain-map"></a>
+#### 7.1 Published Domain Map
 
 Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace class, stewardship level, or impact analysis.
 
@@ -358,8 +359,8 @@ At minimum, publish entries for:
 
 Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real impact, dependency, or risk is higher than that domain’s usual pattern.
 
-<a id="72-classification-examples-ordinary-application"></a>
-**7.2. Ordinary application examples.**
+<a id="72-ordinary-application-examples"></a>
+#### 7.2 Ordinary Application Examples
 
 Markets, payment rails, matchers, ranking engines, and other intermediaries stay in scope when sentients depend on them, when they coordinate others at scale, or when they shape what information sentients see and trust.
 
@@ -372,8 +373,8 @@ Markets, payment rails, matchers, ranking engines, and other intermediaries stay
   - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XXII** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
   - This layer does **not** set licensing, criminal, or tax rules for gambling
 
-<a id="73-scarce-capacity-api-and-traffic-priority-handling"></a>
-**7.3. Scarce capacity, APIs, and traffic priority (Class A/B/C).**
+<a id="73-scarce-capacity-apis-and-traffic-priority-class-abc"></a>
+#### 7.3 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)
 
 When a system offers scarce capacity — network access, compute, model inference, API calls, queue position, bandwidth, or similar throughput that can run short at peak demand — operators must publish **priority rules** scaled to classification and dependency.
 
@@ -386,8 +387,10 @@ When a system offers scarce capacity — network access, compute, model inferenc
 - **Class C** traffic and API use may use ordinary priority levels, commercial queues, rate limits, or paid high-volume interfaces where they do not create hidden exclusion, capture, or de facto operational necessity
   - If recurring peak shortages make Class C access practically necessary for dependent Class A or Class B workflows, re-evaluate both classification and priority rules under **this Subcore**
 
-<a id="74-commercial-use-surcharges-and-reinvestment-interface"></a>
-**7.4. Commercial-use surcharges and reinvestment:**
+<a id="74-commercial-use-surcharges-and-reinvestment"></a>
+#### 7.4 Commercial-Use Surcharges and Reinvestment
+
+Commercial-scale use of shared capacity is governed as follows:
 
 - Operators may charge commercial-scale API users, high-volume business interfaces, premium latency plans, or automated bulk consumers for the extra burden they put on shared capacity
 - Those charges must be disclosed, proportionate, contestable where material, and consistent with [**CI-4.210**](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*)
@@ -615,7 +618,7 @@ The risk line only raises a system class. It never lowers one that the tests bel
 | Class B | [Dep-B — Operational dependency](#42-dep-b-operational-dependency) | Class B asks how severe the effects are; Dep-B asks whether others need it for normal operation with substitutes still available in time |
 | Class C | [Dep-C — Coordination dependency](#43-dep-c-coordination-dependency) | Class C asks about coordination influence without being required for Class A/B function; Dep-C asks whether others rely on it to coordinate while still able to operate without it |
 | Class L | [Dep-L — Limited dependency](#44-dep-l-limited-dependency) | Same letter does **not** mean they are the same finding — record **both** |
-| Class P | [Dep-P — No meaningful external dependency](#51-dependency-types-standardized) | Same letter does **not** mean they are the same finding — record **both** |
+| Class P | [Dep-P — No meaningful external dependency](#51-dependency-types-standardized-reliance-categories) | Same letter does **not** mean they are the same finding — record **both** |
 
 A matching letter is never enough by itself. Record **both** the impact class and the dependency type(s).
 
@@ -1174,7 +1177,7 @@ Other rules that follow from this:
 - It is a chokepoint in intervention, override, or restoration routes that cannot be bypassed within the required time.
 - Its failure would create system-level risk comparable to a partial failure of the affected class.
 
-**Not every vendor.** A [Dep-L](#44-dep-l-limited-dependency) or [Dep-P](#51-dependency-types-standardized) supplier, or any other bounded, replaceable contributor, does not become a steward just because it appears in an A/B dependency chain.
+**Not every vendor.** A [Dep-L](#44-dep-l-limited-dependency) or [Dep-P](#51-dependency-types-standardized-reliance-categories) supplier, or any other bounded, replaceable contributor, does not become a steward just because it appears in an A/B dependency chain.
 
 ### 15. Stewardship Criticality Levels
 

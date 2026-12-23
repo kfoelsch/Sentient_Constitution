@@ -7,10 +7,6 @@
       "snippet": "    - [Oversight](definitions/apex_oversight_leg.md#oversight): the class sets how closely a system is reviewed;"
     },
     {
-      "key": "subcore_08.010_system_classification.md::0e72db85afea",
-      "snippet": "Systems must undergo **continuous or regularly scheduled** evaluation sufficient to detect material changes within timeframes appropriate to class and risk prof"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::11fffccdbe50",
       "snippet": "  - Keep running, degrade safely, or shut down safely — whichever fits the class and the situation"
     },
@@ -113,10 +109,6 @@
     {
       "key": "subcore_08.010_system_classification.md::96d730bdf7ee",
       "snippet": "These class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties. Letter order in this catalog "
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::987de240fd10",
-      "snippet": "- **reopened** under **[Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers)** w"
     },
     {
       "key": "subcore_08.010_system_classification.md::9e208ce1fcd4",

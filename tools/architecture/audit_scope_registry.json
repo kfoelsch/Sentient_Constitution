@@ -1229,6 +1229,9 @@
     "section-split-audit": {
       "scope": "corpus"
     },
+    "heading-format-audit": {
+      "scope": "corpus"
+    },
     "criterion-named-audit": {
       "scope": "corpus"
     },
