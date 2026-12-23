@@ -269,7 +269,7 @@ A first Institutional Certification Record is due within a window the adopting d
   - [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) (S3-B §4.1).
 - Downstream: [§4](#4-whole-institution-certification-evaluation) (*the items the class scales*); [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) (*the class is stated on the Institutional Certification Record*); [Subcore 9-F §4.2](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) (*the triggers that reassess it*).
 - Read with:
-  - **CS-8.305** (*System classification machinery*) and [Subcore 8-A System Classification](subcore_08.010_system_classification.md#8-system-impact-classifications) (*the class catalog*);
+  - **CS-8.305** (*System classification machinery*) and [Subcore 8-A System Classification](subcore_08.010_system_classification.md#4-system-impact-classifications) (*the class catalog*);
   - **CI-8.210** (*Classification-linked institutional obligations*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*).
 

@@ -1275,10 +1275,6 @@
       "snippet": "- continuity requirements linked to **Articles XXII** (*Info-Sphere Integrity*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::2f57bdd1bea6",
-      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
-    },
-    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::312cac168599",
       "snippet": "- **CS-4.345** — owns regression scope, results, known failures, remediations, and accepted residual risk for each recertification cycle (**[CS-4.345 — System l"
     },
@@ -1293,6 +1289,10 @@
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::602be54cbc46",
       "snippet": "Certification under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** check"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::662e8c50cfa7",
+      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::840cda5acc2f",
@@ -1659,20 +1659,20 @@
       "snippet": "There are nine seat types in total: the four core seats from Chapter Six §3 Four-Seat Constitutional Requirement (below), four recurring special-authority seats"
     },
     {
-      "key": "subcore_08.010_system_classification.md::01703ea833ac",
-      "snippet": "A [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state **both** the **impact class** ([§9 Class "
-    },
-    {
       "key": "subcore_08.010_system_classification.md::1c2b6ffd750b",
       "snippet": "Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal"
     },
     {
-      "key": "subcore_08.010_system_classification.md::3e176eb9621f",
-      "snippet": "Intensity scales with class under transparency and comprehensibility duties ([§8.6 Scaled-Duties Intensity](#86-scaled-duties-intensity); [CS-4.315](corpus_syst"
+      "key": "subcore_08.010_system_classification.md::8cb469508eb5",
+      "snippet": "A [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state **both** the **impact class** ([§5 Class "
     },
     {
       "key": "subcore_08.010_system_classification.md::a5ea6ad7c3d3",
       "snippet": "An Operating Party that claims Class P carries the burden of showing it ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_trac"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::f3b4e08d24e2",
+      "snippet": "Intensity scales with class under transparency and comprehensibility duties ([§4.6 Scaled-Duties Intensity](#46-scaled-duties-intensity); [CS-4.315](corpus_syst"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::01b3f825c556",
@@ -1715,8 +1715,8 @@
       "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.m"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::c417b41dfd8a",
-      "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §4.5]"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::a89fb2c7ad36",
+      "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §12.5"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
@@ -1979,10 +1979,6 @@
       "snippet": "- **Separation:** where the lock separates a protected care relationship, **Article VIII-G** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](co"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::0b92b13bd29f",
-      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::80ea630f85c4",
       "snippet": "Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_ri"
     },
@@ -1997,6 +1993,10 @@
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::a414d2bcdc28",
       "snippet": "- any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-19.210** (*R"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::e85fe813267a",
+      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::ff36d26a7be0",

@@ -3,12 +3,20 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
+      "key": "subcore_08.010_system_classification.md::082714cbdd45",
+      "snippet": "**Impact posture:** Strong coordination-layer class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-world-appli"
+    },
+    {
       "key": "subcore_08.010_system_classification.md::097cc0a2780b",
       "snippet": "    - [Oversight](definitions/apex_oversight_leg.md#oversight): the class sets how closely a system is reviewed;"
     },
     {
       "key": "subcore_08.010_system_classification.md::11fffccdbe50",
       "snippet": "  - Keep running, degrade safely, or shut down safely — whichever fits the class and the situation"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::18ba10a0d09e",
+      "snippet": "The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact clas"
     },
     {
       "key": "subcore_08.010_system_classification.md::2371e5cc90bd",
@@ -51,16 +59,20 @@
       "snippet": "| Edge | Classify as the higher class when… | Classify as the lower class when… |"
     },
     {
-      "key": "subcore_08.010_system_classification.md::28d051feb6c6",
-      "snippet": "**Impact posture:** Contained private-unit class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-world-applicat"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::2c63a659420d",
       "snippet": "**Class posture strip (one-line differentials):**"
     },
     {
       "key": "subcore_08.010_system_classification.md::302f1a582fb5",
       "snippet": "- **How a class behaves:**"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::34b615771694",
+      "snippet": "| **Into A** (from any lower class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispe"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::373c04b7abdb",
+      "snippet": "**Impact posture:** High-assurance infrastructure-dependency class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-r"
     },
     {
       "key": "subcore_08.010_system_classification.md::460ca8fe33bd",
@@ -73,10 +85,6 @@
     {
       "key": "subcore_08.010_system_classification.md::4e23b3846a78",
       "snippet": "Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.30"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::57ea80fb3d1f",
-      "snippet": "*In plain terms: the Class letters here name impact classes, not the Dep-A–P dependency types in [§5 Dependency Types (Dep-A–P)](#5-dependency-types-dep-ap). Re"
     },
     {
       "key": "subcore_08.010_system_classification.md::5c47a3f2e348",
@@ -107,6 +115,14 @@
       "snippet": "- **Critical classes:**"
     },
     {
+      "key": "subcore_08.010_system_classification.md::7b97f0ea2ae6",
+      "snippet": "Per-class Trace and citation homes remain on [§5.6 Scaled Duties](#56-scaled-duties)–[§9.6 Scaled Duties](#96-scaled-duties). Binding intensity and normative de"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::82d670d27cfa",
+      "snippet": "**Impact posture:** Highest applicable survival-critical class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-"
+    },
+    {
       "key": "subcore_08.010_system_classification.md::96d730bdf7ee",
       "snippet": "These class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties. Letter order in this catalog "
     },
@@ -115,16 +131,12 @@
       "snippet": "| Class | What it is | Accordingly |"
     },
     {
-      "key": "subcore_08.010_system_classification.md::9ec21dc86678",
-      "snippet": "The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact clas"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::a11ec711e056",
       "snippet": "  - Recover in timeframes that match the class"
     },
     {
-      "key": "subcore_08.010_system_classification.md::a2e2310eadb8",
-      "snippet": "**Class P — ordinary community activity.** An Operating Party whose activity stays below every line of [Domain-Specific Materiality](definitions/materiality_and"
+      "key": "subcore_08.010_system_classification.md::a5f1ec0b57d9",
+      "snippet": "**Informed participation (general floor, not a class eligibility test):** participants must be able to **reasonably understand** role and impact. Intensity scal"
     },
     {
       "key": "subcore_08.010_system_classification.md::a5fae408c321",
@@ -147,14 +159,6 @@
       "snippet": "  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), "
     },
     {
-      "key": "subcore_08.010_system_classification.md::c006321ffad5",
-      "snippet": "**Impact posture:** Highest applicable survival-critical class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::c00af7ba8c96",
-      "snippet": "**Impact posture:** High-assurance infrastructure-dependency class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-r"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::c3d08012e59c",
       "snippet": "*In plain terms: this is where the Constitution says how big a system's stakes are. Assess dependency, risk, and impact together, apply that assessment to real "
     },
@@ -163,24 +167,16 @@
       "snippet": "  - **Classes:**"
     },
     {
-      "key": "subcore_08.010_system_classification.md::c884ff64c5ff",
-      "snippet": "Per-class Trace and citation homes remain on [§9.6 Scaled Duties](#96-scaled-duties)–[§13.6 Scaled Duties](#136-scaled-duties). Binding intensity and normative "
-    },
-    {
       "key": "subcore_08.010_system_classification.md::cffcbf81be83",
       "snippet": "  - **at a forum:** such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_tra"
     },
     {
-      "key": "subcore_08.010_system_classification.md::d3ea89cf2e4d",
-      "snippet": "**Impact posture:** Strong coordination-layer class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-world-appli"
+      "key": "subcore_08.010_system_classification.md::d0c8aca4b353",
+      "snippet": "**Class P — ordinary community activity.** An Operating Party whose activity stays below every line of [Domain-Specific Materiality](definitions/materiality_and"
     },
     {
-      "key": "subcore_08.010_system_classification.md::d8741c3e8cf9",
-      "snippet": "| **Into A** (from any lower class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispe"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::da6ef417ed13",
-      "snippet": "**Informed participation (general floor, not a class eligibility test):** participants must be able to **reasonably understand** role and impact. Intensity scal"
+      "key": "subcore_08.010_system_classification.md::d916270e1f52",
+      "snippet": "**Impact posture:** Contained private-unit class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-world-applicat"
     },
     {
       "key": "subcore_08.010_system_classification.md::e3fe159c29e3",
@@ -201,6 +197,10 @@
     {
       "key": "subcore_08.010_system_classification.md::f4db838936e5",
       "snippet": "If every system carried the full weight of every duty, small and private systems could not exist, and the burden would push work toward those best able to evade"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::ff93f18c463d",
+      "snippet": "*In plain terms: the Class letters here name impact classes, not the Dep-A–P dependency types in [§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap). "
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::603f703550a2",

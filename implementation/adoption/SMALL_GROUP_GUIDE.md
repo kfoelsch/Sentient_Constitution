@@ -199,7 +199,7 @@ Whoever takes the fitness screen in step 3 also reads its [instructions](../../e
 
 Leave this guide when either of these happens:
 
-- **One of the nine answers becomes "yes."** Your group is then at least [Class L](../../subcore_08.010_system_classification.md#8-system-impact-classifications), whatever its size. The Constitution calls for a published charter: a plain statement of what you do, what you do not do, who is affected, and who holds each job. Its full name is a [System Charter](../../definitions/systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), depending on what you run.
+- **One of the nine answers becomes "yes."** Your group is then at least [Class L](../../subcore_08.010_system_classification.md#4-system-impact-classifications), whatever its size. The Constitution calls for a published charter: a plain statement of what you do, what you do not do, who is affected, and who holds each job. Its full name is a [System Charter](../../definitions/systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), depending on what you run.
 - **You want to say you comply with the Constitution.** That claim also calls for a charter, even if every answer is "no" ([Chapter Five §3.4](../../core_05.000_charters.md#34-class-p-optional-charters-and-when-they-become-required)).
 
 **What to do next:**
