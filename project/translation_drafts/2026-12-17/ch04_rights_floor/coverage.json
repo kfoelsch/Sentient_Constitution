@@ -3578,128 +3578,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XX-B: Complexity Audit and Modularity Requirements",
       "source_anchor": "#article-xx-b-complexity-audit-and-modularity-requirements",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "6d74dadbe2d5f1e7f996bc384981dfa06ccd2bacd85207f28ba2ac98d9858b82",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XX-B. Fresh work. Prior 19-locale drafts match section SHA-256 4b29e77e34425fca46ed92267bcb8353c9c9c98b783213dd74b8d6f864a342cb; current source section changed to 6d74dadbe2d5f1e7f996bc384981dfa06ccd2bacd85207f28ba2ac98d9858b82 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ar.md",
-          "draft_sha256": "fd0684792708e20e7d715f2bb24092d3764254344afb4132395259fc7eef2a61"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ar.md",
+          "draft_sha256": "df15052c3f0a6e12ace4da3e8ce2ff150841e51357ff72303d6f1a3cf7dd9465"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/bn.md",
-          "draft_sha256": "67a94219b35478a473c0451012edced466d9bbd6048ae7a54a7f1cefea9cde35"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/bn.md",
+          "draft_sha256": "ab25b901552f6a287e788e32e6e065d490a34b8d10ad9497fa8e52e0eb79f219"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/es.md",
-          "draft_sha256": "f8e6d015a887fb145a9d125f5313180d568dc3a7f501ce715542076299262d67"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/es.md",
+          "draft_sha256": "a79f7523387f4aec09f9ee7193886d6a178420963a047ffe33e146b86abe61c9"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/fa.md",
-          "draft_sha256": "1064853cae27e3d7832b6e2f97504904362e004a1e8beaa05993543ad4e8241a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/fa.md",
+          "draft_sha256": "8a83588b25a090e7bc5056fc273847062ddb0e9478e952c144160604c290ef23"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/fr.md",
-          "draft_sha256": "bbf80b2991a437831cc49b17d94ab757b4886f0af59282d4040684598b3a388a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/fr.md",
+          "draft_sha256": "54dbf7075d92d31d08c14935d8263617cafca4a869aab82cb8d8d859647648f1"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/hi.md",
-          "draft_sha256": "c76d130bde72d8af025033472e34210e0e832a81fb785f63a924b1ee955350cd"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/hi.md",
+          "draft_sha256": "0ce30d2490dec587551a2d5eecd0b5e728d506cb76fc44366a58f61c63b0810f"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/id.md",
-          "draft_sha256": "40e691a3daf2b4896308da8515286d0b751bbc296b7f2dfa43926396a9091eec"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/id.md",
+          "draft_sha256": "343e629b7cbf65613319f44708573a73a6075432a22b1c06fcd7da366b5298fb"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ja.md",
-          "draft_sha256": "66ee9d5e2d18917bed4607ca807e4195c0af8491223b772846d55c2ce0acc9f7"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ja.md",
+          "draft_sha256": "daf19e2a60526b9fdf1b089a1be0482d8d997ba32ae0a2e1a2727fa7964bbbd4"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ko.md",
-          "draft_sha256": "3db207085365dabe19a7ae719940ce06355eb54a77a1a363a1588cc2e39ff74c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ko.md",
+          "draft_sha256": "77cf614aba613748fb18256dacdaf979e2b2523c6f789a8c96ad27e7ce9420dd"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/mr.md",
-          "draft_sha256": "b8846dcbb40174edaa66a7b08f5bbac402747cff6a9f95d0cfaae71ba8dc220a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/mr.md",
+          "draft_sha256": "601d6a7ac8e4b381c2e8d666bf6ec97bca18289c122005b015206fff125eae46"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/pt.md",
-          "draft_sha256": "ea0a7e82987e6f49c13ebbb137152dfc978d3d0890d25cabe4adafdf7fc61dcc"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/pt.md",
+          "draft_sha256": "784915d925653033d74c0c2665a81b8269256ddadffca31737c234955d509029"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ru.md",
-          "draft_sha256": "0ec8ce1a2bb38d53ed465bf5fd84423a81b2d13aea34c25e0bb7657bd7d04a64"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ru.md",
+          "draft_sha256": "6949321959a3d6d2338e65815492742693cf3b35da32b5c4819b4c868e454653"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ta.md",
-          "draft_sha256": "242c4c9e75043ef86d01d15a6c6487da7abf96c24a48ffb38a077487b901687c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ta.md",
+          "draft_sha256": "2b9b456b1a6cf3dbdba4c728d64a8912967be375d069b88b263fa020fa758230"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/te.md",
-          "draft_sha256": "c8be947248f0619017437a3da916e5191bde9906db0ed3252ecab32f40c6ceeb"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/te.md",
+          "draft_sha256": "8cf1d7abd504d74cfe7e3c88440d17ad9f0ab8f7fe22f0705ddf485800a83898"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/th.md",
-          "draft_sha256": "674ea6940392228af8f1d9b5cf3e948a73dd47d3a2f7001a0ece27f6e9fdb527"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/th.md",
+          "draft_sha256": "1266ea1190a9519b5cff1955f8cd5d0fa4c622b9211655be4fd6affcd00f0d62"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/tr.md",
-          "draft_sha256": "e77b0230db04d2607e762acc3f8f8ffcb45366daeb0ee2e84dd7b5a2a11cdf6a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/tr.md",
+          "draft_sha256": "0242c175e2bc452ae4c07fc35f1f3073710506823f1c7cadf6ceed0c96500708"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ur.md",
-          "draft_sha256": "5d03a6aa342b39b2d116f1c2fee4ec44d53659ad8739e6d98ae927009c26f174"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ur.md",
+          "draft_sha256": "5319725697982902e49de9d8a1a096a4ee1affa2c98816d719e05a10a995dec8"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/vi.md",
-          "draft_sha256": "8c4a4e967815b8a69be831557b4b0286a2b4a936c4d496ce0a42ba078c40bcc1"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/vi.md",
+          "draft_sha256": "c448be9517d044b55748b2578b668aa993f6948bbdc5a13cee62a064cc42fa26"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/zh.md",
-          "draft_sha256": "17eea5dd0a957c1f184b49b527aef22f84baee5f56c144ea2d33a2d778bb4846"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/zh.md",
+          "draft_sha256": "3ff336699ba8cfc83c7b832c7545e78696d79f80fcd67b35aedd4482ab4abb8d"
         }
       },
       "historical_locale_count": 19,
