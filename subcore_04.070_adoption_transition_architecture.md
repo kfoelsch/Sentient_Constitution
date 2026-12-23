@@ -173,7 +173,7 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 
 - **What exists:**
   - **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
-  - **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §7 System Impact Classifications](subcore_08.010_system_classification.md#7-system-impact-classifications), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
+  - **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §8 System Impact Classifications](subcore_08.010_system_classification.md#8-system-impact-classifications), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
 - **Where the gaps and edges are:**
   - **Starting measures and gap mapping:** record each Rights-Floor domain's starting coverage and practical usability on the attainment ledger (**§11** (*Rights-Floor Attainment Ledger*)), marking unmeasured domains as unmeasured rather than passing.
   - **External interface mapping:** document where the adopting community interacts with non-adopting states, legacy markets, or outside platforms — including recognition gaps routed under **CI-4.275 §6** (*Interim recognition arrangements*).

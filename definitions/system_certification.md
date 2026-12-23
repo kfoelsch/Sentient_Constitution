@@ -606,7 +606,7 @@ This file is the constitutional owner of definitions on **system certification**
   - **Out of scope:**
     - the first [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) of a system;
     - reopening — review that does not wait for the schedule because a trigger has fired (material change, concealed behavior, dependency growth, incident, or credible challenge), which is stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers);
-    - reclassification under **Subcore 8-A §3.5** (*Reclassification requirement*) or scheduled data-type re-evaluation under **Subcore 4-B §4.1** (*Reclassification and lifecycle governance*) taken alone — each recertification must verify those, and neither substitutes for it; or
+    - reclassification under **Subcore 8-A §4.5** (*Reclassification requirement*) or scheduled data-type re-evaluation under **Subcore 4-B §4.1** (*Reclassification and lifecycle governance*) taken alone — each recertification must verify those, and neither substitutes for it; or
     - periodic revalidation of other things, such as stewardship claims under [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty) or governance mechanisms under **Article XXXII-B** (*Periodic Revalidation and Transparent Change*) —
     those sit under their own homes, not under this entry.
   - **Depends on:**

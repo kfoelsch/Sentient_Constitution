@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 2-A** under Chapter Two (*Values and Principles*).
 >
 > **Upstream:** [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
-> **Downstream:** [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
+> **Downstream:** [Subcore 8-A §8.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#86-scaled-duties-intensity); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
 
 </details>
 
@@ -22,7 +22,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
-- Read with: [Subcore 8-A §7.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials) (*the risk line*); [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
+- Read with: [Subcore 8-A §8.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#81-eligibility-and-threshold-differentials) (*the risk line*); [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
 
 </details>
 
@@ -94,10 +94,10 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 **How the assessment is used:**
 
-- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §7.1 Risk line](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials), the higher class applies until better data show otherwise.
+- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §8.1 Risk line](subcore_08.010_system_classification.md#81-eligibility-and-threshold-differentials), the higher class applies until better data show otherwise.
 - **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
 - **What the figure does and does not do:**
-  - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
+  - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §8.1 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
   - **It restricts no one:** a high figure is not by itself a reason to halt, limit, license, or penalize any sentient or Operating Party. Any such restriction needs its own showing under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*).
   - **It accuses no one:** it is not an entry in anyone's Standing Record. Conduct that puts others at risk is recorded only after a verified violation finding, as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) provides.
 
@@ -106,8 +106,8 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §7.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials).
-- Read with: [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity).
+- Upstream: [Subcore 8-A §8.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#81-eligibility-and-threshold-differentials).
+- Read with: [Subcore 8-A §8.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#86-scaled-duties-intensity).
 
 </details>
 
@@ -117,7 +117,7 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 Each process has a **monitoring class**, set as follows:
 
-- **Process class:** apply the class tests of [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials), including its risk line, to the process alone, as if it were a System of its own.
+- **Process class:** apply the class tests of [Subcore 8-A §8.1](subcore_08.010_system_classification.md#81-eligibility-and-threshold-differentials), including its risk line, to the process alone, as if it were a System of its own.
 - **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
 - **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
 
@@ -131,7 +131,7 @@ Each process has a **monitoring class**, set as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity).
+- Upstream: [Subcore 8-A §8.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#86-scaled-duties-intensity).
 - Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (17.000 §5) (*Review cadence*).
 
 </details>

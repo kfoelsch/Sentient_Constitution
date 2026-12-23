@@ -145,7 +145,7 @@ The office that runs a system holds the Initiating seat for it and never verifie
 
 #### 3.3 Assessing a Charter Role Map
 
-Reviewers assess each seat's published host office, binding duties, independence safeguards, accountable roles, substitute coverage, and relationship to any system-class or stewardship burden under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), including its [stewardship levels](subcore_08.010_system_classification.md#14-stewardship-criticality-levels).
+Reviewers assess each seat's published host office, binding duties, independence safeguards, accountable roles, substitute coverage, and relationship to any system-class or stewardship burden under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), including its [stewardship levels](subcore_08.010_system_classification.md#15-stewardship-criticality-levels).
 
 #### 3.4 When Seat Placement Fails
 

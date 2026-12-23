@@ -371,7 +371,7 @@ The duty to plan falls on every public body and on every system or institution l
         - the governing authority and each public office, department, or agency acting under it;
         - each Independent Body, for the risks in its own domain; and
         - any other public body that the outlook names as holding responsibility for a risk in the register;
-    - **Systems and institutions:** every system or institution of Class A, Class B, or Class C under [Subcore 8-A §7 System Impact Classifications](subcore_08.010_system_classification.md#7-system-impact-classifications) or its institutional counterpart, whether public or private.
+    - **Systems and institutions:** every system or institution of Class A, Class B, or Class C under [Subcore 8-A §8 System Impact Classifications](subcore_08.010_system_classification.md#8-system-impact-classifications) or its institutional counterpart, whether public or private.
 - **Below Class C:** a Class L or Class P system or institution may plan against the outlook but is not required to.
 
 <a id="72-what-a-stewardship-plan-contains"></a>
