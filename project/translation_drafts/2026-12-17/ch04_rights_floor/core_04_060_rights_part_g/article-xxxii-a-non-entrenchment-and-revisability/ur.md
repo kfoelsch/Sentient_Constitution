@@ -1,46 +1,32 @@
-<!-- Locale: ur | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: ed4a55e9d239f7a4dca5d075c53ced3fc4f57e2a817b7801606c92e2e2bc96f5 | Source title: Article XXXII-A: Non-Entrenchment and Revisability | Source anchor: #article-xxxii-a-non-entrenchment-and-revisability | AI-assisted, unreviewed -->
+<!-- locale: ur -->
+<!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
+<!-- canonical-section-sha256: 5f91c7ba6d688d48e0fee3e0ffc0593bfa3585ac80171caecf73380eb857e629 -->
+<!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
+<!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 
-<a id="article-xxxii-a-non-entrenchment-and-revisability"></a>
-
-#### آرٹیکل XXXII-A: جڑ پکڑنے سے روکنا اور نظرثانی کی گنجائش
+#### آرٹیکل XXXII-A: ادارہ جاتی جمود کی روک تھام اور نظرِثانی پذیری
 <details>
-<summary><strong><span style="color: #2563eb;">سراغ رسانی</span></strong></summary>
+<summary><strong>Trace / مبانی و پیوندها</strong></summary>
 
-- بالائی ماخذ کے اصول:
-  - [باب دوم §17.4 مسلسل جواز دہی](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4)؛ باب دوم
-  - [§3 بنیادی مقصد: فلاح و بہبود](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)،
-  - [سب کور 8-B §4 پورے نظام کی سرٹیفکیشن جانچ](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) کے ذریعے
-  - [سب کور 8-B §6 حقوق کی حد اور شعبہ جاتی جانچ](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)، اور
-  - [باب دوم §13 مطلق بالا دستی پر پابندی](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13)۔
+- Upstream: [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification); [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); and [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
+<summary><strong>Definitions (O · M · A · C)</strong></summary>
 
-- [جوابدہی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [فریقِ متعلقہ](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
 </details>
 
 <br>
 
-*سادہ الفاظ میں: حکمرانی کو باقاعدہ جائزوں کے ذریعے اپنے اختیار کے تسلسل کا جواز حاصل کرنا چاہیے—اور قبضے، اخراج یا ناکامی کے آثار ظاہر ہوں تو اس کا زیادہ تیزی سے جائزہ لینا چاہیے۔ متاثرہ کوئی بھی شخص تیز تر جائزے کی درخواست کر سکتا ہے، اور زیرِ جائزہ ادارہ اس کا فیصلہ نہیں کرتا۔*
+حکمرانی کو باقاعدہ جائزوں کے ذریعے اپنے اختیار کے جاری رہنے کا جواز دینا ہوگا، اور تسخیر، اخراج یا ناکامی کے آثار سامنے آنے پر تیز تر جائزہ لینا ہوگا۔ متاثرہ کوئی بھی فریق تیز تر جائزے کی درخواست کر سکتا ہے؛ زیرِ جائزہ ادارہ اس کا فیصلہ نہیں کرے گا۔
 
-مادی طور پر اہم حکمرانی اور تخصیص کے طریقۂ کار کو شائع شدہ نظام الاوقات کے مطابق، تسلسل یا متبادل کے ایسے معیاروں کے ساتھ دوبارہ توثیق کرنا ضروری ہے جو متعلقہ فریقوں کو نظر آئیں؛ انہیں غیر معینہ مدت تک نہیں چھوڑا جا سکتا:
+اہم حکمرانی اور تخصیص کے طریقۂ کار کی شائع شدہ نظام الاوقات کے مطابق دوبارہ توثیق ہونی چاہیے، اور جاری رکھنے یا بدلنے کے ایسے معیار ہونے چاہییں جو متعلقہ فریق دیکھ سکیں؛ انہیں غیر معینہ مدت تک نہیں چھوڑا جا سکتا:
 
-- **عملی تعمیل:** [باب سترہ §5 جائزے کی مدت](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) میں طبقے کے مطابق **جائزے کے دورانیے** پر جانچی جائے گی (سرٹیفکیشن کا وقفہ: طبقہ A کے لیے 3 ماہ، B کے لیے 6 ماہ، C کے لیے 1 سال، L کے لیے 2 سال اور P کے لیے 3 سال؛ ہر دور کے وسط میں ایک آڈٹ ہوگا)؛
-- **ادارہ جاتی ساخت اور طریقے:** آزاد اداروں کے لیے، [باب سات §3 کسی ادارے کو آزاد کیا بناتا ہے](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*آڈٹ اور اعتراض*) کے تحت ہر **طریقہ-جائزہ وقفے** کے اندر جائزہ لیا جائے گا؛ اور
-- **تسلسل کے شفاف معیار:** ہر طریقۂ کار تسلسل، نظرثانی یا متبادل کے واضح معیار شائع کرے گا جو متعلقہ فریقوں کو نظر آئیں۔
+- **عملی تعمیل:** [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) کے طبقاتی **جائزہ دورانیے** کے مطابق: A کے لیے ہر 3 ماہ، B کے لیے 6 ماہ، C کے لیے ایک سال، L کے لیے دو سال اور P کے لیے تین سال بعد تصدیق، اور ہر دور کے وسط میں آڈٹ۔
+- **ادارہ جاتی ڈیزائن اور طریقے:** آزاد اداروں کا [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) کے ہر **طریقہ جاتی جائزہ وقفے** میں جائزہ لیا جائے گا۔
+- **شفاف تسلسل کے معیار:** ہر طریقۂ کار جاری رکھنے، نظرثانی یا تبدیلی کے واضح، متعلقہ فریقوں کو دکھائی دینے والے معیار شائع کرے گا۔
 
-**تیز تر جائزہ:**
-
-- **تیزی کے محرکات:** اگر شواہد درج ذیل میں سے کچھ بھی دکھائیں تو دوبارہ توثیق تیز کی جائے گی:
-  - قبضے کا دباؤ؛
-  - متعلقہ فریقوں کا اخراج؛
-  - اعتراض کے حقوق کا زوال؛
-  - مادی طور پر کمزور کارکردگی۔
-- **تیز تر جائزہ کون شروع اور طے کرے گا:** جس ادارے کا طریقۂ کار زیرِ جائزہ ہو، اسے جائزہ تیز کرنے یا اس کا اختتام طے کرنے کا اختیار نہیں ہوگا:
-  - کوئی بھی متاثرہ فریق، محفوظ اطلاع دہندہ، یا [باب دوم §16.4 ہم آہنگ خود تنظیم](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) کے تحت خود منظم گروہ اوپر بیان کردہ کسی حالت کے شواہد پیش کر سکتا ہے؛
-  - **Integrity** فورم خاندان اس بات کے تعین، تیز تر دوبارہ توثیق، اور تسلسل یا متبادل کے فیصلے کی قیادت کرے گا۔ اگر Integrity خود زیرِ جائزہ ادارہ ہو تو [باب سولہ §6.3 فورموں کے درمیان خود فیصلہ کرنے کے خلاف اصول](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) میں دیے گئے متبادل جوڑے لاگو ہوں گے؛ اور
-  - زیرِ جائزہ ادارے کو طریقۂ کار کے آپریشن اور کارکردگی کے ریکارڈ فراہم کرنے ہوں گے اور وہ شواہد دے سکتا ہے، مگر محرک کے تعین، دوبارہ توثیق یا فیصلے کو کنٹرول نہیں کر سکتا—جیسا کہ [باب سولہ §6.5 صلاحیت کی ناکامی کا مقدمہ وسائل سے محروم ادارے سے باہر سنا جاتا ہے](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) کے تحت صلاحیت کی ناکامی کے دعوے میں۔
+**تیز تر جائزہ:** تسخیر کا دباؤ، متعلقہ فریقوں کا اخراج، اعتراض کے حق میں کمی یا مادی طور پر کم کارکردگی کے شواہد ہوں تو دوبارہ توثیق تیز کرنا لازم ہے۔ زیرِ جائزہ ادارہ نہ رفتار پر قابو رکھے گا نہ نتیجے پر۔ متاثرہ فریق، محفوظ اطلاع دینے والا، یا [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) کے تحت خود منظم گروہ شواہد دے سکتا ہے۔ **دیانت** فورم خاندان یہ طے کرے گا کہ شرط ثابت ہوئی یا نہیں، تیز تر دوبارہ توثیق کی قیادت کرے گا، اور جاری رکھنے یا بدلنے کا فیصلہ کرے گا؛ اگر دیانت خود زیرِ جائزہ ہو تو [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) کے متبادل جوڑے لاگو ہوں گے۔ زیرِ جائزہ ادارہ طریقۂ کار کے کام اور کارکردگی کے ریکارڈ دے اور شواہد پیش کر سکتا ہے، مگر محرک کے تعین، دوبارہ توثیق یا فیصلے کو قابو نہیں کرے گا؛ [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) دیکھیں۔

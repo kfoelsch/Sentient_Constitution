@@ -2341,128 +2341,108 @@
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXII-A: Non-Entrenchment and Revisability",
       "source_anchor": "#article-xxxii-a-non-entrenchment-and-revisability",
-      "source_file_sha256": "57212135bf3831e7aa22971e66681a37626c56579f75dd988777416f8f90d960",
-      "source_section_sha256": "1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f",
+      "source_file_sha256": "d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6",
+      "source_section_sha256": "5f91c7ba6d688d48e0fee3e0ffc0593bfa3585ac80171caecf73380eb857e629",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 ed4a55e9d239f7a4dca5d075c53ced3fc4f57e2a817b7801606c92e2e2bc96f5; current source section changed to 1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ar.md",
-          "draft_sha256": "e84dca95fdbf91d843562edd5fd7fd707267a71b365398a6e5678c12566cce8f"
+          "draft_sha256": "d047d4676042cea1535f382f221f2f10e871b9bb4cccc4d8216c840eb71b966b"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/bn.md",
-          "draft_sha256": "22b166657e092c615e2c72b89272c48f93cd2fe52870861a0e67ada1e1f0e904"
+          "draft_sha256": "e1df323a9327e89b3dd405efe5dd662279bedc5badfa000f92932ff9fb76e623"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/es.md",
-          "draft_sha256": "8e75689f49e8983f3bc2ebf5b6f1557929ebe3fe804ce48bf71c79d995fc419f"
+          "draft_sha256": "51753897c51e6b14211ad1df0dc16784f9de7120eb277afb67f8ba57ed7f93d0"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/fa.md",
-          "draft_sha256": "846efacc3d782ef33b7e792fd3c25560a0534f602fa6492441a8aa862292917c"
+          "draft_sha256": "96046a653868ff194f0bf05b3a7434816c4f560c06c819dfc9147d6a0ed13b86"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/fr.md",
-          "draft_sha256": "a09687a92222a4b316ac2c52c38ab1e2c103cc70d8df39e924eeed916ad9de8a"
+          "draft_sha256": "e0e58c58e910909c2a842e73d35f2f3e79e1db910700797453a5e2883510c8ff"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/hi.md",
-          "draft_sha256": "3ff4d0e041ea986bf919ebbc719793b29145b88b534296c8503ae956282723b2"
+          "draft_sha256": "250624b93c1e6d3b181be0ee90a9762158a06147244a84b02a30d766c0afdcd6"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/id.md",
-          "draft_sha256": "71c83101a9de7d1a97f5c923fcc6b8fffbdd789814a5be00c2b5524bacc73d3b"
+          "draft_sha256": "c359e9aee08295f5deab12d4d54d132e8f3aa8ec4dc693184d2e087f42c1707a"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ja.md",
-          "draft_sha256": "9b102973d369a1e79a9743acb01f3133952af399a664f642e919fd114bd98e6d"
+          "draft_sha256": "d9c515029cfc27bf49115ddeac5a28773d19c3960d77112b14b75b47985b0f05"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ko.md",
-          "draft_sha256": "c5fe6a6cea3bb1d7dc0c466ee173259ad6fcdf518ce71263fc8ec9ced0e1437a"
+          "draft_sha256": "eb98cf41c22bd75f4a1d89f2a0147566d217153d4e96c79feb643fa36af90108"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/mr.md",
-          "draft_sha256": "9413fabef082104adc6a6edc941975322a6f265ceafa11c826f3e513047a696d"
+          "draft_sha256": "13b2ad008deaec3cf010138dbda4f81f6407eca5da6ceb03b0653fd546a758b6"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/pt.md",
-          "draft_sha256": "2a5c71edd5cb7fe6ef4adbc19fb6bab5c683c550d735bb72a7d9e504c4010c77"
+          "draft_sha256": "f3a17a1818d66d498702b711470347ba3c624211fa194a5d50f5c9c92082d381"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ru.md",
-          "draft_sha256": "dbf1867ccedd3ef36c9a76d5bc92e2bc31ca2853f948a30dbc99b57723603a01"
+          "draft_sha256": "bf87d9cbeea75c646d7a9cb0abf2cc33c1b81a96d030e546e44d7244ddd81584"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ta.md",
-          "draft_sha256": "3ae246ce70a9d396f7c82898bddc6e54b20f5f084e2512bd4f23f25dd2320b48"
+          "draft_sha256": "c34caeb8f8a69e30b28da65b6b5f22d595f82a0b9a27b5685afa1e4e14b53a7e"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/te.md",
-          "draft_sha256": "94fd2c56ed2f321bf7faf44fbcd6a20e69101ff70c1d3847d6de3acf516d65cf"
+          "draft_sha256": "39b17505144b4dd3e1dddbd0163e792ee08f361cdc9a406476e5ea495eeb68c5"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/th.md",
-          "draft_sha256": "8ea11639fbbe23515eadce3ef5d7d3c2d79a5dde47f70124fdadc0a8c099fcd3"
+          "draft_sha256": "531a9f04596c03f4adcfd029cbe42bb139afef70d74c6e9c265d146aebade56c"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/tr.md",
-          "draft_sha256": "3fccd5ce2c1aacab80ab880a0a420ea56fa5838f718cc246b07542532be3fce3"
+          "draft_sha256": "af9ee62d9ddf6be75814fb88206296085cf0ba6eba5b38dbf41cba78afbe1ba5"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ur.md",
-          "draft_sha256": "49059a296c3f4d7132b9bd15e7d5ae3b7fd1178d24942283e7db31cbee17c89e"
+          "draft_sha256": "2575dcb1bc7c114976a9fdf3e55b8133d91317bedd176b6abbc4342e188ac329"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/vi.md",
-          "draft_sha256": "34b1d4ec09cd6f8ed0d279310e85a6edc813a9eaa309d9815747d0f407ed7838"
+          "draft_sha256": "e0eceda9384bd05ebe41897321e3f827493fff70df580bd0020752d3eeafcb80"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/zh.md",
-          "draft_sha256": "d00ad21aaabcf82d8e3edb0829ee8e793da1149e1a1293e21c4b5c84ba85d14c"
+          "draft_sha256": "e61f580024364b58a6df2f28febaaca99408428cddec0a9714bf1cd50d6d27e8"
         }
       },
       "historical_locale_count": 19,

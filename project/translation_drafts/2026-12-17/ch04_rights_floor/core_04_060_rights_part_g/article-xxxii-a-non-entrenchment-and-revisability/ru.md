@@ -1,46 +1,32 @@
-<!-- Locale: ru | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: ed4a55e9d239f7a4dca5d075c53ced3fc4f57e2a817b7801606c92e2e2bc96f5 | Source title: Article XXXII-A: Non-Entrenchment and Revisability | Source anchor: #article-xxxii-a-non-entrenchment-and-revisability | AI-assisted, unreviewed -->
+<!-- locale: ru -->
+<!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
+<!-- canonical-section-sha256: 5f91c7ba6d688d48e0fee3e0ffc0593bfa3585ac80171caecf73380eb857e629 -->
+<!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
+<!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 
-<a id="article-xxxii-a-non-entrenchment-and-revisability"></a>
-
-#### Статья XXXII-A: Недопущение закрепления и возможность пересмотра
+#### Статья XXXII-A: недопущение закрепления и возможность пересмотра
 <details>
-<summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
+<summary><strong>Trace / مبانی و پیوندها</strong></summary>
 
-- Источники принципов более высокого уровня:
-  - [Глава Вторая §17.4 Постоянное обоснование](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4); Глава Вторая
-  - [§3 Основополагающая цель: благополучие](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
-  - [Подядро 8-B §4 Оценка сертификации всей системы](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) через
-  - [Подядро 8-B §6 Оценки Порога прав и отдельных областей](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), и
-  - [Глава Вторая §13 Запрет абсолютного преодоления](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13).
+- Upstream: [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification); [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); and [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
+<summary><strong>Definitions (O · M · A · C)</strong></summary>
 
-- [Подотчетность](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Прозрачность](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Заинтересованная сторона](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
 </details>
 
 <br>
 
-*Проще говоря: управление должно заслуживать продолжения своих полномочий посредством регулярного пересмотра и проходить более быстрый пересмотр при признаках захвата, исключения или сбоя. Любое затронутое лицо может потребовать ускоренного пересмотра, а проверяемый орган не принимает это решение сам.*
+Управление должно обосновывать сохранение своих полномочий регулярным пересмотром и проходить его быстрее при признаках захвата, исключения или сбоя. Любая затронутая сторона может запросить ускоренный пересмотр; проверяемый орган не решает, проводить ли его.
 
-Материально значимые механизмы управления и распределения должны проходить повторную проверку по опубликованным графикам и критериям продолжения или замены, видимым заинтересованным сторонам; их нельзя оставлять на неопределенный срок:
+Существенные механизмы управления и распределения подлежат повторной проверке по опубликованному графику и по видимым заинтересованным сторонам критериям продолжения или замены; их нельзя оставлять без срока.
 
-- **Операционное соответствие:** проверяется с учетом класса по **периодичности проверки** в [Главе Семнадцать §5 Периодичность проверки](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (интервал сертификации: 3 месяца для класса A, 6 месяцев для класса B, 1 год для класса C, 2 года для класса L и 3 года для класса P; в середине каждого цикла проводится аудит);
-- **Институциональная структура и методы:** для Независимых органов проверяются в пределах каждого **интервала проверки методов** по [Главе Семь §3 Что делает орган независимым](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Аудит и оспаривание*); и
-- **Прозрачные критерии продолжения:** каждый механизм публикует четкие, видимые заинтересованным сторонам критерии продолжения, пересмотра или замены.
+- **Операционное соблюдение:** по классовому **циклу пересмотра** из [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence): сертификация каждые 3 месяца для A, 6 месяцев для B, 1 год для C, 2 года для L и 3 года для P; аудит проводится в середине каждого цикла.
+- **Институциональный дизайн и методы:** независимые органы проверяются в каждом **интервале проверки методов** по [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge).
+- **Прозрачные критерии продолжения:** каждый механизм публикует ясные, видимые заинтересованным сторонам критерии продолжения, пересмотра или замены.
 
-**Ускоренная проверка:**
-
-- **Основания для ускорения:** повторная проверка должна ускоряться, если доказательства указывают на любое из следующего:
-  - давление с целью захвата;
-  - исключение заинтересованных сторон;
-  - ослабление прав на оспаривание;
-  - существенно низкие результаты.
-- **Кто начинает и принимает решение об ускоренной проверке:** орган, механизм которого проверяется, не должен контролировать ускорение проверки или ее завершение:
-  - любая затронутая сторона, защищенный информатор или самоорганизованная группа по [Главе Второй §16.4 Согласованная самоорганизация](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) может представить доказательства любого из указанных выше условий;
-  - семейство форумов **Integrity** руководит установлением наличия условия, ускоренной повторной проверкой и решением о продолжении или замене. Если сама Integrity является проверяемым органом, применяются резервные пары из [Главы Шестнадцать §6.3 Межфорумное правило против самооценки](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule); и
-  - проверяемый орган должен предоставить записи о работе и результативности механизма и вправе представить доказательства, но не должен контролировать установление основания, повторную проверку или решение — как и при заявлении о дефиците потенциала по [Главе Шестнадцать §6.5 Заявление о дефиците потенциала рассматривается вне органа, лишенного ресурсов](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+**Ускоренный пересмотр:** повторная проверка ускоряется при доказательствах давления захвата, исключения заинтересованных сторон, ухудшения права оспаривания или существенного недовыполнения. Проверяемый орган не контролирует ни ускорение, ни итог. Любая затронутая сторона, защищённый заявитель или самоорганизованная группа по [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) вправе представить доказательства. Семейство форумов **Добросовестности** устанавливает наличие условия, ведёт ускоренную повторную проверку и решает вопрос о продолжении или замене; если сама Добросовестность проверяется, применяются резервные пары из [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule). Проверяемый орган предоставляет записи о работе и результатах механизма и может представить доказательства, но не контролирует установление триггера, повторную проверку или решение; см. [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
