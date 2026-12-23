@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/crossref_matrix.schema.json",
-  "generated_at": "2026-12-23T20:30:53+00:00",
+  "generated_at": "2026-12-23T21:02:14+00:00",
   "description": "Source-derived file-to-file Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"nodes": "[id, type]", "anchors": "distinct anchor strings", "edges": "[source_index, [[target_index, count, [anchor_index, ...]], ...]]"},
@@ -1478,8 +1478,8 @@
     "#5-the-confidence-ladder",
     "#subcore-7-j-public-research-evaluation-office",
     "#subcore-7-k-public-creation-and-invention-office",
-    "#45-reclassification-edges",
-    "#46-scaled-duties-intensity",
+    "#46-reclassification-edges",
+    "#47-scaled-duties-intensity",
     "#8-unified-proportional-lequ-scale--contribution-and-violation-axes",
     "#191-alignment-requirement",
     "#article-xxviii-f-violations-and-standing-locks",
