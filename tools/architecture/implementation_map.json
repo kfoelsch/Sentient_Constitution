@@ -676,6 +676,15 @@
       "why": "The systems and institutions corpora set how a plan's gate criteria are written, verified, and used to advance an Adoption Transition."
     },
     {
+      "file": "definitions/collective_choice_and_association.md",
+      "heading": "Def.P-S2 Assembly, Collective Organization, and Institutional Formation",
+      "owners": [
+        "CI-6.205",
+        "CI-4.210"
+      ],
+      "why": "Institutional design, charter custody, registration, fiscal treatment, and billing integrity mechanics for institutions and enterprises live in the institutions implementation corpus."
+    },
+    {
       "file": "definitions/truth_and_publication.md",
       "heading": "Def.O2.7 Security-Sensitive Disclosure Balance",
       "owners": [

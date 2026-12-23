@@ -17,6 +17,10 @@ unindented text between them. A run is reported when it has
 Overlong item. A top-level list item, or a sub-item at any depth, whose own line has more than
 WORDS words should be broken up, usually into sub-items. Having sub-items does not excuse it.
 
+Overlong prose paragraph. A non-table, non-blockquote operational prose paragraph (excluding
+``*In plain terms:*`` lines) with more than PROSE_WORDS words should be broken into bullets or
+shorter paragraphs.
+
 Inline semicolon list. A list item or prose line with at least SEMICOLONS semicolons (4+ clauses
 packed onto one line) should be broken into bullets or sub-items. Semicolons inside Markdown link
 targets or HTML entities are not counted.
@@ -56,6 +60,7 @@ MANY = 5
 SOME = 4
 LONG = 20
 WORDS = 70
+PROSE_WORDS = 100
 SEMICOLONS = 3
 MARKER = "<!-- structure-density: keep -->"
 EXEMPT = frozenset({"doc_architecture.md"})
@@ -85,6 +90,20 @@ def overlong(line: str) -> int:
     """Word count of the list item on this line when it is overlong, else 0."""
     words = len(re.findall(r"[A-Za-z0-9][\w'’-]*", _TARGET.sub("]", line)))
     return 0 if words <= WORDS or MARKER in line else words
+
+
+def overlong_prose(line: str) -> int:
+    """Word count of a prose paragraph when it exceeds PROSE_WORDS, else 0."""
+    stripped = line.strip()
+    if (
+        MARKER in line
+        or stripped.startswith("|")
+        or stripped.startswith(">")
+        or stripped.startswith("*In plain terms:")
+    ):
+        return 0
+    words = len(re.findall(r"[A-Za-z0-9][\w'’-]*", _TARGET.sub("]", line)))
+    return 0 if words <= PROSE_WORDS else words
 
 
 def inline_semicolons(line: str) -> int:
@@ -184,6 +203,9 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         else:
             close()
             if not stripped.startswith("|"):
+                p_words = overlong_prose(raw)
+                if p_words:
+                    findings.append(Finding(rel_path, idx, section, 0, 0, p_words, 0, stripped[:100]))
                 semis = inline_semicolons(raw)
                 if semis:
                     findings.append(Finding(rel_path, idx, section, 0, 0, 0, semis, stripped[:100]))
@@ -193,7 +215,8 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
 
 def _format_finding(f: Finding) -> str:
     if f.words:
-        what = f"one {'top-level item' if f.provisions else 'sub-item'} of {f.words} words"
+        kind = "top-level item" if f.provisions else ("sub-item" if f.items else "prose paragraph")
+        what = f"one {kind} of {f.words} words"
     elif f.semicolons:
         kind = "top-level item" if f.provisions else ("sub-item" if f.items else "prose line")
         what = f"inline semicolon list ({f.semicolons} semicolons) in {kind}"
@@ -207,7 +230,12 @@ def _detailed_findings(findings: list[Finding]) -> list[tuple[str, str, str]]:
     out: list[tuple[str, str, str]] = []
     for f in findings:
         seen = seen_by_file.setdefault(f.file, Counter())
-        kind = "overlong" if f.words else ("inline-list" if f.semicolons else "ungrouped")
+        if f.words:
+            kind = "overlong" if f.items else "overlong-prose"
+        elif f.semicolons:
+            kind = "inline-list"
+        else:
+            kind = "ungrouped"
         snippet = f"{kind} | {f.section} | {f.snippet}"
         key = audit_baseline.make_key(f.file, snippet, seen)
         out.append((key, snippet, _format_finding(f)))
@@ -252,10 +280,15 @@ def main() -> int:
         for f in sorted(findings, key=lambda f: (-f.items, -f.words, -f.semicolons)):
             print("  " + _format_finding(f))
         verdict = "PASS" if not findings else ("FAIL" if args.strict else "ADVISORY")
+        ungrouped = sum(not f.words and not f.semicolons for f in findings)
+        overlong_n = sum(bool(f.words and f.items) for f in findings)
+        overlong_prose_n = sum(bool(f.words and not f.items) for f in findings)
+        inline_n = sum(bool(f.semicolons) for f in findings)
         print(
-            f"{verdict}: {RULE}: {sum(not f.words and not f.semicolons for f in findings)} ungrouped list(s), "
-            f"{sum(bool(f.words) for f in findings)} overlong item(s), "
-            f"{sum(bool(f.semicolons) for f in findings)} inline semicolon list(s)."
+            f"{verdict}: {RULE}: {ungrouped} ungrouped list(s), "
+            f"{overlong_n} overlong item(s), "
+            f"{overlong_prose_n} overlong prose paragraph(s), "
+            f"{inline_n} inline semicolon list(s)."
         )
         return 1 if findings and args.strict else 0
 
@@ -264,7 +297,10 @@ def main() -> int:
     failed = False
     if new_findings:
         failed = True
-        print(f"FAIL: {RULE} — {len(new_findings)} new ungrouped list(s), overlong item(s), or inline semicolon list(s).")
+        print(
+            f"FAIL: {RULE} — {len(new_findings)} new ungrouped list(s), overlong item(s), "
+            f"overlong prose paragraph(s), or inline semicolon list(s)."
+        )
         for msg in new_findings:
             print("  " + msg)
     if stale:
@@ -278,15 +314,17 @@ def main() -> int:
     if failed:
         return 2
     ungrouped = sum(not f.words and not f.semicolons for f in findings)
-    overlong_n = sum(bool(f.words) for f in findings)
+    overlong_n = sum(bool(f.words and f.items) for f in findings)
+    overlong_prose_n = sum(bool(f.words and not f.items) for f in findings)
     inline_n = sum(bool(f.semicolons) for f in findings)
     print(
-        f"PASS: {RULE} — no new ungrouped lists, overlong items, or inline semicolon lists "
-        f"({len(findings)} legacy baseline entry(ies) tracked)."
+        f"PASS: {RULE} — no new ungrouped lists, overlong items, overlong prose paragraphs, "
+        f"or inline semicolon lists ({len(findings)} legacy baseline entry(ies) tracked)."
     )
     print(
         f"ADVISORY: {RULE}: {ungrouped} ungrouped list(s), "
         f"{overlong_n} overlong item(s), "
+        f"{overlong_prose_n} overlong prose paragraph(s), "
         f"{inline_n} inline semicolon list(s) in shrink-only baseline."
     )
     return 0

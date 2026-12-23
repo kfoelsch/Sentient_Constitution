@@ -789,28 +789,33 @@ A dependent cluster adds a head before its members. The head says when the clust
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Owner floor: [Chapter Twenty §6.3](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Constitutional frame:
+  - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems, distinct from **Constitutional Contract Layer (CCL)** authorization.
+  - Leg and aim: **Participation** leg and **Flourishing** aim (primary), integrative with **Accountability** procedural integrity, scaling with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Principles basis:
+    - [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
+    - [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (including [§14.1](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle));
+    - [§16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role);
+    - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification).
 - Read with:
-  - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter),
-  - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
-  - [Stakeholder Status and Weight](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight),
-  - [Governance](definitions/governance_architecture.md#defa-s43-governance),
-  - [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer),
-  - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
-  - [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight),
-  - [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
-  - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-- Cross-leg note: integrative with **Accountability** procedural integrity.
-- Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Implementation publication: institutional
-  - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
-  - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or
-  - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) /
-  - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
+  - Governance and layers:
+    - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers);
+    - [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer);
+    - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
+    - [Governance](definitions/governance_architecture.md#defa-s43-governance).
+  - Charters and stakeholder status:
+    - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
+    - [Stakeholder Status and Weight](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight);
+    - [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight);
+    - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter).
+  - Rights and collision procedure:
+    - [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
+    - [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*);
+    - [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+- Implementation owner:
+  - [CI-4.205 §1](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-1-stakeholder-oversight-notification-and-binding-governance-pathway-integrity) (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*);
+  - [CI-4.205 §2](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-2-anti-concentration-and-participation-legitimacy-safeguards) (*Anti-Concentration and Participation-Legitimacy Safeguards*);
+  - [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*), field 9.
 
 </details>
 
@@ -820,11 +825,13 @@ A dependent cluster adds a head before its members. The head says when the clust
 
 **Admission scope.** This cluster applies when a real disagreement requires a binding stakeholder choice inside a system, institution, or decision domain that is already authorized — especially where any of these is at issue:
 
-- who may take part;
-- how they are represented;
-- how much influence they get;
-- rights-affecting outcomes; or
-- rights-collision records.
+- **Participation and influence:**
+  - who may take part;
+  - how they are represented; and
+  - how much influence they get.
+- **Rights and collision records:**
+  - rights-affecting outcomes; or
+  - rights-collision records.
 
 Outside that cluster's scope, the individual pieces may still guide procedure without pulling in the whole compound requirement.
 
@@ -837,7 +844,7 @@ Where admission scope is met, this cluster is the place those rules live togethe
 It does not replace:
 
 - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility); or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -848,9 +855,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
   - the decision sequence;
   - the weighting model; or
   - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ordinarily resolve to:
-  - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
-  - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
+- **Where the pointers lead for institutions:** Those [Charter Pointers](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) resolve to the published decision-path and weighting files held by the implementation owners above, required in [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*) field 9 without absorbing them into the System Charter or Institutional Charter.
 - **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
   - dead Charter Pointers; or
   - System Charter or Institutional Charter text offered as a substitute for those rules.
@@ -868,13 +873,28 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - a weighting model that cannot be contested or revalidated; or
 - a binding rights-affecting outcome without the required rights-collision record.
 
-See **Anti-Segmentation Principle**.
+Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
 
 ---
 
 ###### Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- Cluster component: [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- Read with:
+  - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+  - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
+  - [Subcore 20-F §4 Decision-Resolution Requirements for Binding Stakeholder Choice](subcore_20.060_binding_collective_choice.md#4-decision-resolution-requirements-for-binding-stakeholder-choice).
+
+</details>
+
+<br>
 
 *In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
 
@@ -892,10 +912,10 @@ See **Anti-Segmentation Principle**.
         The sequence must not substitute ad hoc power for recorded process.
     - **Rule:** Apply the decision-resolution requirements when material disagreement requires a binding choice within authorized governance.
     - **Not a defense:** An informal preference poll does not establish a binding choice.
-  - **Out of scope:**
+  - **Out of scope:** this entry does not govern:
     - informal straw polls;
     - unilateral operator decrees; or
-    - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
+    - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
@@ -907,14 +927,11 @@ See **Anti-Segmentation Principle**.
       - deliberate;
       - submit reasons; and
       - preserve materially different views.
-    - **Plural evaluation where stakes rise:** when any of the following rises:
+    - **Plural evaluation where stakes rise:** verify plural and appropriately independent evaluation — rather than sole-authority or unchallengeable interpretation lock-in — when any of these rises:
       - impact;
       - irreversibility;
       - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); or
-      - uncertainty,
-      verify plural and appropriately independent evaluation rather than:
-      - sole-authority lock-in; or
-      - unchallengeable interpretation lock-in.
+      - uncertainty.
     - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) when any of the following arises:
       - results turned out meaningfully different from what was expected;
       - important new evidence comes to light; or
@@ -925,11 +942,25 @@ See **Anti-Segmentation Principle**.
     - sham deliberation;
     - rubber-stamp plural review; or
     - foreclosing challenge or lawful reopening where required.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- Cluster component: [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- Read with:
+  - [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility);
+  - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
+  - [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight).
+
+</details>
+
+<br>
 
 *In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
 
@@ -940,72 +971,93 @@ See **Anti-Segmentation Principle**.
       - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
       - **standing**; or
       - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies ([Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
     - **Rule:** Limit representation and weighting within already-authorized governance according to the factors listed here.
     - **Not a defense:** Stakeholder weight does not create authority outside the authorized domain.
-  - **Out of scope:**
-    - foundational constitutional choice equal-weight rules; or
+  - **Out of scope:** this entry does not govern:
+    - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight rules; or
     - informal straw polls that do not set binding stakeholder weights.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
 
-    **Primary assessment:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight); and
-    - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    **Primary assessment:**
+    - **Weighting rules must be:**
+      - published;
+      - bounded against single-factor dominance; and
+      - subject to contest and periodic revalidation.
+    - **Cross-check against:**
+      - [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight); and
+      - [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
+      where applicable.
 - **What must hold**
   - **Primary failure:**
     - unpublished weights;
     - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - absent contest or revalidation where periodic review is required for the governance mechanism.
 
 ---
 
 ###### Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives, least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers.*
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- Cluster component: [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- Read with:
+  - Record and collision definitions:
+    - [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record);
+    - [Essential Record](definitions/forums_and_routing.md#defa24-essential-record);
+    - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+  - Procedure and disclosure:
+    - [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*);
+    - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test);
+    - [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
+    - [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
+
+</details>
+
+<br>
+
+*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives (including doing nothing), least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers, kept as an Essential Record with proper disclosure safeguards.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
-      the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
-      - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+    - **Covers:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among constitutional Rights Floors, protections, or structural duties — read with [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) and [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
     - **Rule:** Require the Stakeholder Rights-Collision Record elements when a binding choice turns on material conflict among rights.
+      - **Essential Record and Act Record link:** Each Stakeholder Rights-Collision Record is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) linked to the resolving [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+      - **Public and restricted facts:** Publish **Type O** record content by default. Where **Type G**, **Type S**, or **Type I** facts require redaction from public view under [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), disclose as much as can be disclosed while preserving independent-reviewer access.
+      - **Non-accessible data:** **Type N** data remains non-accessible under [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
     - **Not a defense:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
-  - **Out of scope:**
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record). Its elements map to the required Collision Record elements without narrowing them:
+    - **Basis and alternatives:**
+      - rights in tension → the operative rule and triggering facts;
+      - feasible alternatives (including doing nothing, with reasons each rejected option was set aside) → alternatives considered; and
+      - uncertainty treatment → evidence and uncertainty.
+    - **Selection and review:**
+      - least-restrictive rationale and accepted trade-offs → the basis for selection; and
+      - review or reversal triggers → review triggers.
+  - **Out of scope:** this entry does not govern:
     - ordinary meeting minutes; or
     - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
 
-    **Primary assessment:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **Primary assessment:** Consistent with [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden), the Stakeholder Rights-Collision Record must identify:
+    - **Tension and options:**
+      - rights in tension;
+      - feasible alternatives (including doing nothing, with reasons each rejected option was set aside); and
+      - uncertainty treatment.
+    - **Rationale and review:**
+      - least-restrictive rationale;
+      - accepted trade-offs; and
+      - review or reversal triggers.
+    Do not treat this list as narrowing [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties, or as permitting confidentiality to withhold the Stakeholder Rights-Collision Record from independent reviewers.
 - **What must hold**
   - **Primary failure:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter;
+    - the required Stakeholder Rights-Collision Record pieces (including doing nothing among alternatives, or review triggers) are missing when a real rights conflict is in play; or
+    - the Stakeholder Rights-Collision Record is not linked to the resolving Act Record, is not kept as an Essential Record, or withholds redactable Type G, Type S, or Type I material from independent reviewers.
 <!-- ch3-example:end -->
 
 <br>

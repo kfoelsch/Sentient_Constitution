@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T13:13:36+00:00",
+  "generated_at": "2026-12-23T13:21:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -212,9 +212,9 @@
       ]
     },
     "core_03.000_definitions_home.md": {
-      "total_lines": 1017,
+      "total_lines": 1069,
       "sections": [
-        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1017,"anchor":"#chapter-three-foundational-definitions"},
+        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1069,"anchor":"#chapter-three-foundational-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":52,"anchor":null},
         {"header":"2. Why Definitions Have One Home","level":3,"line_start":53,"line_end":89,"anchor":"#2-why-definitions-have-one-home"},
         {"header":"3. Independent Definitions","level":3,"line_start":90,"line_end":150,"anchor":"#3-independent-definitions"},
@@ -236,14 +236,14 @@
         {"header":"Participation band","level":4,"line_start":289,"line_end":318,"anchor":null},
         {"header":"Definitions A-Z","level":4,"line_start":319,"line_end":671,"anchor":"#definitions-a-z"},
         {"header":"Clusters A-Z","level":4,"line_start":672,"line_end":696,"anchor":"#clusters-a-z"},
-        {"header":"7. Two Complete Definitions","level":3,"line_start":697,"line_end":1017,"anchor":"#7-two-complete-definitions"},
+        {"header":"7. Two Complete Definitions","level":3,"line_start":697,"line_end":1069,"anchor":"#7-two-complete-definitions"},
         {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":716,"line_end":777,"anchor":"#71-an-independent-definition-no-bypass"},
         {"header":"Def.I-I10 No-Bypass","level":5,"line_start":724,"line_end":777,"anchor":null},
-        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":778,"line_end":1017,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":786,"line_end":1017,"anchor":null},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":877,"line_end":931,"anchor":null},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":932,"line_end":968,"anchor":null},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":969,"line_end":1017,"anchor":null}
+        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":778,"line_end":1069,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":786,"line_end":1069,"anchor":null},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":882,"line_end":947,"anchor":null},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":948,"line_end":999,"anchor":null},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":1000,"line_end":1069,"anchor":null}
       ]
     },
     "core_04.000_rights_part_a.md": {
@@ -3075,23 +3075,23 @@
       ]
     },
     "definitions/collective_choice_and_association.md": {
-      "total_lines": 853,
+      "total_lines": 994,
       "sections": [
-        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":853,"anchor":"#definitions-collective-choice-and-association"},
+        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":994,"anchor":"#definitions-collective-choice-and-association"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":442,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
-        {"header":"Def.P-S2.1 Assembly","level":4,"line_start":61,"line_end":128,"anchor":"#assembly-constitutional"},
-        {"header":"Def.P-S2.2 Business Creation","level":4,"line_start":129,"line_end":213,"anchor":"#business-creation-constitutional"},
-        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":214,"line_end":283,"anchor":"#collective-organization-constitutional"},
-        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":284,"line_end":357,"anchor":"#commercial-compliance"},
-        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":358,"line_end":442,"anchor":"#system-creation-constitutional"},
-        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":443,"line_end":610,"anchor":"#stakeholder-status-and-weight-cluster"},
-        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":462,"line_end":523,"anchor":"#stakeholder"},
-        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":524,"line_end":610,"anchor":"#stakeholder-weight"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":611,"line_end":853,"anchor":"#binding-stakeholder-choice-cluster"},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":707,"line_end":766,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":767,"line_end":807,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":808,"line_end":853,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
+        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":513,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
+        {"header":"Def.P-S2.1 Assembly","level":4,"line_start":88,"line_end":160,"anchor":"#assembly-constitutional"},
+        {"header":"Def.P-S2.2 Business Creation","level":4,"line_start":161,"line_end":255,"anchor":"#business-creation-constitutional"},
+        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":256,"line_end":335,"anchor":"#collective-organization-constitutional"},
+        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":336,"line_end":419,"anchor":"#commercial-compliance"},
+        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":420,"line_end":513,"anchor":"#system-creation-constitutional"},
+        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":514,"line_end":699,"anchor":"#stakeholder-status-and-weight-cluster"},
+        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":533,"line_end":603,"anchor":"#stakeholder"},
+        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":604,"line_end":699,"anchor":"#stakeholder-weight"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":700,"line_end":994,"anchor":"#binding-stakeholder-choice-cluster"},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":801,"line_end":871,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":872,"line_end":927,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":928,"line_end":994,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
       ]
     },
     "definitions/community_and_fairness.md": {
