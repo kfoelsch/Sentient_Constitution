@@ -925,7 +925,10 @@ This Article sets out how derived sentients are recognized, the consent rules fo
 <a id="viii-c-review-before-large-scale-creation"></a>
 **Large-scale creation:**
 
-- **Review first:** A creator covered by the *Instantiation consent* clause may not begin large-scale creation until an independent review approves its published plan. Creation is large-scale where, within one **creation counting period**, it would add more than ten sentients and more than 1% of the electorate of the community they would join. The creation counting period is any one continuous year.
+- **Review first:** A creator covered by the *Instantiation consent* clause may not begin large-scale creation until an independent review approves its published plan. By default, creation is large-scale where, within one **creation counting period**, it would add more than ten sentients and more than 1% of the electorate of the community they would join. The creation counting period is any one continuous year.
+- **Adopter-tunable figures:** An adopter may raise or lower either figure to fit its size and experience, and publishes the figures with its reasons.
+  - **The review itself is required:** no adopter may drop it, or set figures so high that creation able to strain the new sentients' Rights Floor or quickly reshape the electorate goes unreviewed.
+  - **One rule for all:** the figures are the same for every creator and every kind of sentient, and a change never applies to creation already under way or under review.
 - **Counting together:** Creators under common control, or acting together, are counted as one. Splitting or timing creation to stay under the limit is non-compliant.
 - **No effect on those created:** A creator's failure to get approval never reduces the rights, residence period, or vote of a sentient already created.
 
