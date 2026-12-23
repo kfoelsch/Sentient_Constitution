@@ -1,41 +1,47 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: 7cd536d1e5738f499716d863760a9392c28e3ce02cbdf1cf1d636eecc6e69a57 -->
-<!-- source-anchor: article-xxv-e-recognized-sentients-and-non-territorial-participation; title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!-- locale: mr -->
+<!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
+<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
+<!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-#### अनुच्छेद XXV-E: मान्यताप्राप्त sentient आणि अ-प्रादेशिक सहभाग
+#### अनुच्छेद XXV-E: मान्यताप्राप्त sentient आणि अविभागीय सहभाग
 
-<details><summary><strong>संदर्भ</strong></summary>
+<details>
+<summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- आधार: [अध्याय दोन §7 स्वातंत्र्य](core_02.000_values_principles.md#7-freedom-bounded-agency) आणि [§16.4 सुसंगत स्व-संघटन](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization).
-- शून्य-व्यवस्था प्रतिबंधाच्या तळासाठी [XXV-C](#article-xxv-c-non-statelessness); प्राथमिक/पर्यायी मान्यता व मर्यादित दर्जासाठी [XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status); मतदान नियमांसाठी [अनुच्छेद X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) व [उपगाभा 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement); योगदान-स्थान व क्षमता मंजुरीसाठी [अनुच्छेद XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); गोपनीयता व ओळख संरक्षणासाठी [उपगाभा 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) सोबत वाचा.
+- आधार: [प्रकरण दोन §7 स्वातंत्र्य](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) आणि [प्रकरण दोन §16.4 सुसंगत स्व-संघटन](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
+- यांसह वाचा: शून्य-व्यवस्थेची किमान हमी [अनुच्छेद XXV-C](#article-xxv-c-non-statelessness) (*राज्यविहीनता निषिद्ध*); जबाबदारी आणि रचनात्मक खंडांत तात्पुरती मान्यता टिकणे [अनुच्छेद XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*मान्यता-जबाबदारी, अंतरिम सातत्य आणि मर्यादित दर्जा*); मतदानहक्क नियमांसाठी [अनुच्छेद X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*शासनातील सहभाग व मतदान पात्रता*) व [उपमूल 20-C मतदान पात्रता](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement); योगदान-दर्जा व क्षमता-मंजुरीसाठी [अनुच्छेद XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*दर्जा आणि सहभाग स्थिती*); गोपनीयता व ओळख-संरक्षणासाठी [उपमूल 4-A माहितीचे प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types).
 </details>
-<details><summary><strong>व्याख्या (O · M · A · C)</strong></summary>
 
-- [मान्यताप्राप्त sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [राज्यविहीनता निषेध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [sentient ना वगळणे](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+<details>
+<summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
+
+- [मान्यताप्राप्त Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
+- [राज्यविहीनता निषिद्ध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Sentience वगळण्यास मनाई](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
 <br>
 
-*सोप्या भाषेत: हा संविधान स्वीकारून sentients ना मान्यता देण्यासाठी समुदायाने भूभाग नियंत्रित करण्याची गरज नाही. तुम्ही कुठे राहता किंवा कोणत्या substrate वर कार्य करता याची पर्वा न करता, मान्यता, सहभाग, योगदान, स्थान निर्माण आणि न्याय्य निवारणाचा खरा मार्ग असावा; भूगोलाने दार बंद करू नये.*
+*सोप्या शब्दांत: संविधान स्वीकारून sentient ना मान्यता देण्यासाठी समुदायाला भूभागावर नियंत्रण ठेवण्याची गरज नाही. तुम्ही भौतिकदृष्ट्या कुठे राहता किंवा कोणत्या आधारावर चालता याची पर्वा न करता, भूगोलामुळे अडथळा न येता मान्यता, सहभाग, योगदान, दर्जा निर्माण करणे आणि न्याय्य निवारण मिळवण्याचा वास्तविक मार्ग असला पाहिजे.*
 
-[मान्यताप्राप्त sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) म्हणजे असा sentient ज्याला स्वीकारणारी व्यवस्था—प्रादेशिक, आभासी किंवा संघीय—भौतिक स्थान वा substrate कोणतेही असले तरी या संविधानाखाली मूलभूत अधिकार-संरक्षण, स्थिती-निर्णय आणि निवारणाचे मार्ग आहेत असे मान्यता देते.
+[मान्यताप्राप्त Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) म्हणजे या संविधानाखाली मूलभूत हक्क-तळ संरक्षण, दर्जा-निर्णयन आणि निवारण मार्ग मान्य करणाऱ्या कोणत्याही स्वीकारक व्यवस्थेने—प्रादेशिक, आभासी किंवा संघीय—मान्यता दिलेला sentient; भौतिक ठिकाण किंवा आधार यांची अट नाही.
 
-**आभासी आणि भूगोलापासून स्वतंत्र सहभाग:**
+**आभासी व भूगोल-स्वतंत्र सहभाग:**
 
-- **आभासी व अ-प्रादेशिक स्वीकार:** sentients ना मान्यता देण्यासाठी आणि संपूर्ण शासन, मंच, Standing Records व योगदानाचे मार्ग चालवण्यासाठी स्वीकारणाऱ्या समुदायाला, नेटवर्कला, सहकारी संस्थेला किंवा संघाला भौतिक भूभागावर नियंत्रण असण्याची गरज नाही.
-- **कोठूनही सहभागी होणे व योगदान:** प्रत्येक मान्यताप्राप्त sentient कडे भूगोल-स्वतंत्र वास्तविक मार्ग असतो:
-  - अ-प्रादेशिक समुदायजीवन, विचारविनिमय आणि स्वेच्छेच्या संघटनांत सहभागी होणे;
-  - **अनुच्छेद XXVIII** अंतर्गत काम, संशोधन, देखरेख, कौशल्य देऊन योगदान-स्थान व क्षमता-मंजुरी मिळवणे;
-  - स्वतंत्र मंच आणि [निवारण व सुधारणा](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) मिळवणे.
-  भौतिक सीमा, बाह्य-राज्य नागरिकत्व, भौतिक निवासाचा अभाव किंवा substrate यांचा वापर करून आभासी वा अ-प्रादेशिक स्वीकारणाऱ्या समुदायात मान्यता मागणे, सहभागी होणे किंवा योगदान देणे रोखू नये.
-- **अ-प्रादेशिक सहभाग विरुद्ध स्थानिक प्रादेशिक मतदान:** मान्यता मूलभूत अधिकार-स्थान, योगदानमार्ग आणि अ-प्रादेशिक समुदायसहभाग सुरक्षित करते. स्वीकारणारी व्यवस्था भौतिक भूभागही चालवत असल्यास, **अनुच्छेद X-B** आणि [उपगाभा 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) नुसार केवळ स्थानिक प्रादेशिक मतदान किंवा भौतिक आश्रय स्थानिक हितसंबंध अथवा निवासाशी जोडू शकते; पण मान्यताप्राप्त sentient चे मूलभूत अधिकार, योगदान श्रेय वा अ-प्रादेशिक सहभाग कमी करू शकत नाही.
+- **आभासी व अविभागीय स्वीकार:** स्वीकारक समुदाय, नेटवर्क, सहकारी संस्था किंवा संघीय रचनेला sentient मान्य करण्यासाठी आणि या संविधानाखाली पूर्ण शासन, मंच, दर्जा-अभिलेख व योगदान मार्ग चालवण्यासाठी भौतिक भूभागावर नियंत्रण आवश्यक नाही.
+- **कोठूनही सहभाग व योगदान:** प्रत्येक मान्यताप्राप्त sentient कडे भूगोलावर अवलंबून नसलेला वास्तविक मार्ग आहे:
+  - अविभागीय समुदायजीवन, विचारविनिमय व स्वेच्छेच्या संघटनांत सहभागी होणे;
+  - **अनुच्छेद XXVIII** (*दर्जा आणि सहभाग स्थिती*) नुसार काम, संशोधन, पालकत्व, कौशल्य देऊन योगदान-दर्जा व क्षमता-मंजुरी मिळवणे; आणि
+  - स्वतंत्र मंच आणि [निवारण व सुधारणा](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) मिळवणे.
 
-**सीमापार सुरक्षा व बहुवाद:**
+  भौतिक सीमा, परदेशी राज्याचे नागरिकत्व, प्रत्यक्ष निवासाचा अभाव किंवा आधार यांमुळे आभासी किंवा अविभागीय स्वीकारक समुदायात मान्यता मागणे, सहभाग किंवा योगदान रोखता येत नाही.
+- **अविभागीय सहभाग आणि स्थानिक प्रादेशिक मतदानहक्क:** मान्यता मूलभूत हक्क-तळ दर्जा, योगदान मार्ग आणि अविभागीय समुदाय-सहभाग सुरक्षित करते. स्वीकारक व्यवस्था जमीन, स्थानिक पायाभूत सुविधा किंवा प्रत्यक्ष निवास यांसारखा भूभागही चालवत असल्यास, **अनुच्छेद X-B** (*शासनातील सहभाग व मतदान पात्रता*) आणि [उपमूल 20-C मतदान पात्रता](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) नुसार केवळ स्थानिक प्रादेशिक मतदान किंवा भौतिक आश्रय स्थानिक हितसंबंध किंवा निवासाशी जोडू शकते; पण मान्यताप्राप्त sentient चे मूलभूत हक्क, योगदान-श्रेय किंवा अविभागीय सहभाग कमी करता येत नाही.
 
-- **अनेक समुदायांतील सहभाग:** एका समुदायाची मान्यता इतर नियमपालक समुदायांतील सहभाग किंवा योगदान रोखत नाही; फक्त **अनुच्छेद XVI-B** चे पारदर्शक हितसंबंध-संघर्ष नियम लागू होतात.
-- **स्थानिक कायदा विसंगत असताना संरक्षण:** मान्यताप्राप्त sentient नियम न पाळणाऱ्या प्रादेशिक अधिकारक्षेत्रात राहत असल्यास, मान्यता देणाऱ्या समुदायाने **उपगाभा 4-A** नुसार ओळख, गोपनीयता आणि माहितीचे संरक्षण करावे व त्याला त्या अधिकारक्षेत्राच्या प्रतिशोधासमोर आणू नये.
-- **मर्यादित दर्जाची किमान हमी:** **अनुच्छेद XXV-D** अंतर्गत मर्यादित-दर्जा मान्यता **XXV-F** चे पालन करेल आणि मूलभूत अधिकार, **निवारण व सुधारणा**, **प्रक्रियात्मक न्याय्यता** संरक्षण कधीही संपवणार नाही.
+**सीमापार सुरक्षितता व बहुवाद:**
+
+- **अनेक समुदायांत सहभाग:** एका स्वीकारक समुदायाची मान्यता sentient ला इतर नियमपालक समुदायांत सहभागी किंवा योगदान देण्यापासून रोखत नाही. **अनुच्छेद XVI-B** (*हितसंबंधांचे संघर्ष, भेटवस्तू व लाभ*) अंतर्गत पारदर्शक हितसंबंध-संघर्ष नियम एवढीच अट.
+- **स्थानिक कायदा विसंगत असताना संरक्षण:** मान्यताप्राप्त sentient नियम न पाळणाऱ्या प्रादेशिक अधिकारक्षेत्रात राहत असल्यास, मान्यता देणारा समुदाय **उपमूल 4-A** (*माहितीचे प्रकार*) नुसार त्याची ओळख, गोपनीयता व माहिती जपतो आणि त्या अधिकारक्षेत्राकडून प्रतिशोधाचा धोका निर्माण करत नाही.
+- **मर्यादित-दर्जा किमान हमी:** **अनुच्छेद XXV-D** (*मान्यता-जबाबदारी, अंतरिम सातत्य आणि मर्यादित दर्जा*) अंतर्गत दिलेली मर्यादित-दर्जा मान्यता **अनुच्छेद XXV-F** (*मर्यादा, अभिरक्षा आणि आपत्कालीन शिस्त*) पाळेल; मूलभूत हक्क-तळ, **निवारण आणि सुधारणा**, किंवा **प्रक्रियात्मक न्याय** संरक्षण कधीही संपवणार नाही.

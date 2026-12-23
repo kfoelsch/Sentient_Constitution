@@ -1348,126 +1348,106 @@
       "source_anchor": "#article-xxv-e-recognized-sentients-and-non-territorial-participation",
       "source_file_sha256": "9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65",
       "source_section_sha256": "3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 7cd536d1e5738f499716d863760a9392c28e3ce02cbdf1cf1d636eecc6e69a57; current source section changed to 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 7cd536d1e5738f499716d863760a9392c28e3ce02cbdf1cf1d636eecc6e69a57; current source section changed to 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/ar.md",
-          "draft_sha256": "d36e4b8ea9a9a40db0bd93c46dad8435457af2ab60767da307cedc8066b98e39"
+          "draft_sha256": "4113518777dda576d8f24a703256e0e43cc10deec2303086634dcaecaed89637"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/bn.md",
-          "draft_sha256": "e0d7aaad7cd89f540ea15c6a9e03a60693f08a8aa81b9e6d3eaa12d9d553fe61"
+          "draft_sha256": "5439f4ca1234dce4b55690c80a219f40ba9bf4ed273c05c16e1212f86e0c6a6c"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/es.md",
-          "draft_sha256": "15b0635f093d1e3f798386c16db030633ee0cb737a87a84ac1608efe862fd630"
+          "draft_sha256": "f1668bd9056948641346c74a49165ba6649bddbd3f88e0eb2172ccba416ccb5f"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/fa.md",
-          "draft_sha256": "9034eefbe4f5b49551463d8913e940c1fd15f885f713e9da9fc7e29fd9ff301c"
+          "draft_sha256": "ccf31e096474f82ef8b478271572349043d8c824f883347be7f7664ed859b46f"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/fr.md",
-          "draft_sha256": "dbffc7808a37726c2ca25ba34bd3828270d5847ebd8457f5f3730635fd9a1fae"
+          "draft_sha256": "4f7ae5bc78c7e8b6729d8a07fddadf853f7ee0ae00d901c66baae71960d233bc"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/hi.md",
-          "draft_sha256": "75cec11ebf3f3593a98025993f86ca83019316ba6e87e68b4a0af97ecf5e8ddb"
+          "draft_sha256": "d9cae5ff7bf8c60105119caed2192a6925d5d174ea403cb7c36c0ec99788b9b0"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/id.md",
-          "draft_sha256": "39b100ba9361846e2b7ecd58275960e2e11d70a76ea2fcd5076ede6c7b52d731"
+          "draft_sha256": "bef8e5629ec7c006b3dce12398d1c45bb5fa36323de26fef6531c15afe0b3807"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/ja.md",
-          "draft_sha256": "e42bdfb54b9b37529650f38a4db720442c8998139ed248707c293b431e859a3b"
+          "draft_sha256": "d742ab079b62825c210c2d122a69850afdba8eeb3ee4bc88c76df63234e62e1c"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/ko.md",
-          "draft_sha256": "7d6266f462f01e2730fe9d7aa298524d7da9bf07d9e20aba2063ff92668db872"
+          "draft_sha256": "4501462d14c29a3cb6b5440884d30f9577c1fb5a7bb1e0243aef58841365e03d"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/mr.md",
-          "draft_sha256": "fb2ad9a26fa3550474264a92b24163f2ab95b1a993fd2583563abb1380bab311"
+          "draft_sha256": "125b3a1c022da9f74290b0db9466192512d665241de5c58e5604b0228e2473b0"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/pt.md",
-          "draft_sha256": "e07bd6a69ef3794a8317150bb529b7c6b16011d3ae057faa2bff156013bae32c"
+          "draft_sha256": "79dfe3517ac6c236219f0bac7e275da45c0f563614e5e891a3f9193dd1b21f5d"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/ru.md",
-          "draft_sha256": "0dd9dca0456c13f22a3b4236a8b5b03dad434c9c34de3edb16b09797c1f949ba"
+          "draft_sha256": "d6b0b9c30ae7e266980a19340a7a65c5f32ae54f34285eef95b0b2265f307e5f"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/ta.md",
-          "draft_sha256": "9f14a9d2c1affa1c7a1e116eb8772c9405f6cb2cf5e35d7e568a8b4e827f7396"
+          "draft_sha256": "8c539bca31722e154b99d366e829d5cab48c318ab92345c20c361ed799a4ba25"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/te.md",
-          "draft_sha256": "9250de182757bef39dd2c2c5189b90e1b2a094c903a2ceb860f5b3223822b2af"
+          "draft_sha256": "e6d54ab4324ba2ccd800f20bf8b43337422c3138759c43e18e2c22d4a73c4e79"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/th.md",
-          "draft_sha256": "4c9a25be22d2958d4e5d423740727212301d34fdf07c347a651fb8843048ea50"
+          "draft_sha256": "8d19d031ecc8cc8dde600416b7a9af615bcfd346ed646e9ce719cb45bb876c39"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/tr.md",
-          "draft_sha256": "7906e489c2d199b293c2cfb55094a8e112124f44a7824133fef2b85bc83c9dee"
+          "draft_sha256": "1cb624d565c026af76057989ff03a7cc722f998e4631b59d7dd03b177021c9c7"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/ur.md",
-          "draft_sha256": "fcd1d75a4d554b36379b633759f49a7f24cb95d772803c8299cb3fc6ee19b1c0"
+          "draft_sha256": "f4ef2b0223d70339735287f46fae62305f26fca9a12598a556d1f14330f7a76a"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/vi.md",
-          "draft_sha256": "2e9a88314a0c87447fbd2ea880e33781849fd4db12e5c8712825e88002f6f992"
+          "draft_sha256": "810951d86292c62d34cded42aa016acb8f11cd10ea82d8a275fdd9da0997de85"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-e-recognized-sentients-and-non-territorial-participation/zh.md",
-          "draft_sha256": "ac8335561b25bb7167a5713f6c2458183c34457905ad8cc9ee207248253bf1ce"
+          "draft_sha256": "768d4a1111489436ca5f8efc0ee54c6df1a7033bb105eb5bf8aa1bec2cf60eb4"
         }
       },
       "historical_locale_count": 19,

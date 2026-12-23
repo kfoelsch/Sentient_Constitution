@@ -1,41 +1,49 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: 7cd536d1e5738f499716d863760a9392c28e3ce02cbdf1cf1d636eecc6e69a57 -->
-<!-- source-anchor: article-xxv-e-recognized-sentients-and-non-territorial-participation; title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!--
+locale: vi
+source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
+source_section_sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666
+source_title: Article XXV-E: Recognized Sentients and Non-Territorial Participation
+source_anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation
+status: AI-assisted draft; requires human review
+-->
+#### Điều XXV-E: Các hữu thể có tri giác được công nhận và sự tham gia phi lãnh thổ
 
-#### Điều XXV-E: Chúng sinh có tri giác được công nhận và sự tham gia phi lãnh thổ
+<details>
+<summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
-<details><summary><strong>Liên kết</strong></summary>
-
-- Nguyên tắc thượng nguồn: [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency), [§16.4 Tự tổ chức phù hợp](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization).
-- Đọc cùng [XXV-C](#article-xxv-c-non-statelessness) về ngưỡng không để chế độ bằng không; [XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) về công nhận chính/dự phòng và tình trạng hạn chế; [Điều X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement), [Phân lõi 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) về quy tắc bầu cử; [Điều XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) về vị thế đóng góp và chứng nhận năng lực; [Phân lõi 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) về quyền riêng tư và bảo vệ danh tính.
-</details>
-<details><summary><strong>Định nghĩa (O · M · A · C)</strong></summary>
-
-- [Chúng sinh có tri giác được công nhận](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [Ngăn ngừa tình trạng không quốc tịch](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Không loại trừ chúng sinh có tri giác](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
-
-</details>
-
-<br>
-
-*Nói đơn giản: một cộng đồng không cần kiểm soát đất đai để thông qua Hiến pháp này và công nhận chúng sinh có tri giác. Dù bạn sống ở đâu hay hoạt động trên nền tảng nào, phải có con đường thực chất để được công nhận, tham gia, đóng góp, tạo dựng vị thế và nhận biện pháp khắc phục công bằng mà địa lý không thể ngăn cản.*
-
-[Chúng sinh có tri giác được công nhận](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) là chúng sinh được chế độ tiếp nhận—lãnh thổ, ảo hoặc liên bang—công nhận có bảo vệ nền tảng Quyền, xét xử tư cách và lối đi khắc phục theo Hiến pháp này, bất kể vị trí vật lý hay nền tảng.
-
-**Tham gia ảo và không phụ thuộc địa lý:**
-
-- **Tiếp nhận ảo, phi lãnh thổ:** cộng đồng, mạng lưới, hợp tác xã hoặc liên bang tiếp nhận không cần kiểm soát lãnh thổ vật lý để công nhận chúng sinh có tri giác và vận hành đầy đủ cơ chế quản trị, diễn đàn, hồ sơ tư cách và lối đi đóng góp theo Hiến pháp.
-- **Tham gia, đóng góp từ bất cứ đâu:** mỗi chúng sinh được công nhận có con đường thực chất, không phụ thuộc địa lý, để:
-  - tham gia đời sống cộng đồng phi lãnh thổ, thảo luận và hiệp hội tự nguyện;
-  - cung cấp lao động, nghiên cứu, quản lý và chuyên môn, đồng thời đạt vị thế đóng góp và chứng nhận năng lực theo **Điều XXVIII**;
-  - tiếp cận diễn đàn độc lập và [Bồi hoàn và Khắc phục](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation).
-  Không được viện dẫn biên giới vật lý, quốc tịch nước ngoài, không có nơi cư trú vật lý hoặc nền tảng để ngăn cản yêu cầu công nhận, tham gia hay đóng góp trong cộng đồng tiếp nhận ảo hoặc phi lãnh thổ.
-- **Tham gia phi lãnh thổ so với quyền bầu cử lãnh thổ địa phương:** công nhận bảo đảm vị thế nền tảng Quyền, lối đi đóng góp và tham gia cộng đồng phi lãnh thổ. Nếu chế độ tiếp nhận cũng quản lý lãnh thổ vật lý (đất đai, cơ sở hạ tầng địa phương hoặc cư trú), chế độ có thể gắn quyền bầu cử lãnh thổ thuần túy địa phương hoặc tiếp nhận vật lý với lợi ích địa phương hay cư trú theo **Điều X-B** và [Phân lõi 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), nhưng không được giảm quyền cơ bản, ghi nhận đóng góp hoặc sự tham gia phi lãnh thổ của chúng sinh được công nhận.
-
-**An toàn xuyên biên giới và đa nguyên:**
-
-- **Tham gia nhiều cộng đồng:** được một cộng đồng tiếp nhận công nhận không ngăn chúng sinh tham gia hoặc đóng góp cho cộng đồng tuân thủ khác; chỉ áp dụng quy tắc xung đột lợi ích minh bạch theo **Điều XVI-B**.
-- **Bảo vệ khi luật địa phương xung đột:** nếu chúng sinh được công nhận sống dưới quyền tài phán lãnh thổ không tuân thủ, cộng đồng công nhận phải bảo vệ danh tính, quyền riêng tư và dữ liệu theo **Phân lõi 4-A**, không để họ bị quyền tài phán đó trả đũa.
-- **Ngưỡng tình trạng hạn chế:** mọi công nhận kèm tình trạng hạn chế theo **Điều XXV-D** phải tuân thủ **XXV-F** và tuyệt đối không xóa bỏ bảo vệ nền tảng Quyền, **Bồi hoàn và Khắc phục**, hay **Công bằng thủ tục**.
+- Nguồn thượng cấp: Nguyên tắc: [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) và [Chương Hai §16.4 Tự tổ chức phù hợp](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
+- Đọc cùng: [Điều XXV-C](#article-xxv-c-non-statelessness) (*Không phi quốc tịch*) về mức sàn không có chế độ bằng không; [Điều XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Trách nhiệm công nhận, liên tục tạm thời và tình trạng hạn chế*) về công nhận chính/dự phòng và tình trạng hạn chế; [Điều X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Tham gia quản trị và quyền biểu quyết*) và [Phân lõi 20-C Quyền biểu quyết](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) về quy tắc quyền bầu cử; [Điều XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Tư cách và trạng thái tham gia*) về tư cách đóng góp và chứng nhận năng lực; [Phân lõi 4-A Loại dữ liệu](subcore_04.010_data_types.md#subcore-4-a-data-types) về quyền riêng tư và bảo vệ danh tính.
++</details>
++
++<details>
++<summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
++
++- [Hữu thể có tri giác được công nhận](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
++- [Không phi quốc tịch](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
++- [Không loại trừ tri giác](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
++
++</details>
++
++<br>
++
++*Nói đơn giản: một cộng đồng không cần kiểm soát đất đai để thông qua Hiến pháp này và công nhận các hữu thể có tri giác. Dù bạn sống ở đâu về mặt vật lý hoặc vận hành trên nền tảng nào, bạn có con đường thực sự để được công nhận, tham gia, đóng góp, xây dựng tư cách và tiếp cận biện pháp khắc phục công bằng mà địa lý không thể cản trở.*
++
++[Hữu thể có tri giác được công nhận](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) là bất kỳ hữu thể có tri giác nào được một chế độ thông qua—lãnh thổ, ảo hoặc liên bang—công nhận có bảo vệ Sàn Quyền cơ bản, xét xử tư cách và các con đường khắc phục theo Hiến pháp này, bất kể vị trí vật lý hay nền tảng.
++
++**Tham gia ảo và không phụ thuộc địa lý:**
++
++- **Thông qua ảo và phi lãnh thổ:** Cộng đồng, mạng lưới, hợp tác xã hoặc liên bang thông qua không cần kiểm soát lãnh thổ vật lý để công nhận hữu thể có tri giác và vận hành đầy đủ hoạt động quản trị, diễn đàn, Hồ sơ Tư cách và con đường đóng góp theo Hiến pháp này.
++- **Tham gia và đóng góp từ bất cứ đâu:** Mỗi hữu thể có tri giác được công nhận có con đường thực sự không phụ thuộc địa lý để:
++  - tham gia đời sống cộng đồng phi lãnh thổ, thảo luận và hiệp hội tự nguyện;
++  - đóng góp công việc, nghiên cứu, quản thủ và chuyên môn, đồng thời đạt tư cách đóng góp và chứng nhận năng lực theo **Điều XXVIII** (*Tư cách và trạng thái tham gia*); và
++  - tiếp cận diễn đàn độc lập cùng [Khắc phục và Phục hồi](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
++
++  Biên giới vật lý, quốc tịch ở quốc gia bên ngoài, không có nơi cư trú vật lý hoặc nền tảng không được dùng để ngăn hữu thể có tri giác xin công nhận, tham gia hoặc đóng góp trong cộng đồng thông qua ảo hay phi lãnh thổ.
++- **Tham gia phi lãnh thổ so với quyền biểu quyết lãnh thổ địa phương:** Công nhận bảo đảm tư cách theo Sàn Quyền cơ bản, con đường đóng góp và tham gia cộng đồng phi lãnh thổ. Khi chế độ thông qua cũng quản trị lãnh thổ vật lý (như đất đai, hạ tầng địa phương hoặc nơi cư trú vật lý), chế độ có thể gắn việc bỏ phiếu chỉ về lãnh thổ địa phương hoặc tiếp nhận vật lý với lợi ích gắn bó địa phương hay nơi cư trú theo **Điều X-B** (*Tham gia quản trị và quyền biểu quyết*) và [Phân lõi 20-C Quyền biểu quyết](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), nhưng không được giảm quyền cơ bản, tín chỉ đóng góp hoặc sự tham gia phi lãnh thổ của hữu thể có tri giác được công nhận.
++
++**An toàn xuyên biên giới và đa nguyên:**
++
++- **Tham gia nhiều cộng đồng:** Việc một cộng đồng thông qua công nhận không ngăn hữu thể có tri giác tham gia hoặc đóng góp ở các cộng đồng tuân thủ khác, chỉ chịu các quy tắc xung đột lợi ích minh bạch theo **Điều XVI-B** (*Xung đột lợi ích, quà tặng và lợi ích*).
++- **Bảo vệ khi luật địa phương xung đột:** Khi hữu thể có tri giác được công nhận sống dưới quyền tài phán lãnh thổ không tuân thủ, cộng đồng công nhận phải bảo vệ danh tính, quyền riêng tư và dữ liệu của họ theo **Phân lõi 4-A** (*Loại dữ liệu*) và không được khiến họ bị quyền tài phán đó trả đũa.
++- **Mức sàn tình trạng hạn chế:** Mọi công nhận tình trạng hạn chế áp dụng theo **Điều XXV-D** (*Trách nhiệm công nhận, liên tục tạm thời và tình trạng hạn chế*) phải tuân theo **Điều XXV-F** (*Giới hạn, quyền quản thúc và kỷ luật khẩn cấp*) và tuyệt đối không được xóa bỏ bảo vệ Sàn Quyền cốt lõi, **Khắc phục và Phục hồi** hoặc **Công bằng Thủ tục**.
+*** End Patch

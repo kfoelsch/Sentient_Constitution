@@ -1,41 +1,44 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: 7cd536d1e5738f499716d863760a9392c28e3ce02cbdf1cf1d636eecc6e69a57 -->
-<!-- source-anchor: article-xxv-e-recognized-sentients-and-non-territorial-participation; title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!-- locale: bn -->
+<!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
+<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
+<!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-#### অনুচ্ছেদ XXV-E: স্বীকৃত sentient এবং অ-ভূখণ্ডভিত্তিক অংশগ্রহণ
+#### অনুচ্ছেদ XXV-E: স্বীকৃত সংবেদনশীল সত্তা ও অ-ভৌগোলিক অংশগ্রহণ
+<details>
+<summary><strong><span style="color: #2563eb;">অনুসরণসূত্র</span></strong></summary>
 
-<details><summary><strong>অনুসরণ</strong></summary>
-
-- ঊর্ধ্বসূত্র: [অধ্যায় দুই §7 স্বাধীনতা](core_02.000_values_principles.md#7-freedom-bounded-agency) এবং [§16.4 সামঞ্জস্যপূর্ণ স্ব-সংগঠন](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)।
-- [XXV-C](#article-xxv-c-non-statelessness)-এর সঙ্গে পড়ুন শূন্য-ব্যবস্থা-নিষেধের ভিত্তির জন্য; [XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status)-এর সঙ্গে প্রাথমিক/বিকল্প স্বীকৃতি ও সীমিত মর্যাদার জন্য; ভোটাধিকার নিয়মে [অনুচ্ছেদ X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) ও [উপকোর 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement); অবদানের মর্যাদা ও যোগ্যতা-অনুমোদনে [অনুচ্ছেদ XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); গোপনীয়তা ও পরিচয় সুরক্ষায় [উপকোর 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types)।
-</details>
-<details><summary><strong>সংজ্ঞা (O · M · A · C)</strong></summary>
-
-- [স্বীকৃত sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [রাষ্ট্রহীনতা-নিষেধ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
-
+- ভিত্তি: নীতিমালা: [অধ্যায় দুই §7 স্বাধীনতা](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) এবং [অধ্যায় দুই §16.4 সামঞ্জস্যপূর্ণ স্ব-সংগঠন](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4)।
+- একসঙ্গে পড়ুন: [অনুচ্ছেদ XXV-C](#article-xxv-c-non-statelessness) (*রাষ্ট্রহীনতা নিষেধ*) — শাসনব্যবস্থাহীন শূন্যতা ঠেকানোর ন্যূনতম সুরক্ষা; [অনুচ্ছেদ XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*স্বীকৃতির দায়িত্ব, অন্তর্বর্তী ধারাবাহিকতা ও সীমিত অবস্থা*) — প্রাথমিক/বিকল্প স্বীকৃতি ও সীমিত অবস্থা; [অনুচ্ছেদ X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*শাসনে অংশগ্রহণ ও ভোটাধিকার*) এবং [উপ-মূল 20-C ভোটাধিকার](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) — ভোটের নিয়ম; [অনুচ্ছেদ XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*অবস্থান ও অংশগ্রহণ*) — অবদানের অবস্থান ও দক্ষতার অনুমোদন; [উপ-মূল 4-A তথ্যের ধরন](subcore_04.010_data_types.md#subcore-4-a-data-types) — গোপনীয়তা ও পরিচয় সুরক্ষা।
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
+
+- [স্বীকৃত সংবেদনশীল সত্তা](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
+- [রাষ্ট্রহীনতা নিষেধ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [সংবেদনশীল সত্তাকে বাদ না দেওয়া](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+</details>
 <br>
 
-*সহজ ভাষায়: এই সংবিধান গ্রহণ ও sentient-দের স্বীকৃতি দিতে কোনো সম্প্রদায়ের ভূমি নিয়ন্ত্রণের দরকার নেই। আপনি যেখানে থাকুন বা যে substrate-এ চলুন, স্বীকৃতি, অংশগ্রহণ, অবদান, মর্যাদা তৈরি এবং ন্যায্য প্রতিকার পাওয়ার বাস্তব পথ থাকতে হবে; ভূগোল যেন দরজা বন্ধ না করে।*
+*সহজভাবে: এই সংবিধান গ্রহণ ও সংবেদনশীল সত্তাকে স্বীকৃতি দিতে কোনো সম্প্রদায়ের ভূখণ্ড নিয়ন্ত্রণ করা দরকার নেই। আপনি শারীরিকভাবে যেখানেই থাকুন বা যে ভিত্তি-উপাদানে চলুন, ভূগোল যেন বাধা না হয় — স্বীকৃতি, অংশগ্রহণ, অবদান, অবস্থান গঠন এবং ন্যায্য প্রতিকার পাওয়ার বাস্তব পথ আপনার আছে।*
 
-[স্বীকৃত sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) হলো এমন sentient, যাকে কোনো গ্রহণকারী ব্যবস্থা—ভূখণ্ডভিত্তিক, ভার্চুয়াল বা ফেডারেটেড—অবস্থান বা substrate নির্বিশেষে এই সংবিধানের অধীনে মৌলিক অধিকার-ভিত্তির সুরক্ষা, অবস্থান নির্ধারণ এবং প্রতিকারের পথসহ স্বীকৃতি দেয়।
+[স্বীকৃত সংবেদনশীল সত্তা](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) হলো এমন কোনো সংবেদনশীল সত্তা, যাকে কোনো গ্রহণকারী শাসনব্যবস্থা — ভূখণ্ডভিত্তিক, ভার্চুয়াল বা ফেডারেটেড — এই সংবিধানের অধীনে মৌলিক অধিকার-সুরক্ষা, অবস্থান নির্ধারণ এবং প্রতিকারের পথসহ স্বীকৃতি দেয়, তার ভৌত অবস্থান বা ভিত্তি-উপাদান নির্বিশেষে।
 
-**ভার্চুয়াল ও ভূগোল-নিরপেক্ষ অংশগ্রহণ:**
+**ভার্চুয়াল ও ভূগোল-স্বাধীন অংশগ্রহণ:**
 
-- **ভার্চুয়াল ও অ-ভূখণ্ডভিত্তিক গ্রহণ:** গ্রহণকারী সম্প্রদায়, নেটওয়ার্ক, সমবায় বা ফেডারেশনের sentient-দের স্বীকৃতি দিতে এবং পূর্ণ শাসন, ফোরাম, Standing Records ও অবদানের পথ চালাতে ভৌত ভূখণ্ড নিয়ন্ত্রণ জরুরি নয়।
-- **যেকোনো স্থান থেকে অংশগ্রহণ ও অবদান:** প্রত্যেক স্বীকৃত sentient-এর বাস্তব, ভূগোল-নিরপেক্ষ পথ থাকবে:
-  - অ-ভূখণ্ডভিত্তিক সম্প্রদায়জীবন, আলোচনা ও স্বেচ্ছাসেবী সমিতিতে অংশ নেওয়ার;
-  - **অনুচ্ছেদ XXVIII** অনুযায়ী কাজ, গবেষণা, তত্ত্বাবধান ও দক্ষতা দেওয়ার এবং অবদানের মর্যাদা ও যোগ্যতার অনুমোদন অর্জনের;
-  - স্বাধীন ফোরাম ও [প্রতিকার ও সংশোধন](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) পাওয়ার।
-  ভৌত সীমান্ত, বাইরের রাষ্ট্রের নাগরিকত্ব, ভৌত বাসস্থানের অভাব বা substrate ব্যবহার করে কোনো sentient-কে ভার্চুয়াল বা অ-ভূখণ্ডভিত্তিক গ্রহণকারী সম্প্রদায়ে স্বীকৃতি চাওয়া, অংশগ্রহণ বা অবদান থেকে আটকানো যাবে না।
-- **অ-ভূখণ্ডভিত্তিক অংশগ্রহণ বনাম স্থানীয় ভূখণ্ডভিত্তিক ভোটাধিকার:** স্বীকৃতি মৌলিক অধিকার-ভিত্তি, অবদানের পথ এবং অ-ভূখণ্ডভিত্তিক অংশগ্রহণ নিশ্চিত করে। গ্রহণকারী ব্যবস্থা ভৌত ভূখণ্ডও শাসন করলে, স্থানীয় স্বার্থ বা বসবাসের সঙ্গে কেবল স্থানীয় ভূখণ্ডভিত্তিক ভোট বা ভৌত আশ্রয় যুক্ত করতে পারে **অনুচ্ছেদ X-B** ও [উপকোর 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) অনুযায়ী; এতে স্বীকৃত sentient-এর মৌলিক অধিকার, অবদানের স্বীকৃতি বা অ-ভূখণ্ডভিত্তিক অংশগ্রহণ কমবে না।
+- **ভার্চুয়াল ও অ-ভৌগোলিক গ্রহণ:** এই সংবিধানের অধীনে সংবেদনশীল সত্তাকে স্বীকৃতি দিতে এবং পূর্ণ শাসন, ফোরাম, অবস্থান-নথি ও অবদানের পথ চালাতে গ্রহণকারী সম্প্রদায়, নেটওয়ার্ক, সমবায় বা ফেডারেশনের ভৌত ভূখণ্ড নিয়ন্ত্রণের দরকার নেই।
+- **যেকোনো স্থান থেকে অংশগ্রহণ ও অবদান:** প্রত্যেক স্বীকৃত সংবেদনশীল সত্তার ভূগোল-স্বাধীন বাস্তব পথ থাকবে:
+  - অ-ভৌগোলিক সম্প্রদায়ের জীবন, আলোচনা ও স্বেচ্ছাসংঘে অংশ নেওয়ার;
+  - কাজ, গবেষণা, তত্ত্বাবধান ও দক্ষতা অবদান রাখার, এবং **অনুচ্ছেদ XXVIII** (*অবস্থান ও অংশগ্রহণ*) অনুযায়ী অবদানের অবস্থান ও দক্ষতার অনুমোদন অর্জনের; এবং
+  - স্বাধীন ফোরাম ও [প্রতিকার ও পুনর্বাসন](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)-এ প্রবেশের।
 
-**সীমান্ত-পার নিরাপত্তা ও বহুত্ববাদ:**
+  ভৌত সীমান্ত, বাইরের রাষ্ট্রের নাগরিকত্ব, ভৌত বাসস্থানের অভাব বা ভিত্তি-উপাদান কোনো সংবেদনশীল সত্তাকে ভার্চুয়াল বা অ-ভৌগোলিক গ্রহণকারী সম্প্রদায়ে স্বীকৃতি চাইতে, অংশ নিতে বা অবদান রাখতে বাধা দিতে পারে না।
+- **অ-ভৌগোলিক অংশগ্রহণ বনাম স্থানীয় ভূখণ্ডভিত্তিক ভোটাধিকার:** স্বীকৃতি মৌলিক অধিকার-সুরক্ষার অবস্থান, অবদানের পথ এবং অ-ভৌগোলিক সম্প্রদায়ে অংশগ্রহণ নিশ্চিত করে। গ্রহণকারী শাসনব্যবস্থা যদি ভৌত ভূখণ্ডও শাসন করে (যেমন জমি, স্থানীয় অবকাঠামো বা শারীরিক বাসস্থান), তবে **অনুচ্ছেদ X-B** (*শাসনে অংশগ্রহণ ও ভোটাধিকার*) এবং [উপ-মূল 20-C ভোটাধিকার](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) অনুযায়ী কেবল স্থানীয় ভূখণ্ডভিত্তিক ভোট বা ভৌত আশ্রয়কে স্থানীয় স্বার্থ বা বাসস্থানের সঙ্গে যুক্ত করতে পারে; এতে স্বীকৃত সংবেদনশীল সত্তার মৌলিক অধিকার, অবদানের স্বীকৃতি বা অ-ভৌগোলিক অংশগ্রহণ কমানো যাবে না।
 
-- **একাধিক সম্প্রদায়ে অংশগ্রহণ:** এক গ্রহণকারী সম্প্রদায়ের স্বীকৃতি অন্য অনুগত সম্প্রদায়ে অংশগ্রহণ বা অবদান আটকায় না; কেবল **অনুচ্ছেদ XVI-B**-এর স্বচ্ছ স্বার্থ-সংঘাত নিয়ম প্রযোজ্য।
-- **স্থানীয় আইন সাংঘর্ষিক হলে সুরক্ষা:** স্বীকৃত sentient অননুগত ভূখণ্ডভিত্তিক এখতিয়ারে থাকলে স্বীকৃতিদাতা সম্প্রদায়কে **উপকোর 4-A** অনুযায়ী তার পরিচয়, গোপনীয়তা ও তথ্য রক্ষা করতে হবে এবং ওই এখতিয়ারের প্রতিশোধের মুখে ঠেলে দেওয়া যাবে না।
-- **সীমিত-মর্যাদার ভিত্তি:** **অনুচ্ছেদ XXV-D** অনুযায়ী আরোপিত সীমিত-মর্যাদার স্বীকৃতি অবশ্যই **XXV-F** অনুসরণ করবে এবং মৌলিক অধিকার-ভিত্তি, **প্রতিকার ও সংশোধন**, **প্রক্রিয়াগত ন্যায্যতা** সুরক্ষা কখনও বিলোপ করতে পারবে না။
+**সীমান্তপারের নিরাপত্তা ও বহুত্ববাদ:**
+
+- **একাধিক সম্প্রদায়ে অংশগ্রহণ:** এক গ্রহণকারী সম্প্রদায়ের স্বীকৃতি অন্য অনুবর্তী সম্প্রদায়ে সংবেদনশীল সত্তার অংশগ্রহণ বা অবদান আটকায় না; **অনুচ্ছেদ XVI-B** (*স্বার্থের সংঘাত, উপহার ও সুবিধা*)-এর স্বচ্ছ স্বার্থ-সংঘাত নিয়মই একমাত্র সীমা।
+- **স্থানীয় আইনের সংঘাত হলে সুরক্ষা:** স্বীকৃত সংবেদনশীল সত্তা অননুবর্তী ভূখণ্ডগত এখতিয়ারে থাকলে, স্বীকৃতিদাতা সম্প্রদায়কে **উপ-মূল 4-A** (*তথ্যের ধরন*) অনুযায়ী তার পরিচয়, গোপনীয়তা ও তথ্য রক্ষা করতে হবে এবং ওই এখতিয়ারের প্রতিশোধের ঝুঁকিতে তাকে ফেলা যাবে না।
+- **সীমিত অবস্থার ন্যূনতম সুরক্ষা:** **অনুচ্ছেদ XXV-D** (*স্বীকৃতির দায়িত্ব, অন্তর্বর্তী ধারাবাহিকতা ও সীমিত অবস্থা*) অনুসারে আরোপিত সীমিত-অবস্থার স্বীকৃতি **অনুচ্ছেদ XXV-F** (*সীমাবদ্ধতা, হেফাজত ও জরুরি শৃঙ্খলা*) মানবে এবং মৌলিক অধিকার, **প্রতিকার ও পুনর্বাসন**, বা **প্রক্রিয়াগত ন্যায্যতা**-র সুরক্ষা কখনো বিলোপ করতে পারবে না।

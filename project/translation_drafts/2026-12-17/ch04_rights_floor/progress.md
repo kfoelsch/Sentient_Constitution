@@ -16,7 +16,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXV-A: Movement and Relocation](core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation) | 19/19 | drafted_unreviewed |
 | [Article XXV-C: Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) | 19/19 | drafted_unreviewed |
 | [Article XXV-D: Recognition Responsibility, Interim Continuity, and Restricted Status](core_04.040_rights_part_e.md#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) | 19/19 | drafted_unreviewed |
-| [Article XXV-E: Recognized Sentients and Non-Territorial Participation](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) | 0/19 | refresh_needed |
+| [Article XXV-E: Recognized Sentients and Non-Territorial Participation](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) | 19/19 | drafted_unreviewed |
 | [Article XXVII-F: Covert-Power Accountability and Remedy](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) | 0/19 | refresh_needed |
 | [Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) | 0/19 | refresh_needed |
 | [Article XXX-A: Retrospective Review and Disclosure](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) | 19/19 | drafted_unreviewed |
