@@ -79,6 +79,17 @@ class CiteTitleInLinkAuditTests(unittest.TestCase):
         self.assertEqual(cite_first_fix("- risk patterns: **§11.3** (*Consolidation Ceiling*)."),
                          "- **§11.3** (*Consolidation Ceiling*): risk patterns.")
 
+    def test_cite_first_flags_parenthetical_trailing_cite(self) -> None:
+        line = "  - the recertification wait ([**Article XIII-C**](core_04.md#c) (*Recertification*)); and"
+        findings = scan_text("x.md", line)
+        self.assertEqual(len(findings), 1)
+        self.assertIn("CITE-FIRST-01", findings[0])
+        self.assertEqual(
+            cite_first_fix(line),
+            "  - [**Article XIII-C**](core_04.md#c) (*Recertification*): the recertification wait; and",
+        )
+        self.assertIsNone(cite_first_fix("  - a plain note (for example);"))
+
     def test_cite_first_ignores_cite_first_rows_and_labeled_fields(self) -> None:
         self.assertIsNone(cite_first_fix("- [§4.1 The Materiality Threshold](#41-x): which proposals must be evaluated;"))
         self.assertIsNone(cite_first_fix("- its outcome measure: [Wellbeing](defs.md#wellbeing);"))

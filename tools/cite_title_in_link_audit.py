@@ -29,16 +29,17 @@ needed and does not exist; ``--write-baseline`` stays for AUDIT-SCOPE-01 parity.
 Headings, fenced code, inline code spans, footer navigation lines, and
 ``doc_architecture.md`` are out of scope.
 
-CITE-FIRST-01 (same script, no baseline): in a list item that pairs a cite with a
-description, the cite comes first and the description follows a colon, as in more than
-eight hundred rows already (``- [§4.1 The Materiality Threshold](#…): which proposals must
-be evaluated;``). An item written the other way round, a lowercase description, a colon,
-then a lone chapter, subcore, Article, section, or implementation-document cite, linked or
-in bold (``- which proposals must be
-evaluated: [§4.1 The Materiality Threshold](#…);``), fails. ``--fix`` swaps the two halves
-and keeps the trailing ``;``, ``.``, ``, and`` or ``; and``. A row whose link is a plain
-term (``- its outcome measure: [Wellbeing](…)``) or a code path is a labeled field, not a
-cite, and is out of scope.
+CITE-FIRST-01 (same script, shrink-only baseline for legacy parenthetical rows): in a list
+item that pairs a cite with a description, the cite comes first and the description follows
+a colon, as in more than eight hundred rows already (``- [§4.1 The Materiality Threshold](#…):
+which proposals must be evaluated;``). An item written the other way round — either a
+lowercase description, a colon, then a lone chapter, subcore, Article, section, or
+implementation-document cite (``- which proposals must be evaluated: [§4.1 The Materiality
+Threshold](#…);``), or a lowercase description ending with that lone cite in parentheses
+(``- the recertification wait ([**Article XIII-C**](…) (*Recertification for New Material
+Authority*));``) — fails. ``--fix`` swaps the two halves and keeps the trailing ``;``, ``.``,
+``, and`` or ``; and``. A row whose link is a plain term (``- its outcome measure:
+[Wellbeing](…)``) or a code path is a labeled field, not a cite, and is out of scope.
 
 Rule IDs: CITE-TITLE-IN-LINK-01, CITE-FIRST-01
 """
@@ -80,19 +81,28 @@ LINK_GLOSS_RE = re.compile(
     r"(?P<gap>\s*)\((?P<mark>\*|_)(?P<gloss>[A-Z0-9][^*_()]*?)(?P=mark)\)"
 )
 FIRST_RULE = "CITE-FIRST-01"
+_CITE_CORE = (
+    r"(?:\[[*_]*(?:§|Chapters?\s|Subcores?\s|Articles?\s|(?:CJS|CS|CI|CF)-\d)[^\]]*\]\([^)\s]+\)"
+    r"|\*\*(?:§|Chapters?\s|Subcores?\s|Articles?\s|(?:CJS|CS|CI|CF)-\d)[^*]*\*\*)"
+    r"(?:\s*\((?:\*|_)[^()]*?(?:\*|_)\))?"
+)
 # - <lowercase description>: [<cite>](url) [(*Gloss*)]<tail>
 DESC_FIRST_RE = re.compile(
-    r"^(?P<indent>\s*[-*+]\s+)(?P<desc>[a-z][^\[\]]*?):\s+"
-    r"(?P<cite>(?:\[[*_]*(?:§|Chapters?\s|Subcores?\s|Articles?\s|(?:CJS|CS|CI|CF)-\d)[^\]]*\]\([^)\s]+\)"
-    r"|\*\*(?:§|Chapters?\s|Subcores?\s|Articles?\s|(?:CJS|CS|CI|CF)-\d)[^*]*\*\*)"
-    r"(?:\s*\((?:\*|_)[^()]*?(?:\*|_)\))?)"
+    rf"^(?P<indent>\s*[-*+]\s+)(?P<desc>[a-z][^\[\]]*?):\s+"
+    rf"(?P<cite>{_CITE_CORE})"
     r"(?P<tail>[;.,]?(?:\s+(?:and|or))?)\s*$"
+)
+# - <lowercase description> ([<cite>](url) [(*Gloss*)])<tail>
+DESC_FIRST_PAREN_RE = re.compile(
+    rf"^(?P<indent>\s*[-*+]\s+)(?P<desc>[a-z][^\[\]()]*?)\s+\("
+    rf"(?P<cite>{_CITE_CORE})"
+    r"\)(?P<tail>[;.,]?(?:\s+(?:and|or))?)\s*$"
 )
 
 
 def cite_first_fix(line: str) -> str | None:
     """Return the line with the cite moved first, or None when the line passes."""
-    m = DESC_FIRST_RE.match(line)
+    m = DESC_FIRST_RE.match(line) or DESC_FIRST_PAREN_RE.match(line)
     if m is None:
         return None
     return f"{m.group('indent')}{m.group('cite')}: {m.group('desc').strip()}{m.group('tail')}"

@@ -67,9 +67,9 @@ The right is for a sentient who is authentically aligned with the stated purpose
 
 - **Gates on authority:** The only gates on forming or running an institution or enterprise are the three narrow locks and holds in [**Article XIII-A**](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); they do not narrow creation rights outside their named scope.
 - **Separate operational requirements:** Three separate requirements attach to specific operational steps, never to forming:
-  - the pre-operations readiness wait for Class A–C Institutions ([**Article XIII-B**](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*));
-  - the recertification wait for new material authority ([**Article XIII-C**](../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*)); and
-  - practice licenses or clearances for named acts ([**Article XIII-D**](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*)).
+  - [**Article XIII-B**](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*): the pre-operations readiness wait for Class A–C Institutions;
+  - [**Article XIII-C**](../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*): the recertification wait for new material authority; and
+  - [**Article XIII-D**](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*): practice licenses or clearances for named acts.
 
 Operational mechanics — registration, [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — follow the implementation owners listed above under [Chapter Twenty-Four](../core_24.000_incorporation.md) incorporation discipline, and dissolution follows [Subcore 12-C §9 Dissolution](../subcore_12.030_consequence_orders_dissolution.md#9-dissolution). None of these may narrow these floors.
 
