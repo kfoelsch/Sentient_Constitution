@@ -738,15 +738,10 @@ The right is for a sentient who is authentically aligned with the stated purpose
         - [Feasibility](harm_and_proportionality.md#defa-i3-feasibility),
         under the [Stakeholder Status and Weight cluster](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
     - **Not a defense:** A stakeholder-participation lock does not by itself erase stakeholder status.
-  - **Boundary — restrictive consequences:** Restrictive consequences for:
-    - verified corruption;
-    - capture;
-    - false-stake abuse; or
-    - coercive gaming of stake-weighted participation
-    attach through the **stakeholder-participation** lock — including the [Stakeholder-Participation Standing Lock](../core_12.000_violation_consequences.md#452-stakeholder-participation-standing-lock) — and:
-      - not through a **governance-voting** lock by itself; and
-      - not by treating that lock as if it wiped out [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) status.
-    That lock only limits how much stake-weighted say someone gets. Where anti-constitutional misconduct or other verified standing outcomes lawfully affect status, those consequences route under [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and the applicable [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) standing pathways — not through this weight definition alone.
+  - **Boundary — restrictive consequences:**
+    - **Right tool for gaming:** Verified corruption, capture, faking a stake, or coercive gaming of stake-weighted participation is answered with a **stakeholder-participation** lock (including a [Stakeholder-Participation Standing Lock](../core_12.000_violation_consequences.md#452-stakeholder-participation-standing-lock)) — not automatically with a general **governance-voting** lock.
+    - **Limits say, not status:** That lock only reduces or pauses how much stake-weighted say someone gets; it never erases their status as a [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder).
+    - **Broader status changes go elsewhere:** Any verified anti-constitutional misconduct or standing ruling that lawfully changes someone's status runs through [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and [Chapter Sixteen Standards, Routing, and Forum Cases](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — never through this weight definition alone.
   - **Out of scope:** this entry does not govern:
     - participation **weights** for [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), where the political-equality floor applies to the entitled community; or
     - informal straw polls that do not set binding stakeholder weights.
