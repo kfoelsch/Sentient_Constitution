@@ -23,6 +23,7 @@ To shelve an item: move it here from [TODO.md](../TODO.md) with the date, who de
 
 The [working announcement plan](plans/announcement_readiness_2026-10-20.md) records the schedule through December 31, [review inventory](plans/announcement_review_inventory_2026-10-20.md), batch evidence, and decision queue. It does not waive the publication spec or authorize release.
 
+- [ ] Run the [pre-announcement evaluation](plans/pre_announcement_evaluation_plan_2026-12-23.md) of whether people can find, understand, and use the right answer (added 2026-12-23 at the custodian's request). Starts when the custodian says the definitions and subcores are settled; complete it before the announcement.
 - [ ] Execute the [case packet](trials/agent_cooperative_2026-10-20/CASE_PACKET.md) in a fresh session without the preparer's analysis; retain outputs, assistance, effort, missed gates, and retest results. Human-operator evidence remains separate.
 - [ ] Complete the non-core review batches and reopen affected portions when governing core changes.
 
