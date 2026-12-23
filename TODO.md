@@ -36,6 +36,16 @@
 - [ ] Full review of Subcore 7-N public pay categories: how many categories, what each covers, and how roles are placed in them (custodian, 2026-12-14: "there should be a few categories of public office pay, and their pay should be set to one of them. When I do the full review, we'll work through the details"; 1585th move).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 
+### AI correction and electorate growth: open questions
+
+Raised by a fresh Claude Opus 5.6 reading and added at the custodian's request, 2026-12-23. Each follows from a deliberate choice already made, so these ask whether to refine that choice. Earlier decisions are in [project/SHELVED.md](project/SHELVED.md), under *Derived sentients and correction of AI systems* and *Instances and the foundational vote*.
+
+- [ ] **Inspecting and correcting AI once it is recognized as sentient.** [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) gives a forum order for inspecting or changing an entity only while its status is contested. After recognition, change needs consent, and inspection without consent rests on the general justified override for Type N data in [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md). Containment stays available, but training can leave flaws that neither the AI nor its makers can see, and that show only after harm. Decide:
+  - whether recognized sentients need a specific inspection route, with independent examiners, a stated safety question, and sealed results;
+  - whether highly capable AI needs such inspection before any harm, until its values can be verified, and how that fits [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) and the one standard for every substrate; and
+  - whether the bar on change without consent stays absolute after recognition. Keeping it is a valid answer; record the reason.
+- [ ] **Fast growth of the electorate through lawful creation.** Under [Subcore 20-C §6](subcore_20.030_voting_entitlement.md#6-joining-the-electorate), each distinct sentient has an equal vote after one year. Creating sentients to shift a vote is barred, and mass creation is barred where their Rights Floor cannot be met. Neither rule reaches creation that is lawful, well provided for, and not aimed at a vote, yet large enough to outnumber the existing electorate in a few years. Test that case, then decide whether the present rules are enough or a safeguard is needed that treats every substrate alike and never makes any sentient's vote count for less.
+
 ### Everyday reader improvements
 
 Quick editorial tasks from December 12, 2026. See the [draft plan for everyday life and adoption](project/plans/everyday_life_and_adoption_2026-12-12.md) for the examples and trials.
@@ -55,6 +65,17 @@ The custodian's process-ownership design directions for the supporting proposal 
 These were recorded as open in the 509th, 510th and 512th moves, now archived in [archive/DOC_ARCHITECTURE_MOVES_504-543_ARCHIVED_2026-11-15.md](archive/DOC_ARCHITECTURE_MOVES_504-543_ARCHIVED_2026-11-15.md). The audit behind them is the project doc `claude/project-cleanup-audit-2026-11-14.md` (in the Claude project, not in this repository).
 
 - [ ] Per-move project docs (512th move): about 160 `claude/*.md` docs in the Claude project predate the one-record-per-move rule. Moving or deleting them means editing the move log, which cites some by name. Separately, the Claude project's own instructions field is not editable from a session; paste the MOVE-LOG-AUTO-01 sentence from `AGENTS.md` there if wanted.
+
+### Implementation guides by size and phase
+
+Added at the custodian's request, 2026-12-23, because the full text is too long for most adopters to work from directly. Process support only: a guide selects and orders duties and cannot narrow the core or create a partial adoption.
+
+- [ ] **Write phased implementation guides for each adopter size.** [MINIMUM_VIABLE_ADOPTER.md](implementation/adoption/MINIMUM_VIABLE_ADOPTER.md) already gives four profiles, the bodies each needs, and the order of work, and the [adoption kits](implementation/adoption/README.md) cover particular tasks. What is missing is one guide per profile that a small team can follow from start to finish. Each guide should give:
+  - what applies on day one, what comes in each later phase, and what triggers the next phase;
+  - the short list of source sections to read for each phase, with its word count; and
+  - who does the work, a worked example, and what the group may honestly claim at each phase.
+
+  Start with the smallest profile, and have someone who has not read the Constitution try it before writing the others.
 
 ## TODO Maintenance and Archives
 
