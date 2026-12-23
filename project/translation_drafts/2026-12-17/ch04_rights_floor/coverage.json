@@ -1919,128 +1919,108 @@
       "source_file": "core_04.050_rights_part_f.md",
       "source_title": "Article XXX-C: Timely Resolution and Anti-Delay Floor",
       "source_anchor": "#article-xxx-c-timely-resolution-and-anti-delay-floor",
-      "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
+      "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "04f262aeb8f2c0959028e8e0f9da8b2fe3fa0d24336bb898bc897c6ee6e934e3",
-      "historical_review": "Legacy ch06d_refresh material contains older XXVI-C translations with only a cross-reference to timely resolution; it does not cover the current article or its emergency restoration-notice deadlines. Prior 19-locale drafts match section SHA-256 1353d9e4b41f24055deca642aed4d7bbee0b0e7530c802caceaca08f5138ff40; current source section changed to 04f262aeb8f2c0959028e8e0f9da8b2fe3fa0d24336bb898bc897c6ee6e934e3 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy ch06d_refresh material contains older XXVI-C translations with only a cross-reference to timely resolution; it does not cover the current article or its emergency restoration-notice deadlines. Prior 19-locale drafts match section SHA-256 1353d9e4b41f24055deca642aed4d7bbee0b0e7530c802caceaca08f5138ff40; current source section changed to 04f262aeb8f2c0959028e8e0f9da8b2fe3fa0d24336bb898bc897c6ee6e934e3 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ar.md",
-          "draft_sha256": "e388e3c352e5de3c97c73ad493ace7c02dd7b2b5c74659ae67365403ed7ad451"
+          "draft_sha256": "16f59c75d559b59fad1b44cfdcef692c20239346a7f85fbc3f51068a112a93d8"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/bn.md",
-          "draft_sha256": "195fce3d84cff807fdcf1d5c94d95e08e1c1d3e2ade17a2e7bef2d11257dd403"
+          "draft_sha256": "2fbdd99cf236ea58d79c6c790eae3694994050e04c6fc736e676f9295511ffea"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/es.md",
-          "draft_sha256": "d8a3b8fcd958d48e5e8b39c5ab5ef3cdaeed301d2854b32d0c4a9f583af458c1"
+          "draft_sha256": "8481cce8016161760044b4347cf6e4f9a0b12d77d7677369c1b0a66cda7954f1"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/fa.md",
-          "draft_sha256": "4ab194eabf9e6f672edcd29fafc18899e8d0a7073297cc72497a5ebb9445db68"
+          "draft_sha256": "f280a5119c388ebe0714efc68eba176268ddfa83ff26b15e5863a58022ab40b4"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/fr.md",
-          "draft_sha256": "fb1cd49dba4838d83f4ae0410ac85890aa5a64aac794f1959eafb1180834b8ba"
+          "draft_sha256": "f4e4c7e49b0f6a58647ea02726126595d5aacb7f4372cdc7b385c54b1042a392"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/hi.md",
-          "draft_sha256": "be9bdd9d4ef77c5261a84be20d30582f94986b74e1a02256b7a444629203a70e"
+          "draft_sha256": "e527d6b9d7b11e51c8604c5b5db3b72bb12d948effe8529eb01dfdf1d9b8e263"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/id.md",
-          "draft_sha256": "a01373e5c487c2902018fea88cbecf9808f8491ba2e96376b78bcb5b4ef4d256"
+          "draft_sha256": "2345a0626e043820dbba877b8ea30fedd9000c8de3f2264ab575eefc8d319bc8"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ja.md",
-          "draft_sha256": "4a4df9719f4281b293d1be1c8b5cfdc56a136ef4a1361ba4ed11490fcb2bc39d"
+          "draft_sha256": "593bb90c3f4159c55d168554c18be7cc9a2c9f5f4d04a2ca8d65457ceaf05b9a"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ko.md",
-          "draft_sha256": "b91d8c197b09d7ecfeda146e71817f9731e6d056e37d29aa4ab8f446c502675c"
+          "draft_sha256": "847a9a1c37483d7c3360a44da09471ea92e225d855386e5a6621d6e315d8eb41"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/mr.md",
-          "draft_sha256": "0f584ef7181aeca97ebb370c4e8d0a88569af76f7d5267fb304b1b94f36ece67"
+          "draft_sha256": "857b63ab808bb13cae78baf114a62d1a6474d52adb395843e4c46ef903927b1a"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/pt.md",
-          "draft_sha256": "ec55f2ca8493006ed3dc6d03e2794602aafad5c7a1654fb41efd7462ae0ec92e"
+          "draft_sha256": "758227a90e5ba9c932342dc0002bcf9b9581904559d31713d883ee0bd40e4625"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ru.md",
-          "draft_sha256": "b4d91ecfa663c5f9f116d48021fda0528c8f0f05e362ecc60f3a635b7782d32a"
+          "draft_sha256": "9a49b780a82d0f2336bb9daf5823787b6a74268bcc678ba8850dbfaf8a7ef46c"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ta.md",
-          "draft_sha256": "f015fe29c3c4af9bdb21147fa1299ea40717bb3ec4f5d34763444fc354065afd"
+          "draft_sha256": "6c286f14f7116073643395319da50d0bc4ec8e7e9d877a6cba5098d1094dbec9"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/te.md",
-          "draft_sha256": "dc2c759f1c38d6a562b2f353f4fe50fa3c6919cb819a45b9a9239d8b07c6c2ff"
+          "draft_sha256": "ae53048f07af140578ecb7d5bc8b020306794850d637eb4b50d5ec9c89f68da0"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/th.md",
-          "draft_sha256": "63f4c49f1bef37459e235e2e03434628fd97d20b3f832196febe15c7108b88be"
+          "draft_sha256": "36448d8517784b3cbaae2f9a584302833aeda4035614739e3a454cc441db133f"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/tr.md",
-          "draft_sha256": "d91193a2ce014d3360cf8d8d3acaae341737ed0a5497e2a095858ed01d4efe30"
+          "draft_sha256": "9e18317c2e4acb618e8bd59eb50de35dea261c6e47646c5a7a60e5763ff7bbdf"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ur.md",
-          "draft_sha256": "c0a5d67ff17fc7d54e3fc5ed709bcd71b4192b3f981f79c4fa527a4839362d84"
+          "draft_sha256": "074992e9a04ad3f87c9a255728aae8dadf4c871232630d96aecb7b71a4c02e44"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/vi.md",
-          "draft_sha256": "d185a93b7eac0686d1aa7f98cf3642878480f4e1d6a98a2695b6ee4d0ffd7b56"
+          "draft_sha256": "749f13f8fcc4e68812b4a90442cfed1b555e2408658c5cf1873f9bbf565640d2"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/zh.md",
-          "draft_sha256": "a15b3b3f4c6d996e8b5d78b510258f797ab62db9fa0ca51cf1b965fcfc446fa5"
+          "draft_sha256": "17ca08e498d59a6900d18badf770554c45292784428730a46a58c06bd24d18c9"
         }
       },
       "historical_locale_count": 19,
