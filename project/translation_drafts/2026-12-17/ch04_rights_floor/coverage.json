@@ -3336,128 +3336,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XIX-C: Misclassification and Evasion Consequences",
       "source_anchor": "#article-xix-c-misclassification-and-evasion-consequences",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "82e0356ce39d9bef413c63c20ce6d1420c8073d536cc05bd45ebf58199c734db",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XIX-C. Fresh work. Prior 19-locale drafts match section SHA-256 09a41d267c5d6b471af7ff4dc80f350685e46aedf43fcdb5273d5760200bcba9; current source section changed to 82e0356ce39d9bef413c63c20ce6d1420c8073d536cc05bd45ebf58199c734db on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ar.md",
-          "draft_sha256": "7fa14ac01314c1424a5814c1b86e55cd7ade4a16b5a542d3dc18a618ba7d1aa8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ar.md",
+          "draft_sha256": "78293f473820b9bd59b07f0a6a8035c91d14e2e593857507f7cfee7cf43013c5"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/bn.md",
-          "draft_sha256": "70b33787d547f451ee5aa75c2f49362b8469b89e48cf3c168b19e49b10fc6b62"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/bn.md",
+          "draft_sha256": "7089d53e8b00b51d1e2028509d1827bfb5fb40525a9f79ff0ac5a20f1bcc84cf"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/es.md",
-          "draft_sha256": "b3c73c2fe4143604118916e3f181a92477b46d625ba555e27eb99346bb517462"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/es.md",
+          "draft_sha256": "f9ef732b6c7f56ee8a2b93dba0d623f0fef5ed3f8206c706a2ee56af7f00e8fc"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/fa.md",
-          "draft_sha256": "5780245b7982362e3adb2bb11f53f8323a8fc627a3d4b8b0fe325880e0235d77"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/fa.md",
+          "draft_sha256": "251299b40a980ed8914736e0cc0423b1eb1cddf9ff16466454e7647de095c179"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/fr.md",
-          "draft_sha256": "9a66e03aa19c72f6d204c90523c555a2f33621137e0b18aad92d3c029e80d88b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/fr.md",
+          "draft_sha256": "3d0f5acca2fc5c01cbd87e93972ee9e679e91150dc63fa5a78b7920c515cadae"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/hi.md",
-          "draft_sha256": "54f337ee33fdf4582c39b246a1d4250b0accd9f17725cb4ff72254d0b3922860"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/hi.md",
+          "draft_sha256": "b1669184c1f1328c83bf1a8bae8c614f7ed9e7e1a70df87d978d1e43df5914d6"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/id.md",
-          "draft_sha256": "530c7a24fd189db44cc198f593cbd541ff76249ff7468990e429cfedb65c9468"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/id.md",
+          "draft_sha256": "dab6bcaf59423af24678b2d9763d980138fa91e08ef3e9d651478a1e914ab076"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ja.md",
-          "draft_sha256": "5f1118467e8dfac24ad0369f29f1d4fbff54c4abf09f8721aab0e61783a5b52c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ja.md",
+          "draft_sha256": "1d77db53bffbf0719c244ffe665bbbe36c6e5dddc50e64d1ea332d69f9a279f3"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ko.md",
-          "draft_sha256": "511bb6182740092915f103052e5e1711fefa45fedcb106bae5c26841f821c8ec"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ko.md",
+          "draft_sha256": "688a1e05d9ad952346470786511acdf842d0d5c7f97933717637d20076019a75"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/mr.md",
-          "draft_sha256": "321cd39c1a516c6882059391f8b8c507804cdb247f23a1d7d18a6f10a2cb537e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/mr.md",
+          "draft_sha256": "d19c4a968051a85bac4275a83ab95758dd00775305be7e6805103faab935c66d"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/pt.md",
-          "draft_sha256": "e4b9f84723d3cae8ffa53d5b46fc3ab5f0ac9022cd876d161175b92547f49e7f"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/pt.md",
+          "draft_sha256": "6f086ef2c9ac9c3cf043909d5f27b502799bbc3075904bb5bfa58bda7d32d5ea"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ru.md",
-          "draft_sha256": "d2a5a347a50b3e8571d246dd17dd26017b903227458fc930c5d4d378f83cf778"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ru.md",
+          "draft_sha256": "59faf691dea5f2b6f4e4bab8c95d642f013007a4cba7627f0863a6da4da4bf19"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ta.md",
-          "draft_sha256": "02ea360bc0d6029ab1510b76e2c2e99a7f878b8ddd6ff0e5cd7ffa0d53653611"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ta.md",
+          "draft_sha256": "0ba5ea6cd6a3b770534b94fefdac41b89b6deb8164022673b02fc639c77b0f4f"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/te.md",
-          "draft_sha256": "81fa45e674d7542724c78b12bccb38cf51fa84aff119fa8754321fe3caf4085d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/te.md",
+          "draft_sha256": "c3a47729d6ef74901c67bb1825f3810e99ea5e04f82e7a4cbb85aeebc64ca91f"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/th.md",
-          "draft_sha256": "c9df0b53bfeaa08237c6192ee8548d3cc0fe57efc3e512df808dd3f2b56c8334"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/th.md",
+          "draft_sha256": "324fa5cb5dbaa1fe4d61a1ba31f6d8a93baa69b18a077b9ce17aa78b49d764bd"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/tr.md",
-          "draft_sha256": "7eb4bbc9242542845d8edff9b6d696be93a3688dd5da21fd86b2fc4ed08ee7cb"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/tr.md",
+          "draft_sha256": "5ec35f9f0896f092acbf074fcab38892e7440d14688ca80ac2f35e6b60816cc4"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ur.md",
-          "draft_sha256": "5e78be7adba6ed351102912e0e236d2d7e74b4b234460717620aa0d6ad2e8f2c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ur.md",
+          "draft_sha256": "ef8d81e9f64d9999d8b1b080010f5919a6c56850aabd7a4d3cd7e8518bae4714"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/vi.md",
-          "draft_sha256": "76428f445499942f2a28cce1306e5981f26bb73d84a58acbb5bad40944825159"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/vi.md",
+          "draft_sha256": "e47b6bb8b1991e083bba3aaf5c7c0a0e2662f81ac6caec05e315c9a69f399e33"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/zh.md",
-          "draft_sha256": "e4f2ede3f533be38a1bbd82cf3f450fd5598b1b99ca5356cf9d94d1bdd91d337"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/zh.md",
+          "draft_sha256": "5321646105be6b479d979302a7f23f4387c3f681be982a3795ca8ead9e063ef4"
         }
       },
       "historical_locale_count": 19,

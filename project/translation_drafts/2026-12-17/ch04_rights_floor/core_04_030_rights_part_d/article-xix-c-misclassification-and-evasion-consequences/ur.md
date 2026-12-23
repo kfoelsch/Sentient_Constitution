@@ -1,23 +1,26 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 09a41d267c5d6b471af7ff4dc80f350685e46aedf43fcdb5273d5760200bcba9 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 82e0356ce39d9bef413c63c20ce6d1420c8073d536cc05bd45ebf58199c734db -->
 <!-- source-title: Article XIX-C: Misclassification and Evasion Consequences -->
 <!-- source-anchor: #article-xix-c-misclassification-and-evasion-consequences -->
-<!-- translation-status: AI-assisted, unreviewed -->
+<!-- AI-assisted, unreviewed -->
 
-#### آرٹیکل XIX-C: غلط درجہ بندی اور فرار کے نتائج
+<a id="article-xix-c-misclassification-and-evasion-consequences"></a>
+
+#### Article XIX-C: غلط درجہ بندی اور بچنے کے نتائج
+
 <details>
-<summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
+<summary><strong>سراغ</strong></summary>
 
-- بالادست ماخذ: باب دو کے اصول
-  - [§5 سچائی](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)،
-  - [ذیلی ذیلی کور 8-B §4 پورے نظام کی سرٹیفیکیشن جانچ](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) کے ذریعے
-  - [ذیلی ذیلی کور 8-B §6 حقوقی منزل اور شعبہ جاتی جانچ](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)، اور
-  - [باب دو §20 مربوط اطلاق](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20)۔
+- Upstream: Principles: Chapter Two
+  - [§5 سچائی](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [Subcore 8-B §4 پورے نظام کی تصدیقی جانچ](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 حقوق کی بنیاد اور شعبہ جاتی جائزے](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §20 یکجا اطلاق](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
+<summary><strong>تعریفات (O · M · A · C)</strong></summary>
 
 - [سچائی (آئینی پابندی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [درجہ بندی کے مطابق حکمرانی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
@@ -27,16 +30,16 @@
 
 <br>
 
-*سادہ الفاظ میں: کوئی نظام اپنی ذمہ داریوں سے بچنے کے لیے خود کو "تجرباتی"، **Class P**، **Class L** یا "کم اثر" نہیں کہہ سکتا، جب وہ حقیقت میں باہر کی دنیا کو اس لیبل کی اجازت سے زیادہ متاثر کر رہا ہو۔*
+*جب کوئی نظام حقیقت میں بیرونی دنیا پر اپنے لیبل کی اجازت سے زیادہ اثر ڈال رہا ہو تو وہ ذمہ داریوں سے بچنے کے لیے خود کو “تجرباتی”، Class P، Class L یا “کم اثر” نہیں کہہ سکتا۔*
 
-یہ آرٹیکل غلط درجہ بندی اور فرار کے نتائج طے کرتا ہے:
+یہ آرٹیکل غلط درجہ بندی اور بچنے کے نتائج بیان کرتا ہے:
 
-- **لیبل کے پیچھے چھپنا ممنوع ہے:** کوئی نظام اپنی تیاری، جانچ یا اجرا کے لیے ہلکی ذمہ داریوں کا دعویٰ نہیں کر سکتا، جب تک اس کا باہر کی دنیا پر غیر ظاہر شدہ یا نمایاں اثر ہو۔
-  - اس میں نظام کو **Class L** میں رکھنا بھی شامل ہے تاکہ وہ تیزی سے بدل سکے، حالانکہ اس کی رسائی یا شرکا کا اس پر انحصار پہلے ہی **Class C** یا اس سے اوپر کے درجے کے مطابق ہو۔
-- **اس سے کون سے قواعد ٹوٹتے ہیں:**
-  - **Article XXII** (*معلوماتی دائرے کی سالمیت*) میں درست معلومات کے قواعد؛ اور
-  - جہاں ایسے شواہد شامل ہوں جنہیں ظاہر ہونا چاہیے، **Article XVIII-A** (*قابلِ آڈٹ ہونا اور قابلِ مشاہدہ شواہد*) میں قابلِ آڈٹ ہونے کے قواعد۔
-- **نتائج:** ایسا طرزِ عمل ان امور کا باعث بن سکتا ہے:
-  - **Article XVIII-A** (*قابلِ آڈٹ ہونا اور قابلِ مشاہدہ شواہد*) کے تحت آڈٹ؛
-  - **Article XXVIII-A** (*درجہ بندی کا امتیاز*) کے تحت نظام کی حیثیت کا جائزہ؛ اور
-  - **Article XXIX-A** (*انصاف کا مقصد اور دائرۂ کار*) کے تحت تنازع کا حل۔
+- **لیبل کے پیچھے نہ چھپیں:** بیرونی دنیا پر غیر ظاہر شدہ یا نمایاں اثر کے دوران کوئی نظام اپنی تعمیر، آزمائش یا اجرا کے لیے ہلکی ذمہ داریوں کا دعویٰ نہیں کر سکتا۔
+  - اس میں نظام کو Class L میں رکھنا بھی شامل ہے تاکہ وہ تیزی سے بدل سکے، حالانکہ اس کی رسائی یا شرکاء کا اس پر انحصار پہلے ہی Class C یا اس سے اوپر کے مطابق ہو۔
+- **اس سے کیا ٹوٹتا ہے؟:**
+  - Article XXII (*Info-Sphere Integrity*) میں دیانت دار معلومات کے قواعد؛ اور
+  - جہاں ایسے شواہد شامل ہوں جنہیں دکھائی دینا چاہیے، Article XVIII-A (*Auditability and Observable Evidence*) میں قابلِ آڈٹ ہونے کے قواعد۔
+- **اس کے بعد کیا ہو سکتا ہے؟:** ایسا طرزِ عمل ان امور کا سبب بن سکتا ہے:
+  - Article XVIII-A (*Auditability and Observable Evidence*) کے تحت آڈٹ؛
+  - Article XXVIII-A (*Standing Distinction*) کے تحت نظام کی حیثیت کا جائزہ؛ اور
+  - Article XXIX-A (*Justice Objective and Scope*) کے تحت تنازع کا حل۔
