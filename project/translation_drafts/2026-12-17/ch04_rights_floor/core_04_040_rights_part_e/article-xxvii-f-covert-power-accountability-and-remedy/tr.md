@@ -1,33 +1,63 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: 0154d4da9b1d35cc9d5fc896b79ff1eb2c4102d58eb7a613483612d2fca59d8d -->
-<!-- source-anchor: article-xxvii-f-covert-power-accountability-and-remedy; title: Article XXVII-F: Covert-Power Accountability and Remedy -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!--
+locale: tr
+source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
+source_section_sha256: 950d8633df45077fe0b9d2d344aabec11a810d35788976aa28aa0ddac31d1ef3
+source_title: Article XXVII-F: Covert-Power Accountability and Remedy
+source_anchor: #article-xxvii-f-covert-power-accountability-and-remedy
+status: AI-assisted draft; requires human review
+-->
+#### Madde XXVII-F: Gizli Güç Hesap Verebilirliği ve Giderim
+<details>
+<summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-#### Madde XXVII-F: Gizli Gücün Hesap Verebilirliği ve Giderim
-
-<details><summary><strong>İzlek</strong></summary>
-
-- Üst kaynaklar: İkinci Bölüm ilkeleri: [§5 Gerçek](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Güven](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [§17 Emanet Disiplini Altında Yönetim](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- **Madde XXVII-A** (*Güvenlik, İstihbarat ve Gizli Güç Sınırları*), **XXVI-D** (*Olağanüstü Yetkilerin İşlem Kayıtları*) ve **XXVII-E** (*Gizli Önlemlere İlişkin Güvenceler*) ile birlikte okunur.
-</details>
-<details><summary><strong>Tanımlar (O · M · A · C)</strong></summary>
-
-- [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Zulüm](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [Telafi ve Giderim](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-
-</details>
-
-<br>
-
-*Basitçe: gizlilik hesap verebilirliği ortadan kaldıramaz, birini aklayan kanıtı gizleyemez, operasyonel güvenlik organlarının kendilerini yargılamasına izin veremez ya da gizli gücün kötüye kullanılmasında gerçek giderimi engelleyemez.*
-
-Gizli ve gizlilikle sınırlandırılmış yetkiler bağımsız gözetim ve etkili giderime tabidir:
-
-- **Gizlilik hesap verebilirliği ortadan kaldırmaz:** Gizlilik yalnızca açıklamanın yol açacağı esaslı ve haksız zararı önlemek için gerekeni koruyabilir. Denetlenebilirliği, bağımsız incelemeyi, gerekçeli yetkilendirmeyi, sentient'in kusursuz veya daha az kusurlu olduğunu, zararın daha küçük olduğunu ya da başka kanıtların kuşkulu olduğunu gösteren materyalin saklanmasını veya sonradan hesap verebilirliği ortadan kaldıramaz.
-  Gizlilik artık haklı değilse yasal ve incelenebilir bir süreç içinde açıklama, gizlilik derecesini kaldırma veya bildirim yapılır.
-- **Operasyonel güvenlik organlarının tek başına denetimi yasak:** Polislik, güvenlik, istihbarat, gözaltı veya benzer zorlayıcı işlevleri yürüten organlar kendi gizli faaliyetlerinin yetkilendirme, toplama, sınıflandırma, inceleme ve yasallık değerlendirmesini tek başlarına kontrol edemez.
-  Bağımsız gözetim, itiraz yolları ve kendi kendini soruşturmayı önleyen güvenceler işlevsel olarak gerçek olmalıdır.
-- **Giderim ve lekeli bilgi kuralı:** Bu Maddeyi ihlal ederek elde edilen veya kullanılan bilgiler, hakları geri kazandırmaya ve tekrarı önlemeye yetecek yasal düzeltici işlemlere tabi olur. Örnekler: dışlama, ayırma, silme, yeniden sınıflandırma, bildirim, giderim.
-  Esaslı bir anayasal ihlal kanıtlandığında gizlilik, giderimi boşa çıkarmak için kullanılamaz.
-- **Olası zulmü bildirme yükümlülüğü:** Gizli, istihbarat veya güvenlik operasyonuyla bağlantılı [zulmü](definitions/harm_and_proportionality.md#defa13-cruelty), işkenceyi ya da zorlayıcı kötü muameleyi gören veya bundan şüphelenmek için güvenilir nedeni bulunan her üye, görevli, yüklenici, işletmeci veya gözetim inceleyicisi, olası ihlali derhal bağımsız gözetim organına veya operasyon komuta zinciri dışındaki foruma bildirmelidir. Sınıflandırma ya da gizlilik emirleri bildirmemeyi asla mazur göstermez; bildiren sentient [Korunan Bildirim (İhbar)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) kapsamında korunur.
+- Üst kaynak: İlkeler: İkinci Bölüm [§5 Gerçek](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Güven](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) ve [§17 Gözetim Disiplini Altında Yönetim](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Birlikte okuyun: **Madde XXVII-A** (*Güvenlik, İstihbarat ve Gizli Güç Sınırları*), **Madde XXVI-D** (*Olağanüstü Yetki Eylem Kayıtları*) ve **Madde XXVII-E** (*Gizli Önlemlere İlişkin Güvenceler*).
++</details>
++
++<details>
++<summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
++
++- [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
++- [Zalimlik](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
++- [Giderim ve Onarım](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
++
++</details>
++
++<br>
++
++*Basitçe: Gizlilik hesap verebilirliği ortadan kaldıramaz, birini aklayan kanıtları saklayamaz, operasyonel güvenlik kurumlarının kendilerini yargılamasına izin veremez veya gizli güç kötüye kullanıldığında gerçek giderimi engelleyemez.*
++
++Gizli ve gizlilik kısıtlarına tabi yetkiler, bağımsız gözetim ve etkili giderimle bağlı kalır:
++
++- **Gizlilik hesap verebilirliği silmez:** Gizlilik yalnızca açıklamanın önemli ve gerekçesiz zarar doğurmasını önlemek için gerekli olanı koruyabilir. Şunları ortadan kaldıramaz:
++  - denetlenebilirlik;
++  - bağımsız inceleme;
++  - gerekçeli yetkilendirme;
++  - bir duyarlı varlığın kusurlu olmadığını veya daha az kusurlu olduğunu, zararın daha küçük olduğunu gösterme ya da başka kanıtlara kuşku düşürme eğilimindeki maddi unsurların korunması;
++  - nihai hesap verebilirlik.
++
++  Gizliliğin gerekçesi kalmadığında, hukuka uygun ve incelenebilir bir süreç içinde açıklama, gizlilik derecesini kaldırma veya bildirim yapılmalıdır.
++- **Operasyonel güvenlik kurumlarının tek başına kontrolü yoktur:** Polislik, güvenlik, istihbarat, alıkoyma veya benzer zorlayıcı işlevler yürüten kurumlar aşağıdakiler üzerinde tek başına kontrolü ellerinde tutmamalıdır:
++  - yetkilendirme;
++  - toplama;
++  - sınıflandırma;
++  - inceleme;
++  - kendi gizli faaliyetlerinin hukuka uygunluk değerlendirmesi.
++
++  Bağımsız gözetim, itiraz yolları ve kendi kendini soruşturmayı önleyen güvenceler işlevsel olarak gerçek kalmalıdır.
++- **Giderim ve lekelenme kuralı:** Bu Maddeyi ihlal ederek elde edilen veya kullanılan bilgiler, hakları geri kazandırmaya ve tekrarını caydırmaya yetecek hukuka uygun düzeltici işlemlere tabi olmalıdır. Örnekler:
++  - hariç tutma;
++  - yalıtma;
++  - silme;
++  - yeniden sınıflandırma;
++  - bildirim;
++  - onarım.
++
++  Maddi bir anayasal ihlal gösterildiğinde gizlilik, giderimi boşa çıkarmak için kullanılamaz.
++- **Olası zalimliği bildirme zorunluluğu:** Gizli, istihbarat veya güvenlik operasyonuyla bağlantılı [Zalimlik](definitions/harm_and_proportionality.md#defa13-cruelty), işkence ya da zorlayıcı kötüye kullanımı gören veya bundan şüphelenmek için güvenilir nedeni olan her üye, görevli, yüklenici, operatör ya da gözetim incelemecisi, bunu operasyonel komuta zincirinin dışındaki bağımsız bir gözetim organına veya foruma olası ihlal olarak derhal bildirmelidir. Sınıflandırma veya gizlilik emirleri böyle bir bildirimi esirgemeyi hiçbir zaman mazur göstermez; bildirim yapan duyarlı varlık [Korunan Bildirim (İhbarcılık)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) kapsamında korunur.
++
++---
++
++**Önceki dosya:** [core_04.030_rights_part_d.md](core_04.030_rights_part_d.md)
++
++**Sonraki dosya:** [core_04.050_rights_part_f.md](core_04.050_rights_part_f.md)

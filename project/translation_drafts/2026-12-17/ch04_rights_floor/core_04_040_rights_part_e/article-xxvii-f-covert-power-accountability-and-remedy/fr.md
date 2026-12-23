@@ -1,33 +1,61 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: 0154d4da9b1d35cc9d5fc896b79ff1eb2c4102d58eb7a613483612d2fca59d8d -->
-<!-- source-anchor: article-xxvii-f-covert-power-accountability-and-remedy; title: Article XXVII-F: Covert-Power Accountability and Remedy -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!-- locale: fr -->
+<!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
+<!-- canonical-section-sha256: 950d8633df45077fe0b9d2d344aabec11a810d35788976aa28aa0ddac31d1ef3 -->
+<!-- source-title: Article XXVII-F: Covert-Power Accountability and Remedy -->
+<!-- source-anchor: #article-xxvii-f-covert-power-accountability-and-remedy -->
 
-#### Artículo XXVII-F: Responsabilidad y reparación del poder encubierto
+#### Article XXVII-F : Responsabilité et recours concernant les pouvoirs secrets
+<details>
+<summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-<details><summary><strong>Trazabilidad</strong></summary>
-
-- Principios ascendentes: [Capítulo Dos §5 Verdad](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Confianza](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [§17 Gobernanza con disciplina de administración](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Léase con **Artículo XXVII-A** (*Límites de seguridad, inteligencia y poder encubierto*), **XXVI-D** (*Registros de actos de facultades excepcionales*) y **XXVII-E** (*Salvaguardas para medidas encubiertas*).
+- Fondements : principes du chapitre deux [§5 Vérité](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Confiance](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) et [§17 Gouvernance sous discipline de la tutelle](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- À lire avec : **Article XXVII-A** (*Sécurité, renseignement et limites aux pouvoirs secrets*), **Article XXVI-D** (*Registres des actes relatifs aux pouvoirs exceptionnels*) et **Article XXVII-E** (*Garanties encadrant les mesures secrètes*).
 </details>
-<details><summary><strong>Definiciones (O · M · A · C)</strong></summary>
 
-- [Auditabilidad](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Crueldad](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [Reparación y remediación](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+<details>
+<summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
+
+- [Auditabilité](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Cruauté](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
+- [Recours et réparation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
 <br>
 
-*En términos sencillos: el secreto no puede borrar la rendición de cuentas, ocultar pruebas exculpatorias, permitir que los organismos de seguridad operativa se juzguen a sí mismos ni impedir reparaciones reales cuando se abuse del poder encubierto.*
+*En termes simples : le secret ne peut effacer la responsabilité, cacher des preuves qui disculpent quelqu’un, permettre aux services de sécurité opérationnels de se juger eux-mêmes, ni empêcher de véritables recours en cas d’abus de pouvoirs secrets.*
 
-Las facultades encubiertas o sujetas a secreto siguen sometidas a supervisión independiente y reparación efectiva:
+Les pouvoirs secrets et soumis à des contraintes de confidentialité restent assujettis à un contrôle indépendant et à des recours efficaces :
 
-- **El secreto no elimina la rendición de cuentas:** solo puede proteger lo necesario para evitar daños materiales e injustificados causados por la divulgación. No puede eliminar la auditabilidad, la revisión independiente, la autorización motivada, la conservación de material que tienda a mostrar que un ser sintiente no tuvo culpa o tuvo menos, que el daño fue menor o que otras pruebas son dudosas, ni la rendición de cuentas posterior.
-  Cuando el secreto deje de estar justificado, debe haber divulgación, desclasificación o aviso mediante un proceso legal y revisable.
-- **Los organismos de seguridad operativa no pueden tener control exclusivo:** los órganos que ejercen funciones policiales, de seguridad, inteligencia, detención o coerción comparable no pueden controlar por sí solos la autorización, recopilación, clasificación, revisión ni evaluación de la legalidad de sus propias actividades encubiertas.
-  La supervisión independiente, las vías de impugnación y las protecciones contra investigarse a sí mismos deben ser efectivas en la práctica.
-- **Reparación y regla de contaminación:** la información obtenida o utilizada en violación de este Artículo debe dar lugar a medidas correctivas legales suficientes para restaurar derechos y prevenir la repetición. Por ejemplo: exclusión, aislamiento, eliminación, reclasificación, aviso y reparación.
-  No puede invocarse el secreto para frustrar la reparación si se demuestra una violación constitucional sustancial.
-- **Denuncia obligatoria de posible crueldad:** cualquier miembro, funcionario, contratista, operador o revisor de supervisión que observe o tenga motivos creíbles para sospechar [crueldad](definitions/harm_and_proportionality.md#defa13-cruelty), tortura o abuso coercitivo relacionado con una operación encubierta, de inteligencia o seguridad debe denunciar de inmediato la posible violación a un órgano independiente o foro ajeno a la cadena de mando operativa. Una orden de clasificación o secreto nunca justifica omitirla. La persona denunciante está protegida por [Denuncia protegida (denuncia de irregularidades)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing).
+- **Le secret n’efface pas la responsabilité :** le secret ne peut protéger que ce qui est nécessaire pour éviter un préjudice matériel et injustifié résultant d’une divulgation. Il ne doit pas effacer :
+  - l’auditabilité ;
+  - le contrôle indépendant ;
+  - une autorisation motivée ;
+  - la conservation des éléments tendant à montrer qu’un être sentient n’est pas en faute ou l’est moins, que le préjudice était moindre, ou qui mettent en doute d’autres éléments de preuve ;
+  - la responsabilité à terme.
+
+  Lorsque le secret n’est plus justifié, la divulgation, la déclassification ou l’avis doit intervenir dans le cadre d’une procédure légale et susceptible de contrôle.
+- **Aucun contrôle exclusif par les services de sécurité opérationnels :** les organismes exerçant des fonctions policières, de sécurité, de renseignement, de détention ou d’autres fonctions coercitives comparables ne doivent pas conserver le contrôle exclusif de :
+  - l’autorisation ;
+  - la collecte ;
+  - la classification ;
+  - l’examen ;
+  - l’évaluation de la légalité de leurs propres activités secrètes.
+
+  Le contrôle indépendant, les voies de contestation et les protections contre l’auto-enquête doivent rester réellement opérationnels.
+- **Règle de recours et de contamination :** les informations obtenues ou utilisées en violation du présent article doivent faire l’objet de mesures correctives légales suffisantes pour rétablir les droits et dissuader toute récidive. Exemples :
+  - exclusion ;
+  - isolement ;
+  - suppression ;
+  - reclassement ;
+  - notification ;
+  - réparation.
+
+  Le secret ne doit pas servir à faire échec à un recours lorsqu’une violation constitutionnelle matérielle est démontrée.
+- **Signalement obligatoire d’une cruauté potentielle :** tout membre, agent, contractant, opérateur ou contrôleur de surveillance qui observe ou a des raisons crédibles de soupçonner une [cruauté](definitions/harm_and_proportionality.md#defa13-cruelty), une torture ou un abus coercitif lié à une opération secrète, de renseignement ou de sécurité doit signaler immédiatement la violation potentielle à un organe de contrôle indépendant ou à un forum extérieur à la chaîne de commandement opérationnelle. Les ordres de classification ou de secret ne justifient jamais la rétention du signalement, et l’être sentient qui le fait est protégé au titre du [Signalement protégé (alerte)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+
+---
+
+**Fichier précédent :** [core_04.030_rights_part_d.md](core_04.030_rights_part_d.md)
+
+**Fichier suivant :** [core_04.050_rights_part_f.md](core_04.050_rights_part_f.md)

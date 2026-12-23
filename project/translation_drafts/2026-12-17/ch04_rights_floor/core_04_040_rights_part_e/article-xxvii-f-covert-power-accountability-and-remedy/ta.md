@@ -1,33 +1,62 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: 0154d4da9b1d35cc9d5fc896b79ff1eb2c4102d58eb7a613483612d2fca59d8d -->
-<!-- source-anchor: article-xxvii-f-covert-power-accountability-and-remedy; title: Article XXVII-F: Covert-Power Accountability and Remedy -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!-- locale: ta -->
+<!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
+<!-- canonical-section-sha256: 950d8633df45077fe0b9d2d344aabec11a810d35788976aa28aa0ddac31d1ef3 -->
+<!-- source-title: Article XXVII-F: Covert-Power Accountability and Remedy -->
+<!-- source-anchor: #article-xxvii-f-covert-power-accountability-and-remedy -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-#### கட்டுரை XXVII-F: மறைமுக அதிகாரத்தின் பொறுப்புக்கூறலும் நிவாரணமும்
+#### Article XXVII-F: மறைமுக அதிகாரத்தின் பொறுப்புக்கூறலும் தீர்வும்
+<details>
+<summary><strong><span style="color: #2563eb;">தொடர்புகள்</span></strong></summary>
 
-<details><summary><strong>தொடர்புகள்</strong></summary>
-
-- மேல்நிலைச் சான்றுகள்: அத்தியாயம் இரண்டு [§5 உண்மை](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 நம்பிக்கை](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [§17 பொறுப்பாளர் ஒழுங்கின் கீழ் ஆளுகை](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- **கட்டுரை XXVII-A** (*பாதுகாப்பு, உளவுத்துறை, மறைமுக அதிகார வரம்புகள்*), **XXVI-D** (*விதிவிலக்கான அதிகாரச் செயல்பாட்டு பதிவுகள்*), **XXVII-E** (*மறைமுக நடவடிக்கைகளுக்கான பாதுகாப்புகள்*) உடன் படிக்கவும்.
+- மேல்நிலை கோட்பாடுகள்: அத்தியாயம் இரண்டு [§5 உண்மை](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 நம்பிக்கை](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), மற்றும் [§17 காப்பாளர் பொறுப்புக் கட்டுப்பாட்டின் கீழான ஆட்சி](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- இவற்றுடன் சேர்த்து வாசிக்கவும்: **Article XXVII-A** (*பாதுகாப்பு, உளவுத்துறை மற்றும் மறைமுக அதிகாரத்தின் வரம்புகள்*), **Article XXVI-D** (*விதிவிலக்கான அதிகாரச் செயல்களின் பதிவுகள்*), மற்றும் **Article XXVII-E** (*மறைமுக நடவடிக்கைகளுக்கான பாதுகாப்புகள்*).
 </details>
-<details><summary><strong>வரையறைகள் (O · M · A · C)</strong></summary>
 
-- [தணிக்கத்தன்மை](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+<details>
+<summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
+
+- [தணிக்கைத்திறன்](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [கொடுமை](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [நிவாரணமும் சீரமைப்பும்](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [நிவாரணமும் சீர்செய்தலும்](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
 <br>
 
-*எளிய சொற்களில்: இரகசியம் பொறுப்புக்கூறலை அழிக்கவோ, ஒருவரைத் தவறற்றவர் எனக் காட்டும் ஆதாரத்தை மறைக்கவோ, செயல்பாட்டு பாதுகாப்பு அமைப்புகள் தங்களைத் தாங்களே விசாரிக்கவோ, மறைமுக அதிகாரத் தவறுக்கு உண்மையான நிவாரணத்தைத் தடுக்கவோ முடியாது.*
+*எளிமையாகச் சொன்னால்: இரகசியம் பொறுப்புக்கூறலை அழிக்கவோ, ஒருவரைத் தவறற்றவர் எனக் காட்டும் சான்றை மறைக்கவோ, செயல்பாட்டு பாதுகாப்பு அமைப்புகள் தங்களையே மதிப்பிட அனுமதிக்கவோ, மறைமுக அதிகாரம் தவறாகப் பயன்படுத்தப்படும்போது உண்மையான தீர்வுகளைத் தடுக்கவோ முடியாது.*
 
-மறைமுக மற்றும் இரகசியக் கட்டுப்பாடுகளுக்கு உட்பட்ட அதிகாரங்கள் சுயாதீன மேற்பார்வைக்கும் பயனுள்ள நிவாரணத்திற்கும் உட்பட்டவை:
+மறைமுக அதிகாரங்களும் இரகசியக் கட்டுப்பாடுகளுக்கு உட்பட்ட அதிகாரங்களும் சுயாதீன மேற்பார்வைக்கும் பயனுள்ள தீர்வுக்கும் கட்டுப்பட்டவையாகவே இருக்கும்:
 
-- **இரகசியம் பொறுப்புக்கூறலை அழிக்காது:** வெளியீட்டால் ஏற்படும் குறிப்பிடத்தக்க, நியாயமற்ற தீங்கைத் தடுப்பதற்கு தேவையானவற்றை மட்டுமே இரகசியம் காக்கலாம். அது தணிக்கத்தன்மை, சுயாதீன ஆய்வு, காரணமுள்ள அனுமதி, sentient குற்றமற்றவர் அல்லது குறைந்த குற்றமுடையவர், தீங்கு குறைவு, அல்லது பிற ஆதாரங்கள் ஐயத்துக்குரியவை எனக் காட்டும் பொருட்களைப் பாதுகாத்தல், பின்னர் பொறுப்புக்கூறல் ஆகியவற்றை அழிக்கக் கூடாது.
-  இரகசியத்திற்கான நியாயம் முடிந்ததும், சட்டபூர்வமாக மறுஆய்வு செய்யக்கூடிய நடைமுறையில் வெளிப்படுத்தல், வகைப்பாடு நீக்கம் அல்லது அறிவிப்பு செய்ய வேண்டும்.
-- **செயல்பாட்டு பாதுகாப்பு அமைப்புகளுக்கு தனிக் கட்டுப்பாடு இல்லை:** காவல், பாதுகாப்பு, உளவுத்துறை, தடுப்பு அல்லது ஒத்த கட்டாயப் பணிகளைச் செய்யும் அமைப்புகள் தங்களின் மறைமுக நடவடிக்கைகளுக்கான அனுமதி, சேகரிப்பு, வகைப்பாடு, ஆய்வு, சட்டப்பூர்வ மதிப்பீட்டைத் தனியாகக் கட்டுப்படுத்தக் கூடாது.
-  சுயாதீன மேற்பார்வை, சவால் வழிகள், தம்மையே விசாரிப்பதைத் தடுக்கும் பாதுகாப்புகள் நடைமுறையில் உண்மையாக இருக்க வேண்டும்.
-- **நிவாரணம் மற்றும் களங்கமடைந்த தகவல் விதி:** இக்கட்டுரையை மீறிப் பெறப்பட்ட அல்லது பயன்படுத்தப்பட்ட தகவலுக்கு உரிமைகளை மீட்டு மீள்நிகழ்வைத் தடுக்கும் அளவிலான சட்டத் திருத்த நடவடிக்கை எடுக்க வேண்டும்; உதாரணம்: விலக்குதல், தனிமைப்படுத்தல், அழித்தல், மறுவகைப்படுத்தல், அறிவித்தல், சீரமைத்தல்.
-  பொருள்முறையான அரசியலமைப்பு மீறல் நிரூபிக்கப்பட்டால், நிவாரணத்தைத் தோற்கடிக்க இரகசியத்தைப் பயன்படுத்தக் கூடாது.
-- **சாத்தியமான கொடுமையைப் பற்றிய கட்டாய அறிக்கை:** மறைமுக, உளவுத்துறை அல்லது பாதுகாப்பு நடவடிக்கையுடன் தொடர்புடைய [கொடுமை](definitions/harm_and_proportionality.md#defa13-cruelty), சித்திரவதை அல்லது கட்டாயத் துஷ்பிரயோகத்தைப் பார்க்கும் அல்லது நம்பகமான சந்தேகக் காரணமுள்ள உறுப்பினர், அதிகாரி, ஒப்பந்ததாரர், இயக்குநர் அல்லது மேற்பார்வை ஆய்வாளர், சாத்தியமான மீறலைச் சுயாதீன மேற்பார்வை அமைப்புக்கோ செயல்பாட்டு கட்டளைச் சங்கிலிக்கு வெளியேயுள்ள மன்றத்திற்கோ உடனடியாகத் தெரிவிக்க வேண்டும். வகைப்பாடு அல்லது இரகசிய உத்தரவுகள் அறிக்கையை மறைப்பதற்கு ஒருபோதும் காரணமல்ல; அறிக்கை அளிப்பவர் [பாதுகாக்கப்பட்ட புகாரளித்தல் (தவறை வெளிப்படுத்துதல்)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) கீழ் பாதுகாக்கப்படுகிறார்.
+- **இரகசியம் பொறுப்புக்கூறலை அழிக்காது:** வெளிப்படுத்துவதால் ஏற்படும் குறிப்பிடத்தக்க, நியாயப்படுத்தப்படாத தீங்கைத் தடுக்கத் தேவையானவற்றை மட்டுமே இரகசியம் பாதுகாக்கலாம். அது பின்வருவனவற்றை அழிக்கக் கூடாது:
+  - தணிக்கைத்திறன்;
+  - சுயாதீன ஆய்வு;
+  - காரணம் கூறிய அங்கீகாரம்;
+  - ஒரு உணர்வுள்ள உயிருக்கு தவறில்லை அல்லது குறைந்த தவறு உள்ளது, தீங்கு குறைவாக இருந்தது, அல்லது பிற சான்றுகள் மீது ஐயம் எழுகிறது என்பதைக் காட்ட முனையும் முக்கியப் பொருட்களைப் பாதுகாத்தல்;
+  - இறுதியில் பொறுப்புக்கூறல்.
+
+  இரகசியம் இனி நியாயப்படுத்த முடியாதபோது, சட்டபூர்வமானதும் மறுஆய்வு செய்யக்கூடியதுமான நடைமுறையில் வெளிப்படுத்தல், வகைப்பாடு நீக்கம் அல்லது அறிவிப்பு செய்யப்பட வேண்டும்.
+- **செயல்பாட்டு பாதுகாப்பு அமைப்புகளின் தனிக் கட்டுப்பாடு கூடாது:** காவல், பாதுகாப்பு, உளவுத்துறை, தடுப்புக் காவல் அல்லது ஒப்பிடத்தக்க கட்டாய அதிகாரப் பணிகளைச் செய்யும் அமைப்புகள் பின்வருவனவற்றைத் தனியாகக் கட்டுப்படுத்தக் கூடாது:
+  - அங்கீகாரம்;
+  - சேகரிப்பு;
+  - வகைப்படுத்தல்;
+  - ஆய்வு;
+  - தங்களின் சொந்த மறைமுகச் செயல்களின் சட்டபூர்வத்தன்மை மதிப்பீடு.
+
+  சுயாதீன மேற்பார்வை, சவால் செய்யும் வழிகள், சுய விசாரணைக்கு எதிரான பாதுகாப்புகள் ஆகியவை நடைமுறையில் உண்மையாகச் செயல்பட வேண்டும்.
+- **தீர்வும் மாசுபாட்டு விதியும்:** இந்தக் கட்டுரையை மீறிப் பெறப்பட்ட அல்லது பயன்படுத்தப்பட்ட தகவல், உரிமைகளை மீட்டெடுத்து மீண்டும் நிகழ்வதைத் தடுக்கும் அளவுக்கு போதுமான சட்டபூர்வ திருத்த நடவடிக்கைக்கு உட்பட வேண்டும். எடுத்துக்காட்டுகள்:
+  - விலக்குதல்;
+  - தனிமைப்படுத்தல்;
+  - நீக்குதல்;
+  - மறுவகைப்படுத்தல்;
+  - அறிவித்தல்;
+  - சீர்செய்தல்.
+
+  குறிப்பிடத்தக்க அரசியலமைப்பு மீறல் நிரூபிக்கப்பட்டால், தீர்வைத் தோற்கடிக்க இரகசியத்தைப் பயன்படுத்தக் கூடாது.
+- **சாத்தியமான கொடுமையை கட்டாயமாகப் புகாரளித்தல்:** மறைமுக, உளவுத்துறை அல்லது பாதுகாப்பு நடவடிக்கையுடன் தொடர்பாக [கொடுமை](definitions/harm_and_proportionality.md#defa13-cruelty), சித்திரவதை அல்லது கட்டாயத் துஷ்பிரயோகத்தைப் பார்க்கும், அல்லது நம்பத்தகுந்த காரணத்தால் சந்தேகிக்கும் எந்த உறுப்பினர், அதிகாரி, ஒப்பந்ததாரர், செயல்பாட்டாளர் அல்லது மேற்பார்வை ஆய்வாளரும், செயல்பாட்டு கட்டளைத் தொடருக்கு வெளியிலுள்ள சுயாதீன மேற்பார்வை அமைப்பு அல்லது மன்றத்திடம் சாத்தியமான மீறலாக உடனே புகாரளிக்க வேண்டும். வகைப்படுத்தல் அல்லது இரகசிய உத்தரவுகள் அத்தகைய புகாரைத் தடுக்க ஒருபோதும் காரணமல்ல; புகாரளிக்கும் உணர்வுள்ள உயிர் [பாதுகாக்கப்பட்ட புகாரளிப்பு (முறைகேடு வெளிப்படுத்தல்)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) மூலம் பாதுகாக்கப்படுகிறது.
+
+---
+
+**முந்தைய கோப்பு:** [core_04.030_rights_part_d.md](core_04.030_rights_part_d.md)
+
+**அடுத்த கோப்பு:** [core_04.050_rights_part_f.md](core_04.050_rights_part_f.md)

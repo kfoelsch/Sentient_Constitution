@@ -1,33 +1,63 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: 0154d4da9b1d35cc9d5fc896b79ff1eb2c4102d58eb7a613483612d2fca59d8d -->
-<!-- source-anchor: article-xxvii-f-covert-power-accountability-and-remedy; title: Article XXVII-F: Covert-Power Accountability and Remedy -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!--
+locale: zh
+source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
+source_section_sha256: 950d8633df45077fe0b9d2d344aabec11a810d35788976aa28aa0ddac31d1ef3
+source_title: Article XXVII-F: Covert-Power Accountability and Remedy
+source_anchor: #article-xxvii-f-covert-power-accountability-and-remedy
+status: AI-assisted draft; requires human review
+-->
+#### 第二十七-F条：秘密权力问责与补救
+<details>
+<summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
-#### 第XXVII-F条：秘密权力的问责与救济
-
-<details><summary><strong>关联</strong></summary>
-
-- 上游原则：第二章[§5 真相](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)、[§6 信任](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)、[§17 受托纪律下的治理](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)。
-- 与**第XXVII-A条**（*安全、情报与秘密权力限制*）、**第XXVI-D条**（*特殊权力行为记录*）、**第XXVII-E条**（*秘密措施保障*）一并阅读。
-</details>
-<details><summary><strong>定义 (O · M · A · C)</strong></summary>
-
-- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [补偿与补救](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-
-</details>
-
-<br>
-
-*简言之，保密不得抹去问责、隐匿能够证明某人无过的证据、允许行动安全机构自行裁判，或在秘密权力被滥用时阻碍真正的救济。*
-
-秘密权力和受保密限制的权力仍受独立监督及有效救济约束：
-
-- **保密不抹去问责：**保密只能保护防止披露造成重大且不正当伤害所必需的内容。不得因此消除可审计性、独立审查、有理由的授权、保存有助于证明某有感知者无过或责任较轻、伤害较小或其他证据可疑的材料，以及事后问责。
-  保密不再有正当理由时，须通过合法且可审查的程序披露、解密或通知。
-- **行动安全机构不得单独控制：**行使警务、安全、情报、拘押或类似强制职能的机构，不得独自控制其秘密活动的授权、收集、分类、审查或合法性评估。
-  独立监督、质疑途径及防止自我调查的保障必须切实有效。
-- **救济与污染规则：**违反本条取得或使用的信息，必须依法采取足以恢复权利并阻止再犯的纠正措施，例如排除、隔离、删除、重新分类、通知或补救。
-  在已证明重大宪法违规时，不得利用保密阻挠救济。
-- **必须报告可能的残酷行为：**任何成员、官员、承包商、运营者或监督审查员若目睹或有可信理由怀疑与秘密、情报或安全行动有关的[残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty)、酷刑或胁迫性虐待，必须立即将可能的违规报告给独立监督机构或行动指挥链之外的审理机构。保密或分类命令绝不能成为不报告的理由；报告者依[受保护的报告（举报违规）](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing)受到保护。
+- 上游原则：第二章[§5 真相](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)、[§6 信任](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)以及[§17 受守护责任纪律约束的治理](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)。
+- 应结合阅读：**第二十七-A条**（*安全、情报与秘密权力限制*）、**第二十六-D条**（*例外权力行为记录*）和**第二十七-E条**（*秘密措施保障*）。
++</details>
++
++<details>
++<summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
++
++- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
++- [残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
++- [补救与修复](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
++
++</details>
++
++<br>
++
++*简而言之：保密不得抹去问责、隐瞒有助于证明某人无过错的证据、允许行动安全机构自行裁判，或在秘密权力遭滥用时阻止切实补救。*
++
++秘密权力以及受保密限制的权力，仍须接受独立监督并提供有效补救：
++
++- **保密不会抹去问责：**保密仅可保护为防止披露造成重大且无正当理由的损害所必需的内容。不得抹去：
++  - 可审计性；
++  - 独立审查；
++  - 有理由说明的授权；
++  - 保存可能表明有感知者无过错或过错较轻、损害较小，或对其他证据产生怀疑的重要材料；
++  - 最终问责。
++
++  当保密不再有正当理由时，必须通过合法且可审查的程序予以披露、解密或通知。
++- **行动安全机构不得独自控制：**行使警务、安全、情报、拘留或类似强制职能的机构，不得独自控制：
++  - 授权；
++  - 收集；
++  - 分类；
++  - 审查；
++  - 对其自身秘密活动的合法性评估。
++
++  独立监督、质疑途径以及防止自我调查的保障必须切实有效。
++- **补救与污染规则：**以违反本条的方式取得或使用的信息，必须接受合法的纠正措施，足以恢复权利并遏制再次发生。措施示例：
++  - 排除；
++  - 隔离；
++  - 删除；
++  - 重新分类；
++  - 通知；
++  - 修复。
++
++  已证明存在重大宪法违规时，不得利用保密来挫败补救。
++- **对可能残酷行为的强制报告：**任何成员、官员、承包商、操作人员或监督审查者，只要在秘密、情报或安全行动中目睹[残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty)、酷刑或强制性虐待，或有可信理由怀疑发生此类行为，就必须立即将其作为潜在违规报告给行动指挥链之外的独立监督机构或论坛。分类或保密命令绝不能成为不提交此类报告的理由；报告的有感知者受[受保护报告（举报）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)保护。
++
++---
++
++**上一文件：**[core_04.030_rights_part_d.md](core_04.030_rights_part_d.md)
++
++**下一文件：**[core_04.050_rights_part_f.md](core_04.050_rights_part_f.md)
