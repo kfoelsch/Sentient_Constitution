@@ -572,6 +572,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Provisional Certification](definitions/system_certification.md#defc-i35-provisional-certification)
 - [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)
 - [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm)
+- [Public and Shared Spaces](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 - [Public Figure](definitions/governance_architecture.md#defa-s49-public-figure)
 - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
 - [Publication Truthfulness and Recklessness Floor](definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor)

@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-22T14:40:30+00:00
+Generated: 2026-12-23T14:41:15+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **346/346** terms pass tier audit.
+Approved progress: **347/347** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -190,6 +190,7 @@ Approved progress: **346/346** terms pass tier audit.
 | Protected Characteristics | approved | primary_only | cluster_member | `definitions/community_and_fairness.md` | yes | pass |
 | Protected Internal-State Boundary | approved | primary_secondary | cluster_member | `definitions/privacy_and_information.md` | yes | pass |
 | Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention | approved | primary_only | cluster_member | `definitions/community_and_fairness.md` | yes | pass |
+| Public and Shared Spaces | approved | primary_only | cluster_member | `definitions/collective_choice_and_association.md` | yes | pass |
 | Recognized Sentient | approved | primary_only | cluster_member | `definitions/living_conditions_and_belonging.md` | yes | pass |
 | Refuge from Non-Compliance | approved | primary_only | cluster_member | `definitions/living_conditions_and_belonging.md` | yes | pass |
 | Reproductive Autonomy | approved | primary_only | cluster_member | `definitions/development_family_care.md` | yes | pass |

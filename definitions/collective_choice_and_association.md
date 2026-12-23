@@ -45,11 +45,12 @@ This file is the constitutional owner of definitions on **collective choice and 
   - can they form new institutions and enterprises; and
   - on what conditions may they offer products, services, or systems that carry risk to others?
 
-**Topic group members.** This group comprises five definitions across two areas:
+**Topic group members.** This group comprises six definitions across two areas:
 
 - **Gathering and organizing:**
   - [Assembly](collective_choice_and_association.md#defp-s21-assembly) — gathering and association for expressive, political, and community purposes.
   - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) — worker organizing and collective bargaining within productive activity.
+  - [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces) — the three access regimes (public spaces and commons, open and dependency-bearing spaces, and private/closed spaces) across physical, digital, and shared-compute media.
 - **Forming and offering:**
   - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) — entrepreneurial and commercial enterprise formation.
   - [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance) — conditions a party accepts by offering others something that can injure them, distinct from compelled speech.
@@ -80,10 +81,8 @@ The right is for a sentient who is authentically aligned with the stated purpose
 *Measurements (family routing):* Find the concrete measures on the member definitions below:
 
 - **Participation measurement family:**
-  - [Assembly](collective_choice_and_association.md#defp-s21-assembly);
-  - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation);
-  - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization); and
-  - [System Creation](collective_choice_and_association.md#defp-s25-system-creation).
+  - *Gathering and organizing:* [Assembly](collective_choice_and_association.md#defp-s21-assembly), [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization), and [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces);
+  - *Forming:* [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) and [System Creation](collective_choice_and_association.md#defp-s25-system-creation).
 - **Continuity measurement family:** [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance).
 
 ---
@@ -108,6 +107,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
   - Group and association:
     - [Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation);
     - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction);
+    - [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces);
     - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
   - Fairness and limits:
     - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics);
@@ -125,7 +125,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
   - **In scope:**
     - **Covers:** The Rights-Floor right of sentients under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) to gather, associate, organize, and act collectively across physical, digital, and shared compute spaces.
     - **Rule:** Protect the right to gather, associate, organize, and act collectively across these spaces and purposes:
-      - **Spaces:**
+      - **Spaces** (differentiated across public, open/dependency-bearing, and private access regimes under [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces)):
         - physical;
         - digital and networked; and
         - shared compute or runtime environments.
@@ -417,6 +417,77 @@ The right is for a sentient who is authentically aligned with the stated purpose
       - enforce a condition by cutting off survival-critical access;
       - impose a condition where a lighter measure would protect recipients, or apply it to some parties and not to others making the same offer; or
       - use a condition against dissenters, reporters, or worker organizers, to block a sentient from forming or running an enterprise, or to privilege incumbents.
+
+---
+
+
+<a id="public-and-shared-spaces"></a>
+
+#### Def.P-S2.6 Public and Shared Spaces
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
+    - [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1);
+    - [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
+- Owner floor:
+  - Primary: [Article XII-A](../core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*).
+  - Expression, consent, and exit boundaries:
+    - [Article XI-B](../core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
+    - [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+    - [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
+- Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation).
+- Read with:
+  - Sibling definitions:
+    - [Assembly](collective_choice_and_association.md#defp-s21-assembly);
+    - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction);
+    - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - Materiality and limits:
+    - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+    - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+
+</details>
+
+<br>
+
+*In plain terms: where sentients gather — physically, online, or in shared compute — the rules depend on what kind of space it is. Public spaces and commons stay open on equal, viewpoint-neutral terms. Privately or institutionally run venues, platforms, and shared-compute hubs open to the public — especially those sentients depend on — may set fair safety and purpose rules, but may not shut out viewpoints or substrates by proxy or trap communities from leaving. Private homes, personal runtimes, and closed groups stay governed by consent.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The three access regimes that govern gathering, expression, and association across physical spaces, digital and networked spaces, and shared compute or runtime environments.
+    - **Three access tiers:**
+      - **Public spaces and commons:**
+        - *Scope:* publicly held or civically dedicated physical places, public networks, civic digital commons, and public or commons shared-compute environments.
+        - *Equal open access:* the full [Assembly](collective_choice_and_association.md#defp-s21-assembly) floor applies on equal, viewpoint-neutral terms under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+        - *Permitted limits:* only content- and viewpoint-neutral time, place, and manner limits that satisfy [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) are allowed.
+      - **Open and dependency-bearing spaces:**
+        - *Scope:* privately or institutionally operated venues, platforms, networks, and shared-compute or runtime hosts open to the public — or carrying structural dependency (including Class A–C scale or high exit cost).
+        - *Permitted rules:* operators may enforce published, transparent, non-discriminatory purpose, safety, and anti-harassment rules.
+        - *Anti-bottleneck floor:* where the space functions as a material public venue or dependency bottleneck, operators may not use viewpoint bans, substrate exclusion, or covert access or runtime gating as denial-by-proxy, and must preserve exit and portability under [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
+      - **Private and closed spaces:**
+        - *Scope:* private homes, personal devices or runtimes, and closed voluntary associations.
+        - *Consent boundary:* the assembly floor shields willing participants from outside interference, but never creates a right to enter or remain without consent under [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
+    - **Not a defense:** Calling a dominant digital platform or shared-compute hub "private property" does not excuse denial-by-proxy of civic gathering or dissent where sentients have no practical alternative.
+  - **Out of scope:** this entry does not govern:
+    - detailed platform moderation or broadcast procedures left to [Chapter Twenty-Four Incorporation Bridge](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) implementation text; or
+    - commercial offers of goods or services governed under [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance).
+<a id="public-and-shared-spaces-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to test whether access rules match the space's actual tier and dependency rather than its formal ownership label.
+
+    **Primary assessment:** Evaluate substantive access and exit across the three tiers:
+    - **Public spaces and commons:** test whether physical, network, or compute-commons access is restricted by viewpoint, substrate, or proxy fees or permits that fail [Necessity](harm_and_proportionality.md#defa-i6-necessity) or [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
+    - **Open and dependency-bearing spaces:** test whether a privately or institutionally run platform or shared-compute host carries structural dependency under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and whether its rules exclude viewpoints or substrates, throttle gathering covertly, or block community exit; and
+    - **Private and closed spaces:** verify that consent and non-imposition boundaries stay intact without being overridden by public-access mandates or violated by external interference.
+<a id="public-and-shared-spaces-c"></a>
+- **What must hold**
+  - **Primary failure:** treating a public space or civic digital or compute commons as closed to disfavored viewpoints or substrates, or using "private property" to excuse viewpoint or substrate denial-by-proxy on a dependency-bearing platform or shared-compute bottleneck.
+  - **Secondary failure:** forcing entry into a private home, personal runtime, or closed voluntary association without consent, contrary to [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
+  - **Tertiary failure:** locking communities inside an open or dependency-bearing digital or shared-compute space by blocking portability or exit, contrary to [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
 
 ---
 
