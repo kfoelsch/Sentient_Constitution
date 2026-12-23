@@ -1275,6 +1275,10 @@
       "snippet": "- continuity requirements linked to **Articles XXII** (*Info-Sphere Integrity*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and"
     },
     {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::28a0eff4fd54",
+      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
+    },
+    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::312cac168599",
       "snippet": "- **CS-4.345** — owns regression scope, results, known failures, remediations, and accepted residual risk for each recertification cycle (**[CS-4.345 — System l"
     },
@@ -1289,10 +1293,6 @@
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::602be54cbc46",
       "snippet": "Certification under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** check"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::662e8c50cfa7",
-      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::840cda5acc2f",
@@ -1311,12 +1311,12 @@
       "snippet": "Dual-axis contents, functional determination, transparency baseline, and ambiguity defaults are owned in [§1 Purpose and Scope](#cs-8305-1-purpose-role-and-scop"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::b88a8b450069",
-      "snippet": "**CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) is how systems get a class from what they actually do and what ca"
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::b44581a6b458",
+      "snippet": "How certification verifies that interval and reassessment under the [Subcore 8-A §12.2 Reclassification requirement](../subcore_08.010_system_classification.md#"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::bcdb2a287242",
-      "snippet": "How certification verifies that interval and §3.5 Reclassification requirement reassessment, and treats failure to update after material change as a **certifica"
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::b88a8b450069",
+      "snippet": "**CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) is how systems get a class from what they actually do and what ca"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c5cfb194f053",
@@ -1415,6 +1415,10 @@
       "snippet": "A **Class C** scheduling platform must not keep a token trustworthiness paragraph while reliability badges or vendor scores materially shape staffing or procure"
     },
     {
+      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::117b23bf12aa",
+      "snippet": "Those stay with **Chapter Three** and with the CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) dimensions in **[Subcore 8"
+    },
+    {
       "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::2487655cdac3",
       "snippet": "- Document the findings and communicate them under **Articles X** (*Self-Determination, Agency, and Participation*) and **XIX** (*System Lifecycle, Environments"
     },
@@ -1441,10 +1445,6 @@
     {
       "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::6c445cb4ca4c",
       "snippet": "- **Who is covered:** [Subcore 8-A §14 Classification as Steward](../subcore_08.010_system_classification.md#14-classification-as-steward), [Subcore 8-A §15 Ste"
-    },
-    {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::7aadf8a117f8",
-      "snippet": "Those stay with **Chapter Three** and with the CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) dimensions in **[Subcore 8"
     },
     {
       "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::7c46a32b2071",
@@ -1663,12 +1663,12 @@
       "snippet": "Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal"
     },
     {
-      "key": "subcore_08.010_system_classification.md::395817995864",
-      "snippet": "Transparency and comprehensibility intensity scales with system class under [§4.7 Scaled-Duties Intensity](#47-scaled-duties-intensity), carrying out [CS-4.315]"
+      "key": "subcore_08.010_system_classification.md::a4cb1ff3d135",
+      "snippet": "Every [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) binds a Class P Operating Party in full, as it binds an "
     },
     {
-      "key": "subcore_08.010_system_classification.md::c7b3c6ce35fb",
-      "snippet": "Every [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) binds a Class P Operating Party in full, as it binds an "
+      "key": "subcore_08.010_system_classification.md::b428aeda4dbd",
+      "snippet": "Transparency and comprehensibility intensity scales with system class under [§11.1 Scaled-Duties Intensity](#111-scaled-duties-intensity), carrying out [CS-4.31"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::01b3f825c556",
@@ -1677,6 +1677,10 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::0fb436bf16ae",
       "snippet": "- certification defects under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-D §4 Certification Outcomes]"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::13621e2b0a6b",
+      "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §12.2"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::331db7a45e25",
@@ -1709,10 +1713,6 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::986d40165a03",
       "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.m"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::a89fb2c7ad36",
-      "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §12.5"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
@@ -1975,6 +1975,10 @@
       "snippet": "- **Separation:** where the lock separates a protected care relationship, **Article VIII-G** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](co"
     },
     {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::17e63bf91484",
+      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
+    },
+    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::80ea630f85c4",
       "snippet": "Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_ri"
     },
@@ -1989,10 +1993,6 @@
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::a414d2bcdc28",
       "snippet": "- any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-19.210** (*R"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::e85fe813267a",
-      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::ff36d26a7be0",

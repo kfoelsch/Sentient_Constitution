@@ -3,10 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_08.010_system_classification.md::082714cbdd45",
-      "snippet": "**Impact posture:** Strong coordination-layer class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-world-appli"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::097cc0a2780b",
       "snippet": "    - [Oversight](definitions/apex_oversight_leg.md#oversight): the class sets how closely a system is reviewed;"
     },
@@ -17,34 +13,6 @@
     {
       "key": "subcore_08.010_system_classification.md::18ba10a0d09e",
       "snippet": "The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact clas"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2371e5cc90bd",
-      "snippet": "- **Local and private classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2371e5cc90bd#2",
-      "snippet": "- **Local and private classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2371e5cc90bd#3",
-      "snippet": "- **Local and private classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2371e5cc90bd#4",
-      "snippet": "- **Local and private classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2371e5cc90bd#5",
-      "snippet": "- **Local and private classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2371e5cc90bd#6",
-      "snippet": "- **Local and private classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2371e5cc90bd#7",
-      "snippet": "- **Local and private classes:**"
     },
     {
       "key": "subcore_08.010_system_classification.md::2578309779b7",
@@ -63,18 +31,6 @@
       "snippet": "**Class posture strip (one-line differentials):**"
     },
     {
-      "key": "subcore_08.010_system_classification.md::302f1a582fb5",
-      "snippet": "- **How a class behaves:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::34b615771694",
-      "snippet": "| **Into A** (from any lower class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispe"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::373c04b7abdb",
-      "snippet": "**Impact posture:** High-assurance infrastructure-dependency class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-r"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::460ca8fe33bd",
       "snippet": "*In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every class. If effects stay inside a private unit with no meaning"
     },
@@ -87,48 +43,8 @@
       "snippet": "Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.30"
     },
     {
-      "key": "subcore_08.010_system_classification.md::5c47a3f2e348",
-      "snippet": "- **Critical classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::5c47a3f2e348#2",
-      "snippet": "- **Critical classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::5c47a3f2e348#3",
-      "snippet": "- **Critical classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::5c47a3f2e348#4",
-      "snippet": "- **Critical classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::5c47a3f2e348#5",
-      "snippet": "- **Critical classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::5c47a3f2e348#6",
-      "snippet": "- **Critical classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::5c47a3f2e348#7",
-      "snippet": "- **Critical classes:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::7b97f0ea2ae6",
-      "snippet": "Per-class Trace and citation homes remain on [§5.6 Scaled Duties](#56-scaled-duties)–[§9.6 Scaled Duties](#96-scaled-duties). Binding intensity and normative de"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::82d670d27cfa",
-      "snippet": "**Impact posture:** Highest applicable survival-critical class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::96d730bdf7ee",
       "snippet": "These class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties. Letter order in this catalog "
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::9e208ce1fcd4",
-      "snippet": "| Class | What it is | Accordingly |"
     },
     {
       "key": "subcore_08.010_system_classification.md::a11ec711e056",
@@ -147,14 +63,6 @@
       "snippet": "  - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the foru"
     },
     {
-      "key": "subcore_08.010_system_classification.md::b44b3941d83f",
-      "snippet": "- **Who belongs in a class:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::bd215e595759",
-      "snippet": "  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), "
-    },
-    {
       "key": "subcore_08.010_system_classification.md::c3d08012e59c",
       "snippet": "*In plain terms: this is where the Constitution says how big a system's stakes are. Assess dependency, risk, and impact together, apply that assessment to real "
     },
@@ -165,10 +73,6 @@
     {
       "key": "subcore_08.010_system_classification.md::cffcbf81be83",
       "snippet": "  - **at a forum:** such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_tra"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::d916270e1f52",
-      "snippet": "**Impact posture:** Contained private-unit class ([§3 Classification Dimensions and Real-World Application](#3-classification-dimensions-and-real-world-applicat"
     },
     {
       "key": "subcore_08.010_system_classification.md::e3fe159c29e3",
