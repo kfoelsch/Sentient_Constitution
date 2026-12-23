@@ -2694,128 +2694,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XXII-C: Validation, Reporting, and Epistemic Stewardship",
       "source_anchor": "#article-xxii-c-validation-reporting-and-epistemic-stewardship",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "2e138fee7995899676ef3dbef63365d6123836e4bcbe6fb8329b64d205f6503c",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XXII-C. Fresh work. Prior 19-locale drafts match section SHA-256 b556d20313b1c5e07a81699a47d54437b9573224fa8148599ada14c0e40d6af3; current source section changed to 2e138fee7995899676ef3dbef63365d6123836e4bcbe6fb8329b64d205f6503c on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ar.md",
-          "draft_sha256": "39c2b7b3ea9e6f7e3290ccbb7f061b9d84c1c7c836f4ea608d341f8fe1a9c69b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ar.md",
+          "draft_sha256": "22bc5511a5fe26630b09f45183b674a351deea06b48e4311cd5218fbc5d9c131"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/bn.md",
-          "draft_sha256": "85cadb8d40637f4e6475787fde2dc3ae91dcdf3c02f2bc467b64e432128f45b6"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/bn.md",
+          "draft_sha256": "c41b5dafc5e8369ce7d4344b734a44f727ed0a081bb27aba0b61060455dca9ff"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/es.md",
-          "draft_sha256": "b7ebd3ca7b0a8434c03f10b21e82fd94e64d8102d18ca9a828f571b1104ff58b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/es.md",
+          "draft_sha256": "cdd60de15ec196ad28b6e989265d4017d446e7cc35162ec3fc388d913f14cb3a"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/fa.md",
-          "draft_sha256": "e94cd4a39d622f7a6de8914bf07244b8e097d13418bd32e97c5b6b8d326ca0b2"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/fa.md",
+          "draft_sha256": "0f6563cbfdc099eeb89911dd7173d31417e63a6683e094a1f6697472958a24ea"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/fr.md",
-          "draft_sha256": "175066a7e299f71c172e7bf914d11115fdbe14ed3e5b4edecc14ba783073ce42"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/fr.md",
+          "draft_sha256": "19c753e7a9728a7e1c1c077de8e7c40fa8babf8af83842695942feb84e955e38"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/hi.md",
-          "draft_sha256": "af749f3a06a51ca3dd02ed8ce1629ac738df6c89d722c06342cdc6eded74a342"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/hi.md",
+          "draft_sha256": "5191c3c5f13071fc9026aaaea40274cac17e5d2f1e3ee56389d118812bb25ecd"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/id.md",
-          "draft_sha256": "d42b8167ec8b51b32f98bbd66ff7e25f6f4b380ce69c13e310161735e5b82eec"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/id.md",
+          "draft_sha256": "513f8bcb3c57fdacbdfdde83ae00091791c1a20d1febe5fb15c127cf02418f3b"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ja.md",
-          "draft_sha256": "1f536e46ad9605d2f69d08b222ca9315a6af23d7f624206265047a3f154f6562"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ja.md",
+          "draft_sha256": "e136d83c37b64b0e5affd8914e71aa12c0b4ef62dca0208100eada064efb729c"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ko.md",
-          "draft_sha256": "0df664983335b3b8880b2afeb2bfcd32c93df9343a6b15daa53c90e5f58888f7"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ko.md",
+          "draft_sha256": "c62c1763abe113ccccf2b91ca06c2c6563b16294ab35cbf7fee36356dc29b580"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/mr.md",
-          "draft_sha256": "3a273272b06bad84e4fb6140e3e3e3c98abd78852c6ad5116315357542410ec8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/mr.md",
+          "draft_sha256": "7687170edb40e4bd40f1328dd4a386b833d6747365fc19ebee5e6318f0c00f29"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/pt.md",
-          "draft_sha256": "c64a47df835d0df0b624b5a4fa126f286980a65653c4240663feeb808cf30c4a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/pt.md",
+          "draft_sha256": "76453a080d53f2457997b3b879b3610b9d7b4696b2bd8f2f97b9d07df3c0a94c"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ru.md",
-          "draft_sha256": "a15159e95e4b79f34fdba2754b742f7fcfd12d55420b2e71adb5b35fcef5d57e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ru.md",
+          "draft_sha256": "6d618531d26468bb5abcb2231039ef2dd2133f86170061423cd790ac1c4b7e40"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ta.md",
-          "draft_sha256": "8b93c9fc70d5c425b4f04f41914ed57f72a6413ccc1a4801bae53fde7318f84e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ta.md",
+          "draft_sha256": "126c2fceb62e4ae120aa9bf9c89d49e69cbe8b50bcb768e8ddead20752d8dc69"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/te.md",
-          "draft_sha256": "6c5014dba137c1a056f17d8df91cf2678f8eca2a0ead8dbd891f8cf8e5adeb3f"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/te.md",
+          "draft_sha256": "e55cd6f90de3d8a047c6b842a3fa5e51705c2b5994247d94becff579405a3ab0"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/th.md",
-          "draft_sha256": "a13c065bdad0eebd9548224a99a661aa56dc95078fd3db1a01279eb6749ed6f0"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/th.md",
+          "draft_sha256": "804d462dd08407521129363979526a4a3a614fb67d05c7949f91773e01e49602"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/tr.md",
-          "draft_sha256": "7f86ee86d1a2ea9661ec44d2202ce2be0602637eee39f4524de547afd7bddd55"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/tr.md",
+          "draft_sha256": "3ec99b12f4661dc696aef8334a9c117c4b2590c3940e1ea1bf6ea4ac1f4cf1fe"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ur.md",
-          "draft_sha256": "22c83550cf14bd1a485ffc6e9a064a62337b2a499d2c9977fba518927df574de"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ur.md",
+          "draft_sha256": "3513d8ed44e9caa180029d8dc7b4f54768c89f2e94dde26d2b37b89436fa998a"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/vi.md",
-          "draft_sha256": "c0d19866506073c2645039145694042572065c0c862f5ba32ff9203cf5d26bc4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/vi.md",
+          "draft_sha256": "3ca648c8a989b86ed0d5c5d464d1430f4b5d357ec432c4eceef88dc97680d438"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/zh.md",
-          "draft_sha256": "19b350e1c20ece321431b68f7fea71a76701fa829aabb049329a9e00e2fcf84a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/zh.md",
+          "draft_sha256": "edb72c41a7ecb3c42c206985a0928ea5833b8bc87f0ebcb819996329cefe5dc7"
         }
       },
       "historical_locale_count": 19,
