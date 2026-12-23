@@ -120,7 +120,7 @@ def source_path_for(row):
     return row.get('original_file') or row['destination_file']
 
 def source_bases(row):
-    values=row.get('legacy_chapter_ids') or ([row['old_id']] if re.fullmatch(r'(?:CJS|CI|CS|CF)-\d+',row['old_id']) else [])
+    values=row.get('legacy_chapter_ids') or ([row['old_id']] if re.fullmatch(r'(?:CJS|CI|CS|CF)-\d+',row.get('old_id') or '') else [])
     return values
 
 def id_map(reg):

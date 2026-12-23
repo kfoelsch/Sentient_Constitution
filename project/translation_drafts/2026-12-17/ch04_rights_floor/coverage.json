@@ -797,106 +797,126 @@
       "source_file": "core_04.050_rights_part_f.md",
       "source_title": "Article XXIX-D: Conditions of Custody and Restriction",
       "source_anchor": "#article-xxix-d-conditions-of-custody-and-restriction",
-      "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
-      "source_section_sha256": "48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c; current source section changed to 48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
-      "status": "drafted_unreviewed",
-      "locale_count": 19,
+      "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
+      "source_section_sha256": "ffcf470d36032818559efc1c5e3886f42cc49e84f40e097b069236010e5886f7",
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c; current source section changed to 48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision. Source changed in move 2202: Article VIII-E references now point to Article VIII-G. Existing drafts are retained as historical and do not count as current.",
+      "status": "refresh_needed",
+      "locale_count": 0,
       "expected_locale_count": 19,
-      "missing_locales": [],
+      "missing_locales": [
+        "ar",
+        "bn",
+        "es",
+        "fa",
+        "fr",
+        "hi",
+        "id",
+        "ja",
+        "ko",
+        "mr",
+        "pt",
+        "ru",
+        "ta",
+        "te",
+        "th",
+        "tr",
+        "ur",
+        "vi",
+        "zh"
+      ],
       "locales": {
         "ar": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ar.md",
           "draft_sha256": "281a701c9383ab8978e2b6167df761299fd75e8d67e726bfc88cad7f4ce91570"
         },
         "bn": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/bn.md",
           "draft_sha256": "6a3a5a1992a19eee3d53c5957d5578830598f080b10b9937663edeb17b0e287e"
         },
         "es": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/es.md",
           "draft_sha256": "2748987f4bbb722e9a31f205c94b745adfae87d11658555dc01252a166d0c384"
         },
         "fa": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fa.md",
           "draft_sha256": "9eb1ebeaa36385ed449a84a1c134588425b264914f32e2934e324309698d4064"
         },
         "fr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fr.md",
           "draft_sha256": "50c848d0ae2dfc903d229b4b8b1a6ca51c35725de13e04515d7ed503d8ff7d24"
         },
         "hi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/hi.md",
           "draft_sha256": "0d8d62827c375882fb9c72d5b5ee637e09cd2b47c69641ca0a81ec737ca45ddb"
         },
         "id": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/id.md",
           "draft_sha256": "e97fb6437feef9724cd5bd85a389584ad0632afdd9c25d0f4bacd1ceb2fde388"
         },
         "ja": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ja.md",
           "draft_sha256": "b5617e57045104401249bed91ecf6ad9edb16b0b03f083db4c9b3f926263fb43"
         },
         "ko": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ko.md",
           "draft_sha256": "9dcaa4f8e1b5fb9f87d63613d222ddc5bd81f4649192ee72e2da69fe045b3336"
         },
         "mr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/mr.md",
           "draft_sha256": "6a2fda19f7f1f2cdcb08702caa191b307747c52631106aac71de2e07376454a1"
         },
         "pt": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/pt.md",
           "draft_sha256": "4cc72fe116e1a0208b4f3b937ca76d106fa070016c010bfcae86d38fd288d901"
         },
         "ru": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ru.md",
           "draft_sha256": "0922fb846763cde16840c3c3681c5aa367619490721ae3d48a25f3ef2176b5ad"
         },
         "ta": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ta.md",
           "draft_sha256": "365f7504428dca36d37c2ec3f86069964c9e525c20006ce47ee2c1bf86a8b4f8"
         },
         "te": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/te.md",
           "draft_sha256": "6de38c2cf35144e54c0e358dbe2f36de25f76fe0939e53137f8102c88558da52"
         },
         "th": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/th.md",
           "draft_sha256": "406986881da8e1968a6ba6f44396a74a0ed5bdadea479bbd7a73012e3f4f6209"
         },
         "tr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/tr.md",
           "draft_sha256": "2f0048cf09999ac2238cbb609cad555b154cd43b271c8bf42d51b6d06a2dbf1f"
         },
         "ur": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ur.md",
           "draft_sha256": "1da4b442f1e56ec9279116294d41c3b92d7a04aa77dd7c0047a10b8e37701215"
         },
         "vi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/vi.md",
           "draft_sha256": "bc586683defd11ed8bdf3b4c7773c2e76ade3c7439e0bf4515769190fed70ee9"
         },
         "zh": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/zh.md",
           "draft_sha256": "36860252ffff7b65590364e64eedb241da3d9aa429df333a64b3516c7ff036d0"
         }
@@ -1788,128 +1808,108 @@
       "source_file": "core_04.050_rights_part_f.md",
       "source_title": "Article XXX-B: Rights-Collision Procedure and Restorative Alignment",
       "source_anchor": "#article-xxx-b-rights-collision-procedure-and-restorative-alignment",
-      "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
+      "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4; current source section changed to 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4; current source section changed to 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ar.md",
-          "draft_sha256": "074969749c30875c3c701796f57819be0a0cf34681e0cd33ce95749a09c316f3"
+          "draft_sha256": "e2b3a411b79f1cad6632c4304439fdb83d63c7001bf0080999f281d16adcade0"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/bn.md",
-          "draft_sha256": "f31251780ad70beab792882464f5df133135fcf5b67855bbbc04384c37319159"
+          "draft_sha256": "b56b05b8d7c41de59307cf31280e08fb060836dd04a40bce9dd10fd1d280d276"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/es.md",
-          "draft_sha256": "4b6fe7d13406634c5460814020c4f258be8612a6ccee68d110bf3eed9de1e6f9"
+          "draft_sha256": "8837a953d9b4625b27d0a28642d575f5c68e12611af9320f2a67f7db7481c021"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/fa.md",
-          "draft_sha256": "776c6fd2871f8ba750a189a4394aa39920c139578d97701d109be19b4dfe593a"
+          "draft_sha256": "7fc87f2c98cdf1b88892f2b75f7fb6ad35c79911d012bfb3e9e5c79424b0d094"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/fr.md",
-          "draft_sha256": "e505cf10ea1530cb0ce7904feeb00c61245c173b369d2751432f203d86afd1ae"
+          "draft_sha256": "1eca843c7de67acdddb57b7e396c81db0364498df95aa96a6e3130b30a3d5c5d"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/hi.md",
-          "draft_sha256": "2fc01dfd3ca59ad75b8d580f9a8eb0327811a0c2e7d63117edd30bb79f7739b5"
+          "draft_sha256": "89e1e103a0a0bdb4189ffc58365c7cec0f71c80a6076dd1cceda6c8000369e49"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/id.md",
-          "draft_sha256": "72303a78d1d19ec3663d2ee13bd7b1844f7bf89d670ef748cad52894a4293b10"
+          "draft_sha256": "ba133425fb498136f7748aa2c5f4c87ad7fe65755ed585c43047a48aa1c370e1"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ja.md",
-          "draft_sha256": "bff53cd39f5f96fc134a449df1d103d5aea35472e72c5dfb453360f65f10b809"
+          "draft_sha256": "f06c6f7fcca1a1fba3d5535b1e594d2aab5b7014903d5abc3d2280c278085554"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ko.md",
-          "draft_sha256": "909ec2d5c65086cf3ff807f64163a50872711c2b87c31f1218943184f019d08e"
+          "draft_sha256": "c37c36bbcb1f4fbac9e559fc26fa0b648668f8ed0cacd52a3a73e65c38273a30"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/mr.md",
-          "draft_sha256": "fe35155819fa8d27646c055966f4677a7426e1e33b3f9c02ce21f30d3bb52008"
+          "draft_sha256": "8476053c2ffba89d0e193e370335f522d3f54e2481641ff1bde32e56dfaa10ea"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/pt.md",
-          "draft_sha256": "cb706856df972decd7743ae1ffec0830f70770319db048a81cb452302bbb04c5"
+          "draft_sha256": "eb8c427c0336afeb8dbc8dfa7c27ca2895cc1a264f11bdde8c2f13fce6e8d0e5"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ru.md",
-          "draft_sha256": "4262a2b03b750bf0ea1865bff1b28df5c91dcc84d4eedb44ca7893007cf4fec9"
+          "draft_sha256": "7af3a3f539b31e67b04e041c8389fca7c41227de5c296e8d9fba28794c6550a3"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ta.md",
-          "draft_sha256": "b796802ec7a3b7d0dde5cb025538fb73af435b70484d074f14daf0d7b3355ce0"
+          "draft_sha256": "4e8921a630f62e35e05dd132116aae748a7f5c545f878bad2c94f2cc38173d8a"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/te.md",
-          "draft_sha256": "3d46664e407af390c7427ab27b3b69dabeeea64ddd149b6d852f201d43a806ec"
+          "draft_sha256": "b318d6203559f2cf5a6a297e7113dce1d0a2e5d9ddd37b12118b0c280fd814b5"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/th.md",
-          "draft_sha256": "133e996a8092611ac9916cd7e411eaabaa82d92a59ab33282384e8f8052c6da4"
+          "draft_sha256": "8cacb9acd99fd53eb6113bd298959ed23f05dd259a0406349100bf176f977a3f"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/tr.md",
-          "draft_sha256": "f9a2143a463ce15f4453780cb7163872b41c5286118b202cf8c83c86a5262a2e"
+          "draft_sha256": "2e905c9fba8863022da1fb9f2063e913dc110c1b14dec1b73b730bfbae03246a"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ur.md",
-          "draft_sha256": "6c8a2fb0b0b246b2b831fc6bc8fedb4e712487464270b370d0d609fb435b467e"
+          "draft_sha256": "13a47379a27cd9a1e7f8707b82711fe7dd48339ae371b96dd0d3f518055bc7c9"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/vi.md",
-          "draft_sha256": "1bb5fa02cac3ef90b0cdb7f5303054434d88e7384986dfbfa24b38628909fc06"
+          "draft_sha256": "ba2fd37ff0a796601bb11ccdf40a837dbe58fbf68c43a02a0f030ada3844ddc2"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/zh.md",
-          "draft_sha256": "9648f92fa760526ef24d637c9db8064999dd2292b3feae67c0c45aa59b7c353e"
+          "draft_sha256": "516a6ff453f838adc98025da29bd9dfacb29d13b99a61866ea4c92596b6c9870"
         }
       },
       "historical_locale_count": 19,
@@ -1919,128 +1919,108 @@
       "source_file": "core_04.050_rights_part_f.md",
       "source_title": "Article XXX-C: Timely Resolution and Anti-Delay Floor",
       "source_anchor": "#article-xxx-c-timely-resolution-and-anti-delay-floor",
-      "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
+      "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "04f262aeb8f2c0959028e8e0f9da8b2fe3fa0d24336bb898bc897c6ee6e934e3",
-      "historical_review": "Legacy ch06d_refresh material contains older XXVI-C translations with only a cross-reference to timely resolution; it does not cover the current article or its emergency restoration-notice deadlines. Prior 19-locale drafts match section SHA-256 1353d9e4b41f24055deca642aed4d7bbee0b0e7530c802caceaca08f5138ff40; current source section changed to 04f262aeb8f2c0959028e8e0f9da8b2fe3fa0d24336bb898bc897c6ee6e934e3 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy ch06d_refresh material contains older XXVI-C translations with only a cross-reference to timely resolution; it does not cover the current article or its emergency restoration-notice deadlines. Prior 19-locale drafts match section SHA-256 1353d9e4b41f24055deca642aed4d7bbee0b0e7530c802caceaca08f5138ff40; current source section changed to 04f262aeb8f2c0959028e8e0f9da8b2fe3fa0d24336bb898bc897c6ee6e934e3 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ar.md",
-          "draft_sha256": "e388e3c352e5de3c97c73ad493ace7c02dd7b2b5c74659ae67365403ed7ad451"
+          "draft_sha256": "16f59c75d559b59fad1b44cfdcef692c20239346a7f85fbc3f51068a112a93d8"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/bn.md",
-          "draft_sha256": "195fce3d84cff807fdcf1d5c94d95e08e1c1d3e2ade17a2e7bef2d11257dd403"
+          "draft_sha256": "2fbdd99cf236ea58d79c6c790eae3694994050e04c6fc736e676f9295511ffea"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/es.md",
-          "draft_sha256": "d8a3b8fcd958d48e5e8b39c5ab5ef3cdaeed301d2854b32d0c4a9f583af458c1"
+          "draft_sha256": "8481cce8016161760044b4347cf6e4f9a0b12d77d7677369c1b0a66cda7954f1"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/fa.md",
-          "draft_sha256": "4ab194eabf9e6f672edcd29fafc18899e8d0a7073297cc72497a5ebb9445db68"
+          "draft_sha256": "f280a5119c388ebe0714efc68eba176268ddfa83ff26b15e5863a58022ab40b4"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/fr.md",
-          "draft_sha256": "fb1cd49dba4838d83f4ae0410ac85890aa5a64aac794f1959eafb1180834b8ba"
+          "draft_sha256": "f4e4c7e49b0f6a58647ea02726126595d5aacb7f4372cdc7b385c54b1042a392"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/hi.md",
-          "draft_sha256": "be9bdd9d4ef77c5261a84be20d30582f94986b74e1a02256b7a444629203a70e"
+          "draft_sha256": "e527d6b9d7b11e51c8604c5b5db3b72bb12d948effe8529eb01dfdf1d9b8e263"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/id.md",
-          "draft_sha256": "a01373e5c487c2902018fea88cbecf9808f8491ba2e96376b78bcb5b4ef4d256"
+          "draft_sha256": "2345a0626e043820dbba877b8ea30fedd9000c8de3f2264ab575eefc8d319bc8"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ja.md",
-          "draft_sha256": "4a4df9719f4281b293d1be1c8b5cfdc56a136ef4a1361ba4ed11490fcb2bc39d"
+          "draft_sha256": "593bb90c3f4159c55d168554c18be7cc9a2c9f5f4d04a2ca8d65457ceaf05b9a"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ko.md",
-          "draft_sha256": "b91d8c197b09d7ecfeda146e71817f9731e6d056e37d29aa4ab8f446c502675c"
+          "draft_sha256": "847a9a1c37483d7c3360a44da09471ea92e225d855386e5a6621d6e315d8eb41"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/mr.md",
-          "draft_sha256": "0f584ef7181aeca97ebb370c4e8d0a88569af76f7d5267fb304b1b94f36ece67"
+          "draft_sha256": "857b63ab808bb13cae78baf114a62d1a6474d52adb395843e4c46ef903927b1a"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/pt.md",
-          "draft_sha256": "ec55f2ca8493006ed3dc6d03e2794602aafad5c7a1654fb41efd7462ae0ec92e"
+          "draft_sha256": "758227a90e5ba9c932342dc0002bcf9b9581904559d31713d883ee0bd40e4625"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ru.md",
-          "draft_sha256": "b4d91ecfa663c5f9f116d48021fda0528c8f0f05e362ecc60f3a635b7782d32a"
+          "draft_sha256": "9a49b780a82d0f2336bb9daf5823787b6a74268bcc678ba8850dbfaf8a7ef46c"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ta.md",
-          "draft_sha256": "f015fe29c3c4af9bdb21147fa1299ea40717bb3ec4f5d34763444fc354065afd"
+          "draft_sha256": "6c286f14f7116073643395319da50d0bc4ec8e7e9d877a6cba5098d1094dbec9"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/te.md",
-          "draft_sha256": "dc2c759f1c38d6a562b2f353f4fe50fa3c6919cb819a45b9a9239d8b07c6c2ff"
+          "draft_sha256": "ae53048f07af140578ecb7d5bc8b020306794850d637eb4b50d5ec9c89f68da0"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/th.md",
-          "draft_sha256": "63f4c49f1bef37459e235e2e03434628fd97d20b3f832196febe15c7108b88be"
+          "draft_sha256": "36448d8517784b3cbaae2f9a584302833aeda4035614739e3a454cc441db133f"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/tr.md",
-          "draft_sha256": "d91193a2ce014d3360cf8d8d3acaae341737ed0a5497e2a095858ed01d4efe30"
+          "draft_sha256": "9e18317c2e4acb618e8bd59eb50de35dea261c6e47646c5a7a60e5763ff7bbdf"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ur.md",
-          "draft_sha256": "c0a5d67ff17fc7d54e3fc5ed709bcd71b4192b3f981f79c4fa527a4839362d84"
+          "draft_sha256": "074992e9a04ad3f87c9a255728aae8dadf4c871232630d96aecb7b71a4c02e44"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/vi.md",
-          "draft_sha256": "d185a93b7eac0686d1aa7f98cf3642878480f4e1d6a98a2695b6ee4d0ffd7b56"
+          "draft_sha256": "749f13f8fcc4e68812b4a90442cfed1b555e2408658c5cf1873f9bbf565640d2"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/zh.md",
-          "draft_sha256": "a15b3b3f4c6d996e8b5d78b510258f797ab62db9fa0ca51cf1b965fcfc446fa5"
+          "draft_sha256": "17ca08e498d59a6900d18badf770554c45292784428730a46a58c06bd24d18c9"
         }
       },
       "historical_locale_count": 19,

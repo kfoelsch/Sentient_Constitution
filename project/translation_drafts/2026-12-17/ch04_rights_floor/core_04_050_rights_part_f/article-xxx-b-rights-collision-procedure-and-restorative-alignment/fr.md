@@ -1,23 +1,43 @@
+<!-- locale: fr -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99 -->
+<!-- source-title: Article XXX-B: Rights-Collision Procedure and Restorative Alignment -->
+<!-- source-anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4 -->
-<!-- Source anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment | Source title: Article XXX-B: Rights-Collision Procedure and Restorative Alignment -->
+#### Article XXX-B : Procédure de conflit de droits et alignement réparateur
+<details>
+<summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-#### Article XXX-B : Procédure de collision des droits et alignement réparateur
-<details><summary>Traçabilité</summary>
-- Principes en amont : Chapitre Deux [§12.1.5 Test décisionnel de collision des droits](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Interdiction de dérogation absolue](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) et [§20 Application intégrée](core_02.050_governance_incentive_application.md#20-integrated-application).
-- À lire avec [Chapitre Douze §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (*Expression volontaire de responsabilité publique*) et [Chapitre Quatorze §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (*Expression volontaire de responsabilité publique (anticonstitutionnelle)*).
+- Fondements : principes du chapitre deux [§12.1.5 Test de décision en cas de conflit de droits](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Interdiction de dérogation absolue](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) et [§20 Application intégrée](core_02.050_governance_incentive_application.md#20-integrated-application).
+- À lire avec : [chapitre douze §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*Expression publique volontaire de responsabilité*) ; [chapitre quatorze §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (14.000 §7.3)(*Expression publique volontaire de responsabilité (anticonstitutionnelle)*).
 </details>
-<details><summary>Définitions (O · M · A · C)</summary>
-- [Justice réparatrice](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+
+<details>
+<summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
+
+- [Justice réparatrice](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
 - [Proportionnalité](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Contestabilité](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-</details>
-<br>
-*En termes simples : les conflits de droits doivent être résolus dans le Registre constitutionnel des collisions. La restauration est privilégiée lorsqu’elle convient, mais ne remplace pas une protection réelle. Les règles d’excuses publiques volontaires relèvent du Chapitre Douze §3.3 en général, et du Chapitre Quatorze §7.3 pour les inconduites anticonstitutionnelles vérifiées.*
-Le présent Article établit la procédure de collision des droits et la place de l’alignement réparateur :
-- **Procédure de collision des droits :** en cas de conflit matériel entre droits, les forums et organes de gouvernance appliquent **Chapitre Deux §12.1.5** (*Test décisionnel de collision des droits*), y compris le [Principe de restriction la moins contraignante, limitée dans le temps et révisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-  - Les dossiers doivent identifier explicitement les droits en tension, les options rejetées, le traitement de l’incertitude, la justification de la restriction la moins contraignante et les déclencheurs de réexamen/réversion.
-- **Alignement réparateur :** le cas échéant, la résolution doit être conforme aux normes réparatrices et coopératives (**Article XII-B** (*Non-imposition et consentement dans l’association*) ; *Justice réparatrice*, **Chapitre Trois**).
-  - Les voies réparatrices ne doivent pas remplacer la protection nécessaire, l’attribution de responsabilité ni la réparation proportionnée lorsqu’elles sont inappropriées en raison d’un risque continu, d’une asymétrie de pouvoir importante ou de l’absence de consentement des parties concernées.
-- **Expression volontaire de responsabilité publique :** régie en général par [Chapitre Douze §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) et, pour une inconduite anticonstitutionnelle vérifiée, par [Chapitre Quatorze §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional), sous réserve des règles de collision et d’alignement réparateur du présent Article.
+- [Contestabilité](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 
+</details>
+
+<br>
+
+*En termes simples : les conflits de droits doivent être résolus dans le registre constitutionnel des conflits ; la restauration est privilégiée lorsqu’elle convient, mais ne doit pas remplacer une protection réelle. Les règles relatives aux excuses publiques volontaires sont régies de manière générale par le **chapitre douze** §3.3 (*Expression publique volontaire de responsabilité*) et, pour les fautes anticonstitutionnelles vérifiées, par le **chapitre quatorze** §7.3 (*Expression publique volontaire de responsabilité (anticonstitutionnelle)*).*
+
+Le présent article définit la procédure de conflit de droits et la place de l’alignement réparateur :
+
+- **Procédure de conflit de droits :** lorsque les conflits de droits sont substantiels, les forums et organes dirigeants doivent appliquer le **chapitre deux §12.1.5** (*Test de décision en cas de conflit de droits*), notamment le [**Principe des contraintes les moins restrictives, limitées dans le temps et contrôlables**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+  - Les dossiers doivent indiquer explicitement :
+    - les droits en tension ;
+    - les solutions écartées ;
+    - le traitement de l’incertitude ;
+    - la justification du moyen le moins restrictif ;
+    - les déclencheurs de réexamen ou d’annulation.
+- **Alignement réparateur :** le cas échéant, la résolution doit respecter les normes réparatrices et coopératives (**Article XII-B** (*Non-imposition et consentement dans l’association*) ; *Justice réparatrice*, **chapitre trois**).
+  - Les voies réparatrices ne doivent pas remplacer la protection nécessaire, l’attribution responsable ou une réparation proportionnée lorsque l’un des éléments suivants les rend inappropriées :
+    - risque persistant ;
+    - asymétrie importante du pouvoir ;
+    - absence de consentement des parties touchées.
+- **Expression publique volontaire de responsabilité :** régie en général par le [chapitre douze §3.3 Expression publique volontaire de responsabilité](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression), et par le [chapitre quatorze §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (*Expression publique volontaire de responsabilité (anticonstitutionnelle)*) en cas de faute anticonstitutionnelle vérifiée, sous réserve des règles de conflit de droits et d’alignement réparateur du présent article.
+<a id="article-xxx-c-timely-resolution-and-anti-delay-floor"></a>

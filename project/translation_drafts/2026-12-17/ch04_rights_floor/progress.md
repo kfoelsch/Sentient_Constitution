@@ -11,7 +11,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) | 19/19 | drafted_unreviewed |
 | [Article XXI-A: Diagnostic Rigor and Causal Attribution](core_04.030_rights_part_d.md#article-xxi-a-diagnostic-rigor-and-causal-attribution) | 19/19 | drafted_unreviewed |
 | [Article XXIX-A: Justice Objective and Scope](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) | 19/19 | drafted_unreviewed |
-| [Article XXIX-D: Conditions of Custody and Restriction](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) | 19/19 | drafted_unreviewed |
+| [Article XXIX-D: Conditions of Custody and Restriction](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) | 0/19 | refresh_needed |
 | [Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) | 19/19 | drafted_unreviewed |
 | [Article XXV-A: Movement and Relocation](core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation) | 19/19 | drafted_unreviewed |
 | [Article XXV-C: Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) | 19/19 | drafted_unreviewed |
@@ -20,8 +20,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVII-F: Covert-Power Accountability and Remedy](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) | 19/19 | drafted_unreviewed |
 | [Article XXX-A: Retrospective Review and Disclosure](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) | 19/19 | drafted_unreviewed |
-| [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) | 0/19 | refresh_needed |
-| [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) | 0/19 | refresh_needed |
+| [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) | 19/19 | drafted_unreviewed |
+| [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) | 19/19 | drafted_unreviewed |
 | [Article XXXI-B: Challenge Rights and Independent Review](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) | 19/19 | drafted_unreviewed |
 | [Article XXXI-C: Constitutional Forum Independence and External Review](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) | 0/19 | refresh_needed |
 | [Article XXXI-D: Removal for Cause and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) | 0/19 | refresh_needed |

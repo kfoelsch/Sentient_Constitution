@@ -27,15 +27,8 @@ ROUTER_DOMAIN_ORDER = (
     "Institutional governance",
     "Cross-implementation integrity",
 )
-ROUTER_READ_RE = re.compile(r"^\s*\*\*Router read:\*\*.*$")
 TOPIC_ROUTE_BULLET_RE = re.compile(
     r"^(?P<indent>\s*)- Topic routing \((?:primary owner|mandatory read-with)\):.*$",
-)
-ROUTER_REFERENCE_BULLET_RE = re.compile(
-    r"^(?P<indent>\s*)-\s+\*\*CJS-0\.105\s+§1\*\* \(\*Topic router\*\)"
-)
-ROUTER_CHILD_REFERENCE_RE = re.compile(
-    r"^\s*-\s+\*\*(?:CF|CI|CJS|CS)-[0-9]"
 )
 TRACE_SUMMARY_MARKER = (
     '<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>'
@@ -187,12 +180,12 @@ def _named(item: str, namer) -> str:
 def primary_owner_line(row: RouterRow, namer=None) -> str:
     if len(row.read_with_attach) <= 8:
         read_with = ", ".join(_named(item, namer) for item in row.read_with_attach)
-        suffix = f" Mandatory read-with: {read_with}."
+        suffix = f". Mandatory read-with: {read_with}."
     else:
         suffix = "; see that row for mandatory read-with."
     return (
         f"Topic routing (primary owner): **{row.row_id}** (*{short_topic(row.topic)}*) "
-        f"in **CJS-0.105 §1** (*Topic router*).{suffix}"
+        f"in **CJS-0.105 §1** (*Cross-File Routing*){suffix}"
     )
 
 
@@ -203,7 +196,7 @@ def read_with_line(row: RouterRow, namer=None) -> str:
         owners = "primary owners " + ", ".join(_named(item, namer) for item in row.primary_attach)
     return (
         f"Topic routing (mandatory read-with): **{row.row_id}** (*{short_topic(row.topic)}*) "
-        f"in **CJS-0.105 §1** (*Topic router*); {owners}."
+        f"in **CJS-0.105 §1** (*Cross-File Routing*); {owners}."
     )
 
 
@@ -316,48 +309,6 @@ def section_has_read_with_route(section_text: str, row: RouterRow) -> bool:
     return False
 
 
-def strip_routing_annotations(section_text: str) -> str:
-    lines = section_text.splitlines()
-    kept: list[str] = []
-    skip_descendants_of: int | None = None
-    skip_router_children_at: int | None = None
-    for line in lines:
-        if skip_router_children_at is not None:
-            if not line.strip():
-                continue
-            indent = len(line) - len(line.lstrip())
-            if indent > skip_router_children_at or (
-                indent == skip_router_children_at and ROUTER_CHILD_REFERENCE_RE.match(line)
-            ):
-                continue
-            skip_router_children_at = None
-        if skip_descendants_of is not None:
-            if not line.strip():
-                continue
-            indent = len(line) - len(line.lstrip())
-            if indent > skip_descendants_of:
-                continue
-            skip_descendants_of = None
-        route = TOPIC_ROUTE_BULLET_RE.match(line)
-        if route:
-            skip_descendants_of = len(route.group("indent"))
-            continue
-        router_reference = ROUTER_REFERENCE_BULLET_RE.match(line)
-        if router_reference:
-            skip_router_children_at = len(router_reference.group("indent"))
-            continue
-        if ROUTER_READ_RE.match(line):
-            continue
-        kept.append(line)
-    return "\n".join(kept)
-
-
-def strip_legacy_router_read_labels(text: str) -> str:
-    """Remove legacy **Router read:** body lines without touching topic-routing trace bullets."""
-    lines = text.splitlines()
-    return "\n".join(line for line in lines if not ROUTER_READ_RE.match(line))
-
-
 def trace_content_bounds(section_text: str) -> tuple[int, int] | None:
     trace_start = section_text.find(TRACE_SUMMARY_MARKER)
     if trace_start < 0:
@@ -372,27 +323,24 @@ def trace_content_bounds(section_text: str) -> tuple[int, int] | None:
     return content_start, close
 
 
-def apply_topic_routing_to_trace(section_text: str, routing_lines: list[str]) -> str:
-    cleaned = strip_routing_annotations(section_text)
-    bounds = trace_content_bounds(cleaned)
+def append_routing_to_trace(section_text: str, routing_lines: list[str]) -> str:
+    """Add routing items at the end of a section's Trace, leaving its other lines alone."""
+    bounds = trace_content_bounds(section_text)
     if bounds is None:
-        if not routing_lines:
-            return cleaned
-        block = "\n".join(f"- {line}" for line in routing_lines) + "\n\n"
-        insert_at = 0
-        parts = cleaned.split("</details>", 2)
+        block = "\n".join(routing_lines) + "\n\n"
+        # With no widgets to follow, the block goes right after the section heading.
+        heading, _, _body = section_text.partition("\n")
+        insert_at = len(heading) + 1
+        parts = section_text.split("</details>", 2)
         if len(parts) >= 3:
             prefix = parts[0] + "</details>" + parts[1] + "</details>"
             tail = parts[2]
             match = re.search(r"\n*<br>\s*\n*", tail)
             insert_at = len(prefix) + (match.end() if match else 0)
-        return cleaned[:insert_at] + block + cleaned[insert_at:].lstrip("\n")
+        return section_text[:insert_at].rstrip("\n") + "\n\n" + block + section_text[insert_at:].lstrip("\n")
 
     content_start, content_end = bounds
-    trace_body = cleaned[content_start:content_end].rstrip("\n")
-    if routing_lines:
-        bullets = "\n".join(f"- {line}" for line in routing_lines)
-        new_trace = f"{trace_body}\n{bullets}\n" if trace_body.strip() else f"{bullets}\n"
-    else:
-        new_trace = f"{trace_body}\n" if trace_body else ""
-    return cleaned[:content_start] + new_trace + cleaned[content_end:]
+    trace_body = section_text[content_start:content_end].rstrip("\n")
+    bullets = "\n".join(routing_lines)
+    new_trace = f"{trace_body}\n{bullets}\n" if trace_body.strip() else f"{bullets}\n"
+    return section_text[:content_start] + new_trace + section_text[content_end:]

@@ -1,28 +1,44 @@
-<!-- AI-assisted translation; unreviewed. Source file SHA256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9; section SHA256: 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4. Source anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment. -->
-# Статья XXX-B: Процедура разрешения коллизий прав и восстановительное согласование
+<!-- locale: ru -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99 -->
+<!-- source-title: Article XXX-B: Rights-Collision Procedure and Restorative Alignment -->
+<!-- source-anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
+#### Article XXX-B: Процедура столкновения прав и восстановительное согласование
 <details>
 <summary><strong><span style="color: #2563eb;">Связи</span></strong></summary>
 
-- Основание: Принципы: Глава вторая [§12.1.5 Тест принятия решения при коллизии прав](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Запрет абсолютного приоритета](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), [§20 Интегрированное применение](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Читать вместе с: [Главой двенадцатой §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*Добровольное публичное выражение ответственности*); [Главой четырнадцатой §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (14.000 §7.3)(*Добровольное публичное выражение ответственности (антиконституционное)*).
+- Основополагающие принципы: глава вторая [§12.1.5 Критерий принятия решения при столкновении прав](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Запрет абсолютного перевеса](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) и [§20 Комплексное применение](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Читать вместе с положениями: [глава двенадцатая §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3) (*Добровольное публичное выражение ответственности*); [глава четырнадцатая §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (14.000 §7.3) (*Добровольное публичное выражение ответственности (антиконституционное)*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Восстановительное правосудие](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [Восстановительное правосудие](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
 - [Соразмерность](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Оспоримость](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Оспоримость](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+
 </details>
 
 <br>
 
-*Проще говоря: коллизии прав разрешаются на основании Конституционной записи о коллизии; восстановление предпочтительно, когда уместно, но не заменяет реальную защиту. Правила добровольных публичных извинений установлены в общем случае **Главой двенадцатой** §3.3, а для подтвержденных антиконституционных нарушений — **Главой четырнадцатой** §7.3.*
+*Проще говоря: конфликты прав разрешаются на основе Конституционной записи о столкновении; при уместности предпочтительно восстановление, но оно не должно подменять реальную защиту. Правила добровольных публичных извинений в целом установлены в **главе двенадцатой** §3.3 (*Добровольное публичное выражение ответственности*), а в отношении подтверждённого антиконституционного проступка — в **главе четырнадцатой** §7.3 (*Добровольное публичное выражение ответственности (антиконституционное)*).*
 
-Настоящая Статья устанавливает процедуру коллизии прав и роль восстановительного согласования.
-- **Процедура коллизии прав:** При существенном конфликте прав форумы и органы управления обязаны применять **Главу вторую §12.1.5** (*Тест принятия решения при коллизии прав*), включая [**Принцип наименее ограничительного, ограниченного по времени и подлежащего пересмотру ограничения**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-  - В записи необходимо прямо указать: сталкивающиеся права; отклоненные альтернативы; подход к неопределенности; обоснование наименее ограничительной меры; условия пересмотра/отмены.
-- **Восстановительное согласование:** Если применимо, решение должно соответствовать восстановительным и кооперативным нормам (**Статья XII-B**; *Восстановительное правосудие*, **Глава третья**).
-  - Восстановительные пути не могут подменять необходимую защиту, обоснованное возложение ответственности или соразмерное устранение вреда, если продолжающийся риск, существенный дисбаланс власти или отсутствие согласия затронутых лиц делают такие пути неподходящими.
-- **Добровольное публичное выражение ответственности:** В общем случае регулируется [Главой двенадцатой §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression), а при подтвержденном антиконституционном нарушении — [Главой четырнадцатой §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional), с учетом правил этой Статьи о коллизии прав и восстановительном согласовании.
+Настоящая Статья устанавливает процедуру столкновения прав и место восстановительного согласования:
+
+- **Процедура столкновения прав:** при существенном конфликте прав форумы и руководящие органы должны применять **главу вторую §12.1.5** (*Критерий принятия решения при столкновении прав*), включая [**Принцип наименее ограничительного, ограниченного по времени и подлежащего проверке ограничения**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+  - В записях необходимо прямо указывать:
+    - права, находящиеся в противоречии;
+    - отклонённые альтернативы;
+    - порядок учёта неопределённости;
+    - обоснование наименее ограничительного решения;
+    - основания для проверки или отмены.
+- **Восстановительное согласование:** когда это применимо, решение должно соответствовать восстановительным и кооперативным нормам (**Article XII-B** (*Недопустимость навязывания и согласие при объединении*); *Восстановительное правосудие*, **глава третья**).
+  - Восстановительные процедуры не должны вытеснять необходимую защиту, ответственное установление причастности или соразмерное устранение последствий, если любой из следующих факторов делает такие процедуры неуместными:
+    - сохраняющийся риск;
+    - существенная асимметрия власти;
+    - отсутствие согласия затронутых сторон.
+- **Добровольное публичное выражение ответственности:** в общем случае регулируется [главой двенадцатой §3.3 «Добровольное публичное выражение ответственности»](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression), а при подтверждённом антиконституционном проступке — [главой четырнадцатой §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (*Добровольное публичное выражение ответственности (антиконституционное)*), с соблюдением правил настоящей Статьи о столкновении прав и восстановительном согласовании.
+<a id="article-xxx-c-timely-resolution-and-anti-delay-floor"></a>
