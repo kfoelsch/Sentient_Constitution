@@ -918,7 +918,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.03
     - unilateral operator decrees; or
     - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **Primary assessment:**
     - **Structured sequence:** verify the full sequence is:
@@ -979,7 +979,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.03
     - [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight rules; or
     - informal straw polls that do not set binding stakeholder weights.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
 
     **Primary assessment:**
     - **Weighting rules must be:**
@@ -1042,7 +1042,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.03
     - ordinary meeting minutes; or
     - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
 
     **Primary assessment:** Consistent with [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden), the Stakeholder Rights-Collision Record must identify:
     - **Tension and options:**

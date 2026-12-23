@@ -59,7 +59,7 @@ This file is the constitutional owner of definitions on **sentience and personho
   - **Out of scope:** courtesy titles, prestige rankings, or role-based respect that are not about equal inherent worth.
 <a id="dignity-and-equal-moral-standing-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether treatment, exclusion, or humiliation treats some sentients as worth less without a lawful justification.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether treatment, exclusion, or humiliation treats some sentients as worth less without a lawful justification.
 
     **Primary assessment:** Spot differential treatment, exclusion, or humiliation that is not justified under [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and systemic evaluation requirements.
 <a id="dignity-and-equal-moral-standing-c"></a>
@@ -92,7 +92,7 @@ This file is the constitutional owner of definitions on **sentience and personho
   - **Out of scope:** ordinary calendar time, informal "years of life" talk, or species-bound lifespan averages used outside the Subcore 10-D unified scale. The [**Article VII-A**](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) public-health harm balance is in scope, under the limits in [Subcore 10-D §3.2 Limits on Using LEQU](../subcore_10.040_standing_measurement.md#32-limits-on-using-lequ).
 <a id="lifespan-equivalent-unit-lequ-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether LEQU is applied only as Subcore 10-D's unified scale requires — with contribution and violation kept separate and auditable.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether LEQU is applied only as Subcore 10-D's unified scale requires — with contribution and violation kept separate and auditable.
 
     **Primary assessment:** Apply **only** as implemented consistently with the Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, preserving separate contribution and violation records. Read with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) where magnitude disputes are material.
 <a id="lifespan-equivalent-unit-lequ-c"></a>
@@ -130,7 +130,7 @@ This file is the constitutional owner of definitions on **sentience and personho
   - **Out of scope:** pretty scenery, raw-material stockpiles, or private land title alone — when no life-supporting continuity interest is at stake. This recognition does not make the system a sentient or a Chapter Four rights-holder.
 <a id="natural-systems-standing-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
 
     **Primary assessment:** Align with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Harm](harm_and_proportionality.md#defa15-harm), and [Risk](safety_resilience_emergency.md#defc-s65-risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition. [Chapter Seventeen §3.4 Environment Forums](../core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) states the Environment-forum filing floor; **CF-16.415** — Routing operations, transfer, questions for ruling, and representative treatment, recusal, and publication rules must implement, not narrow, that floor.
 <a id="natural-systems-standing-c"></a>
@@ -185,7 +185,7 @@ This file is the constitutional owner of definitions on **sentience and personho
     - everyday, philosophical, or religious uses of the word "personhood" that are not about constitutional standing.
 <a id="personhood-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether each sentient is treated as the holder of its own rights — or handled as property, a resource, or a tool of others.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether each sentient is treated as the holder of its own rights — or handled as property, a resource, or a tool of others.
 
     **Primary assessment:** Look for:
     - treatment of a sentient as owned, transferable, or disposable;
@@ -396,7 +396,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       those belong under [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) or under [Sentient](sentience_and_personhood.md#defp17-sentient) and the Chapter Four Rights-Floor, which include this floor rather than replace it.
 <a id="animal-life-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the [Cruelty](harm_and_proportionality.md#defa13-cruelty) / welfare floor has real effect — not whether a taxonomy label alone decides treatment.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the [Cruelty](harm_and_proportionality.md#defa13-cruelty) / welfare floor has real effect — not whether a taxonomy label alone decides treatment.
 
     **Primary assessment:** Judge by real [Cruelty](harm_and_proportionality.md#defa13-cruelty) and welfare effects — not by species labels, category names, or other formal taxonomy alone.
     - [Substrate-agnostic](sentience_and_personhood.md#substrate-class) scope is governed by [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) where welfare-like harm or [Cruelty](harm_and_proportionality.md#defa13-cruelty) is materially implicated.
@@ -479,7 +479,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - frivolous or indicator-empty filings declined at intake under the [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) filing-integrity opening gate — declining those filings does not create a withholding determination.
 <a id="contested-sentient-life-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether material uncertainty about sentience triggers:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether material uncertainty about sentience triggers:
     - default inclusion; and
     - reviewable adjudication —
     not withholding.
@@ -602,7 +602,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       that belongs under [Sentient](sentience_and_personhood.md#defp17-sentient) and the Chapter Four Rights-Floor, which include this floor rather than replace it.
 <a id="elevated-communicative-life-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether strong communicative or cognitive indicators trigger real habitat and environmental-health priority — not whether a species label alone decides treatment.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether strong communicative or cognitive indicators trigger real habitat and environmental-health priority — not whether a species label alone decides treatment.
 
     **Primary assessment:** Judge by real communicative, cognitive, and habitat / environmental-health effects — not by species labels, category names, or other formal taxonomy alone.
     - [Substrate-agnostic](sentience_and_personhood.md#substrate-class) scope is governed by [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
@@ -677,7 +677,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - ordinary scope limits that are not based on [Substrate Class](sentience_and_personhood.md#substrate-class).
 <a id="sentience-non-exclusion-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether recognition or Rights-Floor application is denied or narrowed because of [Substrate Class](sentience_and_personhood.md#substrate-class).
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether recognition or Rights-Floor application is denied or narrowed because of [Substrate Class](sentience_and_personhood.md#substrate-class).
 
     **Primary assessment:** Must not exclude based on [Substrate Class](sentience_and_personhood.md#substrate-class), consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) and [Constitutional Community](community_and_fairness.md#defp-i2-constitutional-community). Where status is materially disputed or contested, apply [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) and the **Article VI-B** (*Sentience-Status Adjudication Floor*) Rights-Floor adjudication right. Test that the rule is not narrowed through:
     - adopter-jurisdiction framing;
@@ -767,7 +767,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - frivolous or indicator-empty filings declined at intake under the filing-integrity opening gate — declining those filings does not create a withholding determination.
 <a id="sentience-status-adjudication-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether disputed or contested status triggers timely, impartial, reviewable adjudication with default inclusion under uncertainty.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether disputed or contested status triggers timely, impartial, reviewable adjudication with default inclusion under uncertainty.
 
     **Primary assessment:** Test whether each of the following holds.
     - Test whether:
@@ -864,7 +864,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - appointments schedules, filing-form libraries, or sequencing manuals except insofar as adopted implementation text instantiates this Sentience-Status Adjudication Record.
 <a id="sentience-status-adjudication-record-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the status file is complete enough to contest, reopen, and reverse wrongful narrowing.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the status file is complete enough to contest, reopen, and reverse wrongful narrowing.
 
     **Primary assessment:** Check that the Sentience-Status Adjudication Record:
     1. identifies the subject and the status posture clearly enough for independent review;
@@ -954,7 +954,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       demonstrated ability scales rights-exercise; it does not decide who counts as a sentient.
 <a id="sentient-composite-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether recognition of sentience rests on reviewable indicators under uncertainty — not on:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether recognition of sentience rests on reviewable indicators under uncertainty — not on:
     - [Substrate Class](sentience_and_personhood.md#substrate-class) stereotypes; or
     - convenience labels.
 
@@ -1038,7 +1038,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - marketed or claimed capability labels that are not Substrate Class traits; or
     - ordinary role or safety qualifications that do not use Substrate Class as an exclusion basis.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether a label or rule is tracking real Substrate Class traits — and whether those traits are being used to decide recognition or Rights-Floor protection.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether a label or rule is tracking real Substrate Class traits — and whether those traits are being used to decide recognition or Rights-Floor protection.
 
     **Primary assessment:** Identify whether the operative distinction turns on origin, substrate, architecture, embodiment, or a comparable category. Where recognition or Rights-Floor application turns on Substrate Class, apply [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). Where Protected Characteristics analysis is also implicated, read with [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics).
 - **What must hold**

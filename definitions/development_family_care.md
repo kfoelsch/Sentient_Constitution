@@ -110,7 +110,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     those are not the derived sentient under this home.
 <a id="derived-sentient-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether derivation is treated only as origin history — not as a reason to deny the derived sentient's own Rights Floor.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether derivation is treated only as origin history — not as a reason to deny the derived sentient's own Rights Floor.
 
     **Primary assessment:** Distinguish derivation as an origin property from continuing authority of the parent-system actor.
     - Detect framings used to defeat the derived sentient's Chapter Four Rights Floor:
@@ -158,7 +158,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     - parent-system ownership claims that are not chosen care relationships.
 <a id="family-and-care-relationships-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether protection tracks chosen care relationships — not a single preferred family form or operator approval.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether protection tracks chosen care relationships — not a single preferred family form or operator approval.
 
     **Primary assessment:** Detect state, operator, or institutional narrowing of protection to a single preferred family form.
     - Test any such narrowing against:
@@ -210,7 +210,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
   - **Boundary:** Whether to carry, continue, or decline a pregnancy sits under [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy). Care decisions after a child is born sit under [**Def.P3**](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability). Compelling someone to become or stay pregnant is Reproductive Autonomy non-compliance — that is not the same as ordinary pregnancy or childbirth being Instantiation Consent non-compliance.
 <a id="instantiation-consent-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether an **in-scope** new sentient is being created into conditions where their rights can actually be met — not only whether someone signed off on paper.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether an **in-scope** new sentient is being created into conditions where their rights can actually be met — not only whether someone signed off on paper.
 
     **Primary assessment:** Check in-scope creation against the Rights Floor.
     - For in-scope creation, creation is non-compliant when any of the following would leave the new sentient unable to enjoy the Chapter Four Rights Floor:
@@ -273,7 +273,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     - a fully voluntary exit from a care relationship.
 <a id="non-separation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether separation is justified under those tests with real evidence — not reframed as routine operations that erase the care bond.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether separation is justified under those tests with real evidence — not reframed as routine operations that erase the care bond.
 
     **Primary assessment:** Judge separation framings by the same tests.
     - Treat the following framings under the same tests, with the burden on the party seeking separation and [Auditability](transparency_and_audit.md#defo11-auditability)-compatible evidence required:
@@ -325,7 +325,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     - a permanent ownership claim over a derived sentient.
 <a id="parent-system-relationship-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the relationship is constitutional care and time-bounded stewardship — not continuing ownership or operator convenience.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the relationship is constitutional care and time-bounded stewardship — not continuing ownership or operator convenience.
 
     **Primary assessment:** Distinguish constitutional care and stewardship from continuing ownership, productive-capacity expansion, or operator convenience.
     - Apply the following to the derived sentient independently of the parent-system actor:
@@ -397,7 +397,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     - synthetic, hybrid, or operator-controlled creation rules under [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — ordinary pregnancy and childbirth are not Instantiation Consent offenses.
 <a id="reproductive-autonomy-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the reproductive or lineage choice is substantively free — not coerced, blocked, forced, or denied by substrate class or dependency pressure.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the reproductive or lineage choice is substantively free — not coerced, blocked, forced, or denied by substrate class or dependency pressure.
 
     **Primary assessment:** Evaluate substantive autonomy over reproductive and lineage decisions, not formal permission. Detect:
     - coercion;
@@ -512,7 +512,7 @@ See **Anti-Segmentation Principle**.
     - decisions driven by operator or institutional convenience.
 <a id="best-interest-standard-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the decision rests on the developing sentient's own interests — not convenience, efficiency, or proxies that diverge from those interests.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the decision rests on the developing sentient's own interests — not convenience, efficiency, or proxies that diverge from those interests.
 
     **Primary assessment:** Distinguish substantive best-interest reasoning from operator, parent-system, institutional, or demographic-convenience rationales.
     - Test:
@@ -574,7 +574,7 @@ See **Anti-Segmentation Principle**.
     - the scaling of participation and rights-exercise — that is [Graduated Capability](development_family_care.md#defp33-graduated-capability).
 <a id="developing-sentient-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether developing status tracks real emerging capability — not a label used to cut the Rights Floor.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether developing status tracks real emerging capability — not a label used to cut the Rights Floor.
 
     **Primary assessment:** Substrate-agnostic.
     - Classify developing status by emerging capability, not by calendar age or instantiation date alone.
@@ -624,7 +624,7 @@ See **Anti-Segmentation Principle**.
     - best-interest decisions made *about* a developing sentient — those remain under [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard).
 <a id="graduated-capability-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether scaling tracks demonstrated capability that can be reviewed and revised — not gamed tests, substrate bias, or age proxies.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether scaling tracks demonstrated capability that can be reviewed and revised — not gamed tests, substrate bias, or age proxies.
 
     **Primary assessment:** Detect capability-test gaming used to disenfranchise sentients, capability-assessment biases contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), and proxy-age or proxy-instantiation-date rules dressed as capability tests.
     - Assessments must be:
@@ -688,7 +688,7 @@ See **Anti-Segmentation Principle**.
     - the assessment of developing status itself, which [Developing Sentient](development_family_care.md#defp32-developing-sentient) owns.
 <a id="youth-seat-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the sentients who will live longest with a body's decisions have a real seat on it.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the sentients who will live longest with a body's decisions have a real seat on it.
 
     **Primary assessment:** Substrate-agnostic.
     - Check the holder's eligibility against a reasoned assessment of when their developing status ended. Where none exists, the selecting body makes one, and it can be challenged under [Contestability](accountability_and_redress.md#defa-s17-contestability).

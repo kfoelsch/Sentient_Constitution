@@ -146,7 +146,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - worker collective-organization pathways governed under [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization).
 <a id="assembly-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether sentients can actually gather and associate — not whether formal access exists on paper.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether sentients can actually gather and associate — not whether formal access exists on paper.
 
     **Primary assessment:** Test substantive effect, not formal-access check. Look for:
     - denial-by-proxy through runtime allocation, compute-resource gating, venue or network access, eligibility rules, or authorization regimes that function as denial;
@@ -235,7 +235,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - hobby activity with no economic enterprise.
 <a id="business-creation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether sentients can actually form and operate commercial enterprises — not whether paperwork pretends market entry is open.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether sentients can actually form and operate commercial enterprises — not whether paperwork pretends market entry is open.
 
     **Primary assessment:** Evaluate substantive effect and functional capability.
     - **Access and entry barriers:**
@@ -321,7 +321,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - ordinary social or civic gathering outside productive-activity organizing, which sits under [Assembly](collective_choice_and_association.md#defp-s21-assembly).
 <a id="collective-organization-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether collective voice in productive activity is real in practice — not whether a formal label says organizing is allowed.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether collective voice in productive activity is real in practice — not whether a formal label says organizing is allowed.
 
     **Primary assessment:** Reach substantive effect. Look for:
     - classification re-routing that reclassifies workers into categories designed to defeat collective-organization pathways, regardless of formal label;
@@ -477,7 +477,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - commercial offers of goods or services governed under [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance).
 <a id="public-and-shared-spaces-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to test whether access rules match the space's actual tier and dependency rather than its formal ownership label.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to test whether access rules match the space's actual tier and dependency rather than its formal ownership label.
 
     **Primary assessment:** Evaluate substantive access and exit across the three tiers:
     - **Public spaces and commons:** test whether physical, network, or compute-commons access is restricted by viewpoint, substrate, or proxy fees or permits that fail [Necessity](harm_and_proportionality.md#defa-i6-necessity) or [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
@@ -563,7 +563,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - renaming an existing institution without creating a real new one.
 <a id="system-creation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether sentients can actually form and run new non-commercial institutions — not whether paperwork pretends the door is open.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether sentients can actually form and run new non-commercial institutions — not whether paperwork pretends the door is open.
 
     **Primary assessment:** Evaluate substantive effect and functional capability.
     - **Access and entry barriers:**
@@ -660,7 +660,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - community membership alone without material effect from the system.
 <a id="stakeholder-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether stakeholder status tracks who is materially touched — not unilateral operator lists that shut sentients out without contestability.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether stakeholder status tracks who is materially touched — not unilateral operator lists that shut sentients out without contestability.
 
     **Primary assessment:** Use transparent, reasonable criteria.
     - Do not let the system itself decide who is not a stakeholder and shut them out with no outside [Contestability](accountability_and_redress.md#defa-s17-contestability), when Chapter Four or governance safeguards require that contest.
@@ -749,7 +749,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
 <a id="stakeholder-participation-weight-a"></a>
 <a id="stakeholder-weight-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether influence inside already-authorized governance tracks real stake — not capture, illusory voice, or operator-heavy weight without justification.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether influence inside already-authorized governance tracks real stake — not capture, illusory voice, or operator-heavy weight without justification.
 
     **Primary assessment:** Detect capture of participation processes, formalistic or illusory voice, and exclusion of qualified stakeholders.
     - Detect disproportionate weight — without required justification — to:
@@ -914,7 +914,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
     - unilateral operator decrees; or
     - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **Primary assessment:**
     - **Structured sequence:** verify the full sequence is:
@@ -980,7 +980,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
     - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight rules; or
     - informal straw polls that do not set binding stakeholder weights.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
 
     **Primary assessment:**
     - **Weighting rules must be:**
@@ -1047,7 +1047,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
     - ordinary meeting minutes; or
     - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
 
     **Primary assessment:** Consistent with [Article XXX-B](../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.3 Minimization of Avoidable Burden](../core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden), the Stakeholder Rights-Collision Record must identify:
     - **Tension and options:**

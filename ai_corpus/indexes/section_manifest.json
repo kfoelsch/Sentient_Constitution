@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T14:49:08+00:00",
+  "generated_at": "2026-12-23T14:51:20+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3043,14 +3043,14 @@
       ]
     },
     "definitions/apex_participation_leg.md": {
-      "total_lines": 198,
+      "total_lines": 201,
       "sections": [
-        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":198,"anchor":"#subcore-3-h-participation-tetrad-leg"},
+        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-3-h-participation-tetrad-leg"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":61,"anchor":null},
         {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":62,"line_end":86,"anchor":null},
         {"header":"Def.P^ Participation: Head Definition","level":3,"line_start":87,"line_end":140,"anchor":"#participation-head-definition"},
         {"header":"Tetrad Leg Decomposition","level":3,"line_start":141,"line_end":163,"anchor":"#participation-leg-decomposition"},
-        {"header":"Measuring Participation","level":3,"line_start":164,"line_end":198,"anchor":"#measuring-participation"}
+        {"header":"Measuring Participation","level":3,"line_start":164,"line_end":201,"anchor":"#measuring-participation"}
       ]
     },
     "definitions/apex_timeliness_leg.md": {
