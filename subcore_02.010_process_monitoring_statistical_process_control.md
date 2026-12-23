@@ -196,7 +196,7 @@ Where [Subcore 2-B §4 Mandatory and Discretionary Triggers](subcore_02.020_root
 
 Each reading leads to one of these responses:
 
-- **Ordinary variation:** results within the control limits, with no signal, need no action on their own. Reacting to each as if it were a signal makes the process worse.
+- **Ordinary variation:** results within the control limits, with no signal, need no change to the process on their own. Reacting to each as if it were a signal makes the process worse.
 - **Special-cause signal:** the Operating Party investigates, finds the cause, fixes it, and publishes the cause and fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle, or sooner where the institution's own section or the harm requires.
 - **In control but out of tolerance:** the process is steady, but it causes too much harm or too many failures. Nothing went wrong in any one period: the way the process is staffed, funded, designed, or run produces the result. The fix goes to the Operating Party's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 
@@ -221,7 +221,7 @@ The forum finds where the problem lies, whether in staffing, funding, methods, c
 
 <br>
 
-*In plain terms: count honestly, compare like with like, and never let a chart stand in for a reviewer's judgment or a required review.*
+*In plain terms: count honestly, compare like with like, and never let a chart stand in for a reviewer's judgment, a required review, or care for the one who was harmed.*
 
 **How to count:** every measure under this Subcore must:
 
@@ -235,6 +235,7 @@ The forum finds where the problem lies, whether in staffing, funding, methods, c
 - **What a reading proves:**
   - **A signal is not a violation:** a statistical signal proves no violation by anyone. Whether a violation occurred is for a forum.
   - **Stable is not acceptable:** a process in control can still cause unacceptable harm. Sustained harm is examined even within the control limits.
+  - **A steady process does not answer the one harmed:** a result within the limits may be a reason not to change the process. It is never a reason to refuse, delay, or reduce care, an explanation, or remedy for a sentient the process harmed.
   - **No blame or ranking of individuals:** no measure under this Subcore is used to rank, reward, or blame individual staff. Individual accountability runs through its own procedures.
 - **Thin data and required reviews:**
   - **Thin data:** where results are too few or too inconsistent for a finding, the Operating Party says so and examines individual cases and near misses directly. Until it has enough data of its own, it may read its figures against comparable processes elsewhere.

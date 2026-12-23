@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T15:36:46+00:00",
+  "generated_at": "2026-12-23T16:32:56+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1028,17 +1028,17 @@
       ]
     },
     "subcore_02.010_process_monitoring_statistical_process_control.md": {
-      "total_lines": 271,
+      "total_lines": 272,
       "sections": [
-        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":271,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
+        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":272,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":48,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Variation Is Watched","level":3,"line_start":49,"line_end":75,"anchor":"#2-why-variation-is-watched"},
         {"header":"3. Measuring a Process's Risk","level":3,"line_start":76,"line_end":104,"anchor":"#3-measuring-a-processs-risk"},
         {"header":"4. Monitoring Class","level":3,"line_start":105,"line_end":129,"anchor":"#4-monitoring-class"},
         {"header":"5. What Each Class Requires","level":3,"line_start":130,"line_end":181,"anchor":"#5-what-each-class-requires"},
         {"header":"6. Reading the Measures","level":3,"line_start":182,"line_end":212,"anchor":"#6-reading-the-measures"},
-        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":213,"line_end":247,"anchor":"#7-comparable-measures-and-guardrails"},
-        {"header":"8. Learning and Competence","level":3,"line_start":248,"line_end":271,"anchor":"#8-learning-and-competence"}
+        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":213,"line_end":248,"anchor":"#7-comparable-measures-and-guardrails"},
+        {"header":"8. Learning and Competence","level":3,"line_start":249,"line_end":272,"anchor":"#8-learning-and-competence"}
       ]
     },
     "subcore_02.020_root_cause_analysis_and_corrective_action.md": {
