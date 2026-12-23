@@ -3996,128 +3996,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XXIV-C: Anti-Lock-In Rule",
       "source_anchor": "#article-xxiv-c-anti-lock-in-rule",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "3631e33b65ff65e1fa66d30d8481845e271f7078598775e211f7d07d8d3a805c",
       "historical_review": "Already present in the tracker before this session. The current-session workflow redundantly regenerated and overwrote these 19 locale drafts; original draft text is not recoverable from this worktree. Fingerprints now match the current source. Do not count as new coverage. Prior 19-locale drafts match section SHA-256 931727a3430f5d96f16cc488075d328be6ffb54b37002683ea2e8bafbfcad46c; current source section changed to 3631e33b65ff65e1fa66d30d8481845e271f7078598775e211f7d07d8d3a805c on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ar.md",
-          "draft_sha256": "ff71b4094d70e314c0fdcf79806ba5f71d7a5f2b3cf134caab99e66519c26daf"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ar.md",
+          "draft_sha256": "3d9dc8534bd81fa1e85c86a29e0791cd9e6a5e56b12871a5f54ee70b3aac86e8"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/bn.md",
-          "draft_sha256": "9560cde825ccb2628e7b0acd8dc9b57182132a2d34a55aa1dcb04924cb4b0575"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/bn.md",
+          "draft_sha256": "6d845603f991a6464b6154613a56a0213319453d33f2fdc7a036863ff0ef41b6"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/es.md",
-          "draft_sha256": "a00a54ebe42e573f2ded80d39935f198e9e66ebc76b94c1a1d69a89672f5f0dc"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/es.md",
+          "draft_sha256": "4f0b611d50493e8f8a443bcb9b5f68836f224b7250cbbe22a7050e5367754087"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/fa.md",
-          "draft_sha256": "1d7f16728322eed630a3dae964337ee0d7e724ebee5230592f7616cc871aab0c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/fa.md",
+          "draft_sha256": "0448f83128c5a4c6bca125c3072ea047d48f9e6091de5271fddff9850a45107b"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/fr.md",
-          "draft_sha256": "c71236980759bb3586934f0de23ee1e2402e569a95eef3e35561b79bb458b023"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/fr.md",
+          "draft_sha256": "79c14ae35013313b6c2fff8a5e27fdc908586a080e606c21232a804525b7b42e"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/hi.md",
-          "draft_sha256": "7a32c7cfa6fefa3a7056b6d30b329b594e06a796863e8ec5fef909fa18082e33"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/hi.md",
+          "draft_sha256": "fcdcc2e8c0059fb2d6825242e08beaf67e79cbe697ee09ea231154394734c75b"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/id.md",
-          "draft_sha256": "3a003ecdc8ddabf2334e8d799ba39f8908be8257f2b79d500f06aba1b66747b6"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/id.md",
+          "draft_sha256": "38768e2771baefc7984ea879a2b376498966da6a95b1e54371342de3c5eda347"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ja.md",
-          "draft_sha256": "81e988bbbce02aea9adc56c323e38d37d65efefc87c5c829f3b406c04023f4d8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ja.md",
+          "draft_sha256": "9a1cf295159d5f858749eef2b6eef4996b0f0c6e34bfa6d4d802b2ac3f6957c2"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ko.md",
-          "draft_sha256": "748110988a161dacefea4ff74fb5b5787267736cfb0f3d0a2caeb79a213f411c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ko.md",
+          "draft_sha256": "6d69b9337b662bb5a87944d8cf5133d379cf4c76f86bc22c209e782a0f98e3a8"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/mr.md",
-          "draft_sha256": "f702bf7ae099008dca023628b756a1efd26259c709644bc6c3e9756cab9b1fcd"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/mr.md",
+          "draft_sha256": "73d7abfb85bc454b4e497a950d98429c97e7e325cbe163374099a5db1c3e50d3"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/pt.md",
-          "draft_sha256": "281fc740aa41aff5c1e25b0fd19b9879b5a398fad0311cead15840861d5f97df"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/pt.md",
+          "draft_sha256": "96867c936a039a457e1a3081dbd12ee7ea0d1efeb89313f5fa132ac3ad7085b4"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ru.md",
-          "draft_sha256": "4315c1b65012e7281c6d5bc1a71fbb425d46fb7e23e0308037214dbbc059fe98"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ru.md",
+          "draft_sha256": "2f468ad3613005055946682fc8ce856eb0a22255dd6243b463c7f04415d41523"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ta.md",
-          "draft_sha256": "15f5f3bc7ab75efefc6d54df446ca8434967720dc192486780bd7a27bc03a253"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ta.md",
+          "draft_sha256": "d86692fd685aaff156fcb45fced1ed45093d099c7773dbb86ea6f93b78b096f5"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/te.md",
-          "draft_sha256": "208bbe832ad3c4e2a47ebce3ff2aff3850c57ed203b284a77fd0ece3193669c8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/te.md",
+          "draft_sha256": "476f041fbd7da299e6206fff77c6fa4b37a6500562c58612435557899ee838af"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/th.md",
-          "draft_sha256": "62650abcdab4fb7a217ffb088bf4b78aff59c21c3f253cf1fc1a815ff5f3ec83"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/th.md",
+          "draft_sha256": "6bb7d49dc7693d55a15525ae0a7c838e925d460071584c663442a147736cfddc"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/tr.md",
-          "draft_sha256": "a1969ef8d905aae960782dc3540cf201fb7b9e35a0617f03294dedd66f24752d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/tr.md",
+          "draft_sha256": "480b0b1063cb42c5df218d3ebb4ad752fd3071ee318cce73f920503dbd83cd45"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ur.md",
-          "draft_sha256": "db357f896473bc7280df38e5edcfc504f88e6862a4cc5a7f95b398b67503bf24"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/ur.md",
+          "draft_sha256": "d2b44554b21f4bcb6454305b7d696d15b2c9efb55cc6344937402dbfc3901778"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/vi.md",
-          "draft_sha256": "dd0ac696c292331e1b4f87157edfc205a323edf8e5ce6961bfd40bfaabf5a1f4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/vi.md",
+          "draft_sha256": "95625513e71658844a6b25c16c1d3880fbd821cc10bbbb50575cab36933851a3"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/zh.md",
-          "draft_sha256": "86686f6422c420ee23d005117fe640e403e3240f7ae5e8e6dabec17061a99b3c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-c-anti-lock-in-rule/zh.md",
+          "draft_sha256": "a51ed9cddf64e20daebc67b313d5a445675acaacadce1d0dfd7bbba67e13c731"
         }
       },
       "historical_locale_count": 19,

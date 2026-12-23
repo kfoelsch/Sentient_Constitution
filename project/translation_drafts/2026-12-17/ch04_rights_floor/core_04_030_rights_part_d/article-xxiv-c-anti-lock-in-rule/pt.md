@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 931727a3430f5d96f16cc488075d328be6ffb54b37002683ea2e8bafbfcad46c -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 3631e33b65ff65e1fa66d30d8481845e271f7078598775e211f7d07d8d3a805c -->
 <!-- source-title: Article XXIV-C: Anti-Lock-In Rule -->
 <!-- source-anchor: #article-xxiv-c-anti-lock-in-rule -->
 <!-- translation-status: AI-assisted, unreviewed -->

@@ -40,7 +40,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXII-A: Info-Sphere Plurality and Anti-Monopoly](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) | 19/19 | drafted_unreviewed |
 | [Article XXIV-A: Portability Rights](core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) | 19/19 | drafted_unreviewed |
 | [Article XXIV-B: Reciprocal Interoperability Boundaries](core_04.030_rights_part_d.md#article-xxiv-b-reciprocal-interoperability-boundaries) | 19/19 | drafted_unreviewed |
-| [Article XXIV-C: Anti-Lock-In Rule](core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) | 0/19 | refresh_needed |
+| [Article XXIV-C: Anti-Lock-In Rule](core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) | 19/19 | drafted_unreviewed |
 | [Article XXI-B: Auditability, Challenge, and Reversibility Preference](core_04.030_rights_part_d.md#article-xxi-b-auditability-challenge-and-reversibility-preference) | 0/19 | refresh_needed |
 | [Article IV-C: Lifelong and Adaptive Learning and Contestability](core_04.000_rights_part_a.md#article-iv-c-lifelong-and-adaptive-learning-and-contestability) | 0/19 | refresh_needed |
 | [Article XXIV-D: Open Formats and Standards](core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) | 0/19 | refresh_needed |
