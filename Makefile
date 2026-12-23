@@ -927,6 +927,7 @@ regression:
 		sentience-status-adjudication-record-validate \
 		sentience-status-adjudication-record-validate-test \
 		chapter-number-audit \
+		chapter-number-audit-test \
 		section-label-anchor-audit \
 		section-label-anchor-audit-test \
 		section-cite-name-audit \

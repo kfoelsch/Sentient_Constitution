@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -22,9 +23,21 @@ def main() -> int:
         for key in (row.get("original_file"), row.get("destination_file"), row.get("pre_consolidation_original_file")):
             if key:
                 by_source.setdefault(key, []).append(row)
-    assert len(rows) == 164
+    # Every numbered file on disk has a registry row, so a new file cannot be missed.
+    numbered = {
+        path.relative_to(root).as_posix()
+        for pattern in ("core_*.md", "subcore_*.md", "corpus_*/c*_*.md")
+        for path in root.glob(pattern)
+        if re.match(r"[a-z]+_\d", path.name)
+    }
+    assert numbered, "no numbered files found"
+    unregistered = numbered - {row["destination_file"] for row in rows}
+    assert not unregistered, f"numbered files missing from the registry: {sorted(unregistered)}"
     assert len({row["machine_id"] for row in rows}) == len(rows)
-    assert len({row["destination_file"] for row in rows}) == len(rows)
+    # The retired definition bands all point to the Chapter Three home, so only they may share a file.
+    own_file = [row["destination_file"] for row in rows if not row.get("definition_band")]
+    assert len(set(own_file)) == len(own_file)
+    assert all((root / topic).is_file() for row in rows for topic in row.get("topic_files", []))
     assert all(row.get("destination_file") for row in rows)
     assert all((root / row["destination_file"]).is_file() for row in rows)
 
@@ -174,12 +187,25 @@ def main() -> int:
     assert "CI-16.205" not in cleaned_routes
     assert "Ordinary downstream reference" in cleaned_routes
 
-    sync_report = subprocess.check_output(
-        [sys.executable, str(root / "tools/router_bidirectional_sync.py"), "--root", str(root)],
-        cwd=root,
-        text=True,
-    )
-    assert "Dry run: 0 files would change." in sync_report, sync_report
+    # The maintained routing lines follow the current house style, not the sync tool's old layout,
+    # so check the routes themselves, then check on a copy that a second sync changes nothing.
+    route_report = subprocess.run(
+        [sys.executable, str(root / "tools/router_bidirectional_audit.py"), "--root", str(root)],
+        cwd=root, text=True, capture_output=True, check=True,
+    ).stdout
+    assert "- `PASS`" in route_report, route_report
+
+    with tempfile.TemporaryDirectory(prefix="router-sync-test-") as temp_name:
+        temp_root = Path(temp_name)
+        for folder in (path for path in root.glob("corpus_*") if path.is_dir()):
+            shutil.copytree(folder, temp_root / folder.name)
+        (temp_root / "tools/architecture").mkdir(parents=True)
+        shutil.copy2(root / "tools/architecture/chapter_numbers.json",
+                     temp_root / "tools/architecture/chapter_numbers.json")
+        sync = [sys.executable, str(root / "tools/router_bidirectional_sync.py"), "--root", str(temp_root)]
+        subprocess.run([*sync, "--write"], cwd=root, check=True, capture_output=True)
+        sync_report = subprocess.check_output(sync, cwd=root, text=True)
+        assert "Dry run: 0 files would change." in sync_report, sync_report
 
     # Exercise the real finalizer in an isolated fixture. Historically its
     # restoration branch was nested under the historical-text guard, leaving
