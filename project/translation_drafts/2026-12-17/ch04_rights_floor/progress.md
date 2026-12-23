@@ -35,7 +35,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XIX-A: Lifecycle Governance and Environment Separation](core_04.030_rights_part_d.md#article-xix-a-lifecycle-governance-and-environment-separation) | 19/19 | drafted_unreviewed |
 | [Article XIX-B: Progressive Deployment and Reversibility](core_04.030_rights_part_d.md#article-xix-b-progressive-deployment-and-reversibility) | 19/19 | drafted_unreviewed |
 | [Article XIX-C: Misclassification and Evasion Consequences](core_04.030_rights_part_d.md#article-xix-c-misclassification-and-evasion-consequences) | 0/19 | refresh_needed |
-| [Article XX-A: Proportional Comprehensibility Right](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) | 0/19 | refresh_needed |
+| [Article XX-A: Proportional Comprehensibility Right](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) | 19/19 | drafted_unreviewed |
 | [Article XX-B: Complexity Audit and Modularity Requirements](core_04.030_rights_part_d.md#article-xx-b-complexity-audit-and-modularity-requirements) | 0/19 | refresh_needed |
 | [Article XXII-A: Info-Sphere Plurality and Anti-Monopoly](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) | 19/19 | drafted_unreviewed |
 | [Article XXIV-A: Portability Rights](core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) | 19/19 | drafted_unreviewed |

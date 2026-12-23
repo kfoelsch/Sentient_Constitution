@@ -3467,128 +3467,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XX-A: Proportional Comprehensibility Right",
       "source_anchor": "#article-xx-a-proportional-comprehensibility-right",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "6a80ed4b3c1827c6b2b94bf2fecbbe94a0447b0782bbdd9379aa431d549fb49a",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XX-A. Fresh work. Prior 19-locale drafts match section SHA-256 9f97d5ce375e420e51b26adfa76bf5b74bcf9e270d0d9917048b075a42509691; current source section changed to 6a80ed4b3c1827c6b2b94bf2fecbbe94a0447b0782bbdd9379aa431d549fb49a on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ar.md",
-          "draft_sha256": "0ca314ec82349d4884be991da76437fa81b9d9f397967eda76f433005f173e06"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ar.md",
+          "draft_sha256": "e7257da1a8b7db924c94ef043e3b79f28b01b1a386d464f42714283416d19379"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/bn.md",
-          "draft_sha256": "7247b0741bc937b18f5a823079d00686cc47a905d4896e254f3e61a8264032f0"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/bn.md",
+          "draft_sha256": "4439822f7f742b53db886a3ca65290883e2af31c875bb4a776e084065a027e86"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/es.md",
-          "draft_sha256": "f2776513f0ed9dd6374aad1943fb06c6b205c8710f88dc977fd8d40daac5f741"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/es.md",
+          "draft_sha256": "6e9acec282f80596fb935d2d790db820aee525e5586bae997e2fa7c9f5dc0ad6"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/fa.md",
-          "draft_sha256": "cf9926ae87b23a21e324404ee4f83c59e9fec2b4da9af278a5b447f6941873f0"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/fa.md",
+          "draft_sha256": "0eee4a81877c4d060018828a4ee1618749cc1ed9d991d4970932f5949baa3f72"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/fr.md",
-          "draft_sha256": "5e1b985e5ae91efdda198860fd1533cff6f5fb632c7ed66f0e4740ff11ac3e42"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/fr.md",
+          "draft_sha256": "3dd5c9ebac1bf2454a06cd8874026b243d5648048053b22feedaaec192b800a4"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/hi.md",
-          "draft_sha256": "f7389f6f93c669d462cd91f8edcdc08e5d810cbd97ba0e3ff656ebb1aef3bd13"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/hi.md",
+          "draft_sha256": "17464ccb5cc5dbd670024e2ff992b16d9edf0d1a8d9e2862a01f899eda36bc9c"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/id.md",
-          "draft_sha256": "417f45456d7741cb0655bac50c53dc276d6c6c0ca9578ae678e68ec1bb9c9f3d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/id.md",
+          "draft_sha256": "b8bb5f87345e17c31f9994a067d3973feb75b3761455c24fb8b627f305128407"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ja.md",
-          "draft_sha256": "8fdbbdd868473ace421dd9299221d4bb4a92ea8c525c36236386f677bfaa7307"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ja.md",
+          "draft_sha256": "7543c465dadaf782bedd3b628925f8d1c86b4975999608c058bf809897e9cdd8"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ko.md",
-          "draft_sha256": "eb757c8290141a5709fed2c2f0d3d08935712eb9bac6b570c8ece2db7e20b02a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ko.md",
+          "draft_sha256": "11d7e65dfc6a67099d73d3e2fe25ba97a43c66a8289499dde87edce84df228ca"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/mr.md",
-          "draft_sha256": "2d078d16b06302ea4264e4e0215f5c8d58830d7b55f1c130bbab8ff03ba58337"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/mr.md",
+          "draft_sha256": "3075ae74dced259a3b8ec58510375d33bf58506fd19caebaad13f393ffa8ea5f"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/pt.md",
-          "draft_sha256": "350cc4a47d075382756e62084bc83b091c2fba38bc8eefe393e04e5d19f72903"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/pt.md",
+          "draft_sha256": "f84047d973fbf0eff56357cdb1946feb07347201aac7e4ffe4b9cf8f1821a89f"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ru.md",
-          "draft_sha256": "98302731962f2c655826164ff0d796b21b0150bea8815d2175fa207a275753a9"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ru.md",
+          "draft_sha256": "e030b8263e0c405dda0d6584c43d3776d0dce5920ada35515d0600649a2ab09b"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ta.md",
-          "draft_sha256": "816da8f2b280a24cf55d6af6846a414329760918b58fb6467359524cf923e3cf"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ta.md",
+          "draft_sha256": "634109755ebfd069e4120ffc6baabe7446d03a706bbc3b044f80d1697e2d15f3"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/te.md",
-          "draft_sha256": "865bd3906ac69276641c56e354411862aed5c0124291e6d6e129882361cee6c6"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/te.md",
+          "draft_sha256": "a62c82b65ce85f2a5c3b9c3d4ad848a1ec131c0adb367e5f73146a98f3f9882a"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/th.md",
-          "draft_sha256": "7c843d601b83368eb97b7bf43adc82de313c5731ad309a2f1c2a14792fe11a2e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/th.md",
+          "draft_sha256": "2bc03413c0b4d155700b9ccc1a730451af282df0be6869fe1865db2d0d75c67f"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/tr.md",
-          "draft_sha256": "6a3653d9bbc78f95a12e3a7a1476f3302cc34f65a9b632b0ab19cc27073bdde8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/tr.md",
+          "draft_sha256": "83d66eb40b0e493082fd420798bef1b2d79928de41154aba19d7f8625bf6a272"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ur.md",
-          "draft_sha256": "000b2ece5a3dd696f0050210d5c0b2751096157bebe463cb33f182f6f0e4432d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/ur.md",
+          "draft_sha256": "b59c900fa2b7d2e9bd98fc5c22972097bcc8640a9115dcd95790f21191961621"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/vi.md",
-          "draft_sha256": "c8a337c8eb84d33be284e94a26613fbc18a9d8fe451c78f383c0e10566203dd8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/vi.md",
+          "draft_sha256": "ba82139da3a6a2bfb475269c1fcd43ab3274e36be86b4de1792be653208fb4ee"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/zh.md",
-          "draft_sha256": "bf569923377e30fba428723ba2b676dc9aeb41f64564f94a070a22b72a5d39e8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xx-a-proportional-comprehensibility-right/zh.md",
+          "draft_sha256": "7d5cefaa814fbc0443be2978b05144410292b6108744b5552b2d2eb2a5c98b6f"
         }
       },
       "historical_locale_count": 19,
