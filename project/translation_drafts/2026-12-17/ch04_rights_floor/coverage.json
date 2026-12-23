@@ -2230,128 +2230,108 @@
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXI-D: Removal for Cause and Non-Entrenchment",
       "source_anchor": "#article-xxxi-d-removal-for-cause-and-non-entrenchment",
-      "source_file_sha256": "57212135bf3831e7aa22971e66681a37626c56579f75dd988777416f8f90d960",
-      "source_section_sha256": "8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6",
+      "source_file_sha256": "d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6",
+      "source_section_sha256": "f92b32b68bbdbf81f28dcd46f99803d7d2b9ec848aec943d5e2efb42cf3e4991",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 20600b2427de5563578fa8d7d56e3b9eb5593aaa842cef36a47d8ac689ce36f7; current source section changed to 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ar.md",
-          "draft_sha256": "2ee31fda6fea218189eb16945bbb576af538cf2eba1e9252a92da99cb3ec5ed0"
+          "draft_sha256": "d11876c632a95a73f8ca5ba9dde7b83ce30e0e1ec09593f2e9a44a6a0fd20c3a"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/bn.md",
-          "draft_sha256": "acc573b02c7f96ced990607f64569609601b1b725cbe4c023da7276bbd93448c"
+          "draft_sha256": "5a5fac204c04a7561c24a394c7e8ad1a58b8708405438fd059e9a3ceff637413"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/es.md",
-          "draft_sha256": "8318990c121f67ef0a03c4112ea1c085f86d050f598a74ae588fc44c63dfc9b5"
+          "draft_sha256": "405310076228da9ba2e6ff6eb48d6f35720966d90d27a40591ce02ae9df3d548"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/fa.md",
-          "draft_sha256": "adb8e713ea28813a05a9b1120879fd301c47b58e79552c5aa1823a71b41a7032"
+          "draft_sha256": "0a6c43bf31506c776320782a22bf3d51341c607e70e2639535dc5db5ff5268e5"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/fr.md",
-          "draft_sha256": "f19817729780fe077f6cbb5fc56271f713e767d8312186ebcdfddc261ef7e554"
+          "draft_sha256": "bcc6bcc54876df3eb66f7cc67bf5ee61af02f979f02aface29f7cac19cbf176b"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/hi.md",
-          "draft_sha256": "e6f8b4fb606a4c6adf8e0a62660c4921cae3da635558ceafca3373e26f779d4e"
+          "draft_sha256": "5466873f1e31d86c2c8adc1335210dcb176c66beca7c7f55e69667e69bac80a9"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/id.md",
-          "draft_sha256": "296494077ce4368b4929d721f5996b6a924f6bd7d79bd72e044a2890b0cbf94c"
+          "draft_sha256": "15cd4c7fe1643ca78be24853e3ec6e952d43284593053dbd63fbd061d8d08568"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ja.md",
-          "draft_sha256": "99fd9123bf3a0cada2f33c5573497e40046afd9daf4211c0ecc265cd23aec842"
+          "draft_sha256": "79c8a45942639ae4a355798ec9322736754028c8720f85b20bf72a0e15cfac67"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ko.md",
-          "draft_sha256": "3014a430095301bb7ea171ee56623c936536b1f75feb0ced309206c43d8f31be"
+          "draft_sha256": "0280a8e1085c78f86c2af60431459ee25a4b455838e707ddae179a371398a0a5"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/mr.md",
-          "draft_sha256": "334334d32b04f744e5e6315925d1e40243c2a33d7c4306b4901754216504c568"
+          "draft_sha256": "dffc878a5c744208880baf10d323dbb3bc59acf61f9c5c00e727ff4d70bd4a30"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/pt.md",
-          "draft_sha256": "2ae680d7581633a911a1ce304422791373f7ec4d46691efbca01d324f79c50db"
+          "draft_sha256": "1111511239b1e5080c79540d2b2c86e7be5fb878ac26e4a51822d18252591f4d"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ru.md",
-          "draft_sha256": "4f420cad7723fb29c712b8aff6b6a90e5c75cb5f74824a4f8e553649a3f01f2a"
+          "draft_sha256": "59f35c7d99b1b28c19396975bcf5bfd7fcf9538d760d1a1aba20634de2a53d7d"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ta.md",
-          "draft_sha256": "43202dcd5545bae6d3bbb831770e0232356ef035466692e31883470355bf5ba1"
+          "draft_sha256": "9fb772e08fd8e25ebfdd4611d860cf4ebea6572b522af3a22ab01352ad74134a"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/te.md",
-          "draft_sha256": "e97b1896ccbb07f17bf1a8adcfd1254f8d92daa2f353b35792dd6dc3c1798bef"
+          "draft_sha256": "af07172dcf4ff3295faa0823ec16f0b4143cbb65ba416aac5ce29be164d9f64c"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/th.md",
-          "draft_sha256": "ed42784ce329a01a996029a1e36e8cfd44168fe546956e71a7f15b1eac7265fd"
+          "draft_sha256": "e937ac12f3b2b3dd6b64eafe5f099dc4592d8e848e6d31666f243f13efc21190"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/tr.md",
-          "draft_sha256": "2901ce4b451741168cc12e181ac7f577571a6764b454bea73b940bc72b975dbb"
+          "draft_sha256": "aa64abec2cf02ff09ac81d00b14c4b6d0e65a08ea250f35c4abee327e1412728"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ur.md",
-          "draft_sha256": "89dfd8d64a77aafc6d53906b8d2e0d8c68e17aa229f7184991ab8e3c2ae766a7"
+          "draft_sha256": "b5f4d1c6983dbd1cae4de27d1812106319894cae1266d9ef266139308c4a7e0f"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/vi.md",
-          "draft_sha256": "e346e160ec1a7412d5a56c60bced173239f48e6dcc285cc09816950a24642134"
+          "draft_sha256": "d3bc635db625778336495db00fe80b752b68d25df7ab842df76cceac17ca5878"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/zh.md",
-          "draft_sha256": "8cce75f2ecb32de1f174efd09ac4a68bc19bf7de0dddacc15087f85cca411915"
+          "draft_sha256": "0416b53bc1ed34d2d8c143a6aa1c4e60d1ee64d4fe2f22a8eff8cafc3ee3cb6f"
         }
       },
       "historical_locale_count": 19,

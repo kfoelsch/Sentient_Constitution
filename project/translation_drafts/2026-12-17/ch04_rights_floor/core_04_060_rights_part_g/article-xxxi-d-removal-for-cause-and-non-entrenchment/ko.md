@@ -1,4 +1,4 @@
-<!-- Locale: ko | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: 20600b2427de5563578fa8d7d56e3b9eb5593aaa842cef36a47d8ac689ce36f7 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: ko | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: f92b32b68bbdbf81f28dcd46f99803d7d2b9ec848aec943d5e2efb42cf3e4991 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 
@@ -28,5 +28,5 @@
 - **정당한 사유에 따른 해임 및 구실 금지:** **헌법 포럼**의 구성원과 패널 위원은 [**제XV-C조**(*정당한 사유에 따른 해임 및 재검증*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation)의 **정당한 사유에 따른 해임** 기준에 따라서만 해임될 수 있으며, 같은 조항의 **구실 금지** 기준도 전면 적용됩니다. 특히 **헌법 포럼** 패널이나 기관을 해임, 구조조정 또는 재설계하여 독립성을 저해하거나, 계류 중인 심사를 종료하거나, 선의의 해석상 이견에 보복하거나, 이의 제기 권리를 축소해서는 안 됩니다.
 - **정기 재검증:** **헌법 포럼**의 제도 설계와 그 구성·운영·이의 제기 경로를 관리하는 **채택 기관**은 공개된 일정에 따라 재검증되어야 하며 무기한 방치되어서는 안 됩니다.
   - **운영 준수:** [제17장 §5 검토 주기](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)에 따른 A등급 검토 주기로 점검합니다(인증 간격 3개월, 45일째 중간 감사).
-  - **기관 설계와 방법:** [제7장 §3 기관을 독립적으로 만드는 요소](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(*감사 및 이의 제기*)의 각 **방법 검토 간격** 안에 검토합니다.
+  - **기관 설계와 방법:** [제7장 §6.4 감사 및 이의 제기](core_07.000_independent_bodies.md#64-audit-and-challenge)의 각 **방법 검토 간격** 안에 검토합니다.
   - **신속 재검증 및 개정:** 포획 위험 또는 이의 제기 권리의 실패에 관한 중대한 증거가 있을 때마다 [**제XXXII-A조**(*고착 금지와 개정 가능성*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability)에 따라 즉시 신속 검토하며, 확인되면 설계 개정이 의무입니다.

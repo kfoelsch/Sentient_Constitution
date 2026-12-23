@@ -1,4 +1,4 @@
-<!-- Locale: ja | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: 20600b2427de5563578fa8d7d56e3b9eb5593aaa842cef36a47d8ac689ce36f7 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: ja | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: f92b32b68bbdbf81f28dcd46f99803d7d2b9ec848aec943d5e2efb42cf3e4991 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 
@@ -28,5 +28,5 @@
 - **正当な理由による解任と口実の禁止：****憲法フォーラム**の構成員およびパネル構成員を解任できるのは、[**Article XV-C**（*正当な理由による解任と再検証*）](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation)の**正当な理由による解任**基準に従う場合に限り、同Articleの**口実禁止**基準も全面的に適用する。特に、**憲法フォーラム**のパネルや機関の解任、再編、再設計を、独立性の阻害、係属中の審査の終了、誠実な解釈上の異議への報復、または異議申立て権の縮小に用いてはならない。
 - **定期的な再検証：****憲法フォーラム**の制度設計、およびその構成、運用、異議申立て経路を統括する**採択機関**は、公開された日程に従って再検証し、無期限に放置してはならない。
   - **運用上の遵守：**[第17章 §5 審査周期](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)に定めるクラスAの審査周期で確認する（認証間隔3か月、45日目に中間監査）。
-  - **制度設計と手法：**[第7章 §3 機関を独立させるもの](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)（*監査と異議申立て*）に基づき、各**手法審査間隔**内に審査する。
+  - **制度設計と手法：**[第7章 §6.4 監査と異議申立て](core_07.000_independent_bodies.md#64-audit-and-challenge)に基づき、各**手法審査間隔**内に審査する。
   - **迅速な再検証と改定：**捕捉のリスクまたは異議申立て権の不全が重大な証拠によって示されるたびに、[**Article XXXII-A**（*固定化の禁止と改定可能性*）](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability)に基づき直ちに加速する。確認された場合、設計の改定は必須である。
