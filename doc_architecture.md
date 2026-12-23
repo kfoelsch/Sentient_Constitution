@@ -1742,21 +1742,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2062–2112:** Archived 2026-12-22 in [archive/DOC_ARCHITECTURE_MOVES_2062-2112_ARCHIVED_2026-12-22.md](archive/DOC_ARCHITECTURE_MOVES_2062-2112_ARCHIVED_2026-12-22.md) (base commit `995c690a4`). Entries retain their original wording.
 
-<<<<<<< HEAD
-**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
-=======
-<<<<<<< HEAD
-**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
-=======
-<<<<<<< HEAD
-**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
-=======
-**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
->>>>>>> 7de5e3e9d (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance (move 2212))
->>>>>>> 0d27b9703 (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance (move 2213))
->>>>>>> 086cf4ca7 (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance (move 2214))
-
-**Two thousand one hundred and sixty-sixth move (Clarify practice-license guarantee wording in Subcore 7-E §1, custodian, asked in session, 2026-12-23, wording only).** Rewrote the practice-license/clearance guarantee bullet in [Subcore 7-E §1 Purpose, Role, and Scope](subcore_07.050_public_risk_office.md#1-purpose-role-and-scope) in plain language (*no body may require a practice license or practice clearance unless this office has published a risk finding supporting it, and never beyond what that finding supports — though a risk finding by itself creates no requirement*). No rule changed.
+**Historical moves 2113–2166:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2166_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2166_ARCHIVED_2026-12-23.md) (base commit `a651a162b`). Entries retain their original wording.
 
 **Two thousand one hundred and sixty-seventh move (Lift open basis, named-party public reply, and track-record openness floor to Subcore 20-A §3.2 and Chapter Seven §6.3, custodian, asked in session, 2026-12-23, changes meaning).** Added [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) extending published basis/uncertainty, named-party public reply alongside adverse findings or warnings, open corrections, and forecast/warning track-record scoring to all public institutions; added *Public reply when named* and grouped bullets in [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections); and deduplicated [Subcore 7-E §1](subcore_07.050_public_risk_office.md#1-purpose-role-and-scope) (*Openness and honesty*) to point to those shared floors while highlighting the risk-specific guarantees.
 
@@ -1871,5 +1857,7 @@ Translation handoff: `translations/` and `project/translation_drafts/` still use
 **Two thousand two hundred and fourteenth move (Topic-routing sync keeps the current layout, custodian, asked in session, 2026-12-23, tooling only).** `make router-bidirectional-sync` used to strip every topic-routing line and write it back in an older layout, which would have changed 35 files. It now compares each line with the router table in **CJS-0.105 §1** (*Cross-File Routing*), leaves a matching line as it stands, rewrites an outdated line in place, adds a missing one, and removes a retired one. On the current corpus it changes nothing, so the caution in move 2212 no longer applies. `chapter-number-audit-test` checks this, and also damages a copy and confirms that a sync repairs it without touching other text. One stray period was removed from a routing line in [CJS-24.110](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md) (*Specific Joint Interlocks*).
 
 **Two thousand two hundred and fifteenth move (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance, custodian, asked in session, 2026-12-23, wording only).** Rewrote the *Not a defense* bullet in `Def.P-S2.4 Commercial Compliance` ([definitions/collective_choice_and_association.md](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)) in plain English to state directly that calling a rule a condition on an offer never allows forcing a sentient to endorse a belief, opinion, or affiliation — Commercial Compliance may require verifiable facts about what is offered, never compelled speech or belief. No rule changed.
+
+**Two thousand two hundred and sixteenth move (Reconcile Chapter Four translation source revisions and clean the move archive pointer, custodian, checked after the Article VIII split, 2026-12-23, translation tracker and move log only).** The Article VIII split in move 2202 changed internal references in [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) and [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body). Marked their prior 19-locale drafts `refresh_needed` in the Chapter Four tracker and retained them as historical. Removed duplicate conflict markers from the historical archive pointer and retained the generated range through move 2166. No rule changed; refreshed drafts are not yet added. Committed.
 
 **Next file:** [README.md](README.md)

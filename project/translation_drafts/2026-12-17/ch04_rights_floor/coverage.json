@@ -5238,106 +5238,126 @@
       "source_file": "core_04.010_rights_part_b.md",
       "source_title": "Article VI-B: Sentience-Status Adjudication Floor",
       "source_anchor": "#article-vi-b-sentience-status-adjudication-floor",
-      "source_file_sha256": "d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936",
-      "source_section_sha256": "c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8",
-      "historical_review": "No faithful 19-locale current-revision set was found for this adjudication floor. Earlier coverage was limited to an excerpt and did not include the current standing-record, contestability, and redress requirements. This is a fresh current-revision set.",
-      "status": "drafted_unreviewed",
-      "locale_count": 19,
+      "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
+      "source_section_sha256": "f007d6abe15d00f2e3ade5e416a0d1c2d000ff33c22da14d886eae14cf01c883",
+      "historical_review": "No faithful 19-locale current-revision set was found for this adjudication floor. Earlier coverage was limited to an excerpt and did not include the current standing-record, contestability, and redress requirements. This is a fresh current-revision set. Source changed in move 2202 when Article VIII was split and relettered; prior drafts are retained as historical and do not count as current.",
+      "status": "refresh_needed",
+      "locale_count": 0,
       "expected_locale_count": 19,
-      "missing_locales": [],
+      "missing_locales": [
+        "ar",
+        "bn",
+        "es",
+        "fa",
+        "fr",
+        "hi",
+        "id",
+        "ja",
+        "ko",
+        "mr",
+        "pt",
+        "ru",
+        "ta",
+        "te",
+        "th",
+        "tr",
+        "ur",
+        "vi",
+        "zh"
+      ],
       "locales": {
         "ar": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ar.md",
           "draft_sha256": "2309ba4b8c2a72ab08ef2065ef041ee0d81208387c0205ee5bc5a1ff244aabc2"
         },
         "bn": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/bn.md",
           "draft_sha256": "c59a42fd65cdce16696bb3d22afde6524269e72f89f87e5f6516380952481bc9"
         },
         "es": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/es.md",
           "draft_sha256": "d2847f7bb2a34ab5f85487dc96fb9fc553e84c7e139e0256da06a93af1b0ab88"
         },
         "fa": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/fa.md",
           "draft_sha256": "f0d708943bb5d327f769a358e99eb8d25f7b190286e0e59d80bd4b6ac826f598"
         },
         "fr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/fr.md",
           "draft_sha256": "15efbdd8422ca7a66caf813dfc51f91d86c032917b683ba2c119d69d32f7df2e"
         },
         "hi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/hi.md",
           "draft_sha256": "dff95c43a3cd9086b3416e2e4e705383718dc841ed07f553a3b5773b7b2a6ad3"
         },
         "id": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/id.md",
           "draft_sha256": "e1d9801dcf8d42d643df604bfed03c2ee4061b3980f5adffbea3415bb6f553a6"
         },
         "ja": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ja.md",
           "draft_sha256": "9a421db3e12e8680258307cb9ac609b40d3079cd14321c3c6e4a4a41eec037ec"
         },
         "ko": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ko.md",
           "draft_sha256": "217823ed41dfd38787fcf6606af2a99c6fdfdbce94eed60ce75f28a9c891460d"
         },
         "mr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/mr.md",
           "draft_sha256": "06d7f7e4e025722001b803b602898815899bc770466af0c43c37448155488fe8"
         },
         "pt": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/pt.md",
           "draft_sha256": "fc4f8815ec1b667665b1c19340a71e6421694878a6baebbf19d16a028a286488"
         },
         "ru": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ru.md",
           "draft_sha256": "db7e57c555891c0f8121565e046caef4cbc1ecbc8a4b729d087355d8ad4f41f2"
         },
         "ta": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ta.md",
           "draft_sha256": "cb25e72636877e8dc4eabd6c46636de908b5b1ee153ac42fdec5f5433662db93"
         },
         "te": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/te.md",
           "draft_sha256": "443c965eeba5a08c2097a3aa5c863e9fa55c55e07d34c318082072fa3cd6165a"
         },
         "th": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/th.md",
           "draft_sha256": "dbb0b4cb8efe6fee421c856b4a7206511b6897da0e13a2575e63a80865a6a1ca"
         },
         "tr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/tr.md",
           "draft_sha256": "934a56c99433f95a499d70c253f301a23b609f093731272eca15d46eaf5105af"
         },
         "ur": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ur.md",
           "draft_sha256": "ea30888ee8f2dbc807be864683862113a4d9d42b4f3ab2650dd8ee199202e278"
         },
         "vi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/vi.md",
           "draft_sha256": "13cf236a1bc5c0f085adc0cfc996b45751ae0638c3a65371b1f3e824b47c52fb"
         },
         "zh": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/zh.md",
           "draft_sha256": "150d691420d4ece08a57734ef43d04aec789579f58ae7948ef7d0471c3439b0b"
         }
@@ -5347,106 +5367,126 @@
       "source_file": "core_04.010_rights_part_b.md",
       "source_title": "Article VII-A: Self-Ownership of Body",
       "source_anchor": "#article-vii-a-self-ownership-of-body",
-      "source_file_sha256": "d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936",
-      "source_section_sha256": "92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8",
-      "historical_review": "No faithful 19-locale current-revision Article VII-A set was found; legacy Part B coverage was limited to an excerpt. The current text includes the public-health requirements regime and its consent, data-handling, exposure-limit, enforcement, and contested-case rules. This is a fresh current-revision set.",
-      "status": "drafted_unreviewed",
-      "locale_count": 19,
+      "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
+      "source_section_sha256": "f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574",
+      "historical_review": "No faithful 19-locale current-revision Article VII-A set was found; legacy Part B coverage was limited to an excerpt. The current text includes the public-health requirements regime and its consent, data-handling, exposure-limit, enforcement, and contested-case rules. This is a fresh current-revision set. Source changed in move 2202 when Article VIII was split and relettered; prior drafts are retained as historical and do not count as current.",
+      "status": "refresh_needed",
+      "locale_count": 0,
       "expected_locale_count": 19,
-      "missing_locales": [],
+      "missing_locales": [
+        "ar",
+        "bn",
+        "es",
+        "fa",
+        "fr",
+        "hi",
+        "id",
+        "ja",
+        "ko",
+        "mr",
+        "pt",
+        "ru",
+        "ta",
+        "te",
+        "th",
+        "tr",
+        "ur",
+        "vi",
+        "zh"
+      ],
       "locales": {
         "ar": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ar.md",
           "draft_sha256": "038121ead3e6920afe0ab1dd10ac2f5751b5df84e7269446c3c4181622bcbb69"
         },
         "bn": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/bn.md",
           "draft_sha256": "71335672f850b02105eac6955fd10bfa2ef0df7b76aeafaaf247f7d8e80998be"
         },
         "es": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/es.md",
           "draft_sha256": "9bbe37827aba41534304e47b1836785f5721e152fb2164d580956b7ae755843e"
         },
         "fa": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/fa.md",
           "draft_sha256": "cf99432ccb62f004f55f5eeb458458c1e9817076373002dd69117ee374a8065a"
         },
         "fr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/fr.md",
           "draft_sha256": "017245d236d2e1a32c48b9ee64dccf1eb86d5f4861bdddb720f05f86f27924aa"
         },
         "hi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/hi.md",
           "draft_sha256": "f974d81067ff88f70dd61058ef2d6954780a81413e9bcc4dbc6815e63a1ef8c8"
         },
         "id": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/id.md",
           "draft_sha256": "9af5a63852b57dadea068c3c525f8bea6ef777ea287fc11a0988f74b55be2bd8"
         },
         "ja": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ja.md",
           "draft_sha256": "9e10cd9716caf49de200e5d465ffce24a3a8d1e031d363e89bbaf672a4b20613"
         },
         "ko": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ko.md",
           "draft_sha256": "2a923416d8ffbe22c8d7398867690dacea30b0ccf083b7aeb723dd22de824331"
         },
         "mr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/mr.md",
           "draft_sha256": "cff88a330c16a6f9c03b00302646838bd7f634f5ec5e29807053a526448ade8b"
         },
         "pt": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/pt.md",
           "draft_sha256": "37941f93f091381924bb57ecdd8e4a5d49a41a3fd042956d71a18d097d578cdb"
         },
         "ru": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ru.md",
           "draft_sha256": "92542036e711733ba6bd3882cead3596701212375c586ae5adf46d833c96fae6"
         },
         "ta": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ta.md",
           "draft_sha256": "64d912e203ed98759445ae6dc09488530e838a0fd255b3804b354c8e611002d1"
         },
         "te": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/te.md",
           "draft_sha256": "584af825f417259a4e61842679488ade87bcfebc9cd9a8db2a9c220930c1b84b"
         },
         "th": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/th.md",
           "draft_sha256": "be07c5c1d6925a952e872f33e3d390a612bd30b277853a30e77ba4cf8417153f"
         },
         "tr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/tr.md",
           "draft_sha256": "7c54d97617c656dfa5c788ef1c24d5a3efaae72f96e31b12c03459788dfc39d6"
         },
         "ur": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ur.md",
           "draft_sha256": "ab59f5545d45daed22c626e3f2ac85893fea17011582558bfbdd1f7d10259926"
         },
         "vi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/vi.md",
           "draft_sha256": "d4759f025f4ae0bca16b30ea638d2636904780be314989d6c57b1e86e93fafd0"
         },
         "zh": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/zh.md",
           "draft_sha256": "d019078efce9023fa557e976bb205d868e6271db6e7b3d2f01c11510d8af2244"
         }
