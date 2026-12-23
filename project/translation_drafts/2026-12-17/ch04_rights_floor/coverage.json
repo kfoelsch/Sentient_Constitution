@@ -1128,126 +1128,106 @@
       "source_anchor": "#article-xxv-c-non-statelessness",
       "source_file_sha256": "9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65",
       "source_section_sha256": "619b15d8c708136e5042c98242e918c406e23c7aebfecdb4a8b343e4390dfba5",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 f9dbf5dca24fec882a150615c3ea47290dff7c236b407e17e8bbe8800d3a81cc; current source section changed to 619b15d8c708136e5042c98242e918c406e23c7aebfecdb4a8b343e4390dfba5 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 f9dbf5dca24fec882a150615c3ea47290dff7c236b407e17e8bbe8800d3a81cc; current source section changed to 619b15d8c708136e5042c98242e918c406e23c7aebfecdb4a8b343e4390dfba5 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/ar.md",
-          "draft_sha256": "72413284ac8f8a9ad11b2089e30be438ca0ef6f9f249c090f5823c0ac4737ab9"
+          "draft_sha256": "29ffc7a1a38f6387246ec17bd75941fd0412579bcf2000d71b3f82fc96d58d4f"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/bn.md",
-          "draft_sha256": "0a71a2fc1cd26a3fe0130eca6024328a5d187ca16a9d7135125b3ba86a361151"
+          "draft_sha256": "619b19ae75d03b286656207d6a8e40166ec2a592563b1161360862855b885cc1"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/es.md",
-          "draft_sha256": "35b5b4a0b00c45513a917e18039964568bdf590d14044cfdcf5fc7aa4ca57ff2"
+          "draft_sha256": "9065795b643c80e565e9cf0a3f5f258758755b46be27b3dada6487b1b0e62ee4"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/fa.md",
-          "draft_sha256": "1995689bb2e9076ce4c0dd3e62f68f11b873faf9ac01b1bdaf8efec493b817b9"
+          "draft_sha256": "99e3d4bc961a0280dd1cf8e3f7c2e347234492ecacc24a1b0474bf9568cb40a9"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/fr.md",
-          "draft_sha256": "48905dab423d3dd4362d1f2426c2e9124da5307633902b93033f24b8bf1b3709"
+          "draft_sha256": "c5a53ecefa93d5101a09c89efd0c76913709194fd9c0e09e002276e2ec0821c0"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/hi.md",
-          "draft_sha256": "f4621c12bd6b9e12b3c57a3d2fd069306079125f23bf0fcf4edd5909e86f367c"
+          "draft_sha256": "39e15ff8efff659af52b80de8f109c539a34b15801ff0896cb7bfc0d604cffc4"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/id.md",
-          "draft_sha256": "89b11b45afb4d9a32dc64acb277063f356f1baf3a4f2fa5d8f89a8c6c7465b09"
+          "draft_sha256": "6212e325b9e74c61c136eb8f34d9b49dde2d2fd20cda530f5053f0c42bb09448"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/ja.md",
-          "draft_sha256": "ac7965755c208d92b6065714756da8f6d0070666999564fe93c5ccdfffebbede"
+          "draft_sha256": "c90715cf3f8b3ef9182bd2fa6b1d16898a9caa430ac7e2de74f4666a0dcef3b6"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/ko.md",
-          "draft_sha256": "4ea6d35a27ca458ad871e234be8b62a0f6e3d58855d45b8495bf4fdf27ed0dfd"
+          "draft_sha256": "36452404d886e4b859c6fdf63ead8f5ee43611dd6a357ad98b09730db0666c91"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/mr.md",
-          "draft_sha256": "26c5f705294aa21f034c5ff79e4d908c2977c67beb896f182d5f7f60f4b3a643"
+          "draft_sha256": "ed333cce7633e361558d19cf7f3e19ef5b695fb1156eab93a6254a7765e63832"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/pt.md",
-          "draft_sha256": "5f56a78c1ddf411ef81ca41149a4ac8e658e2d8543ce4285d343647c5d347695"
+          "draft_sha256": "7c094e05d3b05eee732b80fd93c28a15707e1694787b840eb1348e57f0d5424b"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/ru.md",
-          "draft_sha256": "02bf9bc8818708a7971ed844b3f768ceadbd0dcf10a3128e1fccbdb8e0db1503"
+          "draft_sha256": "ae325532dbad6751ca2710286b1b9533dd2c0cb7bb41e4575871db63e8724397"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/ta.md",
-          "draft_sha256": "5505a1ed101e500912104d6f92e3b52697b596d2f17489866f5c46d82f37e4ce"
+          "draft_sha256": "5889ed62eb0811dc4d0d1f2586075e6499488fc6bae8bd73bd1870c5782868ee"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/te.md",
-          "draft_sha256": "81792acc08ff80e0e953bd9c12252ea76fc3faa4f8dadbcabc2b207aa0b18efe"
+          "draft_sha256": "d9532b9c7dd508bad4b01df45a82ae9421a2b7936d5ea44eab8347b724502182"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/th.md",
-          "draft_sha256": "800d3d340103be56509fd11a720d1a8f2a085154f4d0a74ee7d542e069b22606"
+          "draft_sha256": "f5d2c3d605e329bb43e5b626bbb5bbe9bf4f8a763247f8de847ece51927e90b2"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/tr.md",
-          "draft_sha256": "02a7fdc868c314a36ccbe44474c0b0dd5f35a920452001c9d19cd2564295efb8"
+          "draft_sha256": "d17ca0def656000d5eb418f7db93e379f924dd4578789751b3f920c51191f1e0"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/ur.md",
-          "draft_sha256": "b032f57011e63f2c0a1880b8503cd714e3fd5259035d6374ce28bdfe91f5fa7b"
+          "draft_sha256": "2a025d5fed0b6c5dba5487c56ba0daa921501060ca56e9079ae3f4cb366fe19a"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/vi.md",
-          "draft_sha256": "5d7f6de9d8b747c54a1ab48b7d30fcdb9b19c7774b55b483c31ddd8bae7db451"
+          "draft_sha256": "eeaf2ed224c4fb081b083cfba4de685a77ca40d36f840ff20aaf608d6a66de99"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_040_rights_part_e/article-xxv-c-non-statelessness/zh.md",
-          "draft_sha256": "622a6df92f0be152ca51cbea5f2af30ddd675b556f774ec7d7b04ee002d59227"
+          "draft_sha256": "13a35e59540d2aad3232934bdddfcaef8edee0b6d9483e853c138e1af71982bb"
         }
       },
       "historical_locale_count": 19,

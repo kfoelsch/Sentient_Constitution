@@ -14,7 +14,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXIX-D: Conditions of Custody and Restriction](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) | 19/19 | drafted_unreviewed |
 | [Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) | 19/19 | drafted_unreviewed |
 | [Article XXV-A: Movement and Relocation](core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation) | 19/19 | drafted_unreviewed |
-| [Article XXV-C: Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) | 0/19 | refresh_needed |
+| [Article XXV-C: Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) | 19/19 | drafted_unreviewed |
 | [Article XXV-D: Recognition Responsibility, Interim Continuity, and Restricted Status](core_04.040_rights_part_e.md#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) | 19/19 | drafted_unreviewed |
 | [Article XXV-E: Recognized Sentients and Non-Territorial Participation](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) | 0/19 | refresh_needed |
 | [Article XXVII-F: Covert-Power Accountability and Remedy](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) | 0/19 | refresh_needed |

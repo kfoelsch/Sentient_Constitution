@@ -1,45 +1,51 @@
-<!-- source-file-sha256: 56ece79adf8184cbac7533d0b08cd6b85243c3666bcb01ef064cde8be03e3be6 -->
-<!-- source-section-sha256: f9dbf5dca24fec882a150615c3ea47290dff7c236b407e17e8bbe8800d3a81cc -->
-<!-- source-anchor: article-xxv-c-non-statelessness; title: Article XXV-C: Non-Statelessness -->
-<!-- AI-assisted; unreviewed translation draft. English source controls. -->
+<!-- locale: ar -->
+<!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
+<!-- canonical-section-sha256: 619b15d8c708136e5042c98242e918c406e23c7aebfecdb4a8b343e4390dfba5 -->
+<!-- source-title: Article XXV-C: Non-Statelessness -->
+<!-- source-anchor: #article-xxv-c-non-statelessness -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-#### المادة XXV-C: عدم انعدام الجنسية
+#### المادة XXV-C: حظر انعدام الصفة القانونية
+<details>
+<summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-<details><summary><strong>التتبّع</strong></summary>
-
-- المنبع: المبادئ: [الفصل الثاني §4 السلامة](core_02.000_values_principles.md#4-safety-harm-constraint) و[الفصل الثاني §7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency).
-- تُقرأ مع [المادة XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*مسؤولية الاعتراف، والاستمرارية المؤقتة، والوضع المقيّد*) لتحديد الجهة المسؤولة وكيفية استمرار الاعتراف المؤقت عبر الانقطاعات البنيوية؛ ومع [المادة XXV-E](#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*ذوو الإحساس المعترف بهم والمشاركة غير الإقليمية*) للمشاركة والمساهمة بصرف النظر عن الجغرافيا.
+- الأساس: المبادئ: [الفصل الثاني §4 السلامة](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4) و[الفصل الثاني §7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
+- يُقرأ مع: [المادة XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*مسؤولية الاعتراف والاستمرارية المؤقتة والصفة المقيّدة*) بشأن من يتحمل الإجابة وكيف يستمر الاعتراف المؤقت خلال الانقطاعات البنيوية؛ و[المادة XXV-E](#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*الكائنات الحساسة المعترف بها والمشاركة غير الإقليمية*) بشأن المشاركة والمساهمة المستقلتين عن الجغرافيا.
 </details>
-<details><summary><strong>التعريفات (O · M · A · C)</strong></summary>
 
-- [عدم انعدام الجنسية](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+<details>
+<summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
+- [حظر انعدام الصفة القانونية](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 </details>
 <br>
 
-*بعبارة بسيطة: يجب أن يكون لكل كائن واعٍ دائمًا نظام واحد على الأقل مسؤول عن حماياته الأساسية، يعترف بحقوقه ويحدد وضعه ويوفر سبيلًا لجبر المظالم. فالاعتراف لا يعني الحق في الإقامة في مكان بعينه، وهذه الأرضية لا تُلزم أي جهة تبنٍّ منفردة باستضافة أعداد كبيرة.*
+*بعبارات بسيطة: يجب أن يكون لكل كائن حساس دائمًا نظام واحد على الأقل مسؤول عن حمايته الأساسية — نظام يعترف بحقوقه، ويفصل في صفته، ويوفر سبيلًا لجبر الضرر. ولا يعني الاعتراف حق الإقامة في مكان بعينه، ولا يفرض هذا الحد الأدنى على أي جهة متبنية واحدة الاستضافة بأعداد كبيرة.*
 
-لا تكون الحقوق نافعة إلا إذا التزمت حكومة أو جماعة بحمايتها. ويضمن مبدأ **عدم انعدام الجنسية** ألا يُترك أي كائن واعٍ بلا نظام مسؤول واحد على الأقل.
+لا تعمل الحقوق إلا إذا كانت هناك حكومة أو جماعة ملزمة بصونها. ويضمن حظر انعدام الصفة القانونية ألا يُترك أي كائن حساس دون نظام واحد على الأقل يتحمل هذه المسؤولية.
 
-**ما تكفله هذه المادة:**
+**ما الذي يضمنه هذا الحظر:**
 
 - **لا فجوات بلا نظام مسؤول:** لا يجوز لأي مما يلي أن يترك شخصًا بلا جهة مسؤولة عن حماية حقوقه الأساسية:
   - رفض طلب لجوء بموجب **المادة XXV-B** (*اللجوء من عدم الامتثال*)؛
-  - احتجازه بموجب **المادة XXV-F** (*الحدود والاحتجاز والانضباط في الطوارئ*)؛ أو
-  - فرض حظر أهلية بموجب **المادة XXVIII** (*الوضع والحق في المشاركة*).
-  ولأن تبنّي هذا الدستور طوعي وقد تنهار الحكومات أو الجماعات أو تنسحب أو تتفكك، يستمر هذا الضمان خلال تلك التحولات.
-- **الضمان:** لا يجوز ترك أي كائن واعٍ بلا نظام يقوم بما يلي:
-  - الاعتراف بأرضية حقوقه الأساسية؛
-  - الفصل في وضعه بموجب **المادة XXVIII** (*الوضع والحق في المشاركة*)؛
-  - توفير مسارات [الجبر والمعالجة](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation).
-  يجب أن تكون كل وظيفة حقيقية لا شكلية: يستطيع الكائن الواعي بلوغها عبر محفل يستمع إليه. هذه **أرضية الاعتراف التي تمنع غياب أي نظام مسؤول**، وتسري بموجب [عدم إقصاء ذوي الإحساس](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **الاعتراف ليس استضافة أو مواطنة:** يعني الاعتراف أن نظامًا مسؤول عن الوظائف الثلاث أعلاه. ولا يمنح ذلك بذاته حق الإقامة أو الاستضافة أو كامل الحقوق السياسية الإقليمية المحلية فيه، اتساقًا مع [الاعتراف مقابل الاستضافة](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) في الفصل الثالث. وتوضح **المادة XXV-E** ما يضمنه الاعتراف للمشاركة والمساهمة المستقلتين عن الجغرافيا.
+  - احتجاز شخص بموجب **المادة XXV-F** (*التقييد والاحتجاز وانضباط الطوارئ*)؛ أو
+  - فرض قفل صفة بموجب **المادة XXVIII** (*صفة الصفة والمشاركة*).
 
-**ما لا تكفله المادة:**
+  ولأن اعتماد هذا الدستور طوعي، ولأن الحكومات والجماعات قد تنهار أو تنسحب أو تتفكك، يستمر هذا الضمان خلال تلك التحولات أيضًا.
+- **الضمان:** لا يجوز جعل أي كائن حساس بلا نظام يقوم بما يلي:
+  - الاعتراف بحدوده الأساسية للحقوق؛
+  - الفصل في صفته بموجب **المادة XXVIII** (*صفة الصفة والمشاركة*)؛
+  - توفير مسارات [جبر الضرر والمعالجة](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
 
-- **خارج النطاق:** لا تضمن هذه الأرضية:
-  - جنسية مفضلة أو اختيارًا بين الأنظمة؛
-  - حقوقًا سياسية كاملة تتجاوز الاعتراف بأرضية الحقوق الأساسية؛
-  - استضافة أعداد كبيرة لدى جهة تبنٍّ معينة، إذا ظل الاعتراف الأساسي لدى جهة المنشأ أو الاعتراف الاحتياطي المشترك/الاتحادي حقيقيًا؛ أو
-  - استيعاب تدفقات جماعية مدفوعة بالإكراه الأداتي، إذا ظل الاعتراف الأساسي لدى جهة المنشأ أو الاعتراف الاحتياطي المشترك/الاتحادي حقيقيًا.
-  ولا يشكل الاستبعاد من القبول أو الاستضافة لدى جهة تبنٍّ بعينها انتهاكًا لمبدأ عدم انعدام الجنسية في أي من الحالتين.
+  يجب أن تكون كل وظيفة فعلية لا شكلية فحسب: يستطيع الكائن الحساس الوصول إليها عبر منتدى يستمع إليه. وهذا **حد أدنى للاعتراف يمنع انعدام النظام المسؤول**، ويسري بموجب [عدم استبعاد الكائنات الحساسة](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- **الاعتراف ليس استضافة أو مواطنة:** يعني الاعتراف أن نظامًا يتحمل مسؤولية الوظائف الثلاث أعلاه. ولا يمنح ذلك وحده الكائن الحساس حق الإقامة في هذا النظام أو الاستضافة لديه أو التمتع الكامل بحقوق المشاركة السياسية الإقليمية فيه، اتساقًا مع تعريف الفصل الثالث [الاعتراف مقابل الاستضافة](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). ويرد في **المادة XXV-E** (*الكائنات الحساسة المعترف بها والمشاركة غير الإقليمية*) ما يضمنه الاعتراف للمشاركة والمساهمة المستقلتين عن الجغرافيا.
+
+**ما لا يشمله هذا الضمان:**
+
+- **خارج النطاق:** لا يضمن هذا الحد الأدنى:
+  - مواطنة مفضلة أو اختيارًا بين الأنظمة؛
+  - مشاركة سياسية كاملة تتجاوز الاعتراف بالحد الأدنى للحقوق؛
+  - استضافة جهة متبنية معينة بأعداد كبيرة، ما دام الاعتراف الأصلي أو الاحتياطي المشترك/الاتحادي قائمًا فعلًا؛ أو
+  - استيعاب تدفقات جماعية خارجة أُكرهت لأغراض أداتية، ما دام الاعتراف الأصلي أو الاحتياطي المشترك/الاتحادي قائمًا فعلًا.
+
+  ولا يشكل الاستبعاد من القبول أو الاستضافة لدى جهة متبنية بعينها انتهاكًا لهذا الحظر في أي من الحالتين.
