@@ -134,6 +134,10 @@ Its full text is in [Subcore 11-A — §4 Competency Bars and Clearances in Deta
 - **Trust-sensitive is contestable:** an adopter publishes which gated pathways it treats as trust-sensitive and why, and any sentient affected may challenge that conclusion and the bar before an independent reviewer outside the body that set it.
 - **No bundled clearances:** no one may require clearances from several gated pathways as a joint condition of another role, access, or standing.
 
+**Roles that could do lasting harm:**
+
+- **Severe, irreversible harm:** a role that could cause it needs strong, independently verified evidence of reliability, on the same bar for every substrate. A sentient may offer an inspection of its internal states as evidence, but no one may require it, and declining costs it nothing else ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
+
 **How clearance lasts and reads:**
 
 - **Clearance continues:** once granted and open, clearance stays in force by default. Retesting happens only on published, role-proportionate, contestable standards ([Subcore 11-A — §4.3 Continuity, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).

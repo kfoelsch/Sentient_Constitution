@@ -319,6 +319,10 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 
 **Disclosure posture:** **Maximum restriction** under the **non-accessible by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)).
 - Access is permitted only through **explicit, informed, freely given consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+- <a id="no-forced-inspection-of-a-mind"></a>**No forced inspection of a mind:** a justified override never authorizes inspecting a sentient's internals, such as a brain, weights, or activations, without consent. Only these narrower rules allow that, each on its own terms:
+  - [Article VI-B](core_04.010_rights_part_b.md#vi-b-inspection-while-contested) (*Sentience-Status Adjudication Floor*): a forum order while sentience status is contested;
+  - [Chapter Two §16.3 Logging the Role, Not the Steward](core_02.040_stewardship_capacity_principles.md#163-logging-the-role-not-the-steward): attribution of one specific action already under an open Standing Record; and
+  - [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*): care for a sentient's own health.
 
 #### 7.1 Type N Access and Handling Duties
 

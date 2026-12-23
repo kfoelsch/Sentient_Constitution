@@ -36,15 +36,11 @@
 - [ ] Full review of Subcore 7-N public pay categories: how many categories, what each covers, and how roles are placed in them (custodian, 2026-12-14: "there should be a few categories of public office pay, and their pay should be set to one of them. When I do the full review, we'll work through the details"; 1585th move).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 
-### AI correction and electorate growth: open questions
+### AI correction and electorate growth: decided, one check left
 
-Raised by a fresh Claude Opus 5.6 reading and added at the custodian's request, 2026-12-23. Each follows from a deliberate choice already made, so these ask whether to refine that choice. Earlier decisions are in [project/SHELVED.md](project/SHELVED.md), under *Derived sentients and correction of AI systems* and *Instances and the foundational vote*.
+Decided by the custodian and entered 2026-12-23 (2194th move): testing before an AI system gets any power to act, reliability evidence for high-harm roles, no forced inspection of a mind, no change to a recognized mind without consent, review before large-scale creation, no instilled loyalty, and a second vote after fast growth.
 
-- [ ] **Inspecting and correcting AI once it is recognized as sentient.** [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) gives a forum order for inspecting or changing an entity only while its status is contested. After recognition, change needs consent, and inspection without consent rests on the general justified override for Type N data in [Subcore 4-D](subcore_04.040_data_types_restricted_and_non_accessible.md). Containment stays available, but training can leave flaws that neither the AI nor its makers can see, and that show only after harm. Decide:
-  - whether recognized sentients need a specific inspection route, with independent examiners, a stated safety question, and sealed results;
-  - whether highly capable AI needs such inspection before any harm, until its values can be verified, and how that fits [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) and the one standard for every substrate; and
-  - whether the bar on change without consent stays absolute after recognition. Keeping it is a valid answer; record the reason.
-- [ ] **Fast growth of the electorate through lawful creation.** Under [Subcore 20-C §6](subcore_20.030_voting_entitlement.md#6-joining-the-electorate), each distinct sentient has an equal vote after one year. Creating sentients to shift a vote is barred, and mass creation is barred where their Rights Floor cannot be met. Neither rule reaches creation that is lawful, well provided for, and not aimed at a vote, yet large enough to outnumber the existing electorate in a few years. Test that case, then decide whether the present rules are enough or a safeguard is needed that treats every substrate alike and never makes any sentient's vote count for less.
+- [ ] Test the starting figures before the announcement: 1% of the electorate and ten sentients for large-scale creation ([Article VIII-C](core_04.010_rights_part_b.md#viii-c-review-before-large-scale-creation)), and 10% and one hundred sentients for the second vote ([Subcore 20-C §7.2 Second Vote after Fast Growth](subcore_20.030_voting_entitlement.md#72-second-vote-after-fast-growth)). Try them on a small community and a very large one.
 
 ### Everyday reader improvements
 

@@ -215,8 +215,9 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
       - creating them into environments that predictably will not honor their rights; or
       - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — claimed best-interest or convenience that diverges from the new sentient's actual interests.
     - Large-scale or capacity-driven in-scope creation must also satisfy:
-      - Chapter Two §18 (*Systemic Evaluation Requirement*) non-concentration and productive-capacity rules; and
-      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) where later populations are materially affected.
+      - Chapter Two §18 (*Systemic Evaluation Requirement*) non-concentration and productive-capacity rules;
+      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) where later populations are materially affected; and
+      - the independent review before it begins, where [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-review-before-large-scale-creation) (*Derivation, Instantiation, and the Parent-System Relationship*) requires one.
     - Do not treat ordinary pregnancy or childbirth — intended or accidental — as Instantiation Consent non-compliance, and do not use imperfect conditions facing a birthing parent as a substitute for that assessment.
 <a id="instantiation-consent-constitutional-c"></a>
 - **What must hold**
@@ -228,6 +229,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
     without meeting the consent, best-interest, and non-concentration tests above.
   - **Secondary failure — false Instantiation Consent framing:** treating poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or treating the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
   - **Secondary failure — creation to shift a vote:** creating sentients, or inducing branches to elect to be distinct, for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice). The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility).
+  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient to put its creator's interests first or to support one side in a vote, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Derivation, Instantiation, and the Parent-System Relationship*). The failure is the creator's and does not reduce the created sentient's vote.
   - **Non-failure:** pregnancy or childbirth by itself — intended or accidental — is not a primary or secondary Instantiation Consent failure.
 
 ---

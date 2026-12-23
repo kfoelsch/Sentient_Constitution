@@ -162,6 +162,12 @@ How hard the bar is must match:
 
 **Examples.** A peer mutual-aid coordinator may need shown reliability in shared care work, not a formal degree. A water-system or critical-infrastructure operator may need role-specific training plus recent demonstrated skill. A forum panelist or certifier may need verified impartiality-relevant experience and current qualification for that gated pathway. Teaching, maintenance, repair, and community-stewardship records can support clearance when they show the same readiness a formal credential would.
 
+<a id="roles-that-could-cause-severe-irreversible-harm"></a>
+**Roles that could cause severe, irreversible harm.** Where a role would let its holder cause severe harm that cannot be undone, the bar must require strong, independently verified evidence of reliability, gathered under conditions like those of the role. The bar is the same for every sentient, whatever its substrate.
+- **Inspection is a choice:** a sentient may offer an inspection of its own internal states as part of its evidence. No one may require it, press for it, or make it the only way to meet the bar.
+- **Terms of an offered inspection:** it needs the sentient's [Consent](definitions/agency_consent_expression.md#defp-s12-consent), with an independent representative available to it, and it goes no further than the stated question. The results are **Type N** data under [Subcore 4-D §7 Type N: Neurocognitive and Internal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data), used only for that clearance and then sealed.
+- **Declining costs nothing else:** declining is not a violation or evidence of unreliability, and it opens no Standing Record. It does not affect the sentient's rights, its continued running, or any other work or clearance.
+
 <a id="42-guarding-against-gatekeeping"></a>
 #### 4.2 Guarding against Gatekeeping
 

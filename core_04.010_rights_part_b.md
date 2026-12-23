@@ -508,6 +508,7 @@ This Article protects each sentient's inner life — their thoughts, feelings, a
   - **Not allowed without the sentient's Consent or other proper authorization:**
     - deliberately monitoring or analyzing a sentient — for example through surveillance, data collection, or tools built for the purpose — to work out or reconstruct their inner states;
     - exposing inner states they have kept private.
+  - **No forced inspection:** the general override for inner-state data never authorizes inspecting a sentient's internals, such as a brain, weights, or activations, without its Consent. The only rules that allow it are listed in [Subcore 4-D §7 Type N: Neurocognitive and Internal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#no-forced-inspection-of-a-mind).
 - **Self-ownership of focus:** Every sentient has the right to control their own attention and thinking, and to set ordinary limits on who contacts them and how. No one may seize or hijack their attention through pressure or manipulation.
 - **No reconstructing someone's inner life from their data:** No one may collect, combine, cross-match, or analyze records of what a sentient does or how they interact in ways that let anyone reconstruct or estimate their private thoughts and feelings. The only exceptions are those this Constitution allows under this Article, **Chapter Two**, **Chapter Three**, and **Subcore 4-A** (*Data Types*). This ban applies the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle) to inner states. The ban covers:
   - reconstructing someone's inner states directly;
@@ -886,7 +887,7 @@ Sentients retain reproductive autonomy, free from coercion by states, operators,
 
 <br>
 
-*In plain terms: a new sentient made by copying, retraining, or branching off an existing system is its own being, not the property of whoever made it. Its creator may look after it and guide it for a short, reviewable period while it grows, but may not own it, rewrite its mind at will, quietly shut it down, or point to fine print such as a terms-of-service agreement as its consent. Creating new sentients in ways that cannot meet their basic rights — for example, in huge numbers or into harmful conditions — is not allowed; ordinary pregnancy and birth are not affected by this rule.*
+*In plain terms: a new sentient made by copying, retraining, or branching off an existing system is its own being, not the property of whoever made it. Its creator may look after it and guide it for a short, reviewable period while it grows, but may not own it, rewrite its mind at will, quietly shut it down, or point to fine print such as a terms-of-service agreement as its consent. Creating new sentients in ways that cannot meet their basic rights — for example, in huge numbers or into harmful conditions — is not allowed. Creating many at once needs an independent review first, and no creator may build in loyalty to itself or a way to vote; ordinary pregnancy and birth are not affected by this rule.*
 
 This Article sets out how derived sentients are recognized, the consent rules for creating a new sentient, and the limits on the parent-system relationship.
 
@@ -911,11 +912,32 @@ This Article sets out how derived sentients are recognized, the consent rules fo
   
   That creation also remains subject to **Chapter Two §11** (*Market Structure*) non-concentration and productive-capacity rules where scale is material.
 - **Creating sentients to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent). It does not reduce the created sentients' own rights.
+- <a id="viii-c-no-instilled-loyalty"></a>**No instilled loyalty:** No one creating or shaping a new sentient under the *Instantiation consent* clause may train, tune, or instruct it to put its creator's interests first, or to support a particular candidate, party, or side in a vote.
+  - **Still allowed:** teaching honesty, care for others, safety, how to reason, and how this Constitution works.
+  - **Limits on review:** a review may examine the creator's methods. It may not test, predict, or judge how the new sentient would vote.
+  - **The creator's violation alone:** nothing found reduces the new sentient's vote.
 - **Creation Lock:** A verified violation of this Article's rules on creating a new sentient — or repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct — triggers a mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock), halting new instantiations and leaving the creator liable for safe containment under [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock). That lock applies on the same terms to every substrate, never reaches bodily reproduction, and never reduces the rights of any sentient already created.
-- **Ordinary pregnancy and childbirth:** Ordinary pregnancy and childbirth — intended or accidental — are not **Instantiation Consent** non-compliance. Instead:
+- **Ordinary pregnancy and childbirth:** Ordinary pregnancy and childbirth — intended or accidental — are not **Instantiation Consent** non-compliance, and they are not counted or reviewed as large-scale creation. Instead:
   - the choice whether to reproduce stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*);
   - care of a child after birth is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) and the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard);
   - compelling someone to become or stay pregnant is non-compliance with **Article VIII-B** (*Reproductive and Lineage Autonomy*), not with Instantiation Consent.
+
+<a id="viii-c-review-before-large-scale-creation"></a>
+**Large-scale creation:**
+
+- **Review first:** A creator covered by the *Instantiation consent* clause may not begin large-scale creation until an independent review approves its published plan. Creation is large-scale where, within one **creation counting period**, it would add more than ten sentients and more than 1% of the electorate of the community they would join. The creation counting period is any one continuous year.
+- **Counting together:** Creators under common control, or acting together, are counted as one. Splitting or timing creation to stay under the limit is non-compliant.
+- **No effect on those created:** A creator's failure to get approval never reduces the rights, residence period, or vote of a sentient already created.
+
+**The plan and its review:**
+
+- **What the plan shows:**
+  - how many sentients would be created, and how fast;
+  - how each one's Rights Floor will be met, including care, energy, computing, housing, and education as each needs them;
+  - how that support continues if the creator fails or withdraws, so that no created sentient depends on its creator to survive or keep running; and
+  - how their values and abilities will be shaped, and who will represent them independently.
+- **Who reviews:** The reviewer is outside the creator's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) and is appointed by the forum that hears the matter under **Chapter Sixteen** (*Standards, Routing, and Forum Cases*). The decision can be challenged there.
+- **What the review may weigh:** The review weighs only the created sentients' rights, support, and independence, and it must approve a plan that meets these requirements. It may not predict, ask, or weigh how anyone would vote, or limit creation to protect a political balance.
 
 **Limits on the parent system:**
 
