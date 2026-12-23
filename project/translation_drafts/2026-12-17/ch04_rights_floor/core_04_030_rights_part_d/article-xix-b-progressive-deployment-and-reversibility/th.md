@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 1707defbfaeff64b36dcb78cbb241bc4c38aa52b37083742eab61a898766ebb5 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 35960ab8baf977553ff6fb60be30e637056030028680c102325f5cf394efaf9f -->
 <!-- source-title: Article XIX-B: Progressive Deployment and Reversibility -->
 <!-- source-anchor: #article-xix-b-progressive-deployment-and-reversibility -->
 <!-- translation-status: AI-assisted, unreviewed -->
