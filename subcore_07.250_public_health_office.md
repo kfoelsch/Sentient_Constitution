@@ -48,7 +48,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 - **Its services:**
   - buys, stores, and distributes vaccines and other medical countermeasures (§5 *Vaccines and Countermeasures*);
   - keeps essential medicines affordable and in supply (§6 *Affordable Medicines*); and
-  - puts preventive care first, removes barriers to it, and runs community health programs (§7 *Preventive Care*);
+  - puts preventive care first, removes barriers to it, runs community health programs, and gives mental health equal footing (§7 *Preventive Care and Mental Health*);
 - **Its bounds:**
   - works within firm limits on its power (§9 *Limits on Its Power*);
   - works with other bodies as an equal (§10 *Working with Other Bodies*); and
@@ -65,6 +65,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - vaccines and other countermeasures the office buys are free at the point of use, allocated by a published rule based on risk and need, and never by wealth, status, or connections;
 - preventive services on its published list are free at the point of use and offered close to where sentients live, learn, and work;
+- mental-health care stands on the same footing as physical care, and a sentient in a mental-health crisis can reach a free crisis line at any hour and is met by trained health responders;
 - every medicine on the essential medicines list is affordable at a published price, and the office acts at once to restore supply when one runs short;
 - health data about a sentient is used only for health, leaves the office only as statistics or under a published rule for care, and never reaches enforcement, intelligence, immigration, or an employer;
 - taking a vaccine or treatment the office supplies stays the sentient's own choice, within the limits of [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); and
@@ -272,8 +273,8 @@ When a listed medicine runs short or is priced out of reach, the office acts on 
 - **Public supply of last resort:** where no maker will supply at the published price, the office may contract for supply or for public manufacture through the Public Contracting Office; and
 - **No hoarding:** it allocates scarce stock by the same published rule of §5.2 (*Allocation and Distribution*).
 
-<a id="7-preventive-care"></a>
-### 7. Preventive Care
+<a id="7-preventive-care-and-mental-health"></a>
+### 7. Preventive Care and Mental Health
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -285,9 +286,9 @@ When a listed medicine runs short or is priced out of reach, the office acts on 
 
 <br>
 
-*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy.*
+*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders.*
 
-The office puts prevention first under the three subsections below.
+The office puts prevention first, and treats mental health as part of health, under the four subsections below.
 
 <a id="71-prevention-first"></a>
 #### 7.1 Prevention First
@@ -320,6 +321,23 @@ The office deploys community health programs on these terms:
 - **How programs answer for results:**
   - **Measured:** each program has published goals and results, and the office changes or ends any program that its evidence shows is not working; and
   - **Voluntary:** taking part is voluntary, and no benefit, service, or right depends on taking part.
+
+<a id="74-mental-health"></a>
+#### 7.4 Mental Health
+
+The office treats mental health as part of health on these terms:
+
+- **Equal footing:**
+  - **On the lists:** mental-health services sit on the preventive services list, and mental-health medicines on the essential medicines list, chosen by the same evidence rules as physical care;
+  - **In price:** what a sentient pays for mental-health care is held to the same out-of-pocket cap as physical care under §6.2 (*Prices and Purchasing*); and
+  - **In its watch:** it watches mental health, suicide, and self-harm across the population as it watches disease under §4.1 (*What It Watches*);
+- **Crisis help:**
+  - **Crisis line:** it funds providers to run a free crisis line that any sentient can reach at any hour, in the languages its population uses;
+  - **Health-led response:** it funds mobile crisis teams of trained health responders, so that a mental-health crisis is answered by health workers rather than enforcement officers, except where a real and immediate threat of violence requires enforcement to attend as well; and
+  - **No detention by the office:** neither the office nor the responders it funds may detain or treat a sentient without consent, except under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and its review;
+- **Prevention and support:**
+  - **Suicide prevention:** it keeps a published suicide prevention plan, built on evidence, that covers follow-up care after a crisis, safer access to the means of self-harm, and responsible public reporting; and
+  - **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §7.3 (*Community Programs*).
 
 <a id="8-guidance-and-emergency-advice"></a>
 ### 8. Guidance and Emergency Advice
@@ -443,7 +461,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Reach:** time from receipt to delivery of countermeasures, and coverage by group and place;
 - **Prices and spending:** prices paid and charged for listed medicines, and out-of-pocket costs;
 - **Shortages:** shortages of listed medicines, and time to restore supply;
-- **Prevention:** coverage of listed preventive services by group and place, and the measured results of each community program; and
+- **Prevention:** coverage of listed preventive services by group and place, and the measured results of each community program;
+- **Crisis response:** time to answer the crisis line, time for a crisis team to arrive, and how often enforcement attends a mental-health crisis; and
 - **Health gaps:** gaps in health and access between groups and places.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
