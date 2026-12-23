@@ -18,6 +18,7 @@ The folder is named `adoption` so operators can find it. Opening a file here is 
 | Announcing this corpus so fit parties can find it | [`ANNOUNCEMENT.md`](ANNOUNCEMENT.md) |
 | Asking where this would actually fit | [`FIT_SITUATIONS.md`](FIT_SITUATIONS.md) |
 | Asking which bodies, in what order, at what staff and funding, for size *N* and Class *X* | [`MINIMUM_VIABLE_ADOPTER.md`](MINIMUM_VIABLE_ADOPTER.md) |
+| A group of about 2 to 40 using this as a guide, without adopting it (start to finish; first draft, untested) | [`SMALL_GROUP_GUIDE.md`](SMALL_GROUP_GUIDE.md) |
 | Two sentients, or a first qualifying body | [`FIRST_ADOPTER_KIT.md`](FIRST_ADOPTER_KIT.md) |
 | More than two sentients (*n*-party sitting, handoff gates, labeled-not-live §10.3 template) | [`COOPERATION_SCALING_KIT.md`](COOPERATION_SCALING_KIT.md) |
 | Founding an institution (ordinary cooperative / research body, or constitutional-function machinery after an adoption document) | [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) |

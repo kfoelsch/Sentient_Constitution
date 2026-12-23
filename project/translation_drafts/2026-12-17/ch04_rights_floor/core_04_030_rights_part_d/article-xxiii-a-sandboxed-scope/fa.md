@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 60f875ab9d6b37374f23a052c4ad5aa7d56856637c265a319e751355be32e73f -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: e8ceb463e0f6bf9558917ae2e88aa73453faffa2f48b8c1e697b12203385afcd -->
 <!-- source-title: Article XXIII-A: Sandboxed Scope -->
 <!-- source-anchor: #article-xxiii-a-sandboxed-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->

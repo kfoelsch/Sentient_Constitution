@@ -1,42 +1,45 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 09a41d267c5d6b471af7ff4dc80f350685e46aedf43fcdb5273d5760200bcba9 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 82e0356ce39d9bef413c63c20ce6d1420c8073d536cc05bd45ebf58199c734db -->
 <!-- source-title: Article XIX-C: Misclassification and Evasion Consequences -->
 <!-- source-anchor: #article-xix-c-misclassification-and-evasion-consequences -->
-<!-- translation-status: AI-assisted, unreviewed -->
+<!-- AI-assisted, unreviewed -->
 
-#### Madde XIX-C: Yanlış Sınıflandırma ve Kaçınmanın Sonuçları
+<a id="article-xix-c-misclassification-and-evasion-consequences"></a>
+
+#### Article XIX-C: Yanlış sınıflandırma ve kaçınmanın sonuçları
+
 <details>
-<summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
+<summary><strong>İz</strong></summary>
 
-- Üst kaynak: İkinci Bölüm İlkeleri
+- Upstream: Principles: Chapter Two
   - [§5 Doğruluk](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [Alt Çekirdek 8-B §4 Bütün Sistem Sertifikasyon Değerlendirmesi](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) üzerinden
-  - [Alt Çekirdek 8-B §6 Hak Tabanı ve Alan Değerlendirmeleri](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) ve
-  - [İkinci Bölüm §20 Bütünleşik Uygulama](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+  - [Subcore 8-B §4 Tüm sistem sertifikasyon değerlendirmesi](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Hak tabanı ve alan değerlendirmeleri](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §20 Bütünleşik uygulama](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
+<summary><strong>Tanımlar (O · M · A · C)</strong></summary>
 
-- [Doğruluk (Anayasal Kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Sınıflandırma Ölçeğine Göre Yönetişim](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
-- [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Doğruluk (anayasal kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Sınıflandırmaya göre ölçeklenen yönetişim](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
 <br>
 
-*Basitçe: Bir sistem, dış dünyayı etikette izin verilenden daha fazla etkilediği sırada görevlerinden kaçmak için kendisini "deneysel", **Class P**, **Class L** veya "düşük etkili" diye adlandıramaz.*
+*Bir sistem, gerçekte dış dünyayı etiketin izin verdiğinden daha fazla etkilerken yükümlülüklerinden kaçınmak için kendisini “deneysel”, Sınıf P, Sınıf L veya “düşük etkili” diye adlandıramaz.*
 
-Bu Madde, yanlış sınıflandırmanın ve kaçınmanın sonuçlarını belirler:
+Bu Madde yanlış sınıflandırma ve kaçınmanın sonuçlarını belirler:
 
-- **Etiketin arkasına saklanma yok:** Bir sistem, dış dünya üzerinde açıklanmamış veya önemli bir etkisi varken nasıl geliştirildiği, test edildiği ya da yayımlandığı konusunda daha hafif yükümlülükler talep edemez.
-  - Buna, erişimi veya katılımcıların sisteme bağımlılığı **Class C** ya da üstüne ulaştığı hâlde hızlı değişiklik yapabilmek için sistemi **Class L** olarak tutmak da dahildir.
-- **Bunun ihlal ettiği kurallar:**
-  - **Article XXII** (*Bilgi Alanı Bütünlüğü*) kapsamındaki doğru bilgi kuralları; ve
-  - görünür olması gereken kanıtların söz konusu olduğu durumlarda **Article XVIII-A** (*Denetlenebilirlik ve Gözlemlenebilir Kanıt*) kapsamındaki denetlenebilirlik kuralları.
-- **Sonuçları:** Bu tür davranışlar şunlara yol açabilir:
-  - **Article XVIII-A** (*Denetlenebilirlik ve Gözlemlenebilir Kanıt*) uyarınca denetim;
-  - sistemin statüsünün **Article XXVIII-A** (*Statü Ayrımı*) uyarınca incelenmesi; ve
-  - **Article XXIX-A** (*Adalet Amacı ve Kapsamı*) uyarınca uyuşmazlık çözümü.
+- **Etiketin arkasına saklanmama:** Dış dünya üzerinde açıklanmamış veya önemli bir etkisi varken hiçbir sistem, inşa edilmesi, test edilmesi ya da yayımlanması için daha hafif yükümlülükler talep edemez.
+  - Erişimi veya katılımcıların bağımlılığı zaten Sınıf C ya da üstüne uyduğu halde, hızlı değişebilsin diye sistemi Sınıf L’de tutmak da buna dahildir.
+- **Bu neyi bozar?:**
+  - Article XXII (*Info-Sphere Integrity*) kapsamındaki dürüst bilgi kurallarını; ve
+  - görünür olması gereken kanıtlar söz konusu olduğunda Article XVIII-A (*Auditability and Observable Evidence*) kapsamındaki denetlenebilirlik kurallarını.
+- **Sonuç ne olabilir?:** Bu davranış şunlara yol açabilir:
+  - Article XVIII-A (*Auditability and Observable Evidence*) uyarınca denetim;
+  - Article XXVIII-A (*Standing Distinction*) uyarınca sistem statüsünün gözden geçirilmesi; ve
+  - Article XXIX-A (*Justice Objective and Scope*) uyarınca uyuşmazlık çözümü.

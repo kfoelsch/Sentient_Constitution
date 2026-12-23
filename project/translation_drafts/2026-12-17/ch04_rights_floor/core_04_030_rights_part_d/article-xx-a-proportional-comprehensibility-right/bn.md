@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 9f97d5ce375e420e51b26adfa76bf5b74bcf9e270d0d9917048b075a42509691 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 6a80ed4b3c1827c6b2b94bf2fecbbe94a0447b0782bbdd9379aa431d549fb49a -->
 <!-- source-title: Article XX-A: Proportional Comprehensibility Right -->
 <!-- source-anchor: #article-xx-a-proportional-comprehensibility-right -->
 <!-- translation-status: AI-assisted, unreviewed -->

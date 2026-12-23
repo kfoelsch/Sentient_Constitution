@@ -1,25 +1,28 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 09a41d267c5d6b471af7ff4dc80f350685e46aedf43fcdb5273d5760200bcba9 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 82e0356ce39d9bef413c63c20ce6d1420c8073d536cc05bd45ebf58199c734db -->
 <!-- source-title: Article XIX-C: Misclassification and Evasion Consequences -->
 <!-- source-anchor: #article-xix-c-misclassification-and-evasion-consequences -->
-<!-- translation-status: AI-assisted, unreviewed -->
+<!-- AI-assisted, unreviewed -->
 
-#### ماده XIX-C: پیامدهای طبقه‌بندی نادرست و گریز
+<a id="article-xix-c-misclassification-and-evasion-consequences"></a>
+
+#### Article XIX-C: طبقه‌بندی نادرست و پیامدهای طفره‌روی
+
 <details>
-<summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
+<summary><strong>ردیابی</strong></summary>
 
-- مبانی بالادستی: اصول: فصل دو
-  - [§5 حقیقت](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)،
-  - [زیرمجموعه 8-B §4 ارزیابی گواهی‌دهی کل‌سامانه](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) از طریق
-  - [زیرمجموعه 8-B §6 ارزیابی‌های کف حقوق و حوزه‌ها](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)، و
-  - [فصل دو §20 کاربرد یکپارچه](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
+- Upstream: Principles: Chapter Two
+  - [§5 حقیقت](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
+  - [Subcore 8-B §4 ارزیابی گواهی کل سامانه](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 ارزیابی‌های کف حقوق و حوزه‌ها](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
+  - [Chapter Two §20 کاربرد یکپارچه](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
+<summary><strong>تعریف‌ها (O · M · A · C)</strong></summary>
 
-- [حقیقت (محدودیت قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [حکمرانی متناسب با طبقه‌بندی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
@@ -27,16 +30,16 @@
 
 <br>
 
-*به زبان ساده: یک سامانه نمی‌تواند خود را «آزمایشی»، **طبقه P**، **طبقه L** یا «کم‌اثر» بنامد تا از تعهداتش بگریزد، در حالی که در عمل بیش از آنچه آن برچسب اجازه می‌دهد بر جهان بیرون اثر می‌گذارد.*
+*یک سامانه نمی‌تواند خود را «آزمایشی»، ردهٔ P، ردهٔ L یا «کم‌اثر» بنامد تا از وظایفش بگریزد، در حالی که در عمل بیش از آنچه آن برچسب اجازه می‌دهد بر جهان بیرون اثر می‌گذارد.*
 
-این ماده پیامدهای طبقه‌بندی نادرست و گریز را بیان می‌کند:
+این ماده پیامدهای طبقه‌بندی نادرست و طفره‌روی را بیان می‌کند:
 
-- **پشت برچسب پنهان نشوید:** هیچ سامانه‌ای نمی‌تواند برای ساخت، آزمایش یا عرضه خود مدعی تکالیف سبک‌تر شود، در حالی که اثری اعلام‌نشده یا چشمگیر بر جهان بیرون دارد.
-  - این شامل نگه‌داشتن سامانه در **طبقه L** برای تغییر سریع آن نیز می‌شود، وقتی دامنه دسترسی آن یا میزان اتکای مشارکت‌کنندگان به آن، در واقع با **طبقه C** یا بالاتر مطابقت دارد.
-- **چه چیزی نقض می‌شود:**
-  - قواعد مربوط به اطلاعات درست در **ماده XXII** (*درست‌کاری حوزه اطلاعاتی*)؛ و
-  - هرگاه شواهدی که باید آشکار باشند در میان باشد، قواعد حسابرسی‌پذیری در **ماده XVIII-A** (*حسابرسی‌پذیری و شواهد قابل مشاهده*).
-- **پیامدها:** چنین رفتاری می‌تواند به این موارد منجر شود:
-  - حسابرسی طبق **ماده XVIII-A** (*حسابرسی‌پذیری و شواهد قابل مشاهده*)؛
-  - بازبینی وضعیت سامانه طبق **ماده XXVIII-A** (*تمایز وضعیت*)؛ و
-  - حل اختلاف طبق **ماده XXIX-A** (*هدف و دامنه عدالت*).
+- **پشت برچسب پنهان نشوید:** هیچ سامانه‌ای نمی‌تواند دربارهٔ ساخت، آزمون یا انتشار خود مدعی وظایف سبک‌تر شود، در حالی که اثری مهم یا اعلام‌نشده بر جهان بیرون دارد.
+  - این شامل نگه‌داشتن سامانه در ردهٔ L برای تغییر سریع آن است، وقتی دامنهٔ دسترسی یا میزان اتکای مشارکت‌کنندگان به آن از پیش با ردهٔ C یا بالاتر سازگار است.
+- **چه چیزی نقض می‌شود؟:**
+  - قواعد ارائهٔ صادقانهٔ اطلاعات در مادهٔ XXII (*Info-Sphere Integrity*)؛ و
+  - هرگاه شواهدی که باید آشکار باشند در میان باشد، قواعد ممیزی‌پذیری مادهٔ XVIII-A (*Auditability and Observable Evidence*).
+- **پیامد چیست؟:** این رفتار می‌تواند به موارد زیر بینجامد:
+  - ممیزی طبق مادهٔ XVIII-A (*Auditability and Observable Evidence*)؛
+  - بازبینی جایگاه سامانه طبق مادهٔ XXVIII-A (*Standing Distinction*)؛ و
+  - حل تعارض طبق مادهٔ XXIX-A (*Justice Objective and Scope*).

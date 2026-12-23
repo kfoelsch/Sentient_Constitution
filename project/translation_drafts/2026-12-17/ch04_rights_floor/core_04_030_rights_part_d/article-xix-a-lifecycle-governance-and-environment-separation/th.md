@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: d9586b80d3a99e83e751f58194ac9aad075c63f315060271ec6c5235009115b2 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: f43019ac15498f991dbe981f04a26d5e44188b8830241d777a79c41092dc6c01 -->
 <!-- source-title: Article XIX-A: Lifecycle Governance and Environment Separation -->
 <!-- source-anchor: #article-xix-a-lifecycle-governance-and-environment-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,6 @@
 
 - หลักการต้นทาง: บทที่สอง
   - [§4 ความปลอดภัย](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [บทที่สอง §4 ความปลอดภัย](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [ซับคอร์ 8-B §4 การประเมินการรับรองทั้งระบบ](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) ต่อเนื่องถึง
   - [ซับคอร์ 8-B §6 การประเมินสิทธิขั้นพื้นฐานและโดเมน](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), และ
   - [บทที่สอง §20 การประยุกต์แบบบูรณาการ](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20).

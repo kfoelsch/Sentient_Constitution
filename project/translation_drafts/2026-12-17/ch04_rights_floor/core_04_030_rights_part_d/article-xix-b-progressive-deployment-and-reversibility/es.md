@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 1707defbfaeff64b36dcb78cbb241bc4c38aa52b37083742eab61a898766ebb5 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 35960ab8baf977553ff6fb60be30e637056030028680c102325f5cf394efaf9f -->
 <!-- source-title: Article XIX-B: Progressive Deployment and Reversibility -->
 <!-- source-anchor: #article-xix-b-progressive-deployment-and-reversibility -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Principios de origen: Capítulo Dos
   - [§4 Seguridad](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§12.1 Principios básicos de compensación](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), y
+  - [§12.1 Principios fundamentales de ponderación entre intereses](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), y
   - [Subcore 8-B §4 Evaluación de certificación de todo el sistema](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4), mediante
   - [Subcore 8-B §6 Evaluaciones del piso de derechos y de los ámbitos](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 </details>
@@ -42,4 +42,4 @@ Para los sistemas de **Clase A, Clase B y Clase C**, un cambio que amplíe el im
   - restaurar o compensar lo perdido cuando no sea viable una reversión completa.
 
   Para un sistema de Clase L, a menudo basta con conservar la versión anterior o una copia de seguridad que pueda restaurarse.
-- **Cuando una publicación pueda hacer imposible la reparación (todas las clases):** Si una publicación pudiera causar [Daño Irreversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) o impedir permanentemente la restauración de un Piso de Derechos u otro requisito constitucional, no podrá realizarse sin precauciones reforzadas previas a la publicación —demostrar la necesidad, explicar por qué no sirve ninguna opción reversible y qué salvaguardas contienen el riesgo— y sin comunicar por escrito las razones a las partes interesadas afectadas antes de la publicación, conforme al [Capítulo Dos §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*Principios básicos de compensación*) y a [Reversibilidad](definitions/safety_resilience_emergency.md#defc-s64-reversibility) en el Capítulo Tres.
+- **Cuando una publicación pueda hacer imposible la reparación (todas las clases):** Si una publicación pudiera causar [Daño Irreversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) o impedir permanentemente la restauración de un Piso de Derechos u otro requisito constitucional, no podrá realizarse sin precauciones reforzadas previas a la publicación —demostrar la necesidad, explicar por qué no sirve ninguna opción reversible y qué salvaguardas contienen el riesgo— y sin comunicar por escrito las razones a las partes interesadas afectadas antes de la publicación, conforme al [Capítulo Dos §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*Principios fundamentales de ponderación entre intereses*) y a [Reversibilidad](definitions/safety_resilience_emergency.md#defc-s64-reversibility) en el Capítulo Tres.
