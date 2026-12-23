@@ -29,18 +29,18 @@ This file is the constitutional owner of definitions on **development, family, a
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
 - **Joint invocation:** where chosen family or care relationships, reproductive or family-forming choices, forced separation, or synthetic, hybrid, or operator-controlled creation of new sentients is material.
-- **Scope:** where joint invocation is met, the Participation home for chosen family and care, reproductive and family-forming choices, limits on forced separation, and synthetic, hybrid, or operator-controlled creation of new sentients. Ordinary pregnancy and childbirth remain under reproductive autonomy and, after a child exists, developing-sentient care — not Instantiation Consent liability. Developing-sentient status, best-interest decisions, and graduated capability live in [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) under [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
-- **Owner floor:** implements [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*), and [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-non-separation) (*Non-Separation*).
+- **Scope:** where joint invocation is met, the Participation home for chosen family and care, reproductive and family-forming choices, limits on forced separation, and synthetic, hybrid, or operator-controlled creation of new sentients. Ordinary pregnancy and childbirth remain under reproductive autonomy and, after a child exists, developing-sentient care — not Instantiation Consent liability. Developing-sentient status, best-interest decisions, and graduated capability live in [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) under [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- **Owner floor:** implements [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*), and [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
 
 **Topic group members.** This group comprises:
 - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) — relationships of support and intimacy that sentients choose.
 - [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) — decision-making over reproductive and lineage-creation choices.
 - [Non-Separation](development_family_care.md#defp-s44-non-separation) — limits on forced separation from protected care relationships.
-- [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) — nested VIII-C subgroup for creation and creator stewardship:
+- [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) — nested subgroup for creation and creator stewardship:
   - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation;
   - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient; and
   - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do.
-- [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) — who is developing, how decisions about them must be made, and how participation scales (**Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
+- [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) — who is developing, how decisions about them must be made, and how participation scales (**Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
 
@@ -49,7 +49,11 @@ This file is the constitutional owner of definitions on **development, family, a
 
 #### Derivation, Instantiation, and the Parent-System Relationship
 
-This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) creation and creator-stewardship definitions within the Family topic group — not a separate Def.P cluster.
+This nested sub-block is the joint home for creation and creator-stewardship definitions within the Family topic group — not a separate Def.P cluster. It serves:
+
+- **Article VIII-C** (*Creating New Sentients*);
+- **Article VIII-D** (*Large-Scale Creation*); and
+- **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*).
 
 **Sub-block members.** This sub-block comprises:
 
@@ -70,8 +74,8 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 - Downstream:
   - Principles:
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
-    - [3. Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (derivation / dignity read-with **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) stack).
-- Owner floor: [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*).
+    - [3. Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (derivation / dignity read-with **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) stack).
+- Owner floor: [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*).
 - Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation).
 - Read with: the
   - [Animal Life, Sentient Life, and Sentience Status cluster](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status),
@@ -178,7 +182,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship).
+- Owner floor: [Article VIII-C: Creating New Sentients](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) and [Article VIII-D: Large-Scale Creation](../core_04.010_rights_part_b.md#article-viii-d-large-scale-creation).
 - Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation).
 - Boundary: ordinary biological conception, pregnancy, gestation, and childbirth route to [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy); care after a child exists routes to [**Def.P3** *Best-Interest Standard*](development_family_care.md#defp31-best-interest-standard) / [Developing Sentient](development_family_care.md#defp32-developing-sentient).
 </details>
@@ -217,7 +221,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
     - Large-scale or capacity-driven in-scope creation must also satisfy:
       - Chapter Two §18 (*Systemic Evaluation Requirement*) non-concentration and productive-capacity rules;
       - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) where later populations are materially affected; and
-      - the independent review before it begins, where [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-review-before-large-scale-creation) (*Derivation, Instantiation, and the Parent-System Relationship*) requires one.
+      - the independent review before it begins, where [Article VIII-D](../core_04.010_rights_part_b.md#viii-d-review-before-large-scale-creation) (*Large-Scale Creation*) requires one.
     - Do not treat ordinary pregnancy or childbirth — intended or accidental — as Instantiation Consent non-compliance, and do not use imperfect conditions facing a birthing parent as a substitute for that assessment.
 <a id="instantiation-consent-constitutional-c"></a>
 - **What must hold**
@@ -229,7 +233,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
     without meeting the consent, best-interest, and non-concentration tests above.
   - **Secondary failure — false Instantiation Consent framing:** treating poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or treating the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
   - **Secondary failure — creation to shift a vote:** creating sentients, or inducing branches to elect to be distinct, for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice). The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility).
-  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient to put its creator's interests first or to support one side in a vote, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Derivation, Instantiation, and the Parent-System Relationship*). The failure is the creator's and does not reduce the created sentient's vote.
+  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient to put its creator's interests first or to support one side in a vote, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*). The failure is the creator's and does not reduce the created sentient's vote.
   - **Non-failure:** pregnancy or childbirth by itself — intended or accidental — is not a primary or secondary Instantiation Consent failure.
 
 ---
@@ -242,7 +246,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-non-separation) (*Non-Separation*).
+- Owner floor: [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
 - Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) where developing-sentient separation is materially implicated; [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) where derived-sentient separation is materially implicated.
 </details>
 
@@ -301,7 +305,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship).
+- Owner floor: [Article VIII-E: Derived Sentients and the Parent-System Relationship](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship).
 - Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation).
 </details>
 
@@ -353,7 +357,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*); read with **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) where derivation, instantiation, or parent-system relationships are materially implicated.
+- Owner floor: [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*); read with **Article VIII-C** (*Creating New Sentients*) and **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) where derivation, instantiation, or parent-system relationships are materially implicated.
 - Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); [**Def.P4** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)* where autonomy and agency routing materially applies.
 - Read with:
   - [Consent](agency_consent_expression.md#defp-s12-consent),
@@ -425,9 +429,9 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- Owner floor: [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
 - Read with:
-  - [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*);
+  - [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*);
   - [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) where care, derivation, or instantiation contexts invoke this cluster;
   - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient);
   - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent);
@@ -461,7 +465,7 @@ It prevents status, best-interest, and scaling framings from being separated in 
 - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) — how decisions about them must be made;
 - [Graduated Capability](development_family_care.md#defp33-graduated-capability) — how participation and rights-exercise scale as capability develops;
 - [Youth Seat](development_family_care.md#defp34-youth-seat) — a reserved seat on a public body for a sentient who is, or recently was, developing;
-- [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*), as the Rights-Floor owner.
+- [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*), as the Rights-Floor owner.
 
 **Anti-bypass.** Compartments: status, care, education, and participation. Separating them is non-compliant where it preserves nominal Rights-Floor attachment while defeating best-interest reasoning or using age proxies to lock out participation. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
@@ -479,7 +483,7 @@ See **Anti-Segmentation Principle**.
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Best-interest standard* provision.
+- Owner floor: [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Best-interest standard* provision.
 - Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) where care, derivation, or instantiation contexts invoke best-interest.
 - Read with:
   - [Developing Sentient](development_family_care.md#defp32-developing-sentient),
@@ -497,7 +501,7 @@ See **Anti-Segmentation Principle**.
     - **Covers:** The substantive standard for decisions that materially affect a [Developing Sentient](development_family_care.md#defp32-developing-sentient). Those decisions must reflect the developing sentient's own interests and preferences to the extent ascertainable under their capability profile, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Self-Determination](agency_consent_expression.md#defp44-self-determination). It binds decisions made by:
       - parents and other family members;
       - caretakers;
-      - parent-system actors under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*);
+      - parent-system actors under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*);
       - operators;
       - institutions; and
       - states.
@@ -539,8 +543,8 @@ See **Anti-Segmentation Principle**.
 - Downstream:
   - Principles:
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
-    - [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (developing sentient / best-interest read-with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
-- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Developing-sentient floor* provision.
+    - [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (developing sentient / best-interest read-with **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
+- Owner floor: [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Developing-sentient floor* provision.
 - Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability).
 - Read with: the
   - [Animal Life, Sentient Life, and Sentience Status cluster](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status),
@@ -590,7 +594,7 @@ See **Anti-Segmentation Principle**.
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Graduated capability in governance and rights-exercise* provision.
+- Owner floor: [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Graduated capability in governance and rights-exercise* provision.
 - Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability).
 - Read with:
   - [Developing Sentient](development_family_care.md#defp32-developing-sentient),
@@ -646,7 +650,7 @@ See **Anti-Segmentation Principle**.
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Graduated capability in governance and rights-exercise* provision.
+- Owner floor: [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Graduated capability in governance and rights-exercise* provision.
 - Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability).
 - Read with:
   - [Developing Sentient](development_family_care.md#defp32-developing-sentient),

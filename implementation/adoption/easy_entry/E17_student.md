@@ -67,7 +67,7 @@ See: [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-a
 
 - **“I want this campus / this major / this ranking.”** A preferred course or campus is often a preference, not a floor. Equal access and a high-stakes system that can be challenged are the honest gain. This text will not invent a winner among two students’ preferences.
 
-- **“I’m an adult. Don’t use the child page on me.”** You do not have to take a teen or child label to use this page. This brief is for someone whose school, training, or credential is being used as a lever. It does not change the Rights Floor that applies to you. When what you may do yourself is actually at stake, those rules are located in the section on [Article VIII-D](../../../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability).
+- **“I’m an adult. Don’t use the child page on me.”** You do not have to take a teen or child label to use this page. This brief is for someone whose school, training, or credential is being used as a lever. It does not change the Rights Floor that applies to you. When what you may do yourself is actually at stake, those rules are located in the section on [Article VIII-F](../../../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability).
 
 - **“This isn’t education law at my school.”** Correct until a qualifying body adopts it. It does not override applicable education or labor law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
 

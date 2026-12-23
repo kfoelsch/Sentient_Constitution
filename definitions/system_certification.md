@@ -680,7 +680,7 @@ This file is the constitutional owner of definitions on **system certification**
     **Primary assessment:** Verify genuine voluntariness:
     - adequate information, time, reviewability, and reversibility up to irreversible execution consistent with the reversibility-under-uncertainty rule;
     - detect dependency pressure, manipulation, rushed framing, and care-substitute routing where discontinuation is offered or operationalized instead of required mental-health care, physical healthcare, disability support, housing, or other survival essentials under **Articles III-A** (*Survival*), **III-B** (*Bodily-Maintenance and Healthcare Access*), and **VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
-    - apply [Graduated Capability](development_family_care.md#defp33-graduated-capability) for [Developing Sentient](development_family_care.md#defp32-developing-sentient) cases under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+    - apply [Graduated Capability](development_family_care.md#defp33-graduated-capability) for [Developing Sentient](development_family_care.md#defp32-developing-sentient) cases under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 <a id="voluntary-discontinuation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**

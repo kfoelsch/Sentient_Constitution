@@ -51,13 +51,13 @@ See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-surviva
 - **Today:** Someone hints that a single-parent home is already a risk. Single parent, chosen family, or non-marital care is treated as incomplete and therefore easier to override.
 - **With this Constitution:** You may form, keep, and leave family and care relationships of your choosing. A one-parent home is not itself a reason to take the child. A lasting split from a child you care for is allowed only if it is actually needed to prevent harm, no bigger than that harm, decided fairly, and open to challenge. A long split has to be looked at again.
 
-See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-E](../../../core_04.010_rights_part_b.md#article-viii-e-non-separation); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation).
+See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation).
 
 **The child’s interests are not a spare argument for the other adult’s convenience.**
 - **Today:** “For the child” is used to move the child, change who they live with, or put another adult in charge — without asking what actually helps this child, and without asking them as far as they can show what they want.
 - **With this Constitution:** Those decisions have to be about this child’s own interests, including what they can show they want — not about a quieter house, a “complete” family, or an easier adult schedule. Calling it “for the child” is not enough.
 
-See: [Article VIII-D](../../../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability).
+See: [Article VIII-F](../../../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability).
 
 ## What you might reasonably object to
 

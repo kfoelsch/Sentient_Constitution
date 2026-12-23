@@ -1359,10 +1359,6 @@
       "snippet": "Chapter Four | <summary><strong><span style=\"color: #2563eb;\">Reader guidance (non-operative): Part B position in Chapter Four</span></"
     },
     {
-      "key": "core_04.010_rights_part_b.md::60d48f09650d",
-      "snippet": "Chapter Twenty-One | - Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-C** (*Derivat"
-    },
-    {
       "key": "core_04.010_rights_part_b.md::61ff8ec5d3d9",
       "snippet": "Chapter Two | Differential treatment is permitted only where it is necessary, proportionate, substantively fair, and consistent with *"
     },
@@ -1431,6 +1427,10 @@
       "snippet": "Chapter Three | - **Derived-sentient recognition:** A sentient derived from an existing system — by copying, fine-tuning, forking, hybri"
     },
     {
+      "key": "core_04.010_rights_part_b.md::979fdfbc401d",
+      "snippet": "Chapter Twenty-One | - Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-E** (*Derived"
+    },
+    {
       "key": "core_04.010_rights_part_b.md::989290b7508c",
       "snippet": "Chapter Three | - Such involuntary deprivation is categorically prohibited under **Article XXIX-B** (*Restriction Floors*) and is govern"
     },
@@ -1455,6 +1455,10 @@
       "snippet": "Chapter Four | Once Chapter Four protects the derived sentient, the parent-system actor's agreement to a license, terms of service, or "
     },
     {
+      "key": "core_04.010_rights_part_b.md::af00ce5af503",
+      "snippet": "Chapter Three | - care of a child after birth is governed by **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Cap"
+    },
+    {
       "key": "core_04.010_rights_part_b.md::aff4ece2956e",
       "snippet": "Chapter Three | - Publication must be in good faith, as set out in the Chapter Three definition of [*Good Faith*](definitions/truth_and_"
     },
@@ -1465,10 +1469,6 @@
     {
       "key": "core_04.010_rights_part_b.md::b837636c694c",
       "snippet": "Chapter Twenty-One | - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty-One**."
-    },
-    {
-      "key": "core_04.010_rights_part_b.md::b972cab226a2",
-      "snippet": "Chapter Three | - care of a child after birth is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Cap"
     },
     {
       "key": "core_04.010_rights_part_b.md::bac56bc3adb6",
@@ -9659,12 +9659,12 @@
       "snippet": "Chapter Fourteen | - the individual locks and **Chapter Fourteen** apply to the sentients involved instead."
     },
     {
-      "key": "subcore_12.010_special_locks.md::f19fb4bddcbc",
-      "snippet": "Chapter Twelve | Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gate"
+      "key": "subcore_12.010_special_locks.md::c500a375ab0b",
+      "snippet": "Chapter Three | - **Separation:** where the lock separates a protected care relationship, **Article VIII-G** (*Non-Separation*) and [Cha"
     },
     {
-      "key": "subcore_12.010_special_locks.md::f73f045dd3b5",
-      "snippet": "Chapter Three | - **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Cha"
+      "key": "subcore_12.010_special_locks.md::f19fb4bddcbc",
+      "snippet": "Chapter Twelve | Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gate"
     },
     {
       "key": "subcore_12.020_protective_containment_and_stasis.md::743209e6465c",

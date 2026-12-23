@@ -40,7 +40,7 @@
 
 Decided by the custodian and entered 2026-12-23 (2194th move): testing before an AI system gets any power to act, reliability evidence for high-harm roles, no forced inspection of a mind, no change to a recognized mind without consent, review before large-scale creation, no instilled loyalty, and a second vote after fast growth.
 
-- [ ] Test the default figures before the announcement (both sets are adopter-tunable): 1% of the electorate and ten sentients for large-scale creation ([Article VIII-C](core_04.010_rights_part_b.md#viii-c-review-before-large-scale-creation)), and 10% and one hundred sentients for the second vote ([Subcore 20-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](subcore_20.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable)). Try them on a small community and a very large one.
+- [ ] Test the default figures before the announcement (both sets are adopter-tunable): 1% of the electorate and ten sentients for large-scale creation ([Article VIII-D](core_04.010_rights_part_b.md#viii-d-review-before-large-scale-creation)), and 10% and one hundred sentients for the second vote ([Subcore 20-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](subcore_20.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable)). Try them on a small community and a very large one.
 
 ### Everyday reader improvements
 

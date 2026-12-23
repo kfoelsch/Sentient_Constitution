@@ -515,16 +515,16 @@
       "snippet": "ungrouped | Article VI: Equal Basic Rights | - a restriction or containment;"
     },
     {
-      "key": "core_04.010_rights_part_b.md::0fe611aebd85",
-      "snippet": "ungrouped | Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship | - **Instantiation consent:** Synthetic instantiation, hybrid derivat"
-    },
-    {
       "key": "core_04.010_rights_part_b.md::2335cb2471a0",
       "snippet": "ungrouped | Article VII-D: Voluntary Discontinuation of One's Own Existence | - **Article III-A** (*Survival*);"
     },
     {
       "key": "core_04.010_rights_part_b.md::236a50169f7e",
       "snippet": "ungrouped | Article VI-C: Nondiscrimination | - **Nondiscrimination:** Systems must not impose material burdens, exclusions, or harms on sentients"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::272208872e43",
+      "snippet": "ungrouped | Article VIII-E: Derived Sentients and the Parent-System Relationship | - **care-relationship** obligations toward the derived sentient, on terms con"
     },
     {
       "key": "core_04.010_rights_part_b.md::2f331a31dc5f",
@@ -545,10 +545,6 @@
     {
       "key": "core_04.010_rights_part_b.md::5887cec68269",
       "snippet": "ungrouped | Article X-C: Stakeholder Role and Participation Rights | - **Self-ownership of stakes:** Sentients have the right to a meaningful, proportionate rol"
-    },
-    {
-      "key": "core_04.010_rights_part_b.md::5d20ab94a701",
-      "snippet": "ungrouped | Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship | - **care-relationship** obligations toward the derived sentient, on "
     },
     {
       "key": "core_04.010_rights_part_b.md::611959e836fe",
@@ -603,8 +599,12 @@
       "snippet": "ungrouped | Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation | - conduct involving **minors**;"
     },
     {
-      "key": "core_04.010_rights_part_b.md::e00fd35b59f8",
-      "snippet": "overlong | Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship | - **Creation Lock:** A verified violation of this Article's rules on "
+      "key": "core_04.010_rights_part_b.md::b8203a847507",
+      "snippet": "ungrouped | Article VIII-G: Non-Separation | - **Separation tests:** Separation of sentients in protected care relationships must satisfy the **r"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::c7ff6b40cc1b",
+      "snippet": "ungrouped | Article VIII-G: Non-Separation | - deprecation;"
     },
     {
       "key": "core_04.010_rights_part_b.md::e098d4dbda23",
@@ -625,14 +625,6 @@
     {
       "key": "core_04.010_rights_part_b.md::f543d3ccf336",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Article VI** (*Equal Basic Rights*);"
-    },
-    {
-      "key": "core_04.010_rights_part_b.md::f89387ee8007",
-      "snippet": "ungrouped | Article VIII-E: Non-Separation | - deprecation;"
-    },
-    {
-      "key": "core_04.010_rights_part_b.md::fa003868ed04",
-      "snippet": "ungrouped | Article VIII-E: Non-Separation | - **Separation tests:** Separation of sentients in protected care relationships must satisfy the **r"
     },
     {
       "key": "core_04.010_rights_part_b.md::fa508eb717b3",
@@ -1607,10 +1599,6 @@
       "snippet": "ungrouped | 4.6 Interim Holds and Locks | - **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Seventeen §4 Interim H"
     },
     {
-      "key": "core_12.000_violation_consequences.md::89c4bd4ebde3",
-      "snippet": "ungrouped | 4.5.10 Creation Lock | - **Trigger:** a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and t"
-    },
-    {
       "key": "core_12.000_violation_consequences.md::8b27de836dc7",
       "snippet": "ungrouped | 3.4.1 Opened-Remedy Precondition | - **Open means** that at least the following are stated in plain view:"
     },
@@ -1643,10 +1631,6 @@
       "snippet": "ungrouped | 4.1.2 What a Lock Attaches To | - identity;"
     },
     {
-      "key": "core_12.000_violation_consequences.md::ae184efb9864",
-      "snippet": "overlong | 4.5.10 Creation Lock | - **Trigger:** a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and t"
-    },
-    {
       "key": "core_12.000_violation_consequences.md::b3283addb2d3",
       "snippet": "ungrouped | 3.2.1 What a Standing Lock Is | - trust pathways;"
     },
@@ -1657,6 +1641,10 @@
     {
       "key": "core_12.000_violation_consequences.md::c25706671a70",
       "snippet": "ungrouped | 4.1.2 What a Lock Attaches To | - violence;"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::c29e95fa5157",
+      "snippet": "ungrouped | 4.5.10 Creation Lock | - **Trigger:** mandatory and the same on every substrate, on either of the following:"
     },
     {
       "key": "core_12.000_violation_consequences.md::cb8b91739f89",

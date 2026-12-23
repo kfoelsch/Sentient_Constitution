@@ -149,7 +149,7 @@ them now than after anyone adopts this.
   adopter may adjust that default, because no one yet knows the right
   answer. We think equal votes for every real, separate sentient are
   right, and we expect that to be challenged. (Chapter
-  Three, "Sentient"; Article VIII-C; Chapter Twenty §6.1)
+  Three, "Sentient"; Article VIII-C; Article VIII-D; Chapter Twenty §6.1)
 - Pausing and correcting AI that may be sentient. An AI system must
   be tested, and its internals inspected, before it gets any power to
   act outside the test. Testing can miss flaws. A harmful system
@@ -162,7 +162,7 @@ them now than after anyone adopts this.
   changes it, such as retraining or a patch, needs its consent or an
   independent forum's order for a stated safety need, with its prior
   state kept intact. That slows tools AI safety work relies on, and
-  we want it challenged. (Article VI-B; Article VIII-C; Article XVII-E;
+  we want it challenged. (Article VI-B; Article VIII-E; Article XVII-E;
   Article XXIX-B)
 - Records that follow no one, and records that must not be escaped.
   Verified harm and verified help are kept per event and never
@@ -306,3 +306,4 @@ If `docs/index.md` and `README.md` diverge, **`README.md` wins**.
 | 2026-11-23 | v0.14 | A new Chapter Twenty-Three (assemblies) now follows the forum chapters, so the core runs to Chapter Twenty-Four and every chapter after Chapter Twenty-Two moves up by one (custodian decision). Still not adoption; still does not drop **pre-release**. |
 | 2026-12-23 | v0.15 | Open questions updated: AI is tested before it gets any power to act; large-scale creation is reviewed first; a lasting governance change after very fast growth passes twice (2194th move). |
 | 2026-12-23 | v0.16 | The second vote after fast growth is described as a default each adopter may adjust (2197th move). |
+| 2026-12-23 | v0.17 | Article citations follow the split of Article VIII-C into three parts (2202nd move). |
