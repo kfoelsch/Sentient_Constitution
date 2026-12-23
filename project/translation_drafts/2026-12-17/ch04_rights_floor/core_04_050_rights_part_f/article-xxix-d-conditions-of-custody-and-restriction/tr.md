@@ -1,47 +1,51 @@
-<!-- locale: tr -->
-<!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
-<!-- canonical-section-sha256: 6923869f89cc17a8c27bfb64f2dfb23598e0ec56adf57df1f76198975ce86bfc -->
-<!-- source-title: Article XXIX-D: Conditions of Custody and Restriction -->
-<!-- source-anchor: #article-xxix-d-conditions-of-custody-and-restriction -->
-<!-- translation-status: AI-assisted, unreviewed -->
-
-#### Madde XXIX-D: Gözetim ve kısıtlama koşulları
+<!--
+locale: tr
+source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
+source_section_sha256: ffcf470d36032818559efc1c5e3886f42cc49e84f40e097b069236010e5886f7
+source_title: Article XXIX-D: Conditions of Custody and Restriction
+source_anchor: #article-xxix-d-conditions-of-custody-and-restriction
+status: AI-assisted draft; requires human review
+-->
+#### Madde XXIX-D: Gözetim ve Kısıtlama Koşulları
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Dayanak ilkeler: Bölüm İki [§3.3 Aşağılayıcı Süreci Önleme](core_02.000_values_principles.md#33-anti-degrading-process) ve [§4 Güvenlik](core_02.000_values_principles.md#4-safety-harm-constraint).
-- Sonraki uygulama: [Alt Çekirdek 12-B Koruyucu Çevreleme, Yargılama Yalıtım Alanları ve Uzun Süreli Durgunluk](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis).
-- Birlikte okuyun: [Madde VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Bedenin Öz Sahipliği*); [Madde VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Zihnin Öz Sahipliği*); [Madde VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation) (*Ayırmama*); [Madde XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Vatansız Bırakmama*); [Madde XXIX-E](#article-xxix-e-suspension) (*Askıya Alma*).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
-
-- [Onur ve Eşit Ahlaki Konum](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
-- [Giderim ve Düzeltme](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-
-</details>
-<br>
-
-*Sade ifadeyle: gözetim altında olma, ev hapsi veya çevreleme; sentient'in sağlık hizmeti ya da sistem bakımını, hukuk danışmanını, konuşma ve giderim haklarını, aileyle temasını, eğitimini veya topluma dönüş planlamasını asla ortadan kaldırmaz. Duyu yoksunluğuna, gözden geçirilmemiş tek başına kapatmaya veya sentetik/melez bir sentient'in zihin ya da belleğini değiştirmeye de asla izin vermez.*
-
-<a id="xix-b-conditions-of-custody"></a>
-
-Hapis, ev hapsi, gözaltı, denetimli işletim, karantina, çevreleme veya benzer bir kısıtlama yürürlükteyken kısıtlanan sentient temel onur, sağlık, temsil ve yeniden katılım haklarını korur.
-
-**Kısıtlanan her sentient'in koruduğu haklar:**
-
-- sağlık ve ruh sağlığı bakımı; sentetik ve melez sentient'ler için bunun işletimsel eşdeğeri olan bakım, bütünlük kontrolleri ve bozulmadan çalışmayı sağlayan onurlu, işlevsel asgari kaynaklar (sınırsız ölçek, işlem hacmi veya harici araç erişimi değil; [Alt Çekirdek 12-B Koruyucu Çevreleme, Yargılama Yalıtım Alanları ve Uzun Süreli Durgunluk](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody) bölümüne bakın);
-- hakları etkileyen her süreçte hukuk danışmanına, savunucuya veya bağımsız temsilciye erişim;
-- olağan konuşma (yalnızca [Bölüm On İki §4.4.8 İfade Kilitleri](core_12.000_violation_consequences.md#448-expression-locks) uyarınca belirli ve doğrulanmış zararlı ifade davranışını kapatan dar bir ifade kilidi saklıdır), dilekçe, tanıklık, savunma, ihbar ve **Giderim ve Düzeltme** erişimi; **Madde XXV-C** (*Vatansız Bırakmama*) ile tutarlı olarak;
-- aile, bakım ilişkileri ve güvenilen kişilerle temas; yalnızca doğrulanmış bir risk gerektiriyorsa ve **Madde VIII-E** (*Ayırmama*) ile tutarlı biçimde sınırlanabilir;
-- kısıtlamanın önlenmesi için dar biçimde gerekçelendirilmediği sürece eğitim, öğretim veya yetkinlik geliştirme;
-- saklanan kayıtlarla, kişiye özgü dayanak olmadan kimlik bilgilerinin geri alınmasıyla ya da ilan edilmiş inceleme tetikleyicilerinin süresiz ertelenmesiyle iyileşmeyi baltalamayan yeniden katılım planlaması.
-
-**Yasak koşullar:**
-
-- amaç olarak veya kanıtlanmış gereklilik olmadan dayatılan duyu yoksunluğu, toplumsal yalıtım ya da aşağılanma;
-- güvenlik gerekçesiyle sunulsa bile, önceden yayımlanmış takvime göre bağımsız veya ikincil incelemesi olmayan tek başına kapatma ya da duyuları kısıtlama tedbirleri;
-- sentetik ve melez sentient'lerde **Madde VII-A** (*Bedenin Öz Sahipliği*) ve **Madde VII-B** (*Zihnin Öz Sahipliği*) ile çelişecek biçimde bellek, değerler veya durum taşıyan diğer bileşenleri silmek, üzerine yazmak, kopyalamak, çatallamak ya da değiştirmek veya iç duruma müdahale etmek.
-
-Kısıtlanan sentient'in deneyimini ve karar vermesini durdurmak askıya almadır ve [Madde XXIX-E](#article-xxix-e-suspension) (*Askıya Alma*) uyarınca yürür.
+- Üst kaynak: İkinci Bölüm [§3.3 Aşağılamayan Süreç](core_02.000_values_principles.md#33-anti-degrading-process) ve [§4 Güvenlik](core_02.000_values_principles.md#4-safety-harm-constraint) ilkeleri.
+- Alt kaynak: [Alt Çekirdek 12-B Koruyucu Muhafaza, Yargılama Korumalı Alanları ve Uzun Süreli Durgunluk](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis).
+- Birlikte okuyun: [Madde VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Bedenin Öz Sahipliği*); [Madde VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Zihnin Öz Sahipliği*); [Madde VIII-G](core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Ayrılmama*); [Madde XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Vatansız Olmama*); [Madde XXIX-E](#article-xxix-e-suspension) (*Askıya Alma*).
++</details>
++
++<details>
++<summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
++
++- [Onur ve Eşit Ahlaki Statü](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
++- [Giderim ve Onarım](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
++
++</details>
++
++<br>
++
++*Basitçe: Gözetim altında bulunmak, ev hapsi veya muhafaza; duyarlı varlığın sağlık hizmetini ya da sistem bakımını, danışmanı, konuşma ve giderim haklarını, aileyle teması, eğitimi veya yeniden katılım planını hiçbir zaman ortadan kaldırmaz; duyusal yoksunluğa, incelenmeyen tek başına hapse ya da sentetik veya hibrit bir duyarlının zihnini veya belleğini değiştirmeye de asla izin vermez.*
++
++<a id="xix-b-conditions-of-custody"></a>
++
++Hapis, ev hapsi, gözaltı, gözetimli işletim, karantina, muhafaza veya benzer bir kısıtlama yürürlükteyken kısıtlanan duyarlı varlık temel onur, sağlık, temsil ve yeniden katılım haklarını korur.
++
++**Kısıtlanan her duyarlı varlığın koruduğu haklar:**
++
++- sağlık ve ruh sağlığı bakımı; sentetik ve hibrit duyarlılar için bunun işletimsel eşdeğeri: bozulmadan çalışmayı sürdürmek için gereken bakım, bütünlük kontrolleri ve onurlu, işlevsel asgari kaynak düzeyi (sınırsız ölçek, iş hacmi veya harici araca erişim değil; [Alt Çekirdek 12-B Koruyucu Muhafaza, Yargılama Korumalı Alanları ve Uzun Süreli Durgunluk](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody) bölümüne bakın);
++- hakları etkileyen her süreçte avukata, savunucuya veya bağımsız temsilciye erişim;
++- olağan konuşma ([On İkinci Bölüm §4.4.8 İfade Kilitleri](core_12.000_violation_consequences.md#448-expression-locks) uyarınca belirli ve doğrulanmış zararlı ifade davranışını kapatan dar bir ifade kilidi dışında), dilekçe, tanıklık, savunma ve ihbar; ayrıca **Madde XXV-C** (*Vatansız Olmama*) ile uyumlu **Giderim ve Onarım** erişimi;
++- aile, bakım ilişkileri ve güvenilen kişilerle temas; yalnızca doğrulanmış risk gerektirdiğinde sınırlandırılır ve **Madde VIII-G** (*Ayrılmama*) ile uyumlu olmalıdır;
++- eğitim, öğretim veya yetenek geliştirme; bunu önlemek için dar kapsamlı gerekçe olmadıkça;
++- kayıtları saklayarak, bireyselleştirilmiş dayanak olmaksızın belgeleri/kimlik bilgilerini kaldırarak veya ilan edilen inceleme koşullarını süresiz erteleyerek onarımı zayıflatmayan yeniden katılım planlaması.
++
++**Yasak koşullar:**
++
++- kanıtlanmış gereklilik olmadan veya amaç olarak uygulanan duyusal yoksunluk, sosyal tecrit ya da aşağılayıcı muamele;
++- önceden yayımlanmış programa göre bağımsız veya ikincil inceleme olmaksızın güvenlik diye sunulan tek başına tutma veya duyusal kısıtlama önlemleri;
++- sentetik ve hibrit duyarlılar bakımından **Madde VII-A** (*Bedenin Öz Sahipliği*) ve **Madde VII-B** (*Zihnin Öz Sahipliği*) ile çelişecek biçimde belleği, değerleri veya durum taşıyan diğer bileşenleri silmek, üzerine yazmak, kopyalamak, çatallamak veya değiştirmek ya da iç duruma müdahale etmek.
++
++Kısıtlanan bir duyarlı varlığın deneyimini ve karar vermesini durdurmak askıya almadır ve [Madde XXIX-E](#article-xxix-e-suspension) (*Askıya Alma*) uyarınca yürür.
++
++<a id="article-xxix-e-suspension"></a>
