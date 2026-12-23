@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 20d9b8a4b5a77422f066e4b7ded4f0ae1866ae5a3003fd4393213475ede8e128 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 0f737ab8d843c835c4c7694ee63e691d43f7e6f0c2350055aa4f23e3e59b9bce -->
 <!-- source-title: Article XXII-B: Transparency, Auditability, and Contestability -->
 <!-- source-anchor: #article-xxii-b-transparency-auditability-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <details><summary><strong><span style="color: #2563eb;">定義（O・M・A・C）</span></strong></summary>
 - [透明性](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 </details>
 <br>
 *平易に言えば：意思決定や依拠に重大な影響を与える情報は、その情報源、方法、限界を開示しなければならず、センティエントには別の解釈を比較し、誤解を招く出力に異議を申し立てる実質的な能力がなければならない。*

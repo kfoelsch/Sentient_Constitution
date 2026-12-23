@@ -2583,128 +2583,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XXII-B: Transparency, Auditability, and Contestability",
       "source_anchor": "#article-xxii-b-transparency-auditability-and-contestability",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "0f737ab8d843c835c4c7694ee63e691d43f7e6f0c2350055aa4f23e3e59b9bce",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XXII-B. The archived Part D material did not include this current subsection. Fresh work. Prior 19-locale drafts match section SHA-256 20d9b8a4b5a77422f066e4b7ded4f0ae1866ae5a3003fd4393213475ede8e128; current source section changed to 0f737ab8d843c835c4c7694ee63e691d43f7e6f0c2350055aa4f23e3e59b9bce on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ar.md",
-          "draft_sha256": "6ba3d5316d6b1a52366f2e55ac4d8f54db79ad569d3c05cd4517a2da33259d68"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ar.md",
+          "draft_sha256": "4ea9ddf00a64866bb592227194265b860972a59f920977ee4bd3c85c717e59e8"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/bn.md",
-          "draft_sha256": "921a384ab2337863f6b737d397cf252cc6c47b9a6c7a1641057b15b4a46b8157"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/bn.md",
+          "draft_sha256": "6b42d7410f46973e82e7158ff51a151690b4d1e46e4e36b5967131accaf9dc69"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/es.md",
-          "draft_sha256": "c16a5af663612e05b5e7876f0b2af1e9caa692c84e79a4b371b06285a75e5b01"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/es.md",
+          "draft_sha256": "1218d22256ac4f520d5de94b75ae123fb395bfc61c490d652f1a29bcdb8efc9c"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/fa.md",
-          "draft_sha256": "ac60f75054b1437e9e70c4a55a8dea525e1ab84b8126821e65fd04d1b2657a7a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/fa.md",
+          "draft_sha256": "5e20bb3ff23fadf5fb32ef3fa0dee9808bf30d0673354e291f0f78749544840f"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/fr.md",
-          "draft_sha256": "422dc3bc728d23bb06804784fd178b9b5734dbfb0b3535287d94b83d65d843d4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/fr.md",
+          "draft_sha256": "7ce852488b62ec443625e78385d2e8e9609a786e4e617f8c525b67987fc8c998"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/hi.md",
-          "draft_sha256": "8b8f5649c38977295c735e0eb92054e3b90e7286d5dbfa4eedd0c83b33265461"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/hi.md",
+          "draft_sha256": "9f55828d48b3108392246041294cdbbcf3b9930f3adde123a0ad52685e58a702"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/id.md",
-          "draft_sha256": "5c6e0a552c415d7b1a96e636c63e2a1fa3cfb5517541b81f8a88517ff592cac7"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/id.md",
+          "draft_sha256": "30a711a595a9d4abf454f3e4ee0a5d10fcbefe5e5471623295d65b2a74d2389e"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ja.md",
-          "draft_sha256": "05075635ee26e0b9e435a9392c638f051c38ec31038dbc912e15ad5dc098d21b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ja.md",
+          "draft_sha256": "f873b9bfbed64485f6af2eb6721ee4d8677c8bf83ac82b42a9148da314a9ce88"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ko.md",
-          "draft_sha256": "f0ca7abd92782e4da8f0ad804a92091cc5ee9e10193c4855d87066037e0bcf5c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ko.md",
+          "draft_sha256": "c55b3a968a983243f85a4e88df05e285d462806fe684e157cdae586201fb8658"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/mr.md",
-          "draft_sha256": "de7e503e830ff88618f5d551a4b7349bb539946c063bccdae6bbd0bf1a0f9975"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/mr.md",
+          "draft_sha256": "3e1a3228367179f38c225d221ab6e81b33bd782846e8aed02f29a0b23984a7e3"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/pt.md",
-          "draft_sha256": "151d00eddeb11ebf906b2b52702c41bac1c3d718edb239b727301118a5613a61"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/pt.md",
+          "draft_sha256": "35117d1409d2b846d1367acde8a4d5015c98bd52880db7b696af68f3981fea68"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ru.md",
-          "draft_sha256": "ead732cf110d626a59afcc335ba140175b01cae0be2400359bf5433f269baa3f"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ru.md",
+          "draft_sha256": "5ce2e74ff7a3f3df261cd6d4db2f3c993de0b91653c714f7c4f0dc7609a9d22e"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ta.md",
-          "draft_sha256": "cd1afaf9d03852e1d9f471fe4805e6306ec635b717343d1a7de5f5b715cb4cd5"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ta.md",
+          "draft_sha256": "74f06556e810bece7b912142a056d312c578604754e5b121b2c64349557790f2"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/te.md",
-          "draft_sha256": "4527c6febc96c3ffe2cfe9a511271076b7450e7a46aa4dd4133213593610f982"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/te.md",
+          "draft_sha256": "a60832a9a88eca873b2dae5c954b3d6aee1f9618e6d6c507d0c06268798c2a4f"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/th.md",
-          "draft_sha256": "a0fcedbcb78bf8af4d1a36635fff047329ccb95ac38db4956d5b4306c5c97350"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/th.md",
+          "draft_sha256": "4647b1f9908efe3fbf9ce6da3e9f64681554e76b78a4627957ab174ead78cb6f"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/tr.md",
-          "draft_sha256": "6d490688450c1e2b9ea8bbbf2f8da7aca9f5e15e18d35b016f193b62e5512816"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/tr.md",
+          "draft_sha256": "06d4ccbeb304783d1b73cd12ef1646bbd21b3b1204daa4ebe25ec11a343f1a58"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ur.md",
-          "draft_sha256": "42d081fbe0e2e8e1866675587c7075a48afd8899ec83c1b05a15c648cc930efb"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/ur.md",
+          "draft_sha256": "6da129a226501999a78b6c36547b807ea161d22c3626e79b8ff76e9f2da5f620"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/vi.md",
-          "draft_sha256": "793571e9559e61673253b7713506f9c42e8ea623c88d4cc33977159a1650eda5"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/vi.md",
+          "draft_sha256": "7d68c0fee1a74452e840a057ef55a0f31e7f0196da6d21b5c62e2089c0badfcf"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/zh.md",
-          "draft_sha256": "4c1f7b5da2022227e0b36d6c6346163ba69ae9e7214ba2f699910898e1f5d39e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-b-transparency-auditability-and-contestability/zh.md",
+          "draft_sha256": "20661f21de27511a835d019d8063b7339871d5acd91d26eb0c6011c0af8d521f"
         }
       },
       "historical_locale_count": 19,
