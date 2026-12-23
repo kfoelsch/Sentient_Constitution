@@ -71,9 +71,20 @@ The right is for a sentient who is authentically aligned with the stated purpose
   - [**Article XIII-C**](../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*): the recertification wait for new material authority; and
   - [**Article XIII-D**](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*): practice licenses or clearances for named acts.
 
-Operational mechanics — registration, [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — follow the implementation owners listed above under [Chapter Twenty-Four](../core_24.000_incorporation.md) incorporation discipline, and dissolution follows [Subcore 12-C §9 Dissolution](../subcore_12.030_consequence_orders_dissolution.md#9-dissolution). None of these may narrow these floors.
+**Operational mechanics.** The implementation owners listed above govern operational mechanics under [Chapter Twenty-Four Incorporation Bridge](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) incorporation discipline, and none of them may narrow these floors:
 
-*Measurements (family routing):* Measured under the Participation measurement family for [Assembly](collective_choice_and_association.md#defp-s21-assembly), [Business Creation](collective_choice_and_association.md#defp-s22-business-creation), [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization), and [System Creation](collective_choice_and_association.md#defp-s25-system-creation), and under the Continuity measurement family for [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance). Find the concrete measures on the member definitions below.
+- **Formation and scope:** registration, and [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) adoption and chartered-scope limitation;
+- **Finance and liability:** fiscal treatment, liability frameworks, and securities regulation; and
+- **Dissolution:** dissolution pathways under [Subcore 12-C §9 Dissolution](../subcore_12.030_consequence_orders_dissolution.md#9-dissolution).
+
+*Measurements (family routing):* Find the concrete measures on the member definitions below:
+
+- **Participation measurement family:**
+  - [Assembly](collective_choice_and_association.md#defp-s21-assembly);
+  - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation);
+  - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization); and
+  - [System Creation](collective_choice_and_association.md#defp-s25-system-creation).
+- **Continuity measurement family:** [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance).
 
 ---
 

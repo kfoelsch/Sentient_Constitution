@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T14:21:03+00:00",
+  "generated_at": "2026-12-23T14:28:44+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3077,23 +3077,23 @@
       ]
     },
     "definitions/collective_choice_and_association.md": {
-      "total_lines": 990,
+      "total_lines": 1001,
       "sections": [
-        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":990,"anchor":"#definitions-collective-choice-and-association"},
+        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":1001,"anchor":"#definitions-collective-choice-and-association"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":509,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
-        {"header":"Def.P-S2.1 Assembly","level":4,"line_start":84,"line_end":156,"anchor":"#assembly-constitutional"},
-        {"header":"Def.P-S2.2 Business Creation","level":4,"line_start":157,"line_end":251,"anchor":"#business-creation-constitutional"},
-        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":252,"line_end":331,"anchor":"#collective-organization-constitutional"},
-        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":332,"line_end":415,"anchor":"#commercial-compliance"},
-        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":416,"line_end":509,"anchor":"#system-creation-constitutional"},
-        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":510,"line_end":695,"anchor":"#stakeholder-status-and-weight-cluster"},
-        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":529,"line_end":599,"anchor":"#stakeholder"},
-        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":600,"line_end":695,"anchor":"#stakeholder-weight"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":696,"line_end":990,"anchor":"#binding-stakeholder-choice-cluster"},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":797,"line_end":867,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":868,"line_end":923,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":924,"line_end":990,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
+        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":520,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
+        {"header":"Def.P-S2.1 Assembly","level":4,"line_start":95,"line_end":167,"anchor":"#assembly-constitutional"},
+        {"header":"Def.P-S2.2 Business Creation","level":4,"line_start":168,"line_end":262,"anchor":"#business-creation-constitutional"},
+        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":263,"line_end":342,"anchor":"#collective-organization-constitutional"},
+        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":343,"line_end":426,"anchor":"#commercial-compliance"},
+        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":427,"line_end":520,"anchor":"#system-creation-constitutional"},
+        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":521,"line_end":706,"anchor":"#stakeholder-status-and-weight-cluster"},
+        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":540,"line_end":610,"anchor":"#stakeholder"},
+        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":611,"line_end":706,"anchor":"#stakeholder-weight"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":707,"line_end":1001,"anchor":"#binding-stakeholder-choice-cluster"},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":808,"line_end":878,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":879,"line_end":934,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":935,"line_end":1001,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
       ]
     },
     "definitions/community_and_fairness.md": {
