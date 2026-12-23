@@ -1,41 +1,34 @@
-<!-- Locale: ja | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: fad7a299e5507b97979b81cbb999fd6e78647580088e37c13529b4f84fef7339 | Source title: Article XXXII-B: Periodic Revalidation and Transparent Change | Source anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change | AI-assisted, unreviewed -->
+<!-- locale: ja -->
+<!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
+<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
+<!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
 <a id="article-xxxii-b-periodic-revalidation-and-transparent-change"></a>
 
-#### Article XXXII-B：定期的な再検証と透明性のある変更
+#### Article XXXII-B: 定期的な再検証と透明な変更
 <details>
-<summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
+<summary><strong>Trace</strong></summary>
 
-- 上流：第2章の原則
-  - [§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)、
-  - [サブコア8-B §4 全システム認証評価](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)（S8-B §4）を通じた
-  - [サブコア8-B §6 権利の最低基準と分野別評価](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)、および
-  - [第2章 §13 絶対的な上書きの禁止](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override)（2.020 §13）。
+- Upstream: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
+<summary><strong>Definitions (O · M · A · C)</strong></summary>
 
 - [透明性](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 - [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-
 </details>
 
 <br>
 
-*平たく言えば、憲法上の変更は、非常時、実施、または保管の近道を使わず、理由を明示して公開の場で行わなければならない。*
+*In plain terms: 憲法上の変更は、緊急・実施・管理の抜け道ではなく、公開され、理由が示された形で行わなければならない。*
 
-憲法制度の発展は、次の規定の下で、観察可能、監査可能、かつ異議申立て可能な状態を保たなければならない。
+憲法制度の進化は、次の基準の下で観察可能、監査可能、異議申立て可能であり続けなければならない。
 
-- **Article XXVI**（*武力の行使、軍事力、自律型強制システム*）；
-- **Article XXVII**（*安全保障、情報活動、秘密権力、対諜報活動*）；および
-- **Article XXVIII**（*提訴資格と参加資格*）。
-- **重要な変更の記録：**重要な変更には次を含めなければならない。
-  - 公開された理由；
-  - 予想される影響；
-  - 該当する場合、第21章から第23章との整合性。
-- **迂回の禁止：**[憲法上の迂回禁止原則](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle)に基づき、変更を用いて**権利の最低基準**や憲法を適法に変更する規則を迂回してはならない。実質的な変更を非常時、実施、または保管の仕組みに通してはならず、これには次が含まれる。
-  - **Article IV**（*sentientを中心とする教育を受ける権利*）および**Article VI**（*平等な基本権*）；
-  - **Article IV-A**（*教育への平等なアクセス*）および**Article VI-C**（*差別禁止*）の平等保障；
-  - 該当する場合、第21章から第23章の改正および批准の規則。
+- **Article XXVI** (*武力の行使、軍事力、自律的な強制システム*);
+- **Article XXVII** (*安全保障、情報活動、秘密権力、対諜報*); and
+- **Article XXVIII** (*地位と参加*).
+- **Material-change record:** 重要な変更には、公的な理由、予想される影響、該当する場合は第21章から第23章との整合性を記録しなければならない。
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), 憲法上の迂回禁止原則に従い、変更を利用して権利の最低基準や憲法を適法に変更する規則を回避してはならない。実質的な変更を緊急・実施・管理の仕組みに通すことも禁じる。これには感覚を持つ存在を中心とする教育を受ける権利と平等な基本権、教育機会の平等と差別禁止の保障、該当する場合の第21章から第23章の改正・批准規則が含まれる。

@@ -1,41 +1,42 @@
-<!-- Locale: vi | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: fe07be2352d8507e63da599d579da772f9abdaf9778c071edb0e8fb5ade81230 | Source title: Article XXXI-C: Constitutional Forum Independence and External Review | Source anchor: #article-xxxi-c-constitutional-forum-independence-and-external-review | AI-assisted, unreviewed -->
+<!-- Locale: vi | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 7262c6f794977407e2959ec28a2cf778d700de6ef2ed323d21d5c3cd1d1727a8 | Source title: Article XXXI-C: Constitutional Forum Independence and External Review | Source anchor: #article-xxxi-c-constitutional-forum-independence-and-external-review | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-c-constitutional-forum-independence-and-external-review"></a>
 
 #### Article XXXI-C: Tính độc lập của Diễn đàn Hiến pháp và rà soát bên ngoài
 
-<details><summary><strong>Truy nguyên</strong></summary>
+<details><summary><strong>Trace / Trazabilidad</strong></summary>
 
-- Nguyên tắc nền: Chương Hai [§12.1.5 Kiểm tra quyết định xung đột quyền](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Quản trị theo kỷ luật ủy thác](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), [§20 Áp dụng tích hợp](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Đọc cùng [**Article XV-A** (*Cấu trúc chống chiếm đoạt*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Tính toàn vẹn thủ tục và rà soát bên ngoài*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), [**Article XV-C** (*Bãi nhiệm vì lý do chính đáng và tái xác nhận*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation); [Chương Mười Hai §4.5](core_12.000_violation_consequences.md#45-special-locks); [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation); [Chương Mười Sáu §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) và [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Read with: [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation); [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks); [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation); [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) and [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 </details>
 
-<details><summary><strong>Định nghĩa (O · M · A · C)</strong></summary>
+<details><summary><strong>Definitions (O · M · A · C)</strong></summary>
 
-- [Công bằng thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Chiếm đoạt hệ thống](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [Họ diễn đàn hiến pháp](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
-- [Khả năng kiểm toán](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and-fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and-fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and-resistance.md#defc-s102-system-capture) · [M](definitions/capture_and-resistance.md#system-capture-a) · [A](definitions/capture_and-resistance.md#system-capture-a) · [C](definitions/capture_and-resistance.md#system-capture-c)
+- [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 </details>
 
-<details><summary><strong>Triển khai (không có hiệu lực vận hành)</strong></summary>
+<details><summary><strong>Implementation (non-operative)</strong></summary>
 
-- [Liêm chính xung đột, chống chiếm đoạt và chống tham nhũng](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Bổ nhiệm, năng lực, luân phiên và bãi nhiệm](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
 </details>
 
 <br>
 
-*Nói đơn giản: Các quy tắc chống chiếm đoạt chung trong Articles XV-A đến XV-C áp dụng cho mọi cơ quan ra quyết định. Chúng áp dụng nghiêm ngặt nhất với **Diễn đàn Hiến pháp**, cơ quan quyết định ý nghĩa của Hiến pháp. Kiểm tra bên ngoài là bắt buộc và không được thu hẹp.*
+*Các quy tắc chống chiếm dụng chung tại Điều XV-A đến XV-C áp dụng cho mọi cơ quan ra quyết định. Các Diễn đàn Hiến pháp, nơi giải thích Hiến pháp, phải chịu các biện pháp bảo vệ này ở mức nghiêm ngặt nhất. Rà soát bên ngoài là bắt buộc và không được giảm nhẹ.*
 
-**Diễn đàn Hiến pháp** và các cơ quan thiết kế, bổ nhiệm, luân phiên, bãi nhiệm hội đồng theo văn kiện tiếp nhận phải tuân thủ biện pháp chống chiếm đoạt nghiêm ngặt nhất; văn kiện tiếp nhận hay thủ tục diễn đàn không thể nới lỏng:
+Các Diễn đàn Hiến pháp và cơ quan thiết kế, bổ nhiệm, luân phiên và bãi nhiệm hội đồng của họ theo văn kiện thông qua phải đáp ứng biện pháp chống chiếm dụng nghiêm ngặt nhất. Không văn kiện hay thủ tục diễn đàn nào được nới lỏng các biện pháp đó:
 
-- mọi bảo đảm của [**Article XV-A** (*Cấu trúc chống chiếm đoạt*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), gồm kiểm soát thành phần và xung đột, công bố thông tin liên tục và rút lui, thực thi và chuyển tuyến; và
-- lệnh cấm thao túng thủ tục tại [**Article XV-B** (*Tính toàn vẹn thủ tục và rà soát bên ngoài*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review).
+- mọi biện pháp tại Điều XV-A—cơ cấu và kiểm soát xung đột, công khai liên tục và hồi tỵ, thực thi và chuyển tuyến—cùng lệnh cấm thao túng thủ tục tại Điều XV-B.
 
 **Thực thi và rà soát bên ngoài:**
-- **Không rút lui tại Diễn đàn Hiến pháp:** việc hội thẩm không rút lui đã được xác minh phải theo quy trình sai phạm tại [Subcore 4-B §5 Khi một yếu tố kích hoạt trở thành sai phạm](subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) và chuyển tuyến ưu tiên liêm chính tại [§7 Vi phạm nghĩa vụ rút lui và chuyển tuyến rà soát](subcore_04.080_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing). Diễn đàn **Hiến pháp** không thể là cơ quan cuối cùng duy nhất quyết định liệu hội thẩm của chính mình có phải rút lui hay không.
-- **Rà soát bên ngoài bắt buộc:** theo lịch đã công bố, **Diễn đàn Liêm chính** phải rà soát độc lập bên ngoài đối với **Diễn đàn Hiến pháp**, không giảm mức rà soát theo quy mô lợi ích vật chất, theo [Chương Mười Sáu §6.3 Quy tắc chống tự xét xử liên diễn đàn](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule). **Diễn đàn Thể chế** dự phòng nếu tính liêm chính của Diễn đàn Liêm chính bị đặt vấn đề. Hội đồng rà soát phải tách biệt về cấu trúc và không có người ra quyết định trùng lặp với các hội đồng diễn giải gần đây của cơ quan bị rà soát. Mỗi lần rà soát đánh giá:
-  - dấu hiệu bị chiếm đoạt;
-  - chất lượng quyết định;
-  - tính toàn vẹn của Sàn Quyền.
+
+- Linked safeguards: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review).
+
+- **Recusal failure on a Constitutional Forum:** Không hồi tỵ tại Diễn đàn Hiến pháp: vi phạm đã xác minh của một thành viên hội đồng đi theo quy trình sai phạm tại [Subcore 4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) và chuyển tuyến ưu tiên tính liêm chính tại [§7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing). Diễn đàn Hiến pháp không thể là diễn đàn cuối cùng duy nhất quyết định thành viên hội đồng của mình có phải hồi tỵ hay không.
+- **Mandatory external review:** Rà soát bên ngoài bắt buộc: theo các khoảng thời gian đã công bố, Diễn đàn Liêm chính tiến hành rà soát bên ngoài độc lập và bắt buộc đối với Diễn đàn Hiến pháp; không được giảm rà soát theo quy mô lợi ích trọng yếu. Diễn đàn Thể chế dự phòng nếu tính liêm chính của Diễn đàn Liêm chính bị nghi vấn. Hội đồng rà soát phải độc lập về cơ cấu, không có người ra quyết định trùng với các hội đồng giải thích gần đây của cơ quan được rà soát. Mỗi lần rà soát đánh giá dấu hiệu chiếm dụng, chất lượng quyết định và tính toàn vẹn của Sàn Quyền.
+- Source link targets: [procedural-fairness-constitutional-c](definitions/community_and_fairness.md#procedural-fairness-constitutional-c); [system-capture-a](definitions/capture_and_resistance.md#system-capture-a); [system-capture-c](definitions/capture_and_resistance.md#system-capture-c); [63-cross-forum-anti-self-judging-rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule).
+

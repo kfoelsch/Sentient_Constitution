@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: b556d20313b1c5e07a81699a47d54437b9573224fa8148599ada14c0e40d6af3 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 2e138fee7995899676ef3dbef63365d6123836e4bcbe6fb8329b64d205f6503c -->
 <!-- source-title: Article XXII-C: Validation, Reporting, and Epistemic Stewardship -->
 <!-- source-anchor: #article-xxii-c-validation-reporting-and-epistemic-stewardship -->
 <!-- translation-status: AI-assisted, unreviewed -->

@@ -11,7 +11,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) | 19/19 | drafted_unreviewed |
 | [Article XXI-A: Diagnostic Rigor and Causal Attribution](core_04.030_rights_part_d.md#article-xxi-a-diagnostic-rigor-and-causal-attribution) | 19/19 | drafted_unreviewed |
 | [Article XXIX-A: Justice Objective and Scope](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) | 19/19 | drafted_unreviewed |
-| [Article XXIX-D: Conditions of Custody and Restriction](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) | 0/19 | refresh_needed |
+| [Article XXIX-D: Conditions of Custody and Restriction](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) | 19/19 | drafted_unreviewed |
 | [Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) | 19/19 | drafted_unreviewed |
 | [Article XXV-A: Movement and Relocation](core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation) | 19/19 | drafted_unreviewed |
 | [Article XXV-C: Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) | 19/19 | drafted_unreviewed |
@@ -23,12 +23,12 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) | 19/19 | drafted_unreviewed |
 | [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) | 19/19 | drafted_unreviewed |
 | [Article XXXI-B: Challenge Rights and Independent Review](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) | 19/19 | drafted_unreviewed |
-| [Article XXXI-C: Constitutional Forum Independence and External Review](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) | 0/19 | refresh_needed |
-| [Article XXXI-D: Removal for Cause and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) | 0/19 | refresh_needed |
-| [Article XXXII-A: Non-Entrenchment and Revisability](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) | 0/19 | refresh_needed |
-| [Article XXXII-B: Periodic Revalidation and Transparent Change](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) | 0/19 | refresh_needed |
-| [Article XXII-B: Transparency, Auditability, and Contestability](core_04.030_rights_part_d.md#article-xxii-b-transparency-auditability-and-contestability) | 0/19 | refresh_needed |
-| [Article XXII-C: Validation, Reporting, and Epistemic Stewardship](core_04.030_rights_part_d.md#article-xxii-c-validation-reporting-and-epistemic-stewardship) | 0/19 | refresh_needed |
+| [Article XXXI-C: Constitutional Forum Independence and External Review](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) | 19/19 | drafted_unreviewed |
+| [Article XXXI-D: Removal for Cause and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) | 19/19 | drafted_unreviewed |
+| [Article XXXII-A: Non-Entrenchment and Revisability](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) | 19/19 | drafted_unreviewed |
+| [Article XXXII-B: Periodic Revalidation and Transparent Change](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) | 19/19 | drafted_unreviewed |
+| [Article XXII-B: Transparency, Auditability, and Contestability](core_04.030_rights_part_d.md#article-xxii-b-transparency-auditability-and-contestability) | 19/19 | drafted_unreviewed |
+| [Article XXII-C: Validation, Reporting, and Epistemic Stewardship](core_04.030_rights_part_d.md#article-xxii-c-validation-reporting-and-epistemic-stewardship) | 19/19 | drafted_unreviewed |
 | [Article XXIII-A: Sandboxed Scope](core_04.030_rights_part_d.md#article-xxiii-a-sandboxed-scope) | 0/19 | refresh_needed |
 | [Article XXIII-B: Containment, Disclosure, and Opt-In](core_04.030_rights_part_d.md#article-xxiii-b-containment-disclosure-and-opt-in) | 19/19 | drafted_unreviewed |
 | [Article XXIII-C: Step-Up to Higher-Obligation Regimes](core_04.030_rights_part_d.md#article-xxiii-c-step-up-to-higher-obligation-regimes) | 19/19 | drafted_unreviewed |
@@ -48,7 +48,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) | 19/19 | drafted_unreviewed |
 | [Article XVIII-D: Duties to Give Facts](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-C: Standing Forums and Record Supervision](core_04.050_rights_part_f.md#article-xxviii-c-standing-forums-and-record-supervision) | 19/19 | drafted_unreviewed |
-| [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) | 19/19 | drafted_unreviewed |
-| [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | 19/19 | drafted_unreviewed |
+| [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) | 0/19 | refresh_needed |
+| [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | 0/19 | refresh_needed |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.

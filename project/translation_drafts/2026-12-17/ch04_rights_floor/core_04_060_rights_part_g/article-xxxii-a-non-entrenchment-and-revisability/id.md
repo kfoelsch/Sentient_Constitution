@@ -1,46 +1,32 @@
-<!-- Locale: id | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: ed4a55e9d239f7a4dca5d075c53ced3fc4f57e2a817b7801606c92e2e2bc96f5 | Source title: Article XXXII-A: Non-Entrenchment and Revisability | Source anchor: #article-xxxii-a-non-entrenchment-and-revisability | AI-assisted, unreviewed -->
+<!-- locale: id -->
+<!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
+<!-- canonical-section-sha256: 5f91c7ba6d688d48e0fee3e0ffc0593bfa3585ac80171caecf73380eb857e629 -->
+<!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
+<!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 
-<a id="article-xxxii-a-non-entrenchment-and-revisability"></a>
-
-#### Pasal XXXII-A: Larangan Pengukuhan dan Kemampuan untuk Ditinjau Ulang
+#### Pasal XXXII-A: Anti-penguatan kedudukan dan dapat ditinjau ulang
 <details>
-<summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
+<summary><strong>Trace / مبانی و پیوندها</strong></summary>
 
-- Prinsip sumber hulu:
-  - [Bab Dua §17.4 Justifikasi Berkelanjutan](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4); Bab Dua
-  - [§3 Tujuan Dasar: Kesejahteraan](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
-  - [Subinti 8-B §4 Evaluasi Sertifikasi Seluruh Sistem](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) melalui
-  - [Subinti 8-B §6 Evaluasi Rights Floor dan Domain](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), dan
-  - [Bab Dua §13 Larangan Pengesampingan Mutlak](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13).
+- Upstream: [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification); [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); and [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
+<summary><strong>Definitions (O · M · A · C)</strong></summary>
 
-- [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Transparansi](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Pemangku kepentingan](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
 </details>
 
 <br>
 
-*Sederhananya: tata kelola harus membuktikan kelayakan untuk terus berwenang melalui peninjauan rutin, dan harus ditinjau lebih cepat ketika terlihat adanya tekanan penguasaan, pengucilan, atau kegagalan. Siapa pun yang terdampak dapat meminta peninjauan lebih cepat itu; badan yang ditinjau tidak memutuskannya.*
+Tata kelola harus membenarkan kelanjutan kewenangannya melalui tinjauan berkala, dan ditinjau lebih cepat ketika muncul bukti penangkapan, pengucilan, atau kegagalan. Pihak terdampak mana pun dapat meminta tinjauan yang dipercepat; badan yang ditinjau tidak memutuskannya.
 
-Mekanisme tata kelola dan alokasi yang berdampak material harus divalidasi ulang menurut jadwal yang dipublikasikan, dengan kriteria kelanjutan atau penggantian yang terlihat oleh pemangku kepentingan; mekanisme tersebut tidak boleh dibiarkan tanpa batas waktu:
+Mekanisme tata kelola dan alokasi yang material harus divalidasi ulang menurut jadwal terbit, dengan kriteria kelanjutan atau penggantian yang terlihat oleh pemangku kepentingan; mekanisme tidak boleh dibiarkan tanpa batas waktu:
 
-- **Kepatuhan operasional:** diperiksa menurut **interval peninjauan** sesuai kelas dalam [Bab Tujuh Belas §5 Interval Peninjauan](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (interval sertifikasi 3 bulan untuk Kelas A, 6 bulan untuk Kelas B, 1 tahun untuk Kelas C, 2 tahun untuk Kelas L, dan 3 tahun untuk Kelas P, dengan audit pada pertengahan setiap siklus);
-- **Desain dan metode kelembagaan:** bagi Badan Independen, ditinjau dalam setiap **interval peninjauan metode** menurut [Bab Tujuh §3 Apa yang Membuat Suatu Badan Independen](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit dan gugatan*); dan
-- **Kriteria kelanjutan yang transparan:** setiap mekanisme menerbitkan kriteria yang jelas dan terlihat oleh pemangku kepentingan untuk melanjutkan, merevisi, atau menggantinya.
+- **Kepatuhan operasional:** mengikuti **siklus tinjauan** sesuai kelas dalam [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence): sertifikasi setiap 3 bulan untuk A, 6 bulan untuk B, 1 tahun untuk C, 2 tahun untuk L, dan 3 tahun untuk P, dengan audit di pertengahan setiap siklus.
+- **Desain dan metode kelembagaan:** badan independen ditinjau dalam setiap **interval tinjauan metode** menurut [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge).
+- **Kriteria kelanjutan yang transparan:** setiap mekanisme menerbitkan kriteria yang jelas dan terlihat pemangku kepentingan untuk melanjutkan, merevisi, atau menggantinya.
 
-**Peninjauan dipercepat:**
-
-- **Pemicu percepatan:** validasi ulang harus dipercepat jika bukti menunjukkan salah satu hal berikut:
-  - tekanan penguasaan;
-  - pengucilan pemangku kepentingan;
-  - penurunan hak untuk menggugat;
-  - kinerja buruk yang berdampak material.
-- **Pihak yang memulai dan memutuskan peninjauan dipercepat:** badan yang mekanismenya sedang ditinjau tidak boleh mengendalikan apakah peninjauan dipercepat atau bagaimana peninjauan berakhir:
-  - pihak terdampak mana pun, pelapor yang dilindungi, atau kelompok yang mengorganisasi diri berdasarkan [Bab Dua §16.4 Pengorganisasian Diri yang Selaras](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) dapat mengajukan bukti tentang kondisi di atas;
-  - keluarga forum **Integritas** memimpin penetapan bahwa suatu kondisi terbukti, validasi ulang yang dipercepat, dan keputusan untuk melanjutkan atau mengganti mekanisme. Jika Integritas sendiri adalah badan yang ditinjau, pasangan cadangan dalam [Bab Enam Belas §6.3 Aturan Anti-Mengadili Diri Lintas Forum](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) berlaku; dan
-  - badan yang ditinjau harus menyerahkan catatan operasi dan kinerja mekanismenya serta boleh memberikan bukti, tetapi tidak boleh mengendalikan penetapan pemicu, validasi ulang, atau keputusan, sebagaimana pada klaim kegagalan kapasitas menurut [Bab Enam Belas §6.5 Kegagalan Kapasitas Disidangkan di Luar Badan yang Kekurangan Sumber Daya](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+**Tinjauan dipercepat:** validasi ulang harus dipercepat jika bukti menunjukkan tekanan penangkapan, pengucilan pemangku kepentingan, penurunan hak untuk menggugat, atau kinerja yang secara material buruk. Badan yang ditinjau tidak boleh mengendalikan percepatan maupun hasilnya. Pihak terdampak, pelapor yang dilindungi, atau kelompok yang mengorganisasi diri menurut [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) dapat mengajukan bukti. Keluarga forum **Integritas** memimpin penetapan apakah kondisi terbukti, validasi ulang dipercepat, dan keputusan untuk melanjutkan atau mengganti; bila Integritas sendiri ditinjau, pasangan cadangan dalam [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) berlaku. Badan yang ditinjau harus menyerahkan catatan operasi dan kinerja mekanisme serta boleh memberi bukti, tetapi tidak boleh mengendalikan temuan pemicu, validasi ulang, atau keputusan; lihat [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).

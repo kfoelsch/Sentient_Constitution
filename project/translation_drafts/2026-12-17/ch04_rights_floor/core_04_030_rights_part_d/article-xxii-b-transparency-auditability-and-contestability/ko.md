@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 20d9b8a4b5a77422f066e4b7ded4f0ae1866ae5a3003fd4393213475ede8e128 -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 0f737ab8d843c835c4c7694ee63e691d43f7e6f0c2350055aa4f23e3e59b9bce -->
 <!-- source-title: Article XXII-B: Transparency, Auditability, and Contestability -->
 <!-- source-anchor: #article-xxii-b-transparency-auditability-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <details><summary><strong><span style="color: #2563eb;">정의(O · M · A · C)</span></strong></summary>
 - [투명성](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [이의 제기 가능성](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [이의 제기 가능성](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 </details>
 <br>
 *쉽게 말해: 결정이나 의존에 중대한 영향을 미치는 정보는 출처, 방법 및 한계를 공개해야 하며, 센티언트는 대안적 해석을 비교하고 오해를 유발하는 결과물에 이의를 제기할 실질적 능력을 가져야 한다.*

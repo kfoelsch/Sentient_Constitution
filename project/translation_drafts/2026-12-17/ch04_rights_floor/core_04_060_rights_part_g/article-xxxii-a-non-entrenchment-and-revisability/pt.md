@@ -1,46 +1,32 @@
-<!-- Locale: pt | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: ed4a55e9d239f7a4dca5d075c53ced3fc4f57e2a817b7801606c92e2e2bc96f5 | Source title: Article XXXII-A: Non-Entrenchment and Revisability | Source anchor: #article-xxxii-a-non-entrenchment-and-revisability | AI-assisted, unreviewed -->
+<!-- locale: pt -->
+<!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
+<!-- canonical-section-sha256: 5f91c7ba6d688d48e0fee3e0ffc0593bfa3585ac80171caecf73380eb857e629 -->
+<!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
+<!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 
-<a id="article-xxxii-a-non-entrenchment-and-revisability"></a>
-
-#### Artigo XXXII-A: Não Entrincheiramento e Revisabilidade
+#### Artigo XXXII-A: Não entrincheiramento e revisabilidade
 <details>
-<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
+<summary><strong>Trace / مبانی و پیوندها</strong></summary>
 
-- Origem: Princípios:
-  - [Capítulo Dois §17.4 Justificação Contínua](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4); Capítulo Dois
-  - [§3 Objetivo Fundamental: Bem-Estar](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
-  - [Subcore 8-B §4 Avaliação da Certificação de Todo o Sistema](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4), por meio de
-  - [Subcore 8-B §6 Avaliações do Piso de Direitos e por Domínio](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), e
-  - [Capítulo Dois §13 Proibição de Sobreposição Absoluta](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13).
+- Upstream: [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification); [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); and [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
+<summary><strong>Definitions (O · M · A · C)</strong></summary>
 
-- [Prestação de contas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Transparência](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Parte interessada](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
 </details>
 
 <br>
 
-*Em termos simples: a governança deve conquistar a continuidade de sua autoridade por meio de revisões regulares — e deve ser revisada mais rapidamente quando houver sinais de captura, exclusão ou falha. Qualquer pessoa afetada pode solicitar essa revisão acelerada, e o órgão sob revisão não decide se ela ocorrerá.*
+A governança deve justificar a continuidade de sua autoridade por meio de revisões regulares e ser revista mais rapidamente quando houver indícios de captura, exclusão ou falha. Qualquer pessoa afetada pode pedir essa revisão acelerada; o órgão sob revisão não decide sobre ela.
 
-Os mecanismos materiais de governança e alocação devem ser revalidados conforme calendários publicados, com critérios de continuidade ou substituição visíveis às partes interessadas; nunca devem ser deixados indefinidamente sem revisão:
+Mecanismos materiais de governança e alocação devem ser revalidados em calendários publicados, com critérios visíveis às partes interessadas para continuidade ou substituição; nunca podem ficar indefinidos:
 
-- **Conformidade operacional:** verificada segundo a **cadência de revisão** proporcional à classe prevista no [Capítulo Dezessete §5 Cadência de Revisão](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (intervalo de certificação de 3 meses para a Classe A, 6 meses para a Classe B, 1 ano para a Classe C, 2 anos para a Classe L e 3 anos para a Classe P, com uma auditoria no meio de cada ciclo);
-- **Desenho e métodos institucionais:** para Órgãos Independentes, revisados dentro de cada **intervalo de revisão de métodos** conforme o [Capítulo Sete §3 O que torna um órgão independente](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Auditoria e contestação*); e
-- **Critérios transparentes de continuidade:** cada mecanismo publica critérios claros e visíveis às partes interessadas para continuidade, revisão ou substituição.
+- **Conformidade operacional:** conforme a **cadência de revisão** ajustada à classe em [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence): certificação a cada 3 meses para A, 6 meses para B, 1 ano para C, 2 anos para L e 3 anos para P, com auditoria no meio de cada ciclo.
+- **Desenho e métodos institucionais:** órgãos independentes são revistos em cada **intervalo de revisão de métodos** previsto em [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge).
+- **Critérios transparentes de continuidade:** cada mecanismo publica critérios claros e visíveis para continuidade, revisão ou substituição.
 
-**Revisão acelerada:**
-
-- **Gatilhos de aceleração:** a revalidação deve ser acelerada quando as evidências mostrarem qualquer uma destas situações:
-  - pressão de captura;
-  - exclusão de partes interessadas;
-  - degradação dos direitos de contestação;
-  - desempenho materialmente insuficiente.
-- **Quem inicia e decide a revisão acelerada:** o órgão cujo mecanismo está sob revisão não pode controlar se a revisão será acelerada nem como terminará:
-  - qualquer parte afetada, denunciante protegido ou grupo auto-organizado conforme o [Capítulo Dois §16.4 Auto-organização Alinhada](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) pode apresentar evidências de qualquer condição acima;
-  - a família de fóruns de **Integridade** lidera a constatação de que uma condição foi demonstrada, a revalidação acelerada e a decisão de continuidade ou substituição. Se a própria Integridade estiver sob revisão, aplicam-se os pares substitutos previstos na [regra do Capítulo Dezesseis §6.3 contra o autojulgamento entre fóruns](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule); e
-  - o órgão sob revisão deve fornecer seus registros da operação e desempenho do mecanismo e pode apresentar evidências, mas não pode controlar a constatação do gatilho, a revalidação ou a decisão, como ocorre em uma alegação de falha de capacidade conforme o [Capítulo Dezesseis §6.5 A falha de capacidade é julgada fora do órgão privado de recursos](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+**Revisão acelerada:** a revalidação deve ser acelerada quando as evidências mostrarem pressão de captura, exclusão de partes interessadas, degradação do direito de contestar ou desempenho materialmente insuficiente. O órgão revisto não pode controlar se a revisão será acelerada nem seu resultado. Qualquer parte afetada, denunciante protegido ou grupo auto-organizado segundo [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) pode apresentar evidências. A família de fóruns de **Integridade** conduz a apuração da condição, a revalidação acelerada e a decisão de continuidade ou substituição; se Integridade for o próprio órgão revisto, aplicam-se os pares substitutos de [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule). O órgão revisto fornece seus registros de operação e desempenho e pode apresentar provas, mas não controla a constatação do gatilho, a revalidação ou a decisão; ver [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
