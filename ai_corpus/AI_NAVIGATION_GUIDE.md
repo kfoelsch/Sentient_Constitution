@@ -113,7 +113,7 @@ python3 tools/corpus_lookup.py validity --file FILE --anchor '#fragment'
 
 ### Tier 1: Locators (check first)
 
-1. `python3 tools/corpus_lookup.py` — resolve / hydrate / topic-route / door / route / apply-pack / cite / classes / retrieve / citator / validity
+1. `python3 tools/corpus_lookup.py` — resolve / hydrate / topic-route / door / route / apply-pack / cite / classes / retrieve / citator / validity; `serve` offers the same commands over optional local HTTP at `/v1/{command}`
 2. Generated indexes under `ai_corpus/indexes/` — machine input to that CLI, not a duty text
 3. `implementation/STEWARD_ENTRY_DOORS.md` — high-pressure next step after `door` (process support)
 
