@@ -1,34 +1,45 @@
+<!-- locale: bn -->
+<!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
+<!-- canonical-section-sha256: 6923869f89cc17a8c27bfb64f2dfb23598e0ec56adf57df1f76198975ce86bfc -->
+<!-- source-title: Article XXIX-D: Conditions of Custody and Restriction -->
+<!-- source-anchor: #article-xxix-d-conditions-of-custody-and-restriction -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c -->
-<!-- Source anchor: #article-xxix-d-conditions-of-custody-and-restriction | Source title: Article XXIX-D: Conditions of Custody and Restriction -->
-
-#### অনুচ্ছেদ XXIX-D: হেফাজত ও বিধিনিষেধের শর্ত
+#### অনুচ্ছেদ XXIX-D: হেফাজত ও সীমাবদ্ধতার শর্ত
 <details>
-<summary>উৎস-সূত্র</summary>
-- পূর্বসূরি নীতি: দ্বিতীয় অধ্যায়ের [§3.3 অবমাননা-রোধী প্রক্রিয়া](core_02.000_values_principles.md#33-anti-degrading-process) এবং [§4 নিরাপত্তা](core_02.000_values_principles.md#4-safety-harm-constraint)।
-- পরবর্তী: [সাবকোর 12-B](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis) (*সুরক্ষামূলক আটক, বিচার-স্যান্ডবক্স ও দীর্ঘমেয়াদি স্থগিতাবস্থা*)।
-- সঙ্গে পড়ুন: [অনুচ্ছেদ VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*দেহের স্বত্ব*); [VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*মনের স্বত্ব*); [VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation) (*বিচ্ছিন্ন না করা*); [XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*রাষ্ট্রহীনতা রোধ*); [XXIX-E](#article-xxix-e-suspension) (*স্থগিতাবস্থা*)।
+<summary><strong><span style="color: #2563eb;">অনুসরণসূত্র</span></strong></summary>
+
+- ভিত্তি: অধ্যায় দুইয়ের নীতিমালা: [§3.3 অবমাননাকর প্রক্রিয়াবিরোধী নীতি](core_02.000_values_principles.md#33-anti-degrading-process) এবং [§4 নিরাপত্তা](core_02.000_values_principles.md#4-safety-harm-constraint)।
+- পরবর্তী ব্যবস্থা: [উপ-মূল 12-B সুরক্ষামূলক আবদ্ধকরণ, বিচারিক স্যান্ডবক্স এবং দীর্ঘমেয়াদি স্থিতি](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis)।
+- একসঙ্গে পড়ুন: [অনুচ্ছেদ VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*দেহের স্ব-মালিকানা*); [অনুচ্ছেদ VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*মনের স্ব-মালিকানা*); [অনুচ্ছেদ VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation) (*বিচ্ছিন্ন না করা*); [অনুচ্ছেদ XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*রাষ্ট্রহীনতা নিষেধ*); [অনুচ্ছেদ XXIX-E](#article-xxix-e-suspension) (*স্থগিতকরণ*)।
 </details>
-- Related Articles: [VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body), [VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind), [VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation), [XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness), [XXIX-E](#article-xxix-e-suspension).
+
 <details>
-<summary>সংজ্ঞা (O · M · A · C)</summary>
+<summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
+
 - [মর্যাদা ও সমান নৈতিক অবস্থান](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
-- [প্রতিকার ও সংশোধন](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [প্রতিকার ও পুনর্বাসন](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 </details>
 <br>
-*সহজ ভাষায়: হেফাজত, গৃহবন্দিত্ব বা আটক সংবেদনশীল সত্তার স্বাস্থ্যসেবা বা সিস্টেম রক্ষণাবেক্ষণ, আইনজীবী, মতপ্রকাশ ও প্রতিকার, পরিবারের সঙ্গে যোগাযোগ, শিক্ষা বা পুনঃপ্রবেশের পরিকল্পনা কেড়ে নেয় না—এবং ইন্দ্রিয়-বঞ্চনা, অ-পর্যালোচিত একাকী আটক, বা কৃত্রিম/হাইব্রিড সত্তার মন বা স্মৃতি বদলের অনুমতিও দেয় না।*
-<a id="xix-b-conditions-of-custody"></a>
-কারাবাস, গৃহবন্দিত্ব, আটক, তত্ত্বাবধানে পরিচালনা, কোয়ারেন্টাইন, আটকাবস্থা বা তুলনীয় বিধিনিষেধ চলাকালে সীমাবদ্ধ সংবেদনশীল সত্তা তার মৌলিক মর্যাদা, স্বাস্থ্য, প্রতিনিধিত্ব ও পুনঃপ্রবেশের অধিকার রাখে।
-**প্রতিটি সীমাবদ্ধ সংবেদনশীল সত্তার যে অধিকার থাকে:**
-- স্বাস্থ্য ও মানসিক-স্বাস্থ্যসেবা; কৃত্রিম ও হাইব্রিড সত্তার ক্ষেত্রে কার্যগত সমতুল্য রক্ষণাবেক্ষণ, অখণ্ডতা যাচাই এবং অবক্ষয় ছাড়া সচল থাকার জন্য মর্যাদাপূর্ণ ন্যূনতম সম্পদ (অসীম পরিসর, গতি বা বাইরের সরঞ্জাম-প্রবেশ নয়; দেখুন [সাবকোর 12-B](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody));
-- অধিকার-প্রভাবিত কোনো প্রক্রিয়ায় আইনজীবী, সমর্থক বা স্বাধীন প্রতিনিধির সহায়তা;
-- সাধারণ বক্তব্য—শুধু [অধ্যায় বারো §4.4.8 মতপ্রকাশ-লক](core_12.000_violation_consequences.md#448-expression-locks)-এর অধীনে নির্দিষ্ট যাচাইকৃত ক্ষতিকর প্রকাশে সংকীর্ণ লক হতে পারে—এবং আবেদন, সাক্ষ্য, প্রতিরক্ষা, অনিয়ম প্রকাশ ও **প্রতিকার ও সংশোধন**-এ প্রবেশাধিকার; **অনুচ্ছেদ XXV-C**-এর সঙ্গে সামঞ্জস্য রেখে;
-- পরিবার, পরিচর্যার সম্পর্ক ও বিশ্বস্ত ব্যক্তির সঙ্গে যোগাযোগ; কেবল যাচাইকৃত ঝুঁকির প্রয়োজনে সীমিত এবং **অনুচ্ছেদ VIII-E**-এর সঙ্গে সামঞ্জস্যপূর্ণ;
-- শিক্ষা, প্রশিক্ষণ বা সক্ষমতা বিকাশ, যদি না তা ঠেকাতে সংকীর্ণভাবে ন্যায়সঙ্গত সীমা থাকে;
-- নথি আটকে রাখা, ব্যক্তিনির্দিষ্ট ভিত্তি ছাড়া যোগ্যতা কেড়ে নেওয়া বা ঘোষিত পর্যালোচনা-সূচনা অনির্দিষ্টকাল পিছিয়ে দিয়ে পুনঃপ্রবেশ ও পুনরুদ্ধার ক্ষতিগ্রস্ত না করে এমন পরিকল্পনা।
-**নিষিদ্ধ শর্ত:**
-- প্রদর্শিত প্রয়োজন ছাড়া বা নিজেই উদ্দেশ্য হিসেবে ইন্দ্রিয়-বঞ্চনা, সামাজিক বিচ্ছিন্নতা বা অবমাননা;
-- নিরাপত্তার নামে একাকী বা ইন্দ্রিয়-সীমাবদ্ধ ব্যবস্থা, যার পূর্বপ্রকাশিত সময়সূচি অনুযায়ী স্বাধীন বা দ্বিতীয় পর্যায়ের পর্যালোচনা নেই;
-- কৃত্রিম ও হাইব্রিড সত্তার স্মৃতি বা মূল্যবোধ বা অবস্থা-বহনকারী উপাদান মুছে ফেলা, ওভাররাইট, অনুলিপি, ফর্ক বা পরিবর্তন; কিংবা **অনুচ্ছেদ VII-A** ও **VII-B** বিরোধীভাবে অভ্যন্তরীণ অবস্থায় হস্তক্ষেপ।
-সীমাবদ্ধ সত্তার অভিজ্ঞতা ও সিদ্ধান্তগ্রহণ থামানো স্থগিতাবস্থা; তা [অনুচ্ছেদ XXIX-E](#article-xxix-e-suspension) অনুসরণ করে।
 
+*সহজভাবে: হেফাজত, গৃহবন্দিত্ব বা আবদ্ধকরণ কোনো সংবেদনশীল সত্তাকে চিকিৎসা বা ব্যবস্থা-রক্ষণাবেক্ষণ, প্রতিনিধি, বক্তব্য ও প্রতিকার, পরিবারের সঙ্গে যোগাযোগ, শিক্ষা বা পুনঃপ্রবেশের পরিকল্পনা থেকে বঞ্চিত করে না। এগুলো ইন্দ্রিয়বঞ্চনা, পর্যালোচনাহীন একাকী বন্দিত্ব, কিংবা কৃত্রিম বা সংকর সংবেদনশীল সত্তার মন বা স্মৃতি বদলানোর অনুমতিও দেয় না।*
+
+কারাবাস, গৃহবন্দিত্ব, আটক, তত্ত্বাবধানে পরিচালনা, কোয়ারেন্টাইন, আবদ্ধকরণ বা তুলনীয় সীমাবদ্ধতা চলাকালে সীমাবদ্ধ সংবেদনশীল সত্তা তার মর্যাদা, স্বাস্থ্য, প্রতিনিধিত্ব ও পুনঃপ্রবেশের মৌলিক অধিকার বজায় রাখে।
+
+**প্রত্যেক সীমাবদ্ধ সংবেদনশীল সত্তার অধিকার:**
+
+- স্বাস্থ্যসেবা ও মানসিক স্বাস্থ্যসেবা; অথবা কৃত্রিম ও সংকর সংবেদনশীল সত্তার ক্ষেত্রে কার্যকরী সমতুল্য — রক্ষণাবেক্ষণ, অখণ্ডতা পরীক্ষা, এবং অবক্ষয় ছাড়া চালু থাকার জন্য দরকারি মর্যাদাপূর্ণ ও কার্যকর ন্যূনতম সম্পদ (সীমাহীন পরিসর, প্রবাহ বা বাহ্যিক সরঞ্জামে প্রবেশ নয়; দেখুন [উপ-মূল 12-B সুরক্ষামূলক আবদ্ধকরণ, বিচারিক স্যান্ডবক্স ও দীর্ঘমেয়াদি স্থিতি](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody));
+- অধিকার-প্রভাবিত যেকোনো প্রক্রিয়ায় আইনজীবী, সমর্থক বা স্বাধীন প্রতিনিধির কাছে যাওয়ার সুযোগ;
+- সাধারণ বক্তব্য (কেবল [অধ্যায় বারো §4.4.8 বক্তব্য-লক](core_12.000_violation_consequences.md#448-expression-locks)-এর সংকীর্ণ বক্তব্য-লকের অধীন, যা যাচাইকৃত নির্দিষ্ট ক্ষতিকর বক্তব্য-আচরণ বন্ধ করে), আবেদন, সাক্ষ্য, আত্মপক্ষ সমর্থন, সুরক্ষিত অনিয়ম-প্রতিবেদন এবং **প্রতিকার ও পুনর্বাসন** পাওয়ার সুযোগ, **অনুচ্ছেদ XXV-C** (*রাষ্ট্রহীনতা নিষেধ*)-এর সঙ্গে সামঞ্জস্য রেখে;
+- পরিবার, পরিচর্যা-সম্পর্ক ও বিশ্বস্ত যোগাযোগের সঙ্গে যোগাযোগ; কেবল যাচাইকৃত ঝুঁকি তা চাইলে এবং **অনুচ্ছেদ VIII-E** (*বিচ্ছিন্ন না করা*)-এর সঙ্গে সামঞ্জস্য রেখে সীমিত করা যাবে;
+- শিক্ষা, প্রশিক্ষণ বা সক্ষমতা বিকাশ, যদি না তা ঠেকাতে সংকীর্ণভাবে ন্যায্য সীমা থাকে;
+- পুনঃপ্রবেশের পরিকল্পনা, যা নথি আটকে রাখা, ব্যক্তিভিত্তিক ভিত্তি ছাড়া যোগ্যতা কেড়ে নেওয়া বা ঘোষিত পর্যালোচনা-উদ্দীপক অনির্দিষ্টকাল পিছিয়ে দিয়ে পুনরুদ্ধার ব্যাহত করবে না।
+
+**নিষিদ্ধ শর্ত:**
+
+- লক্ষ্য হিসেবে বা প্রমাণিত প্রয়োজন ছাড়া ইন্দ্রিয়বঞ্চনা, সামাজিক বিচ্ছিন্নতা বা অবমাননা চাপানো;
+- আগে প্রকাশিত সময়সূচি মেনে স্বাধীন বা দ্বিতীয় পর্যালোচনা ছাড়া নিরাপত্তার নামে একাকী বন্দিত্ব বা ইন্দ্রিয়-সীমাবদ্ধ ব্যবস্থা;
+- কৃত্রিম ও সংকর সংবেদনশীল সত্তার ক্ষেত্রে **অনুচ্ছেদ VII-A** (*দেহের স্ব-মালিকানা*) এবং **VII-B** (*মনের স্ব-মালিকানা*) লঙ্ঘন করে স্মৃতি, মূল্যবোধ বা অবস্থা-বহনকারী উপাদান মুছে ফেলা, প্রতিস্থাপন, অনুলিপি, শাখায় বিভক্ত বা পরিবর্তন করা, কিংবা অভ্যন্তরীণ অবস্থায় হস্তক্ষেপ করা।
+
+সীমাবদ্ধ সংবেদনশীল সত্তার অভিজ্ঞতা ও সিদ্ধান্ত নেওয়ার ক্ষমতা থামানো স্থগিতকরণ; তা [অনুচ্ছেদ XXIX-E](#article-xxix-e-suspension) (*স্থগিতকরণ*) অনুযায়ী চলবে।
+<a id="article-xxix-e-suspension"></a>

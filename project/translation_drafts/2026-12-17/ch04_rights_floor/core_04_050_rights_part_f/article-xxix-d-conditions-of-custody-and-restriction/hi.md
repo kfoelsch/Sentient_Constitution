@@ -1,31 +1,45 @@
+<!-- locale: hi -->
+<!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
+<!-- canonical-section-sha256: 6923869f89cc17a8c27bfb64f2dfb23598e0ec56adf57df1f76198975ce86bfc -->
+<!-- source-title: Article XXIX-D: Conditions of Custody and Restriction -->
+<!-- source-anchor: #article-xxix-d-conditions-of-custody-and-restriction -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c -->
-<!-- Source anchor: #article-xxix-d-conditions-of-custody-and-restriction | Source title: Article XXIX-D: Conditions of Custody and Restriction -->
-
-#### अनुच्छेद XXIX-D: अभिरक्षा और प्रतिबंध की स्थितियाँ
+#### अनुच्छेद XXIX-D: अभिरक्षा और प्रतिबंध की शर्तें
 <details>
-<summary>अनुसरण</summary>
-- पूर्ववर्ती सिद्धांत: अध्याय दो [§3.3 अपमान-रोधी प्रक्रिया](core_02.000_values_principles.md#33-anti-degrading-process) और [§4 सुरक्षा](core_02.000_values_principles.md#4-safety-harm-constraint)।
-- आगे का कार्यान्वयन: [सबकोर 12-B](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis)।
-- साथ पढ़ें: [अनुच्छेद VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body), [VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind), [VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation), [XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness), [XXIX-E](#article-xxix-e-suspension)।
+<summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
+
+- आधार: अध्याय दो के सिद्धांत: [§3.3 अपमानजनक प्रक्रिया-विरोध](core_02.000_values_principles.md#33-anti-degrading-process) और [§4 सुरक्षा](core_02.000_values_principles.md#4-safety-harm-constraint)।
+- आगे की व्यवस्था: [उप-मूल 12-B सुरक्षात्मक नियंत्रण, निर्णय-सैंडबॉक्स और दीर्घकालीन स्थिरावस्था](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis)।
+- साथ पढ़ें: [अनुच्छेद VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*शरीर का स्वामित्व*); [अनुच्छेद VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*मन का स्वामित्व*); [अनुच्छेद VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation) (*अलग न करना*); [अनुच्छेद XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*राज्यहीनता का निषेध*); [अनुच्छेद XXIX-E](#article-xxix-e-suspension) (*निलंबन*)।
 </details>
-- Related Articles: [VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body), [VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind), [VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation), [XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness), [XXIX-E](#article-xxix-e-suspension).
+
 <details>
-<summary>परिभाषाएँ (O · M · A · C)</summary>
+<summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
+
 - [गरिमा और समान नैतिक दर्जा](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
-- [निवारण और उपचार](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [प्रतितोष और उपचार](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 </details>
 <br>
-*सरल शब्दों में: अभिरक्षा, घर में नज़रबंदी या रोक किसी संवेदनशील सत्ता को स्वास्थ्य सेवा/सिस्टम रखरखाव, सलाह, अभिव्यक्ति और निवारण, परिवार से संपर्क, शिक्षा या पुनःप्रवेश योजना से वंचित नहीं करती; न ही संवेदन-वंचना, बिना समीक्षा एकांत, या कृत्रिम/हाइब्रिड सत्ता का मन या स्मृति बदलने की अनुमति देती है।*
-<a id="xix-b-conditions-of-custody"></a>
-जब तक कारावास, घर में नज़रबंदी, हिरासत, निगरानी में संचालन, क्वारंटीन, रोक या तुलनीय प्रतिबंध लागू है, सीमित संवेदनशील सत्ता गरिमा, स्वास्थ्य, प्रतिनिधित्व और पुनःप्रवेश के मूल अधिकार रखती है।
-**हर प्रतिबंधित सत्ता के अधिकार:**
-- स्वास्थ्य और मानसिक-स्वास्थ्य देखभाल; कृत्रिम/हाइब्रिड सत्ता के लिए संचालन-समतुल्य रखरखाव, अखंडता जाँच और बिना ह्रास काम जारी रखने हेतु गरिमापूर्ण न्यूनतम संसाधन (असीमित विस्तार, गति या बाहरी उपकरण नहीं; [सबकोर 12-B](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody) देखें);
-- अधिकारों को प्रभावित करने वाली हर प्रक्रिया में वकील, अधिवक्ता या स्वतंत्र प्रतिनिधि;
-- सामान्य अभिव्यक्ति, याचिका, गवाही, बचाव, व्हिसलब्लोइंग और **निवारण एवं उपचार** तक पहुँच; केवल सत्यापित हानिकारक अभिव्यक्ति के लिए [अध्याय बारह §4.4.8 अभिव्यक्ति लॉक](core_12.000_violation_consequences.md#448-expression-locks) का संकीर्ण प्रतिबंध; **अनुच्छेद XXV-C** के अनुरूप;
-- परिवार, देखभाल संबंध और विश्वस्त संपर्क, केवल सत्यापित जोखिम की आवश्यकता पर और **अनुच्छेद VIII-E** के अनुरूप सीमित;
-- शिक्षा, प्रशिक्षण या क्षमता-विकास, जब तक रोकने का संकीर्ण औचित्य न हो;
-- वापसी की योजना, जिसे रिकॉर्ड रोककर, व्यक्तिगत आधार बिना प्रमाणपत्र हटाकर या घोषित समीक्षा-संकेत अनिश्चितकाल टालकर कमजोर न किया जाए।
-**निषिद्ध स्थितियाँ:** आवश्यकता के बिना या उद्देश्य रूप में संवेदन-वंचना/सामाजिक अलगाव/अपमान; पूर्व प्रकाशित समीक्षा-समयक्रम के बिना सुरक्षा कहकर एकांत या संवेदन प्रतिबंध; कृत्रिम/हाइब्रिड सत्ता की स्मृति, मूल्य या स्थिति-वहन घटकों को मिटाना, बदलना, प्रतिलिपि/फोर्क करना या आंतरिक स्थिति में **अनुच्छेद VII-A/VII-B** के विरुद्ध दखल देना।
-अनुभव और निर्णय प्रक्रिया रोकना निलंबन है और [अनुच्छेद XXIX-E](#article-xxix-e-suspension) के अधीन है।
 
+*सरल शब्दों में: अभिरक्षा, घर में नज़रबंदी या नियंत्रण किसी संवेदनशील सत्ता को स्वास्थ्यसेवा या प्रणाली-रखरखाव, वकील या प्रतिनिधि, अभिव्यक्ति और प्रतितोष, परिवार से संपर्क, शिक्षा या पुनःप्रवेश की योजना से कभी वंचित नहीं करते। ये संवेदी वंचना, बिना समीक्षा का एकांत कारावास, या कृत्रिम अथवा संकर संवेदनशील सत्ता के मन या स्मृति को बदलने की अनुमति भी नहीं देते।*
+
+कारावास, घर में नज़रबंदी, हिरासत, पर्यवेक्षित संचालन, क्वारंटीन, नियंत्रण या समान प्रतिबंध लागू रहने तक प्रतिबंधित संवेदनशील सत्ता गरिमा, स्वास्थ्य, प्रतिनिधित्व और पुनःप्रवेश के अपने मूल अधिकार बनाए रखती है।
+
+**हर प्रतिबंधित संवेदनशील सत्ता के अधिकार:**
+
+- स्वास्थ्य और मानसिक स्वास्थ्य देखभाल; या कृत्रिम और संकर संवेदनशील सत्ताओं के लिए उसका संचालन-समान विकल्प — रखरखाव, अखंडता जाँच और बिना क्षरण चालू रहने के लिए आवश्यक गरिमापूर्ण, कार्यक्षम संसाधनों का न्यूनतम स्तर (असीमित पैमाना, थ्रूपुट या बाहरी उपकरण पहुँच नहीं; देखें [उप-मूल 12-B सुरक्षात्मक नियंत्रण, निर्णय-सैंडबॉक्स और दीर्घकालीन स्थिरावस्था](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody));
+- अधिकारों को प्रभावित करने वाली हर प्रक्रिया के लिए वकील, प्रतिनिधि या स्वतंत्र प्रतिवादी तक पहुँच;
+- सामान्य अभिव्यक्ति (केवल [अध्याय बारह §4.4.8 अभिव्यक्ति-लॉक](core_12.000_violation_consequences.md#448-expression-locks) के संकीर्ण लॉक के अधीन, जो सत्यापित विशिष्ट हानिकारक अभिव्यक्ति को रोकता है), याचिका, गवाही, बचाव और संरक्षित सूचना-प्रकटीकरण, तथा **प्रतितोष और उपचार** तक पहुँच, **अनुच्छेद XXV-C** (*राज्यहीनता का निषेध*) के अनुरूप;
+- परिवार, देखभाल-संबंधों और विश्वसनीय संपर्कों से संवाद; केवल सत्यापित जोखिम की आवश्यकता पर और **अनुच्छेद VIII-E** (*अलग न करना*) के अनुरूप सीमा लग सकती है;
+- शिक्षा, प्रशिक्षण या क्षमता-विकास, जब तक रोकने के लिए संकीर्ण रूप से उचित प्रतिबंध आवश्यक न हो;
+- पुनःप्रवेश योजना, जो अभिलेख रोककर, व्यक्तिगत आधार बिना प्रमाण-पत्र छीनकर, या घोषित समीक्षा-संकेत अनिश्चितकाल टालकर पुनर्स्थापन को कमजोर न करे।
+
+**निषिद्ध स्थितियाँ:**
+
+- लक्ष्य के रूप में या प्रदर्शित आवश्यकता के बिना संवेदी वंचना, सामाजिक अलगाव या अपमान थोपना;
+- सुरक्षा के नाम पर एकांत या संवेदी-प्रतिबंध उपाय, जब तक पहले से प्रकाशित समय-सारणी के अनुसार स्वतंत्र या द्वितीयक समीक्षा न हो;
+- कृत्रिम और संकर संवेदनशील सत्ताओं की स्मृति, मूल्य या अवस्था रखने वाले अन्य घटकों को मिटाना, अधिलेखित करना, कॉपी करना, शाखाबद्ध करना या बदलना, अथवा **अनुच्छेद VII-A** (*शरीर का स्वामित्व*) और **अनुच्छेद VII-B** (*मन का स्वामित्व*) के विपरीत आंतरिक अवस्था में दखल देना।
+
+प्रतिबंधित संवेदनशील सत्ता के अनुभव और निर्णय लेने की क्षमता को रोकना निलंबन है और [अनुच्छेद XXIX-E](#article-xxix-e-suspension) (*निलंबन*) के अनुसार होगा।
+<a id="article-xxix-e-suspension"></a>

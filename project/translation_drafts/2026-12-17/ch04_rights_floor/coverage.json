@@ -799,126 +799,106 @@
       "source_anchor": "#article-xxix-d-conditions-of-custody-and-restriction",
       "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
       "source_section_sha256": "48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c; current source section changed to 48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c; current source section changed to 48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ar.md",
-          "draft_sha256": "eb4636e04b81292c8f23cf6a3d90cdc2d2fe72cf1245a2957aac52e3fa8db3b2"
+          "draft_sha256": "281a701c9383ab8978e2b6167df761299fd75e8d67e726bfc88cad7f4ce91570"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/bn.md",
-          "draft_sha256": "acc3fa029c588fd2a95d3d213ee718e8fa25006a777718d2d6e9e074b5fb1c83"
+          "draft_sha256": "6a3a5a1992a19eee3d53c5957d5578830598f080b10b9937663edeb17b0e287e"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/es.md",
-          "draft_sha256": "ccd11b4543b5ad018e426bdbe5ee23229b94843de9dfb51480e0f39f1c9d71be"
+          "draft_sha256": "2748987f4bbb722e9a31f205c94b745adfae87d11658555dc01252a166d0c384"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fa.md",
-          "draft_sha256": "bcc9534d893ccc95aa3de6362297a608bc4519d3ef348acede74ee74145971b2"
+          "draft_sha256": "9eb1ebeaa36385ed449a84a1c134588425b264914f32e2934e324309698d4064"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fr.md",
-          "draft_sha256": "9a2caf185b91e532943aa20215fab068631ad40f14d15d826baa92443fcf5fdc"
+          "draft_sha256": "50c848d0ae2dfc903d229b4b8b1a6ca51c35725de13e04515d7ed503d8ff7d24"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/hi.md",
-          "draft_sha256": "4acb948ae73e1e93c79b8cfec409a4da224e2191cc2ae48b103c5b1c83233fae"
+          "draft_sha256": "0d8d62827c375882fb9c72d5b5ee637e09cd2b47c69641ca0a81ec737ca45ddb"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/id.md",
-          "draft_sha256": "63815a72bf9145521d1dc92cf8a51b2c31f99a9d312578f065cc3eaa6f7afe8a"
+          "draft_sha256": "e97fb6437feef9724cd5bd85a389584ad0632afdd9c25d0f4bacd1ceb2fde388"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ja.md",
-          "draft_sha256": "5dce614011fb3b0517647233062eca8751fdde315245be07720bde21021aa84f"
+          "draft_sha256": "b5617e57045104401249bed91ecf6ad9edb16b0b03f083db4c9b3f926263fb43"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ko.md",
-          "draft_sha256": "2b7d3035016b031e56717e02691772a3ba7ab93dbd7a506776052f536523c896"
+          "draft_sha256": "9dcaa4f8e1b5fb9f87d63613d222ddc5bd81f4649192ee72e2da69fe045b3336"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/mr.md",
-          "draft_sha256": "d33d577b1ecdd77c29a789f5c8e86f87c87a7d18ccfc610823898d9b14b20a28"
+          "draft_sha256": "6a2fda19f7f1f2cdcb08702caa191b307747c52631106aac71de2e07376454a1"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/pt.md",
-          "draft_sha256": "446bc60a0660a7333b141d562189cb95cb9fbc12f710978dfd008c207a8a2f43"
+          "draft_sha256": "4cc72fe116e1a0208b4f3b937ca76d106fa070016c010bfcae86d38fd288d901"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ru.md",
-          "draft_sha256": "d1e21bfaaadcb8944c5b0a33ac624405e4584615ee50af98f7702c63d74edf2c"
+          "draft_sha256": "0922fb846763cde16840c3c3681c5aa367619490721ae3d48a25f3ef2176b5ad"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ta.md",
-          "draft_sha256": "f611fe3765c3f11d18c402ce0019f52d33484fedb3f22ee19a4be881496aefef"
+          "draft_sha256": "365f7504428dca36d37c2ec3f86069964c9e525c20006ce47ee2c1bf86a8b4f8"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/te.md",
-          "draft_sha256": "e5a000ef3fb0e2cb79ea6844d0517400ea3bac2cc6cf86ff5d750efd89904422"
+          "draft_sha256": "6de38c2cf35144e54c0e358dbe2f36de25f76fe0939e53137f8102c88558da52"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/th.md",
-          "draft_sha256": "851db0c27fb5a714d6a50560de436315250d4abea791391ffa0dba648b802944"
+          "draft_sha256": "406986881da8e1968a6ba6f44396a74a0ed5bdadea479bbd7a73012e3f4f6209"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/tr.md",
-          "draft_sha256": "c6c10628d90b0f89b8187b4caecb75c4b2b6a86a1b28c9c52d5ea082a35652fc"
+          "draft_sha256": "2f0048cf09999ac2238cbb609cad555b154cd43b271c8bf42d51b6d06a2dbf1f"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ur.md",
-          "draft_sha256": "99cda2202ae6456b7aecfac7602fe6dc1e6c24a0625f644d6dd7169e52874ac9"
+          "draft_sha256": "1da4b442f1e56ec9279116294d41c3b92d7a04aa77dd7c0047a10b8e37701215"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/vi.md",
-          "draft_sha256": "1b12fb72f60d565e9e4f33394fa9f7b59824e60597eeb4ccbf20596770bfc2df"
+          "draft_sha256": "bc586683defd11ed8bdf3b4c7773c2e76ade3c7439e0bf4515769190fed70ee9"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/zh.md",
-          "draft_sha256": "d0f072fcef33447593ca0d102661790eab47de3c0924a21c57b22e0df10e321b"
+          "draft_sha256": "36860252ffff7b65590364e64eedb241da3d9aa429df333a64b3516c7ff036d0"
         }
       },
       "historical_locale_count": 19,
