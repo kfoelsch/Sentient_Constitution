@@ -383,11 +383,11 @@ The right is for a sentient who is authentically aligned with the stated purpose
       - A condition on offering others a good, service, or system whose use can cause credible bodily harm, or comparably serious harm, to recipients who cannot easily judge or avoid the risk.
       - "Offering" covers selling, supplying, listing, recommending, and giving away as part of an activity that reaches others, whether or not a price is charged.
       - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
-      - Known cases:
-        - practice license and practice clearance ([Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*));
-        - certification before go-live;
-        - lifecycle records and up-front disclosure of operator dependencies ([Article II-A](../core_04.000_rights_part_a.md#article-ii-a-material-stewardship-and-lifecycle-honesty) (*Material Stewardship and Lifecycle Honesty*) and [Article II-D](../core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) (*Post-Sale Access and Subscription Integrity*)); and
-        - safety and health information ([Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*)).
+      - **Known cases:**
+        - [Article II-A](../core_04.000_rights_part_a.md#article-ii-a-material-stewardship-and-lifecycle-honesty) (*Material Stewardship and Lifecycle Honesty*) and [Article II-D](../core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) (*Post-Sale Access and Subscription Integrity*): lifecycle records and up-front disclosure of operator dependencies;
+        - [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*): safety and health information;
+        - [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*): practice license and practice clearance; and
+        - Pre-operation certification: certification before go-live.
     - **Rule:** Conditions on offering goods, services, or systems that pose credible serious harm must satisfy both of these:
       - **Risk-matched conditions:** match the published risk finding (including [Subcore 7-E Public Risk Office](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) findings where applicable) and address the applicable safety and disclosure requirements.
       - **Right of Silence:** disclosures remain subject to [Article XI-D](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) protections for individual sentients under [Article XVIII-D](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*), while Operating Parties hold no privilege over operational records, logs, or required disclosures.
