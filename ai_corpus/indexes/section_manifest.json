@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T11:55:56+00:00",
+  "generated_at": "2026-12-23T13:13:36+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3855,16 +3855,16 @@
       ]
     },
     "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md": {
-      "total_lines": 273,
+      "total_lines": 277,
       "sections": [
-        {"header":"CJS-24.110: Specific Joint Interlocks and Shared Abstractions","level":1,"line_start":1,"line_end":273,"anchor":null},
+        {"header":"CJS-24.110: Specific Joint Interlocks and Shared Abstractions","level":1,"line_start":1,"line_end":277,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":68,"line_end":93,"anchor":null},
         {"header":"CJS-24.110 §1 Hybrid Delegated Authority (Delegated Binding Bodies)","level":2,"line_start":94,"line_end":147,"anchor":"#cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies"},
         {"header":"CJS-24.110 §1.1 Composition Minimum","level":3,"line_start":120,"line_end":134,"anchor":null},
         {"header":"CJS-24.110 §1.2 Attachment Publication","level":3,"line_start":135,"line_end":147,"anchor":null},
         {"header":"CJS-24.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model)","level":2,"line_start":148,"line_end":191,"anchor":null},
-        {"header":"CJS-24.110 §4 Class-Scaled Seat Staffing and Competency Redundancy","level":2,"line_start":192,"line_end":222,"anchor":null},
-        {"header":"CJS-24.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing","level":2,"line_start":223,"line_end":273,"anchor":null}
+        {"header":"CJS-24.110 §4 Class-Scaled Seat Staffing and Competency Redundancy","level":2,"line_start":192,"line_end":226,"anchor":null},
+        {"header":"CJS-24.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing","level":2,"line_start":227,"line_end":277,"anchor":null}
       ]
     },
     "corpus_joint_structure/cjs_reader_guide.md": {
