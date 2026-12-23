@@ -1,27 +1,44 @@
+<!-- locale: ar -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 -->
+<!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+<!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 4d2cf3eab1710b28067cc02d4e84fe4eb4463d8aa60a65b2a4b3bc48c9d930d2 -->
-<!-- Source anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions | Source title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+#### المادة XXVIII-D: قابلية المراجعة الإجرائية لقيود المسارات المشروطة
+<details>
+<summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-#### المادة XXVIII-D: قابلية مراجعة القيود الإجرائية على المسارات المشروطة
-<details><summary>التتبّع</summary>
-- المبادئ السابقة: الفصل الثاني [§7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency) و[§12.1.5 مبدأ القيود الأقل تقييدًا والمحددة زمنيًا والقابلة للمراجعة](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- المصب: [الفصل الحادي عشر §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*حدود الكفاءة والتصاريح*)؛ [الفصل السابع عشر §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (*الحماية المؤقتة*).
-- تُقرأ مع: [المادة XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision)؛ [XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)؛ [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)؛ **المادة XXIX-B** (*حدود القيود*).
+- المنبع: مبادئ الفصل الثاني [§7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) و[§12.1.5 مبدأ القيود الأقل تقييدًا والمحددة زمنيًا والقابلة للمراجعة](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- المصب: [الفصل الحادي عشر §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*عتبات الكفاءة والتصاريح*)؛ [الفصل السابع عشر §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*الحماية المؤقتة*).
+- يُقرأ مع: [المادة XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*منتديات المكانة والإشراف على السجل*)؛ [المادة XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*المساهمة وعتبات الكفاءة وأهلية المسارات المشروطة*)؛ [المادة XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*المخالفات وتجميد المكانة*)؛ **المادة XXIX-B** (*حدود القيود الدنيا*).
 </details>
-<details><summary>التعريفات (O · M · A · C)</summary>
+
+<details>
+<summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
+
 - [الإنصاف الإجرائي](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [قفل المكانة](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [التعليق المؤقت](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
-</details>
-<br>
-*بعبارة مبسطة: لا تنشأ أقفال المكانة إلا عن مخالفات متحققة. وكلما قُيّد الوصول إلى مسار مشروط أو حُدّ لأسباب السعة أو عُلّق مؤقتًا أثناء قضية مفتوحة، تُقدَّم أسباب واضحة وحد زمني حيثما أمكن وطريق فعلي للطعن والعكس، ولا تتجاوز القيود ما تتطلبه السلامة أو الإجراءات العادلة.*
-لا تنشأ قيود المكانة (أقفال المكانة) إلا عن مخالفات متحققة. وتسري قواعد المراجعة هذه كلما قُيّد الوصول إلى مسار مشروط ماديًا أو حُدّ أو عُلّق مؤقتًا، سواء بسبب مخالفة متحققة أو تغيير في السعة غير تأديبي أو تعليق وقائي مؤقت:
-- **قفل المكانة بعد مخالفة متحققة:** يفرض قفل المكانة بعد ثبوت المخالفة ([المادة XXVIII-F](#article-xxviii-f-violations-and-standing-locks)).
-- **تغيير السعة غير التأديبي:** يُحد أو يُسحب تصريح الكفاءة بعد رسوب في إعادة الاختبار أو تغير متحقق في القدرة ذات الصلة بالدور، دون سوء سلوك ([المادة XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)؛ [الفصل الحادي عشر §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
-- **حماية مؤقتة:** حدود وقائية مؤقتة أثناء بقاء القضية مفتوحة وقبل تحقق أي أمر ([الفصل السابع عشر §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)). ويعني ذلك بالنسبة لاستخدام كائن واعٍ مسمى لمسار مشروط فرض [تعليق مؤقت](definitions/accountability_and_redress.md#defa-s112-interim-hold) وفق [الفصل السابع عشر §4 تعليق مؤقت على مسار كائن واعٍ مسمى](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-في كل حالة، يجب تطبيق [مبدأ القيود الأقل تقييدًا والمحددة زمنيًا والقابلة للمراجعة](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)، ويجب:
-- شرح **السبب** بعبارات واضحة؛
-- وضع **حد زمني** حيث يكون ذلك ممكنًا بموجب **المادة XXIX-B**؛
-- توفير **مسار عملي** للطعن في القرار ومراجعته وإصلاح الخطأ وطلب إعادة النظر.
-وأثناء نظر الطعن، لا يجوز أن تتجاوز القيود المؤقتة اتساعًا أو صعوبة في الإلغاء ما تتطلبه السلامة أو النزاهة أو الإجراءات العادلة فعلًا.
+- [تجميد المكانة](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
+- [التعليق المؤقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
 
+</details>
+
+<br>
+
+*بعبارات بسيطة: لا يحدث تجميد للمكانة إلا بسبب مخالفات متحققة. وكلما قُيّد الوصول إلى مسار مشروط، أو حُدّ لأسباب القدرة، أو عُلّق مؤقتًا أثناء نظر قضية، تُقدّم أسباب واضحة، وحد زمني حيثما أمكن، وطريق فعلي للطعن والنقض، وتظل القيود غير أوسع مما تقتضيه السلامة أو الإجراءات المنصفة.*
+
+لا تنشأ قيود المكانة (تجميد المكانة) إلا عن مخالفات متحققة. وكلما قُيّد الوصول إلى مسار مشروط تقييدًا جوهريًا، أو حُدّ، أو عُلّق مؤقتًا — سواء بسبب مخالفة متحققة، أو تغيير في القدرة غير تأديبي، أو تعليق وقائي مؤقت — تُطبّق قواعد المراجعة التالية:
+
+- **تجميد المكانة بعد مخالفة متحققة:** تجميد [المكانة](definitions/standing.md#defa311-standing-lock) بعد ثبوت مخالفة ([المادة XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*المخالفات وتجميد المكانة*));
+- **تغيير القدرة غير التأديبي:** تقييد تصريح الكفاءة أو سحبه بعد إخفاق في إعادة الاختبار أو تحقق تغيير في القدرة ذات الصلة بالدور، دون وجود مخالفة ([المادة XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*المساهمة وعتبات الكفاءة وأهلية المسارات المشروطة*)؛ [الفصل الحادي عشر §3.2 عتبات الكفاءة والتصاريح](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
+- **حماية مؤقتة أثناء النظر:** حدود وقائية مؤقتة ما دامت القضية مفتوحة وقبل التحقق من أي أمر ([الفصل السابع عشر §4 الحماية المؤقتة](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection))؛ وبالنسبة إلى استخدام كائن واعٍ مسمى لمسار مشروط، يعني ذلك [تعليقًا مؤقتًا](definitions/accountability_and_redress.md#defa-s113-interim-hold) بموجب [الفصل السابع عشر §4 التعليق المؤقت لمسار كائن واعٍ مسمى](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+
+في كل حالة، يجب على النظام تطبيق [**مبدأ القيود الأقل تقييدًا والمحددة زمنيًا والقابلة للمراجعة**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) وأن:
+
+- يشرح **السبب** بعبارات واضحة؛
+- يحدد **مدة** للقيد حيثما أمكن بموجب **المادة XXIX-B** (*حدود القيود الدنيا*)؛
+- يوفّر **مسارًا عمليًا** للطعن في القرار ومراجعته وتصحيح الخطأ وطلب إعادة النظر.
+
+ما دام الطعن قيد النظر، يجب ألا تتجاوز القيود المؤقتة النطاق أو صعوبة الإلغاء اللذين تقتضيهما السلامة أو النزاهة أو الإجراءات المنصفة فعلًا.
+
+<a id="article-xxi-c-good-standing-responsibility-and-continuous-audit"></a>
+<a id="article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"></a>

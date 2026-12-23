@@ -1,27 +1,45 @@
+<!-- locale: ru -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 -->
+<!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+<!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 4d2cf3eab1710b28067cc02d4e84fe4eb4463d8aa60a65b2a4b3bc48c9d930d2 -->
-<!-- Source anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions | Source title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+#### Article XXVIII-D: Процедурная проверяемость ограничений доступа к регулируемым путям
+<details>
+<summary><strong><span style="color: #2563eb;">Связи</span></strong></summary>
 
-#### Статья XXVIII-D: Процедурная проверяемость ограничений условных путей
-<details><summary>Связи</summary>
-- Основополагающие принципы: Глава вторая [§7 Свобода](core_02.000_values_principles.md#7-freedom-bounded-agency) и [§12.1.5 Принцип наименее ограничительного, ограниченного по времени и подлежащего проверке ограничения](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Реализация: [Глава одиннадцатая §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances); [Глава семнадцатая §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection).
-- Читать вместе со [Статьями XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision), [XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility), [XXVIII-F](#article-xxviii-f-violations-and-standing-locks) и **XXIX-B**.
+- Основополагающие принципы: [глава вторая §7 Свобода](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) и [глава вторая §12.1.5 Принцип наименее ограничительного, ограниченного по времени и подлежащего проверке ограничения](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Последующие положения: [глава одиннадцатая §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Критерии компетентности и допуски*); [глава семнадцатая §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Временная защита*).
+- Читать вместе со статьями: [Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Постоянные форумы и надзор за записями*); [Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Вклад, критерии компетентности и право на регулируемый путь*); [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Нарушения и блокировки статуса*); **Article XXIX-B** (*Минимальные пределы ограничений*).
 </details>
-<details><summary>Определения (O · M · A · C)</summary>
-- [Процессуальная справедливость](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+
+<details>
+<summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
+
+- [Процедурная справедливость](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [Блокировка статуса](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [Временная приостановка](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
-</details>
-<br>
-*Простыми словами: блокировки статуса допускаются только при подтвержденных нарушениях. Если доступ к условному пути существенно ограничивают, сокращают по причине способности или временно приостанавливают на время открытого дела, требуются ясные причины, по возможности срок, реальный путь оспаривания и отмены, а сами ограничения не должны выходить за рамки необходимости для безопасности или справедливой процедуры.*
-Ограничения статуса могут возникать только из подтвержденных нарушений. Правила проверки действуют при любом существенном ограничении, сокращении или временной приостановке доступа к условному пути — вследствие подтвержденного нарушения, недисциплинарного изменения возможностей или временной защитной приостановки:
-- **Блокировка статуса после подтвержденного нарушения:** [блокировка статуса](definitions/standing.md#defa311-standing-lock) после установления нарушения ([Статья XXVIII-F](#article-xxviii-f-violations-and-standing-locks));
-- **Недисциплинарное изменение возможностей:** ограничение или отзыв допуска компетентности после неудачного повторного тестирования или подтвержденного изменения способности, важной для роли, если проступка не было ([Статья XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility); [Глава одиннадцатая §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **Временная защитная мера:** временные ограничения, пока дело открыто и до подтверждения фактов ([Глава семнадцатая §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); для использования условного пути названным разумным существом это означает [временную приостановку](definitions/accountability_and_redress.md#defa-s112-interim-hold) по [Главе семнадцатой §4 Временная приостановка пути названного разумного существа](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-В каждом случае система должна применять [Принцип наименее ограничительного, ограниченного по времени и подлежащего проверке ограничения](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) и:
-- ясно объяснять **почему**;
-- устанавливать **срок** по возможности согласно **Статье XXIX-B**;
-- предоставлять **реальный путь** оспаривания и проверки решения, исправления ошибки и повторного рассмотрения.
-Пока жалоба рассматривается, временные ограничения не должны быть шире или труднее отменяемы, чем это действительно необходимо для безопасности, целостности или справедливой процедуры.
+- [Временное удержание](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
 
+</details>
+
+<br>
+
+*Проще говоря: блокировка статуса допускается только при подтверждённых нарушениях. Если доступ к регулируемому пути ограничивают, сокращают по причинам пропускной способности или временно приостанавливают на время открытого дела, должны быть указаны ясные основания, по возможности установлен срок, обеспечена реальная возможность оспорить и отменить решение, а ограничения не должны выходить за пределы необходимого для безопасности или справедливой процедуры.*
+
+Ограничения статуса (блокировки статуса) применяются только при подтверждённых нарушениях. Если доступ к регулируемому пути существенно ограничивают, сокращают или временно приостанавливают — вследствие подтверждённого нарушения, изменения возможностей без дисциплинарного основания или временной защитной меры, — действуют следующие правила проверки:
+
+- **Блокировка статуса после подтверждённого нарушения:** [блокировка статуса](definitions/standing.md#defa311-standing-lock) после подтверждённого вывода о нарушении ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Нарушения и блокировки статуса*));
+- **Изменение возможностей без дисциплинарного основания:** допуск по компетентности ограничивают или отзывают после неудачной повторной проверки либо подтверждённого изменения возможностей, значимых для роли, если неправомерных действий не было ([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Вклад, критерии компетентности и право на регулируемый путь*); [глава одиннадцатая §3.2 Критерии компетентности и допуски](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
+- **Временная промежуточная защита:** временные защитные ограничения на период открытого дела до подтверждения каких-либо обстоятельств ([глава семнадцатая §4 Временная защита](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); применительно к использованию регулируемого пути названным разумным существом это означает [временное удержание](definitions/accountability_and_redress.md#defa-s113-interim-hold) по [главе семнадцатой §4 о временном удержании на пути названного разумного существа](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+
+В каждом случае система должна применять [**Принцип наименее ограничительного, ограниченного по времени и подлежащего проверке ограничения**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) и должна:
+
+- ясно объяснить **почему**;
+- установить **срок** ограничения, когда это практически возможно согласно **Article XXIX-B** (*Минимальные пределы ограничений*);
+- предоставить **действующий путь** для оспаривания решения, его проверки, исправления ошибок и повторного рассмотрения.
+
+Пока оспаривание рассматривается, любые временные ограничения должны быть лишь настолько широкими и трудными для отмены, насколько этого действительно требуют безопасность, целостность или справедливая процедура.
+
+<a id="article-xxi-c-good-standing-responsibility-and-continuous-audit"></a>
+<a id="article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"></a>

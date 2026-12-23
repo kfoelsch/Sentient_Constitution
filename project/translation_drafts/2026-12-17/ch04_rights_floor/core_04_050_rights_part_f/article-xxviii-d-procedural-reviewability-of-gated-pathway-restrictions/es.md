@@ -1,27 +1,44 @@
+<!-- locale: es -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 -->
+<!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+<!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 4d2cf3eab1710b28067cc02d4e84fe4eb4463d8aa60a65b2a4b3bc48c9d930d2 -->
-<!-- Source anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions | Source title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+#### Artículo XXVIII-D: Revisión procesal de las restricciones de vías con requisitos
+<details>
+<summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-#### Artículo XXVIII-D: Revisabilidad procesal de las restricciones de vías condicionadas
-<details><summary>Trazabilidad</summary>
-- Principios de origen: Capítulo Dos [§7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency) y [§12.1.5 Principio de restricción menos restrictiva, limitada en el tiempo y revisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Desarrollo: [Capítulo Once §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances); [Capítulo Diecisiete §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection).
-- Leer junto con [Artículo XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision), [XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility), [XXVIII-F](#article-xxviii-f-violations-and-standing-locks) y **Artículo XXIX-B**.
+- Fundamento: principios del capítulo dos [§7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) y [§12.1.5 Principio de restricciones menos restrictivas, limitadas en el tiempo y revisables](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Aplicación posterior: [capítulo once §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Umbrales y autorizaciones de competencia*); [capítulo diecisiete §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Protección provisional*).
+- Leer junto con: [Artículo XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Foros de estatus y supervisión de registros*); [Artículo XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribución, umbrales de competencia y elegibilidad para vías con requisitos*); [Artículo XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Infracciones y bloqueos de estatus*); **Artículo XXIX-B** (*Límites mínimos a las restricciones*).
 </details>
-<details><summary>Definiciones (O · M · A · C)</summary>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
+
 - [Equidad procesal](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Bloqueo de posición](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [Retención provisional](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
-</details>
-<br>
-*En términos sencillos: los bloqueos de posición solo proceden de infracciones verificadas. Si se restringe materialmente el acceso a una vía condicionada, se limita por capacidad o se suspende temporalmente mientras un caso está abierto, deben explicarse las razones, fijarse un plazo cuando sea viable y ofrecerse una vía real para impugnar y revertir la medida. Los límites no serán más amplios de lo que exijan la seguridad o un proceso justo.*
-Las restricciones de posición (bloqueos de posición) solo pueden derivarse de infracciones verificadas. Estas reglas de revisión se aplican siempre que el acceso a una vía condicionada se restrinja materialmente, se limite o se suspenda temporalmente, ya sea por una infracción verificada, un cambio de capacidad no disciplinario o una retención protectora provisional:
-- **Bloqueo tras una infracción verificada:** un [bloqueo de posición](definitions/standing.md#defa311-standing-lock) tras determinarse una infracción verificada ([Artículo XXVIII-F](#article-xxviii-f-violations-and-standing-locks));
-- **Cambio de capacidad no disciplinario:** limitar o retirar una autorización de competencia tras una nueva prueba fallida o un cambio verificado en la capacidad pertinente para la función, sin que haya conducta indebida ([Artículo XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility); [Capítulo Once §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **Protección provisional temporal:** límites protectores mientras el caso sigue abierto y antes de verificar los hechos ([Capítulo Diecisiete §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); para el uso de una vía condicionada por un sintiente identificado, esto supone una [retención provisional](definitions/accountability_and_redress.md#defa-s112-interim-hold) conforme al [Capítulo Diecisiete §4 Retención provisional de la vía de un sintiente identificado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-En todos los casos, el sistema debe aplicar el [Principio de restricción menos restrictiva, limitada en el tiempo y revisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) y:
-- explicar **por qué** con claridad;
-- fijar un **límite temporal** cuando sea viable según el **Artículo XXIX-B**;
-- proporcionar una **vía efectiva** para impugnar la decisión, revisarla, corregir errores y solicitar otra reconsideración.
-Mientras se resuelve la impugnación, los límites temporales no serán más amplios ni más difíciles de revertir de lo que realmente exijan la seguridad, la integridad o un proceso justo.
+- [Bloqueo de estatus](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
+- [Retención provisional](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
 
+</details>
+
+<br>
+
+*En términos sencillos: los bloqueos de estatus solo se derivan de infracciones verificadas. Siempre que se restrinja el acceso a una vía con requisitos, se limite por motivos de capacidad o se mantenga temporalmente mientras un caso está abierto, se dan razones claras, un plazo cuando sea viable, una forma real de impugnar y revertir la medida, y límites que no exceden lo necesario para la seguridad o un proceso justo.*
+
+Las restricciones de estatus (bloqueos de estatus) solo se derivan de infracciones verificadas. Siempre que el acceso a una vía con requisitos se restrinja de forma sustancial, se limite o se retenga temporalmente —por una infracción verificada, un cambio de capacidad no disciplinario o una retención provisional de protección— se aplican estas reglas de revisión:
+
+- **Bloqueo de estatus tras una infracción verificada:** bloqueo de [estatus](definitions/standing.md#defa311-standing-lock) tras constatar una infracción ([Artículo XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Infracciones y bloqueos de estatus*));
+- **Cambio de capacidad no disciplinario:** limitación o retirada de una autorización de competencia tras no superar una nueva prueba o tras verificarse un cambio en la capacidad pertinente para la función, sin que exista conducta indebida ([Artículo XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribución, umbrales de competencia y elegibilidad para vías con requisitos*); [capítulo once §3.2 Umbrales y autorizaciones de competencia](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
+- **Protección provisional temporal:** límites protectores temporales mientras el caso siga abierto y antes de verificar nada ([capítulo diecisiete §4 Protección provisional](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); cuando se refieren al uso de una vía con requisitos por parte de un ser sintiente identificado, constituyen una [retención provisional](definitions/accountability_and_redress.md#defa-s113-interim-hold) conforme al [capítulo diecisiete §4 Retención provisional de la vía de un ser sintiente identificado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+
+En cada caso, el sistema debe aplicar el [**Principio de restricciones menos restrictivas, limitadas en el tiempo y revisables**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) y debe:
+
+- explicar **por qué** en términos claros;
+- establecer un **plazo** para la restricción cuando sea viable conforme al **Artículo XXIX-B** (*Límites mínimos a las restricciones*);
+- ofrecer una **vía efectiva** para impugnar la decisión, someterla a revisión, corregir lo que esté mal y solicitar una nueva evaluación.
+
+Mientras se resuelve una impugnación, los límites temporales solo pueden tener la amplitud y ser tan difíciles de revertir como realmente exijan la seguridad, la integridad o un proceso justo.
+
+<a id="article-xxi-c-good-standing-responsibility-and-continuous-audit"></a>
+<a id="article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"></a>

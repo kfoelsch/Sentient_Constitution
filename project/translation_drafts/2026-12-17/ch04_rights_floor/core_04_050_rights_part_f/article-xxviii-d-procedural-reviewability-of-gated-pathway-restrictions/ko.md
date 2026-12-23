@@ -1,27 +1,45 @@
+<!-- locale: ko -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 -->
+<!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+<!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 4d2cf3eab1710b28067cc02d4e84fe4eb4463d8aa60a65b2a4b3bc48c9d930d2 -->
-<!-- Source anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions | Source title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+#### Article XXVIII-D: 관문 경로 제한의 절차적 심사 가능성
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-#### 제XXVIII-D조: 관문 경로 제한의 절차적 심사 가능성
-<details><summary>추적</summary>
-- 상위 원칙: 제2장 [§7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency) 및 [§12.1.5 최소 제한·기간 한정·심사 가능 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- 후속: [제11장 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), [제17장 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection).
-- [제XXVIII-C조](#article-xxviii-c-standing-forums-and-record-supervision), [XXVIII-E조](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility), [XXVIII-F조](#article-xxviii-f-violations-and-standing-locks), **제XXIX-B조**와 함께 읽는다.
+- 상위 원칙: [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency)(2.000 §7) 및 [제2장 §12.1.5 최소 제한·기간 제한·심사 가능한 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- 하위 연결: [제11장 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2)(*역량 기준과 승인*); [제17장 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)(17.000 §4)(*잠정적 보호*).
+- 함께 읽을 조항: [Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision)(*상설 심사기구와 기록 감독*); [Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)(*기여, 역량 기준 및 관문 경로 자격*); [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)(*위반과 지위 잠금*); **Article XXIX-B**(*제한의 최저 기준*).
 </details>
-<details><summary>정의 (O · M · A · C)</summary>
+
+<details>
+<summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
+
 - [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [지위 잠금](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [잠정 보류](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s112-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
-</details>
-<br>
-*쉽게 말해, 지위 잠금은 검증된 위반에서만 생긴다. 관문 경로 접근이 중대하게 제한·축소되거나 사건이 진행 중일 때 임시 보류되면 명확한 이유, 가능한 시간 제한, 실질적인 이의제기·철회 경로를 제공해야 한다. 제한은 안전이나 공정한 절차가 요구하는 범위를 넘을 수 없다.*
-지위 제한(지위 잠금)은 검증된 위반에서만 발생한다. 검증된 위반, 비징계적 능력 변경, 잠정 보호 보류 등 어떤 이유로든 관문 경로 접근이 중대하게 제한·축소·임시 보류되면 이 심사 규칙이 적용된다.
-- **검증된 위반 후 지위 잠금:** 위반 판정 뒤 [지위 잠금](definitions/standing.md#defa311-standing-lock) ([제XXVIII-F조](#article-xxviii-f-violations-and-standing-locks));
-- **비징계적 능력 변경:** 재시험 실패나 역할 관련 능력의 검증된 변화 후 잘못이 없을 때 역량 승인을 제한 또는 철회 ([제XXVIII-E조](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility); [제11장 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **잠정 보호:** 사건이 아직 열려 있고 사실이 검증되기 전의 임시 보호 한도 ([제17장 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)). 이름이 지정된 감응 존재의 관문 경로 사용에는 [잠정 보류](definitions/accountability_and_redress.md#defa-s112-interim-hold) 및 [제17장 §4 명명된 감응 존재 경로의 잠정 보류](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)가 적용된다.
-모든 경우 시스템은 [최소 제한·기간 한정·심사 가능 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)을 적용하고:
-- 명확한 표현으로 **이유**를 설명한다.
-- 가능하면 **제XXIX-B조**에 따라 제한의 **기한**을 정한다.
-- 결정에 이의를 제기하고, 심사를 받고, 잘못을 바로잡고 재검토를 요청하는 **실행 가능한 경로**를 제공한다.
-이의 심사 중 임시 제한은 안전, 무결성 또는 공정 절차가 실제로 요구하는 범위보다 넓거나 되돌리기 어렵지 않아야 한다.
+- [잠정 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
 
+</details>
+
+<br>
+
+*쉽게 말해, 지위 잠금은 확인된 위반에 대해서만 부과된다. 관문 경로 이용이 제한되거나 수용 능력 사유로 축소되거나 사건이 진행 중인 동안 잠정 보류될 때마다 명확한 이유, 가능한 경우의 기한, 실제로 이의를 제기하고 뒤집을 수단이 제공되며 안전이나 공정한 절차에 필요한 범위를 넘지 않는 제한이 적용된다.*
+
+지위 제한(지위 잠금)은 확인된 위반에 대해서만 부과된다. 확인된 위반, 징계와 무관한 역량 변경 또는 잠정 보호 보류로 인해 관문 경로 이용이 실질적으로 제한·축소·보류되는 경우마다 다음 심사 규칙이 적용된다.
+
+- **확인된 위반 뒤의 지위 잠금:** 위반이 확인된 판정 뒤의 [지위 잠금](definitions/standing.md#defa311-standing-lock)([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)(*위반과 지위 잠금*)).
+- **징계와 무관한 역량 변경:** 재시험 불합격 또는 직무 관련 역량의 확인된 변화 뒤에 부정행위 없이 역량 승인이 제한되거나 철회되는 경우([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)(*기여, 역량 기준 및 관문 경로 자격*); [제11장 §3.2 역량 기준과 승인](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
+- **일시적 잠정 보호:** 사건이 아직 진행 중이고 아무것도 확인되기 전의 일시적 보호 제한([제17장 §4 잠정적 보호](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)). 특정 지각체의 관문 경로 이용에 대해서는 [제17장 §4 특정 지각체 경로에 대한 잠정 보류](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)에 따른 [잠정 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold)를 뜻한다.
+
+각 경우에 제도는 [**최소 제한·기간 제한·심사 가능한 제약 원칙**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)을 적용하고 다음을 해야 한다.
+
+- 분명한 말로 **이유**를 설명한다.
+- 실행 가능한 경우 **Article XXIX-B**(*제한의 최저 기준*)에 따라 제한의 **기한**을 정한다.
+- 결정에 이의를 제기하고, 심사를 받고, 잘못을 바로잡고, 재검토를 요청할 **실제로 작동하는 경로**를 제공한다.
+
+이의 제기가 진행되는 동안 모든 임시 제한은 안전, 제도의 온전성 또는 공정한 절차가 실제로 요구하는 범위와 되돌리기 어려운 정도만 유지해야 한다.
+
+<a id="article-xxi-c-good-standing-responsibility-and-continuous-audit"></a>
+<a id="article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"></a>

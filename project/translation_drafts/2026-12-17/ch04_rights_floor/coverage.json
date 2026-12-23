@@ -1568,128 +1568,108 @@
       "source_file": "core_04.050_rights_part_f.md",
       "source_title": "Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions",
       "source_anchor": "#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions",
-      "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
+      "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 4d2cf3eab1710b28067cc02d4e84fe4eb4463d8aa60a65b2a4b3bc48c9d930d2; current source section changed to b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 4d2cf3eab1710b28067cc02d4e84fe4eb4463d8aa60a65b2a4b3bc48c9d930d2; current source section changed to b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ar.md",
-          "draft_sha256": "8fa5849d1d1d35fa74df08f47d9c113971fb86a9631e629f6733d1e36c0957d5"
+          "draft_sha256": "8bd027fde088bcbdf00ad7ae4f074421c4589ba8ce6359d0ee5edf4718b3de07"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/bn.md",
-          "draft_sha256": "c64cc396695b391eccddf81977159a3000858f25b482c042d664b5f3f05ecf59"
+          "draft_sha256": "684ce0d7e6f0c8b1b37701cd67a95c6451523c9752a8aeca75b1b50b8cd7fc05"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/es.md",
-          "draft_sha256": "16017304d9f193e25a47d4b53c25146cec8b02eb235fc2c39b00ba2c0eb6c9ff"
+          "draft_sha256": "7d73864a4d55c936fc6af855e11bbe4c088076f19db1b3dca320c068a5aac431"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/fa.md",
-          "draft_sha256": "c5427335c0f2be07aa59cec9293b650b68edac67f7e5258a975f31c1f94e6429"
+          "draft_sha256": "dbdae4b27ba7b6edcfb28d5ea551476c1e68260d5a5a0397f0dd62bfa8831c08"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/fr.md",
-          "draft_sha256": "e0c733b8e0f342126aeb43eff11d50a39b715f5a920fc0b2bef83bd8bc43c3c0"
+          "draft_sha256": "df8c05d362dc36aec4d42582f828746870b497bcb20315d5a2ba7956f17a0764"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/hi.md",
-          "draft_sha256": "01c2d894f545540c1cd11afe7ec4ec3edf04033290d8213e7e2e7f8eaae35cf1"
+          "draft_sha256": "7e6ddfe70a747a17d271a528002a61c955d9b30fe0cc3420ba1f8e08a22c467a"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/id.md",
-          "draft_sha256": "4137ae00eb45e0b31645296ec8726fd7d7836589ba4db0d101b4b27e56cd82ba"
+          "draft_sha256": "b315ecb4a6c96ee556d97b4e1db1d87b719d9d9c8182f79534b3ba703a5f4f09"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ja.md",
-          "draft_sha256": "40dd8d85fb274d03fff570cb5b38bf6d6cc1e0332c04adebff8c2f2b8db5bfcb"
+          "draft_sha256": "726d343f9433c18d1d4fed32e4b70ca484f829e1ae07539f5cf72db9ff40dd28"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ko.md",
-          "draft_sha256": "f06a828789b99ad3d3d2c4a1c02618e890a24d132c9f03b617f434bf4b847c67"
+          "draft_sha256": "0743edd02462a7f2f6209d1ed42246f8c352e886703d2b38df355f2ebe2bbe69"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/mr.md",
-          "draft_sha256": "0905cb4dd84304b7c1da77027cc299ac3293946a50a0d7f80b6c0cc276191ff3"
+          "draft_sha256": "10bc58ad82e15f2b17195eab0692d21c6e16c0fcc5f61585aaff54141daa32f3"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/pt.md",
-          "draft_sha256": "bf60fa979b715a28fd3603a6a1f569f48d5cdc86baacfb182ba1eeca2e8bcdbe"
+          "draft_sha256": "0662cca355a1686b4c56578abc43b192c4d3d960d0ebc0d0ee69c7ec023b83ee"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ru.md",
-          "draft_sha256": "fa8b86987c25649c34ef28b13a8562f6e06449a274d09ae352106197ae447de9"
+          "draft_sha256": "74012f5df01f9738656a89f0652744e2c32467b424f6e3f273820d12c0be70f8"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ta.md",
-          "draft_sha256": "0e8c4a14455175dec655415e86cdf1f4cde2212398d7287e6ef83bbadd5ec2c8"
+          "draft_sha256": "0bd8b88af508457b46985146e4a279fe61a0046cc04ca5d71f8bb46e4d53f9a7"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/te.md",
-          "draft_sha256": "963884fc2a06a13f97cd444c351db6913613195e7efd5697a439ec6b768b1da0"
+          "draft_sha256": "cf1fe9b1b737aec1e66a9010fec64a9a8930638c20bef91d6a8119fb2b53e385"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/th.md",
-          "draft_sha256": "b8b5ff2309faab254fc1bf003d9a58b3e988b10edf2c78d77d10a17792546800"
+          "draft_sha256": "9afc1c336d8b11220049fe3254b0e69ba1e3a2b8fbce3d178177cae231f0869e"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/tr.md",
-          "draft_sha256": "bf1c27bdce5b3cc9eb90e5acbce7a5ce0aa9cc9677a4991a14ce11305e703708"
+          "draft_sha256": "15b5df473f52255624b2c6e035d1bbf12d59608b58a774d0469e18447dad0cdc"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ur.md",
-          "draft_sha256": "f27bbd3a0a5e5c4236807b8c7f3423094a24458db00f423ac15092ad870e2cad"
+          "draft_sha256": "207b22e7a910886fb3b77f774c84cf7c272dcb55ad96863d323e6cf0719f0292"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/vi.md",
-          "draft_sha256": "3b14564f8675cea0861149f7aae8df94de57e90f29d0bff3515cb59b0f5899e3"
+          "draft_sha256": "d772689f937efd283c80bd7c44b4c7a34a9afa27ff9dcc37e74e2ce985118972"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/zh.md",
-          "draft_sha256": "186c6fc3c82c9473023bdd0002f4a738ef62b6b965e36e84e7b364bff6ebe89f"
+          "draft_sha256": "07db123dfcb8fec23d1221a1bf3af161b021c29b0d05951b396290a5888fd660"
         }
       },
       "historical_locale_count": 19,
