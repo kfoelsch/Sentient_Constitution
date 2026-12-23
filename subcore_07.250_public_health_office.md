@@ -38,7 +38,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - **The rights:** [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) set what care every sentient is owed and the limits on care without consent. The office serves those rights and does not narrow them.
 - **The providers:** hospitals, clinics, pharmacies, and other providers give care. The office buys and distributes countermeasures and keeps medicines affordable; it does not run hospitals or give individual treatment.
-- **Emergencies:** a public health emergency starts automatically when the office certifies that a published threshold is crossed (§4.4 *Emergency Thresholds*), and an assembly may also declare one under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The executive and the assembly choose any restrictive measures; the office certifies and advises, and imposes nothing.
+- **Emergencies:** a public health emergency starts automatically when the office certifies that a published threshold is crossed (§4.4 *Emergency Thresholds*), and an assembly may also declare one under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The preventive measures on its published schedule then apply at once, while closures still need an act of the executive that the assembly confirms; the office certifies, publishes the schedule, and advises, and orders nothing itself.
 
 **Subcore scope:** The office:
 
@@ -187,8 +187,15 @@ The office sets and certifies the thresholds that start a public health emergenc
 
 - **The thresholds:**
   - **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
-  - **What they measure:** the thresholds combine at least the rate of spread, the number of known cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, and a threat new to medicine that spreads between sentients meets a lower threshold; and
+  - **What they measure:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services; and
   - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip;
+- **Starting early:**
+  - **Deadlier means sooner:** the more of those it infects an illness kills, the fewer cases it takes to cross a threshold, so that a deadly illness that spreads between sentients crosses at its first confirmed or strongly suspected case in an area, however slowly it spreads;
+  - **Unknown causes count:** a cluster of severe illness or deaths with no known cause crosses a threshold while tests are pending, so that a negative test for a familiar strain does not delay the start;
+- **The preventive measures schedule:**
+  - **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in Chapter Eighteen §8 (*Emergencies*) apply at each threshold, choosing the least restrictive that its evidence shows will work;
+  - **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine; and
+  - **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent;
 - **Certifying a crossing:**
   - **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread;
   - **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
