@@ -168,7 +168,7 @@ Use the **highest applicable** classification where credible risk touches **surv
 
 <br>
 
-*In plain terms: the Class letters here name impact classes, not the Dep-A–P dependency types in [§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap). Record both axes. When more than one impact class could fit, the highest applicable class governs. Compare classes by aspect below; open a class card only for class-specific extras and Trace.*
+*In plain terms: the letters here name impact classes — how severe and structural a system's effects are. When more than one impact class could fit, the highest applicable impact class governs. Compare impact classes by aspect below; open a system-class card only for system-class-specific extras and Trace.*
 
 These class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties. Letter order in this catalog is for reading clarity; **highest applicable** classification governs under [§3.2 Real-world application](#32-real-world-application).
 
@@ -178,9 +178,7 @@ Impact-class findings apply the Chapter Three meanings of:
 - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
 - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk), including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) and [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) where implicated.
 
-Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance). **Chapter Three** owns those meanings corpus-wide, and **this Subcore** owns how classification uses them.
-
-**Dual-axis rule:** **Impact classes** use **Class A–P** in this catalog. **Dependency types** use **Dep-A–P** in [§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap) (Absolute / Operational / Coordination / Limited / No meaningful external dependency). Matching letter bands **correlate often** but **do not** mean the axes are the same finding. A [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state **both** the **impact class** ([§5 Class A: Survival-Critical, Foundational, and Irreplaceable Systems](#5-class-a-survival-critical-foundational-and-irreplaceable-systems) through [§9 Class P: Personal, Private-Use, Isolated, and Experimental Systems](#9-class-p-personal-private-use-isolated-and-experimental-systems)) and the applicable **dependency type(s)** ([§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap)).
+Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
 <a id="cs-local-systemic-classification-language"></a>
 **Local “systemic” (classification posture):** In this impact-class catalog, **“systemic”** denotes capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) across dependents — not merely large-scale or widespread impact. That posture language is **distinct from** two other things:
@@ -201,7 +199,7 @@ Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.m
 **Aspect-comparative reading (primary):**
 - **Who belongs in a class:**
   - [§4.1 Eligibility and Threshold Differentials](#41-eligibility-and-threshold-differentials)
-  - [§4.2 Neighbor Boundaries and Dependency-Axis Correlation](#42-neighbor-boundaries-and-dependency-axis-correlation)
+  - [§4.2 Neighbor Boundaries](#42-neighbor-boundaries)
 - **How a class behaves:**
   - [§4.3 Boundaries, Failures, and Substrate Ladder](#43-boundaries-failures-and-substrate-ladder)
   - [§4.4 Operational Interpretation Posture](#44-operational-interpretation-posture)
@@ -347,7 +345,7 @@ The risk line only raises a system class. It never lowers one that the tests bel
     - **Ordinary community pattern:** a group that gives, makes, teaches, cares, hosts, or shares, where no one is required to accept what it gives, it gates no one's access to anything they need, and its activity stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (a quilting circle that gives quilts to newly arrived refugees)
 
 
-#### 4.2 Neighbor Boundaries and Dependency-Axis Correlation
+#### 4.2 Neighbor Boundaries
 
 | Edge | Classify as the higher class when… | Classify as the lower class when… |
 |------|-------------------------------------|-----------------------------------|
@@ -355,18 +353,6 @@ The risk line only raises a system class. It never lowers one that the tests bel
 | **B ↔ C** | Dependents **cannot** maintain core functionality without the system, even in degraded or less-efficient modes (includes system-wide operational degradation across dependents disrupting coordination, functionality, or reliability across multiple systems or domains) | Dependents can **continue** in degraded or alternative configurations |
 | **C ↔ L** | System **materially shapes coordination outcomes** across participants, organizations, or institutions (any geography) — including affecting decision-making, visibility, or interaction patterns **at scale**; creating shared coordination norms, expectations, or dependencies **beyond** a bounded local context; or functioning as a **persistent mediation layer** for multi-party interaction or exchange | System does **not** materially shape coordination beyond a **bounded, replaceable** context |
 | **L ↔ P** | Effects extend beyond a private unit and cross a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (recurring or structured engagement, shared expectations, and measurable shared-infrastructure impact prompt that assessment and decide nothing alone), or cumulative effects are no longer meaningfully private | Effects stay incidental, non-recurring, and contained within the private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
-
-**Dependency type often matches the letter — but it is a separate finding:**
-
-| Impact class | Often coincides with | Reminder |
-|--------------|----------------------|----------|
-| Class A | [Dep-A — Absolute dependency](#41-dep-a-absolute-dependency) | Same letter does **not** mean they are the same finding — record **both** |
-| Class B | [Dep-B — Operational dependency](#42-dep-b-operational-dependency) | Class B asks how severe the effects are; Dep-B asks whether others need it for normal operation with substitutes still available in time |
-| Class C | [Dep-C — Coordination dependency](#43-dep-c-coordination-dependency) | Class C asks about coordination influence without being required for Class A/B function; Dep-C asks whether others rely on it to coordinate while still able to operate without it |
-| Class L | [Dep-L — Limited dependency](#44-dep-l-limited-dependency) | Same letter does **not** mean they are the same finding — record **both** |
-| Class P | [Dep-P — No meaningful external dependency](#101-dependency-types-standardized-reliance-categories) | Same letter does **not** mean they are the same finding — record **both** |
-
-A matching letter is never enough by itself. Record **both** the impact class and the dependency type(s).
 
 
 #### 4.3 Boundaries, Failures, and Substrate Ladder
@@ -518,8 +504,8 @@ Adversarial and strategic dynamics that materially increase impact, dependency, 
 | From → toward | Reclassify when… |
 |---------------|------------------|
 | **Into A** (from any lower class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispensable to survival-critical systems; reaches integration where continued operation is required for survival-critical systems; disruption causes immediate loss of access to essential resources with no fallback within sentient survival-relevant timeframes; failure would produce immediate, widespread, severe harm including collapse/sustained failure of essential environmental or societal systems; or failure would produce irreversible degradation of survival-critical conditions. Apply [§4.1 Eligibility and Threshold Differentials](#41-eligibility-and-threshold-differentials) Class A eligibility and critical-path rules. |
-| **B → A** | Apply the **Into A** row together with [§4.1 Eligibility and Threshold Differentials](#41-eligibility-and-threshold-differentials)–[§4.2 Neighbor Boundaries and Dependency-Axis Correlation](#42-neighbor-boundaries-and-dependency-axis-correlation). |
-| **C → B** | Dependents can no longer maintain core function without the system — apply Class B [§4.1 Eligibility and Threshold Differentials](#41-eligibility-and-threshold-differentials)–[§4.2 Neighbor Boundaries and Dependency-Axis Correlation](#42-neighbor-boundaries-and-dependency-axis-correlation). Survival-critical conditions → **Into A**. |
+| **B → A** | Apply the **Into A** row together with [§4.1 Eligibility and Threshold Differentials](#41-eligibility-and-threshold-differentials)–[§4.2 Neighbor Boundaries](#42-neighbor-boundaries). |
+| **C → B** | Dependents can no longer maintain core function without the system — apply Class B [§4.1 Eligibility and Threshold Differentials](#41-eligibility-and-threshold-differentials)–[§4.2 Neighbor Boundaries](#42-neighbor-boundaries). Survival-critical conditions → **Into A**. |
 | **L → C or higher** | Broad, durable, hard-to-replace dependency across larger populations, organizations, or systems; material systemic effects including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) or cross-domain failures; the system affects, gates, or integrates with critical infrastructure, essential services, or foundational systems; it materially influences large-scale public coordination, governance processes, or access to essential resources; or external effects are no longer localized, bounded, containable, or proportionate to Class L. |
 | **P → at least L** | Material externalization of harm, risk, or effects beyond the unit — including measurable off-unit harm risk; meaningful load, instability, or vulnerability on shared infrastructure; required external mitigation, governance, or response; meaningful dependency for outside sentients or systems; nontrivial interaction with shared or critical infrastructure; adverse effects on nonparticipants’ rights, resources, opportunities, or participation; activity that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the unit, including [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) taken over others, which they must follow or may rely on as settled; or accumulation of users, stakeholders, integrations, or external effects that crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). **Indicators that prompt a domain check, and move the Operating Party up only if the domain check finds a crossing:** multiple independent participants beyond a private unit; recurring or structured inter-participant interaction; shared expectations, reliance, or coordination among nonparticipants; reliance by nonparticipants; accumulation of users, stakeholders, or integrations such that the system is no longer meaningfully private, isolated, or self-risk-bearing. |
 | **Any system class → higher, by risk** | The System's yearly LEQU at risk reaches a higher band of the [§4.1 risk line](#risk-line). |
@@ -562,7 +548,7 @@ See **§4.1** (*Eligibility and Threshold Differentials*) — **Class A** column
 
 #### 5.2 Critical-Path Dependency and Dependency-Axis Relationship
 
-See **§4.1** (*Eligibility and Threshold Differentials*) — critical-path dependency — and **§4.2** (*Neighbor Boundaries and Dependency-Axis Correlation*) — A↔B edge; Dep-A correlation.
+See **§4.1** (*Eligibility and Threshold Differentials*) — critical-path dependency — **§4.2** (*Neighbor Boundaries*) — A↔B edge — and **§10.2** (*Correlation with Impact Classes*) — Dep-A correlation.
 
 
 #### 5.3 System Boundaries and Failure Behavior
@@ -629,7 +615,7 @@ See **§4.1** (*Eligibility and Threshold Differentials*) — **Class B** column
 
 #### 6.2 Class C Boundary and Dependency-Axis Relationship
 
-See **§4.2** (*Neighbor Boundaries and Dependency-Axis Correlation*) — **B↔C** edge and Dep-B correlation. Escalation to Class A: **§4.5** (*Reclassification Edges*).
+See **§4.2** (*Neighbor Boundaries*) — **B↔C** edge — and **§10.2** (*Correlation with Impact Classes*) — Dep-B correlation. Escalation to Class A: **§4.5** (*Reclassification Edges*).
 
 
 #### 6.3 Substrate Impact and System Boundaries
@@ -694,7 +680,7 @@ See **§4.1** (*Eligibility and Threshold Differentials*) — **Class C** column
 
 #### 7.2 Dependency-Axis Relationship and Substrate Impact
 
-See **§4.2** (*Neighbor Boundaries and Dependency-Axis Correlation*) — Dep-C correlation — and **§4.3** (*Boundaries, Failures, and Substrate Ladder*) — **Class C** substrate / role.
+See **§10.2** (*Correlation with Impact Classes*) — Dep-C correlation — and **§4.3** (*Boundaries, Failures, and Substrate Ladder*) — **Class C** substrate / role.
 
 
 #### 7.3 System Boundaries and Failure Behavior
@@ -758,7 +744,7 @@ See **§4.1** (*Eligibility and Threshold Differentials*) — **Class L** column
 
 #### 8.2 Class C Boundary and Dependency-Axis Relationship
 
-See **§4.2** (*Neighbor Boundaries and Dependency-Axis Correlation*) — **C↔L** edge and Dep-L correlation.
+See **§4.2** (*Neighbor Boundaries*) — **C↔L** edge — and **§10.2** (*Correlation with Impact Classes*) — Dep-L correlation.
 
 
 #### 8.3 Substrate Impact and System Boundaries
@@ -822,7 +808,7 @@ See **§4.1** (*Eligibility and Threshold Differentials*) — **Class P** column
 
 #### 9.2 Dependency-Axis Relationship and Substrate Impact
 
-See **§4.2** (*Neighbor Boundaries and Dependency-Axis Correlation*) — Dep-P correlation — and **§4.3** (*Boundaries, Failures, and Substrate Ladder*) — **Class P** substrate / role.
+See **§10.2** (*Correlation with Impact Classes*) — Dep-P correlation — and **§4.3** (*Boundaries, Failures, and Substrate Ladder*) — **Class P** substrate / role.
 
 
 #### 9.3 System Boundaries and Boundary Conditions
@@ -917,6 +903,21 @@ Standardized reliance categories:
   - <a id="43-class-c-coordination-dependency"></a><a id="43-dep-c-coordination-dependency"></a>**Dep-C — Coordination dependency** — materially shapes coordination, interaction, or outcomes across participants or systems, but is **not** required for core functional operation
   - <a id="44-class-l-limited-dependency"></a><a id="44-dep-l-limited-dependency"></a>**Dep-L — Limited dependency** — confined to **bounded** contexts; replaceable within reasonable time and effort without systemic impact
   - **Dep-P — No meaningful external dependency** — contained within a private unit or among voluntary participants; no reliance beyond that boundary
+
+<a id="102-correlation-with-impact-classes"></a>
+#### 10.2 Correlation with Impact Classes
+
+Dependency type often matches the impact-class letter — but it is a separate finding:
+
+| Impact class | Often coincides with | Reminder |
+|--------------|----------------------|----------|
+| Class A | [Dep-A — Absolute dependency](#41-dep-a-absolute-dependency) | Same letter does **not** mean they are the same finding — record **both** |
+| Class B | [Dep-B — Operational dependency](#42-dep-b-operational-dependency) | Class B asks how severe the effects are; Dep-B asks whether others need it for normal operation with substitutes still available in time |
+| Class C | [Dep-C — Coordination dependency](#43-dep-c-coordination-dependency) | Class C asks about coordination influence without being required for Class A/B function; Dep-C asks whether others rely on it to coordinate while still able to operate without it |
+| Class L | [Dep-L — Limited dependency](#44-dep-l-limited-dependency) | Same letter does **not** mean they are the same finding — record **both** |
+| Class P | [Dep-P — No meaningful external dependency](#101-dependency-types-standardized-reliance-categories) | Same letter does **not** mean they are the same finding — record **both** |
+
+A matching letter is never enough by itself. Record **both** the impact class and the dependency type(s).
 
 ### 11. Boundaries, Timeframes, and Resilience
 
@@ -1166,7 +1167,7 @@ An organization is a **Critical System Steward** if any of these is true:
 Other rules that follow from this:
 
 - A Class C operator that does not meet a relationship indicator stays under the ordinary class duties of **this Subcore**, with no **CS-20.305** (*Critical system stewardship*) overlay.
-- If a Class C layer has become something Class A or Class B function cannot do without, reclassify the system under [§4.2 neighbor boundaries and dependency-axis correlation](#42-neighbor-boundaries-and-dependency-axis-correlation) (**B ↔ C**) and apply the Class A or Class B presumption.
+- If a Class C layer has become something Class A or Class B function cannot do without, reclassify the system under [§4.2 neighbor boundaries](#42-neighbor-boundaries) (**B ↔ C**) and apply the Class A or Class B presumption.
 - Class L and Class P do not, by themselves, make an organization a steward.
 
 **Relationship indicators.** Any one of these is enough to show the Class A/B or gated Class C relationship. None of them replaces the class finding:
