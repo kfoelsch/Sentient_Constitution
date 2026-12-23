@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import unittest
 
-from structure_density_audit import MANY, SEMICOLONS, WORDS, scan_text
+from structure_density_audit import MANY, PROSE_WORDS, SEMICOLONS, WORDS, scan_text
 
 
 def run(n: int, sub: int = 0) -> str:
@@ -70,6 +70,16 @@ class StructureDensityTests(unittest.TestCase):
         self.assertEqual([(f.semicolons, f.provisions, f.items) for f in found_prose], [(SEMICOLONS, 0, 0)])
         self.assertEqual(self.count("#### A\n\n| a; b; c; d | e |\n"), 0)
         self.assertEqual(self.count("<details>\n" + packed_prose + "</details>\n"), 0)
+
+    def test_overlong_prose_paragraph_flags_with_exclusions(self) -> None:
+        long_p = "word " * (PROSE_WORDS + 1) + "\n"
+        found = scan_text("core_x.md", "#### A\n\n" + long_p)
+        self.assertEqual([(f.words, f.provisions, f.items) for f in found], [(PROSE_WORDS + 1, 0, 0)])
+        self.assertEqual(self.count("#### A\n\n" + "word " * PROSE_WORDS + "\n"), 0)
+        self.assertEqual(self.count("#### A\n\n*In plain terms: " + long_p), 0)
+        self.assertEqual(self.count("#### A\n\n> " + long_p), 0)
+        self.assertEqual(self.count("#### A\n\n| " + long_p), 0)
+        self.assertEqual(self.count("#### A\n\n" + long_p.strip() + " <!-- structure-density: keep -->\n"), 0)
 
     def test_unlabeled_top_level_lists_and_overlong_items_flag(self) -> None:
         plain = "".join(f"- plain item {i};\n" for i in range(MANY))

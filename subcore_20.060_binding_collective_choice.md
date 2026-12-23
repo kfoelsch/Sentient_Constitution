@@ -165,7 +165,7 @@ A governing System Charter or Institutional Charter points to the rules of [§4 
 - **What it states:** a governing [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) states operated scope.
 - **What it points to:** where Def.P2 admission scope applies, it must **point to** the published process rules that satisfy [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) ([Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), item 8).
 - **What stays here:** the System Charter or Institutional Charter does not carry the decision sequence, weighting model, or rights-collision record; they stay in this file and in the Chapter Three definitions it names.
-- **The pointer field:** the [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) is required by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+- **The pointer field:** the [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) is required by [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*) field 9.
 
 <a id="6-related-rules-elsewhere"></a>
 

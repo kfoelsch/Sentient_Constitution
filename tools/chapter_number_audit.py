@@ -288,7 +288,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
         problems.append(f"Definition registry paths disagree with disk: {sorted(disk ^ registered)}")
     counts = {layer: sum(1 for row in rows if row.get("layer") == layer) for layer in ("CORE", "SUBCORE")}
     corpus = len(rows) - counts["CORE"] - counts["SUBCORE"]
-    expected = (data.get("expected_core_count"), data.get("expected_subcore_count"), 75)
+    expected = (data.get("expected_core_count"), data.get("expected_subcore_count"), data.get("expected_corpus_count"))
     if (counts["CORE"], counts["SUBCORE"], corpus) != expected:
         problems.append(f"registry has {counts['CORE']} core, {counts['SUBCORE']} subcore and {corpus} corpus rows; expected {expected[0]}, {expected[1]} and {expected[2]}")
     if trace_errors:

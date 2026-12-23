@@ -27,30 +27,57 @@ This file is the constitutional owner of definitions on **collective choice and 
 
 ### Def.P-S2 Assembly, Collective Organization, and Institutional Formation
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Institutional Design, Separation of Powers, and Authority Custody](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
+- [Public Revenue, Fees, Recurring Charges, and Billing Integrity](../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
+
+</details>
+
+<br>
+
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
-- **Joint invocation:** where assembly, collective organization, system creation, business creation, or the conditions on offering things that can injure others is material.
-- **Scope:** where joint invocation is met, the Participation home for three questions — can sentients gather and organize together, can they form new institutions and enterprises, and on what conditions may they offer others things that can injure them? These Rights-Floor definitions implement [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency) through substrate-agnostic collective and institutional capacity.
+- **Joint invocation:** where assembly, collective organization, system creation, business creation, or commercial compliance (the risk-matched conditions on products, services, or systems offered to others) is material.
+- **Scope:** where joint invocation is met, this group is the Participation home implementing [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency) through substrate-agnostic collective and institutional capacity. It answers three questions:
+  - can sentients gather and organize together;
+  - can they form new institutions and enterprises; and
+  - on what conditions may they offer products, services, or systems that carry risk to others?
 
-**Topic group members.** This group comprises:
-- [Assembly](collective_choice_and_association.md#defp-s21-assembly) — gathering and association for expressive, political, and community purposes.
-- [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) — worker organizing and collective bargaining within productive activity.
-- [System Creation](collective_choice_and_association.md#defp-s25-system-creation) — establishing non-commercial institutions (educational, cultural, scientific, mutual aid, and comparable forms).
-- [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) — entrepreneurial and commercial enterprise formation.
-- [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance) — conditions a party accepts by offering others something that can injure them; not compelled speech.
+**Topic group members.** This group comprises five definitions across two areas:
+
+- **Gathering and organizing:**
+  - [Assembly](collective_choice_and_association.md#defp-s21-assembly) — gathering and association for expressive, political, and community purposes.
+  - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) — worker organizing and collective bargaining within productive activity.
+- **Forming and offering:**
+  - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) — entrepreneurial and commercial enterprise formation.
+  - [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance) — conditions a party accepts by offering others something that can injure them, distinct from compelled speech.
+  - [System Creation](collective_choice_and_association.md#defp-s25-system-creation) — establishing non-commercial institutions (educational, cultural, scientific, mutual aid, and comparable forms).
 
 <a id="creation-rights-limits"></a>
 
 **Creation-rights limits.** Neither [System Creation](collective_choice_and_association.md#defp-s25-system-creation) nor [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) extends to institutions or enterprises designed to:
+
 - violate [Constitutional Constraints](corpus_and_authority.md#defi12-constitutional-constraint);
 - undermine [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); or
 - concentrate power contrary to [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure).
 
-The right is for a sentient who is authentically aligned with the purpose stated for the Operating Party, and forming or running one with intent to mislead others about its purpose, control, or interests, or with intent to harm others, is outside it, as [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) states. The only gates on forming or running an institution or enterprise are the three narrow gates in [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*): an outstanding lock, which attaches to a named sentient's authority and to that sentient forming a successor; an Interim Hold on a named sentient on specific verified facts of misalignment, or of intent to mislead or to harm; and a lock on an Operating Party that is itself under a lock. They are not creation-rights limits and they do not narrow who may form an Operating Party, except to bar a sentient under an outstanding lock from forming a successor ([What counts as a successor](../core_04.020_rights_part_c.md#what-counts-as-a-successor)) and to keep out of existence a dissolved Operating Party that a final dissolution order has locked against return. A practice license or practice clearance for a named act under [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is separate: it attaches to performing the act and not to forming or running an Operating Party. So is the recertification wait for new material authority in the same Article: it attaches to an Institution's exercise of named new authority and not to forming or running an Operating Party.
+The right is for a sentient who is authentically aligned with the stated purpose of the Operating Party, and forming or running one with intent to mislead others about its purpose, control, or interests, or with intent to harm others, is outside it, as [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) states.
 
-Operational mechanics — registration, [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — route to [CI-6.205](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) and [CI-4.210](../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*) under [Chapter Twenty-Four](../core_24.000_incorporation.md) incorporation discipline, and dissolution follows [Subcore 12-C §9 Dissolution](../subcore_12.030_consequence_orders_dissolution.md#9-dissolution). None of these may narrow these floors.
+- **Three narrow gates on authority:** Under [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*), the only gates on forming or running an institution or enterprise are:
+  - an outstanding lock on a sentient (which attaches to that sentient's authority, to forming a successor under [What counts as a successor](../core_04.020_rights_part_c.md#what-counts-as-a-successor), and — for a [Risk Authority Standing Lock](../core_12.000_violation_consequences.md#459-risk-authority-standing-lock) — to the positions and activity it names);
+  - an Interim Hold on a named sentient on specific verified facts of misalignment, or of intent to mislead or to harm; and
+  - a lock on an Operating Party that is itself under a lock, keeping out of existence a dissolved Operating Party locked against return.
+  These are not creation-rights limits and do not narrow who may form an Operating Party outside their named scope.
+- **Separate non-gate requirements:** Three separate requirements attach to specific operational steps rather than to forming or running an Operating Party:
+  - the readiness wait before an Institution of Class A, B, or C begins operations under [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Planning for risks is not a gate on forming*) and [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](../subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations), which never stands on forming;
+  - the recertification wait for new material authority under [Article XIII-C](../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*), which attaches to an Institution's exercise of named new authority; and
+  - a practice license or practice clearance for a named act under [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), which attaches to performing the act.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+Operational mechanics — registration, [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — follow the implementation owners listed above under [Chapter Twenty-Four](../core_24.000_incorporation.md) incorporation discipline, and dissolution follows [Subcore 12-C §9 Dissolution](../subcore_12.030_consequence_orders_dissolution.md#9-dissolution). None of these may narrow these floors.
+
+*Measurements (family routing):* Measured under the Participation measurement family for [Assembly](collective_choice_and_association.md#defp-s21-assembly), [Business Creation](collective_choice_and_association.md#defp-s22-business-creation), [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization), and [System Creation](collective_choice_and_association.md#defp-s25-system-creation), and under the Continuity measurement family for [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance). Find the concrete measures on the member definitions below.
 
 ---
 
@@ -65,17 +92,21 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 - Downstream:
   - Principles:
-    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (assembly / expression stack)
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (assembly / expression stack);
     - [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (limitations tests for assembly restrictions).
-- Owner floor: [Article XII-A](../core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*). Consent-conditions interaction: **Article XII-B** (*Non-Imposition and Consent in Association*), via [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction).
-- Read with: the
-  - [Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation),
-  - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction),
-  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion),
-  - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
-  - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
-  - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+- Owner floor:
+  - [Article XII-A](../core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*);
+  - consent-conditions interaction: [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), via [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction).
+- Read with:
+  - Group and association:
+    - [Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation);
+    - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction);
+    - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - Fairness and limits:
+    - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics);
+    - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness);
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+    - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -85,26 +116,27 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor right of sentients under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) to gather, associate, organize, and act collectively.
-    - **Rule:** Protect the right to gather, associate, organize, and act collectively.
+    - **Covers:** The Rights-Floor right of sentients under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) to gather, associate, organize, and act collectively across physical, digital, and shared compute spaces.
+    - **Rule:** Protect the right to gather, associate, organize, and act collectively across these spaces and purposes:
       - **Spaces:**
         - physical;
         - digital and networked; and
         - shared compute or runtime environments.
-      - **Purposes:**
+      - **Civic and cultural purposes:**
         - expressive;
         - political;
-        - cultural;
-        - religious;
+        - cultural; and
+        - religious.
+      - **Knowledge and community purposes:**
         - scientific;
         - economic; and
         - community.
     - **Not a defense:** Formal permission does not excuse material degradation of the assembly floor.
-  - *Assembly* is distinct from [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) and is read together with it under **Article XII-B** (*Non-Imposition and Consent in Association*), which governs consent conditions within association.
-  - **Out of scope:**
+  - *Assembly* is distinct from [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) and is read together with it under [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), which governs consent conditions within association.
+  - **Out of scope:** this entry does not govern:
     - casual co-presence;
     - private one-to-one meetings; or
-    - worker collective-organization pathways governed under Collective Organization.
+    - worker collective-organization pathways governed under [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization).
 <a id="assembly-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether sentients can actually gather and associate — not whether formal access exists on paper.
@@ -116,9 +148,9 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
     - limitations that fail [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), or narrow-tailoring tests.
 <a id="assembly-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** denial or material degradation of assembly where the effect defeats the floor, regardless of formal framing.
+  - **Primary failure:** denial or material degradation of assembly where the effect defeats the floor, regardless of how the restriction is labeled.
   - **Secondary failure:** assembly venues or runtime environments that fail [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
-  - **Tertiary failure:** burdensome authorization regimes or retaliation patterns that chill assembly without satisfying the limitations tests, consistent with the Anti-Chilling Discipline of **Article XI-B** (*Ordinary Expression*).
+  - **Tertiary failure:** burdensome authorization regimes or retaliation patterns that chill assembly without satisfying the limitations tests, consistent with the Anti-Chilling Discipline of [Article XI-B](../core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*).
 
 ---
 
@@ -131,29 +163,34 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles:
-  - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
-  - [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (institutional development and distributed competence);
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
+    - [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (institutional development and distributed competence).
+  - Certification scaling:
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (SAC materiality and dependency scaling);
+    - [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (IAC materiality and dependency scaling).
 - Owner floor:
-  - [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). Where what a created enterprise does is material to others under
-  - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), read with
-  - [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) (stakeholder role and participation rights). Read with
-  - [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) (cooperative interaction) and
-  - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+  - Primary: [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+  - Stakeholder and consent interaction:
+    - [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*), where activity is material under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+    - [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+    - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation).
 - Read with:
-  - [System Creation](collective_choice_and_association.md#defp-s25-system-creation),
-  - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization),
-  - [Assembly](collective_choice_and_association.md#defp-s21-assembly),
-  - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation),
-  - [Governance](governance_architecture.md#defa-s43-governance),
-  - [System Charter](systems_institutions_charters.md#defc-s911-system-charter),
-  - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter),
-  - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight),
-  - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction), and
-  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - Sibling association rights:
+    - [Assembly](collective_choice_and_association.md#defp-s21-assembly);
+    - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization);
+    - [System Creation](collective_choice_and_association.md#defp-s25-system-creation).
+  - Governance and charters:
+    - [Governance](governance_architecture.md#defa-s43-governance);
+    - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter);
+    - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight);
+    - [System Charter](systems_institutions_charters.md#defc-s911-system-charter).
+  - Floors and consent:
+    - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+    - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction);
+    - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -163,26 +200,29 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor concept covering the right of sentients under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) to create, establish, operate, and evolve commercial enterprises, entrepreneurial ventures, and for-profit organizational forms — including the foundational act of bringing new commercial entities into existence and maintaining their operation. This includes:
-      - sole proprietorships;
-      - partnerships;
-      - corporations;
-      - cooperatives with commercial purpose;
-      - platform-based businesses;
-      - comparable substrate-agnostic commercial experiments that serve constitutionally legitimate economic ends; and
-      - capital access, market entry, and commercial licensing pathways needed to form and operate those entities.
-    - **Rule:** Protect the right to create, establish, operate, and evolve commercial enterprises.
-      - **Purposes:**
+    - **Covers:** The Rights-Floor right of sentients under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) to create, operate, and evolve commercial enterprises and entrepreneurial ventures, including bringing new entities into existence and maintaining them.
+      - **Enterprise forms:**
+        - sole proprietorships and partnerships;
+        - corporations and commercial cooperatives;
+        - platform-based businesses; and
+        - comparable substrate-agnostic commercial experiments serving legitimate economic ends.
+      - **Operational pathways:**
+        - capital access;
+        - market entry; and
+        - commercial licensing pathways needed to form and operate those entities.
+    - **Rule:** Protect the right to create, establish, operate, and evolve commercial enterprises across these purposes:
+      - **Enterprise and innovation:**
         - commercial enterprise;
         - entrepreneurial activity;
-        - innovation and product development;
-        - market-based service provision;
+        - innovation and product development; and
+        - market-based service provision.
+      - **Capital and work:**
         - capital formation and investment;
         - employment creation; and
         - comparable economically productive activity consistent with [Constitutional Constraints](corpus_and_authority.md#defi12-constitutional-constraint).
     - **Not a defense:** Blanket moratoriums without traceable constitutional justification do not satisfy the floor.
   - Limits: [Creation-rights limits](#creation-rights-limits) apply.
-  - **Out of scope:**
+  - **Out of scope:** this entry does not govern:
     - non-commercial institutional formation under [System Creation](collective_choice_and_association.md#defp-s25-system-creation);
     - worker organizing within existing productive systems under [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization); or
     - hobby activity with no economic enterprise.
@@ -190,12 +230,14 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether sentients can actually form and operate commercial enterprises — not whether paperwork pretends market entry is open.
 
-    **Primary assessment:** Evaluate substantive effect and functional capability. Look for:
-    - denial-by-proxy through commercial licensing regimes, authorization thresholds, capital-access discrimination, fiscal discrimination, or procedural complexity designed to defeat business-creation pathways for disfavored sentient classes or purposes;
-    - retaliation, surveillance, or targeting against entrepreneurs or participants in constitutionally protected commercial activity;
-    - platform-design, infrastructure-access, compute-resource gating, or market-access barriers that materially chill business creation without satisfying [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) limitations tests;
-    - access, eligibility, and authorization logic that fails [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics), [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness), or [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); and
-    - limitations on business-creation rights that fail [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), or narrow-tailoring tests.
+    **Primary assessment:** Evaluate substantive effect and functional capability.
+    - **Access and entry barriers:**
+      - denial-by-proxy through commercial licensing regimes, authorization thresholds, capital-access discrimination, fiscal discrimination, or procedural complexity designed to defeat business-creation pathways for disfavored sentient classes or purposes;
+      - platform-design, infrastructure-access, compute-resource gating, or market-access barriers that materially chill business creation without satisfying [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) limitations tests.
+    - **Fairness, retaliation, and limits:**
+      - retaliation, surveillance, or targeting against entrepreneurs or participants in constitutionally protected commercial activity;
+      - access, eligibility, and authorization logic that fails [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics), [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness), or [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); and
+      - limitations on business-creation rights that fail [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), or narrow-tailoring tests.
 <a id="business-creation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** blanket prohibitions or moratoriums on categories of commercial formation without traceable constitutional justification.
@@ -218,19 +260,27 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 - Downstream:
   - Principles:
-    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
-    - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling for collective voice).
-- Owner floor: [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*). Read with [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
-- Read with: the
-  - [Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation),
-  - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation),
-  - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions),
-  - [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest),
-  - [Assembly](collective_choice_and_association.md#defp-s21-assembly),
-  - [Expression](agency_consent_expression.md#defp42-expression),
-  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [Protected Reporting Retaliation and Access Interference](accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference), and
-  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
+  - Certification scaling:
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (SAC materiality and dependency scaling for collective voice);
+    - [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (IAC materiality and dependency scaling for collective voice).
+- Owner floor:
+  - [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*);
+  - [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*);
+  - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
+- Read with:
+  - Association and expression:
+    - [Assembly](collective_choice_and_association.md#defp-s21-assembly);
+    - [Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation);
+    - [Expression](agency_consent_expression.md#defp42-expression);
+    - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - Labor floor:
+    - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+    - [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest);
+    - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions).
+  - Reporting and anti-retaliation:
+    - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
+    - [Protected Reporting Retaliation and Access Interference](accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -240,26 +290,28 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor concept covering the right of sentients engaged in productive, contributed, or comparable activity to form, join, participate in, and act through collective-organization pathways — including:
-      - unions;
-      - cooperatives;
-      - guilds;
-      - associations;
-      - worker councils;
-      - platform-worker collectives; and
-      - comparable substrate-agnostic forms,
-      used to contest and shape the terms of that activity.
-    - **Rule:** Protect the right to form, join, participate in, and act through productive-activity organizations.
-      - **Arrangements:**
-        - waged;
-        - contracted;
+    - **Covers:** The Rights-Floor right of sentients engaged in productive, contributed, or comparable activity to form, join, participate in, and act through collective-organization pathways to contest and shape the terms of that activity.
+      - **Traditional forms:**
+        - unions;
+        - cooperatives;
+        - guilds; and
+        - associations.
+      - **Workplace and platform forms:**
+        - worker councils;
+        - platform-worker collectives; and
+        - comparable substrate-agnostic forms.
+    - **Rule:** Protect the right to form, join, participate in, and act through productive-activity organizations under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), across work arrangements:
+      - **Employment and contract arrangements:**
+        - waged; and
+        - contracted.
+      - **Platform and shared arrangements:**
         - platformed;
         - cooperative; and
-        - comparable arrangements,
-        under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+        - comparable arrangements.
     - **Not a defense:** Calling collective organization ordinary social gathering does not remove its protection.
   - Ordinary social or purely civic association outside productive-activity scope is governed by [Assembly](collective_choice_and_association.md#defp-s21-assembly) and [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*), and is not narrowed here.
-  - **Out of scope:** ordinary social or civic gathering outside productive-activity organizing (that sits under Assembly).
+  - **Out of scope:** this entry does not govern:
+    - ordinary social or civic gathering outside productive-activity organizing, which sits under [Assembly](collective_choice_and_association.md#defp-s21-assembly).
 <a id="collective-organization-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether collective voice in productive activity is real in practice — not whether a formal label says organizing is allowed.
@@ -286,25 +338,31 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles:
-  - [Chapter Two §4 Safety](../core_02.000_values_principles.md#4-safety-harm-constraint);
-  - [Chapter Two §5 Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
-  - [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline).
+- Downstream:
+  - Principles:
+    - [Chapter Two §4 Safety](../core_02.000_values_principles.md#4-safety-harm-constraint);
+    - [Chapter Two §5 Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
+    - [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline).
+  - Public office:
+    - [Subcore 7-E Public Risk Office](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (published risk findings supporting practice-license and practice-clearance requirements).
 - Owner floor:
   - [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) for conditions on offering things that can affect body or health;
   - [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*);
   - [Article XVIII-D](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) for the line between compelled speech and Commercial Compliance.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation).
 - Read with:
-  - [Expression](agency_consent_expression.md#defp42-expression),
-  - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation),
-  - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden),
-  - [Competency Clearance](standing.md#defa33-competency-clearance),
-  - [Risk](safety_resilience_emergency.md#defc-s65-risk),
-  - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
-  - [Contestability](accountability_and_redress.md#defa-s17-contestability),
-  - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
-  - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+  - Rights and enterprise:
+    - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation);
+    - [Competency Clearance](standing.md#defa33-competency-clearance);
+    - [Expression](agency_consent_expression.md#defp42-expression).
+  - Risk and materiality:
+    - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+    - [Risk](safety_resilience_emergency.md#defc-s65-risk).
+  - Limits and challenge:
+    - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+    - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -319,14 +377,16 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
       - "Offering" covers selling, supplying, listing, recommending, and giving away as part of an activity that reaches others, whether or not a price is charged.
       - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
       - Known cases:
-        - practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*))
-        - certification before go-live
-        - lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*))
-        - safety and health information (**Article III-F** (*Safe Products and Health Information*))
-    - **Rule:** Conditions on offering goods or services that pose credible serious harm must address the applicable safety and disclosure requirements.
+        - practice license and practice clearance ([Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*));
+        - certification before go-live;
+        - lifecycle records and up-front disclosure of operator dependencies ([Article II-A](../core_04.000_rights_part_a.md#article-ii-a-material-stewardship-and-lifecycle-honesty) (*Material Stewardship and Lifecycle Honesty*) and [Article II-D](../core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) (*Post-Sale Access and Subscription Integrity*)); and
+        - safety and health information ([Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*)).
+    - **Rule:** Conditions on offering goods, services, or systems that pose credible serious harm must satisfy both of these:
+      - **Risk-matched conditions:** match the published risk finding (including [Subcore 7-E Public Risk Office](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) findings where applicable) and address the applicable safety and disclosure requirements.
+      - **Right of Silence:** disclosures remain subject to [Article XI-D](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) protections for individual sentients under [Article XVIII-D](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*), while Operating Parties hold no privilege over operational records, logs, or required disclosures.
     - **Not a defense:** A requirement on an offer does not by itself authorize compelled endorsement of a belief.
-  - **Out of scope:**
-    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](agency_consent_expression.md#defp42-expression) and **Article XI-D** (*Right of Silence*); [Compelled Testimony](truth_and_publication.md#defa-i1-compelled-testimony) is not compelled speech either;
+  - **Out of scope:** this entry does not govern:
+    - compelled speech — any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation — which is judged under [Expression](agency_consent_expression.md#defp42-expression) and [Article XI-D](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), while [Compelled Testimony](truth_and_publication.md#defa-i1-compelled-testimony) is governed separately under [Article XVIII-D](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*);
     - any condition on forming, running, joining, or being served by an enterprise, which stays under [Business Creation](collective_choice_and_association.md#defp-s22-business-creation); or
     - private, personal sharing that is not part of an activity offered to others at large.
 <a id="commercial-compliance-a"></a>
@@ -336,18 +396,20 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
     **Primary assessment:** Sort the rule with four questions. Each must be answered yes:
     - **Offer:** does it attach to the act of offering something to others, and not to a sentient as a speaker, believer, or member of a group?
     - **Fact:** does it require only verifiable facts about the thing offered, and never opinion, praise, belief, or affiliation?
-    - **Risk:** is it tied to a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it?
+    - **Risk:** is it tied to a published finding (including a [Subcore 7-E Public Risk Office](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) finding for practice licenses and clearances) that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it?
     - **Least:** is there no lighter measure that would protect them, is it the same rule for every party making that kind of offer, and can it be contested and reviewed, with the burden on the party that imposes it ([Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality))?
 
     Two further checks apply. The condition leaves a sentient free to say anything else about the thing offered, and it is not enforced by cutting off survival-critical access.
 <a id="commercial-compliance-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - call a rule Commercial Compliance when it requires opinion, endorsement, or affiliation, or when it attaches to who someone is rather than what they offer;
-    - use a condition to silence warnings, criticism, or protected reports, or to require silence about a hazard;
-    - enforce a condition by cutting off survival-critical access;
-    - impose a condition where a lighter measure would protect recipients, or apply it to some parties and not to others making the same offer; or
-    - use a condition against dissenters, reporters, or worker organizers, to block a sentient from forming or running an enterprise, or to privilege incumbents.
+    - **Speech and identity abuse:**
+      - call a rule Commercial Compliance when it requires opinion, endorsement, or affiliation, or when it attaches to who someone is rather than what they offer; or
+      - use a condition to silence warnings, criticism, or protected reports, or to require silence about a hazard.
+    - **Enforcement and competition abuse:**
+      - enforce a condition by cutting off survival-critical access;
+      - impose a condition where a lighter measure would protect recipients, or apply it to some parties and not to others making the same offer; or
+      - use a condition against dissenters, reporters, or worker organizers, to block a sentient from forming or running an enterprise, or to privilege incumbents.
 
 ---
 
@@ -360,29 +422,33 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles:
-  - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
-  - [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (institutional development and distributed competence);
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
+    - [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (institutional development and distributed competence).
+  - Certification scaling:
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (SAC materiality and dependency scaling);
+    - [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (IAC materiality and dependency scaling).
 - Owner floor:
-  - [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
-  - Where what a created institution does is material to others under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), read with:
-    - [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*); and
+  - Primary: [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+  - Where what a created institution does is material to others under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
+    - [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*);
     - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*).
   - Also read with:
-    - [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), for cooperative interaction; and
+    - [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), for cooperative interaction;
     - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), for covert-power limits.
 - Cluster component: [the Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation).
 - Read with:
-  - [Assembly](collective_choice_and_association.md#defp-s21-assembly),
-  - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization),
-  - [Governance](governance_architecture.md#defa-s43-governance),
-  - [System Charter](systems_institutions_charters.md#defc-s911-system-charter),
-  - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter),
-  - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight),
-  - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction), and
-  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - Sibling association rights:
+    - [Assembly](collective_choice_and_association.md#defp-s21-assembly);
+    - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization);
+    - [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction);
+    - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - Governance and charters:
+    - [Governance](governance_architecture.md#defa-s43-governance);
+    - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter);
+    - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight);
+    - [System Charter](systems_institutions_charters.md#defc-s911-system-charter).
 
 </details>
 
@@ -392,38 +458,43 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor concept covering the right of sentients to create, establish, operate, and evolve systems, institutions, and organizational forms for educational, cultural, scientific, mutualistic, community, stewardship, or comparable purposes. This includes:
-      - educational cooperatives;
-      - research institutions;
-      - cultural preservation organizations;
-      - mutual aid networks;
-      - commons governance bodies; and
-      - substrate-agnostic institutional experiments that serve constitutionally legitimate ends.
-    - **Rule:** Protect the right to create, establish, operate, and evolve systems for the purposes listed here.
-      - **Purposes:**
+    - **Covers:** The Rights-Floor right of sentients under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) to create, establish, operate, and evolve non-commercial systems, institutions, and organizational forms — bringing new institutional forms into existence, not merely participating in pre-existing structures.
+      - **Knowledge and cultural forms:**
+        - educational cooperatives;
+        - research institutions; and
+        - cultural preservation organizations.
+      - **Mutualistic and commons forms:**
+        - mutual aid networks;
+        - commons governance bodies; and
+        - substrate-agnostic institutional experiments serving constitutionally legitimate ends.
+    - **Rule:** Protect the right to create, establish, operate, and evolve non-commercial systems across these purposes:
+      - **Knowledge and culture:**
         - educational access and knowledge stewardship;
         - cultural and heritage continuity;
-        - scientific inquiry and open research;
+        - scientific inquiry and open research; and
+        - artistic and creative collectives.
+      - **Community and stewardship:**
         - mutual aid and community support;
-        - commons governance and shared-resource management;
-        - artistic and creative collectives; and
+        - commons governance and shared-resource management; and
         - social and governance experiments consistent with [Constitutional Constraints](corpus_and_authority.md#defi12-constitutional-constraint).
     - **Not a defense:** Blanket prohibitions without traceable constitutional justification do not satisfy the floor.
-  - The floor applies under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). It is distinct from [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) (productive-activity organizing) and from [Assembly](collective_choice_and_association.md#defp-s21-assembly) (gathering and association). System Creation covers the foundational act of bringing new institutional forms into existence and maintaining their operation — not merely participating in pre-existing structures.
+  - System Creation is distinct from [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) (productive-activity organizing) and [Assembly](collective_choice_and_association.md#defp-s21-assembly) (gathering and association).
   - Limits: [Creation-rights limits](#creation-rights-limits) apply.
-  - **Out of scope:**
-    - commercial enterprise formation; or
+  - **Out of scope:** this entry does not govern:
+    - commercial enterprise formation under [Business Creation](collective_choice_and_association.md#defp-s22-business-creation); or
     - renaming an existing institution without creating a real new one.
 <a id="system-creation-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether sentients can actually form and run new non-commercial institutions — not whether paperwork pretends the door is open.
 
-    **Primary assessment:** Evaluate substantive effect and functional capability. Look for:
-    - denial-by-proxy through licensing regimes, authorization thresholds, fiscal discrimination, or procedural complexity designed to defeat system-creation pathways for disfavored sentient classes or purposes;
-    - retaliation, surveillance, or targeting against creators or participants in constitutionally protected institutional forms;
-    - platform-design, infrastructure-access, or compute-resource gating that materially chills system creation without satisfying [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) limitations tests;
-    - access, eligibility, and authorization logic that fails [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics), [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness), or [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); and
-    - limitations on system-creation rights that fail [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), or narrow-tailoring tests.
+    **Primary assessment:** Evaluate substantive effect and functional capability.
+    - **Access and entry barriers:**
+      - denial-by-proxy through licensing regimes, authorization thresholds, fiscal discrimination, or procedural complexity designed to defeat system-creation pathways for disfavored sentient classes or purposes;
+      - platform-design, infrastructure-access, or compute-resource gating that materially chills system creation without satisfying [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) limitations tests.
+    - **Fairness, retaliation, and limits:**
+      - retaliation, surveillance, or targeting against creators or participants in constitutionally protected institutional forms;
+      - access, eligibility, and authorization logic that fails [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics), [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness), or [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); and
+      - limitations on system-creation rights that fail [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), or narrow-tailoring tests.
 <a id="system-creation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** blanket prohibitions or moratoriums on categories of institutional formation without traceable constitutional justification.
@@ -463,18 +534,27 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Downstream: Principles:
-  - [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers);
-  - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (**Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder surface);
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling for participation);
-  - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (participation / standing / anti-capture).
+
+- Downstream:
+  - Principles:
+    - [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers);
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) stakeholder surface);
+    - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (participation, standing, and anti-capture).
+  - Certification scaling:
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (SAC materiality and dependency scaling);
+    - [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (IAC materiality and dependency scaling).
+- Owner floor:
+  - [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*);
+  - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*).
 - Read with:
-  - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight);
-  - [Governance](governance_architecture.md#defa-s43-governance);
-  - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer);
-  - [Contestability](accountability_and_redress.md#defa-s17-contestability);
-  - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+  - Governance layers:
+    - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer);
+    - [Governance](governance_architecture.md#defa-s43-governance);
+    - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
+  - Materiality and challenge:
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
+    - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+
 </details>
 
 <br>
@@ -490,14 +570,14 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
       a specified system, institutional arrangement, or bounded decision domain — judged by that entity's operation or outcomes. Stakeholder status answers *who is materially touched in a proportionality-relevant way* relative to that system, institutional arrangement, or decision domain.
     - **Rule:** Count demonstrable direct and indirect material impacts under auditable criteria.
       - **Indirect impacts:** Indirect or dependency-based impacts count when demonstrable under [Auditability](transparency_and_audit.md#defo11-auditability)-compatible criteria, consistent with:
-          - [Material](materiality_and_scrutiny.md#defo-s12-material);
-          - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
-          - [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries).
+        - [Material](materiality_and_scrutiny.md#defo-s12-material);
+        - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
+        - [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries).
     - **Not a defense:** Indirect impact alone is not grounds for excluding a stakeholder.
   - **Boundary:**
     - For participation **weight** within already-authorized [Governance](governance_architecture.md#defa-s43-governance), see [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight).
     - For authorization-layer routing, read [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers).
-  - **Out of scope:**
+  - **Out of scope:** this entry does not govern:
     - mere observers or curious parties; or
     - community membership alone without material effect from the system.
 <a id="stakeholder-a"></a>
@@ -525,18 +605,27 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Downstream: Principles:
-  - [Preamble — Stakeholder System Participation layer](../core_00.000_preamble.md#preamble--foundational-requirements);
-  - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (*Scaling*: materiality and dependency raise the participation floor);
-  - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (**Article X** (*Self-Determination, Agency, and Participation*), **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), **Article XXVIII** (*Standing and Participation Status*)).
+
+- Downstream:
+  - Principles:
+    - [Preamble — Stakeholder System Participation layer](../core_00.000_preamble.md#preamble--foundational-requirements);
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
+    - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) ([Article X](../core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation) (*Self-Determination, Agency, and Participation*), [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*), [Article XXVIII](../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*)).
+  - Certification scaling:
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (SAC scaling: materiality and dependency raise the participation floor);
+    - [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (IAC scaling).
+- Owner floor:
+  - [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*);
+  - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*).
 - Read with:
-  - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder);
-  - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight);
-  - [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice);
-  - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
-  - [Contestability](accountability_and_redress.md#defa-s17-contestability).
+  - Stakeholder definitions:
+    - [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice);
+    - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder);
+    - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
+  - Agency and challenge:
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability);
+    - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency).
+
 </details>
 
 <br>
@@ -572,11 +661,11 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
     - capture;
     - false-stake abuse; or
     - coercive gaming of stake-weighted participation
-    attach through the **stakeholder-participation** lock — including the [Stakeholder-Participation Standing Lock](../core_12.000_violation_consequences.md#45-special-locks) — and:
+    attach through the **stakeholder-participation** lock — including the [Stakeholder-Participation Standing Lock](../core_12.000_violation_consequences.md#452-stakeholder-participation-standing-lock) — and:
       - not through a **governance-voting** lock by itself; and
       - not by treating that lock as if it wiped out [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) status.
-    That lock only limits how much stake-weighted say someone gets. Where anti-constitutional misconduct or other verified standing outcomes lawfully affect status, those consequences route under [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and the applicable Chapter Sixteen standing pathways — not through this weight definition alone.
-  - **Out of scope:**
+    That lock only limits how much stake-weighted say someone gets. Where anti-constitutional misconduct or other verified standing outcomes lawfully affect status, those consequences route under [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and the applicable [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) standing pathways — not through this weight definition alone.
+  - **Out of scope:** this entry does not govern:
     - participation **weights** for [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), where the political-equality floor applies to the entitled community; or
     - informal straw polls that do not set binding stakeholder weights.
 <a id="stakeholder-participation-weight-a"></a>
@@ -614,28 +703,33 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Owner floor: [Chapter Twenty §6.3](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Constitutional frame:
+  - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems, distinct from **Constitutional Contract Layer (CCL)** authorization.
+  - Leg and aim: **Participation** leg and **Flourishing** aim (primary), integrative with **Accountability** procedural integrity, scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+  - Principles basis:
+    - [§5.2 Plain-Language Accessibility](../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
+    - [§14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (including [§14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle));
+    - [§16 Consequential Stewardship](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role);
+    - [§17.4 Ongoing Justification](../core_02.050_governance_incentive_application.md#174-ongoing-justification).
 - Read with:
-  - [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](systems_institutions_charters.md#defc-s911-system-charter),
-  - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter);
-  - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight),
-  - [Governance](governance_architecture.md#defa-s43-governance),
-  - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer),
-  - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
-  - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight),
-  - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
-  - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-- Cross-leg note: integrative with **Accountability** procedural integrity.
-- Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Implementation publication: institutional
-  - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
-  - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or
-  - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) /
-  - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
+  - Governance and layers:
+    - [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers);
+    - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer);
+    - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
+    - [Governance](governance_architecture.md#defa-s43-governance).
+  - Charters and stakeholder status:
+    - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter);
+    - [Stakeholder Status and Weight](collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight);
+    - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight);
+    - [System Charter](systems_institutions_charters.md#defc-s911-system-charter).
+  - Rights and collision procedure:
+    - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
+    - [Article XXX-B](../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*);
+    - [Chapter Two §12.1.5](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+- Implementation owner:
+  - [CI-4.205 §1](../corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-1-stakeholder-oversight-notification-and-binding-governance-pathway-integrity) (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*);
+  - [CI-4.205 §2](../corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-2-anti-concentration-and-participation-legitimacy-safeguards) (*Anti-Concentration and Participation-Legitimacy Safeguards*);
+  - [CI-6.205 §6](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*), field 9.
 
 </details>
 
@@ -645,11 +739,13 @@ Operational mechanics — registration, [System Charter](systems_institutions_ch
 
 **Admission scope.** This cluster applies when a real disagreement requires a binding stakeholder choice inside a system, institution, or decision domain that is already authorized — especially where any of these is at issue:
 
-- who may take part;
-- how they are represented;
-- how much influence they get;
-- rights-affecting outcomes; or
-- rights-collision records.
+- **Participation and influence:**
+  - who may take part;
+  - how they are represented; and
+  - how much influence they get.
+- **Rights and collision records:**
+  - rights-affecting outcomes; or
+  - rights-collision records.
 
 Outside that cluster's scope, the individual pieces may still guide procedure without pulling in the whole compound requirement.
 
@@ -662,7 +758,7 @@ Where admission scope is met, this cluster is the place those rules live togethe
 It does not replace:
 
 - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility); or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -673,9 +769,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
   - the decision sequence;
   - the weighting model; or
   - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) ordinarily resolve to:
-  - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
-  - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
+- **Where the pointers lead for institutions:** Those [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) resolve to the published decision-path and weighting files held by the implementation owners above, required in [CI-6.205 §6](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*) field 9 without absorbing them into the System Charter or Institutional Charter.
 - **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
   - dead Charter Pointers; or
   - System Charter or Institutional Charter text offered as a substitute for those rules.
@@ -693,7 +787,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - a weighting model that cannot be contested or revalidated; or
 - a binding rights-affecting outcome without the required rights-collision record.
 
-See **Anti-Segmentation Principle**.
+Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
 
@@ -705,6 +799,21 @@ See **Anti-Segmentation Principle**.
 <a id="binding-stakeholder-choice-decision-resolution-requirements"></a>
 
 #### Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3).
+- Cluster component: [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- Read with:
+  - [Contestability](accountability_and_redress.md#defa-s17-contestability);
+  - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+  - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
+  - [Subcore 20-F §4 Decision-Resolution Requirements for Binding Stakeholder Choice](../subcore_20.060_binding_collective_choice.md#4-decision-resolution-requirements-for-binding-stakeholder-choice).
+
+</details>
+
+<br>
 
 *In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
 
@@ -722,10 +831,10 @@ See **Anti-Segmentation Principle**.
         The sequence must not substitute ad hoc power for recorded process.
     - **Rule:** Apply the decision-resolution requirements when material disagreement requires a binding choice within authorized governance.
     - **Not a defense:** An informal preference poll does not establish a binding choice.
-  - **Out of scope:**
+  - **Out of scope:** this entry does not govern:
     - informal straw polls;
     - unilateral operator decrees; or
-    - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
+    - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
@@ -737,14 +846,11 @@ See **Anti-Segmentation Principle**.
       - deliberate;
       - submit reasons; and
       - preserve materially different views.
-    - **Plural evaluation where stakes rise:** when any of the following rises:
+    - **Plural evaluation where stakes rise:** verify plural and appropriately independent evaluation — rather than sole-authority or unchallengeable interpretation lock-in — when any of these rises:
       - impact;
       - irreversibility;
       - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); or
-      - uncertainty,
-      verify plural and appropriately independent evaluation rather than:
-      - sole-authority lock-in; or
-      - unchallengeable interpretation lock-in.
+      - uncertainty.
     - **Review and divergence reopening:** verify materially binding outcomes remain challengeable. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](accountability_and_redress.md#defa-s17-contestability) when any of the following arises:
       - results turned out meaningfully different from what was expected;
       - important new evidence comes to light; or
@@ -755,7 +861,6 @@ See **Anti-Segmentation Principle**.
     - sham deliberation;
     - rubber-stamp plural review; or
     - foreclosing challenge or lawful reopening where required.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -766,6 +871,21 @@ See **Anti-Segmentation Principle**.
 
 #### Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3).
+- Cluster component: [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- Read with:
+  - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1);
+  - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
+  - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight).
+
+</details>
+
+<br>
+
 *In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
 
 - **What it is**
@@ -775,29 +895,29 @@ See **Anti-Segmentation Principle**.
       - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
       - **standing**; or
       - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies ([Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)).
     - **Rule:** Limit representation and weighting within already-authorized governance according to the factors listed here.
     - **Not a defense:** Stakeholder weight does not create authority outside the authorized domain.
-  - **Out of scope:**
-    - foundational constitutional choice equal-weight rules; or
+  - **Out of scope:** this entry does not govern:
+    - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) equal-weight rules; or
     - informal straw polls that do not set binding stakeholder weights.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
 
-    **Primary assessment:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight); and
-    - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    **Primary assessment:**
+    - **Weighting rules must be:**
+      - published;
+      - bounded against single-factor dominance; and
+      - subject to contest and periodic revalidation.
+    - **Cross-check against:**
+      - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight); and
+      - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
+      where applicable.
 - **What must hold**
   - **Primary failure:**
     - unpublished weights;
     - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - absent contest or revalidation where periodic review is required for the governance mechanism.
 
 ---
 
@@ -807,44 +927,65 @@ See **Anti-Segmentation Principle**.
 
 #### Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives, least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers.*
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3).
+- Cluster component: [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- Read with:
+  - Record and collision definitions:
+    - [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record);
+    - [Essential Record](forums_and_routing.md#defa24-essential-record);
+    - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record).
+  - Procedure and disclosure:
+    - [Article XXX-B](../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*);
+    - [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5);
+    - [Chapter Two §12.2 Epistemic Disclosure Constraints](../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020 §12.2);
+    - [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
+
+</details>
+
+<br>
+
+*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives (including doing nothing), least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers, kept as an Essential Record with proper disclosure safeguards.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
-      the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
-      - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+    - **Covers:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among constitutional Rights Floors, protections, or structural duties — read with [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) and [Article XXX-B](../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
     - **Rule:** Require the Stakeholder Rights-Collision Record elements when a binding choice turns on material conflict among rights.
+      - **Essential Record and Act Record link:** Each Stakeholder Rights-Collision Record is an [Essential Record](forums_and_routing.md#defa24-essential-record) linked to the resolving [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record).
+      - **Public and restricted facts:** Publish **Type O** record content by default. Where **Type G**, **Type S**, or **Type I** facts require redaction from public view under [Chapter Two §12.2 Epistemic Disclosure Constraints](../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications), disclose as much as can be disclosed while preserving independent-reviewer access.
+      - **Non-accessible data:** **Type N** data remains non-accessible under [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
     - **Not a defense:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
-  - **Out of scope:**
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record). Its elements map to the required Collision Record elements without narrowing them:
+    - **Basis and alternatives:**
+      - rights in tension → the operative rule and triggering facts;
+      - feasible alternatives (including doing nothing, with reasons each rejected option was set aside) → alternatives considered; and
+      - uncertainty treatment → evidence and uncertainty.
+    - **Selection and review:**
+      - least-restrictive rationale and accepted trade-offs → the basis for selection; and
+      - review or reversal triggers → review triggers.
+  - **Out of scope:** this entry does not govern:
     - ordinary meeting minutes; or
     - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
 
-    **Primary assessment:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **Primary assessment:** Consistent with [Article XXX-B](../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.3 Minimization of Avoidable Burden](../core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden), the Stakeholder Rights-Collision Record must identify:
+    - **Tension and options:**
+      - rights in tension;
+      - feasible alternatives (including doing nothing, with reasons each rejected option was set aside); and
+      - uncertainty treatment.
+    - **Rationale and review:**
+      - least-restrictive rationale;
+      - accepted trade-offs; and
+      - review or reversal triggers.
+    Do not treat this list as narrowing [Article XXX-B](../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties, or as permitting confidentiality to withhold the Stakeholder Rights-Collision Record from independent reviewers.
 - **What must hold**
   - **Primary failure:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter;
+    - the required Stakeholder Rights-Collision Record pieces (including doing nothing among alternatives, or review triggers) are missing when a real rights conflict is in play; or
+    - the Stakeholder Rights-Collision Record is not linked to the resolving Act Record, is not kept as an Essential Record, or withholds redactable Type G, Type S, or Type I material from independent reviewers.
 
 ---
 

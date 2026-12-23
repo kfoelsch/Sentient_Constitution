@@ -4320,5 +4320,6 @@
   ],
   "filename_number_format": "CC.LSS",
   "expected_core_count": 35,
-  "expected_subcore_count": 55
+  "expected_subcore_count": 96,
+  "expected_corpus_count": 77
 }
