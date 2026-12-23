@@ -797,106 +797,126 @@
       "source_file": "core_04.050_rights_part_f.md",
       "source_title": "Article XXIX-D: Conditions of Custody and Restriction",
       "source_anchor": "#article-xxix-d-conditions-of-custody-and-restriction",
-      "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
-      "source_section_sha256": "48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c; current source section changed to 48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
-      "status": "drafted_unreviewed",
-      "locale_count": 19,
+      "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
+      "source_section_sha256": "ffcf470d36032818559efc1c5e3886f42cc49e84f40e097b069236010e5886f7",
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c; current source section changed to 48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision. Source changed in move 2202: Article VIII-E references now point to Article VIII-G. Existing drafts are retained as historical and do not count as current.",
+      "status": "refresh_needed",
+      "locale_count": 0,
       "expected_locale_count": 19,
-      "missing_locales": [],
+      "missing_locales": [
+        "ar",
+        "bn",
+        "es",
+        "fa",
+        "fr",
+        "hi",
+        "id",
+        "ja",
+        "ko",
+        "mr",
+        "pt",
+        "ru",
+        "ta",
+        "te",
+        "th",
+        "tr",
+        "ur",
+        "vi",
+        "zh"
+      ],
       "locales": {
         "ar": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ar.md",
           "draft_sha256": "281a701c9383ab8978e2b6167df761299fd75e8d67e726bfc88cad7f4ce91570"
         },
         "bn": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/bn.md",
           "draft_sha256": "6a3a5a1992a19eee3d53c5957d5578830598f080b10b9937663edeb17b0e287e"
         },
         "es": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/es.md",
           "draft_sha256": "2748987f4bbb722e9a31f205c94b745adfae87d11658555dc01252a166d0c384"
         },
         "fa": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fa.md",
           "draft_sha256": "9eb1ebeaa36385ed449a84a1c134588425b264914f32e2934e324309698d4064"
         },
         "fr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fr.md",
           "draft_sha256": "50c848d0ae2dfc903d229b4b8b1a6ca51c35725de13e04515d7ed503d8ff7d24"
         },
         "hi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/hi.md",
           "draft_sha256": "0d8d62827c375882fb9c72d5b5ee637e09cd2b47c69641ca0a81ec737ca45ddb"
         },
         "id": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/id.md",
           "draft_sha256": "e97fb6437feef9724cd5bd85a389584ad0632afdd9c25d0f4bacd1ceb2fde388"
         },
         "ja": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ja.md",
           "draft_sha256": "b5617e57045104401249bed91ecf6ad9edb16b0b03f083db4c9b3f926263fb43"
         },
         "ko": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ko.md",
           "draft_sha256": "9dcaa4f8e1b5fb9f87d63613d222ddc5bd81f4649192ee72e2da69fe045b3336"
         },
         "mr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/mr.md",
           "draft_sha256": "6a2fda19f7f1f2cdcb08702caa191b307747c52631106aac71de2e07376454a1"
         },
         "pt": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/pt.md",
           "draft_sha256": "4cc72fe116e1a0208b4f3b937ca76d106fa070016c010bfcae86d38fd288d901"
         },
         "ru": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ru.md",
           "draft_sha256": "0922fb846763cde16840c3c3681c5aa367619490721ae3d48a25f3ef2176b5ad"
         },
         "ta": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ta.md",
           "draft_sha256": "365f7504428dca36d37c2ec3f86069964c9e525c20006ce47ee2c1bf86a8b4f8"
         },
         "te": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/te.md",
           "draft_sha256": "6de38c2cf35144e54c0e358dbe2f36de25f76fe0939e53137f8102c88558da52"
         },
         "th": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/th.md",
           "draft_sha256": "406986881da8e1968a6ba6f44396a74a0ed5bdadea479bbd7a73012e3f4f6209"
         },
         "tr": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/tr.md",
           "draft_sha256": "2f0048cf09999ac2238cbb609cad555b154cd43b271c8bf42d51b6d06a2dbf1f"
         },
         "ur": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ur.md",
           "draft_sha256": "1da4b442f1e56ec9279116294d41c3b92d7a04aa77dd7c0047a10b8e37701215"
         },
         "vi": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/vi.md",
           "draft_sha256": "bc586683defd11ed8bdf3b4c7773c2e76ade3c7439e0bf4515769190fed70ee9"
         },
         "zh": {
-          "status": "drafted_unreviewed",
+          "status": "stale_source_revision",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/zh.md",
           "draft_sha256": "36860252ffff7b65590364e64eedb241da3d9aa429df333a64b3516c7ff036d0"
         }
@@ -1788,128 +1808,108 @@
       "source_file": "core_04.050_rights_part_f.md",
       "source_title": "Article XXX-B: Rights-Collision Procedure and Restorative Alignment",
       "source_anchor": "#article-xxx-b-rights-collision-procedure-and-restorative-alignment",
-      "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
+      "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4; current source section changed to 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4; current source section changed to 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ar.md",
-          "draft_sha256": "074969749c30875c3c701796f57819be0a0cf34681e0cd33ce95749a09c316f3"
+          "draft_sha256": "e2b3a411b79f1cad6632c4304439fdb83d63c7001bf0080999f281d16adcade0"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/bn.md",
-          "draft_sha256": "f31251780ad70beab792882464f5df133135fcf5b67855bbbc04384c37319159"
+          "draft_sha256": "b56b05b8d7c41de59307cf31280e08fb060836dd04a40bce9dd10fd1d280d276"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/es.md",
-          "draft_sha256": "4b6fe7d13406634c5460814020c4f258be8612a6ccee68d110bf3eed9de1e6f9"
+          "draft_sha256": "8837a953d9b4625b27d0a28642d575f5c68e12611af9320f2a67f7db7481c021"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/fa.md",
-          "draft_sha256": "776c6fd2871f8ba750a189a4394aa39920c139578d97701d109be19b4dfe593a"
+          "draft_sha256": "7fc87f2c98cdf1b88892f2b75f7fb6ad35c79911d012bfb3e9e5c79424b0d094"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/fr.md",
-          "draft_sha256": "e505cf10ea1530cb0ce7904feeb00c61245c173b369d2751432f203d86afd1ae"
+          "draft_sha256": "1eca843c7de67acdddb57b7e396c81db0364498df95aa96a6e3130b30a3d5c5d"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/hi.md",
-          "draft_sha256": "2fc01dfd3ca59ad75b8d580f9a8eb0327811a0c2e7d63117edd30bb79f7739b5"
+          "draft_sha256": "89e1e103a0a0bdb4189ffc58365c7cec0f71c80a6076dd1cceda6c8000369e49"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/id.md",
-          "draft_sha256": "72303a78d1d19ec3663d2ee13bd7b1844f7bf89d670ef748cad52894a4293b10"
+          "draft_sha256": "ba133425fb498136f7748aa2c5f4c87ad7fe65755ed585c43047a48aa1c370e1"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ja.md",
-          "draft_sha256": "bff53cd39f5f96fc134a449df1d103d5aea35472e72c5dfb453360f65f10b809"
+          "draft_sha256": "f06c6f7fcca1a1fba3d5535b1e594d2aab5b7014903d5abc3d2280c278085554"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ko.md",
-          "draft_sha256": "909ec2d5c65086cf3ff807f64163a50872711c2b87c31f1218943184f019d08e"
+          "draft_sha256": "c37c36bbcb1f4fbac9e559fc26fa0b648668f8ed0cacd52a3a73e65c38273a30"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/mr.md",
-          "draft_sha256": "fe35155819fa8d27646c055966f4677a7426e1e33b3f9c02ce21f30d3bb52008"
+          "draft_sha256": "8476053c2ffba89d0e193e370335f522d3f54e2481641ff1bde32e56dfaa10ea"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/pt.md",
-          "draft_sha256": "cb706856df972decd7743ae1ffec0830f70770319db048a81cb452302bbb04c5"
+          "draft_sha256": "eb8c427c0336afeb8dbc8dfa7c27ca2895cc1a264f11bdde8c2f13fce6e8d0e5"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ru.md",
-          "draft_sha256": "4262a2b03b750bf0ea1865bff1b28df5c91dcc84d4eedb44ca7893007cf4fec9"
+          "draft_sha256": "7af3a3f539b31e67b04e041c8389fca7c41227de5c296e8d9fba28794c6550a3"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ta.md",
-          "draft_sha256": "b796802ec7a3b7d0dde5cb025538fb73af435b70484d074f14daf0d7b3355ce0"
+          "draft_sha256": "4e8921a630f62e35e05dd132116aae748a7f5c545f878bad2c94f2cc38173d8a"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/te.md",
-          "draft_sha256": "3d46664e407af390c7427ab27b3b69dabeeea64ddd149b6d852f201d43a806ec"
+          "draft_sha256": "b318d6203559f2cf5a6a297e7113dce1d0a2e5d9ddd37b12118b0c280fd814b5"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/th.md",
-          "draft_sha256": "133e996a8092611ac9916cd7e411eaabaa82d92a59ab33282384e8f8052c6da4"
+          "draft_sha256": "8cacb9acd99fd53eb6113bd298959ed23f05dd259a0406349100bf176f977a3f"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/tr.md",
-          "draft_sha256": "f9a2143a463ce15f4453780cb7163872b41c5286118b202cf8c83c86a5262a2e"
+          "draft_sha256": "2e905c9fba8863022da1fb9f2063e913dc110c1b14dec1b73b730bfbae03246a"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ur.md",
-          "draft_sha256": "6c8a2fb0b0b246b2b831fc6bc8fedb4e712487464270b370d0d609fb435b467e"
+          "draft_sha256": "13a47379a27cd9a1e7f8707b82711fe7dd48339ae371b96dd0d3f518055bc7c9"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/vi.md",
-          "draft_sha256": "1bb5fa02cac3ef90b0cdb7f5303054434d88e7384986dfbfa24b38628909fc06"
+          "draft_sha256": "ba2fd37ff0a796601bb11ccdf40a837dbe58fbf68c43a02a0f030ada3844ddc2"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/zh.md",
-          "draft_sha256": "9648f92fa760526ef24d637c9db8064999dd2292b3feae67c0c45aa59b7c353e"
+          "draft_sha256": "516a6ff453f838adc98025da29bd9dfacb29d13b99a61866ea4c92596b6c9870"
         }
       },
       "historical_locale_count": 19,

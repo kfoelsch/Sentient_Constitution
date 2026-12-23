@@ -1,28 +1,45 @@
-<!-- AI-assisted translation; unreviewed. Source file SHA256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9; section SHA256: 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4. Source anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment. -->
-# ఆర్టికల్ XXX-B: హక్కుల ఘర్షణ విధానం మరియు పునరుద్ధరణాత్మక సమన్వయం
-
+<!--
+locale: te
+source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
+source_section_sha256: 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99
+source_title: Article XXX-B: Rights-Collision Procedure and Restorative Alignment
+source_anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment
+status: AI-assisted draft; requires human review
+-->
+#### ఆర్టికల్ XXX-B: హక్కుల సంఘర్షణ విధానం మరియు పునరుద్ధరణాత్మక సమన్వయం
 <details>
-<summary><strong><span style="color: #2563eb;">ట్రేస్</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">ఆధారాలు</span></strong></summary>
 
-- పై ఆధారం: సూత్రాలు: అధ్యాయం రెండు [§12.1.5 హక్కుల ఘర్షణ నిర్ణయ పరీక్ష](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 సంపూర్ణ అధిక్రమణ నిషేధం](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), మరియు [§20 సమగ్ర అన్వయం](core_02.050_governance_incentive_application.md#20-integrated-application).
-- కలిపి చదవండి: [అధ్యాయం పన్నెండు §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*స్వచ్ఛంద ప్రజా జవాబుదారీతన వ్యక్తీకరణ*); [అధ్యాయం పద్నాలుగు §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (14.000 §7.3)(*స్వచ్ఛంద ప్రజా జవాబుదారీతన వ్యక్తీకరణ (రాజ్యాంగవిరుద్ధం)*).
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
-
-- [పునరుద్ధరణాత్మక న్యాయం](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
-- [అనుపాతికత](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-</details>
-
-<br>
-
-*సరళంగా: హక్కుల ఘర్షణలను రాజ్యాంగ ఘర్షణ రికార్డు ఆధారంగా పరిష్కరించాలి; తగినప్పుడు పునరుద్ధరణకు ప్రాధాన్యం ఇవ్వాలి, కానీ అది నిజమైన రక్షణకు బదులుగా ఉండకూడదు. స్వచ్ఛంద బహిరంగ క్షమాపణ నియమాలు సాధారణంగా **అధ్యాయం పన్నెండు** §3.3లో, నిర్ధారిత రాజ్యాంగవిరుద్ధ దుర్వ్యవహారానికి **అధ్యాయం పద్నాలుగు** §7.3లో ఉన్నాయి.*
-
-ఈ ఆర్టికల్ హక్కుల ఘర్షణ విధానం, పునరుద్ధరణాత్మక సమన్వయం పాత్రను నిర్దేశిస్తుంది.
-- **హక్కుల ఘర్షణ విధానం:** హక్కుల ఘర్షణ గణనీయమైనప్పుడు, వేదికలు మరియు పాలక సంస్థలు [**అత్యల్ప పరిమితి, కాలపరిమితి, సమీక్షించగల నిర్బంధ సూత్రం**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) సహా **అధ్యాయం రెండు §12.1.5** (*హక్కుల ఘర్షణ నిర్ణయ పరీక్ష*)ను అమలు చేయాలి.
-  - రికార్డులు ఘర్షణలోని హక్కులు, తిరస్కరించిన ప్రత్యామ్నాయాలు, అనిశ్చితి నిర్వహణ, అత్యల్ప పరిమితి కారణం, సమీక్ష/రద్దు ప్రేరకాలను స్పష్టంగా గుర్తించాలి.
-- **పునరుద్ధరణాత్మక సమన్వయం:** వర్తించినప్పుడు పరిష్కారం పునరుద్ధరణాత్మక, సహకార నిబంధనలకు (**ఆర్టికల్ XII-B**; **అధ్యాయం మూడు**లోని *పునరుద్ధరణాత్మక న్యాయం*) అనుగుణంగా ఉండాలి.
-  - కొనసాగుతున్న ప్రమాదం, గణనీయమైన అధికార అసమానత, లేదా ప్రభావిత పక్షాల సమ్మతి లేకపోవడం వల్ల పునరుద్ధరణ మార్గం అనుచితమైతే, అది అవసరమైన రక్షణ, జవాబుదారీ ఆపాదన, లేదా అనుపాతిక పరిష్కారాన్ని భర్తీ చేయకూడదు.
-- **స్వచ్ఛంద ప్రజా జవాబుదారీతన వ్యక్తీకరణ:** సాధారణంగా [అధ్యాయం పన్నెండు §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression), నిర్ధారిత రాజ్యాంగవిరుద్ధ దుర్వ్యవహారానికి [అధ్యాయం పద్నాలుగు §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) నియంత్రిస్తాయి; ఈ ఆర్టికల్‌లోని హక్కుల ఘర్షణ, పునరుద్ధరణ సమన్వయ నియమాలకు లోబడి ఉంటుంది.
+- పైస్థాయి: సూత్రాలు: అధ్యాయం రెండు [§12.1.5 హక్కుల సంఘర్షణ నిర్ణయ పరీక్ష](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 సంపూర్ణ అధిగమన నిషేధం](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), మరియు [§20 సమగ్ర అన్వయం](core_02.050_governance_incentive_application.md#20-integrated-application).
+- కలిపి చదవండి: [అధ్యాయం పన్నెండు §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*స్వచ్ఛంద ప్రజా బాధ్యతాభివ్యక్తి*); [అధ్యాయం పద్నాలుగు §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (14.000 §7.3)(*స్వచ్ఛంద ప్రజా బాధ్యతాభివ్యక్తి (రాజ్యాంగ వ్యతిరేకం)*).
++</details>
++
++<details>
++<summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
++
++- [పునరుద్ధరణాత్మక న్యాయం](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
++- [అనుపాతికత](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
++- [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
++
++</details>
++
++<br>
++
++*సరళంగా: హక్కుల సంఘర్షణలను రాజ్యాంగ సంఘర్షణ రికార్డులో పరిష్కరించాలి; తగినప్పుడు పునరుద్ధరణకు ప్రాధాన్యం ఉంటుంది, కానీ అది నిజమైన రక్షణకు బదులు కాకూడదు. స్వచ్ఛంద ప్రజా క్షమాపణ నియమాలు సాధారణంగా **అధ్యాయం పన్నెండు** §3.3 (*స్వచ్ఛంద ప్రజా బాధ్యతాభివ్యక్తి*) పరిధిలో, నిర్ధారిత రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తనకు **అధ్యాయం పద్నాలుగు** §7.3 (*స్వచ్ఛంద ప్రజా బాధ్యతాభివ్యక్తి (రాజ్యాంగ వ్యతిరేకం)*) పరిధిలో ఉంటాయి.*
++
++ఈ ఆర్టికల్ హక్కుల సంఘర్షణ విధానాన్ని, పునరుద్ధరణాత్మక సమన్వయం స్థానాన్ని నిర్దేశిస్తుంది:
++
++- **హక్కుల సంఘర్షణ విధానం:** హక్కుల సంఘర్షణలు ముఖ్యమైనప్పుడు, వేదికలు మరియు పాలనా సంస్థలు [**అతి తక్కువ పరిమితి, కాలపరిమితి, సమీక్షయోగ్య పరిమితి సూత్రం**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) సహా **అధ్యాయం రెండు §12.1.5** (*హక్కుల సంఘర్షణ నిర్ణయ పరీక్ష*)ను అమలు చేయాలి.
+  - రికార్డులు స్పష్టంగా గుర్తించాలి:
+    - సంఘర్షణలో ఉన్న హక్కులు;
+    - తిరస్కరించిన ప్రత్యామ్నాయాలు;
+    - అనిశ్చితిని ఎలా పరిగణించారో;
+    - అతి తక్కువ పరిమితి విధించిన కారణం;
+    - సమీక్ష/రద్దుకు దారితీసే పరిస్థితులు.
+- **పునరుద్ధరణాత్మక సమన్వయం:** వర్తించే చోట, పరిష్కారం పునరుద్ధరణాత్మక మరియు సహకార నియమాలకు అనుగుణంగా ఉండాలి (**ఆర్టికల్ XII-B** (*సంబంధంలో బలవంతం చేయరాదు మరియు సమ్మతి*); *పునరుద్ధరణాత్మక న్యాయం*, **అధ్యాయం మూడు**).
+  - కింది వాటిలో ఏదైనా కారణంగా పునరుద్ధరణ మార్గాలు అనుచితమైతే, అవి అవసరమైన రక్షణ, బాధ్యతతో కూడిన ఆపాదన లేదా అనుపాతిక సవరణ చర్యకు బదులుగా ఉండరాదు:
+    - కొనసాగుతున్న ప్రమాదం;
+    - గణనీయమైన అధికార అసమతుల్యత;
+    - ప్రభావిత పక్షాల సమ్మతి లేకపోవడం.
+- **స్వచ్ఛంద ప్రజా బాధ్యతాభివ్యక్తి:** సాధారణంగా [అధ్యాయం పన్నెండు §3.3 స్వచ్ఛంద ప్రజా బాధ్యతాభివ్యక్తి](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)చే, నిర్ధారిత రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తనకు [అధ్యాయం పద్నాలుగు §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (*స్వచ్ఛంద ప్రజా బాధ్యతాభివ్యక్తి (రాజ్యాంగ వ్యతిరేకం)*)చే నియంత్రించబడుతుంది; ఈ ఆర్టికల్‌లోని హక్కుల సంఘర్షణ, పునరుద్ధరణాత్మక సమన్వయ నియమాలకు లోబడి ఉంటుంది.
+<a id="article-xxx-c-timely-resolution-and-anti-delay-floor"></a>
