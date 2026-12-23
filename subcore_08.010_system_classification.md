@@ -504,8 +504,11 @@ Characteristics of Class C systems:
 - **How it fails:**
   - **Failure behavior:**
     - disrupts coordination at scale **without** preventing critical systems from operating
-    - remains **locally containable or sector-limited**
-    - does **not** produce system-wide operational collapse or cross-domain disruption beyond bounded contexts
+    - ordinarily remains **locally containable or sector-limited**
+    - ordinarily does **not** produce system-wide operational collapse or cross-domain disruption beyond bounded contexts
+  - **Capacity to cascade:**
+    - a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained
+    - for such a system, apply the Class B test in [§6.1 Eligibility Threshold](#61-eligibility-threshold) before settling on Class C
 
 #### 7.3 Role, Boundaries, and Failures
 
@@ -524,13 +527,13 @@ The role, reach, failures, and dependencies of Class C systems are:
     - May materially affect economic coordination, info-sphere flows, and institutional behavior
     - Do not materially control critical infrastructure or essential survival services
     - Impacts may be significant or widespread
-    - Does **not** produce cross-domain cascading failure or **systemic dependency collapse** (see [§4 local “systemic”](#cs-local-systemic-classification-language))
+    - Ordinarily does **not** produce cross-domain cascading failure or **systemic dependency collapse** (see [§4 local “systemic”](#cs-local-systemic-classification-language)); a system with capacity to do so follows *Capacity to cascade* in [§7.2 Binding Eligibility Detail](#72-binding-eligibility-detail)
 - **Failure and reliance:**
   - **Failures:**
     - Disrupt coordination, participation, or interaction at scale
     - Do not directly prevent critical infrastructure or essential services from operating
-    - Do not independently trigger systemic collapse
-    - Remain locally containable or sector-limited
+    - Ordinarily do not independently trigger systemic collapse
+    - Ordinarily remain locally containable or sector-limited
   - **Dependencies:**
     - May become significant and hard to exit
     - Stay replaceable with substantial time, coordination, and effort
