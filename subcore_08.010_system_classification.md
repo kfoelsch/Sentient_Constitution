@@ -242,7 +242,7 @@ Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.m
 
 | Class | Title | One-line differential |
 |-------|--------|------------------------|
-| **A** | Survival-critical, foundational, and irreplaceable | Failure within survival-relevant time with no viable substitute → loss of survival conditions |
+| **A** | Survival-critical, foundational, and irreplaceable | Failure within survival-relevant time with no viable substitute → loss of survival conditions; or credible existential risk |
 | **B** | Critical, high-dependency, systemically significant | Dependents cannot keep core function without it; survival not immediately lost; substitution still possible in time |
 | **C** | Coordinated, high-dependency, non-critical | Shapes coordination at scale; not an operational prerequisite for Class A/B function |
 | **L** | Local, limited-impact, and non-critical | Effects beyond a private unit but local, replaceable, and containable |
@@ -252,7 +252,7 @@ Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.m
 
 | Edge | Classify as the higher class when… | Classify as the lower class when… |
 |------|-------------------------------------|-----------------------------------|
-| **A ↔ B** | Survival-critical path; no viable substitute in survival-relevant timeframes ([§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), critical-path dependency) | Failure does not independently cause immediate loss of survival conditions; substitution/recovery remains possible in those timeframes |
+| **A ↔ B** | Survival-critical path; no viable substitute in survival-relevant timeframes ([§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), critical-path dependency); or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) by itself | Failure does not independently cause immediate loss of survival conditions; substitution/recovery remains possible in those timeframes; and no credible Existential Risk |
 | **B ↔ C** | Dependents **cannot** maintain core functionality without the system, even in degraded or less-efficient modes (includes system-wide operational degradation across dependents disrupting coordination, functionality, or reliability across multiple systems or domains) | Dependents can **continue** in degraded or alternative configurations |
 | **C ↔ L** | System **materially shapes coordination outcomes** across participants, organizations, or institutions (any geography) — including affecting decision-making, visibility, or interaction patterns **at scale**; creating shared coordination norms, expectations, or dependencies **beyond** a bounded local context; or functioning as a **persistent mediation layer** for multi-party interaction or exchange | System does **not** materially shape coordination beyond a **bounded, replaceable** context |
 | **L ↔ P** | Effects extend beyond a private unit and cross a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (recurring or structured engagement, shared expectations, and measurable shared-infrastructure impact prompt that assessment and decide nothing alone), or cumulative effects are no longer meaningfully private | Effects stay incidental, non-recurring, and contained within the private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
@@ -279,10 +279,12 @@ The risk line only raises a system class. It never lowers one that the tests for
 
 #### 5.1 Eligibility Threshold
 
-**Class A — threshold**
-- Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
-- **No viable** fallback, redundancy, or substitution exists within those timeframes
-- **Not Class A when:** a viable substitute exists in survival-relevant time **and** failure does not directly cause loss of survival conditions → evaluate **B** or below
+**Class A — threshold** (either route is enough)
+- **Survival route** (both must hold):
+  - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
+  - **No viable** fallback, redundancy, or substitution exists within those timeframes
+- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, whether or not the survival route is met
+- **Not Class A when:** a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else in [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail) applies → evaluate **B** or below
 
 #### 5.2 Binding Eligibility Detail
 
@@ -386,7 +388,7 @@ For classification purposes, **"systemic"** in this Class B catalog uses the [§
 - **Exceptions:**
   - **Not Class B when:**
     - dependents can continue in degraded/alternative configurations → **C**
-    - survival-critical path with no substitute → **A**
+    - survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **A**
 
 #### 6.2 Binding Eligibility Detail
 
@@ -1011,7 +1013,7 @@ Adversarial and strategic dynamics that materially increase impact, dependency, 
 
 | From → toward | Reclassify when… |
 |---------------|------------------|
-| **Into A** (from any lower system class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispensable to survival-critical systems; reaches integration where continued operation is required for survival-critical systems; disruption causes immediate loss of access to essential resources with no fallback within sentient survival-relevant timeframes; failure would produce immediate, widespread, severe harm including collapse/sustained failure of essential environmental or societal systems; or failure would produce irreversible degradation of survival-critical conditions. Apply the Class A eligibility and critical-path rules of [§5.1 Eligibility Threshold](#51-eligibility-threshold) and [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail). |
+| **Into A** (from any lower system class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispensable to survival-critical systems; reaches integration where continued operation is required for survival-critical systems; disruption causes immediate loss of access to essential resources with no fallback within sentient survival-relevant timeframes; failure would produce immediate, widespread, severe harm including collapse/sustained failure of essential environmental or societal systems; failure would produce irreversible degradation of survival-critical conditions; or the system comes to present credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk). Apply the Class A eligibility and critical-path rules of [§5.1 Eligibility Threshold](#51-eligibility-threshold) and [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail). |
 | **B → A** | Apply the **Into A** row together with [§5.1 Eligibility Threshold](#51-eligibility-threshold), [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), and [§4.1 Neighbor Boundaries](#41-neighbor-boundaries). |
 | **C → B** | Dependents can no longer maintain core function without the system — apply [§6.1 Eligibility Threshold](#61-eligibility-threshold), [§6.2 Binding Eligibility Detail](#62-binding-eligibility-detail), and [§4.1 Neighbor Boundaries](#41-neighbor-boundaries) for Class B. Survival-critical conditions → **Into A**. |
 | **L → C or higher** | Broad, durable, hard-to-replace dependency across larger populations, organizations, or systems; material systemic effects including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) or cross-domain failures; the system affects, gates, or integrates with critical infrastructure, essential services, or foundational systems; it materially influences large-scale public coordination, governance processes, or access to essential resources; or external effects are no longer localized, bounded, containable, or proportionate to Class L. |
