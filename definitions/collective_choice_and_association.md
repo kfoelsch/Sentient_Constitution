@@ -267,7 +267,8 @@ The right is for a sentient who is authentically aligned with the stated purpose
 
 - Downstream:
   - Principles:
-    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
+    - [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
   - Certification scaling:
     - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (SAC materiality and dependency scaling for collective voice);
     - [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](../subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (IAC materiality and dependency scaling for collective voice).
@@ -293,29 +294,32 @@ The right is for a sentient who is authentically aligned with the stated purpose
 
 <br>
 
-*In plain terms: sentients engaged in productive work must be able to form, join, and act through unions, cooperatives, guilds, councils, and similar groups to shape the terms of that work. Relabeling workers or punishing organizing to dodge that right fails this test.*
+*In plain terms: sentients engaged in productive work must be able to form, join, and act through genuinely member-aligned unions, cooperatives, guilds, councils, and peer-organized collectives — including self-aligned groups without an employer or sponsor — to shape the terms of that work. Relabeling workers, substituting operator-controlled councils, or punishing organizing to dodge that right fails this test.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor right of sentients engaged in productive, contributed, or comparable activity to form, join, participate in, and act through collective-organization pathways to contest and shape the terms of that activity.
+    - **Covers:** The Rights-Floor right of sentients engaged in productive, contributed, or comparable activity to form, join, participate in, and act through genuinely member-aligned collective-organization pathways to contest and shape the terms of that activity.
       - **Traditional forms:**
         - unions;
         - cooperatives;
         - guilds; and
         - associations.
-      - **Workplace and platform forms:**
+      - **Workplace, platform, and peer forms:**
         - worker councils;
-        - platform-worker collectives; and
+        - platform-worker collectives;
+        - peer-organized and self-aligned collectives; and
         - comparable substrate-agnostic forms.
     - **Rule:** Protect the right to form, join, participate in, and act through productive-activity organizations under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), across work arrangements:
       - **Employment and contract arrangements:**
         - waged; and
         - contracted.
-      - **Platform and shared arrangements:**
+      - **Platform, cooperative, and peer arrangements:**
         - platformed;
-        - cooperative; and
+        - cooperative;
+        - self-directed and peer-organized; and
         - comparable arrangements.
-    - **Not a defense:** Calling collective organization ordinary social gathering does not remove its protection.
+    - **Aligned self-organization:** Under [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization), sentients and communities may self-organize around productive, care, repair, mutual-aid, or stewardship work without an incumbent sponsor or formal credential — while self-organizing confers no governing, enforcement, or coercive authority over non-consenting others.
+    - **Not a defense:** Neither calling collective organization ordinary social gathering nor substituting an employer- or operator-controlled council for a genuinely member-aligned organization satisfies the floor.
   - Ordinary social or purely civic association outside productive-activity scope is governed by [Assembly](collective_choice_and_association.md#defp-s21-assembly) and [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*), and is not narrowed here.
   - **Out of scope:** this entry does not govern:
     - ordinary social or civic gathering outside productive-activity organizing, which sits under [Assembly](collective_choice_and_association.md#defp-s21-assembly).
@@ -332,7 +336,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
 - **What must hold**
   - **Primary failure:**
     - retaliation, surveillance, or targeting of collective-organization activity;
-    - classification re-routing designed to defeat collective-organization pathways, regardless of formal label;
+    - classification re-routing or employer- or operator-controlled substitute councils designed to defeat genuinely member-aligned collective organization, regardless of formal label;
     - exclusion from scope contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
     - platform- or compute-access gating that chills collective-organization activity without satisfying ordinary limitations tests.
 

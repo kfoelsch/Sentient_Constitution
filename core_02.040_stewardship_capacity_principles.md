@@ -1141,6 +1141,7 @@ The burden this duty places on a steward who carries consequential authority is 
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Assembly](definitions/collective_choice_and_association.md#defp-s21-assembly);
+  - [Collective Organization](definitions/collective_choice_and_association.md#defp-s23-collective-organization);
   - [System Creation](definitions/collective_choice_and_association.md#defp-s25-system-creation);
   - [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
   - [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference);

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T16:32:56+00:00",
+  "generated_at": "2026-12-23T16:59:56+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -152,9 +152,9 @@
       ]
     },
     "core_02.040_stewardship_capacity_principles.md": {
-      "total_lines": 1501,
+      "total_lines": 1502,
       "sections": [
-        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1501,"anchor":null},
+        {"header":"CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE","level":1,"line_start":1,"line_end":1502,"anchor":null},
         {"header":"15. Stewardship in Depth","level":3,"line_start":34,"line_end":806,"anchor":"#15-stewardship-in-depth"},
         {"header":"15.1 Distributed Understanding","level":4,"line_start":212,"line_end":286,"anchor":"#151-distributed-understanding"},
         {"header":"15.2 Institutional Development","level":4,"line_start":287,"line_end":377,"anchor":"#152-institutional-development"},
@@ -166,14 +166,14 @@
         {"header":"15.6 Default Window","level":4,"line_start":634,"line_end":679,"anchor":"#156-default-window"},
         {"header":"15.7 Missed Windows Escalate","level":4,"line_start":680,"line_end":751,"anchor":"#157-missed-windows-escalate"},
         {"header":"15.8 Emergency Reserve Roster","level":4,"line_start":752,"line_end":806,"anchor":"#158-emergency-reserve-roster"},
-        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":807,"line_end":1501,"anchor":"#16-consequential-stewardship-the-steward-role"},
+        {"header":"16. Consequential Stewardship: The Steward Role","level":3,"line_start":807,"line_end":1502,"anchor":"#16-consequential-stewardship-the-steward-role"},
         {"header":"16.1 Shared Stewardship Standard","level":4,"line_start":917,"line_end":992,"anchor":"#161-shared-stewardship-standard"},
         {"header":"16.2 Alignment under Pressure","level":4,"line_start":993,"line_end":1060,"anchor":"#162-alignment-under-pressure"},
         {"header":"16.3 Logging the Role, Not the Steward","level":4,"line_start":1061,"line_end":1132,"anchor":"#163-role-scoped-observability"},
-        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1133,"line_end":1263,"anchor":"#164-aligned-self-organization"},
-        {"header":"16.5 Duty to Resist","level":4,"line_start":1264,"line_end":1355,"anchor":"#165-duty-to-resist"},
-        {"header":"16.6 Portable Competence","level":4,"line_start":1356,"line_end":1443,"anchor":"#166-portable-competence"},
-        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1444,"line_end":1501,"anchor":null}
+        {"header":"16.4 Aligned Self-Organization","level":4,"line_start":1133,"line_end":1264,"anchor":"#164-aligned-self-organization"},
+        {"header":"16.5 Duty to Resist","level":4,"line_start":1265,"line_end":1356,"anchor":"#165-duty-to-resist"},
+        {"header":"16.6 Portable Competence","level":4,"line_start":1357,"line_end":1444,"anchor":"#166-portable-competence"},
+        {"header":"16.7 Duty to Represent Stakeholder Interests","level":4,"line_start":1445,"line_end":1502,"anchor":null}
       ]
     },
     "core_02.050_governance_incentive_application.md": {
@@ -3079,24 +3079,24 @@
       ]
     },
     "definitions/collective_choice_and_association.md": {
-      "total_lines": 1072,
+      "total_lines": 1076,
       "sections": [
-        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":1072,"anchor":"#definitions-collective-choice-and-association"},
+        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":1076,"anchor":"#definitions-collective-choice-and-association"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":591,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
+        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":595,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
         {"header":"Def.P-S2.1 Assembly","level":4,"line_start":94,"line_end":167,"anchor":"#assembly-constitutional"},
         {"header":"Def.P-S2.2 Business Creation","level":4,"line_start":168,"line_end":262,"anchor":"#business-creation-constitutional"},
-        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":263,"line_end":342,"anchor":"#collective-organization-constitutional"},
-        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":343,"line_end":425,"anchor":"#commercial-compliance"},
-        {"header":"Def.P-S2.6 Public and Shared Spaces","level":4,"line_start":426,"line_end":497,"anchor":"#public-and-shared-spaces"},
-        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":498,"line_end":591,"anchor":"#system-creation-constitutional"},
-        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":592,"line_end":777,"anchor":"#stakeholder-status-and-weight-cluster"},
-        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":611,"line_end":681,"anchor":"#stakeholder"},
-        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":682,"line_end":777,"anchor":"#stakeholder-weight"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":778,"line_end":1072,"anchor":"#binding-stakeholder-choice-cluster"},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":879,"line_end":949,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":950,"line_end":1005,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":1006,"line_end":1072,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
+        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":263,"line_end":346,"anchor":"#collective-organization-constitutional"},
+        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":347,"line_end":429,"anchor":"#commercial-compliance"},
+        {"header":"Def.P-S2.6 Public and Shared Spaces","level":4,"line_start":430,"line_end":501,"anchor":"#public-and-shared-spaces"},
+        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":502,"line_end":595,"anchor":"#system-creation-constitutional"},
+        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":596,"line_end":781,"anchor":"#stakeholder-status-and-weight-cluster"},
+        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":615,"line_end":685,"anchor":"#stakeholder"},
+        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":686,"line_end":781,"anchor":"#stakeholder-weight"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":782,"line_end":1076,"anchor":"#binding-stakeholder-choice-cluster"},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":883,"line_end":953,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":954,"line_end":1009,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":1010,"line_end":1076,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
       ]
     },
     "definitions/community_and_fairness.md": {
