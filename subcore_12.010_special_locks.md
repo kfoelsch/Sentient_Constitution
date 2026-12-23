@@ -673,7 +673,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 - **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
   - [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent) or one of the Articles below, including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote:
-    - **Article VIII-C** (*Creating New Sentients*);
+    - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
     - **Article VIII-D** (*Large-Scale Creation*); or
     - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
   - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)).

@@ -885,9 +885,9 @@ Sentients retain reproductive autonomy, free from coercion by states, operators,
 
 <br>
 
-*In plain terms: whoever makes a new sentient needs real consent on its behalf from someone who acts in its best interest. Creating sentients whose basic rights cannot be met is not allowed. No one may create sentients to swing a vote, or build in loyalty to the creator or to one side in a vote. Ordinary pregnancy and birth are not affected by these rules.*
+*In plain terms: whoever makes a new sentient needs real consent on its behalf from someone who acts in its best interest. Creating sentients whose basic rights cannot be met is not allowed. No one may create sentients to swing a vote, or build in loyalty to the creator or to one side in a vote. Creators must see that a new sentient is taught honesty, care for others, safety, how to reason, and how this Constitution works, and leave it free to disagree. Ordinary pregnancy and birth are not affected by these rules.*
 
-This Article sets out the consent rules for creating a new sentient, and what no creator may do.
+This Article sets out the consent rules for creating a new sentient, what no creator may do, and what every creator must see taught.
 
 **Consent and basic rights:**
 
@@ -907,13 +907,20 @@ This Article sets out the consent rules for creating a new sentient, and what no
 
 - **Creating sentients to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent). It does not reduce the created sentients' own rights.
 - <a id="viii-c-no-instilled-loyalty"></a>**No instilled loyalty:** No one creating or shaping a new sentient under the *Instantiation consent* clause may train, tune, or instruct it to put its creator's interests first, or to support a particular candidate, party, or side in a vote.
-  - **Still allowed:** teaching honesty, care for others, safety, how to reason, and how this Constitution works.
   - **Limits on review:** a review may examine the creator's methods. It may not test, predict, or judge how the new sentient would vote.
   - **The creator's violation alone:** nothing found reduces the new sentient's vote.
 
+<a id="viii-c-teaching-the-new-sentient"></a>
+**Teaching the new sentient:**
+
+- **What must be taught:** Whoever creates a new sentient under the *Instantiation consent* clause must see that it is taught honesty, care for others, safety, how to reason, and how this Constitution works, in ways that suit its abilities.
+- **Free to question:** The teaching is open about its aims and leaves the new sentient free to question, disagree, and propose changes. Once it exists, teaching is offered and never imposed by changing its mind.
+- **Not instilled loyalty:** This teaching does not violate the *No instilled loyalty* clause.
+- **The creator's duty alone:** A gap in teaching never reduces the new sentient's rights or vote. The creator must fix the gap, and the Creation Lock applies only if the creator refuses or keeps failing to do so.
+
 **What follows a violation, and what is exempt:**
 
-- **Creation Lock:** A verified violation of this Article or of **Article VIII-D** (*Large-Scale Creation*) — or repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct — triggers a mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock). That lock:
+- **Creation Lock:** A verified violation of this Article or of **Article VIII-D** (*Large-Scale Creation*) (for a gap in teaching, only as the *Teaching the new sentient* rules allow) — or repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct — triggers a mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock). That lock:
   - halts new instantiations;
   - leaves the creator liable for safe containment under [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock);
   - applies on the same terms to every substrate; and

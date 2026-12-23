@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T14:51:20+00:00",
+  "generated_at": "2026-12-23T15:36:46+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -288,9 +288,9 @@
       ]
     },
     "core_04.010_rights_part_b.md": {
-      "total_lines": 1649,
+      "total_lines": 1656,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1649,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1656,"anchor":null},
         {"header":"Part B: Personhood and Agency","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":100,"anchor":null},
         {"header":"Article VI: Equal Basic Rights","level":3,"line_start":101,"line_end":383,"anchor":null},
@@ -304,24 +304,24 @@
         {"header":"Article VII-C: Health Crisis and Involuntary-Intervention Floor","level":4,"line_start":522,"line_end":596,"anchor":null},
         {"header":"Article VII-D: Voluntary Discontinuation of One's Own Existence","level":4,"line_start":597,"line_end":672,"anchor":null},
         {"header":"Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation","level":4,"line_start":673,"line_end":753,"anchor":null},
-        {"header":"Article VIII: Family, Care, and Developing Sentients","level":3,"line_start":754,"line_end":1142,"anchor":null},
+        {"header":"Article VIII: Family, Care, and Developing Sentients","level":3,"line_start":754,"line_end":1149,"anchor":null},
         {"header":"Article VIII-A: Family and Care Relationships","level":4,"line_start":795,"line_end":827,"anchor":null},
         {"header":"Article VIII-B: Reproductive and Lineage Autonomy","level":4,"line_start":828,"line_end":866,"anchor":null},
-        {"header":"Article VIII-C: Creating New Sentients","level":4,"line_start":867,"line_end":925,"anchor":null},
-        {"header":"Article VIII-D: Large-Scale Creation","level":4,"line_start":926,"line_end":968,"anchor":null},
-        {"header":"Article VIII-E: Derived Sentients and the Parent-System Relationship","level":4,"line_start":969,"line_end":1021,"anchor":"#viii-d-review-before-large-scale-creation"},
-        {"header":"Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability","level":4,"line_start":1022,"line_end":1089,"anchor":null},
-        {"header":"Article VIII-G: Non-Separation","level":4,"line_start":1090,"line_end":1142,"anchor":null},
-        {"header":"Article IX: Likeness, Experiential Data, and Publication Rights","level":3,"line_start":1143,"line_end":1427,"anchor":null},
-        {"header":"Article IX-A: Self-Ownership of Likeness and Reputation","level":4,"line_start":1182,"line_end":1223,"anchor":null},
-        {"header":"Article IX-B: Experiential and Derived Data Rights","level":4,"line_start":1224,"line_end":1276,"anchor":null},
-        {"header":"Article IX-C: Truthful Publication and High-Impact Publication Limits","level":4,"line_start":1277,"line_end":1330,"anchor":null},
-        {"header":"Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement","level":4,"line_start":1331,"line_end":1427,"anchor":null},
-        {"header":"Article X: Self-Determination, Agency, and Participation","level":3,"line_start":1428,"line_end":1649,"anchor":null},
-        {"header":"Article X-A: Agency and Freedom from Manipulation","level":4,"line_start":1485,"line_end":1522,"anchor":null},
-        {"header":"Article X-B: Governance Participation and Voting Entitlement","level":4,"line_start":1523,"line_end":1556,"anchor":null},
-        {"header":"Article X-C: Stakeholder Role and Participation Rights","level":4,"line_start":1557,"line_end":1606,"anchor":null},
-        {"header":"Article X-D: Inclusion and Exclusion Challenge Rights","level":4,"line_start":1607,"line_end":1649,"anchor":null}
+        {"header":"Article VIII-C: Creating New Sentients","level":4,"line_start":867,"line_end":932,"anchor":null},
+        {"header":"Article VIII-D: Large-Scale Creation","level":4,"line_start":933,"line_end":975,"anchor":"#viii-c-teaching-the-new-sentient"},
+        {"header":"Article VIII-E: Derived Sentients and the Parent-System Relationship","level":4,"line_start":976,"line_end":1028,"anchor":"#viii-d-review-before-large-scale-creation"},
+        {"header":"Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability","level":4,"line_start":1029,"line_end":1096,"anchor":null},
+        {"header":"Article VIII-G: Non-Separation","level":4,"line_start":1097,"line_end":1149,"anchor":null},
+        {"header":"Article IX: Likeness, Experiential Data, and Publication Rights","level":3,"line_start":1150,"line_end":1434,"anchor":null},
+        {"header":"Article IX-A: Self-Ownership of Likeness and Reputation","level":4,"line_start":1189,"line_end":1230,"anchor":null},
+        {"header":"Article IX-B: Experiential and Derived Data Rights","level":4,"line_start":1231,"line_end":1283,"anchor":null},
+        {"header":"Article IX-C: Truthful Publication and High-Impact Publication Limits","level":4,"line_start":1284,"line_end":1337,"anchor":null},
+        {"header":"Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement","level":4,"line_start":1338,"line_end":1434,"anchor":null},
+        {"header":"Article X: Self-Determination, Agency, and Participation","level":3,"line_start":1435,"line_end":1656,"anchor":null},
+        {"header":"Article X-A: Agency and Freedom from Manipulation","level":4,"line_start":1492,"line_end":1529,"anchor":null},
+        {"header":"Article X-B: Governance Participation and Voting Entitlement","level":4,"line_start":1530,"line_end":1563,"anchor":null},
+        {"header":"Article X-C: Stakeholder Role and Participation Rights","level":4,"line_start":1564,"line_end":1613,"anchor":null},
+        {"header":"Article X-D: Inclusion and Exclusion Challenge Rights","level":4,"line_start":1614,"line_end":1656,"anchor":null}
       ]
     },
     "core_04.020_rights_part_c.md": {

@@ -268,7 +268,7 @@ Apply the special lock whose trigger is met. Unlike discretionary general locks 
   - It lasts in proportion to the risk mismanaged, by class, and twice as long where the failure continued after notice. It does not reach honest error.
 - **Creation Lock:** the trigger is either of the following:
   - a verified violation finding of **Instantiation Consent** or of one of these Articles:
-    - **Article VIII-C** (*Creating New Sentients*);
+    - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
     - **Article VIII-D** (*Large-Scale Creation*); or
     - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
   - repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct.
@@ -1110,7 +1110,7 @@ The full terms are in [Subcore 12-A — §3.10 Creation Lock](subcore_12.010_spe
 
 - **Trigger:** mandatory and the same on every substrate, on either of the following:
   - a verified violation finding of **Instantiation Consent** or of one of the Articles below (including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or vote-rigging forks):
-    - **Article VIII-C** (*Creating New Sentients*);
+    - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
     - **Article VIII-D** (*Large-Scale Creation*); or
     - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
   - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems exhibiting severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)).

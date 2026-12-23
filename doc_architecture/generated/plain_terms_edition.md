@@ -1526,7 +1526,7 @@ every sentient decides for themselves whether to have children or create new sen
 
 ##### Article VIII-C: Creating New Sentients
 
-whoever makes a new sentient needs real consent on its behalf from someone who acts in its best interest. Creating sentients whose basic rights cannot be met is not allowed. No one may create sentients to swing a vote, or build in loyalty to the creator or to one side in a vote. Ordinary pregnancy and birth are not affected by these rules.
+whoever makes a new sentient needs real consent on its behalf from someone who acts in its best interest. Creating sentients whose basic rights cannot be met is not allowed. No one may create sentients to swing a vote, or build in loyalty to the creator or to one side in a vote. Creators must see that a new sentient is taught honesty, care for others, safety, how to reason, and how this Constitution works, and leave it free to disagree. Ordinary pregnancy and birth are not affected by these rules.
 
 [Source](../../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients)
 
