@@ -1742,9 +1742,19 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2062–2112:** Archived 2026-12-22 in [archive/DOC_ARCHITECTURE_MOVES_2062-2112_ARCHIVED_2026-12-22.md](archive/DOC_ARCHITECTURE_MOVES_2062-2112_ARCHIVED_2026-12-22.md) (base commit `995c690a4`). Entries retain their original wording.
 
-**Historical moves 2113–2164:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2164_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2164_ARCHIVED_2026-12-23.md) (base commit `b1de369`). Entries retain their original wording.
-
-**Two thousand one hundred and sixty-fifth move (Refine Out of scope boundaries for statistical modeling and requested risk analysis in Subcore 7-E §1 and §8.2, custodian, asked in session, 2026-12-23, changes meaning).** Clarified [Subcore 7-E §1 Out of scope](subcore_07.050_public_risk_office.md#1-purpose-role-and-scope) and [§8.2 Policy, Research, and Public Health Offices](subcore_07.050_public_risk_office.md#72-policy-research-and-public-health-offices) so the Public Risk Office does not produce the polity's official baseline statistics or outcome series or replace the Public Policy Office's overall proposal evaluation, while explicitly confirming that it publishes quantitative risk estimates and models and may provide open, independent risk analyses when asked by a sibling office, forum, assembly, or governing authority.
+<<<<<<< HEAD
+**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
+=======
+<<<<<<< HEAD
+**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
+=======
+<<<<<<< HEAD
+**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
+=======
+**Historical moves 2113–2165:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2165_ARCHIVED_2026-12-23.md) (base commit `067f9bc90`). Entries retain their original wording.
+>>>>>>> 7de5e3e9d (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance (move 2212))
+>>>>>>> 0d27b9703 (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance (move 2213))
+>>>>>>> 086cf4ca7 (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance (move 2214))
 
 **Two thousand one hundred and sixty-sixth move (Clarify practice-license guarantee wording in Subcore 7-E §1, custodian, asked in session, 2026-12-23, wording only).** Rewrote the practice-license/clearance guarantee bullet in [Subcore 7-E §1 Purpose, Role, and Scope](subcore_07.050_public_risk_office.md#1-purpose-role-and-scope) in plain language (*no body may require a practice license or practice clearance unless this office has published a risk finding supporting it, and never beyond what that finding supports — though a risk finding by itself creates no requirement*). No rule changed.
 
@@ -1859,5 +1869,7 @@ Translation handoff: `translations/` and `project/translation_drafts/` still use
 **Two thousand two hundred and thirteenth move (Refresh Chapter Four translation coverage, custodian, asked in session, 2026-12-23, translation drafts only).** Added a complete, AI-assisted, unreviewed 19-locale draft set for [Article XXX-C](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxx-c-timely-resolution-and-anti-delay-floor/ar.md) from the current source revision. The tracker preserves earlier Chapter Four draft history, marks Article XXIX-D and 17 other sections whose source changed as `refresh_needed`, and keeps those prior drafts as history. Drafts remain in `project/translation_drafts/`; published translation files were not synchronized. No rule changed. Committed.
 
 **Two thousand two hundred and fourteenth move (Topic-routing sync keeps the current layout, custodian, asked in session, 2026-12-23, tooling only).** `make router-bidirectional-sync` used to strip every topic-routing line and write it back in an older layout, which would have changed 35 files. It now compares each line with the router table in **CJS-0.105 §1** (*Cross-File Routing*), leaves a matching line as it stands, rewrites an outdated line in place, adds a missing one, and removes a retired one. On the current corpus it changes nothing, so the caution in move 2212 no longer applies. `chapter-number-audit-test` checks this, and also damages a copy and confirms that a sync repairs it without touching other text. One stray period was removed from a routing line in [CJS-24.110](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md) (*Specific Joint Interlocks*).
+
+**Two thousand two hundred and fifteenth move (Clarify Not a defense wording in Def.P-S2.4 Commercial Compliance, custodian, asked in session, 2026-12-23, wording only).** Rewrote the *Not a defense* bullet in `Def.P-S2.4 Commercial Compliance` ([definitions/collective_choice_and_association.md](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)) in plain English to state directly that calling a rule a condition on an offer never allows forcing a sentient to endorse a belief, opinion, or affiliation — Commercial Compliance may require verifiable facts about what is offered, never compelled speech or belief. No rule changed.
 
 **Next file:** [README.md](README.md)
