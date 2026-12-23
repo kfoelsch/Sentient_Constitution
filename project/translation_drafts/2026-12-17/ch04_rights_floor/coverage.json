@@ -2785,128 +2785,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XXIII-A: Sandboxed Scope",
       "source_anchor": "#article-xxiii-a-sandboxed-scope",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "e8ceb463e0f6bf9558917ae2e88aa73453faffa2f48b8c1e697b12203385afcd",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XXIII-A. Fresh work. Prior 19-locale drafts match section SHA-256 60f875ab9d6b37374f23a052c4ad5aa7d56856637c265a319e751355be32e73f; current source section changed to e8ceb463e0f6bf9558917ae2e88aa73453faffa2f48b8c1e697b12203385afcd on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ar.md",
-          "draft_sha256": "50447b691d25c78ce9c6ca195d64d46c746b4284075756eda0cb3dae54fae504"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ar.md",
+          "draft_sha256": "f21d9fac5aedc315a261c33ea159367ea3fd8280c57ed1345e0363e947ef0dd9"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/bn.md",
-          "draft_sha256": "2f85ed90ef8b39f5a66127f535b1f56fd02bfd382439c3b33aeccaac636e5528"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/bn.md",
+          "draft_sha256": "61a4f75892d845956ee0cb9a20c0d0adb963b8027f8dc65aeecb68c025845556"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/es.md",
-          "draft_sha256": "e8620b864e41a85e3914012d11d2408223752b21a98f624528731f211c43a07d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/es.md",
+          "draft_sha256": "9f172ee6107e674a27e540af8dde54e46312f4e37f3dbad8d9652f45f5bb6aae"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/fa.md",
-          "draft_sha256": "e3e6e8735651972778af48feb66b88b21154714b752de3464cf03989741f1914"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/fa.md",
+          "draft_sha256": "645a11b78ea54e01d781da0baa92631e21513090092c282ea951318e251abd9d"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/fr.md",
-          "draft_sha256": "ffecdfdd32c222a73cd31e39ffdc5e3cc0eac777ae1200289e265dcd56a53b43"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/fr.md",
+          "draft_sha256": "35b1c2f8f971d8066fe8c83a933f9e1445148b9210e03f3b78e65affc5ef3f51"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/hi.md",
-          "draft_sha256": "bb8a0a5e454536ecb8a74cc8cb9019b010a4cf233ce1f9358c359829f438704d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/hi.md",
+          "draft_sha256": "14f2763561d3a80bae2158584fdf3adad9889799c0d9cfcf0e0d1c7c75d7bf09"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/id.md",
-          "draft_sha256": "4b780c1b3eb1eaad4df4d985558bc04dffbb79721110fb396e835192b51ca9ad"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/id.md",
+          "draft_sha256": "36ae4c4a8f463505e205391fa1fc39b328c8e9e095b11f32c044e127b672d661"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ja.md",
-          "draft_sha256": "80b1b9b21cdcb663b71309a16d9e8b5a9d0c870df9f8b8fcbc03f48c98d2d0b7"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ja.md",
+          "draft_sha256": "9974aa79b2402f067ddd6834bdadc69f4b7cddfeed3428be0d7ba4bdd8d66bc2"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ko.md",
-          "draft_sha256": "e1f74f44f44599ce431c43a1c65b3991a6ef094ba67144a8ef3ed97c57a33e06"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ko.md",
+          "draft_sha256": "2afdbef5b89fb568fa5cc4b9de5e8ebd4cc5c7e8b42471ed74aac20e7d07e116"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/mr.md",
-          "draft_sha256": "0b7326b56a8d6d7c39dc4c87916813efaeb3c33e08c0aaf4f3536c64f4a6be55"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/mr.md",
+          "draft_sha256": "4c68ba7fb91b3ae8485bcca3e078f8eba7acb5d9384d17bc949e1fa6f5369310"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/pt.md",
-          "draft_sha256": "6f8dac1ac8134d33dd085ea81dba9d6b19aa5fa5f0c6a3c752641fd4e7ff713e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/pt.md",
+          "draft_sha256": "059dc6a384427a7a0bd6b283de518bc8795822a62d30f58a7915e4550ac67871"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ru.md",
-          "draft_sha256": "294b00b71c0bf5e598cfb41d069347d7a10899ae31b23437ec77a5d3e161984a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ru.md",
+          "draft_sha256": "764db3d6d9a3541cd0498f40feeed8d848dfd81810b5e9ee6a5b4fd604966533"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ta.md",
-          "draft_sha256": "d85131c4fcccbc096db61171d581dcc75fd89df05affeffd5d5190a03f8cbeff"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ta.md",
+          "draft_sha256": "655e1539d41091e5695ef59837a527b2f46a96daad41ecea9abb0c7ed983c40e"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/te.md",
-          "draft_sha256": "81fbefb0d66e8c3a9ce257a75022155aece7f407d09dd9bcd49951043f37ddb8"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/te.md",
+          "draft_sha256": "ca50eac7e2bab71a9c4fc1408eab6e6824bbe50d33c96178042a82274f576fbe"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/th.md",
-          "draft_sha256": "5f2b961c29a5f3a9924525c3eca48290de38638700d68569be889aec4fbd9530"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/th.md",
+          "draft_sha256": "0311cc6424d5a5866842c69aef4bf5282a0ea6d0fbfce26b3b8fd505d5a1a741"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/tr.md",
-          "draft_sha256": "d0b061f03f43ba871b6abd88a37b2ec756f3717765d757d3968fc34479f951a3"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/tr.md",
+          "draft_sha256": "ee30f804ece6f8b9b091925b0def648b07211b64da861917feb9b030d6fbb5b5"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ur.md",
-          "draft_sha256": "cef8afb9ee8a80dad9cf3d087d5e02b17b3281e777d215586ed6d7731591f427"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/ur.md",
+          "draft_sha256": "38e01b132a4d782a1874709bf7f9225d7ea3d33c9db5563c300c157a7c583c2c"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/vi.md",
-          "draft_sha256": "ba0b8c67a6ef5c303dcb755a006576347651d42fc44751d6ee9a174817f10be9"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/vi.md",
+          "draft_sha256": "7f378ad791383491b82cd6d07d01d2f76fdde749a23552659ac2f7b17702183e"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/zh.md",
-          "draft_sha256": "cc7202b22359c6b673b27e4964d119f2081805aceb00813d5ddf37a39cc1e094"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-a-sandboxed-scope/zh.md",
+          "draft_sha256": "6ed80811e04271f4034802e790a2e69c24868ce216614e462d8712978d077a6c"
         }
       },
       "historical_locale_count": 19,

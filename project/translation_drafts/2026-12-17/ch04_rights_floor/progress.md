@@ -29,7 +29,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXII-B: Periodic Revalidation and Transparent Change](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) | 19/19 | drafted_unreviewed |
 | [Article XXII-B: Transparency, Auditability, and Contestability](core_04.030_rights_part_d.md#article-xxii-b-transparency-auditability-and-contestability) | 19/19 | drafted_unreviewed |
 | [Article XXII-C: Validation, Reporting, and Epistemic Stewardship](core_04.030_rights_part_d.md#article-xxii-c-validation-reporting-and-epistemic-stewardship) | 19/19 | drafted_unreviewed |
-| [Article XXIII-A: Sandboxed Scope](core_04.030_rights_part_d.md#article-xxiii-a-sandboxed-scope) | 0/19 | refresh_needed |
+| [Article XXIII-A: Sandboxed Scope](core_04.030_rights_part_d.md#article-xxiii-a-sandboxed-scope) | 19/19 | drafted_unreviewed |
 | [Article XXIII-B: Containment, Disclosure, and Opt-In](core_04.030_rights_part_d.md#article-xxiii-b-containment-disclosure-and-opt-in) | 19/19 | drafted_unreviewed |
 | [Article XXIII-C: Step-Up to Higher-Obligation Regimes](core_04.030_rights_part_d.md#article-xxiii-c-step-up-to-higher-obligation-regimes) | 19/19 | drafted_unreviewed |
 | [Article XIX-A: Lifecycle Governance and Environment Separation](core_04.030_rights_part_d.md#article-xix-a-lifecycle-governance-and-environment-separation) | 0/19 | refresh_needed |
