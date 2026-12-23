@@ -187,11 +187,12 @@ The office sets and certifies the thresholds that start a public health emergenc
 
 - **The thresholds:**
   - **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
-  - **What they measure:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services; and
+  - **What they measure:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing; and
   - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip;
 - **Starting early:**
   - **Deadlier means sooner:** the more of those it infects an illness kills, the fewer cases it takes to cross a threshold, so that a deadly illness that spreads between sentients crosses at its first confirmed or strongly suspected case in an area, however slowly it spreads;
   - **Unknown causes count:** a cluster of severe illness or deaths with no known cause crosses a threshold while tests are pending, so that a negative test for a familiar strain does not delay the start;
+  - **Immunity gaps count:** where too few sentients in an area are immune to stop an illness that a vaccine prevents, that illness crosses a threshold at its first confirmed case there;
 - **The preventive measures schedule:**
   - **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in Chapter Eighteen §8 (*Emergencies*) apply at each threshold, choosing the least restrictive that its evidence shows will work;
   - **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine; and
