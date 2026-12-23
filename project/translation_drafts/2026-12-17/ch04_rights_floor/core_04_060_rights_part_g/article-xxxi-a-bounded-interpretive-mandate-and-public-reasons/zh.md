@@ -1,9 +1,4 @@
-<!-- locale: zh -->
-<!-- source-file-sha256: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d -->
-<!-- canonical-section-sha256: 79bfdc4a575c0dc9400f9a4b543387d8ec83f4ca2deba54fc871802a2e30821e -->
-<!-- source-title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons -->
-<!-- source-anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons -->
-<!-- translation-status: AI-assisted, unreviewed -->
+<!-- Locale: zh | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### 第XXXI-A条：有限解释权限与公开理由
 
@@ -11,7 +6,7 @@
 - 应结合[Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)阅读：参与、监督、问责与及时性；并遵守[Chapter Two §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)所规定的防止四元体系遭俘获的约束。
 - [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
 - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [O](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
-- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 - [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 *通俗地说：宪法论坛只裁定宪法问题，不能悄然扩大职权范围或关闭质疑渠道。每项有约束力的裁定都必须及时公布，并提供真实理由和相关证据，以便提出质疑。*

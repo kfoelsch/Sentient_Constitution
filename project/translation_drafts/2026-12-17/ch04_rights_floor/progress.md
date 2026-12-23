@@ -44,7 +44,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXI-B: Auditability, Challenge, and Reversibility Preference](core_04.030_rights_part_d.md#article-xxi-b-auditability-challenge-and-reversibility-preference) | 19/19 | drafted_unreviewed |
 | [Article IV-C: Lifelong and Adaptive Learning and Contestability](core_04.000_rights_part_a.md#article-iv-c-lifelong-and-adaptive-learning-and-contestability) | 0/19 | refresh_needed |
 | [Article XXIV-D: Open Formats and Standards](core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) | 0/19 | refresh_needed |
-| [Article XXXI-A: Bounded Interpretive Mandate and Public Reasons](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) | 0/19 | refresh_needed |
+| [Article XXXI-A: Bounded Interpretive Mandate and Public Reasons](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) | 19/19 | drafted_unreviewed |
 | [Article XVIII-D: Duties to Give Facts](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-C: Standing Forums and Record Supervision](core_04.050_rights_part_f.md#article-xxviii-c-standing-forums-and-record-supervision) | 19/19 | drafted_unreviewed |

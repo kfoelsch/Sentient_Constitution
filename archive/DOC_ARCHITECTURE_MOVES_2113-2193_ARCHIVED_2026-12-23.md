@@ -1,4 +1,8 @@
+<<<<<<<< HEAD:archive/DOC_ARCHITECTURE_MOVES_2113-2193_ARCHIVED_2026-12-23.md
 # Archived doc_architecture move history: moves 2113–2193
+========
+# Archived doc_architecture move history: moves 2113–2194
+>>>>>>>> 946a01cd7 (Refresh Article XXXI-A translation drafts (move 2244)):archive/DOC_ARCHITECTURE_MOVES_2113-2194_ARCHIVED_2026-12-23.md
 Archived on 2026-12-23 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
 ---
@@ -170,3 +174,16 @@ Archived on 2026-12-23 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 
 **Two thousand one hundred and ninety-second move (Continue current-revision Chapter Four translation drafts, custodian, asked in session, 2026-12-23, translation drafts only).** Added a complete, AI-assisted, unreviewed 19-locale draft set for [Article VII-A](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ar.md) from the current source revision. The tracker preserves earlier Chapter Four draft history and marks 25 sections whose source changed as `refresh_needed`; those prior drafts do not count as current. Drafts remain in `project/translation_drafts/`; published translation files were not synchronized. No rule changed. Committed.
 **Two thousand one hundred and ninety-third move (Flip Def.P-S2 operational-requirement bullets to cite-first and extend CITE-FIRST-01 to parenthetical trailing cites, custodian, asked in session, 2026-12-23, formatting and audit).** Reordered the three *Separate operational requirements* sub-bullets in [definitions/collective_choice_and_association.md](../definitions/collective_choice_and_association.md#creation-rights-limits) to put each Article cite first followed by a colon and description; extended `CITE-FIRST-01` in `tools/cite_title_in_link_audit.py` to also catch `- <lowercase description> (<cite>)` trailing parenthetical cites (with unit tests in `tools/test_cite_title_in_link_audit.py` and a shrink-only baseline in `tools/architecture/baselines/cite_title_in_link.json` for pre-existing legacy rows); and updated the `CITE-FIRST-01` note in [doc_architecture.md](../doc_architecture.md#linked-cite-titles-go-inside-the-link-cite-title-in-link-01). No rule changed.
+<<<<<<<< HEAD:archive/DOC_ARCHITECTURE_MOVES_2113-2193_ARCHIVED_2026-12-23.md
+========
+
+**Two thousand one hundred and ninety-fourth move (AI testing before the power to act, and safeguards for fast electorate growth, custodian, asked in session, 2026-12-23).** The custodian approved the suggestions on AI treatment and voting and added that AI should be inspected and tested before it has any agency. Entered:
+- **Testing before the power to act** in [Article XVII-E](../core_04.030_rights_part_d.md#xvii-e-testing-before-the-power-to-act), with a pointer in CS-4.345 §7: examination of behavior and internals in a sealed setting before tools, network access, or release of weights; independent examiners where serious harm is foreseeable or the system would be Class A, B, or C; a credible sign of sentience moves the matter to Article VI-B.
+- **Knowing the adopted constitution**, added by the custodian the same day, in [Article XVII-E](../core_04.030_rights_part_d.md#xvii-e-knowing-the-adopted-constitution): the system is trained on its adopter's constitution and tested on knowing and using it, at the least, before it gets the power to act.
+- **High-harm roles** in [Subcore 11-A §4.1](../subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm) and Chapter Eleven §3.2: strong evidence of reliability on one bar for every substrate; inspection may be offered and never required.
+- **No forced inspection of a mind** in [Subcore 4-D §7](../subcore_04.040_data_types_restricted_and_non_accessible.md#no-forced-inspection-of-a-mind) and Article VII-B. The bar on changing a recognized mind without consent stays as it was.
+- **Review before large-scale creation** (above 1% of the electorate and ten sentients in one year) and **no instilled loyalty** in [Article VIII-C](../core_04.010_rights_part_b.md#viii-d-review-before-large-scale-creation) and the *Instantiation Consent* definition.
+- **Second vote after fast growth** (above 10% and one hundred sentients in one year) in [Subcore 20-C §7.2 Second Vote after Fast Growth](../subcore_20.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable), with Chapter Twenty §6.1 and Subcore 7-A §4.4. One equal vote and the one-year residence period are unchanged.
+
+The four figures are starting points proposed in session; testing them is the one item left in [TODO.md](../TODO.md). The announcement's open questions were updated to match. Translations not touched.
+>>>>>>>> 946a01cd7 (Refresh Article XXXI-A translation drafts (move 2244)):archive/DOC_ARCHITECTURE_MOVES_2113-2194_ARCHIVED_2026-12-23.md

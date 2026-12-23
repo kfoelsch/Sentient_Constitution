@@ -4480,128 +4480,108 @@
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXI-A: Bounded Interpretive Mandate and Public Reasons",
       "source_anchor": "#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons",
-      "source_file_sha256": "57212135bf3831e7aa22971e66681a37626c56579f75dd988777416f8f90d960",
+      "source_file_sha256": "d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6",
       "source_section_sha256": "a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597",
       "historical_review": "Current source section was checked against legacy translation and refresh material; no faithful current-revision section set was identified. Fresh translation work is in progress. Prior 19-locale drafts match section SHA-256 79bfdc4a575c0dc9400f9a4b543387d8ec83f4ca2deba54fc871802a2e30821e; current source section changed to a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/ar.md",
-          "draft_sha256": "96cdf4ed84f463c247043aa0cb9200b69d0695325e1fc0912098121b9a9fb738"
+          "draft_sha256": "cfd9672a9a7aa144ab113ed2cab28f429959993c9e7c9a7be26e786c4e93c757"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/bn.md",
-          "draft_sha256": "9a000bea56e3709f7ac29f4a0213b9ebd5e4adb4614164bfec18789fe48fa118"
+          "draft_sha256": "bc069205cefcde3aa3f8bcec55e4df1666d3e16882d5f1a00fa48a1e0a3b906e"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/es.md",
-          "draft_sha256": "6af820548ad9086ad321f5609f337cf5bbb80e71ea3dd72a91096a939f805fcc"
+          "draft_sha256": "633595892998d3ce9067bbc792f80e01fc6186976e78c1b4a1e1c981cf49b5a7"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/fa.md",
-          "draft_sha256": "43aa1d2a6afa9e05fd7b104a0178710baf45bb092f7a343d8400ed669df96fb7"
+          "draft_sha256": "db98fec35bbc8ca98aceea2034252767c7f8be2718056651a8371a30e230c553"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/hi.md",
-          "draft_sha256": "fd5b821761b445687e07ebd887ffdf1d00c97d690f9b3d193ec2536e45287e41"
+          "draft_sha256": "ed2ba5695398e98ce74458c001ee3a11c27c5e11e2d2e6bc84a2fbacfacb94e5"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/id.md",
-          "draft_sha256": "8d0ba1664a9fe6988cebaaa2e855dd2f563328dddcf48ed92b50ad64797d6e29"
+          "draft_sha256": "3a9fd4796d412f0fc2c3570f00d7a928d0a546a766c48a8c8ebe647cca4462e3"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/ja.md",
-          "draft_sha256": "50bbdc346d2dc8f8dadb658ef4d7abbf51d0f812fc0232721fc2ae9e8e82076b"
+          "draft_sha256": "1489cb3dd6f09f1f3918655c2b9dbd37d5ec6e47527fbdcaf3ad6527ff0f2cfc"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/ko.md",
-          "draft_sha256": "041c379b29b8ed5f281ef9cfa4f38ba63722d7ed8d0c7d94031d9219a170a945"
+          "draft_sha256": "0cd2a0919f0deb22cd8c76c9335a7546c25b32b89e3f1e2f5d85213bc224d4cc"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/pt.md",
-          "draft_sha256": "acb6549f6251d66b26dda1c36c269ab950c9239f6c3c8043ee5841e2ce28f927"
+          "draft_sha256": "1974ff37354477a6ce939066598cd25ec58f4641a33a54d9731a8d990d16e84f"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/ru.md",
-          "draft_sha256": "ec7e955c57e75ef089db7168b4aae9cdadaf43ca9ac1168845050be9947c8660"
+          "draft_sha256": "ec131c3832e7cefbc3bcefcacd0bb8d1f4dfe4fa0a133be396b370ba0d7f801d"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/ta.md",
-          "draft_sha256": "049b3b51fd737eaa61d1a755b609e477a0945b97ea64f38116ff93eab8c25218"
+          "draft_sha256": "925df3077ca5c52263611922deac747e0cd34c5354adab0487df5d4955c450c2"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/tr.md",
-          "draft_sha256": "6cd36dcbd5e1f8957cf86be9423f7423649863e53fe3a0fcbb84104fac4db521"
+          "draft_sha256": "982c46c426058b21b81ac8fff9540749e516640bb96f3e1fe8dcd75682acdb8e"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/ur.md",
-          "draft_sha256": "2fa89e4502788eb3bc9c51c6d5f53f87598df1acbef99a106fc203c2685f1fff"
+          "draft_sha256": "431d9731f1f73e564f0bae7082de9b0a996f1e246851bd6cc632e08f1c1572b8"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/vi.md",
-          "draft_sha256": "b762ceb4b37ae38cf8a3c57269034523660326d8eb87879e3aebc84dc5a71738"
+          "draft_sha256": "b6cbf5d86dcb42157642557f1b92c20dff386d832b8126d3b0defd1ee39b9dce"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/fr.md",
-          "draft_sha256": "d69de49af99550e8724056542995a98028ddf0d4038f2fc738f6a65786d41228"
+          "draft_sha256": "183865bc2687b16159e53503f2ef0505e414a67770162128e7a0a7f6a255a06d"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/mr.md",
-          "draft_sha256": "64b5a17b72106012565069ee38cd40f827870edd677b2fa94697b2cc86bdeea4"
+          "draft_sha256": "9f39273002fef35b7fd0cee6ce3b04ff0d78540c978771cb636fc680e9c66940"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/zh.md",
-          "draft_sha256": "5f13260d58d12d446d6188857ab1b7f76f927d2958c0812b7c9bf3f85dccb27e"
+          "draft_sha256": "2df0cf6263a50ebb0aec8ba5a908b076080d9780dff9854e6c49ace06f2f04fa"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/te.md",
-          "draft_sha256": "7d5924eaba16bd56cb8775fb1384e7f5c789ff30f38278c035372d67788fcd5b"
+          "draft_sha256": "85d146b439ccda4de61cbaf159c24ea0b593e8780034295384684ded82334fba"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/th.md",
-          "draft_sha256": "e1c679103bdce1fca447f48469b32fc7cede7661fe1732d2aae943418dfa4144"
+          "draft_sha256": "f3dd7878160a6b9677a983bde274dd6554443593ce6dcf3314059ee52be834ea"
         }
       },
       "historical_locale_count": 19,
