@@ -12,7 +12,12 @@
 
 <br>
 
-Subcore 8-A is the constitutional owner of **system classification**: the dimensions and factors a system is classified on, the dependency types (**Dep-A** to **Dep-P**), the impact classes (**Class A**, **Class B**, **Class C**, **Class L**, and **Class P**) and the duties each class carries, and the stewardship criticality levels (**CSS-A** to **CSS-C**) that follow from them. The procedures for recording, disclosing, and challenging a classification stay in the systems corpus.
+Subcore 8-A is the constitutional owner of **system classification**:
+
+- the dimensions and factors a system is classified on;
+- the dependency types (**Dep-A** to **Dep-P**);
+- the impact classes (**Class A**, **Class B**, **Class C**, **Class L**, and **Class P**) and the duties each system class carries; and
+- the stewardship criticality levels (**CSS-A** to **CSS-C**) that follow from them.
 
 ---
 
