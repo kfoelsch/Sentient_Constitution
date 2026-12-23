@@ -221,10 +221,14 @@ Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.m
 
 *In plain terms: pick the system class by comparing thresholds side by side — survival path, core-function necessity, coordination shaping, bounded external effects, or private containment. A risk line then sets a floor: the more harm a System can be expected to do to others per year, the higher its system class must be, whatever the other tests say.*
 
-**Informed participation (general floor, not a class eligibility test):** participants must be able to **reasonably understand** role and impact. Intensity scales with class under transparency and comprehensibility duties ([§4.6 Scaled-Duties Intensity](#46-scaled-duties-intensity); [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) / **Article XX** (*Comprehensibility and Complexity Stewardship*)).
+##### 4.1.1 Informed Participation Floor
+
+As a general floor (not a system-class eligibility test), participants must be able to **reasonably understand** role and impact. Transparency and comprehensibility intensity scales with system class under [§4.6 Scaled-Duties Intensity](#46-scaled-duties-intensity), carrying out [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*).
+
+##### 4.1.2 Risk Line
 
 <a id="risk-line"></a>
-**Risk line (a floor for every system class):** a System's system class is at least the system class its **yearly LEQU at risk** reaches below, measured under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) across all its processes, using the bands of the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes):
+A System's system class is at least the system class its **yearly LEQU at risk** reaches below, measured under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) across all its processes, using the bands of the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes):
 
 - **At least Class L:** slot 3 or higher (at least 1/625 LEQU per year, about 47 days of an 80-year life);
 - **At least Class C:** slot 5 or higher (at least 1/25 LEQU per year, about 3.2 years of an 80-year life);
@@ -232,6 +236,10 @@ Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.m
 - **At least Class A:** slot 8 or higher (at least 5 LEQU per year).
 
 The risk line only raises a system class. It never lowers one that the tests below set, and staying below it never releases a System from any Constitutional Constraint. Risk that **Subcore 2-A §3** (*Measuring a Process's Risk*) does not count, such as risk a sentient accepts for themselves alone, does not count here.
+
+##### 4.1.3 System-Class Thresholds
+
+Compare the five impact-class thresholds below:
 
 **Class A — threshold**
 - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
@@ -268,16 +276,22 @@ The risk line only raises a system class. It never lowers one that the tests bel
 
 **Class P — retention** (all must hold)
 - External effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and create no material expectations, coordination, or reliance beyond the private unit
-- Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see **Class P — ordinary community activity** below)
+- Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see [§4.1.4 Class P Ordinary Community Activity](#414-class-p-ordinary-community-activity) below)
 - No material externalization of harm, risk, dependency, or constitutional burden
 - **Not Class P when:**
   - material externalization of harm, risk, dependency, or constitutional burden → at least **L**
   - recurring/structured engagement, shared expectations, or measurable shared-infrastructure impact beyond the private unit that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → at least **L** (without such a crossing these are indicators that prompt a domain check)
   - its own activity is material in any domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, it takes [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled) → at least **L**
 
-**Class P — ordinary community activity.** An Operating Party whose activity stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) remains Class P even when it has many participants, meets regularly, and is relied on and valued by those it serves. A quilting circle that gives quilts to newly arrived refugees is the pattern. Participant count and recurrence are indicators: they prompt a domain check and never decide the class alone. An Operating Party that claims Class P carries the burden of showing it ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)), by the short written statement described in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); a challenge must name a specific crossing in a named domain, and the Operating Party then shows it is below that line. Every [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) binds a Class P Operating Party in full, as it binds an Operating Party of every class: Safety, Truth, and the Rights Floor, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*). What is lighter at Class P is process: publishing a System Charter or Institutional Charter, whole-system evaluation, and the forms and cadence in [§4.6 Scaled-Duties Intensity](#46-scaled-duties-intensity). It is never a Constitutional Constraint.
+##### 4.1.4 Class P Ordinary Community Activity
 
-**Binding eligibility detail (normative):**
+An Operating Party whose activity stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) remains Class P even when it has many participants, meets regularly, and is relied on and valued by those it serves. A quilting circle that gives quilts to newly arrived refugees is the pattern. Participant count and recurrence are indicators: they prompt a domain check and never decide the system class alone. An Operating Party that claims Class P carries the burden of showing it ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)), by the short written statement described in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); a challenge must name a specific crossing in a named domain, and the Operating Party then shows it is below that line.
+
+Every [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) binds a Class P Operating Party in full, as it binds an Operating Party of every system class: Safety, Truth, and the Rights Floor, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*). What is lighter at Class P is process: publishing a System Charter or Institutional Charter, whole-system evaluation, and the forms and cadence in [§4.6 Scaled-Duties Intensity](#46-scaled-duties-intensity). It is never a Constitutional Constraint.
+
+##### 4.1.5 Binding Eligibility Detail
+
+The normative eligibility detail for each impact class is as follows:
 
 - **Critical classes:**
   - **Class A**
