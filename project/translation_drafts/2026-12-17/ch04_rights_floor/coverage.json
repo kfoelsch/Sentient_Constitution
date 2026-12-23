@@ -4107,128 +4107,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XXI-B: Auditability, Challenge, and Reversibility Preference",
       "source_anchor": "#article-xxi-b-auditability-challenge-and-reversibility-preference",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "00a019eaedaa5b0e4c9cf6019412c29ea0114822ea6f8a5f58217e957d11cc0f",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XXI-B. Fresh work. Prior 19-locale drafts match section SHA-256 3d9fe6828e763ef6f30733a731e11e986c51074b5bd788fcba858a21095f9fbb; current source section changed to 00a019eaedaa5b0e4c9cf6019412c29ea0114822ea6f8a5f58217e957d11cc0f on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ar.md",
-          "draft_sha256": "2304617f4a34606546a6a1cb61be115e49a7fb382a123f167f80af074717ae96"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ar.md",
+          "draft_sha256": "713d4734e33c4e5ccb5230fdafa96d74ee01a1db1adf1b117cd91d3aa1ce7b6f"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/bn.md",
-          "draft_sha256": "ec66c6b464db717cabafd1868bd0b8b89eb2033ee1bf621c30cb9cb677d22609"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/bn.md",
+          "draft_sha256": "0f30853a891e648dcbdbbb838e360c137321e75d7ba0c491f0b74d9f6fa7a9ba"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/es.md",
-          "draft_sha256": "b7dff50bc48f30f2b54a57c4656e886093b003efbcb6cb0fc69069498092bafb"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/es.md",
+          "draft_sha256": "de6e09a091116dd3f52ccbe2068eaffcea3f464e1b552d587b0853c1295a1e22"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/fa.md",
-          "draft_sha256": "cd33d6fbcd56ee42c391d624a9c20846448db7661b45393a9be553fae6799a7f"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/fa.md",
+          "draft_sha256": "ea84efad3cbf3345ff5e15045cffae8fc98667f96363db6f80ffde82437b7e3d"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/fr.md",
-          "draft_sha256": "6279c623904b5ab31db0773517839eefb0ac7f70003213f9cd0d4041f27fdebe"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/fr.md",
+          "draft_sha256": "98dde0638054dd687e4a7b67a41577f3efe8d3f4e565363240da5f486f791ec5"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/hi.md",
-          "draft_sha256": "16202a4268c64f764774629106d0d42ea54902523fbd7ef9d5481a3d1159386a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/hi.md",
+          "draft_sha256": "f5d0cf93a0f7756bca8b6ead57036f67a4d5083077985d81d13ea4cebf2295f3"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/id.md",
-          "draft_sha256": "108ef82b302035dcc50e7b5e8a46ff20a01f08dcadf56cae3ff35f213a776535"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/id.md",
+          "draft_sha256": "d1b20dd84a86109e1e130a74152c0d0733007023c76829fe65ad992c3eabf17b"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ja.md",
-          "draft_sha256": "c5a3f048d4dd64b33cc2dbe0637305d679dea9d629dd5d7583b5376e29d65f88"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ja.md",
+          "draft_sha256": "ccf8d405fc2450fd7fe8111d116f623e7babeb41d81c02230eec765d9d2bad5f"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ko.md",
-          "draft_sha256": "e49b9fc19bd771872f9ef430f588ef147db592860456c629f6230d505da71029"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ko.md",
+          "draft_sha256": "8e9189261d226a17e7720e9ce2f54a11c4ac30a7b40fd779e3b4241e78a4ceb1"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/mr.md",
-          "draft_sha256": "3d99cc7c1a58bc83fa85be308c329bacaa9a59a60be91035c80ab01ddc61560c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/mr.md",
+          "draft_sha256": "73312444397b3b377add62ce6d3ab8590517aec374acb5e171a1f94944b96e3e"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/pt.md",
-          "draft_sha256": "108f7b19289a9038c06815423a1b4c1ee24a6b47948c94caaec07a4284188180"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/pt.md",
+          "draft_sha256": "887fdf4a7ef927a90f2d606f9208b9f48bd226e3b86fd4da621159778265a515"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ru.md",
-          "draft_sha256": "4ad030af4462207be48e95823a12c590bf29a5fefbbfbc9c4bc159b43573457b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ru.md",
+          "draft_sha256": "e86c717bb460267025e239331df0b938a2a91665faf2ba4c76569093be1f1b04"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ta.md",
-          "draft_sha256": "3429fb481a914297cdcdc9c493082c971bab90df17550a7788cce7b240f4bb35"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ta.md",
+          "draft_sha256": "d01e5a6535dbeeb9c7f31369900b7c061a145949f0d44489f6e15d78eb8e7f1f"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/te.md",
-          "draft_sha256": "9b6162ae727b2306d33b063efcaa4aa63896e5e8b96d65e942b6876ee3976efd"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/te.md",
+          "draft_sha256": "4680fa438faae60c597f010a7711ff262bf321c41e92845d677a136141890fc5"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/th.md",
-          "draft_sha256": "7c1b00445b4c130d4f04103dd45e4d0118389d677eb6e4373adf348c7c9c05fc"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/th.md",
+          "draft_sha256": "19b3e66a0f51a9839c66134735e43741d7b3919e336ad81779f9cd818a3ec887"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/tr.md",
-          "draft_sha256": "8947e2582bd112ca7b4c47325399aa369abb34d70d28c0c2f7a2c4f8df801348"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/tr.md",
+          "draft_sha256": "9db85c0b475f02c766432aee33c4d57e6fc98404ffee0e33f3618daedbab6a1b"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ur.md",
-          "draft_sha256": "60b9e1cb2bc94afbea5870138f7127453234c0871e9adb58f946af50cff01bb4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ur.md",
+          "draft_sha256": "5443470b3f7c50f52599d6fd9e509f3e36d6274c592d6ff0064d6beec82d3fca"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/vi.md",
-          "draft_sha256": "1ecf2ee2f441316c3bd1180a9c2633023aebf48e074878c95f396e9e27b9b3dd"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/vi.md",
+          "draft_sha256": "563514e3ec58824aa422360a9fc365c2de20a8c5de208730869813c6c68162a7"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/zh.md",
-          "draft_sha256": "8ceef52625e4b781576aab1c590714879e2fcdcb6554a5ca916bc8cf74cd8435"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/zh.md",
+          "draft_sha256": "9f1000126cc72b2037ca68ad6e43135cc28ad6438ea7438c41f1aa7d051a1bb0"
         }
       },
       "historical_locale_count": 19,
