@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*Portability Rights*);
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 </details>
 
@@ -46,7 +46,7 @@
   - **خروج:** مسیرهای برون‌بری و مهاجرت ذیل **Article XXIV-A** (*Portability Rights*) باید هر جا قالب باز بتواند داده را بدون از دست رفتن مادیِ ساختار، فراداده، روابط یا وفاداری حمل کند، دست‌کم یک قالب باز ارائه دهند.
   - **تعامل‌پذیری:** مرزهای یکپارچه‌سازی ذیل **Article XXIV-B** (*Reciprocal Interoperability Boundaries*) باید به‌طور پیش‌فرض از استانداردها و پروتکل‌های باز استفاده کنند و تنها در صورت توجیه طبق این زیربند از گزینه‌های بسته بهره ببرند.
   - **قالب‌های داخلی و بومی:** سامانه‌ها باید برای ذخیره‌سازی و قالب‌های کاری بومی، قالب‌های باز را ترجیح دهند. توجیه قالب بسته باید با افزایش اثر مادی و وابستگی قوی‌تر شود.
-  - **داده‌های عمومی:** داده‌ای که برای دسترسی عمومی منتشر می‌شود — از جمله نوع O، نوع E و نوع W ذیل **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** — باید به‌طور پیش‌فرض در قالب‌های باز منتشر شود.
+  - **داده‌های عمومی:** داده‌ای که برای دسترسی عمومی منتشر می‌شود — از جمله نوع O، نوع E و نوع W ذیل **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** — باید به‌طور پیش‌فرض در قالب‌های باز منتشر شود.
 - **توجیه قالب بسته:** قالب، رابط یا پروتکل بسته فقط وقتی توجیه دارد که هیچ جایگزین بازی نیاز مادی‌ای مانند وفاداری، کارایی، ایمنی، امنیت، دسترس‌پذیری یا کارکرد تخصصی را برآورده نکند. در صورت استفاده، سامانه باید:
   - توجیه را به شکلی قابل حسابرسی ثبت کند؛
   - همچنان بهترین گزینه برون‌بریِ بازِ موجود را ارائه دهد و زیان‌های آن را افشا کند؛

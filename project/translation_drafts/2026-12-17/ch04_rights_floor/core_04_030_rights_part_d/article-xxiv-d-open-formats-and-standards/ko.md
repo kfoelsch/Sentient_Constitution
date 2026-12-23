@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
   - [제XXIV-A조](#article-xxiv-a-portability-rights) (*이동성 권리*);
   - [제XXIV-B조](#article-xxiv-b-reciprocal-interoperability-boundaries) (*상호 운용성의 상호 경계*);
   - [제XXIV-C조](#article-xxiv-c-anti-lock-in-rule) (*종속 고착 금지 규칙*);
-  - **[하위핵심 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*데이터 유형*) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)**;
+  - **[하위핵심 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*데이터 유형*) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)**;
   - **CJS-3.130 §17** (*상호 운용성, 이동성 및 이탈 무결성 용어*).
 </details>
 
@@ -42,17 +42,17 @@
 
   문서화되어 있더라도 이 시험 중 하나라도 통과하지 못하면 이 하위조항에서는 폐쇄형으로 본다. 그래도 문서화되지 않은 형식보다는 우선될 수 있다.
 - **계층별 의무:**
-  - **이탈:** [제XXIV-A조](#article-xxiv-a-portability-rights) (*이동성 권리*)에 따른 내보내기 및 이전 경로는, 구조·메타데이터·관계 또는 충실도에 중대한 손실 없이 데이터를 담을 수 있는 개방형 형식이 있다면 최소 하나를 제공해야 한다.
-  - **상호 운용성:** [제XXIV-B조](#article-xxiv-b-reciprocal-interoperability-boundaries) (*상호 운용성의 상호 경계*)에 따른 통합 경계는 기본적으로 개방형 표준과 프로토콜을 사용해야 하며, 폐쇄형은 이 하위조항에 따라 정당화되는 경우에만 사용해야 한다.
+  - **이탈:**  (*이동성 권리*)에 따른 내보내기 및 이전 경로는, 구조·메타데이터·관계 또는 충실도에 중대한 손실 없이 데이터를 담을 수 있는 개방형 형식이 있다면 최소 하나를 제공해야 한다.
+  - **상호 운용성:**  (*상호 운용성의 상호 경계*)에 따른 통합 경계는 기본적으로 개방형 표준과 프로토콜을 사용해야 하며, 폐쇄형은 이 하위조항에 따라 정당화되는 경우에만 사용해야 한다.
   - **내부 및 기본 형식:** 체계는 저장 및 기본 작업 형식에 개방형 형식을 우선해야 한다. 폐쇄형 형식은 중대한 영향과 의존성이 클수록 더 강한 정당화가 필요하다.
-  - **대중 공개 데이터:** [하위핵심 4-A — 데이터 유형](subcore_04.070_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)의 O형, E형, W형을 포함해 대중 접근용으로 공개하는 데이터는 기본적으로 개방형 형식으로 공개해야 한다.
+  - **대중 공개 데이터:** [하위핵심 4-A — 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)의 O형, E형, W형을 포함해 대중 접근용으로 공개하는 데이터는 기본적으로 개방형 형식으로 공개해야 한다.
 - **정당화되는 폐쇄형 형식:** 충실도, 성능, 안전, 보안, 접근성 또는 특수 기능 같은 중요한 요건을 충족하는 개방형 대안이 없을 때만 폐쇄형 형식, 인터페이스 또는 프로토콜을 정당화할 수 있다. 이를 사용하면 체계는 다음을 해야 한다.
   - 정당화 사유를 감사 가능한 형태로 기록한다.
   - 이용 가능한 최선의 개방형 내보내기를 계속 제공하고, 그 내보내기에서 손실되는 내용을 공개한다.
   - 이전을 가능하게 할 만큼 폐쇄형 형식을 문서화하거나, 해당 문서를 독립적인 에스크로에 맡긴다.
   - 개방형 대안이 발전함에 따라 주기적으로, 그리고 중대한 영향이 있는 인증 또는 재검증 때마다 선택을 검토한다.
 
-  편의, 운영자 비용 절감 또는 기존 지위만으로는 폐쇄형 형식을 정당화할 수 없다. 주된 효과가 이탈 또는 전환을 막는 폐쇄형 형식은 [제XXIV-C조](#article-xxiv-c-anti-lock-in-rule) (*종속 고착 금지 규칙*)에 위배된다.
+  편의, 운영자 비용 절감 또는 기존 지위만으로는 폐쇄형 형식을 정당화할 수 없다. 주된 효과가 이탈 또는 전환을 막는 폐쇄형 형식은  (*종속 고착 금지 규칙*)에 위배된다.
 - **도입 전환:** 이 하위조항이 처음 적용될 때 이미 운영 중인 체계는 이전 계획을 공개하고, 기본적으로 **1년 이내**에 상호 운용성, 내부 형식 및 공개 데이터 의무를 충족해야 한다.
   - 도입자는 [제24장](core_24.000_incorporation.md) 편입 절차를 통해 체계 유형별로 다른 도입 전환 기간을 정하고 그 근거를 공개할 수 있다.
   - 예외적 상황에서만 적용 가능한 정당화 부담에 따라 문서화되고, 검토 가능하며, 기한이 정해진 근거를 갖춘 경우 연장을 받을 수 있다.

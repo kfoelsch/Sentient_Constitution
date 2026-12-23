@@ -1,4 +1,9 @@
-<!-- Locale: ja | Source file SHA: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b | Section SHA: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 | Source title: Article XXIV-D: Open Formats and Standards | Source anchor: #article-xxiv-d-open-formats-and-standards | AI-assisted, unreviewed -->
+<!-- locale: ja -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- source-title: Article XXIV-D: Open Formats and Standards -->
+<!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
 #### Article XXIV-D：オープン形式と標準
 
@@ -11,7 +16,7 @@
   - [Article XXIV-A](#article-xxiv-a-portability-rights)（移植可能性の権利）；
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries)（相互運用性の相互境界）；
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule)（ロックイン防止規則）；
-  - [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types)（データ型）および[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の種類と取り扱い）；
+  - [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types)（データ型）および[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の種類と取り扱い）；
   - CJS-3.130 §17（相互運用性、移植可能性、退出の完全性に関する用語）。
 </details>
 
@@ -40,7 +45,7 @@
   - **退出：** **Article XXIV-A**（移植可能性の権利）に基づくエクスポートと移行経路では、構造、メタデータ、関係性、忠実度に重大な損失なくデータを運べるオープン形式がある場合、少なくとも一つのオープン形式を提供しなければなりません。
   - **相互運用性：** **Article XXIV-B**（相互運用性の相互境界）に基づく統合境界では、原則としてオープン標準とプロトコルを使い、本サブ条項の下で正当化される場合に限りクローズドなものを使わなければなりません。
   - **内部形式とネイティブ形式：** システムは保存形式とネイティブな作業形式にオープン形式を優先すべきです。クローズド形式には、重大な影響と依存が大きいほど強い正当化が必要です。
-  - **一般向けデータ：** 公開アクセス用に公表するデータ（**[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types)**および**[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)**に定めるType O、Type E、Type Wを含む）は、原則としてオープン形式で公表しなければなりません。
+  - **一般向けデータ：** 公開アクセス用に公表するデータ（**[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)**および**[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)**に定めるType O、Type E、Type Wを含む）は、原則としてオープン形式で公表しなければなりません。
 - **正当化されたクローズド形式：** クローズド形式、インターフェース、プロトコルが正当化されるのは、忠実度、性能、安全性、セキュリティ、アクセシビリティ、専門機能などの重大な要件を満たすオープンな代替手段がない場合に限ります。これを使うシステムは、次のことを行わなければなりません。
   - 正当化の根拠を監査可能な形で記録する。
   - 最善の利用可能なオープン形式でのエクスポートも提供し、そのエクスポートで失われるものを開示する。

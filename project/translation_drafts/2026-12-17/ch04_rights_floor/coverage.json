@@ -4329,128 +4329,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XXIV-D: Open Formats and Standards",
       "source_anchor": "#article-xxiv-d-open-formats-and-standards",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501",
       "source_section_sha256": "b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9",
       "historical_review": "Current source section was checked against legacy translation and refresh material; no faithful current-revision section set was identified. Fresh translation work is in progress. Prior 19-locale drafts match section SHA-256 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08; current source section changed to b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/ar.md",
-          "draft_sha256": "ac1d32301309fa7176d3eda6d6f66caf1b1e57de8227e3e126a8b6218a40bf94"
+          "draft_sha256": "2184ac022d83061c4c08caa75a3b8f01b522b9ecb01576c2ca6bfd841688885b"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/bn.md",
-          "draft_sha256": "38003de5ae9683647da71e8058119afb3138f56656d76da5b693ed13fab8c0d1"
+          "draft_sha256": "40d877f2fa44e752a2e184a139b3e199df3dd2074936158a4ae71ef996397cd0"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/es.md",
-          "draft_sha256": "af38deea5303fc1355b42eb24b16b9062e41cf450ae0e5455e6def09eb630747"
+          "draft_sha256": "fde22460e6f69d74b932241e8352c5b307710e98d67960931333b7ce0da302a7"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/fr.md",
-          "draft_sha256": "8f850867888206167b049be7e2c0b1f1409a127770db05a693866aa687c25d2b"
+          "draft_sha256": "7cf54bfa25ef1b70e276215c7b3808bb9dd5c501819a2457b6ae36db29413dbd"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/hi.md",
-          "draft_sha256": "0187b3a889d62f302dfe62d821d9da8eeaf70f4badcf4e2361654cc8427c3172"
+          "draft_sha256": "3a9ecd7a4da382186369e8c0ca6549b7af49fd2fe53fb987bc00d130ef16eaa4"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/id.md",
-          "draft_sha256": "639da3ca838e95392166dd22ec66fc38bdae96927ddb9960e53cd5ead4193684"
+          "draft_sha256": "435c1f4ee96a0f413db9eda58fcf6793c862dd1f9590382c3f2c30d987a3a2df"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/ja.md",
-          "draft_sha256": "2095c706fbfc9c1bf6c562c8231c6784424438178788c706875dae3202befdd7"
+          "draft_sha256": "4fbe04696d5e9d6be9caa04e546c97603cc4193d520ecd5245e7d352d858f9e5"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/pt.md",
-          "draft_sha256": "0b8885b6353cc017aa361258ca104439fd8b89d923893b8357f124f291672c69"
+          "draft_sha256": "dd85ab9715fede67988ae5347fb42be9d742386b736228e80fe5da67b440e8b4"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/ru.md",
-          "draft_sha256": "18b80aa33a400e25b42fc78f8b12ae1378445433e7a45f85824365c1807a9345"
+          "draft_sha256": "10e07191b012ab239bbe56650bb33ab789d26123a1e90c8f7e22bff3c341cb7d"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/ta.md",
-          "draft_sha256": "26d6489d44ba786830c57413268d4b6991880f8e1010fff2ac459b1c05febc02"
+          "draft_sha256": "a61aa89bcb07357d60fdd6d88d6d07a48d7f9948d88262d6fb0f8280af37ed6c"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/te.md",
-          "draft_sha256": "63d1c949bd21235c93e91ce23ca291e32608da32e627f8535c9f8cb8ca82daa3"
+          "draft_sha256": "671e6de971458879352acdcdbce4726e986897cff81c01d4368a46772795acac"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/tr.md",
-          "draft_sha256": "1fbcdd756523c63f8d5dfb9847f224e5aae487cf61572c05d65fb69cce60c723"
+          "draft_sha256": "96e1e302465157e12df9b1159ca99b13ae7de14e410775a04e4f0a0b604cff2b"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/ur.md",
-          "draft_sha256": "6912f8d190e33cfd39f2a37b7f88fe1bf1692aaea0b8e020c57fe90ebc0077e2"
+          "draft_sha256": "c9391662f3adf263c79ded20eaf37c1353f809a55de2a952390483dc7e7b477c"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/fa.md",
-          "draft_sha256": "ee1512e3465f87d6ce967aab0d7d8b7faa416618971d9c0c8733ae5e6d96170b"
+          "draft_sha256": "49deb1004bbb49ea3ecd6b8af5a9af582002c01577ff11892bbb501340883859"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/mr.md",
-          "draft_sha256": "8225afc46b3a6665d2e011c82000d02cc5e9c3ad088bf9fa9cdbcb7fd35be669"
+          "draft_sha256": "b770c234fd573da7d9da010068417393b65d12292fe2fc2d2d769fd83358349b"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/ko.md",
-          "draft_sha256": "70ab59cb6266bd44bdfc7512dc840bec197c0c8ec92858321ebc87f3dd83ffe5"
+          "draft_sha256": "6cfb19838f9163b36b941417f55f87eb70b7adb9e94911aeb89922b6af2f4b39"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/vi.md",
-          "draft_sha256": "9de16de5c5f4cf84fca2ad96d7d71e3e3a6d314c7cab52be6741aca7ccf9c4ef"
+          "draft_sha256": "7f52e00ca8a3d15e10250428da527fe2c20cbde853f656f0c27e3fe93b73a3cd"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/zh.md",
-          "draft_sha256": "30ac820812d15209abf5e9303b2fe8ec2abc2bbb2f5401840ab3b3af3d25fb25"
+          "draft_sha256": "cc60df01b0d15c81a6401b5c1ada7eef1421318c4b52db8f4e820a425061ab91"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/th.md",
-          "draft_sha256": "1ce3e7d1da356aa7f9aab2805faac715a53af53526cd22fd2f8ba389e81baee6"
+          "draft_sha256": "bad81d8bb244153e90357803dfeaf6e8c76ff7e783118e4bf8842666702cddfd"
         }
       },
       "historical_locale_count": 19,

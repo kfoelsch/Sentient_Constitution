@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*Portability Rights*);
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) आणि [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — माहितीचे प्रकार आणि हाताळणी**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) आणि [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — माहितीचे प्रकार आणि हाताळणी**;
   - **CJS-3.130 §17** (*परस्पर-सुसंगतता, पोर्टेबिलिटी आणि निर्गमन-अखंडतेच्या अटी*).
 </details>
 
@@ -46,7 +46,7 @@
   - **निर्गमन:** **Article XXIV-A** (*Portability Rights*) अंतर्गत निर्यात आणि स्थलांतर मार्गांनी, रचना, मेटाडेटा, संबंध किंवा अचूकतेची महत्त्वपूर्ण हानी न होता माहिती वाहून नेता येत असेल तर किमान एक मुक्त स्वरूप द्यावे.
   - **परस्पर-सुसंगतता:** **Article XXIV-B** (*Reciprocal Interoperability Boundaries*) अंतर्गत एकत्रीकरणाच्या सीमा सामान्यतः मुक्त मानके आणि प्रोटोकॉल वापरतील; बंद पर्याय या उप-अनुच्छेदानुसार कारण सिद्ध झाल्यावरच वापरता येतील.
   - **अंतर्गत आणि मूळ स्वरूपे:** साठवण आणि मूळ कामकाजासाठी प्रणालींनी मुक्त स्वरूपांना प्राधान्य द्यावे. बंद स्वरूपासाठी प्रभाव आणि अवलंबित्व वाढेल तसे अधिक मजबूत कारण आवश्यक आहे.
-  - **सार्वजनिक माहिती:** सार्वजनिक प्रवेशासाठी प्रसिद्ध केलेली माहिती—**[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** अंतर्गत Type O, Type E आणि Type W यांसह—सामान्यतः मुक्त स्वरूपात प्रसिद्ध केली पाहिजे.
+  - **सार्वजनिक माहिती:** सार्वजनिक प्रवेशासाठी प्रसिद्ध केलेली माहिती—**[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** अंतर्गत Type O, Type E आणि Type W यांसह—सामान्यतः मुक्त स्वरूपात प्रसिद्ध केली पाहिजे.
 - **बंद स्वरूपासाठी समर्थनीय कारण:** निष्ठा, कार्यक्षमता, सुरक्षितता, सुरक्षा, प्रवेशयोग्यता किंवा विशेष कार्य यांसारखी महत्त्वाची गरज कोणताही मुक्त पर्याय पूर्ण करत नसेल, तेव्हाच बंद स्वरूप, इंटरफेस किंवा प्रोटोकॉल समर्थनीय ठरतो. असा पर्याय वापरल्यास प्रणालीने:
   - कारण लेखापरीक्षण करता येईल अशा स्वरूपात नोंदवावे;
   - उपलब्ध सर्वोत्तम मुक्त निर्यात तरी द्यावी आणि त्या निर्यातीतील हानी उघड करावी;

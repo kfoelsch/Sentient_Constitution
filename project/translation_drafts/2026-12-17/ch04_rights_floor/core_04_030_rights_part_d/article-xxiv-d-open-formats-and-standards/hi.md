@@ -1,4 +1,10 @@
-<!-- Locale: hi | Source file SHA: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b | Section SHA: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 | Source title: Article XXIV-D: Open Formats and Standards | Source anchor: #article-xxiv-d-open-formats-and-standards | AI-assisted, unreviewed -->
+<!-- locale: hi -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- source-title: Article XXIV-D: Open Formats and Standards -->
+<!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
 #### अनुच्छेद XXIV-D: खुले प्रारूप और मानक
 
 *सरल शब्दों में: प्रणालियों को खुले प्रारूप, इंटरफ़ेस और प्रोटोकॉल इस्तेमाल करने चाहिए—जिन्हें कोई भी अनुमति या शुल्क के बिना पढ़ और बना सके—जब तक कोई खुला विकल्प काम न करे। बाहर निकलने के रास्ते में, जहाँ उपयुक्त हो, खुला प्रारूप हमेशा शामिल होना चाहिए। यह नियम प्रणालियों पर लागू होता है, व्यक्तियों द्वारा अपने काम के लिए प्रारूप चुनने पर नहीं; खुला प्रारूप होने का अर्थ सामग्री का खुला होना नहीं है।*
@@ -16,7 +22,7 @@
   - **निकास:** **अनुच्छेद XXIV-A** (*पोर्टेबिलिटी अधिकार*) के अंतर्गत निर्यात और स्थानांतरण के रास्तों में कम-से-कम एक खुला प्रारूप देना होगा, जहाँ उसमें डेटा की संरचना, मेटाडेटा, संबंधों या निष्ठा की कोई महत्वपूर्ण हानि न हो।
   - **अंतर-संचालनीयता:** **अनुच्छेद XXIV-B** (*पारस्परिक अंतर-संचालनीयता सीमाएँ*) के अंतर्गत एकीकरण सीमाओं में सामान्यतः खुले मानक और प्रोटोकॉल उपयोग होंगे; बंद विकल्प तभी जब इस उप-अनुच्छेद के अनुसार उचित ठहराए जाएँ।
   - **आंतरिक और मूल प्रारूप:** प्रणालियों को भंडारण और मूल कार्य प्रारूपों में खुले विकल्पों को प्राथमिकता देनी चाहिए। बंद प्रारूप के लिए प्रभाव और निर्भरता के अनुपात में अधिक मजबूत औचित्य देना होगा।
-  - **सार्वजनिक डेटा:** सार्वजनिक पहुँच के लिए प्रकाशित डेटा—जिसमें **[Subcore 4-A — डेटा प्रकार](subcore_04.070_data_types.md#subcore-4-a-data-types) और [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*सूचना प्रकार और प्रबंधन*)** के प्रकार O, E और W शामिल हैं—सामान्यतः खुले प्रारूपों में प्रकाशित होना चाहिए।
+  - **सार्वजनिक डेटा:** सार्वजनिक पहुँच के लिए प्रकाशित डेटा—जिसमें **[Subcore 4-A — डेटा प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types) और [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*सूचना प्रकार और प्रबंधन*)** के प्रकार O, E और W शामिल हैं—सामान्यतः खुले प्रारूपों में प्रकाशित होना चाहिए।
 - **उचित ठहराए गए बंद प्रारूप:** कोई बंद प्रारूप, इंटरफ़ेस या प्रोटोकॉल तभी उचित है जब कोई खुला विकल्प निष्ठा, प्रदर्शन, सुरक्षा, अभिगम्यता या किसी विशेष कार्य जैसी महत्वपूर्ण आवश्यकता पूरी न करे। उपयोग होने पर प्रणाली को:
   - औचित्य का लेखापरीक्षण योग्य अभिलेख रखना होगा;
   - सर्वोत्तम उपलब्ध खुला निर्यात फिर भी देना होगा और बताना होगा कि उसमें क्या खोता है;
@@ -36,7 +42,7 @@
 <details><summary><strong>Trace</strong></summary>
 
 - Upstream: [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-- Related: [Article XX](#article-xx-comprehensibility-and-complexity-stewardship); [Article XXIV-A](#article-xxiv-a-portability-rights); [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries); [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule); [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types); [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling); CJS-3.130 §17.
+- Related: [Article XX](#article-xx-comprehensibility-and-complexity-stewardship); [Article XXIV-A](#article-xxiv-a-portability-rights); [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries); [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule); [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types); [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling); CJS-3.130 §17.
 </details>
 
 <details><summary><strong>परिभाषाएँ (O · M · A · C)</strong></summary>

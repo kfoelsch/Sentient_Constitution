@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [المادة XXIV-A](#article-xxiv-a-portability-rights) (*حقوق قابلية النقل*)؛
   - [المادة XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*حدود التشغيل البيني المتبادل*)؛
   - [المادة XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*قاعدة مكافحة الاحتجاز*)؛
-  - **[القسم الفرعي 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*أنواع البيانات*) و[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*أنواع المعلومات ومعالجتها*)**؛
+  - **[القسم الفرعي 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*أنواع البيانات*) و[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*أنواع المعلومات ومعالجتها*)**؛
   - **CJS-3.130 §17** (*مصطلحات التشغيل البيني وقابلية النقل ونزاهة الخروج*).
 </details>
 
@@ -44,7 +44,7 @@
   - **الخروج:** يجب أن تتيح مسارات التصدير والهجرة بموجب **المادة XXIV-A** (*حقوق قابلية النقل*) صيغة مفتوحة واحدة على الأقل متى أمكنها حمل البيانات دون فقد مادي في البنية أو البيانات الوصفية أو العلاقات أو الدقة.
   - **التشغيل البيني:** يجب أن تستخدم حدود التكامل بموجب **المادة XXIV-B** (*حدود التشغيل البيني المتبادل*) معايير وبروتوكولات مفتوحة افتراضيًا، وألا تستخدم المغلقة إلا بمبرر وفق هذه المادة الفرعية.
   - **الصيغ الداخلية والأصلية:** ينبغي للأنظمة تفضيل الصيغ المفتوحة للتخزين والعمل الأصلي. وتتطلب الصيغة المغلقة تبريرًا يشتد مع الأثر المادي والتبعية.
-  - **البيانات المتاحة للجمهور:** يجب نشر البيانات المنشورة لإتاحة الجمهور — بما فيها الأنواع O وE وW وفق **[القسم الفرعي 4-A — أنواع البيانات](subcore_04.070_data_types.md#subcore-4-a-data-types) و[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*أنواع المعلومات ومعالجتها*)** — بصيغ مفتوحة افتراضيًا.
+  - **البيانات المتاحة للجمهور:** يجب نشر البيانات المنشورة لإتاحة الجمهور — بما فيها الأنواع O وE وW وفق **[القسم الفرعي 4-A — أنواع البيانات](subcore_04.010_data_types.md#subcore-4-a-data-types) و[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*أنواع المعلومات ومعالجتها*)** — بصيغ مفتوحة افتراضيًا.
 - **تبرير الصيغ المغلقة:** لا تُبرر صيغة أو واجهة أو بروتوكول مغلق إلا إذا لم يلبِ أي بديل مفتوح متطلبًا ماديًا مثل الدقة أو الأداء أو السلامة أو الأمن أو إمكانية الوصول أو وظيفة متخصصة. وعند استخدامه، يجب على النظام:
   - تسجيل التبرير بصيغة قابلة للتدقيق؛
   - إتاحة أفضل تصدير مفتوح متاح مع الإفصاح عما يفقده هذا التصدير؛
