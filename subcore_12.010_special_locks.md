@@ -477,7 +477,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **What the lock closes:**
 
 - **Gated pathway:**
-  - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
+  - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), and **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - roles that carry unsupervised access to developing or dependent sentients; and
   - consenting on a new sentient's behalf under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent).
 - **Does not by itself restrict:**
@@ -488,7 +488,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **Limits on the lock:**
 
 - **A sentient born or derived later:** where a child is born to the subject, or a sentient is derived from the subject, while the lock stands, the lock applies to care authority over that sentient from the start.
-- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard) governs for the dependent.
+- **Separation:** where the lock separates a protected care relationship, **Article VIII-G** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard) governs for the dependent.
 - **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Twelve §4.4.7 Capacity Locks applies to this lock.
 
 **Risk and protected interests:**
@@ -672,7 +672,10 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 
 - **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
-  - **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent), including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote; or
+  - [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent) or one of the Articles below, including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote:
+    - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
+    - **Article VIII-D** (*Large-Scale Creation*); or
+    - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
   - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)).
 - **Who:** the creating sentient, the Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation. It does not attach to sentients who raised the risk or lacked authority to refuse.
 - **Body-and-mind limit:** enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind ([Chapter Twelve §4.4.7 Body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit)).

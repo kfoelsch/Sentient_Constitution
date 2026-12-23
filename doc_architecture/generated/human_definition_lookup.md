@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **346** registry terms carry a source gloss.
+Coverage: **0** of **348** registry terms carry a source gloss.
 
 ## Start here
 
@@ -286,6 +286,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Provisional Certification | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i35-provisional-certification) |
 | Proxy Divergence | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) |
 | Psychological Harm | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa17-psychological-harm) |
+| Public and Shared Spaces | *(no plain-terms gloss in source)* | [Source](../../definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) |
 | Public Figure | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s49-public-figure) |
 | Public Oversight Baseline Disclosure | *(no plain-terms gloss in source)* | [Source](../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) |
 | Publication Truthfulness and Recklessness Floor | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) |
@@ -356,6 +357,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Systemic | *(no plain-terms gloss in source)* | [Source](../../definitions/capture_and_resistance.md#defc-s103-systemic) |
 | Systemic Lock-In | *(no plain-terms gloss in source)* | [Source](../../definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) |
 | Systemic Materiality | *(no plain-terms gloss in source)* | [Source](../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality) |
+| Temporary Continuity Authority | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) |
 | Tier Window | *(no plain-terms gloss in source)* | [Source](../../definitions/timing_and_urgency.md#defc-i41-tier-window) |
 | Timely Resolution | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s123-timely-resolution) |
 | Training-Data Use | *(no plain-terms gloss in source)* | [Source](../../definitions/labor_and_economic_floor.md#defc17-training-data-use) |

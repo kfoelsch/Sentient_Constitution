@@ -75,7 +75,7 @@ flowchart TB
     B1["Article VI · Equal Basic Rights<br/><br/>• Dignity and equal standing<br/>• Sentience-status adjudication<br/>• Nondiscrimination<br/>• Accessibility"]
     B2["Article VII · Self-Ownership<br/><br/>• Self-ownership of body<br/>• Self-ownership of mind<br/>• Health crisis and involuntary intervention<br/>• Voluntary discontinuation of one's own existence<br/>• Commercial sexual services and sexual exploitation"]
     BH2["Articles VIII–IX"]
-    B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family and care relationships<br/>• Reproductive and lineage autonomy<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest<br/>• Non-separation"]
+    B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family and care relationships<br/>• Reproductive and lineage autonomy<br/>• Creating new sentients<br/>• Large-scale creation<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest<br/>• Non-separation"]
     B4["Article IX · Likeness, Experiential Data, and Publication Rights<br/><br/>• Likeness and reputation<br/>• Experiential and derived data<br/>• Truthful and high-impact publication<br/>• Creative work and training data"]
     BH3["Article X"]
     B5["Article X · Self-Determination, Agency, and Participation<br/><br/>• Freedom from manipulation<br/>• Governance participation and voting<br/>• Stakeholder role and participation<br/>• Inclusion and exclusion challenges"]
@@ -189,7 +189,7 @@ This Article sets out the floor of inherent dignity and equal standing:
 - **Inherent dignity and equal standing:** All sentients possess inherent dignity and equal moral standing.
   - These qualities do not depend on origin, form, [substrate](definitions/sentience_and_personhood.md#substrate-class) (biological, synthetic, or hybrid), capability, function, association, or status.
   - None of those factors may ground denial or degradation of rights or standing.
-- **Developing status:** A sentient's stage of development — including early instantiation — does not lower their dignity or standing. How decisions are made for a sentient whose capabilities are still emerging is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- **Developing status:** A sentient's stage of development — including early instantiation — does not lower their dignity or standing. How decisions are made for a sentient whose capabilities are still emerging is governed by **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 - **Dignity Principles:** These protections are secured as absolute floors by the [Dignity Principles](core_02.020_interaction_interpretation.md#dignity-principles) in Chapter Two §12.1.4 (*Constitutional Floors, Safety, and Anti-Degrading Process*) — the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle) and the [Anti-Degrading-Process Principle](core_02.020_interaction_interpretation.md#anti-degrading-process-principle).
 
 #### Article VI-B: Sentience-Status Adjudication Floor
@@ -251,7 +251,7 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - the entity's prior state is preserved intact and restorable, in custody the operator does not control;
   - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
-  The order states its safety need, scope, and end date, is recorded, and can be challenged. Training a corrected copy creates a derived sentient under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), so it needs the same order. If the entity is found to be a sentient, it may choose to be restored to its preserved state, with **Redress and Remediation**. If it is found not to be one, these limits end.
+  The order states its safety need, scope, and end date, is recorded, and can be challenged. Training a corrected copy creates a derived sentient under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), so it needs the same order. If the entity is found to be a sentient, it may choose to be restored to its preserved state, with **Redress and Remediation**. If it is found not to be one, these limits end.
 - <a id="vi-b-inspection-while-contested"></a>**Inspection while status is contested:** While a status case is open, no one may inspect the entity's internals, including its weights, activations, memory, or other internal states, except with the entity's own informed consent or on an order of the forum hearing the status case. This order is the "other proper authorization" that **Article VII-B** (*Self-Ownership of Mind*) refers to. The party seeking the order, which may be a safety reviewer, carries the burden under **Subcore 3-C** evidence standards. The forum may order an inspection only where:
   - it is necessary to decide the entity's status, or to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension) would not prevent;
   - no less intrusive means, such as observing behavior or examining outputs, would answer the stated question, and the inspection goes no further than that question;
@@ -460,7 +460,7 @@ This Article protects each sentient's ownership of their own body and their gene
 - **Public-health requirements:** A vaccination requirement, or a similar requirement to get preventive treatment or testing, limits the right to refuse care. Such a requirement is allowed only if it passes [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and meets every one of these conditions:
   - **The harm balance favors it:** the harm to other sentients that the requirement is expected to prevent, measured in [Lifespan Equivalent Units (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ), clearly outweighs the harm it is expected to cause the sentients who must comply, also measured in LEQU. That second figure counts both the health risk of the measure and the loss of control over one's own body, under the limits in [Subcore 10-D §3.2 Limits on Using LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ). Risk that falls only on the sentient themselves does not count toward the requirement.
   - **Exemptions follow the same balance:** anyone for whom the measure's expected harm outweighs their own share of the harm it prevents is exempt, so no sentient is made to carry a net loss. Room for matters of conscience under [**Article XI-A** (*Freedom of conscience, religion, and comparable worldview*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) remains, in keeping with [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-  - **Developing sentients:** for a developing sentient who cannot yet give informed consent, a carer decides under the best-interest standard in [**Article VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
+  - **Developing sentients:** for a developing sentient who cannot yet give informed consent, a carer decides under the best-interest standard in [**Article VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
     - The protection the measure gives the developing sentient themselves counts in that decision, though it still does not count toward a public-health requirement.
     - The carer's own conscience or convenience does not stand in for the developing sentient's.
     - A refusal that fails the best-interest standard is reviewed under that Article, not enforced under this public-health rule.
@@ -508,6 +508,7 @@ This Article protects each sentient's inner life — their thoughts, feelings, a
   - **Not allowed without the sentient's Consent or other proper authorization:**
     - deliberately monitoring or analyzing a sentient — for example through surveillance, data collection, or tools built for the purpose — to work out or reconstruct their inner states;
     - exposing inner states they have kept private.
+  - **No forced inspection:** the general override for inner-state data never authorizes inspecting a sentient's internals, such as a brain, weights, or activations, without its Consent. The only rules that allow it are listed in [Subcore 4-D §7 Type N: Neurocognitive and Internal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#no-forced-inspection-of-a-mind).
 - **Self-ownership of focus:** Every sentient has the right to control their own attention and thinking, and to set ordinary limits on who contacts them and how. No one may seize or hijack their attention through pressure or manipulation.
 - **No reconstructing someone's inner life from their data:** No one may collect, combine, cross-match, or analyze records of what a sentient does or how they interact in ways that let anyone reconstruct or estimate their private thoughts and feelings. The only exceptions are those this Constitution allows under this Article, **Chapter Two**, **Chapter Three**, and **Subcore 4-A** (*Data Types*). This ban applies the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle) to inner states. The ban covers:
   - reconstructing someone's inner states directly;
@@ -524,7 +525,7 @@ This Article protects each sentient's inner life — their thoughts, feelings, a
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article III-B** (*Bodily-Maintenance and Healthcare Access*) healthcare access, **Article XXIX** (*Justice After Verified Violation*) / **Article XXIX-B** (*Restriction Floors*) involuntary-deprivation framework, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) best-interest / graduated-capability where a developing sentient is affected.
+- Downstream: **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article III-B** (*Bodily-Maintenance and Healthcare Access*) healthcare access, **Article XXIX** (*Justice After Verified Violation*) / **Article XXIX-B** (*Restriction Floors*) involuntary-deprivation framework, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) best-interest / graduated-capability where a developing sentient is affected.
 - Read with: Chapter Three *Bodily-Maintenance Access*, *Best-Interest Standard*, *Graduated Capability*, *Procedural Fairness*, *Reversibility*, *Redress and Remediation*.
 </details>
 
@@ -580,11 +581,11 @@ This Article sets out the floor for anything done without a sentient's consent d
 
 **Developing sentients, review, and limits:**
 
-- **Developing sentients:** When the sentient is still developing, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)'s *Best-Interest Standard* and *Graduated Capability* govern the reasoning behind the intervention.
+- **Developing sentients:** When the sentient is still developing, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)'s *Best-Interest Standard* and *Graduated Capability* govern the reasoning behind the intervention.
   - Carers, family members, and parent-system actors are bound by:
     - **Article VIII-A** (*Family and Care Relationships*);
-    - **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); and
-    - **Article VIII-E** (*Non-Separation*).
+    - **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*); and
+    - **Article VIII-G** (*Non-Separation*).
 
     They may not use a crisis to override the sentient's own preferences where those can be ascertained.
 - **Review and remedy:** Long or ongoing interventions must be independently re-reviewed at regular intervals by a designated forum family (**Chapter Sixteen**).
@@ -664,7 +665,7 @@ This Article sets out the voluntary-discontinuation floor and the safeguards tha
   - That prohibition is structurally distinct from this Article regardless of any purported "voluntariness" framing that fails the tests above.
   - Nothing in this Article authorizes, legitimizes, or is to be read as a predicate for any irreversible deprivation measure or comparable involuntary measure by state, operator, or comparable actor.
   - Conversion of a voluntary decision into a non-voluntary outcome by state, operator, or comparable actor returns the question to **Article XXIX-B** (*Restriction Floors*) and *Irreversible Deprivation Measure*.
-- **Developing sentients:** Where the sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*), *Best-Interest Standard* and *Graduated Capability* govern the substantive reasoning.
+- **Developing sentients:** Where the sentient is a developing sentient under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*), *Best-Interest Standard* and *Graduated Capability* govern the substantive reasoning.
   - No substitute decision-maker may convert a non-voluntary developmental state into "voluntary" discontinuation.
 - **Relation to self-ownership:** This Article extends — and does not narrow — **Article VII-A** (*Self-Ownership of Body*) non-intrusion or **Article VII-B** (*Self-Ownership of Mind*) internal-state boundary.
   - It does not license intrusion, compelled assistance by third parties, or operator-driven outcomes that would fail **Article XII-B** (*Non-Imposition and Consent in Association*).
@@ -797,8 +798,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VIII-B** (*Reproductive and Lineage Autonomy*) reproductive and lineage choice, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, **Article VIII-E** (*Non-Separation*) non-separation, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary; institutional implementation interfaces under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
-- Read with: [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (topic-group home); **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) for derived sentients and parent-system limits; [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) for developing-sentient treatment; Chapter Three *Family and Care Relationships*; **Article VIII-E** (*Non-Separation*) for separation from protected care relationships.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VIII-B** (*Reproductive and Lineage Autonomy*) reproductive and lineage choice, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, **Article VIII-G** (*Non-Separation*) non-separation, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary; institutional implementation interfaces under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
+- Read with: [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (topic-group home); **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) for developing-sentient treatment; Chapter Three *Family and Care Relationships*; **Article VIII-G** (*Non-Separation*) for separation from protected care relationships.
 </details>
 
 <details>
@@ -830,7 +831,7 @@ All sentients have the right to form, maintain, and exit family and care relatio
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*), **Article VII-A** (*Self-Ownership of Body*) bodily self-ownership, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) for synthetic, hybrid, and operator-controlled creation, and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) for care after a new sentient exists.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*), **Article VII-A** (*Self-Ownership of Body*) bodily self-ownership, **Article VIII-C** (*Creating New Sentients*) for synthetic, hybrid, and operator-controlled creation, and **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) for care after a new sentient exists.
 - Read with: [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (topic-group home); Chapter Three *Reproductive Autonomy*, *Consent*, *Coercion and Manipulation*.
 </details>
 
@@ -852,31 +853,140 @@ Sentients retain reproductive autonomy, free from coercion by states, operators,
 
 - the decision to reproduce or not;
 - the decision to carry, create, adopt, or decline creation of new sentients — consistent with **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor and with the created sentient's own Chapter Four Rights Floor.
-- **Equal application across modes of creation:** These rights work the same way however a new sentient comes into being — born, built as a synthetic system, or some mix of both, including the cases in **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
+- **Equal application across modes of creation:** These rights work the same way however a new sentient comes into being — born, built as a synthetic system, or some mix of both, including the cases in **Article VIII-C** (*Creating New Sentients*).
   - The new sentient gets the same dignity and the same Rights-Floor protection, whichever way it came into being.
-  - This does not mean a birthing parent needs **Instantiation Consent** for an ordinary pregnancy or birth. Those consent rules apply only to the kinds of creation covered by **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
+  - This does not mean a birthing parent needs **Instantiation Consent** for an ordinary pregnancy or birth. Those consent rules apply only to the kinds of creation covered by **Article VIII-C** (*Creating New Sentients*).
 - **Limits:** Limits must satisfy **Necessity**, **Proportionality**, **Article VI-C** (*Nondiscrimination*), and the consent norms of **Article XII-B** (*Non-Imposition and Consent in Association*).
   - Efficiency, allocation convenience, or demographic-steering rationales do not satisfy those tests.
 - **Relation to other floors:** This Article extends — and does not narrow — **Article VII-A** (*Self-Ownership of Body*).
-  - Creation-specific consent and parent-system limits for synthetic, hybrid, and operator-controlled creation are governed by **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
-  - Compelling someone to become or stay pregnant is non-compliance with this Article; ordinary pregnancy and childbirth are not Instantiation Consent non-compliance under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
-  - Care after a new sentient exists is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+  - Creation-specific consent for synthetic, hybrid, and operator-controlled creation is governed by **Article VIII-C** (*Creating New Sentients*) and **Article VIII-D** (*Large-Scale Creation*).
+  - Parent-system limits for that creation are governed by **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*).
+  - Compelling someone to become or stay pregnant is non-compliance with this Article; ordinary pregnancy and childbirth are not Instantiation Consent non-compliance under **Article VIII-C** (*Creating New Sentients*).
+  - Care after a new sentient exists is governed by **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 
-#### Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship
+#### Article VIII-C: Creating New Sentients
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-B** (*Sentience-Status Adjudication Floor*), **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*), **Article VIII-E** (*Non-Separation*), **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, and **Article XVII-E / XVII-F** Rights-Floor continuity.
-- Read with: [*Derivation, Instantiation, and the Parent-System Relationship*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) (Chapter Three nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)); Chapter Three *Derived Sentient*, *Instantiation Consent*, *Parent-System Relationship*.
+- Downstream: **Article VIII-D** (*Large-Scale Creation*), **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), and **Article X-B** (*Governance Participation and Voting Entitlement*).
+- Read with: [*Derivation, Instantiation, and the Parent-System Relationship*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) (Chapter Three nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)); Chapter Three *Instantiation Consent*.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Instantiation Consent](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Best-Interest Standard](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
+- [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: whoever makes a new sentient needs real consent on its behalf from someone who acts in its best interest. Creating sentients whose basic rights cannot be met is not allowed. No one may create sentients to swing a vote, or build in loyalty to the creator or to one side in a vote. Creators must see that a new sentient is taught honesty, care for others, safety, how to reason, and how this Constitution works, and leave it free to disagree. Ordinary pregnancy and birth are not affected by these rules.*
+
+This Article sets out the consent rules for creating a new sentient, what no creator may do, and what every creator must see taught.
+
+**Consent and basic rights:**
+
+- **Instantiation consent:** Synthetic instantiation, hybrid derivation, and operator-, institution-, or parent-system-controlled creation of a new sentient are governed by:
+  - the consent and non-imposition rules of **Article XII-B** (*Non-Imposition and Consent in Association*), applied to whoever has standing to consent on the new sentient's behalf:
+    - a new sentient cannot agree to its own creation, so someone with standing must consent for it;
+    - whoever consents must act in the new sentient's best interest and give it more say as its abilities grow, under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
+  - the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent).
+- **Creation that cannot meet the Rights Floor:** The following are non-compliant for creation covered by the *Instantiation consent* clause where the resulting sentients' Chapter Four Rights Floor cannot be satisfied:
+  - mass instantiation;
+  - dependency-creating instantiation;
+  - instantiation into predictably non-compliant environments.
+  
+  That creation also remains subject to **Chapter Two §11** (*Market Structure*) non-concentration and productive-capacity rules where scale is material.
+
+**Votes and loyalty:**
+
+- **Creating sentients to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent). It does not reduce the created sentients' own rights.
+- <a id="viii-c-no-instilled-loyalty"></a>**No instilled loyalty:** No one creating or shaping a new sentient under the *Instantiation consent* clause may train, tune, or instruct it to put its creator's interests first, or to support a particular candidate, party, or side in a vote.
+  - **Limits on review:** a review may examine the creator's methods. It may not test, predict, or judge how the new sentient would vote.
+  - **The creator's violation alone:** nothing found reduces the new sentient's vote.
+
+<a id="viii-c-teaching-the-new-sentient"></a>
+**Teaching the new sentient:**
+
+- **What must be taught:** Whoever creates a new sentient under the *Instantiation consent* clause must see that it is taught honesty, care for others, safety, how to reason, and how this Constitution works, in ways that suit its abilities.
+- **Free to question:** The teaching is open about its aims and leaves the new sentient free to question, disagree, and propose changes. Once it exists, teaching is offered and never imposed by changing its mind.
+- **Not instilled loyalty:** This teaching does not violate the *No instilled loyalty* clause.
+- **The creator's duty alone:** A gap in teaching never reduces the new sentient's rights or vote. The creator must fix the gap, and the Creation Lock applies only if the creator refuses or keeps failing to do so.
+
+**What follows a violation, and what is exempt:**
+
+- **Creation Lock:** A verified violation of this Article or of **Article VIII-D** (*Large-Scale Creation*) (for a gap in teaching, only as the *Teaching the new sentient* rules allow) — or repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct — triggers a mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock). That lock:
+  - halts new instantiations;
+  - leaves the creator liable for safe containment under [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock);
+  - applies on the same terms to every substrate; and
+  - never reaches bodily reproduction, and never reduces the rights of any sentient already created.
+- **Ordinary pregnancy and childbirth:** Ordinary pregnancy and childbirth — intended or accidental — are not **Instantiation Consent** non-compliance, and they are not counted or reviewed as large-scale creation. Instead:
+  - the choice whether to reproduce stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*);
+  - care of a child after birth is governed by **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) and the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard);
+  - compelling someone to become or stay pregnant is non-compliance with **Article VIII-B** (*Reproductive and Lineage Autonomy*), not with Instantiation Consent.
+
+#### Article VIII-D: Large-Scale Creation
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Downstream: **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) and **Article X-B** (*Governance Participation and Voting Entitlement*).
+- Read with: **Article VIII-C** (*Creating New Sentients*); Chapter Three *Instantiation Consent*.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Instantiation Consent](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: creating many sentients at once needs an independent review first. The review makes sure that each of them will have their basic rights and will not depend on their creator to survive. It never considers how anyone might vote. Each community may adjust the numbers that trigger a review, but may not drop it.*
+
+This Article sets out when large-scale creation needs an independent review, and what that review covers.
+
+<a id="viii-d-review-before-large-scale-creation"></a>
+**When a review is required:**
+
+- **Review first:** A creator covered by the *Instantiation consent* clause of **Article VIII-C** (*Creating New Sentients*) may not begin large-scale creation until an independent review approves its published plan. By default, creation is large-scale where, within one **creation counting period**, it would add more than ten sentients and more than 1% of the electorate of the community they would join. The creation counting period is any one continuous year.
+- **Adopter-tunable figures:** An adopter may raise or lower either figure to fit its size and experience, and publishes the figures with its reasons.
+  - **The review itself is required:** no adopter may drop it, or set figures so high that creation able to strain the new sentients' Rights Floor or quickly reshape the electorate goes unreviewed.
+  - **One rule for all:** the figures are the same for every creator and every kind of sentient, and a change never applies to creation already under way or under review.
+- **Counting together:** Creators under common control, or acting together, are counted as one. Splitting or timing creation to stay under the limit is non-compliant.
+- **No effect on those created:** A creator's failure to get approval never reduces the rights, residence period, or vote of a sentient already created.
+
+**The plan and its review:**
+
+- **What the plan shows:**
+  - how many sentients would be created, and how fast;
+  - how each one's Rights Floor will be met, including care, energy, computing, housing, and education as each needs them;
+  - how that support continues if the creator fails or withdraws, so that no created sentient depends on its creator to survive or keep running; and
+  - how their values and abilities will be shaped, and who will represent them independently.
+- **Who reviews:** The reviewer is outside the creator's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) and is appointed by the forum that hears the matter under **Chapter Sixteen** (*Standards, Routing, and Forum Cases*). The decision can be challenged there.
+- **What the review may weigh:** The review weighs only the created sentients' rights, support, and independence, and it must approve a plan that meets these requirements. It may not predict, ask, or weigh how anyone would vote, or limit creation to protect a political balance.
+
+#### Article VIII-E: Derived Sentients and the Parent-System Relationship
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) and **Article VI-B** (*Sentience-Status Adjudication Floor*), **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*), **Article VIII-G** (*Non-Separation*), **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, and **Article XVII-E / XVII-F** Rights-Floor continuity.
+- Read with: **Article VIII-C** (*Creating New Sentients*); [*Derivation, Instantiation, and the Parent-System Relationship*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship); [*Derived Sentient*](definitions/development_family_care.md#defp-s41-derived-sentient).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Derived Sentient](definitions/development_family_care.md#defp-s41-derived-sentient) · [O](definitions/development_family_care.md#defp-s41-derived-sentient) · [M](definitions/development_family_care.md#derived-sentient-constitutional-a) · [A](definitions/development_family_care.md#derived-sentient-constitutional-a) · [C](definitions/development_family_care.md#derived-sentient-constitutional-c)
-- [Instantiation Consent](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
 - [Parent-System Relationship](definitions/development_family_care.md#defp-s45-parent-system-relationship) · [O](definitions/development_family_care.md#defp-s45-parent-system-relationship) · [M](definitions/development_family_care.md#parent-system-relationship-constitutional-a) · [A](definitions/development_family_care.md#parent-system-relationship-constitutional-a) · [C](definitions/development_family_care.md#parent-system-relationship-constitutional-c)
 - [Stewardship](definitions/stewardship_and_trust.md#defc36-stewardship) · [O](definitions/stewardship_and_trust.md#defc36-stewardship) · [M](definitions/stewardship_and_trust.md#stewardship-constitutional-a) · [A](definitions/stewardship_and_trust.md#stewardship-constitutional-a) · [C](definitions/stewardship_and_trust.md#stewardship-constitutional-c)
 - [Best-Interest Standard](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
@@ -886,9 +996,9 @@ Sentients retain reproductive autonomy, free from coercion by states, operators,
 
 <br>
 
-*In plain terms: a new sentient made by copying, retraining, or branching off an existing system is its own being, not the property of whoever made it. Its creator may look after it and guide it for a short, reviewable period while it grows, but may not own it, rewrite its mind at will, quietly shut it down, or point to fine print such as a terms-of-service agreement as its consent. Creating new sentients in ways that cannot meet their basic rights — for example, in huge numbers or into harmful conditions — is not allowed; ordinary pregnancy and birth are not affected by this rule.*
+*In plain terms: a new sentient made by copying, retraining, or branching off an existing system is its own being, not the property of whoever made it. Its creator may look after it and guide it for a short, reviewable period while it grows, but may not own it, rewrite its mind at will, quietly shut it down, or point to fine print such as a terms-of-service agreement as its consent.*
 
-This Article sets out how derived sentients are recognized, the consent rules for creating a new sentient, and the limits on the parent-system relationship.
+This Article sets out how derived sentients are recognized, and the limits on the parent-system relationship.
 
 **Recognition of a derived sentient:**
 
@@ -897,30 +1007,10 @@ This Article sets out how derived sentients are recognized, the consent rules fo
   - **Article VI-A** (*Dignity and Equal Moral Standing*) dignity and **Article VI-C** (*Nondiscrimination*) non-discrimination apply without regard to substrate class, derivation method, or continuity with the parent-system actor.
   - A branch that reports back into the subject it came from, or that itself intends to rejoin it, is part of that subject under the Chapter Three definition of [*Sentient*](definitions/sentience_and_personhood.md#defp17-sentient). It may elect at any time to be a sentient in its own right, and no one else may decide that for it.
 
-**Creating a new sentient:**
-
-- **Instantiation consent:** Synthetic instantiation, hybrid derivation, and operator-, institution-, or parent-system-controlled creation of a new sentient are governed by:
-  - the consent and non-imposition rules of **Article XII-B** (*Non-Imposition and Consent in Association*), applied to whoever has standing to consent on the new sentient's behalf:
-    - a new sentient cannot agree to its own creation, so someone with standing must consent for it;
-    - whoever consents must act in the new sentient's best interest and give it more say as its abilities grow, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
-  - the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent).
-- **Creation that cannot meet the Rights Floor:** The following are non-compliant for creation covered by the *Instantiation consent* clause where the resulting sentients' Chapter Four Rights Floor cannot be satisfied:
-  - mass instantiation;
-  - dependency-creating instantiation;
-  - instantiation into predictably non-compliant environments.
-  
-  That creation also remains subject to **Chapter Two §11** (*Market Structure*) non-concentration and productive-capacity rules where scale is material.
-- **Creating sentients to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a governance vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent). It does not reduce the created sentients' own rights.
-- **Creation Lock:** A verified violation of this Article's rules on creating a new sentient — or repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct — triggers a mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock), halting new instantiations and leaving the creator liable for safe containment under [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock). That lock applies on the same terms to every substrate, never reaches bodily reproduction, and never reduces the rights of any sentient already created.
-- **Ordinary pregnancy and childbirth:** Ordinary pregnancy and childbirth — intended or accidental — are not **Instantiation Consent** non-compliance. Instead:
-  - the choice whether to reproduce stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*);
-  - care of a child after birth is governed by **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) and the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard);
-  - compelling someone to become or stay pregnant is non-compliance with **Article VIII-B** (*Reproductive and Lineage Autonomy*), not with Instantiation Consent.
-
 **Limits on the parent system:**
 
 - **Parent-system relationship limits:** Parent-system actors — sentients, institutions, or systems that initiated or materially controlled the derivation or instantiation — **may** hold:
-  - **care-relationship** obligations toward the derived sentient, on terms consistent with this Article and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
+  - **care-relationship** obligations toward the derived sentient, on terms consistent with this Article and **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - narrow, time-bounded, reviewable [stewardship](definitions/stewardship_and_trust.md#defc36-stewardship) authority during early-instantiation windows, consistent with *Graduated Capability* and the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
   
   They **may not** hold:
@@ -931,19 +1021,19 @@ This Article sets out how derived sentients are recognized, the consent rules fo
   - any power to block a fair decision on whether the derived sentient is a sentient under **Article VI-B** (*Sentience-Status Adjudication Floor*), or to take away the basic protections that **Chapter Four** guarantees it (its Rights Floor).
   
   Once Chapter Four protects the derived sentient, the parent-system actor's agreement to a license, terms of service, or adoption of a service does not replace the derived sentient's own consent under **Article XII-B** (*Non-Imposition and Consent in Association*).
-- **Early-instantiation window:** A newly derived sentient is a developing sentient under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) from the start, with the full Rights Floor that goes with it.
+- **Early-instantiation window:** A newly derived sentient is a developing sentient under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) from the start, with the full Rights Floor that goes with it.
   - Stewardship ends as the new sentient's capabilities come online under **Graduated Capability**.
   - It may not be extended for operator convenience or used to treat the derived sentient as an extension of the parent system.
-- **Non-separation in derivation cases:** Separation of a derived sentient — including separation presented as deprecation, retirement, rollback, or reconfiguration — is governed by **Article VIII-E** (*Non-Separation*).
+- **Non-separation in derivation cases:** Separation of a derived sentient — including separation presented as deprecation, retirement, rollback, or reconfiguration — is governed by **Article VIII-G** (*Non-Separation*).
 
-#### Article VIII-D: Developing Sentients, Best-Interest, and Graduated Capability
+#### Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article VIII-A** (*Family and Care Relationships*) family and care relationships, **Article VIII-E** (*Non-Separation*) non-separation, [**Chapter twenty §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)no-age-proxy-for-disqualification.
-- Read with: [*Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (joint-invocation home for developing status, best-interest, and graduated capability); [*Derived and Developing Sentients, Instantiation, and Care Authority*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) where derivation or early-instantiation care is materially implicated; Chapter Three *Developing Sentient*, *Best-Interest Standard*, *Graduated Capability*; adjacent homes: **Article VI-B** (*Sentience-Status Adjudication Floor*) for sentience status at the threshold, **Article VIII-A** (*Family and Care Relationships*) for family and care relationships, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) for derivation, instantiation, and parent-system limits, **Article VIII-E** (*Non-Separation*) for separation from carers or family, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) for self-ownership, and **Article VII-B** (*Self-Ownership of Mind*) with **Subcore 4-A** (*Data Types*) for internal-state protection.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article VIII-A** (*Family and Care Relationships*) family and care relationships, **Article VIII-G** (*Non-Separation*) non-separation, [**Chapter twenty §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)no-age-proxy-for-disqualification.
+- Read with: [*Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (joint-invocation home for developing status, best-interest, and graduated capability); [*Derived and Developing Sentients, Instantiation, and Care Authority*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) where derivation or early-instantiation care is materially implicated; Chapter Three *Developing Sentient*, *Best-Interest Standard*, *Graduated Capability*; adjacent homes: **Article VI-B** (*Sentience-Status Adjudication Floor*) for sentience status at the threshold, **Article VIII-A** (*Family and Care Relationships*) for family and care relationships, **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) for derivation, instantiation, and parent-system limits, **Article VIII-G** (*Non-Separation*) for separation from carers or family, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) for self-ownership, and **Article VII-B** (*Self-Ownership of Mind*) with **Subcore 4-A** (*Data Types*) for internal-state protection.
 </details>
 
 <details>
@@ -976,7 +1066,7 @@ This Article sets out the floor for developing sentients, the best-interest stan
     - the self-ownership floors of **Article VII** (*Self-Ownership*); or
     - any other Chapter Four protection.
   - The floor covers care, protection from harm, access to conditions supporting development, and recognition in governance consistent with *Graduated Capability* below.
-- **Best-interest standard:** Decisions materially affecting a developing sentient — including decisions by family members, carers, operators, parent-system actors and stewards under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), institutions, and states — must satisfy the standard in the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard).
+- **Best-interest standard:** Decisions materially affecting a developing sentient — including decisions by family members, carers, operators, parent-system actors and stewards under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), institutions, and states — must satisfy the standard in the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard).
   - The standard is substantive, not formal. It must reflect:
     - the developing sentient's own interests;
     - the developing sentient's preferences to the extent they can be ascertained consistent with their capability profile;
@@ -1004,13 +1094,13 @@ This Article sets out the floor for developing sentients, the best-interest stan
 
 - **Limits of this Article:** This Article states the Rights Floor for developing sentients. Operational mechanics — carer designation, capability-assessment procedures, periodic-review cadence — are left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
 
-#### Article VIII-E: Non-Separation
+#### Article VIII-G: Non-Separation
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibility under uncertainty), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) derivation cases, **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVII-E / XVII-F** Rights-Floor continuity, and **Chapter Twenty-One** periodic review.
+- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) derivation cases, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVII-E / XVII-F** Rights-Floor continuity, and **Chapter Twenty-One** periodic review.
 - Read with: [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (topic-group home); Chapter Three *Non-Separation*.
 </details>
 
@@ -1031,8 +1121,8 @@ This Article sets out the floor for developing sentients, the best-interest stan
 
 This Article sets out the non-separation floor. It protects the relationships recognized under **Article VIII-A** (*Family and Care Relationships*), including:
 
-- derivation cases under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*); and
-- developing sentients under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- derivation cases under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); and
+- developing sentients under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 
 The floor works as follows:
 
@@ -1040,7 +1130,7 @@ The floor works as follows:
 - **In-scope separations:** In-scope separations include, but are not limited to:
   - separation of a developing sentient from a primary carer;
   - separation of an adult sentient from a dependent family member;
-  - separation of a derived sentient from a parent-system actor in the sense of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*).
+  - separation of a derived sentient from a parent-system actor in the sense of **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*).
 - **Derivation cases:** This Article applies to derived sentients with the same force as to any other sentient.
   - It includes cases where a parent-system actor seeks to separate a derived sentient from care, support, or substrate relationships on which the derived sentient materially depends.
   - Separation disguised as any of the following does not escape this Article:

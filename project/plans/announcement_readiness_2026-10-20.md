@@ -2,6 +2,8 @@
 
 **Started:** 2026-10-20. **Target:** a defensible public announcement by 2026-12-31. **State:** preparation; no release decision or adoption. This is an editorial work plan. The numbered core files govern; the [publication spec](../../implementation/PRE_PUBLICATION_SPEC.md) supplies the existing publication criteria. This plan does not waive them.
 
+**Added 2026-12-23:** run the [pre-announcement evaluation](pre_announcement_evaluation_plan_2026-12-23.md) before the announcement, once the custodian says the definitions and subcores are settled.
+
 ## Agreed purpose and division of work
 
 The steward wants a mature, coherent corpus that helps rebuild trust and can be used for real governance. The audience is worldwide; a new community of AI agents is the first practical setting to examine, while the Constitution's scope remains universal. Adoption and influence are objectives whose achievement cannot be promised by a date.

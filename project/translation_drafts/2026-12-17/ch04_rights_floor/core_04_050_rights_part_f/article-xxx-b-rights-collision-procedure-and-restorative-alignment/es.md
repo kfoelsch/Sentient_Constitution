@@ -1,0 +1,23 @@
+
+<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4 -->
+<!-- Source anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment | Source title: Article XXX-B: Rights-Collision Procedure and Restorative Alignment -->
+
+#### Artículo XXX-B: Procedimiento de colisión de derechos y alineación restaurativa
+<details><summary>Trazabilidad</summary>
+- Principios de origen: Capítulo Dos [§12.1.5 Prueba decisoria de colisión de derechos](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Prohibición de la anulación absoluta](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) y [§20 Aplicación integrada](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Leer junto con [Capítulo Doce §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (*Expresión voluntaria de rendición de cuentas pública*) y [Capítulo Catorce §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (*Expresión voluntaria de rendición de cuentas pública (anticonstitucional)*).
+</details>
+<details><summary>Definiciones (O · M · A · C)</summary>
+- [Justicia restaurativa](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s121-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Impugnabilidad](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+</details>
+<br>
+*En términos sencillos: los conflictos de derechos deben resolverse en el Registro Constitucional de Colisiones. Se prefiere la restauración cuando sea adecuada, pero no puede sustituir la protección real. Las reglas de disculpa pública voluntaria se rigen, en general, por el Capítulo Doce §3.3 y, para conductas anticonstitucionales verificadas, por el Capítulo Catorce §7.3.*
+Este Artículo establece el procedimiento de colisión de derechos y el lugar de la alineación restaurativa:
+- **Procedimiento de colisión de derechos:** cuando los conflictos de derechos sean materiales, los foros y órganos de gobierno deben aplicar **Capítulo Dos §12.1.5** (*Prueba decisoria de colisión de derechos*), incluido el [Principio de restricción menos restrictiva, limitada en el tiempo y revisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+  - Los registros deben identificar expresamente: los derechos en tensión; las alternativas rechazadas; el tratamiento de la incertidumbre; la justificación menos restrictiva; los factores que activan revisión o reversión.
+- **Alineación restaurativa:** cuando corresponda, la resolución debe ajustarse a las normas restaurativas y cooperativas (**Artículo XII-B** (*No imposición y consentimiento en la asociación*); **Justicia restaurativa**, **Capítulo Tres**).
+  - Las vías restaurativas no deben desplazar la protección necesaria, la atribución responsable ni la reparación proporcional cuando resulte inadecuado recurrir a ellas por: riesgo continuo; asimetría material de poder; falta de consentimiento de las partes afectadas.
+- **Expresión voluntaria de rendición de cuentas pública:** se rige en general por [Capítulo Doce §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) y, para conductas anticonstitucionales verificadas, por [Capítulo Catorce §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional), con sujeción a las reglas de colisión de derechos y alineación restaurativa de este Artículo.
+

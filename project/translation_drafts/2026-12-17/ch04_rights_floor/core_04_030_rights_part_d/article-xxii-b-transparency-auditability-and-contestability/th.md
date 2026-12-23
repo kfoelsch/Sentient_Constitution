@@ -1,0 +1,41 @@
+<!-- locale: th -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 20d9b8a4b5a77422f066e4b7ded4f0ae1866ae5a3003fd4393213475ede8e128 -->
+<!-- source-title: Article XXII-B: Transparency, Auditability, and Contestability -->
+<!-- source-anchor: #article-xxii-b-transparency-auditability-and-contestability -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### Article XXII-B: ความโปร่งใส ความสามารถในการตรวจสอบ และความสามารถในการโต้แย้ง
+
+<details>
+<summary><strong><span style="color: #2563eb;">การสืบย้อน</span></strong></summary>
+
+- ต้นทาง: หลักการ: บทที่สอง [§5 ความจริง](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 ข้อจำกัดในการเปิดเผยทางญาณวิทยา](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) และ [§20 การประยุกต์ใช้แบบบูรณาการ](core_02.050_governance_incentive_application.md#20-integrated-application)
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
+
+- [ความโปร่งใส](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [ความสามารถในการโต้แย้ง](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+
+</details>
+
+<br>
+
+*กล่าวโดยง่าย: ข้อมูลที่ส่งผลอย่างมีนัยสำคัญต่อการตัดสินใจหรือการพึ่งพาอาศัยต้องเปิดเผยแหล่งที่มา วิธีการ และข้อจำกัด และผู้มีสติรู้สำนึกต้องมีความสามารถจริงในการเปรียบเทียบการตีความทางเลือกและโต้แย้งผลลัพธ์ที่ทำให้เข้าใจผิด*
+
+ผู้มีสติรู้สำนึกทุกคนมีสิทธิเปรียบเทียบการตีความทางเลือกของข้อมูลที่ใช้ร่วมกัน โครงสร้างพื้นฐานความรู้ที่สำคัญต้องรักษาความหลากหลายในการตีความ เพื่อให้แบบจำลอง กรอบแนวคิด และวิธีวิเคราะห์หลายแบบยังคงเข้าถึงได้อย่างมีความหมาย
+
+- **ความโปร่งใสและที่มาของข้อมูล:** ก่อนเผยแพร่หรือก่อนที่สถาบันจะอาศัยข้อมูลซึ่งมี [ผลกระทบที่มีสาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) ต้องจัดทำเอกสารบันทึกสิ่งต่อไปนี้:
+  - แหล่งข้อมูลที่มีสาระสำคัญ;
+  - วิธีการ;
+  - ขอบเขต;
+  - ข้อจำกัด;
+  - ความไม่แน่นอน;
+  - บริบทที่เกี่ยวข้องกับการตีความหรือการตรวจสอบยืนยัน
+
+  ต้องจัดระเบียบและนำเสนอแหล่งข้อมูลในลักษณะที่ทำให้ผู้อ่านทราบได้ว่าแหล่งข้อมูลมาจากที่ใด ภายใต้สภาพแวดล้อมใด เมื่อใด และรวบรวมหรือจัดทำด้วยวิธีใด เมื่อรายละเอียดเหล่านั้นมีความสำคัญต่อการทำความเข้าใจหรือการตรวจสอบข้อกล่าวอ้าง
+- **ความสามารถในการตรวจสอบ การตรวจสอบยืนยัน และการโต้แย้ง:** การตีความ การจัดอันดับ การตรวจสอบยืนยัน หรือการรายงานที่มีการอาศัยอย่างมีสาระสำคัญต้องใช้วิธีการที่โปร่งใสและตรวจสอบยืนยันได้โดยอิสระ โดยได้สัดส่วนกับระดับความเสี่ยง
+  - ผู้ได้รับผลกระทบต้องยังมีความสามารถในทางปฏิบัติที่จะเปรียบเทียบ โต้แย้ง และขอให้แก้ไขผลลัพธ์ที่ทำให้เข้าใจผิด ไม่ครบถ้วน หรือไม่มีหลักฐานรองรับอย่างมีสาระสำคัญ

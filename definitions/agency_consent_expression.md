@@ -71,7 +71,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - [Consent](agency_consent_expression.md#defp-s12-consent) as a specific decision-event — Consent uses agency; it is not Freedom (Bounded Agency) itself.
 <a id="freedom-bounded-agency-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether agency is real in practice — including workable exit — not only formally declared.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether agency is real in practice — including workable exit — not only formally declared.
 
     **Primary assessment:** Assess:
     - substantive agency;
@@ -116,7 +116,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
   - **Out of scope:** ordinary avoidable advertising, ordinary disagreement, or voluntary persuasion that does not coerce or trap attention.
 <a id="non-imposition-cooperative-interaction-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether contact, messaging, or attention-capture is coercive or trapping — or whether exit and avoidance remain workable.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether contact, messaging, or attention-capture is coercive or trapping — or whether exit and avoidance remain workable.
 
     **Primary assessment:** Weigh persistence, intensity, power asymmetry, and [Feasibility](harm_and_proportionality.md#defa-i3-feasibility) of avoidance or exit. Align with [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), [Harm](harm_and_proportionality.md#defa15-harm), and [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). For attention and interruption, weigh:
     - dependency;
@@ -196,7 +196,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
   - **Out of scope:** ordinary persuasion, fair bargaining, or disclosed incentives that do not impair real choice.
 <a id="coercion-and-manipulation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether choice remains informed and voluntary — not whether pressure or deception was dressed up as persuasion.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether choice remains informed and voluntary — not whether pressure or deception was dressed up as persuasion.
 
     **Primary assessment:**
     - **Look at patterns, not just single acts:** include conduct that is repeated, used at scale, or used deliberately as a strategy.
@@ -265,7 +265,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - unrelated commercial terms outside the specific decision at issue.
 <a id="consent-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether agreement is informed and voluntary in substance — not whether a form was clicked.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether agreement is informed and voluntary in substance — not whether a form was clicked.
 
     **Primary assessment:** Distinguish formal acceptance from substantive understanding. Assess:
     - asymmetry;
@@ -339,7 +339,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - non-sexual commercial-service consent.
 <a id="consent-sexual-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether sexual consent is affirmative, specific, capacity-present, informed, voluntary, and revocable for the act and context — not whether a broader relationship, payment, or terms document exists.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether sexual consent is affirmative, specific, capacity-present, informed, voluntary, and revocable for the act and context — not whether a broader relationship, payment, or terms document exists.
 
     **Primary assessment:** Assess capacity, voluntariness, specificity, revocation, and the surrounding conditions. Give heightened weight to:
     - coercion;
@@ -410,7 +410,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - [Consent](agency_consent_expression.md#defp-s12-consent) as a specific decision-event — Consent uses agency; it is not Meaningful Agency itself.
 <a id="meaningful-agency-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* and [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use them here to ask whether agency is real in practice for decisions with material consequences — not whether a choice menu exists on paper.
+  - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* and [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use them here to ask whether agency is real in practice for decisions with material consequences — not whether a choice menu exists on paper.
 
     **Primary assessment:** Measure real ability, not menu length. For decisions with material consequences, assess whether:
     - information is accurate and complete;
@@ -533,7 +533,7 @@ See **Anti-Segmentation Principle**.
     - learning that does not apply to real-world problems sentients actually face.
 <a id="educational-agency-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether access builds real contestable capability that applies to real-world problems — not only enrollment or credentials.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether access builds real contestable capability that applies to real-world problems — not only enrollment or credentials.
 
     **Primary assessment:** Under **Article IV** (*Right to Sentient-Centered Education*), check whether learning actually builds usable skill — not just a credential. Look at:
     - whether what is taught applies to real-world problems sentients actually face;
@@ -647,7 +647,7 @@ See **Anti-Segmentation Principle**.
     those are not protected expression under this home.
 <a id="expression-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether, in practice, sentients can still speak and be heard — or whether any of the following shut that down without a real, narrowly tailored reason:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether, in practice, sentients can still speak and be heard — or whether any of the following shut that down without a real, narrowly tailored reason:
     - bans or other restrictions;
     - pressure that makes sentients stay quiet; or
     - targeting of particular viewpoints.
@@ -723,7 +723,7 @@ See **Anti-Segmentation Principle**.
     - expression that is only offensive, unpopular, or uncomfortable without falling into one of the three categories, which is ordinary [Expression](agency_consent_expression.md#defp42-expression) and does not trigger hard-content audience routing.
 <a id="hard-content-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Here, ask whether sentients with capacity can still make, share, and receive hard content, and whether protections for developing and other vulnerable audiences use the lightest controls that work.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Here, ask whether sentients with capacity can still make, share, and receive hard content, and whether protections for developing and other vulnerable audiences use the lightest controls that work.
 
     **Primary assessment:**
     - Decide whether the material is hard content: expression among sentients with capacity that falls into at least one of the three categories.
@@ -793,7 +793,7 @@ See **Anti-Segmentation Principle**.
     - collective stakeholder weight in someone else's governance.
 <a id="self-determination-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether, in practice, affected sentients can still:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether, in practice, affected sentients can still:
     - understand their options and refuse;
     - take a fair part in decisions that affect them; and
     - get a real review when something goes wrong —
@@ -858,7 +858,7 @@ See **Anti-Segmentation Principle**.
     - ordinary preference change from lived experience; or
     - disclosed mild nudges that do not capture or rewrite internal states.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether preference-formation stays coherent and free from:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether preference-formation stays coherent and free from:
     - covert manipulation;
     - unauthorized internal-state shaping; or
     - design that exploits cognitive vulnerabilities.

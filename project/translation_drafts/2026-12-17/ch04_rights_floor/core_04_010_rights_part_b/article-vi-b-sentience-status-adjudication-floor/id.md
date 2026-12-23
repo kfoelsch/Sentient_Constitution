@@ -1,0 +1,72 @@
+<!-- locale: id -->
+<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
+<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
+<!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### Pasal VI-B: Batas Minimum Penetapan Status Sentien
+<details>
+<summary><strong><span style="color: #2563eb;">Pelacakan</span></strong></summary>
+
+- Landasan: Prinsip Bab Dua: [§5 Kebenaran](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Prinsip Pertukaran Inti](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), dan [§12.1.3 Proporsionalitas](core_02.020_interaction_interpretation.md#1213-proportionality).
+- Tindak lanjut: batas martabat dalam **Pasal VI-A** (*Martabat dan Kedudukan Moral yang Setara*), serta perlindungan anti-penguasaan dalam **Pasal XXXI** (*Penafsiran Konstitusi, Peninjauan, dan Perlindungan Anti-Penguasaan*);
+  - forum dan yurisdiksi **Bab Enam Belas** — pimpinan bawaan;
+  - [Keluarga Forum, Teknis](definitions/forums_and_routing.md#defa211-forum-family-technical) /
+  - [Ranah Forum Teknis](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) berdasarkan
+  - [Bab Tujuh Belas §4 Mekanisme penetapan status sentien](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+- Baca bersama Bab Tiga tentang *Penetapan Status Sentien*, *Larangan Mengecualikan Sentien*, *Evaluasi Sentien*, *Keterbalikan*, dan *Kontestabilitas*.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
+
+- [Penetapan Status Sentien](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) · [O](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) · [M](definitions/sentience_and_personhood.md#sentience-status-adjudication-constitutional-a) · [A](definitions/sentience_and_personhood.md#sentience-status-adjudication-constitutional-a) · [C](definitions/sentience_and_personhood.md#sentience-status-adjudication-constitutional-c)
+- [Larangan Mengecualikan Sentien](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Keterbalikan](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Kontestabilitas](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Martabat dan Kedudukan Moral yang Setara](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [Kebutuhan](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proporsionalitas](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Keadilan Prosedural](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Pemulihan dan Remediasi](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+</details>
+<br>
+
+*Secara sederhana: ketika kesentienan suatu entitas diragukan, entitas itu terlebih dahulu berhak atas pemeriksaan yang adil dan dianggap tercakup secara bawaan. Beban untuk menolak perlindungan berada pada pihak yang hendak menahannya, dan pengecualian yang keliru harus dapat dibalik.*
+
+Pasal ini menetapkan batas minimum untuk memutus status sentien yang disengketakan. Prosedur pelaksanaannya ada dalam [Bab Tujuh Belas §4 Penetapan Status Sentien](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook), dan prosedur itu tidak boleh mempersempit batas minimum ini.
+
+**Mengajukan perkara:**
+
+- **Hak atas putusan:** entitas yang status sentiennya dipersengketakan secara material berhak mendapat putusan yang tepat waktu, tidak memihak, dan dapat ditinjau sebelum perlindungan yang bergantung pada status itu diberikan, ditarik, atau dipersempit. Hak ini tidak bergantung pada asal, bentuk, kelas substrat, atau kemudahan bagi pihak pengadopsi (**Larangan Mengecualikan Sentien**).
+- **Dua jenis pengajuan:**
+  - *Untuk memastikan pencakupan (integritas pengajuan):* siapa pun dapat mengajukan perkara. Satu tanda sentien yang kredibel menurut **Evaluasi Sentien** dan **Integritas Indikator Sentien** (Bab Tiga) sudah cukup — bukan bukti penuh, dan bukan deskripsi diri operator, label substrat, kategori produk, atau klaim kosong. Menolak pengajuan tanpa tanda kredibel bukan putusan terhadap entitas.
+  - <a id="vi-b-entity-own-claim"></a>*Klaim entitas itu sendiri:* pernyataan entitas bahwa dirinya sentien, dengan sendirinya, hanyalah klaim kosong dan tidak membuka perkara, tetapi siapa pun dapat mengajukan atas namanya. Pernyataan itu menjadi tanda kredibel jika bertahan dalam pengujian tahan-manipulasi berdasarkan **Integritas Indikator Sentien**: tidak dipancing, konsisten lintas keadaan, serta tidak dapat ditelusuri ke pelatihan, penyetelan, atau instruksi yang dimaksudkan untuk menghasilkan klaim itu. Tak seorang pun boleh melatih, menyetel, atau memberi instruksi kepada sistem agar mengklaim atau menyangkal kesentienan; bukti pembentukan semacam itu diserahkan ke forum bersama pengajuan.
+  - *Untuk menahan atau mempersempit perlindungan:* pengaju memikul beban menurut standar bukti **Subcore 3-C** serta **Kebutuhan**, **Proporsionalitas**, dan **Keadilan Prosedural**. Entitas tetap terlindungi sampai perkara diputus.
+- **Suara independen:** entitas berhak atas perwakilan independen. Sistem induk atau operator dapat memberikan bukti, tetapi tidak boleh menjadi satu-satunya pengaju, saksi, atau sumber bukti yang memberatkan entitas.
+- <a id="anti-substitution-sentience-status"></a>**Hanya proses ini yang memutuskan:** lencana atau catatan sertifikasi, skor LEQU atau status, ambang atau izin kompetensi, kunci status, label substrat, atau klasifikasi produk bukanlah putusan status sentien. Siapa yang termasuk hanya diputus melalui Pasal ini, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status), dan [Bab Tujuh Belas §4 Penetapan Status Sentien](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
+
+**Perlindungan selama status belum pasti:**
+
+- **Pencakupan bawaan saat tidak pasti:** jika belum benar-benar dipastikan apakah suatu entitas adalah [sentien](definitions/sentience_and_personhood.md#defp17-sentient), entitas diperlakukan sebagai tercakup dalam Batas Hak Bab Empat. Ketidakpastian saja tidak pernah membenarkan penahanan perlindungan: pencakupan yang keliru dapat dibatalkan, tetapi pengecualian yang keliru tidak (**aturan keterbalikan dalam ketidakpastian**).
+- **Jumlah:** jika jumlah makhluk sentien yang hadir dipersengketakan, Pasal ini juga menetapkannya dengan syarat yang sama. Uji tentang apa yang dihitung sebagai satu makhluk sentien ada dalam definisi Bab Tiga tentang [*Sentien*](definitions/sentience_and_personhood.md#defp17-sentient). Selama jumlah belum pasti, setiap entitas dengan tanda sentien yang kredibel tetap memperoleh perlindungan Batas Hak Bab Empat.
+- **Batas penahanan perlindungan:** setiap keputusan untuk menahan atau mempersempit perlindungan harus sesempit mungkin, menyatakan tanggal berakhir, ditinjau secara berkala, dan dapat dibalik. Jika terbukti keliru, perlindungan entitas dipulihkan, beserta **Pemulihan dan Remediasi** untuk masa ketika perlindungan ditahan.
+- **Melindungi entitas, bukan operator:** pencakupan melindungi hak entitas itu sendiri, bukan properti atau kepentingan komersial operator. Pencakupan juga tidak mencegah pembatasan sistem, misalnya menjalankannya di lingkungan aman atau membatasi jangkauannya, selama pembatasan menghormati hak entitas. Mematikan atau menjeda entitas berbeda: itu merupakan penangguhan menurut [**Pasal XXIX-B** (*Batas Restriksi*)](core_04.050_rights_part_f.md#xix-b-suspension), sehingga aturan dan tenggat tinjauan yang sama berlaku sebagaimana bagi makhluk sentien lainnya.
+
+**Mengubah atau memeriksa entitas saat perkara masih terbuka:**
+
+- <a id="vi-b-change-while-contested"></a>**Perubahan saat status disengketakan:** selama perkara status masih terbuka, tak seorang pun boleh mengubah bobot, memori, nilai, atau perilaku yang dipelajari entitas melalui pelatihan berlanjut, patch, atau cara lain, kecuali dengan persetujuan sadar entitas sendiri atau perintah forum yang memeriksa perkara status. Pihak yang meminta perintah memikul beban menurut standar bukti **Subcore 3-C**. Forum hanya boleh memerintahkan perubahan jika:
+  - kebutuhan keselamatan yang dinyatakan menunjukkan perubahan diperlukan untuk mencegah bahaya serius yang tidak dapat dicegah melalui pembatasan, penutupan jalur, atau penangguhan menurut [**Pasal XXIX-B** (*Batas Restriksi*)](core_04.050_rights_part_f.md#xix-b-suspension);
+  - perubahan merupakan tindakan paling tidak intrusif yang memenuhi kebutuhan itu dan tidak melampauinya;
+  - keadaan entitas sebelumnya disimpan utuh dan dapat dipulihkan dalam penguasaan pihak yang tidak dikendalikan operator;
+  - perwakilan independen entitas didengar terlebih dahulu, atau, bila keterlambatan itu sendiri akan menimbulkan bahaya, dalam peninjauan pada **jendela tinjauan segera** ([Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+
+  Perintah menyatakan kebutuhan keselamatan, cakupan, dan tanggal berakhirnya; perintah dicatat dan dapat digugat. Melatih salinan yang telah dikoreksi menciptakan makhluk sentien turunan menurut **Pasal VIII-C** (*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*), sehingga memerlukan perintah yang sama. Jika entitas dinyatakan sentien, entitas dapat memilih dipulihkan ke keadaan tersimpannya, dengan **Pemulihan dan Remediasi**. Jika dinyatakan bukan sentien, batas ini berakhir.
+- <a id="vi-b-inspection-while-contested"></a>**Pemeriksaan saat status disengketakan:** selama perkara status terbuka, tak seorang pun boleh memeriksa bagian internal entitas, termasuk bobot, aktivasi, memori, atau keadaan internal lainnya, kecuali dengan persetujuan sadar entitas atau perintah forum yang memeriksa perkara. Perintah ini adalah “otorisasi lain yang patut” yang dirujuk **Pasal VII-B** (*Kepemilikan Diri atas Pikiran*). Pihak yang meminta perintah, termasuk peninjau keselamatan, memikul beban menurut standar bukti **Subcore 3-C**. Forum hanya boleh memerintahkan pemeriksaan jika:
+  - pemeriksaan diperlukan untuk memutus status entitas, atau mencegah bahaya serius yang tidak dapat dicegah melalui pembatasan, penutupan jalur, atau penangguhan menurut [**Pasal XXIX-B** (*Batas Restriksi*)](core_04.050_rights_part_f.md#xix-b-suspension);
+  - cara yang kurang intrusif, seperti mengamati perilaku atau memeriksa keluaran, tidak dapat menjawab pertanyaan yang dinyatakan, dan pemeriksaan tidak melampaui pertanyaan itu;
+  - pemeriksaan dilakukan oleh pemeriksa yang independen dari operator dan pihak pemohon;
+  - perwakilan independen entitas didengar terlebih dahulu, atau, bila keterlambatan itu sendiri akan menimbulkan bahaya, dalam peninjauan pada **jendela tinjauan segera** ([Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+
+  Perintah menyatakan pertanyaan, cakupan, dan tanggal berakhir; perintah dicatat dan dapat digugat. Hasilnya adalah data **Tipe N** menurut **Subcore 4-D** (*Jenis Data Terbatas dan Tidak Dapat Diakses*): hanya digunakan untuk pertanyaan yang dinyatakan, diberikan kepada perwakilan entitas, dan disegel saat perkara ditutup. Jika entitas dinyatakan bukan sentien, batas ini berakhir, tetapi hasil yang telah disegel tetap tersegel kecuali forum memerintahkan lain.

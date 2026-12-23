@@ -1,0 +1,36 @@
+<!-- Locale: fa; source-file-sha256: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e; canonical-section-sha256: 25c31796f4837927f8d339d806b3dccf6b333ebf51e22778924781486693404f; source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability; source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability; translation-status: AI-assisted, unreviewed. -->
+
+#### مادهٔ IV-C: یادگیری مادام‌العمر و سازگارشونده و امکان اعتراض
+<details>
+<summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
+
+- مبانی: اصول: فصل دو [§5 حقیقت](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)، [فصل دو §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)، و [§17 حکمرانی تحت انضباط سرپرستی](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
+
+- [عاملیت آموزشی](definitions/agency_consent_expression.md#defp41-educational-agency) · [O](definitions/agency_consent_expression.md#defp41-educational-agency) · [M](definitions/agency_consent_expression.md#educational-agency-a) · [A](definitions/agency_consent_expression.md#educational-agency-a) · [C](definitions/agency_consent_expression.md#educational-agency-c)
+- [امکان اعتراض](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [عاملیت معنادار](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [اجبار و دستکاری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+
+</details>
+
+<br>
+
+*به زبان ساده: وقتی جهان و ابزارها تغییر می‌کنند، حس‌مندان بی‌سروصدا از رده خارج نمی‌شوند؛ راه‌های منصفانه‌ای برای بازآموزی در اختیارشان قرار می‌گیرد.*
+
+این ماده حداقل‌های یادگیری مادام‌العمر و شفافیت و امکان اعتراض در سامانه‌های یادگیری را تعیین می‌کند:
+
+- **یادگیری مادام‌العمر و سازگارشونده:** هرگاه تحول سامانه به‌طور اساسی صلاحیت‌های لازم را تغییر دهد، باید فرصت‌های عملی و به‌طور معقول در دسترس برای موارد زیر در اختیار حس‌مندان باشد:
+  - آموزش مستمر؛
+  - بازآموزی؛
+  - پشتیبانی در دورهٔ گذار.
+
+  این فرصت‌ها باید مانع از آن شوند که منسوخ‌شدن تحمیلی یا قفل‌شدن در یک مسیر، عاملیت را از میان ببرد. همچنین باید مسیرهای عادلانهٔ پرورش سرپرستی را دربرگیرند که به مسئولیت‌های سرپرستیِ مرتبط با قانون اساسی، طبق **فصل بیست، بخش 7** — *نقش‌های مجاز، پرورش صلاحیت و مشارکت* — راه می‌برند.
+- **شفافیت و امکان اعتراض در سامانه‌های یادگیری:** هرگاه مدرسه، سکو یا سامانهٔ آموزشی بتواند به‌طور اساسی بر آیندهٔ یک حس‌مند اثر بگذارد — از راه نمره‌ها، رتبه‌بندی‌ها، پیشنهادها یا تخصیص جایگاه — حس‌مندان باید بتوانند ببینند این تصمیم‌ها چگونه گرفته می‌شوند، درخواست بررسی آن‌ها را بدهند و اگر نادرست‌اند به آن‌ها اعتراض کنند.
+
+  این سامانه‌ها نمی‌توانند پشت قواعد محرمانه‌ای پنهان شوند که قابل بررسی نیستند. همچنین نمی‌توانند حس‌مندان را برای انتخاب‌هایی که آزادانه برنمی‌گزینند تحت فشار بگذارند یا فریب دهند.

@@ -1,0 +1,45 @@
+<!-- locale: pt -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 -->
+<!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
+<!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### Article XXVIII-D: Revisibilidade processual das restrições a vias condicionadas
+<details>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
+
+- Princípios a montante: [Capítulo Dois §7 Liberdade](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) e [Capítulo Dois §12.1.5 Princípio da Restrição Menos Restritiva, Limitada no Tempo e Revisável](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Desdobramentos: [Capítulo Onze §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Critérios de Competência e Autorizações*); [Capítulo Dezessete §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Proteção Interina*).
+- Ler em conjunto com: [Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Fóruns Permanentes e Supervisão dos Registros*); [Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribuição, Critérios de Competência e Elegibilidade para Vias Condicionadas*); [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violações e Bloqueios de Status*); **Article XXIX-B** (*Limites Mínimos das Restrições*).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
+
+- [Equidade Processual](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Bloqueio de Status](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
+- [Retenção Interina](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
+
+</details>
+
+<br>
+
+*Em termos simples: bloqueios de status só decorrem de violações verificadas. Sempre que o acesso a uma via condicionada for restringido, limitado por razões de capacidade ou temporariamente suspenso enquanto um caso estiver em aberto, você recebe motivos claros, um prazo quando viável, um meio real de contestar e reverter a decisão, e limites que não excedem o necessário para a segurança ou um processo justo.*
+
+Restrições de status (bloqueios de status) só decorrem de violações verificadas. Sempre que o acesso a uma via condicionada for materialmente restringido, limitado ou temporariamente suspenso — por uma violação verificada, uma alteração de capacidade sem caráter disciplinar ou uma retenção protetiva interina — aplicam-se estas regras de revisão:
+
+- **Bloqueio de status após violação verificada:** um [bloqueio de status](definitions/standing.md#defa311-standing-lock) após a constatação verificada de uma violação ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violações e Bloqueios de Status*));
+- **Alteração de capacidade sem caráter disciplinar:** uma autorização de competência limitada ou retirada após reprovação em novo teste ou alteração verificada da capacidade relevante para a função, sem qualquer conduta indevida ([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribuição, Critérios de Competência e Elegibilidade para Vias Condicionadas*); [Capítulo Onze §3.2 Critérios de Competência e Autorizações](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
+- **Proteção interina temporária:** limites protetivos temporários enquanto o caso ainda está aberto e nada foi verificado ([Capítulo Dezessete §4 Proteção Interina](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); para o uso de uma via condicionada por um ser senciente identificado, isso significa uma [Retenção Interina](definitions/accountability_and_redress.md#defa-s113-interim-hold) nos termos de [Capítulo Dezessete §4 Retenção Interina na Via de um Ser Senciente Identificado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+
+Em cada caso, o sistema deve aplicar o [**Princípio da Restrição Menos Restritiva, Limitada no Tempo e Revisável**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) e deve:
+
+- explicar **por quê** em termos claros;
+- estabelecer um **prazo** para a restrição quando isso for viável segundo **Article XXIX-B** (*Limites Mínimos das Restrições*);
+- oferecer um **caminho funcional** para contestar a decisão, obter sua revisão, corrigir o que estiver errado e pedir nova análise.
+
+Enquanto uma contestação estiver pendente, qualquer limite temporário deve permanecer apenas tão amplo — e apenas tão difícil de reverter — quanto a segurança, a integridade ou o processo justo realmente exigirem.
+
+<a id="article-xxi-c-good-standing-responsibility-and-continuous-audit"></a>
+<a id="article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"></a>

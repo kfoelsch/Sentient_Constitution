@@ -34,7 +34,7 @@ Subcore 20-C is the constitutional owner of the **full rules of governance-votin
   - [§5 No Age Disqualification](#5-no-age-disqualification): the bar on age rules;
   - [§6 Joining the Electorate](#6-joining-the-electorate): how a sentient joins the electorate, including how the residence period is counted;
 - **Equality and restoration:**
-  - [§7 Political-Equality Floor](#7-political-equality-floor): equal weight in foundational choice; and
+  - [§7 Political-Equality Floor](#7-political-equality-floor): equal weight in foundational choice, and the second vote after fast growth; and
   - [§8 Durable Political-Voice Floor and Restoration](#8-durable-political-voice-floor-and-restoration): withholding and restoring durable political voice after a final designation of anti-constitutional misconduct.
 
 *In plain terms: Chapter Twenty says who gets a vote and that no one can be silenced for good. This file gives the exact counting rules and the exact steps for getting a vote back.*
@@ -55,6 +55,8 @@ Subcore 20-C is the constitutional owner of the **full rules of governance-votin
 *In plain terms: if each adopter could count residence differently, or set its own terms for restoring a vote, the electorate could be shaped by whoever writes the rules.*
 
 Who may vote decides who governs. If adopters could each choose when residence starts, which questions count as foundational, or what it takes to restore a withheld vote, an incumbent could shape the electorate to keep power, and a sentient could be enfranchised in one community and shut out in the next on the same facts. One set of rules for every adopter keeps the electorate from being drawn by those it elects.
+
+The one part an adopter may tune is the [§7.2 Second Vote after Fast Growth (Adopter-Tunable)](#72-second-vote-after-fast-growth-adopter-tunable), which changes no one's entitlement or the weight of any vote.
 
 **Grounded in:**
 
@@ -178,7 +180,15 @@ A sentient joins the electorate on the same terms as every other sentient:
 
 <br>
 
-*In plain terms: on the questions of who governs and how, every voice counts the same. Weighting by impact is only for decisions inside a system that has already been authorized.*
+*In plain terms: on the questions of who governs and how, every voice counts the same. Weighting by impact is only for decisions inside a system that has already been authorized. If the electorate has just grown very fast, the default is that a lasting change to how the community is governed must pass twice, with a one-year confirmation period between, and every vote is equal both times. Each community may adjust that default or not use it.*
+
+This section has two parts:
+
+- [§7.1 Equal Weight in Foundational Choice](#71-equal-weight-in-foundational-choice); and
+- [§7.2 Second Vote after Fast Growth (Adopter-Tunable)](#72-second-vote-after-fast-growth-adopter-tunable).
+
+<a id="71-equal-weight-in-foundational-choice"></a>
+#### 7.1 Equal Weight in Foundational Choice
 
 **Foundational Constitutional Choice** (Chapter Three) covers decisions about who holds governing authority, what the legitimacy mechanism is, and that authority's scope and durable terms. Those questions are governed by a **political-equality floor**: within the community entitled to participate, each sentient has equal participation weight.
 
@@ -191,6 +201,33 @@ The floor applies as follows:
   - substrate class; and
   - lineage.
 - Cross-reference: Chapter Four, **Article X-B** (*Governance Participation and Voting Entitlement*).
+
+<a id="72-second-vote-after-fast-growth-adopter-tunable"></a>
+#### 7.2 Second Vote after Fast Growth (Adopter-Tunable)
+
+By default, when the electorate has grown very fast, a lasting change to how a community is governed needs the same equal vote twice. How well this works is not yet known, so each adopter may tune it to its own experience.
+
+**When a second vote is needed:**
+
+- **Fast growth:** by default, the electorate grew by more than 10%, and by more than one hundred sentients, over the year before the roll closed. Growth is counted net and from every cause alike.
+- **Which votes:** a **Foundational Constitutional Choice** that would change the legitimacy mechanism, or the reach or lasting terms of governing authority. The rule never applies to:
+  - choosing, recalling, or removing those who hold office;
+  - ending or limiting authority that is failing, captured, or a threat to the Rights Floor;
+  - a change that restores a protection of the Rights Floor; and
+  - the first adoption of this Constitution.
+
+**How the second vote works:**
+
+- **Same question, same rules:** if the change passes, the same question is put again at the end of the **confirmation period**, which is one year by default, under the same voting rules and threshold. Everyone on the roll at that time votes, and every vote counts the same. The change takes effect only if it passes again.
+- **In the meantime:** the existing lawful arrangement continues. The confirmation period extends no one's term of office and delays no other vote.
+- **Only once:** growth between the two votes does not call for a third. If the second vote fails, the question may be proposed again.
+
+**What an adopter may tune:**
+
+- **The settings:** an adopter may raise or lower either growth figure, shorten the confirmation period, or choose not to use a second vote at all. It may not lengthen the confirmation period past the default, or widen the rule to the votes that never need a second one.
+- **How it decides:** the adopter publishes its settings and its reasons. The defaults apply until it does. After adoption, a change to the settings is itself decided by equal vote under [§7.1 Equal Weight in Foundational Choice](#71-equal-weight-in-foundational-choice).
+- **No tuning for one vote:** a change applies only to questions proposed after it takes effect.
+- **Equal weight is not tunable:** no setting may make a vote count for less, change the residence period, or treat growth differently by its cause or by the kind of sentient.
 
 <a id="8-durable-political-voice-floor-and-restoration"></a>
 

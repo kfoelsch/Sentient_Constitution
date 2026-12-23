@@ -99,7 +99,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:** ordinary identity or credential use that does not link to, infer, or reconstruct Type N internal states.
 <a id="identity-data-protection-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
 
     **Primary assessment:** Check whether identity-linked records, credentials, or attribution chains are used to infer, score, or reconstruct protected internal states, and whether any such linkage rests on explicit consent or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
   - **Secondary measure:** [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures that can defeat the restricted-linkage ban even when nominal domain separation exists.
@@ -138,7 +138,7 @@ See **Anti-Segmentation Principle**.
   - **Not out of scope:** a fact tied to an identified sentient, such as an address, a phone number, or a purchase, stays in scope when it is publicly listed or came from a public record, a directory, or an earlier publication. Public availability does not take it out of the personal, relational, or metadata domains.
 <a id="privacy-informational-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
 
     **Primary assessment:** Evaluate the complete information lifecycle, including:
     - collection;
@@ -189,7 +189,7 @@ See **Anti-Segmentation Principle**.
     - voluntary self-expression without compelled extraction.
 <a id="protected-internal-state-boundary-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
 
     **Primary assessment:** Count anything that effectively reads or rebuilds protected inner states — even when it never records them directly — including:
     - inferring thoughts, feelings, or motives from behavior;
@@ -234,7 +234,7 @@ See **Anti-Segmentation Principle**.
       - anonymous sales totals.
 <a id="surveillance-boundary-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
 
     **Primary assessment:** Consider:
     - scope;
@@ -312,7 +312,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:** ordinary operational aggregates, such as anonymous traffic or sales totals, that are not traced to specific sentients and cannot reasonably be used to re-identify or reconstruct anything protected.
 <a id="derived-information-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether information built from other information is handled at the level of what it reveals.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether information built from other information is handled at the level of what it reveals.
 
     **Primary assessment:** For each derivation that is material under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), check:
     - what the output reveals, reconstructs, approximates, or enables, taken together with other information reasonably available to the holder and recipients;
@@ -419,7 +419,7 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:** a private inbox, personal notes, or an isolated device that is not the shared information environment others depend on.
 <a id="info-sphere-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the shared information environment still supports plural, contestable access to survival- and rights-relevant understanding.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the shared information environment still supports plural, contestable access to survival- and rights-relevant understanding.
 
     **Primary assessment:** Treat info-sphere effects as systemic where propagation, concentration, dependency, or single-point mediation is material. Assess alignment with [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Transparency](transparency_and_audit.md#defo17-transparency), and [Contestability](accountability_and_redress.md#defa-s17-contestability).
 <a id="info-sphere-c"></a>

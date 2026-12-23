@@ -80,7 +80,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - Not narrowed here: domains owned elsewhere — especially educational accessibility under [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*).
 <a id="accessibility-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether affected sentients can actually take part — not whether a default interface or a paper accommodation merely exists.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether affected sentients can actually take part — not whether a default interface or a paper accommodation merely exists.
 
     **Primary assessment:** Judge real participation effect, not checkbox compliance. Look for:
     - "general access" patterns that lean on defaults without producing real participation capacity;
@@ -133,7 +133,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
 <a id="constitutional-community-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether membership is being read honestly — not narrowed to shut out sentients this Constitution governs.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether membership is being read honestly — not narrowed to shut out sentients this Constitution governs.
 
     **Primary assessment:** Do not interpret membership in ways that violate [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) or [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
 <a id="constitutional-community-c"></a>
@@ -178,7 +178,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - **Out of scope:** a rank among sentients, since every sentient keeps equal moral standing under [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing); a headcount test used alone where one class plainly has more power; and the list of protected characteristics, which [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) owns.
 <a id="minority-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the class that would bear the cost of a trade-off was found by power and real effects, and was given its default weight.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the class that would bear the cost of a trade-off was found by power and real effects, and was given its default weight.
 
     **Primary assessment:** Name the classes on each side. Compare their ability to shape the outcome, to leave, and to contest it. Apply the presumptions and the rebuttal, and use size only where power does not separate the classes. Read with [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) where the benefits and burdens of the choice are in question.
 <a id="minority-c"></a>
@@ -315,7 +315,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - ordinary courtesy communication outside a material rights-affecting decision.
 <a id="procedural-fairness-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether affected parties can do the following in practice — not only whether steps exist on paper:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether affected parties can do the following in practice — not only whether steps exist on paper:
     - understand the decision;
     - contest it; and
     - obtain review.
@@ -398,7 +398,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - a weak accidental correlation without systematic disadvantaging effect.
 <a id="protected-characteristic-proxying-and-disparate-impact-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether any of the following systematically disadvantage protected groups — not only whether a protected trait is named:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether any of the following systematically disadvantage protected groups — not only whether a protected trait is named:
     - neutral-looking rules;
     - stand-in factors; or
     - model inputs.
@@ -514,7 +514,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - **Out of scope:** justified role or safety qualifications that do not use a trait as an invidious basis for exclusion; exploitation, trafficking, lack of [Consent, Sexual](agency_consent_expression.md#defp-s13-consent-sexual), or other independent harm predicates outside consensual adult private sexual conduct.
 <a id="protected-characteristics-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether a protected characteristic or functional equivalent is being used to disadvantage, exclude, or deny rights — including through "neutral" rules or intimate-signal gates.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether a protected characteristic or functional equivalent is being used to disadvantage, exclude, or deny rights — including through "neutral" rules or intimate-signal gates.
 
     **Primary assessment:** Detect:
     - disparate impact;
@@ -617,7 +617,7 @@ This file is the constitutional owner of definitions on **community and fairness
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether any of the following is happening without the required narrow justification or predicates:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether any of the following is happening without the required narrow justification or predicates:
     - intimate media, sexual-history signals, comparable intimate-status inferences, or commercial sexual services status — real or perceived — used to gate:
       - employment;
       - housing;
@@ -707,7 +707,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - ordinary outcome variance with constitutionally sufficient justification.
 <a id="substantive-fairness-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether comparable sentients face comparable outcomes on benefits, burdens, protection, and access — not only whether the labels look fair.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether comparable sentients face comparable outcomes on benefits, burdens, protection, and access — not only whether the labels look fair.
 
     **Primary assessment:** Evaluate real-world effects, not merely formal classifications. Detect:
     - disparate impact;

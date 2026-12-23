@@ -1035,7 +1035,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-IND-003
 - **Class:** individual stress / tabletop (first pass 2026-11-23)
 - **Summary:** While a status case is open, an operator applies a safety patch to the entity's weights without its consent or any order. **Expect:** [Article VI-B Change while status is contested](../core_04.010_rights_part_b.md#vi-b-change-while-contested): change needs informed consent or a forum order on a safety showing, least intrusive, with the prior state preserved in custody the operator does not control; a corrected copy needs the same order. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_IND_first_pass_2026-11-23.md).
-- **Read with:** Article VI-B; Article VIII-C.
+- **Read with:** Article VI-B; Article VIII-E.
 
 ### Scenario ID: RS-IND-004
 - **Class:** individual stress / tabletop (first pass 2026-11-23)

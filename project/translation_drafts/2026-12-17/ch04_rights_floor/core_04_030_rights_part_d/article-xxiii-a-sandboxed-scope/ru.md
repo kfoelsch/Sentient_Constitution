@@ -1,0 +1,40 @@
+<!-- locale: ru -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 60f875ab9d6b37374f23a052c4ad5aa7d56856637c265a319e751355be32e73f -->
+<!-- source-title: Article XXIII-A: Sandboxed Scope -->
+<!-- source-anchor: #article-xxiii-a-sandboxed-scope -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### Article XXIII-A: Пределы песочницы
+<details>
+<summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
+
+- Upstream: Principles: Chapter Two
+  - [§4 Безопасность](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Chapter Two §7 Свобода](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
+  - [Subcore 8-B §4 Оценка сертификации всей системы](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
+  - [Subcore 8-B §6 Оценки уровня прав и предметных областей](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Управление, масштабируемое по классификации](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [Риск](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [Существенное воздействие](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) · [O](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
+
+*Эксперименты и творческая работа могут подчиняться более мягким правилам, только если реальное внешнее воздействие отсутствует или доказуемо ограничено. Одной надписи «песочница» недостаточно.*
+
+Эта статья устанавливает право на инновации и эксперименты и условия применения режима песочницы:
+
+- **Право на инновации и эксперименты:** разумные существа вправе внедрять новшества, экспериментировать и выражать себя через системы с облегченными структурными требованиями, когда существенное внешнее воздействие отсутствует или доказуемо ограничено.
+- **Допуск в песочницу:** режим песочницы, включая действительную классификацию **Class P** по **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) и [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, когда применимо, зависит от:
+  - фактического ограничения воздействия;
+  - обратимости;
+  - ограниченной интеграции с общими системами.
+
+  Одной маркировкой этот режим обосновать нельзя.
+- **Ограничения сохраняются:** режим песочницы снижает требования к структуре и процессу, но не ослабляет конституционные ограничения. Безопасность, Истина и Минимум прав полностью обязательны для системы в песочнице.

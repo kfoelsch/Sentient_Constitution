@@ -23,7 +23,7 @@ Pass means a cited rule states (a) whether it can be paused, by whom, and for ho
 
 Read in full, not from the glosses:
 
-- [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor), [Article VII-B](../../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind), Article VII-C, [Article VIII-C](../../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship), and Article VIII-E.
+- [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor), [Article VII-B](../../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind), Article VII-C, [Article VIII-C](../../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship), and Article VIII-E.
 - [Article XV-E](../../core_04.020_rights_part_d.md#article-xvi-b-high-autonomy-systems-and-tool-mediated-process-integrity) and Article XIX with XIX-A to XIX-C.
 - [Article XXII-B](../../core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors).
 - The [preservation default in Article XXX-A](../../core_04.040_rights_part_f.md#xxix-a-preservation-over-deletion) and [Article XXX-D](../../core_04.040_rights_part_f.md#article-xxxi-d-non-compliant-property-and-systems-voluntary-turnover-incentives).

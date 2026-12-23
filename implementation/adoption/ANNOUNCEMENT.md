@@ -142,10 +142,17 @@ them now than after anyone adopts this.
   makes its own choices is its own sentient. Creating sentients to
   swing a vote is a violation by whoever does it, but anyone who
   makes many real, separate sentients and looks after them for a
-  year has made that many voters. We think that is the right answer
-  and we expect it to be challenged. (Chapter Three, "Sentient";
-  Chapter Twenty §6.1)
-- Pausing and correcting AI that may be sentient. A harmful system
+  year has made that many voters. Large-scale creation needs an
+  independent review first, and creators may not build in loyalty to
+  themselves. By default, after very fast growth, a lasting change to
+  how a community is governed must pass twice, a year apart. Each
+  adopter may adjust that default, because no one yet knows the right
+  answer. We think equal votes for every real, separate sentient are
+  right, and we expect that to be challenged. (Chapter
+  Three, "Sentient"; Article VIII-C; Article VIII-D; Chapter Twenty §6.1)
+- Pausing and correcting AI that may be sentient. An AI system must
+  be tested, and its internals inspected, before it gets any power to
+  act outside the test. Testing can miss flaws. A harmful system
   can always be stopped, and a claim of sentience does not keep it
   running. A full stop of a possibly sentient system is treated like
   detaining a person: it expires in three days unless renewed in
@@ -155,7 +162,8 @@ them now than after anyone adopts this.
   changes it, such as retraining or a patch, needs its consent or an
   independent forum's order for a stated safety need, with its prior
   state kept intact. That slows tools AI safety work relies on, and
-  we want it challenged. (Article VI-B; Article VIII-C; Article XXIX-B)
+  we want it challenged. (Article VI-B; Article VIII-E; Article XVII-E;
+  Article XXIX-B)
 - Records that follow no one, and records that must not be escaped.
   Verified harm and verified help are kept per event and never
   merged into a score. A gatekeeper may ask only whether an effect
@@ -296,3 +304,6 @@ If `docs/index.md` and `README.md` diverge, **`README.md` wins**.
 | 2026-11-18 | v0.12 | The contestability line now cites Chapters Twenty-One and Twenty-Two: the forum chapter's second part became its own Chapter Twenty-Two, and a new Chapter Twenty-Four (special enforcement) was added, so the core now runs to Chapter Twenty-Three (custodian decision). Still not adoption; still does not drop **pre-release**. |
 | 2026-11-18 | v0.13 | The "records that follow no one" open question now names the lock floor (custodian decision, 673rd move): any adopter's gatekeeper may ask any adopter with a published Adoption Charter or Adoption Transition Record whether a lock applies to its own gated pathway, whatever the level of trust; slots, contribution and everything else still follow the levels of trust. Still not adoption; still does not drop **pre-release**. |
 | 2026-11-23 | v0.14 | A new Chapter Twenty-Three (assemblies) now follows the forum chapters, so the core runs to Chapter Twenty-Four and every chapter after Chapter Twenty-Two moves up by one (custodian decision). Still not adoption; still does not drop **pre-release**. |
+| 2026-12-23 | v0.15 | Open questions updated: AI is tested before it gets any power to act; large-scale creation is reviewed first; a lasting governance change after very fast growth passes twice (2194th move). |
+| 2026-12-23 | v0.16 | The second vote after fast growth is described as a default each adopter may adjust (2197th move). |
+| 2026-12-23 | v0.17 | Article citations follow the split of Article VIII-C into three parts (2202nd move). |

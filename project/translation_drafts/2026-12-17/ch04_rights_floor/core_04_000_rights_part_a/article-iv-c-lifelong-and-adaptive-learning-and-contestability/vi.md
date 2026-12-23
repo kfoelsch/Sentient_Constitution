@@ -1,0 +1,41 @@
+<!-- locale: vi -->
+<!-- source-file-sha256: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e -->
+<!-- canonical-section-sha256: 25c31796f4837927f8d339d806b3dccf6b333ebf51e22778924781486693404f -->
+<!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
+<!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+### Điều IV-C: Học tập suốt đời, thích ứng và quyền tranh nghị
+<details>
+<summary><strong><span style="color: #2563eb;">Dấu vết tham chiếu</span></strong></summary>
+
+- Nguyên tắc nền: [§5 Chân lý](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), và [§17 Quản trị theo kỷ luật trách nhiệm giám hộ](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
+
+- [Năng lực tự chủ trong học tập](definitions/agency_consent_expression.md#defp41-educational-agency) · [O](definitions/agency_consent_expression.md#defp41-educational-agency) · [M](definitions/agency_consent_expression.md#educational-agency-a) · [A](definitions/agency_consent_expression.md#educational-agency-a) · [C](definitions/agency_consent_expression.md#educational-agency-c)
+- [Quyền tranh nghị](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Năng lực tự chủ có ý nghĩa](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Minh bạch](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Ép buộc và thao túng](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+
+</details>
+
+<br>
+
+*Nói đơn giản: khi thế giới và công cụ thay đổi, các hữu thể có tri giác không bị âm thầm bỏ lại như đã lỗi thời — họ có những con đường công bằng để đào tạo lại.*
+
+Điều này quy định các mức bảo đảm tối thiểu cho việc học tập suốt đời và các hệ thống học tập minh bạch, có thể bị tranh nghị:
+
+- **Học tập suốt đời và thích ứng:** Khi sự phát triển của hệ thống làm thay đổi đáng kể các năng lực cần thiết, các hữu thể có tri giác phải có cơ hội thiết thực và dễ tiếp cận một cách hợp lý để:
+  - tiếp tục học tập;
+  - đào tạo lại;
+  - được hỗ trợ trong quá trình chuyển đổi.
+
+  Các cơ hội đó phải ngăn việc năng lực tự chủ bị vô hiệu hóa do sự lỗi thời hoặc tình trạng bị trói buộc áp đặt. Chúng cũng phải bao gồm các lộ trình phát triển công bằng để đảm nhận trách nhiệm giám hộ có ý nghĩa hiến định theo **Chương Hai mươi, mục 7** — *Vai trò được ủy quyền, phát triển năng lực và đóng góp*.
+- **Minh bạch và quyền tranh nghị trong hệ thống học tập:** Khi trường học, nền tảng hoặc hệ thống đào tạo có thể ảnh hưởng đáng kể đến tương lai của một hữu thể có tri giác thông qua điểm số, xếp hạng, đề xuất hoặc phân bổ vị trí, người đó phải có thể biết các quyết định được đưa ra như thế nào, yêu cầu kiểm tra chúng và tranh nghị nếu chúng sai.
+
+  Các hệ thống đó không được núp sau những quy tắc bí mật không thể bị xem xét. Chúng cũng không được gây sức ép hoặc lừa dối các hữu thể có tri giác để họ chọn điều mà họ sẽ không tự do lựa chọn.

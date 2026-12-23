@@ -499,10 +499,6 @@
       "snippet": "- Chapter Three [*Accessibility*](../definitions/community_and_fairness.md#defp-i1-accessibility); [*Procedural Fairness*](../definitions/community_and_fairness"
     },
     {
-      "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::16de343fd892",
-      "snippet": "- [**Article VIII-A**](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*); [**Article VIII-E**](../"
-    },
-    {
       "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::52975ffa5b29",
       "snippet": "- **Hard limits** — survival floors cannot be conditioned on care labor (**CI-8.210 §4** (*Survival floors, voluntary exchange, and markets*)); billing and char"
     },
@@ -521,6 +517,10 @@
     {
       "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::b0257675eca4",
       "snippet": "- **reproductive-labor and care-work labor routes** — who connects paid care workers, family carers, and platform or agency intermediaries to fair-compensation,"
+    },
+    {
+      "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::b8fc6694c387",
+      "snippet": "- [**Article VIII-A**](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*); [**Article VIII-G**](../"
     },
     {
       "key": "corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md::2c0d4ee537cb",
@@ -555,7 +555,7 @@
       "snippet": "Read **CI-16.205** (*Procedure integrity, contestability, and secondary review*), **CI-4.205** (*Transparency, participation, and accessible challenge and servi"
     },
     {
-      "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::7aaace202632",
+      "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::70ec32905f7f",
       "snippet": "- [**Article X-A**](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*); [**Article XII-B"
     },
     {
@@ -1499,7 +1499,7 @@
       "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [Subcore 4-D **Type I**](../subcore_04.040_data_types_restricted_an"
     },
     {
-      "key": "definitions/development_family_care.md::0ef447c616db",
+      "key": "definitions/development_family_care.md::e3ff6b5302a1",
       "snippet": "- **Owner floor:** implements [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), "
     },
     {
@@ -1975,12 +1975,12 @@
       "snippet": "- **What the technical forum decides:** For a listed act, the competence required, the practice level, and the tests a host applies come from the technical foru"
     },
     {
-      "key": "subcore_12.010_special_locks.md::026a700c9146",
+      "key": "subcore_12.010_special_locks.md::2ed76a7f8643",
       "snippet": "- care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*"
     },
     {
-      "key": "subcore_12.010_special_locks.md::0370691e7767",
-      "snippet": "- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](co"
+      "key": "subcore_12.010_special_locks.md::a642bd2ba787",
+      "snippet": "- **Separation:** where the lock separates a protected care relationship, **Article VIII-G** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](co"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::80ea630f85c4",

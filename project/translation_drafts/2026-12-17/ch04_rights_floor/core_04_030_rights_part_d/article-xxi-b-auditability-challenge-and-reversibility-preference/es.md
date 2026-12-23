@@ -1,0 +1,41 @@
+<!-- locale: es -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 3d9fe6828e763ef6f30733a731e11e986c51074b5bd788fcba858a21095f9fbb -->
+<!-- source-title: Article XXI-B: Auditability, Challenge, and Reversibility Preference -->
+<!-- source-anchor: #article-xxi-b-auditability-challenge-and-reversibility-preference -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<details>
+<summary><strong><span style="color: #2563eb;">TRACE</span></strong></summary>
+
+- Fuente ascendente: Principios: Capítulo Dos
+  - [§4 Seguridad](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [§12.1 Principios fundamentales de ponderación](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), y
+  - [Subnúcleo 8-B §4 Evaluación de certificación del sistema completo](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) a través de
+  - [Subnúcleo 8-B §6 Evaluaciones del umbral de derechos y de los ámbitos](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
+
+- [Reversibilidad](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Riesgo](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [Auditabilidad](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+
+</details>
+
+<br>
+
+*En términos sencillos: cuando no haya certeza, elige la solución que puedas deshacer. La incertidumbre no puede usarse como motivo para congelar la protección ni para fingir que las medidas permanentes son seguras.*
+
+Este Artículo establece la preferencia por la reversibilidad y su salvaguarda contra la demora y las afirmaciones exageradas:
+
+- **Preferencia por la reversibilidad:** Cuando las causas sean inciertas o las pruebas sigan siendo incompletas, se debe dar preferencia a:
+  - soluciones que puedan revertirse y que no cierren permanentemente mejores opciones futuras;
+  - más seguimiento, registro y visibilidad de lo que ocurre mientras la causa siga sin estar clara;
+  - medidas provisionales temporales y limitadas, con un punto final claro, antes de realizar cambios permanentes.
+- **Contra la demora y las afirmaciones exageradas:** La incertidumbre no debe usarse para justificar:
+  - demoras evitables en adoptar medidas protectoras proporcionales;
+  - una confianza exagerada en las medidas permanentes.
+
+<a id="article-xix-sandboxed-innovation-experimentation-and-creative-freedom"></a>

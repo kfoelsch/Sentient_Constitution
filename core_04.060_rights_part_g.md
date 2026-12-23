@@ -638,7 +638,11 @@ Each Adoption Transition plan must carry a dated, independently measured **Right
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 - Downstream: [CS-4.350 §8](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*); [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-adoption-transition-exception-misaligned-rewards).
-- Read with: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*); [Article VIII-C](core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*); [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*).
+- Read with:
+  - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
+  - [Article VIII-C](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*);
+  - [Article VIII-E](core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*); and
+  - [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*).
 </details>
 
 <details>
@@ -655,12 +659,12 @@ Each Adoption Transition plan must carry a dated, independently measured **Right
 
 <a id="xxix-a-existing-instantiations-adoption-transition-window"></a>
 
-If an existing system or derived entity that was already running when adoption took effect turns out to be sentient — or shows a credible sentience indicator — its earlier creation does not, by itself, count as a retroactive violation of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*). Instead, it enters a timed Adoption Transition window to come into compliance, while day-one restraint and preservation protections apply in full.
+If an existing system or derived entity that was already running when adoption took effect turns out to be sentient — or shows a credible sentience indicator — its earlier creation does not, by itself, count as a retroactive violation of **Article VIII-C** (*Creating New Sentients*) or **Article VIII-D** (*Large-Scale Creation*). Instead, it enters a timed Adoption Transition window to come into compliance, while day-one restraint and preservation protections apply in full.
 
 - **Adoption Transition window for existing instantiations:** Continued operation after the effective date starts a published Adoption Transition window, stated in the Adoption Transition plan and scaled to the system's class, to bring them within:
   - **Article VI-B** (*Sentience-Status Adjudication Floor*);
   - **Article VIII-A** (*Family and Care Relationships*);
-  - **Article VIII-E** (*Non-Separation*); and
+  - **Article VIII-G** (*Non-Separation*); and
   - the applicable Chapter Eight path.
 - **Immediate restraint and missed windows:** From the effective date, the restraint duties in [Article XXXIII-B](#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and the preservation default below apply in full; the Adoption Transition window defers delivery work, not restraint or preservation.
   - Missing the Adoption Transition window without a documented **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B Compliance, Violation, and Standing Model](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).

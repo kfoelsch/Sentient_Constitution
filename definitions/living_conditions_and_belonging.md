@@ -552,7 +552,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     - technical portability issues handled under systemic lock-in rules.
 <a id="movement-and-relocation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether movement is real in effect — not denied by:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether movement is real in effect — not denied by:
     - paperwork;
     - delay-to-exhaust; or
     - credentialing that functions as exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
@@ -643,7 +643,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     - a demand that a particular adopter host at volume merely because no other regime has yet been arranged, where origin-primary or shared / federation backup hosting pathways remain available.
 <a id="non-statelessness-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether recognition and standing adjudication are real after structural break — not a gap where no regime claims responsibility.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether recognition and standing adjudication are real after structural break — not a gap where no regime claims responsibility.
 
     **Primary assessment:** Test whether a sentient facing structural discontinuity has real, not merely formal, recognition and standing-adjudication access through origin-primary duty or shared / federation backup.
     - Detect arrangements under which no regime claims recognition responsibility.
@@ -756,7 +756,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     Climate making a place unlivable, without a showing that the origin regime is materially non-compliant, is not this definition's refuge predicate. Whether an adopter treats that displacement as a reason to grant refuge is owned at [Article XXV-B](../core_04.040_rights_part_e.md#xxiii-b-climate-unlivability-refuge-adopter-decided) (*Climate-unlivability refuge (adopter-decided)*) and does not expand or shrink this definition.
 <a id="refuge-from-non-compliance-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether refuge tracks:
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether refuge tracks:
     - real non-compliance; and
     - fair receiving-regime process —
     not the origin regime's self-description or capacity used as pretext.

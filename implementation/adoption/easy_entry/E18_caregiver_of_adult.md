@@ -59,7 +59,7 @@ See: [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability
 - **Today:** The “safe” rest-break is a durable break from the care relationship you actually have — or from the adult you care for.
 - **With this Constitution:** A lasting split from someone you depend on, or someone who depends on you, is allowed only if it is actually needed to prevent harm, no bigger than that harm, decided fairly, and open to challenge. A long split has to be looked at again.
 
-See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-E](../../../core_04.010_rights_part_b.md#article-viii-e-non-separation); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation).
+See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation).
 
 ## What you might reasonably object to
 

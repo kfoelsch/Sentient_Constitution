@@ -412,7 +412,7 @@ flowchart TB
         end
         subgraph Brow2["Articles VIII–IX"]
             direction LR
-            B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family, care, and reproduction<br/>• Non-separation<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest"]
+            B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family, care, and reproduction<br/>• Non-separation<br/>• Creating new sentients<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest"]
             B4["Article IX · Likeness, Experiential Data, and Publication<br/><br/>• Likeness and reputation<br/>• Experiential and derived data<br/>• Truthful and high-impact publication<br/>• Creative work and training data"]
         end
         subgraph Brow3["Articles X–XII"]

@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 346,
+  "term_count": 348,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -1891,6 +1891,13 @@
       "href": "../../definitions/harm_and_proportionality.md#defa17-psychological-harm"
     },
     {
+      "term": "Public and Shared Spaces",
+      "file": "definitions/collective_choice_and_association.md",
+      "anchor": "#public-and-shared-spaces",
+      "plain_terms": null,
+      "href": "../../definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces"
+    },
+    {
       "term": "Public Figure",
       "file": "definitions/governance_architecture.md",
       "anchor": "#public-figure",
@@ -2379,6 +2386,13 @@
       "anchor": "#systemic-materiality",
       "plain_terms": null,
       "href": "../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality"
+    },
+    {
+      "term": "Temporary Continuity Authority",
+      "file": "definitions/safety_resilience_emergency.md",
+      "anchor": "#temporary-continuity-authority",
+      "plain_terms": null,
+      "href": "../../definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority"
     },
     {
       "term": "Tier Window",

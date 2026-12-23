@@ -266,7 +266,12 @@ Apply the special lock whose trigger is met. Unlike discretionary general locks 
   - It closes every position that influences how material risks at scale to others are managed, in any field, and any expansion of such risk-taking, and it reduces what the subject runs to a safe scale by default.
   - It attaches to a sentient or to an Operating Party, on its own conduct.
   - It lasts in proportion to the risk mismanaged, by class, and twice as long where the failure continued after notice. It does not reach honest error.
-- **Creation Lock:** the trigger is a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or **Instantiation Consent**, or repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct.
+- **Creation Lock:** the trigger is either of the following:
+  - a verified violation finding of **Instantiation Consent** or of one of these Articles:
+    - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
+    - **Article VIII-D** (*Large-Scale Creation*); or
+    - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
+  - repeated negligence (including continuing after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct.
   - It halts creating new sentients by copying, forking, derivation, cloning, or commissioning instantiation, and binds the operator, its successors, and the decision-makers who approved the instantiation.
   - It never reaches bodily reproduction (**Article VIII-B** (*Reproductive and Lineage Autonomy*)) and never reduces the rights of any sentient already created.
 
@@ -515,7 +520,7 @@ Where a lock separates a sentient from settings, networks, associations, or othe
 
 - name the specific settings, networks, or sentients — not whole regions, jurisdictions, communities at large, or populations;
 - leave access to counsel, advocates, and any forum hearing the sentient's case;
-- satisfy **Article VIII-E** (*Non-Separation*) where it separates a protected care relationship;
+- satisfy **Article VIII-G** (*Non-Separation*) where it separates a protected care relationship;
 - not amount to confinement: a separation that leaves the sentient no ordinary place to live, operate, or go is a liberty restriction and requires the rule in [§4.4.5 Coercive or Liberty-Restricting Safeguards](#445-coercive-or-liberty-restricting-safeguards);
 - not amount to exile, refuge denial, or statelessness under **Article XXV-B** (*Refuge from Non-Compliance*) and **Article XXV-C** (*Non-Statelessness*).
 
@@ -1103,7 +1108,12 @@ The full terms are in [Subcore 12-A — §3.9 Risk Authority Standing Lock](subc
 
 The full terms are in [Subcore 12-A — §3.10 Creation Lock](subcore_12.010_special_locks.md#310-creation-lock). Its guarantees are:
 
-- **Trigger:** a verified violation finding of **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or **Instantiation Consent** (including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or vote-rigging forks), or **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems exhibiting severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)). It is mandatory and the same on every substrate.
+- **Trigger:** mandatory and the same on every substrate, on either of the following:
+  - a verified violation finding of **Instantiation Consent** or of one of the Articles below (including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or vote-rigging forks):
+    - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
+    - **Article VIII-D** (*Large-Scale Creation*); or
+    - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
+  - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems exhibiting severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)).
 - **Who:** the creating sentient, Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation — never those who raised the risk or lacked authority to refuse.
 - **What it closes:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct, directly or through others, enforced only by denying or conditioning outside means ([body-and-mind limit](#body-and-mind-limit)).
 - **What it leaves open:** bodily reproduction under **Article VIII-B** (*Reproductive and Lineage Autonomy*), every right of sentients already created (never deletion or reduction of rights), and the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict).

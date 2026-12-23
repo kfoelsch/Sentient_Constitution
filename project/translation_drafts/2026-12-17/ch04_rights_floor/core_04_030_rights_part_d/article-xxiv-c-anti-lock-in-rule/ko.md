@@ -1,0 +1,40 @@
+<!-- locale: ko -->
+<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
+<!-- canonical-section-sha256: 931727a3430f5d96f16cc488075d328be6ffb54b37002683ea2e8bafbfcad46c -->
+<!-- source-title: Article XXIV-C: Anti-Lock-In Rule -->
+<!-- source-anchor: #article-xxiv-c-anti-lock-in-rule -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### Article XXIV-C: 종속 고착 방지 규칙
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- 상위 원칙:
+  - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4)을 통해
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), 그리고
+  - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
+
+- [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
+- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+
+</details>
+
+<br>
+
+*쉽게 말해: 주로 떠나기 어렵게 만들려고 존재하는 “기능”은 사업 전략이 아니라 위반이다.*
+
+이탈, 전환, 대체 또는 이의 제기 권리를 막는 것이 주된 효과인 인위적 장벽은 이 Article을 위반한다. 적용 범위에는 다음이 포함된다:
+
+- 형식의 불투명성;
+- 정당화되지 않은 비호환성;
+- 강압적인 전환 조건;
+- 실질적인 전환에 중대하게 필요한 정보의 보류;
+- 개방형 대안이 요구사항을 충족하고 다른 이들이 해당 시스템에 의존하는 경우, **Article XXIV-D** (*Open Formats and Standards*)에 따른 정당화가 없는 한 폐쇄형 형식, 인터페이스 또는 프로토콜에 의존하는 행위.
+
+이 규칙은 비례적인 거래 비용을 넘어 적용되며, [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Chapter Three**)이 관련되는 경우에도 적용된다.

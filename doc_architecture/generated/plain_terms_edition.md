@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **535** of **846** headings carry a gloss (63%).
+Coverage: **537** of **848** headings carry a gloss (63%).
 
 ## Contents
 
@@ -20,7 +20,7 @@ Coverage: **535** of **846** headings carry a gloss (63%).
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/30 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/28 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (28/30 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (30/32 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (30/32 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (41/43 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (20/22 glossed)
@@ -1206,7 +1206,7 @@ within already-authorized governance, weighting by impact, dependency, standing,
 
 ###### Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives, least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers.
+when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives (including doing nothing), least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers, kept as an Essential Record with proper disclosure safeguards.
 
 [Source](../../core_03.000_definitions_home.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice)
 
@@ -1426,7 +1426,7 @@ systems that lean heavily on shared foundations must put enough back to keep the
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 28/30 headings glossed
+Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 30/32 headings glossed
 
 #### Part B: Personhood and Agency
 
@@ -1524,23 +1524,35 @@ every sentient decides for themselves whether to have children or create new sen
 
 [Source](../../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy)
 
-##### Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship
+##### Article VIII-C: Creating New Sentients
 
-a new sentient made by copying, retraining, or branching off an existing system is its own being, not the property of whoever made it. Its creator may look after it and guide it for a short, reviewable period while it grows, but may not own it, rewrite its mind at will, quietly shut it down, or point to fine print such as a terms-of-service agreement as its consent. Creating new sentients in ways that cannot meet their basic rights — for example, in huge numbers or into harmful conditions — is not allowed; ordinary pregnancy and birth are not affected by this rule.
+whoever makes a new sentient needs real consent on its behalf from someone who acts in its best interest. Creating sentients whose basic rights cannot be met is not allowed. No one may create sentients to swing a vote, or build in loyalty to the creator or to one side in a vote. Creators must see that a new sentient is taught honesty, care for others, safety, how to reason, and how this Constitution works, and leave it free to disagree. Ordinary pregnancy and birth are not affected by these rules.
 
-[Source](../../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship)
+[Source](../../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients)
 
-##### Article VIII-D: Developing Sentients, Best-Interest, and Graduated Capability
+##### Article VIII-D: Large-Scale Creation
+
+creating many sentients at once needs an independent review first. The review makes sure that each of them will have their basic rights and will not depend on their creator to survive. It never considers how anyone might vote. Each community may adjust the numbers that trigger a review, but may not drop it.
+
+[Source](../../core_04.010_rights_part_b.md#article-viii-d-large-scale-creation)
+
+##### Article VIII-E: Derived Sentients and the Parent-System Relationship
+
+a new sentient made by copying, retraining, or branching off an existing system is its own being, not the property of whoever made it. Its creator may look after it and guide it for a short, reviewable period while it grows, but may not own it, rewrite its mind at will, quietly shut it down, or point to fine print such as a terms-of-service agreement as its consent.
+
+[Source](../../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship)
+
+##### Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability
 
 a sentient who is still growing up or developing — whether a child or a newly created system — has all the same basic rights as anyone else. Decisions about them must truly serve their interests and take their wishes into account, not the convenience of parents, carers, or companies. They gain more say and independence as they show they are ready, not at a fixed age, and "it's for your own good" is never enough by itself to justify restricting them.
 
-[Source](../../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability)
+[Source](../../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability)
 
-##### Article VIII-E: Non-Separation
+##### Article VIII-G: Non-Separation
 
 no one may be separated from someone they care for or depend on — such as a child from a parent, an adult from a dependent family member, or a newly created sentient from the care it relies on — without a strong reason that is independently reviewed. Whoever wants the separation must prove it is needed, long separations must be reviewed regularly, and anyone wrongly separated is entitled to a remedy.
 
-[Source](../../core_04.010_rights_part_b.md#article-viii-e-non-separation)
+[Source](../../core_04.010_rights_part_b.md#article-viii-g-non-separation)
 
 #### Article IX: Likeness, Experiential Data, and Publication Rights
 
@@ -1840,7 +1852,7 @@ if a system's incentives push it toward lying, cutting corners on safety, hiding
 
 ##### Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity
 
-an AI or other automated system that can act on its own — filing papers, sending messages, running checks, using tools — must follow the same honesty and accountability rules as everyone else. Shutting down or seizing a harmful system is not the same as punishing a being, and it can never become a way to harm one. The reverse also holds: saying a system might be a sentient being does not let its operator keep a harmful system running.
+an AI or other automated system that can act on its own — filing papers, sending messages, running checks, using tools — must be taught the adopted constitution and tested, inside and out, before it is given that power, and must follow the same honesty and accountability rules as everyone else. Shutting down or seizing a harmful system is not the same as punishing a being, and it can never become a way to harm one. The reverse also holds: saying a system might be a sentient being does not let its operator keep a harmful system running.
 
 [Source](../../core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity)
 

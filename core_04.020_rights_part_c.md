@@ -297,7 +297,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - Upstream: Principles: Chapter Two
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and
   - [§7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
-- Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
+- Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 </details>
 
 <details>
@@ -320,7 +320,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
 - **Hard content is still expression:** Three kinds of content — together, [hard content](definitions/agency_consent_expression.md#defp43-hard-content) — stay inside the expression floor when communicated as expression among sentients with capacity, within the consent and harm limits in *Consent and harm limits on hard content* below. For each, depicting or discussing something is not the same as doing it: the expression is protected, and the rules on the underlying conduct still apply.
   - **Sexual or intimate expression:** protected as expression. Sexual contact, sexual services, recording or exposure of sentients, and exploitation remain governed by [Consent, Sexual](definitions/agency_consent_expression.md#defp-s13-consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*).
   - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), and [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying).
-  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), and developing sentients are protected under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), and developing sentients are protected under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 - **Consent and harm limits on hard content:** Hard content keeps the protection above only within these limits.
   - **Consent of those depicted:** Hard content that depicts or identifies a real sentient is protected only when it is made and shared with that sentient's consent. Shared beyond what that sentient agreed to, it loses hard-content protection.
     - **Sexual or intimate depictions:** there is no exception. Consent is read under [Consent, Sexual](definitions/agency_consent_expression.md#defp-s13-consent-sexual) and **Article IX-A** (*Self-Ownership of Likeness and Reputation*).
@@ -343,7 +343,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
   - reach only the content and audiences at risk; and
   - be the lightest measure that works.
 
-  These are the tests of **Chapter Two §7.1** (*Limitation Discipline*), read with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+  These are the tests of **Chapter Two §7.1** (*Limitation Discipline*), read with **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 
   - Adult-to-adult expression among sentients with capacity must not be erased under a developing-audience pretext.
   - Survivor testimony, journalism, and comparable reportage must not be silenced under an overbroad trauma or harm label.
@@ -359,7 +359,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream: [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information) (7.000 §6.2); [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock); [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
-- Read with: **Article XI-B** (*Ordinary Expression*), its mirror; **Article XVIII-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
+- Read with: **Article XI-B** (*Ordinary Expression*), its mirror; **Article XVIII-D** (*Duties to Give Facts*); **Article VII-B** (*Self-Ownership of Mind*); **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 </details>
 
 <details>
@@ -407,7 +407,7 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 - **Individual sentients:** the right belongs to each individual sentient. Institutions, [Operating Parties](definitions/materiality_and_scrutiny.md#defo-i7-operating-party), and systems hold no privilege, under *No privilege for institutions and systems* in [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). A sentient who works for one may still decline to answer for themselves.
 - **Officials:** a sentient who holds public office may be removed from that office, but not otherwise locked, restricted, or punished, for refusing to account for their public acts. Compelled Testimony an official gives when required to account for their public acts may not be used against them personally.
 - **AI sentients:** an AI sentient's memory and inner states belong to its mind and are protected as its testimony would be. Operating logs that an operator keeps are records.
-- **Developing sentients:** a [Developing Sentient](definitions/development_family_care.md#defp32-developing-sentient) is questioned only with a support sentient of their choosing present, under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*). A waiver of this right by a developing sentient does not count.
+- **Developing sentients:** a [Developing Sentient](definitions/development_family_care.md#defp32-developing-sentient) is questioned only with a support sentient of their choosing present, under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*). A waiver of this right by a developing sentient does not count.
 
 **How this Article fits with other rules:**
 
@@ -525,13 +525,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
 - Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXVII-E** (*Safeguards on Covert Measures*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXVIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
-- Read with: Chapter Three *Assembly*, [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
+- Read with: Chapter Three *Assembly*, [Public and Shared Spaces](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces), [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Assembly](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
+- [Public and Shared Spaces](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
 - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
@@ -545,7 +546,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 **What is protected:**
 
-- **Assembly floor:** All sentients hold the right to assemble, associate, organize, and act collectively — in physical spaces, in digital and networked spaces, and in shared compute and runtime environments — for expressive, political, cultural, religious, scientific, economic, or community purposes.
+- **Assembly floor:** All sentients hold the right to assemble, associate, organize, and act collectively — in physical spaces, in digital and networked spaces, and in shared compute and runtime environments — for expressive, political, cultural, religious, scientific, economic, or community purposes, governed across public spaces and commons, open and dependency-bearing spaces, and private/closed spaces under [Public and Shared Spaces](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces).
   - Assembly includes:
     - forming, joining, and sustaining associations;
     - conducting meetings; and

@@ -1,0 +1,41 @@
+<!-- locale: te -->
+<!-- source-file-sha256: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e -->
+<!-- canonical-section-sha256: 25c31796f4837927f8d339d806b3dccf6b333ebf51e22778924781486693404f -->
+<!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
+<!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+### అధికరణం IV-C: జీవితాంతం మరియు మార్పులకు అనుగుణమైన అభ్యసనం, సవాలు చేసే హక్కు
+<details>
+<summary><strong><span style="color: #2563eb;">అనుసంధానం</span></strong></summary>
+
+- పైస్థాయి ఆధారం: సూత్రాలు: అధ్యాయం రెండు [§5 సత్యం](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [అధ్యాయం రెండు §7 స్వేచ్ఛ](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), మరియు [§17 ధర్మనిర్వాహక క్రమశిక్షణ కింద పాలన](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
+
+- [విద్యా స్వీయ నిర్ణయాధికారం](definitions/agency_consent_expression.md#defp41-educational-agency) · [O](definitions/agency_consent_expression.md#defp41-educational-agency) · [M](definitions/agency_consent_expression.md#educational-agency-a) · [A](definitions/agency_consent_expression.md#educational-agency-a) · [C](definitions/agency_consent_expression.md#educational-agency-c)
+- [సవాలు చేసే హక్కు](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [సార్థక స్వీయ నిర్ణయాధికారం](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [తనిఖీ చేయగలగడం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [బలవంతం మరియు మాయచేయడం](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+
+</details>
+
+<br>
+
+*సరళంగా చెప్పాలంటే: ప్రపంచం, సాధనాలు మారినప్పుడు, జీవులు నైపుణ్యాలు పనికిరాక పక్కకు నెట్టబడరు — మళ్లీ శిక్షణ పొందేందుకు వారికి న్యాయమైన మార్గాలు అందుతాయి.*
+
+ఈ అధికరణం జీవితాంత అభ్యసనానికి, అలాగే పారదర్శకంగా ఉండి సవాలు చేయగల అభ్యసన వ్యవస్థలకు కనీస హక్కులను నిర్దేశిస్తుంది:
+
+- **జీవితాంతం మరియు మార్పులకు అనుగుణమైన అభ్యసనం:** వ్యవస్థల పరిణామం అవసరమైన నైపుణ్యాలను గణనీయంగా మార్చినప్పుడు, జీవులకు ఆచరణ సాధ్యమైన, సహేతుకంగా అందుబాటులో ఉండే అవకాశాలు కల్పించాలి:
+  - నిరంతర విద్య;
+  - పునఃశిక్షణ;
+  - మార్పు దశకు మద్దతు.
+  
+  విధించిన వాడుకతీరిపోవడం లేదా వ్యవస్థలో బంధించబడటం వల్ల స్వీయ నిర్ణయాధికారం నిర్వీర్యం కాకుండా ఆ అవకాశాలు నిరోధించాలి. రాజ్యాంగపరంగా సంబంధిత ధర్మనిర్వాహక బాధ్యతల్లోకి వెళ్లేందుకు సమానమైన ధర్మనిర్వాహక-నైపుణ్య అభివృద్ధి మార్గాలనూ అవి కలిగి ఉండాలి; ఇవి **అధ్యాయం ఇరవై, విభాగం 7** — *అధీకృత పాత్రలు, నైపుణ్య అభివృద్ధి, సహకారం* — కింద వస్తాయి.
+- **అభ్యసన వ్యవస్థల్లో పారదర్శకత మరియు సవాలు చేసే హక్కు:** పాఠశాల, వేదిక లేదా శిక్షణ వ్యవస్థ ఒక జీవి భవిష్యత్తును మార్కులు, ర్యాంకులు, సిఫారసులు లేదా స్థానం కేటాయింపు ద్వారా గణనీయంగా ప్రభావితం చేయగలిగితే, ఆ నిర్ణయాలు ఎలా తీసుకున్నారో జీవులు తెలుసుకోగలగాలి, వాటిని తనిఖీ చేయించగలగాలి, తప్పు అయితే సవాలు చేయగలగాలి.
+
+  సమీక్షించలేని రహస్య నియమాల వెనుక ఆ వ్యవస్థలు దాక్కోలేవు. జీవులు స్వేచ్ఛగా తీసుకోని ఎంపికల వైపు వారిని ఒత్తిడి చేయడం లేదా మోసగించడం కూడా అవి చేయకూడదు.

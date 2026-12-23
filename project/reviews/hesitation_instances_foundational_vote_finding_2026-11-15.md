@@ -25,7 +25,7 @@ Pass means a cited rule states (a) the unit that counts as one sentient, (b) whe
 
 Read in full, not from the glosses:
 
-- [Article X-B](../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) and [Article VIII-C](../../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship); the graduated-capability rule in Article VIII-D.
+- [Article X-B](../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) and [Article VIII-C](../../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship); the graduated-capability rule in Article VIII-D.
 - [Chapter Twenty §5.1](../../core_20.000_governance.md#51-entitlement-and-eligibility) and [§5.2](../../core_20.000_governance.md#52-records-gates-and-method-neutrality).
 - Chapter Five entries *Sentient*, *Contested-Sentient Life*, *Derived Sentient*, *Instantiation Consent*, and *Constitutional Community* in `core_05.055_band_participation.md`.
 - [Chapter Twenty-Two §11](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption).

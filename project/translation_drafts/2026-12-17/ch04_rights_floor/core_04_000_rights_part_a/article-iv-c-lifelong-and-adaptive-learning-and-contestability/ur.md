@@ -1,0 +1,41 @@
+<!-- locale: ur -->
+<!-- source-file-sha256: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e -->
+<!-- canonical-section-sha256: 25c31796f4837927f8d339d806b3dccf6b333ebf51e22778924781486693404f -->
+<!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
+<!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+### Article IV-C: عمر بھر اور بدلتے حالات کے مطابق تعلیم، اور قابلِ اعتراض ہونے کا حق
+<details>
+<summary><strong><span style="color: #2563eb;">حوالہ جاتی سراغ</span></strong></summary>
+
+- ماخذی اصول: اصول: باب دوم [§5 سچائی](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)، [باب دوم §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)، اور [§17 ذمہ دارانہ نگرانی کے تحت حکمرانی](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)۔
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
+
+- [تعلیمی خودمختاری](definitions/agency_consent_expression.md#defp41-educational-agency) · [O](definitions/agency_consent_expression.md#defp41-educational-agency) · [M](definitions/agency_consent_expression.md#educational-agency-a) · [A](definitions/agency_consent_expression.md#educational-agency-a) · [C](definitions/agency_consent_expression.md#educational-agency-c)
+- [قابلِ اعتراض ہونے کا حق](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [بامعنی خودمختاری](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [قابلِ آڈٹ ہونا](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [جبر اور ہیرا پھیری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+
+</details>
+
+<br>
+
+*سادہ الفاظ میں: جب دنیا اور آلات بدلتے ہیں تو باشعور ہستیوں کو خاموشی سے فرسودہ نہیں چھوڑا جاتا—انہیں دوبارہ تربیت کے منصفانہ راستے ملتے ہیں۔*
+
+یہ آرٹیکل عمر بھر سیکھنے اور شفاف، قابلِ اعتراض تعلیمی نظاموں کے لیے کم از کم ضمانتیں مقرر کرتا ہے:
+
+- **عمر بھر اور بدلتے حالات کے مطابق تعلیم:** جب نظام کی ترقی سے مطلوبہ صلاحیتوں میں نمایاں تبدیلی آئے تو باشعور ہستیوں کو درج ذیل کے لیے عملی اور معقول حد تک قابلِ رسائی مواقع ملنے چاہییں:
+  - جاری تعلیم؛
+  - دوبارہ تربیت؛
+  - تبدیلی کے دوران معاونت۔
+
+  ان مواقع کو مسلط کردہ فرسودگی یا بندش کے باعث خودمختاری ختم ہونے سے روکنا لازم ہے۔ ان میں آئینی طور پر اہم نگہبانی کی ذمہ داریوں تک مساوی ترقی کے راستے بھی شامل ہوں، **باب بیس، دفعہ 7** کے مطابق—*مجاز کردار، صلاحیت کی نشوونما، اور حصہ داری*۔
+- **تعلیمی نظاموں میں شفافیت اور اعتراض کا حق:** جب کوئی اسکول، پلیٹ فارم یا تربیتی نظام درجات، درجہ بندی، سفارشات یا تعیناتی کے ذریعے کسی باشعور ہستی کے مستقبل پر نمایاں اثر ڈال سکتا ہو، تو اسے معلوم ہو سکے کہ فیصلے کیسے کیے گئے، ان کی جانچ ہو، اور غلط ہوں تو ان پر اعتراض کیا جا سکے۔
+
+  ایسے نظام ناقابلِ جانچ خفیہ قواعد کے پیچھے نہیں چھپ سکتے۔ وہ باشعور ہستیوں پر ایسے انتخاب کے لیے دباؤ بھی نہیں ڈال سکتے یا انہیں دھوکا بھی نہیں دے سکتے جو وہ آزادانہ طور پر نہ کرتے۔

@@ -36,6 +36,12 @@
 - [ ] Full review of Subcore 7-N public pay categories: how many categories, what each covers, and how roles are placed in them (custodian, 2026-12-14: "there should be a few categories of public office pay, and their pay should be set to one of them. When I do the full review, we'll work through the details"; 1585th move).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 
+### AI correction and electorate growth: decided, one check left
+
+Decided by the custodian and entered 2026-12-23 (2194th move): testing before an AI system gets any power to act, reliability evidence for high-harm roles, no forced inspection of a mind, no change to a recognized mind without consent, review before large-scale creation, no instilled loyalty, and a second vote after fast growth.
+
+- [ ] Test the default figures before the announcement (both sets are adopter-tunable): 1% of the electorate and ten sentients for large-scale creation ([Article VIII-D](core_04.010_rights_part_b.md#viii-d-review-before-large-scale-creation)), and 10% and one hundred sentients for the second vote ([Subcore 20-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](subcore_20.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable)). Try them on a small community and a very large one.
+
 ### Everyday reader improvements
 
 Quick editorial tasks from December 12, 2026. See the [draft plan for everyday life and adoption](project/plans/everyday_life_and_adoption_2026-12-12.md) for the examples and trials.
@@ -55,6 +61,17 @@ The custodian's process-ownership design directions for the supporting proposal 
 These were recorded as open in the 509th, 510th and 512th moves, now archived in [archive/DOC_ARCHITECTURE_MOVES_504-543_ARCHIVED_2026-11-15.md](archive/DOC_ARCHITECTURE_MOVES_504-543_ARCHIVED_2026-11-15.md). The audit behind them is the project doc `claude/project-cleanup-audit-2026-11-14.md` (in the Claude project, not in this repository).
 
 - [ ] Per-move project docs (512th move): about 160 `claude/*.md` docs in the Claude project predate the one-record-per-move rule. Moving or deleting them means editing the move log, which cites some by name. Separately, the Claude project's own instructions field is not editable from a session; paste the MOVE-LOG-AUTO-01 sentence from `AGENTS.md` there if wanted.
+
+### Implementation guides by size and phase
+
+Added at the custodian's request, 2026-12-23, because the full text is too long for most adopters to work from directly. Process support only: a guide selects and orders duties and cannot narrow the core or create a partial adoption.
+
+- [ ] **Write phased implementation guides for each adopter size.** [MINIMUM_VIABLE_ADOPTER.md](implementation/adoption/MINIMUM_VIABLE_ADOPTER.md) already gives four profiles, the bodies each needs, and the order of work, and the [adoption kits](implementation/adoption/README.md) cover particular tasks. What is missing is one guide per profile that a small team can follow from start to finish. Each guide should give:
+  - what applies on day one, what comes in each later phase, and what triggers the next phase;
+  - the short list of source sections to read for each phase, with its word count; and
+  - who does the work, a worked example, and what the group may honestly claim at each phase.
+
+  Start with the smallest profile, and have someone who has not read the Constitution try it before writing the others.
 
 ## TODO Maintenance and Archives
 

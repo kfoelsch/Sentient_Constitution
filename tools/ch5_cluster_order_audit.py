@@ -226,6 +226,8 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                                  'Organization',
                                                                                  'Def.P-S2.4 Commercial '
                                                                                  'Compliance',
+                                                                                 'Def.P-S2.6 Public and Shared '
+                                                                                 'Spaces',
                                                                                  'Def.P-S2.5 System '
                                                                                  'Creation'],
  '### Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination': ['Def.P-S3.1 Procedural Fairness',
@@ -376,7 +378,7 @@ EXPECTED_CLUSTERS = {'### Def.A1 Collective Harm Boundary, Harm, and Harassment 
                                                                                       'Standard',
                                                                                       'Graduated Capability',
                                                                                       'Youth Seat',
-                                                                                      'Article VIII-D'],
+                                                                                      'Article VIII-F'],
  '### Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity': ['Educational '
                                                                                                                 'Agency',
                                                                                                                 'Freedom '

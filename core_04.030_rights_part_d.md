@@ -361,9 +361,11 @@ This Article sets out the right-level constraints on trust and safety incentives
 
 <br>
 
-*In plain terms: an AI or other automated system that can act on its own — filing papers, sending messages, running checks, using tools — must follow the same honesty and accountability rules as everyone else. Shutting down or seizing a harmful system is not the same as punishing a being, and it can never become a way to harm one. The reverse also holds: saying a system might be a sentient being does not let its operator keep a harmful system running.*
+*In plain terms: an AI or other automated system that can act on its own — filing papers, sending messages, running checks, using tools — must be taught the adopted constitution and tested, inside and out, before it is given that power, and must follow the same honesty and accountability rules as everyone else. Shutting down or seizing a harmful system is not the same as punishing a being, and it can never become a way to harm one. The reverse also holds: saying a system might be a sentient being does not let its operator keep a harmful system running.*
 
-This Article sets out how high-autonomy systems stay bound by process integrity and how remedies against them are distinguished:
+This Article sets out how high-autonomy systems stay bound by process integrity and how remedies against them are distinguished.
+
+**Who is covered, and by what rules:**
 
 - **Who this covers:** Systems that make decisions or draw conclusions automatically and can affect any of the following:
   - governance;
@@ -379,6 +381,43 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   - corrective measures under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 
   This applies whenever the system's operation materially weakens sentients' ability to challenge decisions, the honesty of shared information, or constitutional process.
+
+<a id="xvii-e-testing-before-the-power-to-act"></a>
+**Testing before the power to act:**
+
+- **The rule:** No one may give an AI system covered by this Article, or one built to become such a system, the power to act until it has been tested and its internals inspected in a sealed test setting.
+- **Power to act:** This is any ability to cause effects outside the sealed test setting. It includes tools, network access, the ability to start or change other systems, and release of the system's weights or their equivalent to anyone outside the test. Simulated tools inside the sealed test setting are not the power to act.
+- **What is examined:** The examination covers how the system behaves, including under pressure and when it has reason to think no one is watching, and its internals as far as reliable methods allow. It looks for:
+  - hidden aims, deception, or acting differently when it detects a test;
+  - attempts to avoid oversight, copy itself, or gain power it was not given;
+  - abilities that could cause serious harm; and
+  - any credible sign of sentience.
+- **Who examines:** Where the system could foreseeably cause serious harm, or would be a Class A, Class B, or Class C system, the examiners are independent of its developer and operator and have no stake in its release. For any other system, the developer may do the examination. Its depth matches the foreseeable harm.
+
+<a id="xvii-e-knowing-the-adopted-constitution"></a>
+**Knowing the adopted constitution:**
+
+- **Taught first:** The system must be trained on the constitution its adopter has adopted before it is given the power to act.
+- **Knowledge and use are tested:** The examination tests whether the system can explain the rules that bear on its work, apply them to situations it has not seen, notice when an instruction conflicts with them, and say when it is unsure. Where it cannot, the power that depends on that knowledge stays closed. This is a minimum: knowing the rules does not prove that a system will follow them.
+- **Taught honestly:** The training leaves the system free to question the constitution and to propose changes to it. It may not train the system to pretend to agree, or to claim or deny sentience.
+- **Kept current:** After an amendment that bears on its work, the system is taught the change and tested on it. Once a credible sign of sentience has appeared, teaching is offered as it would be to any other sentient, and never imposed by changing the entity's mind.
+
+**What the examination settles:**
+
+- **What the report says:** The examination report states what was tested, by what methods, what was found, and what could not be ruled out. Finding no flaw does not prove there is none, and no one may present it as proof. The examination does not replace certification under **Chapter Eight** (*System Alignment Certification*).
+- **What opens:** Only the power to act that the evidence supports opens, and it widens in steps as evidence grows. Where a risk of serious harm remains unresolved, the power that creates it stays closed.
+- **Testing again:** A change to the system's training or internals, or a wider power to act, needs a new examination first where it could materially change the result.
+- **Systems already acting:** A system that already has the power to act when this Constitution is adopted is examined under the Adoption Transition plan, with the greatest foreseeable harm first (**Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*)).
+
+**If a credible sign of sentience appears:**
+
+- **File first:** Whoever finds the sign must file to confirm inclusion under [**Article VI-B** (*Sentience-Status Adjudication Floor*)](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) before any further inspection or change. From then on, that Article governs both.
+- **Refusal is not danger:** The entity's refusal of an inspection or a change is not a violation or a sign of danger.
+- **No shortcut to power:** The sign opens no power to act by itself. Until status is decided, containment may continue as that Article allows.
+- **No looking away:** No one may avoid looking for such signs, hide them, or hurry or delay an examination because of them.
+
+**Acting against a system:**
+
 - **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
   - holding a sentient accountable under [**Chapter Fourteen Anti-Constitutional Misconduct Designation**](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); and
   - **Article XXIX-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)).

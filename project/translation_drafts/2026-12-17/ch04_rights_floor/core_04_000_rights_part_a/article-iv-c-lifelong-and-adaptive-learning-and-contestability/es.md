@@ -1,0 +1,36 @@
+<!-- Locale: es; source-file-sha256: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e; canonical-section-sha256: 25c31796f4837927f8d339d806b3dccf6b333ebf51e22778924781486693404f; source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability; source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability; translation-status: AI-assisted, unreviewed. -->
+
+#### Artículo IV-C: Aprendizaje permanente y adaptativo, y posibilidad de impugnación
+<details>
+<summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
+
+- Antecedentes: Principios: Capítulo Dos [§5 Verdad](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Capítulo Dos §7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), y [§17 Gobernanza bajo disciplina de tutela](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
+
+- [Agencia educativa](definitions/agency_consent_expression.md#defp41-educational-agency) · [O](definitions/agency_consent_expression.md#defp41-educational-agency) · [M](definitions/agency_consent_expression.md#educational-agency-a) · [A](definitions/agency_consent_expression.md#educational-agency-a) · [C](definitions/agency_consent_expression.md#educational-agency-c)
+- [Posibilidad de impugnación](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Agencia significativa](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Transparencia](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Auditabilidad](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Coacción y manipulación](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+
+</details>
+
+<br>
+
+*En términos sencillos: cuando el mundo y las herramientas cambian, los sintientes no quedan obsoletos en silencio: reciben vías justas para volver a capacitarse.*
+
+Este Artículo establece los mínimos para el aprendizaje permanente y para que los sistemas de aprendizaje sean transparentes y puedan impugnarse:
+
+- **Aprendizaje permanente y adaptativo:** Cuando la evolución del sistema cambie sustancialmente las competencias requeridas, los sintientes deben disponer de oportunidades prácticas y razonablemente accesibles para:
+  - la educación continua;
+  - la recapacitación;
+  - el apoyo durante la transición.
+
+  Esas oportunidades deben impedir que la obsolescencia impuesta o el bloqueo anulen la agencia. También deben incluir vías equitativas de desarrollo de tutela que conduzcan a responsabilidades de tutela pertinentes para la Constitución, conforme al **Capítulo Veinte, sección 7** — *Funciones autorizadas, desarrollo de competencias y contribución*.
+- **Transparencia y posibilidad de impugnación en los sistemas de aprendizaje:** Cuando una escuela, plataforma o sistema de capacitación pueda afectar sustancialmente el futuro de un sintiente —mediante calificaciones, clasificaciones, recomendaciones o asignaciones—, los sintientes deben poder ver cómo se toman esas decisiones, solicitar que se revisen y cuestionarlas si son incorrectas.
+
+  Estos sistemas no pueden ampararse en reglas secretas que no puedan revisarse. Tampoco pueden presionar ni engañar a los sintientes para que elijan algo que no elegirían libremente.

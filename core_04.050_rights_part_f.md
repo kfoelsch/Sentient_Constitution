@@ -723,7 +723,7 @@ Restraint of movement, for verified violence, a continuing threat of violence, o
 
 - Upstream: Principles: Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) and [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
 - Downstream: [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis).
-- Read with: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*); [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*); [Article VIII-E](core_04.010_rights_part_b.md#article-viii-e-non-separation) (*Non-Separation*); [Article XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); [Article XXIX-E](#article-xxix-e-suspension) (*Suspension*).
+- Read with: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*); [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*); [Article VIII-G](core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*); [Article XXV-C](core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); [Article XXIX-E](#article-xxix-e-suspension) (*Suspension*).
 </details>
 
 <details>
@@ -747,7 +747,7 @@ While imprisonment, house arrest, detention, supervised operation, quarantine, c
 - healthcare and mental-health care, or for synthetic and hybrid sentients the operational equivalent — maintenance, integrity checks, and a dignified, functional baseline of resources needed to keep operating without degradation (not unrestricted scale, throughput, or external tool access; see [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#5-tier-1-capability-bounded-air-gapped-running-custody));
 - access to counsel, an advocate, or an independent representative for any rights-affecting process;
 - ordinary speech (subject only to any narrow expression lock under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks) closing specific verified harmful expression conduct), petition, testimony, defense, and whistleblowing, and access to **Redress and Remediation**, consistent with **Article XXV-C** (*Non-Statelessness*);
-- contact with family, care relationships, and trusted contacts, limited only where a verified risk requires it and consistent with **Article VIII-E** (*Non-Separation*);
+- contact with family, care relationships, and trusted contacts, limited only where a verified risk requires it and consistent with **Article VIII-G** (*Non-Separation*);
 - education, training, or capability development, unless the restriction is narrowly justified to prevent it;
 - re-entry planning that does not undermine restoration through withheld records, credential stripping without individualized predicate, or indefinite deferral of stated review triggers.
 
