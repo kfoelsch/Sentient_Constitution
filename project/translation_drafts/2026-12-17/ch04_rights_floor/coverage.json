@@ -688,126 +688,106 @@
       "source_anchor": "#article-xxix-a-justice-objective-and-scope",
       "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
       "source_section_sha256": "1b725f26ff9dff9f7c18944c725fd35db70838bab9f3a6a26b4a45870cef0dec",
-      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 f93521e0567be176f8644b98d3c62ac71de15baa0b5e510e55172dac7d7f51fb; current source section changed to 1b725f26ff9dff9f7c18944c725fd35db70838bab9f3a6a26b4a45870cef0dec on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 f93521e0567be176f8644b98d3c62ac71de15baa0b5e510e55172dac7d7f51fb; current source section changed to 1b725f26ff9dff9f7c18944c725fd35db70838bab9f3a6a26b4a45870cef0dec on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ar.md",
-          "draft_sha256": "d219933daace26619b5cbc5e562e7999e37c17d649f4067ea71e74cf2f07ee77"
+          "draft_sha256": "7c585d4f0d8471a41dc028a9e563007944428a5abf4e78ecadc908c99ccb0720"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/bn.md",
-          "draft_sha256": "db3e4671a38603f393d13a847482e7ca77bfec2a2b7febd6fab010498438a59b"
+          "draft_sha256": "8185585052db76088a87e084e3dd2d715d963c7229cfcf09d03f0eb2e2c57da6"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/es.md",
-          "draft_sha256": "43bba28d153a1ab4ad454492617e7de93acf0a6ed7958f2fcfc482998d5d56a8"
+          "draft_sha256": "d2f62e7e9964222c371bc4e0e5ca58692605e85758199d8d62e045817f5c250e"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/fa.md",
-          "draft_sha256": "9d1887e3469c8e93fdbfe593681e62ad18128ee878bc36318a1d29b30c514c66"
+          "draft_sha256": "fc2ffc43f5960108562923bd77cc6f29ad368d0b7afe46fef4c850033b0d1c27"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/fr.md",
-          "draft_sha256": "f00d5c52c83aff10d4f787d1b90b4f2e82ba43f3ba20d70e8a9243eb3063f2f2"
+          "draft_sha256": "e6355e9ab30544d2a562c0364eb54e350d7ffd7ea2f03e3637c9559d53ebffba"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/hi.md",
-          "draft_sha256": "979317bd3fac43d85eb984ac95f5b4902d0efae142d91154c1649affab5c1ff4"
+          "draft_sha256": "e1672c3bbbc978c13dc56457bec6d19742443235d2114e0eb02f86d265c1e051"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/id.md",
-          "draft_sha256": "8af8b852a90da1cc6549a2adcfbb5f87617a02ef7f5d08cefd5a228205ab7ca2"
+          "draft_sha256": "e1b2ffdc1abc0e8c375569ab7e59b62e0f8eeb69848f6428c0e9e02d524e0197"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ja.md",
-          "draft_sha256": "f2116f9298d17baa6a3098229697b8f611dff9423260fbeecc3d510ab1d9563b"
+          "draft_sha256": "c12ea37185b0629ee7be5be75fd0d622a13a0a7c0bcaf8c555c7b306c889417b"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ko.md",
-          "draft_sha256": "8ba501ede21639737029802f378cf784b9f2a9935d28a00493b9941622e252d3"
+          "draft_sha256": "9a8486d113dd4e2b278bae22b1fba030aa5255d7dd916ece0c3ea9bcc149656c"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/mr.md",
-          "draft_sha256": "e4bac1251453db051edcc06b62b2dc443acbaa039a19acbbab13862d9518b7eb"
+          "draft_sha256": "e5a5096a584160cc702970602d33ef39012885a4811b4f54a5e885be4083e517"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/pt.md",
-          "draft_sha256": "9d38e12260d0a6672e1a7d46c535f4dafc5552a945e70a5e5a3c7e766befb600"
+          "draft_sha256": "1ab2116750d2a34c48f0e0ba1eb04cbc00c024e1669c7dfacc9e9c9c5bb76ea5"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ru.md",
-          "draft_sha256": "b397a3b4ed9c4991431d34293609802dc9b2510b27d98db6be99664a1582114d"
+          "draft_sha256": "e54a50f7ae30e508733c92195b75334aecbd8c07890600e36d30f4728e070679"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ta.md",
-          "draft_sha256": "c9f73792d728d8328c8ba6351dfb7605f9b383fcdca3bf642b3af569a7e730c4"
+          "draft_sha256": "0e9f34e53eb682c6741603ad7582fd579b2677aec2bb5e10525cf70b8efc8dbe"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/te.md",
-          "draft_sha256": "1c50da903c24affb561c9f3850d2d49bd56202d59d4332f0765247143efe7a8d"
+          "draft_sha256": "b74807e82ac12dbef0528834ec5cdbaf372423b2cfe0f55444b1f0b52af53435"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/th.md",
-          "draft_sha256": "c091f984eaf5a736668e6d06242822d7bb5957dbc28992737ea1805e05c2ea62"
+          "draft_sha256": "db08fd57ebfbd4a796534f52666ad517263ad913439e8f6deb1dc62d266ff54e"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/tr.md",
-          "draft_sha256": "f1ae33e6dfaf45cecca90aa6664dab41bd2b84dd36bbea3e5a0193009682695c"
+          "draft_sha256": "333b351dd07251308e4e9eee297e022d7798e8d2becefea2a277971c5dbb6b95"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ur.md",
-          "draft_sha256": "7ac2d378bdea25d8bd06bf40ee65b539e8bc51ee554af4fa1d2e2cc3a5daedd4"
+          "draft_sha256": "341686296f34174014c5584282432eadb8750331428694447ff87022ee342c16"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/vi.md",
-          "draft_sha256": "6af6e0b632e81402bd24e003bfcb09f9fb3c1c456ced0c8396626ec7d02ed729"
+          "draft_sha256": "0447fa11211c47b43e03e1cdd09dc223437dff44fa717f9e5b5c21b4a4fd9c9a"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/zh.md",
-          "draft_sha256": "dc66878f30009573f1532d58b5886eddb4cbc1f86aa4e9293f3126e7daf1b9d1"
+          "draft_sha256": "5cd4a50d381cedfba8f5a8392caa70bb45cc7cd3e8089071bd59573c65f48f03"
         }
       },
       "historical_locale_count": 19,

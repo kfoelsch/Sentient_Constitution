@@ -1,26 +1,43 @@
+<!-- locale: pt -->
+<!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
+<!-- canonical-section-sha256: 8ece0fb265f1d01b1a34d81449a3c67e1ad097f870feee5dde3bde265716acca -->
+<!-- source-title: Article XXIX-A: Justice Objective and Scope -->
+<!-- source-anchor: #article-xxix-a-justice-objective-and-scope -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: f93521e0567be176f8644b98d3c62ac71de15baa0b5e510e55172dac7d7f51fb -->
-<!-- Source anchor: #article-xxix-a-justice-objective-and-scope | Source title: Article XXIX-A: Justice Objective and Scope -->
+#### Artigo XXIX-A: Objetivo e Âmbito da Justiça
+<details>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-#### Artigo XXIX-A: Objetivo e escopo da justiça
-<details><summary>Rastreabilidade</summary>
-- Princípios de origem: Capítulo Dois [§4 Segurança](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1.5 Procedimento de colisão de direitos](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§3.3 Processo contra a degradação](core_02.000_values_principles.md#33-anti-degrading-process) e [§20 Aplicação integrada](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Implementação: [Capítulo Doze §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention); [Artigo XXIX-B](#article-xxix-b-restriction-floors).
-- Ler com [Crueldade](definitions/harm_and_proportionality.md#defa13-cruelty) (*referência do Capítulo Três para a regra contra fazer do sofrimento um fim*).
+- Origem: Princípios do Capítulo Dois
+  - [§4 Segurança](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [Capítulo Dois §12.1.5 Procedimento de Colisão de Direitos](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5),
+  - [Capítulo Dois §3.3 Processo contra Degradação](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), e
+  - [§20 Aplicação Integrada](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Desdobramentos: [Capítulo Doze §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*Violação, Correção e Prevenção*); [Artigo XXIX-B](#article-xxix-b-restriction-floors) (*Pisos de Restrição*).
+- Ler em conjunto com: [Crueldade](definitions/harm_and_proportionality.md#defa13-cruelty) (*referência do Capítulo Três para o padrão de sofrimento como finalidade no piso anticrueldade*).
 </details>
-<details><summary>Definições (O · M · A · C)</summary>
-- [Julgamento e resolução de disputas](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
+
+- [Decisão e Resolução de Disputas](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [Crueldade](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [Reparação e remediação](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Reparação e Remediação](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 - [Responsabilização](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-</details>
-<br>
-*Em termos simples: a justiça funciona por meio de **violação**, **correção** e **prevenção**. Responda ao que deu errado, conserte o que foi quebrado e sua causa e impeça a repetição — não inflija sofrimento por si só.*
-Este Artigo define o objetivo e o escopo da justiça e o piso contra a crueldade:
-- **Objetivo e escopo da justiça:** a justiça constitucional se estrutura em torno de violação, correção e prevenção. Seus objetivos principais são:
-  - responder a violações verificadas, inclusive interrompendo danos em curso;
-  - assegurar correção por restituição, reparação e mudança de conduta ou sistemas;
-  - prevenir recorrência por reabilitação, salvaguardas e outros controles duradouros quando viável;
-  - atribuir crédito e consequências aos atores corretos, com respaldo em provas no registro oficial, conforme **Subcores 10-B e 10-D** (*Registros e medição de posição*).
-- **Piso contra a crueldade:** a justiça não deve ser administrada para infligir sofrimento como fim em si mesmo. A referência no Capítulo Três é [Crueldade](definitions/harm_and_proportionality.md#defa13-cruelty).
 
+</details>
+
+<br>
+
+*Em termos simples: a justiça funciona por **violação**, **correção** e **prevenção**. Trata do que deu errado, corrige o que foi danificado e suas causas, e impede que se repita — não inflige sofrimento por si só.*
+
+Este Artigo define o objetivo e o âmbito da justiça e o piso anticrueldade:
+
+- **Objetivo e âmbito da justiça:** A justiça constitucional se organiza em torno de violação, correção e prevenção. Seus principais objetivos são:
+  - responder à violação verificada, inclusive interrompendo danos em curso;
+  - assegurar correção por restituição, remediação e mudança de conduta ou sistema;
+  - prevenir recorrência por reabilitação, salvaguardas e outros controles duradouros, quando viável;
+  - atribuir crédito e consequências aos agentes corretos, com apoio das provas no registro oficial, nos termos dos **Subcores 10-B e 10-D** (*Registros de Status e Medição de Status*).
+- **Piso anticrueldade:** A justiça não pode ser aplicada para causar sofrimento como fim em si mesmo. A definição correspondente no Capítulo Três é [Crueldade](definitions/harm_and_proportionality.md#defa13-cruelty).
+<a id="article-xxix-b-restriction-floors"></a>

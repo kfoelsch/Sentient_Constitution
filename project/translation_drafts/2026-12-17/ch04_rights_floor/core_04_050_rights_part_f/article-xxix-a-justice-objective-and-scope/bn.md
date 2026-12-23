@@ -1,26 +1,42 @@
+<!-- locale: bn -->
+<!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
+<!-- canonical-section-sha256: 8ece0fb265f1d01b1a34d81449a3c67e1ad097f870feee5dde3bde265716acca -->
+<!-- source-title: Article XXIX-A: Justice Objective and Scope -->
+<!-- source-anchor: #article-xxix-a-justice-objective-and-scope -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: f93521e0567be176f8644b98d3c62ac71de15baa0b5e510e55172dac7d7f51fb -->
-<!-- Source anchor: #article-xxix-a-justice-objective-and-scope | Source title: Article XXIX-A: Justice Objective and Scope -->
+#### অনুচ্ছেদ XXIX-A: ন্যায়বিচারের লক্ষ্য ও পরিধি
+<details>
+<summary><strong><span style="color: #2563eb;">অনুসরণসূত্র</span></strong></summary>
 
-#### অনুচ্ছেদ XXIX-A: ন্যায়বিচারের উদ্দেশ্য ও পরিসর
-<details><summary>উৎস-সূত্র</summary>
-- পূর্বসূরি নীতি: দ্বিতীয় অধ্যায়ের [§4 নিরাপত্তা](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1.5 অধিকার-সংঘাত পদ্ধতি](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§3.3 অবমাননা-রোধী প্রক্রিয়া](core_02.000_values_principles.md#33-anti-degrading-process), এবং [§20 সমন্বিত প্রয়োগ](core_02.050_governance_incentive_application.md#20-integrated-application)।
-- পরবর্তী: [দ্বাদশ অধ্যায় §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention); [অনুচ্ছেদ XXIX-B](#article-xxix-b-restriction-floors)।
-- সঙ্গে পড়ুন: [নিষ্ঠুরতা](definitions/harm_and_proportionality.md#defa13-cruelty) (*তৃতীয় অধ্যায়ের নিষ্ঠুরতা-রোধী ভিত্তি: কষ্টকে নিজেই লক্ষ্য করা যাবে না*)।
+- ভিত্তি: অধ্যায় দুইয়ের নীতিমালা
+  - [§4 নিরাপত্তা](core_02.000_values_principles.md#4-safety-harm-constraint),
+  - [অধ্যায় দুই §12.1.5 অধিকার-সংঘাত পদ্ধতি](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5),
+  - [অধ্যায় দুই §3.3 অবমাননাকর প্রক্রিয়াবিরোধী নীতি](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), এবং
+  - [§20 সমন্বিত প্রয়োগ](core_02.050_governance_incentive_application.md#20-integrated-application)।
+- পরবর্তী ব্যবস্থা: [অধ্যায় বারো §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*লঙ্ঘন, সংশোধন ও প্রতিরোধ*); [অনুচ্ছেদ XXIX-B](#article-xxix-b-restriction-floors) (*সীমাবদ্ধতার ন্যূনতম মান*)।
+- একসঙ্গে পড়ুন: [নিষ্ঠুরতা](definitions/harm_and_proportionality.md#defa13-cruelty) (*অধ্যায় তিন নিষ্ঠুরতাবিরোধী ন্যূনতম মান স্থাপন করে: কষ্ট নিজেই কোনো উদ্দেশ্য হতে পারে না*)।
 </details>
-<details><summary>সংজ্ঞা (O · M · A · C)</summary>
+
+<details>
+<summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
+
 - [বিচার ও বিরোধ নিষ্পত্তি](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [নিষ্ঠুরতা](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [প্রতিকার ও সংশোধন](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s118-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [প্রতিকার ও পুনর্বাসন](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+
 </details>
 <br>
-*সহজ ভাষায়: ন্যায়বিচার চলে **লঙ্ঘন**, **সংশোধন** ও **প্রতিরোধের** মাধ্যমে। কী ভুল হয়েছে তা মোকাবিলা করুন, যা ভেঙেছে এবং তার কারণ মেরামত করুন, পুনরাবৃত্তি ঠেকান—নিজের জন্য কষ্ট দেবেন না।*
-এই অনুচ্ছেদ ন্যায়বিচারের উদ্দেশ্য ও পরিসর এবং নিষ্ঠুরতা-রোধী ভিত্তি নির্ধারণ করে:
-- **ন্যায়বিচারের উদ্দেশ্য ও পরিসর:** সাংবিধানিক ন্যায়বিচার লঙ্ঘন, সংশোধন ও প্রতিরোধকে কেন্দ্র করে। এর প্রধান উদ্দেশ্য:
-  - চলমান ক্ষতি থামানোসহ যাচাইকৃত লঙ্ঘনের জবাব দেওয়া;
-  - ক্ষতিপূরণ, প্রতিকার এবং আচরণ বা ব্যবস্থায় পরিবর্তনের মাধ্যমে সংশোধন নিশ্চিত করা;
-  - সম্ভব হলে পুনর্বাসন, সুরক্ষা ও অন্যান্য স্থায়ী নিয়ন্ত্রণে পুনরাবৃত্তি রোধ করা;
-  - সরকারি নথির প্রমাণে সমর্থিতভাবে সঠিক পক্ষগুলোর ওপর কৃতিত্ব ও পরিণতি আরোপ, **সাবকোর 10-B ও 10-D** (*অবস্থানের রেকর্ড ও অবস্থান পরিমাপ*) অনুযায়ী।
-- **নিষ্ঠুরতা-রোধী ভিত্তি:** কষ্টকে নিজেই লক্ষ্য করে ন্যায়বিচার পরিচালনা করা যাবে না। তৃতীয় অধ্যায়ে এর নির্ধারিত স্থান [নিষ্ঠুরতা](definitions/harm_and_proportionality.md#defa13-cruelty)।
 
+*সহজভাবে: ন্যায়বিচার **লঙ্ঘন**, **সংশোধন** এবং **প্রতিরোধের** মাধ্যমে কাজ করে। যা ভুল হয়েছে তা মোকাবিলা করো, যা ভেঙেছে এবং যে কারণ তা ঘটিয়েছে তা ঠিক করো, আবার ঘটতে বাধা দাও — কষ্টকে নিজেই লক্ষ্য বানিয়ে নয়।*
+
+এই অনুচ্ছেদ ন্যায়বিচারের লক্ষ্য ও পরিধি এবং নিষ্ঠুরতাবিরোধী ন্যূনতম মান নির্ধারণ করে:
+
+- **ন্যায়বিচারের লক্ষ্য ও পরিধি:** সাংবিধানিক ন্যায়বিচার লঙ্ঘন, সংশোধন ও প্রতিরোধকে কেন্দ্র করে গঠিত। এর প্রধান উদ্দেশ্য:
+  - যাচাইকৃত লঙ্ঘনের জবাব দেওয়া, চলমান ক্ষতি থামানোসহ;
+  - ক্ষতিপূরণ, পুনর্বাসন এবং আচরণ বা ব্যবস্থার পরিবর্তনের মাধ্যমে সংশোধন নিশ্চিত করা;
+  - সম্ভব হলে পুনর্বাসন, সুরক্ষাব্যবস্থা এবং অন্যান্য দীর্ঘস্থায়ী নিয়ন্ত্রণের মাধ্যমে পুনরাবৃত্তি ঠেকানো;
+  - প্রমাণসহ সরকারি নথিতে থাকা তথ্য অনুযায়ী **উপ-মূল 10-B ও 10-D** (*অবস্থান-নথি ও অবস্থান-মাপ*) মেনে কৃতিত্ব ও পরিণতি সঠিক পক্ষের ওপর আরোপ করা।
+- **নিষ্ঠুরতাবিরোধী ন্যূনতম মান:** কষ্টকে নিজেই উদ্দেশ্য করে ন্যায়বিচার পরিচালনা করা যাবে না। অধ্যায় তিনে এই মানের ভিত্তি হলো [নিষ্ঠুরতা](definitions/harm_and_proportionality.md#defa13-cruelty)।
+<a id="article-xxix-b-restriction-floors"></a>

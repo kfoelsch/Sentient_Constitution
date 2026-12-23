@@ -10,7 +10,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVII-C: Prohibition of False Trust and Misleading Reliance](core_04.030_rights_part_d.md#article-xvii-c-prohibition-of-false-trust-and-misleading-reliance) | 19/19 | drafted_unreviewed |
 | [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) | 19/19 | drafted_unreviewed |
 | [Article XXI-A: Diagnostic Rigor and Causal Attribution](core_04.030_rights_part_d.md#article-xxi-a-diagnostic-rigor-and-causal-attribution) | 19/19 | drafted_unreviewed |
-| [Article XXIX-A: Justice Objective and Scope](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) | 0/19 | refresh_needed |
+| [Article XXIX-A: Justice Objective and Scope](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) | 19/19 | drafted_unreviewed |
 | [Article XXIX-D: Conditions of Custody and Restriction](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) | 0/19 | refresh_needed |
 | [Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) | 19/19 | drafted_unreviewed |
 | [Article XXV-A: Movement and Relocation](core_04.040_rights_part_e.md#article-xxv-a-movement-and-relocation) | 19/19 | drafted_unreviewed |
