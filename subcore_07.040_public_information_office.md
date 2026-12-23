@@ -154,7 +154,7 @@ The office produces and publishes its statistics under these rules:
   - **Equal release:** results are released to everyone at the same published time. The office records a change to the release schedule and its reason. A result's content is not a reason to suppress it or favor a recipient.
 - **Figures the Constitution assigns to it:** the office produces and publishes every statistic that another part of the Constitution assigns to it, on the schedule that part needs. These include:
   - **Wage and income benchmarks for assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay); and
-  - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §8 Working with the Other Offices](subcore_07.050_public_risk_office.md#8-working-with-the-other-offices).
+  - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §7 Working with the Other Offices](subcore_07.050_public_risk_office.md#7-working-with-the-other-offices).
 - **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
 
 <a id="41-measuring-constitutional-results"></a>

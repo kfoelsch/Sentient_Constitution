@@ -116,6 +116,19 @@ In addition to the Governance Disclosure Report above, every public institution 
 
 Where the public institution is an Independent Body under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), it also presents its yearly report in open public session under *Reports and hearings* in [Chapter Seven §6.5 Open Decisions](core_07.000_independent_bodies.md#65-open-decisions).
 
+<a id="32-public-institutions-open-basis-public-reply-and-track-record"></a>
+#### 3.2 Public Institutions: Open Basis, Public Reply, and Track Record
+
+*In plain terms: every public institution shows its work, lets anyone it names in an adverse finding or warning answer in public, corrects mistakes without hiding the earlier version, and checks its past forecasts against what actually happened.*
+
+Every public institution that publishes findings, ratings, assessments, or warnings meets three standing openness floors:
+
+- **Published with its basis:** each public finding, rating, assessment, or warning is published with the evidence, data, methods, assumptions, and uncertainty behind it, subject to [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
+- **Public reply when named:** when a public institution names a body or sentient in an adverse finding, rating, or warning, it gives that named party the draft and a published window to respond — or invites a simultaneous reply where an urgent safety or continuity warning cannot wait — and publishes the reply alongside the finding.
+- **Open corrections and track record:** errors are corrected openly with the earlier version left visible, and any public institution that issues forecasts, warnings, ratings, or estimates scores its past work against what actually happened — including where it proved wrong in either direction — in its yearly report.
+
+For Independent Bodies, [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections) applies these floors alongside its independent-body audit and challenge rules.
+
 ---
 
 **Previous file:** [core_20.000_governance.md](core_20.000_governance.md)

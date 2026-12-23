@@ -45,7 +45,7 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
   - Official statistics come from the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), and this office relies on them.
   - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches present risks to others, and risks that may arrive or need action within the first outlook horizon. This office keeps longer-term risks in its Long-Term Risk Register.
     - **Shared risks:** a risk in both registers is linked in each.
-    - **Moving risks:** a risk that moves from one horizon to the other is passed on with its history, as [Subcore 7-E §8 Working with the Other Offices](subcore_07.050_public_risk_office.md#8-working-with-the-other-offices) states.
+    - **Moving risks:** a risk that moves from one horizon to the other is passed on with its history, as [Subcore 7-E §7 Working with the Other Offices](subcore_07.050_public_risk_office.md#7-working-with-the-other-offices) states.
 - **Public accounts:**
   - The governing authority's published accounts report the obligations that later generations will carry, and this office takes them into account.
 
@@ -163,7 +163,7 @@ These rules keep the office free from pressure by those it advises:
 
 #### 3.3 Rewarded for Accuracy
 
-Under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*), members and staff may be rewarded for the accuracy of the first-outlook-horizon projections they sign, on the rules of [Subcore 7-E §7 Limits on Its Power](subcore_07.050_public_risk_office.md#7-limits-on-its-power) (*Rewarded for accuracy, not volume*):
+Under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*), members and staff may be rewarded for the accuracy of the first-outlook-horizon projections they sign, on the rules of [Subcore 7-E §3.3 Limits on Power and Accuracy Incentives](subcore_07.050_public_risk_office.md#33-limits-on-power-and-accuracy-incentives) (*Rewarded for accuracy, not volume*):
 
 - **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve. The Public Compensation Office scores the rewards and holds them until then, under [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards);
 - **What it never rewards:** whether advice is welcome; and
