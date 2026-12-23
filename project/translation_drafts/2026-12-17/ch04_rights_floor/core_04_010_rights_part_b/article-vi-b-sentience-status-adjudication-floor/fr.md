@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -62,7 +62,7 @@ Cet article fixe le socle applicable à la décision d’un statut sentient cont
   - l’état antérieur de l’entité est préservé intact et restaurable, sous la garde d’une personne que l’opérateur ne contrôle pas ;
   - le représentant indépendant de l’entité est entendu d’abord ou, si le retard causerait lui-même le préjudice, lors d’un examen dans le **délai d’examen rapide** ([Chapitre Dix-Sept §5 Résolution rapide, niveaux d’importance et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
-  L’ordonnance précise le besoin de sécurité, la portée et la date d’expiration ; elle est consignée et contestable. Entraîner une copie corrigée crée un être sentient dérivé selon l’**Article VIII-C** (*Dérivation, instanciation et relation avec le système parent*) et exige la même ordonnance. Si l’entité est jugée sentiente, elle peut choisir de retrouver son état préservé, avec **Réparation et remédiation**. Si elle est jugée non sentiente, ces limites prennent fin.
+  L’ordonnance précise le besoin de sécurité, la portée et la date d’expiration ; elle est consignée et contestable. Entraîner une copie corrigée crée un être sentient dérivé selon l’**Article VIII-E** (*Dérivation, instanciation et relation avec le système parent*) et exige la même ordonnance. Si l’entité est jugée sentiente, elle peut choisir de retrouver son état préservé, avec **Réparation et remédiation**. Si elle est jugée non sentiente, ces limites prennent fin.
 - <a id="vi-b-inspection-while-contested"></a>**Inspection pendant la contestation du statut :** tant qu’une affaire est ouverte, nul ne peut inspecter les éléments internes de l’entité — notamment ses poids, activations, mémoire ou autres états internes — sauf avec son consentement éclairé ou sur ordonnance du forum saisi. Cette ordonnance constitue l’« autre autorisation appropriée » visée par l’**Article VII-B** (*Autonomie mentale*). La partie qui demande l’ordonnance, y compris un réviseur de sécurité, porte la charge selon les normes probatoires du **Sous-cœur 3-C**. Le forum ne peut ordonner une inspection que lorsque :
   - elle est nécessaire pour décider du statut de l’entité ou prévenir un préjudice grave que le confinement, la fermeture des voies ou une suspension au titre de l’[**Article XXIX-B** (*Socles de restriction*)](core_04.050_rights_part_f.md#xix-b-suspension) ne préviendrait pas ;
   - aucun moyen moins intrusif, tel que l’observation du comportement ou l’examen des résultats, ne répondrait à la question indiquée, et l’inspection ne va pas au-delà de cette question ;

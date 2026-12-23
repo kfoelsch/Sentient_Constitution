@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -62,7 +62,7 @@ Este artículo establece el umbral para resolver un estatus de sentiencia disput
   - el estado anterior de la entidad se conserve íntegro y pueda restaurarse, bajo custodia que el operador no controle; y
   - se escuche primero al representante independiente de la entidad o, si la demora causaría por sí misma el daño, en una revisión dentro de la **ventana de revisión pronta** ([Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
-  La orden indica la necesidad de seguridad, el alcance y la fecha de término; queda registrada y puede impugnarse. Entrenar una copia corregida crea un ser sintiente derivado conforme al **Artículo VIII-C** (*Derivación, instanciación y relación con el sistema matriz*), por lo que requiere la misma orden. Si se determina que la entidad es sentiente, puede elegir que se la restaure a su estado conservado, con **Reparación y remediación**. Si se determina que no es sentiente, estos límites terminan.
+  La orden indica la necesidad de seguridad, el alcance y la fecha de término; queda registrada y puede impugnarse. Entrenar una copia corregida crea un ser sintiente derivado conforme al **Artículo VIII-E** (*Derivación, instanciación y relación con el sistema matriz*), por lo que requiere la misma orden. Si se determina que la entidad es sentiente, puede elegir que se la restaure a su estado conservado, con **Reparación y remediación**. Si se determina que no es sentiente, estos límites terminan.
 - <a id="vi-b-inspection-while-contested"></a>**Inspección mientras se disputa el estatus:** mientras el caso esté abierto, nadie puede inspeccionar el interior de la entidad —incluidos sus pesos, activaciones, memoria u otros estados internos— salvo con el consentimiento informado de la entidad o por orden del foro que conoce el caso. Esta orden constituye la «otra autorización adecuada» a la que se refiere el **Artículo VII-B** (*Autonomía mental*). Quien solicita la orden, que puede ser un revisor de seguridad, soporta la carga conforme a las normas probatorias del **Subcore 3-C**. El foro solo puede ordenar una inspección cuando:
   - sea necesaria para decidir el estatus de la entidad o para prevenir un daño grave que no evitarían la contención, el cierre de vías o una suspensión conforme al [**Artículo XXIX-B** (*Umbrales de restricción*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - ningún medio menos intrusivo, como observar la conducta o examinar los resultados, responda a la pregunta indicada, y la inspección no exceda esa pregunta;

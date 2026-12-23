@@ -4899,127 +4899,107 @@
       "source_title": "Article VI-B: Sentience-Status Adjudication Floor",
       "source_anchor": "#article-vi-b-sentience-status-adjudication-floor",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
-      "source_section_sha256": "f007d6abe15d00f2e3ade5e416a0d1c2d000ff33c22da14d886eae14cf01c883",
+      "source_section_sha256": "1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd",
       "historical_review": "No faithful 19-locale current-revision set was found for this adjudication floor. Earlier coverage was limited to an excerpt and did not include the current standing-record, contestability, and redress requirements. This is a fresh current-revision set. Source changed in move 2202 when Article VIII was split and relettered; prior drafts are retained as historical and do not count as current.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ar.md",
-          "draft_sha256": "2309ba4b8c2a72ab08ef2065ef041ee0d81208387c0205ee5bc5a1ff244aabc2"
+          "draft_sha256": "bdc03db4d9b6193c5360b12c130d2bb249068077a61fd73543be0e03dff47dd7"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/bn.md",
-          "draft_sha256": "c59a42fd65cdce16696bb3d22afde6524269e72f89f87e5f6516380952481bc9"
+          "draft_sha256": "c51bbe219598e222e5f04338915003b36ae92e279738e6d6012f766a304b5a2f"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/es.md",
-          "draft_sha256": "d2847f7bb2a34ab5f85487dc96fb9fc553e84c7e139e0256da06a93af1b0ab88"
+          "draft_sha256": "6da8a614458d7ad074a37392964851b513f8d5a8b9bc9bf117b9c37641aa5e88"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/fa.md",
-          "draft_sha256": "f0d708943bb5d327f769a358e99eb8d25f7b190286e0e59d80bd4b6ac826f598"
+          "draft_sha256": "b1f685f5eecf5873eeabf723c4c88746670ca4823b5ad786d5564073acb0faee"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/fr.md",
-          "draft_sha256": "15efbdd8422ca7a66caf813dfc51f91d86c032917b683ba2c119d69d32f7df2e"
+          "draft_sha256": "2f6ae5e3137bceba7e030eb7157ad9a2261255cd77f70ccf77a2652f25f710ac"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/hi.md",
-          "draft_sha256": "dff95c43a3cd9086b3416e2e4e705383718dc841ed07f553a3b5773b7b2a6ad3"
+          "draft_sha256": "9614aa8565dfd352f0e40fb71f3525c60ad1b7c6785c76403c52212ae5054cf6"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/id.md",
-          "draft_sha256": "e1d9801dcf8d42d643df604bfed03c2ee4061b3980f5adffbea3415bb6f553a6"
+          "draft_sha256": "8deea4ae155c0752d8c7b8f86f1174e2a5e2a39fa72b61e7e2d5ad91344ea380"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ja.md",
-          "draft_sha256": "9a421db3e12e8680258307cb9ac609b40d3079cd14321c3c6e4a4a41eec037ec"
+          "draft_sha256": "9893f6d7f82fbc46b8227cc316a24cf7b93adcd8281c3f926dc1a62d348e8014"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ko.md",
-          "draft_sha256": "217823ed41dfd38787fcf6606af2a99c6fdfdbce94eed60ce75f28a9c891460d"
+          "draft_sha256": "bfef0f5133ed86b818383b04d1e4e8022bd8cae2797ab0a9af9cb9a614c4ce0b"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/mr.md",
-          "draft_sha256": "06d7f7e4e025722001b803b602898815899bc770466af0c43c37448155488fe8"
+          "draft_sha256": "d05ea87a86c511337765e551164b2b8fe06a5eff7c9ff995277003ccb2bb2eb1"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/pt.md",
-          "draft_sha256": "fc4f8815ec1b667665b1c19340a71e6421694878a6baebbf19d16a028a286488"
+          "draft_sha256": "1502f4e9348b1371aeabafc93d3f0b8e99bc83f211829b1c0ee747b0ae2c8bdd"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ru.md",
-          "draft_sha256": "db7e57c555891c0f8121565e046caef4cbc1ecbc8a4b729d087355d8ad4f41f2"
+          "draft_sha256": "64fc5e8184274fe3b92631e20f2bcff42114b5f7e7cc7ca8457c51c84c271ff5"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ta.md",
-          "draft_sha256": "cb25e72636877e8dc4eabd6c46636de908b5b1ee153ac42fdec5f5433662db93"
+          "draft_sha256": "d7e78e69eb0980d50cba3a6763d11e88225166e75623e732d2915c7580183b29"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/te.md",
-          "draft_sha256": "443c965eeba5a08c2097a3aa5c863e9fa55c55e07d34c318082072fa3cd6165a"
+          "draft_sha256": "0e2fda25fdf3d233cf40065c8bdea08f565d58d3efc40175cdc52d67f2a49d2c"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/th.md",
-          "draft_sha256": "dbb0b4cb8efe6fee421c856b4a7206511b6897da0e13a2575e63a80865a6a1ca"
+          "draft_sha256": "fc90a54f8354a85060d831de7899c0aa82a8dbe209f626dbab2ca430fe95bcfd"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/tr.md",
-          "draft_sha256": "934a56c99433f95a499d70c253f301a23b609f093731272eca15d46eaf5105af"
+          "draft_sha256": "c29746b5b8e6dc00336cbb893084cf02ff6f660c376c609f97908435f59adc40"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ur.md",
-          "draft_sha256": "ea30888ee8f2dbc807be864683862113a4d9d42b4f3ab2650dd8ee199202e278"
+          "draft_sha256": "8d2875afa846526c6a94a33406582f345c605e1d4325bf6234a7f2e661f2760c"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/vi.md",
-          "draft_sha256": "13cf236a1bc5c0f085adc0cfc996b45751ae0638c3a65371b1f3e824b47c52fb"
+          "draft_sha256": "79bcb737575d6a790e7d4dff188ed6015b6fd215fdb2f5e8c2fafa2684b5dcce"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/zh.md",
-          "draft_sha256": "150d691420d4ece08a57734ef43d04aec789579f58ae7948ef7d0471c3439b0b"
+          "draft_sha256": "b8ff1f8dc9b2b2f1789f7f9996dcc6ca966e504cb508a6431e6308840feb148f"
         }
       }
     },
