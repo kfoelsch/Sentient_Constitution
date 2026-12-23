@@ -71,7 +71,7 @@ Added at the custodian's request, 2026-12-23, because the full text is too long 
   - the short list of source sections to read for each phase, with its word count; and
   - who does the work, a worked example, and what the group may honestly claim at each phase.
 
-  Start with the smallest profile, and have someone who has not read the Constitution try it before writing the others.
+  Start with the smallest profile, and have someone who has not read the Constitution try it before writing the others. The smallest profile is drafted (2026-12-23): [small-group guide](implementation/adoption/SMALL_GROUP_GUIDE.md), with its [source list and first-reader trial](project/plans/small_group_guide_sources_and_trial_2026-12-23.md). Still open: the first-reader trial, then the other three guides.
 
 ## TODO Maintenance and Archives
 

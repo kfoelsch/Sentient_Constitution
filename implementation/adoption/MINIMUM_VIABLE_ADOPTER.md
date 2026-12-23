@@ -297,6 +297,8 @@ Treat these as **duty homes**, not automatically as separate offices. One body m
 
 ### 6.1 Profile 1 — Operations-guide crew
 
+Step-by-step version of this profile: [`SMALL_GROUP_GUIDE.md`](SMALL_GROUP_GUIDE.md) (first draft, untested).
+
 | | |
 |---|---|
 | **Typical *N*** | 2–40 |
