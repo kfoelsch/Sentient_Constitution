@@ -26,7 +26,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXI-C: Constitutional Forum Independence and External Review](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) | 19/19 | drafted_unreviewed |
 | [Article XXXI-D: Removal for Cause and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) | 19/19 | drafted_unreviewed |
 | [Article XXXII-A: Non-Entrenchment and Revisability](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) | 19/19 | drafted_unreviewed |
-| [Article XXXII-B: Periodic Revalidation and Transparent Change](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) | 0/19 | refresh_needed |
+| [Article XXXII-B: Periodic Revalidation and Transparent Change](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) | 19/19 | drafted_unreviewed |
 | [Article XXII-B: Transparency, Auditability, and Contestability](core_04.030_rights_part_d.md#article-xxii-b-transparency-auditability-and-contestability) | 19/19 | drafted_unreviewed |
 | [Article XXII-C: Validation, Reporting, and Epistemic Stewardship](core_04.030_rights_part_d.md#article-xxii-c-validation-reporting-and-epistemic-stewardship) | 19/19 | drafted_unreviewed |
 | [Article XXIII-A: Sandboxed Scope](core_04.030_rights_part_d.md#article-xxiii-a-sandboxed-scope) | 0/19 | refresh_needed |

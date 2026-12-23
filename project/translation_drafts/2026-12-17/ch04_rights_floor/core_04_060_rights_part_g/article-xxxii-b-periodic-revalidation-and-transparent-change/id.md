@@ -1,41 +1,34 @@
-<!-- Locale: id | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: fad7a299e5507b97979b81cbb999fd6e78647580088e37c13529b4f84fef7339 | Source title: Article XXXII-B: Periodic Revalidation and Transparent Change | Source anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change | AI-assisted, unreviewed -->
+<!-- locale: id -->
+<!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
+<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
+<!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
 <a id="article-xxxii-b-periodic-revalidation-and-transparent-change"></a>
 
-#### Pasal XXXII-B: Validasi Ulang Berkala dan Perubahan Transparan
+#### Article XXXII-B: Validasi Ulang Berkala dan Perubahan Transparan
 <details>
-<summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
+<summary><strong>Trace</strong></summary>
 
-- Sumber hulu: Prinsip Bab Dua
-  - [§5 Kebenaran](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [Subinti 8-B §4 Evaluasi Sertifikasi Seluruh Sistem](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) melalui
-  - [Subinti 8-B §6 Evaluasi Rights Floor dan Domain](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), dan
-  - [Bab Dua §13 Larangan Pengesampingan Mutlak](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13).
+- Upstream: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
+<summary><strong>Definitions (O · M · A · C)</strong></summary>
 
 - [Transparansi](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Kontestabilitas](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Dapat digugat](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-
 </details>
 
 <br>
 
-*Sederhananya: perubahan konstitusional harus dilakukan secara terbuka dengan alasan yang dinyatakan, bukan melalui jalan pintas darurat, implementasi, atau penitipan.*
+*In plain terms: Perubahan konstitusional harus berlangsung terbuka dengan alasan yang dinyatakan, bukan melalui jalan pintas darurat, implementasi, atau pengampuan.*
 
-Evolusi sistem konstitusional harus tetap dapat diamati, diaudit, dan digugat menurut:
+Evolusi sistem konstitusional harus tetap dapat diamati, diaudit, dan digugat berdasarkan:
 
-- **Pasal XXVI** (*Penggunaan Kekuatan, Daya Militer, dan Sistem Pemaksaan Otonom*);
-- **Pasal XXVII** (*Keamanan, Intelijen, Kekuasaan Rahasia, dan Kontraintelijen*); dan
-- **Pasal XXVIII** (*Kedudukan untuk Menggugat dan Status Partisipasi*).
-- **Catatan perubahan material:** perubahan material harus memuat:
-  - alasan publik;
-  - dampak yang diharapkan;
-  - kesesuaian dengan **Bab Dua Puluh Satu sampai Dua Puluh Tiga**, jika berlaku.
-- **Larangan menghindari aturan:** Berdasarkan [Prinsip Konstitusional Tanpa Jalan Pintas](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), perubahan tidak boleh digunakan untuk menghindari **batas minimum Rights Floor** atau aturan perubahan Konstitusi secara sah dengan menyalurkan perubahan substantif melalui mekanisme darurat, implementasi, atau penitipan, termasuk:
-  - **Pasal IV** (*Hak atas Pendidikan yang Berpusat pada Sentient*) dan **Pasal VI** (*Hak-Hak Dasar yang Setara*);
-  - jaminan kesetaraan dalam **Pasal IV-A** (*Akses Pendidikan yang Setara*) dan **Pasal VI-C** (*Nondiskriminasi*);
-  - aturan amendemen dan ratifikasi dalam **Bab Dua Puluh Satu sampai Dua Puluh Tiga**, jika berlaku.
+- **Article XXVI** (*Penggunaan kekuatan, kekuasaan militer, dan sistem pemaksaan otonom*);
+- **Article XXVII** (*Keamanan, intelijen, kekuasaan terselubung, dan kontraintelijen*); and
+- **Article XXVIII** (*Kedudukan dan partisipasi*).
+- **Material-change record:** Perubahan material harus dicatat bersama alasan publik, dampak yang diharapkan, serta kesesuaiannya dengan Bab Dua Puluh Satu sampai Dua Puluh Tiga bila berlaku.
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Menurut Prinsip Konstitusional Anti-Penghindaran, perubahan tidak boleh digunakan untuk menghindari minimum Lantai Hak atau aturan perubahan Konstitusi yang sah dengan menyalurkan perubahan substantif melalui mekanisme darurat, implementasi, atau pengampuan. Ini mencakup hak atas pendidikan yang berpusat pada makhluk sentien dan hak dasar yang setara; jaminan kesetaraan akses pendidikan dan nondiskriminasi; serta aturan amendemen dan ratifikasi Bab Dua Puluh Satu sampai Dua Puluh Tiga bila berlaku.

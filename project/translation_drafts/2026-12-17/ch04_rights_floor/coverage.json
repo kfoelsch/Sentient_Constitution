@@ -2452,128 +2452,108 @@
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXII-B: Periodic Revalidation and Transparent Change",
       "source_anchor": "#article-xxxii-b-periodic-revalidation-and-transparent-change",
-      "source_file_sha256": "57212135bf3831e7aa22971e66681a37626c56579f75dd988777416f8f90d960",
+      "source_file_sha256": "d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6",
       "source_section_sha256": "a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 fad7a299e5507b97979b81cbb999fd6e78647580088e37c13529b4f84fef7339; current source section changed to a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/ar.md",
-          "draft_sha256": "e62fbd0fdf4f9af62882db5d7d28b39f7a65f45508694fa47cec6c55a37368c6"
+          "draft_sha256": "c5c3556c67eb965b8499b7067c7fa0c7119caeb7a65358f98a83f9e0eddb2c37"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/bn.md",
-          "draft_sha256": "1603b87010a93a7d8d94b5e6da364c8d284a85748bb0a4f4553204e9589e63ef"
+          "draft_sha256": "e23bb8b880db8e49e609e9c59dfcedbc0d31edeeaba6778ec73ff4467f8e23d3"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/es.md",
-          "draft_sha256": "917a0b0c2f9be7eaba65e2580e6c1c94efb794d4d8e9fafd3925d055027a7d5d"
+          "draft_sha256": "836bd0097d1962f8bf2b664460e1f0df5e782259169b664e6e59b6682bdf2357"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/fa.md",
-          "draft_sha256": "325db46db0c870cc6cb72032b40a337811a5b4e071e381278263837e2f911f4b"
+          "draft_sha256": "58067e11987f580557a7effa3365888396dd2945e67377e340645a2de87bfcfd"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/fr.md",
-          "draft_sha256": "16a6fbaf6a07d94324ddb6f7cd4aaee269d71364cc628bba19cdaf69c38e27ff"
+          "draft_sha256": "38adea2b8fc7063a144824211e02c19c18ea662b05e9d402ee047369f6920050"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/hi.md",
-          "draft_sha256": "e0c80e40fbd24fe0dc8bc1cfd6fa686ac1dd2179f708df34a74b89a8df50c55b"
+          "draft_sha256": "7cb8fba451ef6772fa8231c66957caf95341e7d2d0ad4729700c236481049df4"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/id.md",
-          "draft_sha256": "da0cdfb21d0e000a9a8d8b8d31921fbe17e937f79b8e65f41e5e8f53f42038c5"
+          "draft_sha256": "8e293797ee46cedc569088a52370e4f3eb191aff7a5e7f3329905425b210d0d8"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/ja.md",
-          "draft_sha256": "2ac196c61c507ba0b9119afac6ba6448cc3405b5ebf64607662cc44e7627a8f0"
+          "draft_sha256": "34318d88c6cf7db36b91555b9102b9c6a6869e4dd5685a49ab014efa122a7150"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/ko.md",
-          "draft_sha256": "48683b51e58c8dac9dd099effc13760bd34684553b452eab80665f9b008b8b1d"
+          "draft_sha256": "a2c00371d204866134383fe130f526f00c8258b3b22ccafd0c8e35ca4c0f54c1"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/mr.md",
-          "draft_sha256": "4bc1e47da41889ea666a0a9f0649142b0120da8e0df87229cb4e7e96ecc108cb"
+          "draft_sha256": "7b3a878aef9ebc5d1eb57df1ed0fff1e90178d1938eaa19da7a721415447323d"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/pt.md",
-          "draft_sha256": "c3c63e79c4c52a51920b952ac8f7b2af8c464aa133c7321ff4bbb8d267f7fc0f"
+          "draft_sha256": "0a0cd305059d14d4e88a28e9024fb83124bf865b854f6c735d07a02fec8b5f97"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/ru.md",
-          "draft_sha256": "ca82a8f8ad012b8611fcab3caec92f4c3e4b07639bda192e9785f7e46256a285"
+          "draft_sha256": "253099ad0f049d590b3cdcae707219050fe8d8db2c742db4eec80c7b098917c1"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/ta.md",
-          "draft_sha256": "238a76c863b74703611a99a1ef93f40e5994089a5ac5aedec8909cb2279cea05"
+          "draft_sha256": "3c6e06e0ccc36e6be54fc879b6c88f2ad49c2c083a3ee82af0f67569306e7a1d"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/te.md",
-          "draft_sha256": "8d954b1d81fe1e5d78ec27c9f77ba9c7d1de40eb9983b43ccdcc4a2b81271dd0"
+          "draft_sha256": "771b42135942191c9909094ee420b91262d8c8877ce768920f6997cf216bf6f1"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/th.md",
-          "draft_sha256": "bd91c382ad75360a353948315ba64f96cfbad3f81cd7f433108449af0ecbc0d1"
+          "draft_sha256": "2665ae0d2b4f0780d2677c2432a69d895f0c2b4d9660803c2392518823141c68"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/tr.md",
-          "draft_sha256": "9848cf15f282364f67307e2690094abf95ad269b51325c5d31650486681a3d86"
+          "draft_sha256": "d922701203edd9f1c3e98fa6bbb31dacc8b91b52bf72c9d7b8ac4f86a5fb9b7e"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/ur.md",
-          "draft_sha256": "d1e590659d679f574dac31a2721d8cea83bd4e64115fb7fe8bd728631f9537c5"
+          "draft_sha256": "49b7d8ac905b24c0e4d3071bd9ec728d9e4c84d8e3c61eaab617364b70a610d8"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/vi.md",
-          "draft_sha256": "06cba40a9f7fa3a11284a8d71664704bd6706382dbbd61dd1904192c5ea0798d"
+          "draft_sha256": "37f4300709efbb803ce03a882e9a37f4e343e57926a07b9fe23068105e09dccd"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-b-periodic-revalidation-and-transparent-change/zh.md",
-          "draft_sha256": "b09312a20fc496759793a68e1806da6528e1a9315dcc9934acbd1ab42ded5541"
+          "draft_sha256": "658c7de79ee37d89e29dbf8b48516626d3f51e6ad69c52c6851ed4269285f03b"
         }
       },
       "historical_locale_count": 19,

@@ -1,41 +1,34 @@
-<!-- Locale: tr | Source file SHA: 00286f751a2246145ed9c4349eb8f025a69bfdb798c95dac7393adba5cbb899d | Section SHA: fad7a299e5507b97979b81cbb999fd6e78647580088e37c13529b4f84fef7339 | Source title: Article XXXII-B: Periodic Revalidation and Transparent Change | Source anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change | AI-assisted, unreviewed -->
+<!-- locale: tr -->
+<!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
+<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
+<!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
 <a id="article-xxxii-b-periodic-revalidation-and-transparent-change"></a>
 
-#### Madde XXXII-B: Periyodik Yeniden Doğrulama ve Şeffaf Değişiklik
+#### Article XXXII-B: Düzenli Yeniden Doğrulama ve Şeffaf Değişiklik
 <details>
-<summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
+<summary><strong>Trace</strong></summary>
 
-- Üst kaynaklar: İkinci Bölüm ilkeleri
-  - [§5 Hakikat](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
-  - [Alt Çekirdek 8-B §4 Tüm Sistem Sertifikasyon Değerlendirmesi](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) üzerinden
-  - [Alt Çekirdek 8-B §6 Haklar Tabanı ve Alan Değerlendirmeleri](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) ve
-  - [İkinci Bölüm §13 Mutlak Üstünlük Sağlama Yasağı](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (2.020 §13).
+- Upstream: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [§6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and [Chapter Two §13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
+<summary><strong>Definitions (O · M · A · C)</strong></summary>
 
 - [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-
+- [İtiraz edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 </details>
 
 <br>
 
-*Basitçe: anayasal değişiklikler, olağanüstü hâl, uygulama veya muhafaza yollarındaki kestirmelerle değil, gerekçeleri açıklanarak açıkça yapılmalıdır.*
+*In plain terms: Anayasal değişiklikler acil durum, uygulama veya vesayet kestirmeleriyle değil, açıkça ve gerekçeleri belirtilerek yapılmalıdır.*
 
-Anayasal sistemlerin evrimi şu maddeler uyarınca gözlemlenebilir, denetlenebilir ve itiraza açık kalmalıdır:
+Anayasal sistemlerin evrimi şu güvenceler altında gözlemlenebilir, denetlenebilir ve itiraz edilebilir kalmalıdır:
 
-- **Madde XXVI** (*Güç Kullanımı, Askerî Güç ve Otonom Zorlayıcı Sistemler*);
-- **Madde XXVII** (*Güvenlik, İstihbarat, Gizli Güç ve Karşı Casusluk*); ve
-- **Madde XXVIII** (*Dava Ehliyeti ve Katılım Durumu*).
-- **Maddi değişiklik kaydı:** Maddi değişiklikler şunları içermelidir:
-  - kamuya açıklanmış gerekçeler;
-  - beklenen etkiler;
-  - uygun olduğu ölçüde **Yirmi Bir ila Yirmi Üçüncü Bölümlerle** uyumluluk.
-- **Dolaylı yoldan aşma yasağı:** [Anayasal Dolanmayı Önleme İlkesi](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) uyarınca değişiklikler, **Rights Floor asgari gereklerini** veya Anayasayı hukuka uygun biçimde değiştirme kurallarını aşmak için kullanılamaz. Esasa ilişkin değişiklikleri olağanüstü hâl, uygulama ya da muhafaza mekanizmalarından geçirmek de yasaktır; bunlara şunlar dahildir:
-  - **Madde IV** (*Sentient Merkezli Eğitim Hakkı*) ve **Madde VI** (*Eşit Temel Haklar*);
-  - **Madde IV-A** (*Eğitime Eşit Erişim*) ve **Madde VI-C** (*Ayrımcılık Yapmama*) kapsamındaki eşitlik güvenceleri;
-  - uygun olduğu ölçüde **Yirmi Bir ila Yirmi Üçüncü Bölümlerdeki** değişiklik ve onay kuralları.
+- **Article XXVI** (*Kuvvet kullanımı, askerî güç ve özerk zorlayıcı sistemler*);
+- **Article XXVII** (*Güvenlik, istihbarat, örtülü güç ve karşı istihbarat*); and
+- **Article XXVIII** (*Statü ve katılım*).
+- **Material-change record:** Maddi değişiklikler; kamuya açık gerekçeleri, beklenen etkileri ve uygunsa Yirmi Birinci ila Yirmi Üçüncü Bölümlerle uyumluluğu içeren bir kayıt taşımalıdır.
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Anayasal Dolanmayı Önleme İlkesi uyarınca değişiklikler, Haklar Tabanının asgari gereklerini veya Anayasanın hukuka uygun değiştirilmesi kurallarını aşmak için kullanılamaz; esaslı değişiklikler acil durum, uygulama ya da vesayet mekanizmalarına yönlendirilemez. Buna sentient-merkezli eğitim hakkı ve eşit temel haklar; eğitimde eşit erişim ve ayrımcılık yapmama güvenceleri; uygun olduğunda Yirmi Birinci ila Yirmi Üçüncü Bölümlerin değişiklik ve onay kuralları dahildir.
