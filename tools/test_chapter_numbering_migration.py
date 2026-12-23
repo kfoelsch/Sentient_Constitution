@@ -141,7 +141,7 @@ def main() -> int:
 
     import renumber_corpus_chapters as rewrite
     import trace_widget_numbering as trace_rewrite
-    import router_table_lib as router_rewrite
+    import router_bidirectional_sync as router_sync
     rewritten_sources = {path.relative_to(root).as_posix() for path in rewrite.walk(root)}
     assert not any(path.startswith("_pages_site/") for path in rewritten_sources)
     assert not {
@@ -171,40 +171,43 @@ def main() -> int:
     assert nested_lines[-1] == "- Short: [One](one.md); [Two](two.md)"
     assert trace_rewrite.nested_long_lines(nested) == nested
 
-    # Remove orphaned child bullets left when a prior D14 pass split a
-    # generated router annotation before the annotation itself was stripped.
-    routed_fixture = (
-        "- Chapter Two basis: §3.1.\n"
-        "  - **CJS-0.105 §1** (*Topic router*). Mandatory read-with: **CJS-3.110 §3**,\n"
-        "  - **CI-6.215 §3** (*Contest-integrity monitoring*).\n"
-        "  - **CJS-0.105 §1** (*Topic router*); primary owners\n"
-        "  - **CI-16.205** (*Appointment and removal*),\n"
-        "- Ordinary downstream reference: **CJS-3.110 §3**.\n"
-    )
-    cleaned_routes = router_rewrite.strip_routing_annotations(routed_fixture)
-    assert "Topic router" not in cleaned_routes
-    assert "CI-6.215" not in cleaned_routes
-    assert "CI-16.205" not in cleaned_routes
-    assert "Ordinary downstream reference" in cleaned_routes
+    # The corpus routes match the router table, so a sync has nothing to change.
+    sync_tool = [sys.executable, str(root / "tools/router_bidirectional_sync.py"), "--root"]
+    sync_report = subprocess.check_output([*sync_tool, str(root)], cwd=root, text=True)
+    assert "Dry run: 0 files would change." in sync_report, sync_report
 
-    # The maintained routing lines follow the current house style, not the sync tool's old layout,
-    # so check the routes themselves, then check on a copy that a second sync changes nothing.
-    route_report = subprocess.run(
-        [sys.executable, str(root / "tools/router_bidirectional_audit.py"), "--root", str(root)],
-        cwd=root, text=True, capture_output=True, check=True,
-    ).stdout
-    assert "- `PASS`" in route_report, route_report
-
+    # On a copy, damage a file's routes and check that a sync repairs them and nothing else.
     with tempfile.TemporaryDirectory(prefix="router-sync-test-") as temp_name:
         temp_root = Path(temp_name)
-        for folder in (path for path in root.glob("corpus_*") if path.is_dir()):
-            shutil.copytree(folder, temp_root / folder.name)
-        (temp_root / "tools/architecture").mkdir(parents=True)
-        shutil.copy2(root / "tools/architecture/chapter_numbers.json",
-                     temp_root / "tools/architecture/chapter_numbers.json")
-        sync = [sys.executable, str(root / "tools/router_bidirectional_sync.py"), "--root", str(temp_root)]
-        subprocess.run([*sync, "--write"], cwd=root, check=True, capture_output=True)
-        sync_report = subprocess.check_output(sync, cwd=root, text=True)
+        for folder in router_sync.CORPUS_FOLDERS:
+            shutil.copytree(root / folder, temp_root / folder)
+        probe = temp_root / "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md"
+        before = probe.read_text(encoding="utf-8")
+        routes = router_sync.route_entries(before)
+        assert len(routes) >= 3
+        lines = before.splitlines()
+        stale = lines[routes[0].start].replace(routes[0].key[1], "CJS-R99")
+        lines[routes[1].start] = lines[routes[1].start].replace("CJS-0.105", "CJS-9.999")
+        del lines[routes[2].start : routes[2].end]
+        lines.insert(routes[0].start, stale)
+        probe.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        subprocess.run([*sync_tool, str(temp_root), "--write"], cwd=root, check=True, capture_output=True)
+        after = probe.read_text(encoding="utf-8")
+        repaired = {route.key: route.text for route in router_sync.route_entries(after)}
+        assert repaired.keys() == {route.key for route in routes}
+        assert all(router_sync.same_route(repaired[route.key], route.text) for route in routes)
+
+        def other_lines(text: str) -> list[str]:
+            kept = text.splitlines()
+            for route in reversed(router_sync.route_entries(text)):
+                del kept[route.start : route.end]
+            return kept
+
+        assert other_lines(after) == other_lines(before)
+        for path in temp_root.glob("corpus_*/*.md"):
+            if path != probe:
+                assert path.read_bytes() == (root / path.relative_to(temp_root)).read_bytes(), path
+        sync_report = subprocess.check_output([*sync_tool, str(temp_root)], cwd=root, text=True)
         assert "Dry run: 0 files would change." in sync_report, sync_report
 
     # Exercise the real finalizer in an isolated fixture. Historically its

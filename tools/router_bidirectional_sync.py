@@ -1,38 +1,139 @@
 #!/usr/bin/env python3
-"""Insert CJS-0.105 §1 topic-routing trace bullets for bidirectional routing."""
+"""Keep CJS-0.105 §1 topic-routing Trace lines in step with the router table.
+
+The router table decides which routes a section carries and what each one says. The corpus decides
+where each line sits and whether its references are nested, so a route whose text already matches
+is left exactly as it is. A route is rewritten in place when its text is out of date, added at the
+end of the section's Trace when it is missing, and removed when the table no longer has it.
+"""
 
 from __future__ import annotations
 
 import argparse
 import re
 from collections import defaultdict
+from dataclasses import dataclass
 from pathlib import Path
 
 from router_table_lib import (
     CORPUS_FOLDERS,
-    apply_topic_routing_to_trace,
+    TOPIC_ROUTE_BULLET_RE,
+    append_routing_to_trace,
     build_section_index,
     extract_section,
     load_router_rows,
     primary_owner_line,
     read_with_line,
     section_title,
-    strip_legacy_router_read_labels,
-    strip_routing_annotations,
 )
 
-LEGACY_PRIMARY_RE = re.compile(
-    r"^.*(?:\*\*Joint read:\*\*|for cross-implementation routing, read this section with).*\*\*CJS-R[^*]+\*\*.*$",
-    re.I | re.M,
+ROUTE_KEY_RE = re.compile(
+    r"Topic routing \((primary owner|mandatory read-with)\):\s+\*\*(CJS-R[^*]+)\*\*"
 )
+# A nested item that only names a group, such as ``**Institutions:**``.
+GROUP_LABEL_RE = re.compile(r"^\*\*[^*]+:\*\*$")
+# A topic shortened with an ellipsis; where exactly it was cut does not matter.
+SHORT_TOPIC_RE = re.compile(r"\(\*([^*]{60})[^*]*…\*\)")
+NESTED_REFERENCES = 4
+
+RouteKey = tuple[str, str]
 
 
-def repair_heading_markdown(content: str) -> str:
-    content = content.replace("---##", "---\n\n##")
-    content = re.sub(r"([.!?])(###)", r"\1\n\n\2", content)
-    content = re.sub(r"(\S) (###)", r"\1\n\n\2", content)
-    content = re.sub(r"(<br>\n)\n{3,}", r"\1\n\n", content)
-    return content
+@dataclass
+class RouteEntry:
+    """One routing item in a file: its line range, indent, and text with any nesting flattened."""
+
+    start: int
+    end: int
+    indent: str
+    text: str
+    key: RouteKey | None
+
+
+def route_key(text: str) -> RouteKey | None:
+    match = ROUTE_KEY_RE.search(text)
+    return (match.group(1), match.group(2).strip()) if match else None
+
+
+def route_entries(text: str) -> list[RouteEntry]:
+    lines = text.splitlines()
+    entries: list[RouteEntry] = []
+    index = 0
+    while index < len(lines):
+        match = TOPIC_ROUTE_BULLET_RE.match(lines[index])
+        if not match:
+            index += 1
+            continue
+        indent = match.group("indent")
+        end = index + 1
+        while end < len(lines) and lines[end].strip():
+            if len(lines[end]) - len(lines[end].lstrip()) <= len(indent):
+                break
+            end += 1
+        parts = [re.sub(r"^\s*-\s+", "", line).strip() for line in lines[index:end]]
+        parts = [part for part in parts if not GROUP_LABEL_RE.match(part)]
+        flat = re.sub(r"\s+", " ", " ".join(parts))
+        entries.append(RouteEntry(index, end, indent, flat, route_key(flat)))
+        index = end
+    return entries
+
+
+def same_route(first: str, second: str) -> bool:
+    """Whether two routes say the same thing, ignoring list punctuation and where a topic is cut."""
+
+    def normal(text: str) -> str:
+        return re.sub(r"[\s,;:.]+", " ", SHORT_TOPIC_RE.sub(r"(*\1…*)", text)).strip()
+
+    return normal(first) == normal(second)
+
+
+def route_lines(indent: str, text: str) -> list[str]:
+    """Lay out one route, nesting its references when there are four or more."""
+    match = re.match(r"(.*(?:Mandatory read-with|primary owners)):? (\*\*.*)\.$", text)
+    items = re.split(r", (?=\*\*)", match.group(2)) if match else []
+    if len(items) < NESTED_REFERENCES:
+        return [f"{indent}- {text}"]
+    nested = [f"{indent}  - {item};" for item in items]
+    nested[-1] = nested[-1][:-1] + "."
+    return [f"{indent}- {match.group(1)}:", *nested]
+
+
+def sync_file(text: str, expected: dict[str, dict[RouteKey, str]]) -> str:
+    """Return ``text`` with its routes matching ``expected`` (section ID -> route -> line)."""
+    spans: dict[str, tuple[int, int]] = {}
+    for section_id in expected:
+        section = extract_section(text, section_id)
+        if section is None:
+            print(f"skip unextracted section {section_id}")
+            continue
+        first = text[: text.index(section)].count("\n")
+        spans[section_id] = (first, first + section.count("\n") + 1)
+
+    lines = text.splitlines()
+    present: set[tuple[str, RouteKey]] = set()
+    for entry in reversed(route_entries(text)):
+        wanted = None
+        for section_id, (first, last) in spans.items():
+            if first <= entry.start < last and entry.key in expected[section_id]:
+                wanted = expected[section_id][entry.key]
+                present.add((section_id, entry.key))
+        if wanted is None:
+            del lines[entry.start : entry.end]
+        elif not same_route(wanted, entry.text):
+            lines[entry.start : entry.end] = route_lines(entry.indent, wanted)
+    updated = "\n".join(lines) + ("\n" if text.endswith("\n") else "")
+
+    for section_id in spans:
+        missing = [
+            line
+            for key, route in sorted(expected[section_id].items())
+            if (section_id, key) not in present
+            for line in route_lines("", route)
+        ]
+        if missing:
+            section = extract_section(updated, section_id)
+            updated = updated.replace(section, append_routing_to_trace(section, missing), 1)
+    return updated
 
 
 def parse_args() -> argparse.Namespace:
@@ -44,24 +145,6 @@ def parse_args() -> argparse.Namespace:
         help="Apply updates to corpus files.",
     )
     return parser.parse_args()
-
-
-def strip_router_lines(section_text: str) -> str:
-    lines = strip_routing_annotations(section_text).splitlines()
-    kept: list[str] = []
-    for line in lines:
-        if LEGACY_PRIMARY_RE.match(line):
-            continue
-        kept.append(line)
-    return "\n".join(kept)
-
-
-def apply_router_lines(section_text: str, router_lines: list[str]) -> str:
-    cleaned = strip_router_lines(section_text)
-    updated = apply_topic_routing_to_trace(cleaned, router_lines)
-    stripped = section_text.rstrip("\n")
-    suffix = section_text[len(stripped) :]
-    return updated.rstrip("\n") + suffix
 
 
 def main() -> int:
@@ -80,84 +163,41 @@ def main() -> int:
             )
         return title_cache[section_id]
 
-    primary_lines: dict[str, list[str]] = defaultdict(list)
-    read_with_lines: dict[str, list[str]] = defaultdict(list)
+    expected: dict[Path, dict[str, dict[RouteKey, str]]] = defaultdict(lambda: defaultdict(dict))
+
+    def expect(section_id: str, line: str) -> None:
+        path = index.get(section_id)
+        if path is None:
+            print(f"skip missing section {section_id}")
+            return
+        key = route_key(line)
+        assert key is not None, line
+        expected[path][section_id][key] = line
 
     for row in rows:
         for attach in row.primary_attach:
-            line = primary_owner_line(row, namer)
-            if line not in primary_lines[attach]:
-                primary_lines[attach].append(line)
-        primary_label = (
-            row.primary_attach[0] if len(row.primary_attach) == 1 else ", ".join(row.primary_attach)
-        )
+            expect(attach, primary_owner_line(row, namer))
         for attach in row.read_with_attach:
-            if attach in row.primary_attach:
-                continue
-            line = read_with_line(row, namer)
-            if line not in read_with_lines[attach]:
-                read_with_lines[attach].append(line)
+            if attach not in row.primary_attach:
+                expect(attach, read_with_line(row, namer))
 
-    all_sections = sorted(set(primary_lines) | set(read_with_lines))
-    changed_files: dict[Path, str] = {}
-    original_files: dict[Path, str] = {}
-
-    # Clear generated routing annotations across each corpus file before
-    # rebuilding them at their qualified section. This also removes legacy
-    # file-level Trace bullets and nested descendants left by earlier formats.
+    changes: dict[Path, str] = {}
     for folder in CORPUS_FOLDERS:
-        folder_path = root / folder
-        if not folder_path.is_dir():
-            continue
-        for path in folder_path.glob("*.md"):
+        for path in sorted((root / folder).glob("*.md")):
             original = path.read_text(encoding="utf-8")
-            original_files[path] = original
-            cleaned = strip_legacy_router_read_labels(strip_router_lines(original))
-            if cleaned != original:
-                changed_files[path] = cleaned
-
-    for section_id in all_sections:
-        path = index.get(section_id)
-        if not path:
-            print(f"skip missing section {section_id}")
-            continue
-        original = changed_files.get(path, path.read_text(encoding="utf-8"))
-        section_text = extract_section(original, section_id)
-        if not section_text:
-            print(f"skip unextracted section {section_id}")
-            continue
-        lines = sorted(primary_lines.get(section_id, []) + read_with_lines.get(section_id, []))
-        updated_section = apply_router_lines(section_text, lines)
-        if updated_section == section_text:
-            continue
-        changed_files[path] = original.replace(section_text, updated_section, 1)
-
-    net_changes: dict[Path, str] = {}
-    import trace_widget_numbering
-
-    trace_numbers = trace_widget_numbering.registry_numbers(root)
-    for path, content in changed_files.items():
-        content = trace_widget_numbering.transform(
-            content,
-            path,
-            root,
-            trace_numbers,
-            add_numbers=False,
-            nest_references=True,
-        )
-        repaired = repair_heading_markdown(content)
-        if repaired != original_files.get(path, path.read_text(encoding="utf-8")):
-            net_changes[path] = repaired
+            updated = sync_file(original, expected.get(path, {}))
+            if updated != original:
+                changes[path] = updated
 
     if args.write:
-        for path, content in net_changes.items():
+        for path, content in changes.items():
             path.write_text(content, encoding="utf-8")
             print(f"update {path.relative_to(root)}")
-        print(f"Wrote {len(net_changes)} files.")
+        print(f"Wrote {len(changes)} files.")
     else:
-        for path in net_changes:
+        for path in changes:
             print(f"would update {path.relative_to(root)}")
-        print(f"Dry run: {len(net_changes)} files would change. Pass --write to apply.")
+        print(f"Dry run: {len(changes)} files would change. Pass --write to apply.")
     return 0
 
 
