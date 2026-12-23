@@ -2119,128 +2119,108 @@
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXI-C: Constitutional Forum Independence and External Review",
       "source_anchor": "#article-xxxi-c-constitutional-forum-independence-and-external-review",
-      "source_file_sha256": "57212135bf3831e7aa22971e66681a37626c56579f75dd988777416f8f90d960",
+      "source_file_sha256": "d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6",
       "source_section_sha256": "7262c6f794977407e2959ec28a2cf778d700de6ef2ed323d21d5c3cd1d1727a8",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 fe07be2352d8507e63da599d579da772f9abdaf9778c071edb0e8fb5ade81230; current source section changed to 7262c6f794977407e2959ec28a2cf778d700de6ef2ed323d21d5c3cd1d1727a8 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/ar.md",
-          "draft_sha256": "7a7ddf9174b8dfe10d8e0971971230322c739d6e56176f55f6414b647335912e"
+          "draft_sha256": "433a66dc003abfc5386381c09efcf4f399482ac80e14af35d4bc8ecfa1b8ce6c"
         },
         "bn": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/bn.md",
-          "draft_sha256": "560376dcb55a242f821830839932ad04f2f6bb4c8bc09d6a3421732370126057"
+          "draft_sha256": "b2614eb05149be6846145179655a5a33060ffc48a8dd063117d891c68b33f6fa"
         },
         "es": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/es.md",
-          "draft_sha256": "2a982221eca7a232c9129343102aac6862f9dc63b8f77da61a1d76a07a5b60cf"
+          "draft_sha256": "e24c2fe81dc3cf8710d1fdfaedab35d758f8548f0d72531b9f66f4f8c3a24d1e"
         },
         "fa": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/fa.md",
-          "draft_sha256": "fdee05bd801723f435f0d383cafe962849159fcd39f3d349cbfda0a8c4cd2e1c"
+          "draft_sha256": "d28cc6dfbe0c395b2a228ac2dff1d5d15f6bc3df1d826aaca51e6ccca8a04da5"
         },
         "fr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/fr.md",
-          "draft_sha256": "3fb7111e296ccd919c0860a7b2ad5c847dd9ba4f46d6d0e90590893661d49eb9"
+          "draft_sha256": "df47c463b03e9e7d6959b65370ee4bf8bf5feb245cda61ca5ebb669b3d3dbc44"
         },
         "hi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/hi.md",
-          "draft_sha256": "82c2ac9dd0ebac3e35b0ea208b1c4157089f7f6d4da2b10fc2d43c2c09296057"
+          "draft_sha256": "0da5107c42629ad1c0785485efd50c69c9e61710c40073128213f1712d19eaf6"
         },
         "id": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/id.md",
-          "draft_sha256": "0c74d93de216234751168f4771ad25bf9057b7798eec6be82b7f6d146d4ff7fc"
+          "draft_sha256": "b1d543ded1932605647935f8d3dcf8de7c7835396453d27edbf7d9ffa2747651"
         },
         "ja": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/ja.md",
-          "draft_sha256": "9a9e58a26dbe243b07d79a68b73bdde377d4e81c321183caf2db93627db93dfa"
+          "draft_sha256": "906145491dae58419e6e753dde5a58395c3bac88ce74769205a6c6e55894b062"
         },
         "ko": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/ko.md",
-          "draft_sha256": "0b13437b7b0987f4d24484a1756e5559ffe0313f93456201a144cdfedd1a6f32"
+          "draft_sha256": "52b192768f23d800246bfd88b584ccfbfa7378e20912d1de31593add6517429f"
         },
         "mr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/mr.md",
-          "draft_sha256": "10c6cdd2387157a519911964400b9df1f6a3073a468ae3bc1883af153e6a6cf7"
+          "draft_sha256": "8ab8a0948b216f6b02fef9c5563222e54e5639b2b1f76e6e319d6f430664d0f4"
         },
         "pt": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/pt.md",
-          "draft_sha256": "03dcd97e7efa7fd22a347fdfc9917c314c17045e0a08d93968cd1689dac2a118"
+          "draft_sha256": "a32d979ee9a260cd25a1b986c315f268fdea2c4d2433f8c46cd7fc65c238c190"
         },
         "ru": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/ru.md",
-          "draft_sha256": "f243940443750a7047d9837d897b0fe453378ddca6f2a45c25f97fc68892eb33"
+          "draft_sha256": "839ea41023ed602ed9b68f890809259dfcd44efcfc0b3a5c7439f427750d7a39"
         },
         "ta": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/ta.md",
-          "draft_sha256": "49b4e17dbb4fca18c2d343f5c3181eccc74fe7fb18f682874ae6537a284a5616"
+          "draft_sha256": "3ebb691d8406632c8ea94be0042173d23deaf921fb7659a15a07db394ed80885"
         },
         "te": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/te.md",
-          "draft_sha256": "11df1d672fb126a6a2d10c97a3f882826346b86d56b40ddc6c3386a089ce9460"
+          "draft_sha256": "be828090f18f8a99a865246d95effe1820c18b01b588cc7d25cfe24a0bacafcc"
         },
         "th": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/th.md",
-          "draft_sha256": "96916f783f2e70530f8ff87945dc2d1ef90b8f0e2ffb48e6084d90c83b1a1785"
+          "draft_sha256": "087e9b320df58fc46d5c90b844f750b5e48d3c84daa82b82427cedcaf996d374"
         },
         "tr": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/tr.md",
-          "draft_sha256": "856257787b2b66e5b7220815a732e5e68b010382bc5f0c27a20c8e40d5b234e9"
+          "draft_sha256": "161821bcc74bc364af24d2f2961cbe655ae35b4d361c26bae5515976cc535b77"
         },
         "ur": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/ur.md",
-          "draft_sha256": "ea0c86fa8dd0474c661a2175eae029b87594e373649d334a5560fe9395c6a717"
+          "draft_sha256": "dc47bdaf4d4e026111dfe0b6101450e893afd726a171e1e6503d7c4ded0791e9"
         },
         "vi": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/vi.md",
-          "draft_sha256": "0d615696444e840540903105534f9a2128a420d795952335936bbb9d9e0c3cbd"
+          "draft_sha256": "66e8e00bcab0fbda913edc3b7912206ff9ca51413800b9dfe6d0dff0d37e01f5"
         },
         "zh": {
-          "status": "stale_source_revision",
+          "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-c-constitutional-forum-independence-and-external-review/zh.md",
-          "draft_sha256": "2a14b0577266f247e1052bbac3457413028c5f2552ffa02cdc93ea7ecc493e7f"
+          "draft_sha256": "130e5326ffc7f2876ebb5a9a43cc143bf64695a4acb8b7e85306752c977ee3e3"
         }
       },
       "historical_locale_count": 19,
