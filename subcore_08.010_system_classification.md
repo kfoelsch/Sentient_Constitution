@@ -150,7 +150,11 @@ Use the **highest applicable** classification where credible risk touches **surv
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Read with: [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+- Read with:
+  - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*);
+  - [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold);
+  - [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (2.010 §11.4);
+  - **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline (adopter-tunable)*).
 
 </details>
 
@@ -161,7 +165,7 @@ Use the **highest applicable** classification where credible risk touches **surv
 <a id="41-concentration-thresholds-and-mitigation-triggers"></a>
 **4.1. Concentration thresholds and mitigation triggers.**
 
-Operators must maintain **concentration monitoring** tied to class-scaled obligations, including the following:
+**Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations, including the following:
 
 - **Setting up monitoring:**
   - For systems with **material external** impact (especially **Class A, B, and C**), define and maintain **concentration indicators** (e.g. control-share persistence, dependency concentration, interface gatekeeping, allocation-influence concentration)
