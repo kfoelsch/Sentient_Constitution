@@ -5482,6 +5482,115 @@
           "draft_sha256": "150d691420d4ece08a57734ef43d04aec789579f58ae7948ef7d0471c3439b0b"
         }
       }
+    },
+    "article-vii-a-self-ownership-of-body": {
+      "source_file": "core_04.010_rights_part_b.md",
+      "source_title": "Article VII-A: Self-Ownership of Body",
+      "source_anchor": "#article-vii-a-self-ownership-of-body",
+      "source_file_sha256": "d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936",
+      "source_section_sha256": "92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8",
+      "historical_review": "No faithful 19-locale current-revision Article VII-A set was found; legacy Part B coverage was limited to an excerpt. The current text includes the public-health requirements regime and its consent, data-handling, exposure-limit, enforcement, and contested-case rules. This is a fresh current-revision set.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ar.md",
+          "draft_sha256": "038121ead3e6920afe0ab1dd10ac2f5751b5df84e7269446c3c4181622bcbb69"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/bn.md",
+          "draft_sha256": "71335672f850b02105eac6955fd10bfa2ef0df7b76aeafaaf247f7d8e80998be"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/es.md",
+          "draft_sha256": "9bbe37827aba41534304e47b1836785f5721e152fb2164d580956b7ae755843e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/fa.md",
+          "draft_sha256": "cf99432ccb62f004f55f5eeb458458c1e9817076373002dd69117ee374a8065a"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/fr.md",
+          "draft_sha256": "017245d236d2e1a32c48b9ee64dccf1eb86d5f4861bdddb720f05f86f27924aa"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/hi.md",
+          "draft_sha256": "f974d81067ff88f70dd61058ef2d6954780a81413e9bcc4dbc6815e63a1ef8c8"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/id.md",
+          "draft_sha256": "9af5a63852b57dadea068c3c525f8bea6ef777ea287fc11a0988f74b55be2bd8"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ja.md",
+          "draft_sha256": "9e10cd9716caf49de200e5d465ffce24a3a8d1e031d363e89bbaf672a4b20613"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ko.md",
+          "draft_sha256": "2a923416d8ffbe22c8d7398867690dacea30b0ccf083b7aeb723dd22de824331"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/mr.md",
+          "draft_sha256": "cff88a330c16a6f9c03b00302646838bd7f634f5ec5e29807053a526448ade8b"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/pt.md",
+          "draft_sha256": "37941f93f091381924bb57ecdd8e4a5d49a41a3fd042956d71a18d097d578cdb"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ru.md",
+          "draft_sha256": "92542036e711733ba6bd3882cead3596701212375c586ae5adf46d833c96fae6"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ta.md",
+          "draft_sha256": "64d912e203ed98759445ae6dc09488530e838a0fd255b3804b354c8e611002d1"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/te.md",
+          "draft_sha256": "584af825f417259a4e61842679488ade87bcfebc9cd9a8db2a9c220930c1b84b"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/th.md",
+          "draft_sha256": "be07c5c1d6925a952e872f33e3d390a612bd30b277853a30e77ba4cf8417153f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/tr.md",
+          "draft_sha256": "7c54d97617c656dfa5c788ef1c24d5a3efaae72f96e31b12c03459788dfc39d6"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ur.md",
+          "draft_sha256": "ab59f5545d45daed22c626e3f2ac85893fea17011582558bfbdd1f7d10259926"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/vi.md",
+          "draft_sha256": "d4759f025f4ae0bca16b30ea638d2636904780be314989d6c57b1e86e93fafd0"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/zh.md",
+          "draft_sha256": "d019078efce9023fa557e976bb205d868e6271db6e7b3d2f01c11510d8af2244"
+        }
+      }
     }
   }
 }
