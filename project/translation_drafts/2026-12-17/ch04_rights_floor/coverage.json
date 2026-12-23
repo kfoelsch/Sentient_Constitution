@@ -3114,128 +3114,108 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XIX-A: Lifecycle Governance and Environment Separation",
       "source_anchor": "#article-xix-a-lifecycle-governance-and-environment-separation",
-      "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
+      "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
       "source_section_sha256": "f43019ac15498f991dbe981f04a26d5e44188b8830241d777a79c41092dc6c01",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XIX-A. Fresh work. Prior 19-locale drafts match section SHA-256 d9586b80d3a99e83e751f58194ac9aad075c63f315060271ec6c5235009115b2; current source section changed to f43019ac15498f991dbe981f04a26d5e44188b8830241d777a79c41092dc6c01 on origin/main and requires a full refresh.",
-      "status": "refresh_needed",
-      "locale_count": 0,
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
+      "missing_locales": [],
       "locales": {
         "ar": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ar.md",
-          "draft_sha256": "09cdd459254a8d8b523c660486aca91ed21288a34d64adb0212af16cf71c086a"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ar.md",
+          "draft_sha256": "fb390da1d4890ffdba9c776144bc89609dc005465d796d0418c45fc85f2b121d"
         },
         "bn": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/bn.md",
-          "draft_sha256": "00582730759ac253a09e999c12ab051cec9221d767e95969259607ac726319c9"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/bn.md",
+          "draft_sha256": "c38d83bcf993b817dfaac8a9d881a07382ff347271c10476f703fe9954f92fa4"
         },
         "es": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/es.md",
-          "draft_sha256": "e80895889e7c4f4b7401fc21a737d06a4b0edea7fc31652667d0fddb42e7fd98"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/es.md",
+          "draft_sha256": "7d6ba5f738e3272263974f8b0642bd598a3c7b70ddb19ba16d4e371097048852"
         },
         "fa": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/fa.md",
-          "draft_sha256": "11d9acd432df500ac820c3008e1019220680644103a092ba6836c62efb9eedff"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/fa.md",
+          "draft_sha256": "8770fa6174c365d2c799d3ecf13fd3a0f13755075881bea7c86a681cac3c4505"
         },
         "fr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/fr.md",
-          "draft_sha256": "c77cb5893f407ef9996e2af595cea0133e8832258bb73d026c9c2001d69016fb"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/fr.md",
+          "draft_sha256": "03424d7efab682f96f2e9ce29e35f3c2f224d5abb1ff681340f7ec43f46518e0"
         },
         "hi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/hi.md",
-          "draft_sha256": "d08ef5537b2a33d7e4196564e194f0a2e6f6f9370e9347743f7b55aecc56a734"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/hi.md",
+          "draft_sha256": "02703b85b11a05b611eeb450b5f4c6806a4c8767b4ee605bfde65104668c8de1"
         },
         "id": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/id.md",
-          "draft_sha256": "7ae1cfdaeedce2106e335fc94ac056463f29257dc78ed2418a24c7650b083ac4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/id.md",
+          "draft_sha256": "ca829dc515f53725235bc07822b4363a7e82163e0a8ea54f01e1cadaac5df2b2"
         },
         "ja": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ja.md",
-          "draft_sha256": "6419b4027311b5b51a1b03e9c92d89686a117bd68a01a023666751be7ce0d15d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ja.md",
+          "draft_sha256": "f2edccb7293d2903ea240bb56ad03d64259bc7610711fa74895aaeeb349428e7"
         },
         "ko": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ko.md",
-          "draft_sha256": "7fc4642fcf75d98ce2ebd6c67aa3334b6575cab574ab6c7e0673e7a2d61b1a2f"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ko.md",
+          "draft_sha256": "a6aee425d42d01d02e07909f3660fa519736059b33b747af7facf9ab7b28949c"
         },
         "mr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/mr.md",
-          "draft_sha256": "2b24208432f1fa3db920c704be6ed7de2ea4a44d9110bdb7e67c47c36652fea7"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/mr.md",
+          "draft_sha256": "481246a64b450304630704d090da8a4df5398f05b7b189baf279d58a8a44a094"
         },
         "pt": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/pt.md",
-          "draft_sha256": "54c0f0e77783ebfd1dd558c807e3065c444a8619f89db42b644d319cc65d8c6e"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/pt.md",
+          "draft_sha256": "e95a41413f4f6e541ffd113fb36b71498ea036f5e8fb24bd77a86d5bd994b6cd"
         },
         "ru": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ru.md",
-          "draft_sha256": "50cbf935eca3c67ab66d02758f924a2027c692ca78fb53aa686f1f47a324ade4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ru.md",
+          "draft_sha256": "6d51b9c66d7473173f19c06fc7f3ba778610e1e90b11746cd3ce74d253a9b70f"
         },
         "ta": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ta.md",
-          "draft_sha256": "ef9178f66a7cd5410ffb0a629ef250297c2f89b8158a687328861b6a34274f0c"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ta.md",
+          "draft_sha256": "34d27b8ce34eba99afb2df88ee6f59094e56ee3d15ab4848eb881b408cce614a"
         },
         "te": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/te.md",
-          "draft_sha256": "86de6f0878407ecac09f9a7e2d5cf8393db4c7446c54172fe55d9d7157337d8f"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/te.md",
+          "draft_sha256": "7d432a54c441fae6ce73b35e5ada99d5d3ba91547c75ca6d2ff947e31badf169"
         },
         "th": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/th.md",
-          "draft_sha256": "0986ba02f4e53da9da9c37a77877c6aa80041cceedbc57e319d28d7fc8d1340b"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/th.md",
+          "draft_sha256": "c7b679c8ea0237b088990b8e87c55b679c0422a95c5f9285ae0748cd31d1960d"
         },
         "tr": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/tr.md",
-          "draft_sha256": "04d37efdf2a47b11d9a76bbb695f3764b65f87762bf1c20e6a0f48a3319549ea"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/tr.md",
+          "draft_sha256": "42dd19439e0b791d9ff55d421e4a14251ada079a4238dbe72429ccddcd679d71"
         },
         "ur": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ur.md",
-          "draft_sha256": "f4f12d8b03cf4b79f1fd1cfdf884ba0e9ffe3ab76ba7e21231456fece902267d"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/ur.md",
+          "draft_sha256": "9a328f64744798b143f809c13101e747bf91ea50c6f2ec95cfed8ce7ca56640d"
         },
         "vi": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/vi.md",
-          "draft_sha256": "ef7b9cba2d8a86872ab593b092060aed4049db77f77916ddbcb070659ef8c6c3"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/vi.md",
+          "draft_sha256": "72b814efb4d58c9008e44ddb7345b9befff4ac5871a7848bd095dc0537d3e621"
         },
         "zh": {
-          "status": "stale_source_revision",
-          "draft": "project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/zh.md",
-          "draft_sha256": "1afe32b2b73b72eab3cc8b0753d4fdee564b7bd8ef962fe7d1c806ef251bbda4"
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xix-a-lifecycle-governance-and-environment-separation/zh.md",
+          "draft_sha256": "21c45752651add55e1e6e64ac5333bdcfea3a621bb092af9522884578794b915"
         }
       },
       "historical_locale_count": 19,

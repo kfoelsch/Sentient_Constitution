@@ -32,7 +32,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXIII-A: Sandboxed Scope](core_04.030_rights_part_d.md#article-xxiii-a-sandboxed-scope) | 19/19 | drafted_unreviewed |
 | [Article XXIII-B: Containment, Disclosure, and Opt-In](core_04.030_rights_part_d.md#article-xxiii-b-containment-disclosure-and-opt-in) | 19/19 | drafted_unreviewed |
 | [Article XXIII-C: Step-Up to Higher-Obligation Regimes](core_04.030_rights_part_d.md#article-xxiii-c-step-up-to-higher-obligation-regimes) | 19/19 | drafted_unreviewed |
-| [Article XIX-A: Lifecycle Governance and Environment Separation](core_04.030_rights_part_d.md#article-xix-a-lifecycle-governance-and-environment-separation) | 0/19 | refresh_needed |
+| [Article XIX-A: Lifecycle Governance and Environment Separation](core_04.030_rights_part_d.md#article-xix-a-lifecycle-governance-and-environment-separation) | 19/19 | drafted_unreviewed |
 | [Article XIX-B: Progressive Deployment and Reversibility](core_04.030_rights_part_d.md#article-xix-b-progressive-deployment-and-reversibility) | 0/19 | refresh_needed |
 | [Article XIX-C: Misclassification and Evasion Consequences](core_04.030_rights_part_d.md#article-xix-c-misclassification-and-evasion-consequences) | 0/19 | refresh_needed |
 | [Article XX-A: Proportional Comprehensibility Right](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) | 0/19 | refresh_needed |
