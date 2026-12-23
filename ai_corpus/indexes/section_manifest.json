@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-23T14:28:44+00:00",
+  "generated_at": "2026-12-23T14:30:38+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2836,19 +2836,19 @@
       ]
     },
     "subcore_20.030_voting_entitlement.md": {
-      "total_lines": 273,
+      "total_lines": 282,
       "sections": [
-        {"header":"SUBCORE 20-C: VOTING ENTITLEMENT","level":1,"line_start":2,"line_end":273,"anchor":"#subcore-20-c-voting-entitlement"},
+        {"header":"SUBCORE 20-C: VOTING ENTITLEMENT","level":1,"line_start":2,"line_end":282,"anchor":"#subcore-20-c-voting-entitlement"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":43,"anchor":null},
-        {"header":"2. Why Voting Entitlement Is the Same for Every Adopter","level":3,"line_start":44,"line_end":74,"anchor":null},
-        {"header":"3. Governance-Voting Entitlement","level":3,"line_start":75,"line_end":96,"anchor":"#3-governance-voting-entitlement"},
-        {"header":"4. Stakeholder Voice Is Separate","level":3,"line_start":97,"line_end":118,"anchor":"#4-stakeholder-voice-is-separate"},
-        {"header":"5. No Age Disqualification","level":3,"line_start":119,"line_end":140,"anchor":"#5-no-age-disqualification"},
-        {"header":"6. Joining the Electorate","level":3,"line_start":141,"line_end":169,"anchor":"#6-joining-the-electorate"},
-        {"header":"7. Political-Equality Floor","level":3,"line_start":170,"line_end":224,"anchor":"#7-political-equality-floor"},
-        {"header":"7.1 Equal Weight in Foundational Choice","level":4,"line_start":189,"line_end":203,"anchor":"#71-equal-weight-in-foundational-choice"},
-        {"header":"7.2 Second Vote after Fast Growth","level":4,"line_start":204,"line_end":224,"anchor":"#72-second-vote-after-fast-growth"},
-        {"header":"8. Durable Political-Voice Floor and Restoration","level":3,"line_start":225,"line_end":273,"anchor":"#8-durable-political-voice-floor-and-restoration"}
+        {"header":"2. Why Voting Entitlement Is the Same for Every Adopter","level":3,"line_start":44,"line_end":76,"anchor":null},
+        {"header":"3. Governance-Voting Entitlement","level":3,"line_start":77,"line_end":98,"anchor":"#3-governance-voting-entitlement"},
+        {"header":"4. Stakeholder Voice Is Separate","level":3,"line_start":99,"line_end":120,"anchor":"#4-stakeholder-voice-is-separate"},
+        {"header":"5. No Age Disqualification","level":3,"line_start":121,"line_end":142,"anchor":"#5-no-age-disqualification"},
+        {"header":"6. Joining the Electorate","level":3,"line_start":143,"line_end":171,"anchor":"#6-joining-the-electorate"},
+        {"header":"7. Political-Equality Floor","level":3,"line_start":172,"line_end":233,"anchor":"#7-political-equality-floor"},
+        {"header":"7.1 Equal Weight in Foundational Choice","level":4,"line_start":191,"line_end":205,"anchor":"#71-equal-weight-in-foundational-choice"},
+        {"header":"7.2 Second Vote after Fast Growth (Adopter-Tunable)","level":4,"line_start":206,"line_end":233,"anchor":"#72-second-vote-after-fast-growth-adopter-tunable"},
+        {"header":"8. Durable Political-Voice Floor and Restoration","level":3,"line_start":234,"line_end":282,"anchor":"#8-durable-political-voice-floor-and-restoration"}
       ]
     },
     "subcore_20.040_sortition_integrity.md": {

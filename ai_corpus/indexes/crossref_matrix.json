@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/crossref_matrix.schema.json",
-  "generated_at": "2026-12-23T14:28:45+00:00",
+  "generated_at": "2026-12-23T14:30:39+00:00",
   "description": "Source-derived file-to-file Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"nodes": "[id, type]", "anchors": "distinct anchor strings", "edges": "[source_index, [[target_index, count, [anchor_index, ...]], ...]]"},
@@ -1839,7 +1839,7 @@
     "#5-no-age-disqualification",
     "#6-joining-the-electorate",
     "#7-political-equality-floor",
-    "#72-second-vote-after-fast-growth",
+    "#72-second-vote-after-fast-growth-adopter-tunable",
     "#8-durable-political-voice-floor-and-restoration",
     "#3-anti-capture-uses",
     "#4-published-integrity-rules",
