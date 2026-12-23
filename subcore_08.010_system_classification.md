@@ -131,7 +131,7 @@ Classify every material-impact system on these together under real-world and for
   - **interaction** effects that produce emergent outcomes
 - **Aggregate** effects at scale (actual and foreseeable), including when many similar systems produce cumulative effects that materially change conditions
 
-These labels apply the **Chapter Three** Independent Definitions (*Dependency*, *Risk*, *Material Impact*, including irreversibility where applicable) inside **this Subcore**. **Chapter Three** owns the meanings corpus-wide. **This Subcore** owns how classification uses those meanings.
+These labels apply the [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) Independent Definitions (*Dependency*, *Risk*, *Material Impact*, including irreversibility where applicable) inside **this Subcore**.
 
 Where any of those factors materially change the picture, the classification must reflect that change.
 
