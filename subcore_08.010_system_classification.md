@@ -255,7 +255,7 @@ Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.m
 | **A ↔ B** | Survival-critical path; no viable substitute in survival-relevant timeframes ([§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), critical-path dependency); or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) by itself | Failure does not independently cause immediate loss of survival conditions; substitution/recovery remains possible in those timeframes; and no credible Existential Risk |
 | **B ↔ C** | Dependents **cannot** maintain core functionality without the system, even in degraded or less-efficient modes (includes system-wide operational degradation across dependents disrupting coordination, functionality, or reliability across multiple systems or domains) | Dependents can **continue** in degraded or alternative configurations |
 | **C ↔ L** | System **materially shapes coordination outcomes** across participants, organizations, or institutions (any geography) — including affecting decision-making, visibility, or interaction patterns **at scale**; creating shared coordination norms, expectations, or dependencies **beyond** a bounded local context; or functioning as a **persistent mediation layer** for multi-party interaction or exchange | System does **not** materially shape coordination beyond a **bounded, replaceable** context |
-| **L ↔ P** | Effects extend beyond a private unit and cross a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (recurring or structured engagement, shared expectations, and measurable shared-infrastructure impact prompt that assessment and decide nothing alone), or cumulative effects are no longer meaningfully private | Effects stay incidental, non-recurring, and contained within the private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
+| **L ↔ P** | Effects extend beyond a private unit and cross a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (recurring or structured engagement, shared expectations, and measurable shared-infrastructure impact prompt that assessment and decide nothing alone), or cumulative effects are no longer meaningfully private | Effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and are substantially contained within the private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
 
 #### 4.2 Risk Line
 
@@ -283,21 +283,17 @@ The risk line only raises a system class. It never lowers one that the tests for
 - **Survival route** (both must hold):
   - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
   - **No viable** fallback, redundancy, or substitution exists within those timeframes
-- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, whether or not the survival route is met
+- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
 - **Not Class A when:** a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else in [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail) applies → evaluate **B** or below
 
 #### 5.2 Binding Eligibility Detail
 
-Class A eligibility has three parts:
+Besides the two routes in [§5.1 Eligibility Threshold](#51-eligibility-threshold), Class A takes in the following:
 
-- A system is Class A if:
-  - its failure would, within **sentient survival-relevant timeframes**, **directly** cause **loss of survival conditions**; and
-  - **no viable** fallback, redundancy, or substitution exists within those timeframes
 - Class A also **includes** systems that:
   - **directly provide, control, or sustain** substrate-level systems required for sentient survival (e.g. food, water, energy, healthcare, environmental stability)
   - fail in ways that **result in immediate** loss of sentient life or survival conditions
   - **produce irreversible** loss of survival conditions or critical system integrity within relevant timeframes
-  - **present credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics
 - **Critical-path dependency:** reclassify as Class A where the system **lies on a dependency path** whose failure would cause loss of survival conditions within **sentient survival-relevant timeframes** and has **no viable** fallback, redundancy, or substitution within those timeframes
 
 #### 5.3 Role, Boundaries, and Failures
@@ -323,16 +319,12 @@ The role, reach, failures, and dependencies of Class A systems are:
 
 #### 5.4 Operational Interpretation
 
-Class A is read, and its requirements are applied, as follows:
+Class A is read as follows:
 
 - **What it is:**
   - Foundational survival infrastructure
   - Continuous reliable operation is a prerequisite for wellbeing and societal continuity
   - Failures are immediate existential or large-scale survival-risk events
-- **Accordingly:**
-  - Requirements maximal, non-negotiable, continuously enforced and validated
-  - Extreme reliability, resilience, and integrity under all reasonably foreseeable and adversarial conditions including degraded states
-  - Operator discretion minimal and limited to preserving survival, safety, and system integrity
 
 #### 5.5 Duties, Dependency Type, and Reclassification
 
@@ -379,11 +371,11 @@ For classification purposes, **"systemic"** in this Class B catalog uses the [§
 
 #### 6.1 Eligibility Threshold
 
-**Class B — threshold** (all must hold)
+**Class B — threshold**
 - **All of these hold:**
   - Operationally required for **normal** dependent functioning
   - Failure does **not** independently cause **immediate** loss of survival conditions
-  - Mitigable, bypassable, or recoverable within survival-relevant timeframes
+  - Mitigable, bypassable, recoverable, or substitutable within survival-relevant timeframes under contingency, even at significant disruption, degradation, or cost
   - Dependents **cannot** maintain **core functionality** (even degraded) without it
 - **Exceptions:**
   - **Not Class B when:**
@@ -395,12 +387,9 @@ For classification purposes, **"systemic"** in this Class B catalog uses the [§
 Typical patterns of Class B systems:
 
 - **Its role:**
-  - do **not** directly determine survival
   - enable, mediate, or support survival-critical or other infrastructure-level systems without constituting a time-critical path whose failure independently causes immediate loss of sentient life
   - are **operationally required** under normal conditions for effective operation, coordination, or accessibility of critical systems
 - **Its failure:**
-  - remain **recoverable, bypassable, or substitutable** within survival-relevant timeframes under contingency (even at significant disruption, degradation, or cost)
-  - viable fallback/redundancy/substitution exists so failure does **not** independently produce **immediate survival-critical** outcomes
   - failures **propagate indirectly** through dependency chains
 
 #### 6.3 Role, Boundaries, and Failures
@@ -419,7 +408,6 @@ The role, reach, failures, and dependencies of Class B systems are:
     - May control, gate, or mediate access to critical infrastructure or essential services
     - May materially affect reliability, coordination, or accessibility of dependents
     - Does **not** independently determine availability of survival-critical resources
-    - Does **not** constitute a time-critical path whose failure directly causes immediate loss of sentient life or survival conditions
 - **Failure and reliance:**
   - **Failures:**
     - System-wide operational degradation across dependents (survival not immediately threatened)
@@ -433,16 +421,11 @@ The role, reach, failures, and dependencies of Class B systems are:
 
 #### 6.4 Operational Interpretation
 
-Class B is read, and its requirements are applied, as follows:
+Class B is read as follows:
 
 - **What it is:**
   - Infrastructure-dependency layer
-  - Failure propagates through dependency chains
   - May produce broad cascading destabilization, including indirect harm to survival-critical systems and large populations
-- **Accordingly:**
-  - Requirements strict, enforceable, continuously validated
-  - High reliability, accountability, and integrity under normal and adversarial conditions
-  - Operator discretion limited where it could materially affect dependent populations or systems
 
 #### 6.5 Duties, Dependency Type, and Reclassification
 
@@ -487,9 +470,9 @@ Class B is read, and its requirements are applied, as follows:
 
 #### 7.1 Eligibility Threshold
 
-**Class C — threshold**
-- At least Class C if it **materially shapes coordination outcomes** across populations or institutions (any geography), **or**
-- distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
+**Class C — threshold** (at least Class C by either route)
+- **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
+- **Systemic-risk route:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
 - **Not Class C when:**
   - the system is an operational prerequisite for Class A/B function → **B** (or **A**)
   - effects stay bounded/local without material coordination shaping → **L**
@@ -499,18 +482,11 @@ Class B is read, and its requirements are applied, as follows:
 Characteristics of Class C systems:
 
 - **Its role:**
-  - **influence** coordination, interaction, or outcomes at scale
-  - are **not** an **operational dependency** required for **Class A or Class B** functioning
   - serve as a **coordination or interaction layer**
   - **organize, mediate, or shape** collective coordination, information visibility, exchange, or institutional behavior at scale
-- **How it fails:**
-  - **Failure behavior:**
-    - disrupts coordination at scale **without** preventing critical systems from operating
-    - ordinarily remains **locally containable or sector-limited**
-    - ordinarily does **not** produce system-wide operational collapse or cross-domain disruption beyond bounded contexts
-  - **Capacity to cascade:**
-    - a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained
-    - for such a system, apply the Class B test in [§6.1 Eligibility Threshold](#61-eligibility-threshold) before settling on Class C
+- **Capacity to cascade:**
+  - a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained
+  - for such a system, apply the Class B test in [§6.1 Eligibility Threshold](#61-eligibility-threshold) before settling on Class C
 
 #### 7.3 Role, Boundaries, and Failures
 
@@ -522,7 +498,6 @@ The role, reach, failures, and dependencies of Class C systems are:
     - May shape access, visibility, incentives, or outcomes
     - Do **not** directly determine physical survival infrastructure or function as required operational dependencies for essential services
   - **System boundaries:**
-    - Influence coordination among participants
     - **Not** operational prerequisites for critical infrastructure, essential services, or Class A/B systems
     - Dependents can continue (including degraded modes) for core functionality
   - **Effects and limits:**
@@ -532,9 +507,8 @@ The role, reach, failures, and dependencies of Class C systems are:
     - Ordinarily does **not** produce cross-domain cascading failure or **systemic dependency collapse** (see [§4 local “systemic”](#cs-local-systemic-classification-language)); a system with capacity to do so follows *Capacity to cascade* in [§7.2 Binding Eligibility Detail](#72-binding-eligibility-detail)
 - **Failure and reliance:**
   - **Failures:**
-    - Disrupt coordination, participation, or interaction at scale
-    - Do not directly prevent critical infrastructure or essential services from operating
-    - Ordinarily do not independently trigger systemic collapse
+    - Disrupt coordination, participation, or interaction at scale **without** directly preventing critical infrastructure, essential services, or other critical systems from operating
+    - Ordinarily do not independently trigger systemic or system-wide operational collapse, or cross-domain disruption beyond bounded contexts
     - Ordinarily remain locally containable or sector-limited
   - **Dependencies:**
     - May become significant and hard to exit
@@ -544,16 +518,11 @@ The role, reach, failures, and dependencies of Class C systems are:
 
 #### 7.4 Operational Interpretation
 
-Class C is read, and its requirements are applied, as follows:
+Class C is read as follows:
 
 - **What it is:**
   - Large-scale coordination and meaningful dependency in an influential ecosystem layer
   - Failures can disrupt significantly but stay non-critical to immediate survival
-- **Accordingly:**
-  - Requirements fully applicable and enforceable
-  - Proportional to impact and dependency
-  - Robust accountability, transparency, and fairness
-  - Operator flexibility allowed with accountability for external effects, shared use, and dependency formation
 
 #### 7.5 Duties, Dependency Type, and Reclassification
 
@@ -599,7 +568,7 @@ Class C is read, and its requirements are applied, as follows:
 
 **Class L — threshold**
 - External effects extend beyond a single private unit (as [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) defines it) and are material, meaning either:
-  - the Operating Party's own activity crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); or
+  - the Operating Party's own activity crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (for example, it may take [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that bind others); or
   - its effects are a material externalization of harm, risk, dependency, or constitutional burden. Ordinary community activity below every line stays Class P
 - Effects remain localized, bounded, non-systemic, and reasonably containable
 - No high-dependency reliance for large populations, critical functions, or foundational systems
@@ -614,7 +583,6 @@ Class C is read, and its requirements are applied, as follows:
 - **What it covers:**
   - **operate beyond** a single sentient, household, or tightly bounded private unit with multiple participants, and are not ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
   - generate external effects **limited** in scope, scale, severity, and cumulative impact
-  - are material in one or more domains of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, may take [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that bind others), with effects that stay limited in scope, scale, and severity
 - **What it is not:**
   - are **not operational prerequisites** for critical infrastructure, essential services, large-scale coordination, or societal stability
   - involve participants who can **opt out, disengage, or transition** without disproportionate harm or loss
@@ -636,7 +604,6 @@ The role, reach, failures, and dependencies of Class L systems are:
     - Do not materially affect substrate beyond localized non-systemic effects
     - Do not materially shape large-scale public coordination, foundational systems, or survival-relevant conditions
   - **System boundaries:**
-    - Effects extend beyond the operator
     - Remain localized, bounded, and containable within limited social, organizational, or technical scope
   - **Effects and limits:**
     - May influence local coordination, services, exchanges, or participation
@@ -657,14 +624,10 @@ The role, reach, failures, and dependencies of Class L systems are:
 
 #### 8.4 Operational Interpretation
 
-Class L is read, and its requirements are applied, as follows:
+Class L is read as follows:
 
 - **What it is:**
   - Shared use and external effects beyond private scope, with limited scale, dependency, and constitutional burden
-- **Accordingly:**
-  - Requirements applicable and enforceable, scaled to limited impact and dependency
-  - Basic accountability, transparency, fairness, and correction
-  - Substantial operator flexibility
 - **Whole-system evaluation:**
   - Whole-system evaluation under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) is **mandatory** before classification, governance, limitation, or compliance claims stand
   - Evaluation depth, record form, and re-evaluation cadence remain **proportionate** to Class L
@@ -760,7 +723,6 @@ The role, reach, failures, and dependencies of Class P systems are:
     - **What it may not do:**
       - Does **not** materially affect public coordination, shared governance, third-party rights, critical infrastructure, or essential services
       - Does **not** materially or cumulatively externalize harm, risk, dependency, or constitutional burden
-      - Remains Class P only if external effects stay incidental, non-recurring, and do not build expectations, coordination, or dependency beyond the unit, unless the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 - **Failure and reliance:**
   - **Failures:**
     - Failures stay **within** the boundary
@@ -919,7 +881,7 @@ Per-class Trace and citation homes remain on §§5.5–9.5 (*Duties, Dependency 
 | Duty | Class A | Class B | Class C | Class L | Class P |
 |------|---------|---------|---------|---------|---------|
 | **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*) application profile** | Maximum, uncompromising levels for survival-critical impact and absolute dependency | Strict, high-assurance levels for systemic importance, entrenched dependency, and capacity to propagate disruption across dependents | Strong, enforceable levels for large-scale coordination, meaningful dependency, and non-trivial external impact | Standard but proportionate for bounded external impact and limited dependency | Primarily internal guidance and bounded design constraints for process, absent material external impact or dependency (Constitutional Constraints bind in full) |
-| **Core duty** | Extreme reliability, resilience, and integrity under all reasonably foreseeable and adversarial conditions including degraded states; discretion minimal and limited to preserving survival, safety, and system integrity | Strict, enforceable, continuously validated; high reliability, accountability, and integrity under normal and adversarial conditions; limited operator discretion where it could materially affect dependent populations or systems | Fully applicable and enforceable; proportional to impact and dependency; robust accountability, transparency, and fairness; operator flexibility bounded by accountability for external effects, shared use, and dependency formation | Applicable and enforceable; scale to limited impact and dependency; basic accountability, transparency, fairness, and correction; substantial operator flexibility | Every Constitutional Constraint binds in full; the process that carries it is mainly guidance for operators and voluntary participants while Class P holds; broad operator discretion over design and process ends when effects extend beyond Class P |
+| **Core duty** | Maximal, non-negotiable, continuously enforced and validated; extreme reliability, resilience, and integrity under all reasonably foreseeable and adversarial conditions including degraded states; discretion minimal and limited to preserving survival, safety, and system integrity | Strict, enforceable, continuously validated; high reliability, accountability, and integrity under normal and adversarial conditions; limited operator discretion where it could materially affect dependent populations or systems | Fully applicable and enforceable; proportional to impact and dependency; robust accountability, transparency, and fairness; operator flexibility bounded by accountability for external effects, shared use, and dependency formation | Applicable and enforceable; scale to limited impact and dependency; basic accountability, transparency, fairness, and correction; substantial operator flexibility | Every Constitutional Constraint binds in full; the process that carries it is mainly guidance for operators and voluntary participants while Class P holds; broad operator discretion over design and process ends when effects extend beyond Class P |
 | **Transparency** | Complete to the maximum extent consistent with system security and abuse resistance; precise and continuously maintained; sufficient for expert and institutional oversight of behavior, risks, and dependencies | Comprehensive, precise, and continuously maintained; stakeholders can understand behavior, dependencies, risks, and systemic interactions | Clear, accessible, and layered; participants and stakeholders understand behavior, dependencies, risks, and limitations at scale | Clear and accessible; support informed use, risk understanding, and contestability where needed | Sufficient for operator and voluntary participants to understand behavior, limits, and risks |
 | **Auditability** | Continuous, high-fidelity, and independently verifiable; real-time monitoring and forensic analysis; systemic risk detection (cross-domain propagation and multi-system dependency impact) | Deep, continuous, and independently verifiable; covers integrity evaluation, systemic risk detection, and formal oversight | Robust, reliable, and practically usable; supports systemic investigation, tracing outcomes, fairness evaluation, and accountability across large interconnected bases | Present and practically usable; support investigation of issues, dispute resolution, and accountability for meaningful harms | Minimal or informal; self-assessment, debugging, recovery, and voluntary review |
 | **Intervention capability** | Immediate, reliable, fail-safe mechanisms that remain functional under degraded or adversarial conditions; authorized stakeholders can halt, isolate, or reconfigure in real time; coordination across interconnected critical systems; clear priority, arbitration, or override hierarchies for conflicting interventions | Rapid, reliable, multi-layered mechanisms that halt, constrain, or modify behavior; coordinate across dependents; respond within timeframes aligned to reasonably foreseeable systemic harm | Defined, effective mechanisms to modify, pause, or constrain behavior; timeframes appropriate to scale and foreseeable harm; coordinated multi-party intervention where required | Modify, pause, correct, or constrain within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*), for **local** harm | Direct operator control to modify, pause, contain, or discontinue |
