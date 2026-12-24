@@ -312,6 +312,8 @@ This section only decides which system class fits. These later tables say what c
 
 *In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties.*
 
+Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
+
 **Class A — threshold** (any one route is enough)
 - **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
 - **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
@@ -328,11 +330,11 @@ Besides these routes, Class A takes in the following:
   - **produce irreversible** loss of survival conditions or critical system integrity within relevant timeframes
 - **Critical-path dependency:** reclassify as Class A where the system **lies on a dependency path** whose failure would cause loss of survival conditions within **sentient survival-relevant timeframes** and has **no viable** fallback, redundancy, or substitution within those timeframes
 
-Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
-
 #### 5.2 Class B: Critical, High-Dependency, Systemically Significant Systems
 
 *In plain terms: dependents cannot keep core function without this system, but survival is not immediately lost if it fails and substitution remains possible within survival-relevant time — still strict, continuously validated duties.*
+
+Class B systems are typically infrastructure, control or routing, or access-gateway layers that others depend on across a society, a nation, or several domains. They may gate access to critical infrastructure or essential services, but do not independently determine whether survival-critical resources are available. Their failures may cascade and still be contained or recovered from within survival-relevant timeframes, though unmitigated or combined failures may escalate toward survival-critical impact.
 
 **Class B — threshold** (at least Class B by either route)
 - **Risk route:** the yearly LEQU at risk reaches the Class B band of the [§4.1 Risk Line](#41-risk-line)
@@ -355,11 +357,11 @@ Typical patterns of Class B systems:
   - failures **propagate indirectly** through dependency chains
   - dependents **cannot** maintain core functionality, even in degraded or less-efficient modes; this includes system-wide operational degradation across dependents that disrupts coordination, functionality, or reliability across multiple systems or domains
 
-Class B systems are typically infrastructure, control or routing, or access-gateway layers that others depend on across a society, a nation, or several domains. They may gate access to critical infrastructure or essential services, but do not independently determine whether survival-critical resources are available. Their failures may cascade and still be contained or recovered from within survival-relevant timeframes, though unmitigated or combined failures may escalate toward survival-critical impact.
-
 #### 5.3 Class C: Coordinated, High-Dependency, Non-Critical Systems
 
 *In plain terms: the system shapes coordination at scale but is not an operational prerequisite for Class A/B function — still fully enforceable duties, proportional to risk, impact, and dependency.*
+
+Class C systems typically work through information flows, economic interaction, or collective behavior. Their effects may be widespread and leaving them may be hard, but those who depend on them can replace them with time and effort and recover without irreversible loss of critical societal function. Their failures ordinarily stay locally containable or limited to one sector. Dependence on them is evaluated at the participant, organization, or coordination level, not as an operational prerequisite.
 
 **Class C — threshold** (at least Class C by any one route)
 - **Risk routes** (either is enough):
@@ -384,11 +386,11 @@ Characteristics of Class C systems:
   - a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained
   - for such a system, apply the [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) test before settling on Class C
 
-Class C systems typically work through information flows, economic interaction, or collective behavior. Their effects may be widespread and leaving them may be hard, but those who depend on them can replace them with time and effort and recover without irreversible loss of critical societal function. Their failures ordinarily stay locally containable or limited to one sector. Dependence on them is evaluated at the participant, organization, or coordination level, not as an operational prerequisite.
-
 #### 5.4 Class L: Local, Limited-Impact, and Non-Critical Systems
 
 *In plain terms: effects go beyond a private unit but stay local, replaceable, and containable — real accountability at a lighter scale, with reclassification when coordination or dependency grows.*
+
+Class L systems typically provide modest local coordination, services, or participation. They may create meaningful but bounded obligations, but not irreversible external effects beyond local scope. Their failures cause disruption, inconvenience, or bounded harm within local boundaries.
 
 **Class L — threshold** (at least Class L by either route)
 - **Risk route:** the yearly LEQU at risk reaches the Class L band of the [§4.1 Risk Line](#41-risk-line)
@@ -420,11 +422,11 @@ Class C systems typically work through information flows, economic interaction, 
 
 **Class L classification reminders:** **Local or regional scope alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance** → evaluate as **Class C**.
 
-Class L systems typically provide modest local coordination, services, or participation. They may create meaningful but bounded obligations, but not irreversible external effects beyond local scope. Their failures cause disruption, inconvenience, or bounded harm within local boundaries.
-
 #### 5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems
 
 *In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every class. If effects stay inside a private unit with no meaningful outside reliance, the process around the constraints is mainly internal guidance — reclassify at least to Class L when externalization becomes real. A group whose ordinary giving, making, teaching, caring, hosting, and sharing stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) also stays Class P, and it must show that.*
+
+Class P systems typically support personal use, experimentation, learning, creativity, or private coordination, with consequences borne mostly within the private unit.
 
 **Class P — retention** (all must hold)
 - **Risk:** the yearly LEQU at risk stays below the Class L band of the [§4.1 Risk Line](#41-risk-line)
@@ -457,8 +459,6 @@ How far containment goes depends on the pattern:
 
 - **Private unit:** containment includes informational and behavioral dimensions, so that outputs, data, or effects do not indirectly propagate into broader systems
 - **Ordinary community activity:** activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is not held to that containment test
-
-Class P systems typically support personal use, experimentation, learning, creativity, or private coordination, with consequences borne mostly within the private unit.
 
 #### 5.6 Class P Ordinary Community Activity
 

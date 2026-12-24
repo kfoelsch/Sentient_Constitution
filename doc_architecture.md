@@ -1745,9 +1745,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2237:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2237_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2237_ARCHIVED_2026-12-24.md) (base commit `9709f127a`). Entries retain their original wording.
-
-**Two thousand two hundred and thirty-eighth move (Custodian sign-off on definitions/collective_choice_and_association.md, custodian, asked in session, 2026-12-23, sign-off).** Recorded custodian sign-off for [Collective Choice and Association](definitions/collective_choice_and_association.md#definitions-collective-choice-and-association) (`definitions/collective_choice_and_association.md`) in `tools/architecture/custodian_signoff.json`, covering moves 2183, 2185, 2189, 2193, 2196, 2200, 2203, 2210, 2215, 2225, 2226, 2229, and 2233, and initiated the `SIGN-OFF-MERGE-01` commit, PR, CI, merge to `main`, and local sync sequence.
+**Historical moves 2217–2238:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2238_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2238_ARCHIVED_2026-12-24.md) (base commit `d3d7d9143`). Entries retain their original wording.
 
 **Two thousand two hundred and thirty-ninth move (Refresh Chapter Four translation coverage, custodian, asked in session, 2026-12-23, translation drafts only).** Replaced the stale 19-locale [Article XIX-C](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-c-misclassification-and-evasion-consequences/ar.md) set with complete, AI-assisted, unreviewed drafts from the current source revision. All 15 source link targets are retained. The tracker records current source file and section hashes. Other stale sections remain `refresh_needed`; prior drafts do not count as current. Drafts remain in `project/translation_drafts/`; published translation files were not synchronized. No rule changed. Committed.
 
@@ -1852,5 +1850,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Evaluation packets:** the eleven lived-situation packets and their template now say "entitles them to" instead of "owes them".
 
 Records of past work and evaluation results were left as written. No duty changed.
+
+**Two thousand two hundred and eighty-eighth move (Open each system class test with its topic paragraph in Subcore 8-A, custodian, asked in session, 2026-12-24, order only).** In [Subcore 8-A §5 The System Class Tests](subcore_08.010_system_classification.md#5-the-system-class-tests), the paragraph that describes what systems of a class are typically like stood at the end of each of §5.1 through §5.5. It now opens the section, after the plain-terms line and before the threshold. No wording changed.
 
 **Next file:** [README.md](README.md)
