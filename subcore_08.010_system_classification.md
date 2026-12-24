@@ -260,8 +260,8 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 
 | System class | Risk | Impact | Dependency |
 |--------------|------|--------|------------|
-| **Class A** | At least 25 LEQU per year, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
-| **Class B** | At least 5 LEQU per year | Failure stops dependents' core function, but does not by itself cause immediate loss of survival conditions (counts only together with the dependency test) | Required for dependents to function normally, though substitution is still possible within survival-relevant timeframes (counts only together with the impact test) |
+| **Class A** | At least 25 LEQU per year, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that the system could bring about by itself or that nothing independent of it could stop in time | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
+| **Class B** | At least 5 LEQU per year, or a material contribution to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that also needs another independent failure and that an independent safeguard can stop in time | Failure stops dependents' core function, but does not by itself cause immediate loss of survival conditions (counts only together with the dependency test) | Required for dependents to function normally, though substitution is still possible within survival-relevant timeframes (counts only together with the impact test) |
 | **Class C** | At least 1 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
 | **Class L** | At least 1/5 LEQU per year | Material effects beyond a private unit, but local and containable | Meaningful outside reliance, but limited and replaceable |
 | **Class P** (all three must hold) | Below 1/5 LEQU per year | Effects stay private, or below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | No meaningful outside reliance |
@@ -310,13 +310,15 @@ This section only decides which system class fits. These later tables say what c
 
 #### 5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems
 
-*In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties.*
+*In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties. The same goes for a system that could bring about an existential disaster by itself, or that is the last thing standing in the way of one.*
 
 Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
 
 **Class A — threshold** (any one route is enough)
 - **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
-- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
+- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met, and either of these is true:
+  - **It could be the cause:** its own failure, misuse, or ordinary operation, together with any failures that would follow from it, could bring about the outcome without another independent failure
+  - **Nothing else would stop it:** no safeguard independent of the system and its Operating Party has been shown able to stop the outcome before the harm becomes irreversible
 - **Survival route** (both must hold):
   - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
   - **No viable** fallback, redundancy, or substitution exists within those timeframes
@@ -333,12 +335,17 @@ Besides these routes, Class A takes in the following:
 
 #### 5.2 Class B: Critical, High-Dependency, Systemically Significant Systems
 
-*In plain terms: dependents cannot keep core function without this system, but survival is not immediately lost if it fails and substitution remains possible within survival-relevant time — still strict, continuously validated duties.*
+*In plain terms: dependents cannot keep core function without this system, but survival is not immediately lost if it fails and substitution remains possible within survival-relevant time — still strict, continuously validated duties. A system that adds to an existential danger also belongs here if the disaster would need another, separate failure and an independent safeguard can stop it in time.*
 
 Class B systems are typically infrastructure, control or routing, or access-gateway layers that others depend on across a society, a nation, or several domains. They may gate access to critical infrastructure or essential services, but do not independently determine whether survival-critical resources are available. Their failures may cascade and still be contained or recovered from within survival-relevant timeframes, though unmitigated or combined failures may escalate toward survival-critical impact.
 
-**Class B — threshold** (at least Class B by either route)
+**Class B — threshold** (at least Class B by any one route)
 - **Risk route:** the yearly LEQU at risk reaches the Class B band of the [§4.1 Risk Line](#41-risk-line)
+- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), however unlikely the outcome is. It stays in Class B, and out of Class A, only while all of these hold for every such causal pathway:
+  - **Another failure is needed:** the outcome also requires at least one failure that is independent of the system and would not follow from the system's own failure
+  - **An independent safeguard can stop it:** a safeguard outside the control of the system's Operating Party has been shown able to stop the outcome before the harm becomes irreversible
+  - **Assessed together:** both points still hold when systems under common control, or systems that could fail from the same cause, are assessed as one
+  - **Shown by the Operating Party:** the Operating Party carries the burden of showing all of this, and where it is in doubt the system is Class A
 - **Dependency route** (all must hold):
   - Operationally required for **normal** dependent functioning
   - Failure does **not** independently cause **immediate** loss of survival conditions
@@ -356,8 +363,8 @@ Typical patterns of Class B systems:
 
 **Not Class B when:**
 
-- the risk result is below Class B and dependents can continue in degraded/alternative configurations → **C**
-- survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **A**
+- the risk result is below Class B, dependents can continue in degraded/alternative configurations, and the system does not materially contribute to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
+- survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets the existential-risk route of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
 
 #### 5.3 Class C: Coordinated, High-Dependency, Non-Critical Systems
 
@@ -662,9 +669,9 @@ Adversarial and strategic dynamics that materially increase risk, impact, or dep
 | From → toward | Reclassify when… |
 |---------------|------------------|
 | **Any system class → higher, by risk** | The System's yearly LEQU at risk reaches a higher band of the [§4.1 risk line](#risk-line). |
-| **Into A** (from any lower system class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispensable to survival-critical systems; reaches integration where continued operation is required for survival-critical systems; disruption causes immediate loss of access to essential resources with no fallback within sentient survival-relevant timeframes; failure would produce immediate, widespread, severe harm including collapse/sustained failure of essential environmental or societal systems; failure would produce irreversible degradation of survival-critical conditions; or the system comes to present credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk). Apply the Class A eligibility and critical-path rules of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems). |
+| **Into A** (from any lower system class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispensable to survival-critical systems; reaches integration where continued operation is required for survival-critical systems; disruption causes immediate loss of access to essential resources with no fallback within sentient survival-relevant timeframes; failure would produce immediate, widespread, severe harm including collapse/sustained failure of essential environmental or societal systems; failure would produce irreversible degradation of survival-critical conditions; or the system comes to meet the existential-risk route of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems), including where the independent safeguard that kept it in Class B is lost or can no longer be shown to work. Apply the Class A eligibility and critical-path rules of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems). |
 | **B → A** | Apply the **Into A** row together with [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems). |
-| **C → B** | Dependents can no longer maintain core function without the system — apply [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems). Survival-critical conditions → **Into A**. |
+| **C → B** | Dependents can no longer maintain core function without the system, or it comes to contribute materially to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) (this second trigger applies from any lower system class) — apply [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems). Survival-critical conditions → **Into A**. |
 | **L → C or higher** | Broad, durable, hard-to-replace dependency across larger populations, organizations, or systems; material systemic effects including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) or cross-domain failures; the system affects, gates, or integrates with critical infrastructure, essential services, or foundational systems; it materially influences large-scale public coordination, governance processes, or access to essential resources; or external effects are no longer localized, bounded, containable, or proportionate to Class L. |
 | **P → at least L** | Material externalization of harm, risk, or effects beyond the unit — including measurable off-unit harm risk; meaningful load, instability, or vulnerability on shared infrastructure; required external mitigation, governance, or response; meaningful dependency for outside sentients or systems; nontrivial interaction with shared or critical infrastructure; adverse effects on nonparticipants’ rights, resources, opportunities, or participation; activity that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the unit, including [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) taken over others, which they must follow or may rely on as settled; or accumulation of users, stakeholders, integrations, or external effects that crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). **Indicators that prompt a domain check, and move the Operating Party up only if the domain check finds a crossing:** multiple independent participants beyond a private unit; recurring or structured inter-participant interaction; shared expectations, reliance, or coordination among nonparticipants; reliance by nonparticipants; accumulation of users, stakeholders, or integrations such that the system is no longer meaningfully private, isolated, or self-risk-bearing. |
 

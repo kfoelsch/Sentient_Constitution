@@ -90,6 +90,9 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 - **The measure:** the process's **yearly LEQU at risk**, measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) provides for a process: for each way the process can fail or cause harm, how likely that is per year, times how many it would reach, times the LEQU each would lose, added across the ways it can fail.
 - **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+- **Shared existential causal pathways:** a causal pathway to [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets every condition of the existential-risk route in [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) is handled apart:
+  - **Published beside the figure:** it is assessed and published beside the yearly LEQU at risk, not added into it, and it makes the system at least Class B by that route
+  - **Everything else counts:** all other harm the process can do counts in full, and so does a causal pathway that fails any of those conditions
 - **What does not count:** a risk that falls only on the sentient who chose it, and a risk disclosed to and accepted by those who bear it and managed with care, as **Subcore 10-D** provides.
 
 **How the assessment is used:**

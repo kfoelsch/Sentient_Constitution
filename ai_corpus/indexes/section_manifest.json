@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-24T13:55:58+00:00",
+  "generated_at": "2026-12-24T14:22:39+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1028,17 +1028,17 @@
       ]
     },
     "subcore_02.010_process_monitoring_statistical_process_control.md": {
-      "total_lines": 272,
+      "total_lines": 275,
       "sections": [
-        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":272,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
+        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":275,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":48,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Variation Is Watched","level":3,"line_start":49,"line_end":75,"anchor":"#2-why-variation-is-watched"},
-        {"header":"3. Measuring a Process's Risk","level":3,"line_start":76,"line_end":104,"anchor":"#3-measuring-a-processs-risk"},
-        {"header":"4. Monitoring Class","level":3,"line_start":105,"line_end":129,"anchor":"#4-monitoring-class"},
-        {"header":"5. What Each Class Requires","level":3,"line_start":130,"line_end":181,"anchor":"#5-what-each-class-requires"},
-        {"header":"6. Reading the Measures","level":3,"line_start":182,"line_end":212,"anchor":"#6-reading-the-measures"},
-        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":213,"line_end":248,"anchor":"#7-comparable-measures-and-guardrails"},
-        {"header":"8. Learning and Competence","level":3,"line_start":249,"line_end":272,"anchor":"#8-learning-and-competence"}
+        {"header":"3. Measuring a Process's Risk","level":3,"line_start":76,"line_end":107,"anchor":"#3-measuring-a-processs-risk"},
+        {"header":"4. Monitoring Class","level":3,"line_start":108,"line_end":132,"anchor":"#4-monitoring-class"},
+        {"header":"5. What Each Class Requires","level":3,"line_start":133,"line_end":184,"anchor":"#5-what-each-class-requires"},
+        {"header":"6. Reading the Measures","level":3,"line_start":185,"line_end":215,"anchor":"#6-reading-the-measures"},
+        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":216,"line_end":251,"anchor":"#7-comparable-measures-and-guardrails"},
+        {"header":"8. Learning and Competence","level":3,"line_start":252,"line_end":275,"anchor":"#8-learning-and-competence"}
       ]
     },
     "subcore_02.020_root_cause_analysis_and_corrective_action.md": {
@@ -1896,9 +1896,9 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 922,
+      "total_lines": 929,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":922,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":929,"anchor":"#subcore-8-a-system-classification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":25,"line_end":67,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Systems Are Classified","level":3,"line_start":68,"line_end":100,"anchor":"#2-why-systems-are-classified"},
         {"header":"3. How to Classify a System","level":3,"line_start":101,"line_end":200,"anchor":"#3-how-to-classify-a-system"},
@@ -1911,35 +1911,35 @@
         {"header":"4. Finding the System Class","level":3,"line_start":201,"line_end":274,"anchor":null},
         {"header":"4.1 Risk Line","level":4,"line_start":241,"line_end":254,"anchor":null},
         {"header":"4.2 The System Classes Compared","level":4,"line_start":255,"line_end":274,"anchor":"#risk-line"},
-        {"header":"5. The System Class Tests","level":3,"line_start":275,"line_end":479,"anchor":"#cs-local-systemic-classification-language"},
-        {"header":"5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems","level":4,"line_start":311,"line_end":333,"anchor":null},
-        {"header":"5.2 Class B: Critical, High-Dependency, Systemically Significant Systems","level":4,"line_start":334,"line_end":361,"anchor":null},
-        {"header":"5.3 Class C: Coordinated, High-Dependency, Non-Critical Systems","level":4,"line_start":362,"line_end":392,"anchor":null},
-        {"header":"5.4 Class L: Local, Limited-Impact, and Non-Critical Systems","level":4,"line_start":393,"line_end":430,"anchor":null},
-        {"header":"5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems","level":4,"line_start":431,"line_end":470,"anchor":null},
-        {"header":"5.6 Class P Ordinary Community Activity","level":4,"line_start":471,"line_end":479,"anchor":null},
-        {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":480,"line_end":541,"anchor":null},
-        {"header":"6.1 Dependency Types (Standardized Reliance Categories)","level":4,"line_start":514,"line_end":526,"anchor":"#61-dependency-types-standardized-reliance-categories"},
-        {"header":"6.2 Correlation with Impact Classes","level":4,"line_start":527,"line_end":541,"anchor":"#62-correlation-with-impact-classes"},
-        {"header":"7. Duties for Each System Class","level":3,"line_start":542,"line_end":643,"anchor":"#7-duties-for-each-system-class"},
-        {"header":"7.1 Scaled-Duties Intensity","level":4,"line_start":561,"line_end":579,"anchor":null},
-        {"header":"7.2 Informed Participation Floor","level":4,"line_start":580,"line_end":583,"anchor":null},
-        {"header":"7.3 Resilience and Continuity","level":4,"line_start":584,"line_end":604,"anchor":null},
-        {"header":"7.4 Concentration Thresholds and Mitigation Triggers","level":4,"line_start":605,"line_end":620,"anchor":null},
-        {"header":"7.5 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)","level":4,"line_start":621,"line_end":633,"anchor":null},
-        {"header":"7.6 Commercial-Use Surcharges and Reinvestment","level":4,"line_start":634,"line_end":643,"anchor":null},
-        {"header":"8. Reclassification","level":3,"line_start":644,"line_end":704,"anchor":"#8-reclassification"},
-        {"header":"8.1 Reclassification Edges","level":4,"line_start":658,"line_end":672,"anchor":null},
-        {"header":"8.2 Reclassification Requirement","level":4,"line_start":673,"line_end":704,"anchor":null},
-        {"header":"9. Domain Taxonomy and Ordinary Examples","level":3,"line_start":705,"line_end":756,"anchor":"#9-domain-taxonomy-and-ordinary-examples"},
-        {"header":"9.1 Published Domain Map","level":4,"line_start":720,"line_end":743,"anchor":"#91-published-domain-map"},
-        {"header":"9.2 Ordinary Application Examples","level":4,"line_start":744,"line_end":756,"anchor":"#92-ordinary-application-examples"},
-        {"header":"10. Classification as Steward","level":3,"line_start":757,"line_end":809,"anchor":null},
-        {"header":"11. Stewardship Criticality Levels","level":3,"line_start":810,"line_end":837,"anchor":null},
-        {"header":"12. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":838,"line_end":922,"anchor":"#12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
-        {"header":"12.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":853,"line_end":870,"anchor":"#121-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"12.2 Insider Reporting of a Domain Crossing","level":4,"line_start":871,"line_end":889,"anchor":"#122-insider-reporting-of-a-domain-crossing"},
-        {"header":"12.3 Light Classification Challenge Procedure","level":4,"line_start":890,"line_end":922,"anchor":"#123-light-classification-challenge-procedure"}
+        {"header":"5. The System Class Tests","level":3,"line_start":275,"line_end":486,"anchor":"#cs-local-systemic-classification-language"},
+        {"header":"5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems","level":4,"line_start":311,"line_end":335,"anchor":null},
+        {"header":"5.2 Class B: Critical, High-Dependency, Systemically Significant Systems","level":4,"line_start":336,"line_end":368,"anchor":null},
+        {"header":"5.3 Class C: Coordinated, High-Dependency, Non-Critical Systems","level":4,"line_start":369,"line_end":399,"anchor":null},
+        {"header":"5.4 Class L: Local, Limited-Impact, and Non-Critical Systems","level":4,"line_start":400,"line_end":437,"anchor":null},
+        {"header":"5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems","level":4,"line_start":438,"line_end":477,"anchor":null},
+        {"header":"5.6 Class P Ordinary Community Activity","level":4,"line_start":478,"line_end":486,"anchor":null},
+        {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":487,"line_end":548,"anchor":null},
+        {"header":"6.1 Dependency Types (Standardized Reliance Categories)","level":4,"line_start":521,"line_end":533,"anchor":"#61-dependency-types-standardized-reliance-categories"},
+        {"header":"6.2 Correlation with Impact Classes","level":4,"line_start":534,"line_end":548,"anchor":"#62-correlation-with-impact-classes"},
+        {"header":"7. Duties for Each System Class","level":3,"line_start":549,"line_end":650,"anchor":"#7-duties-for-each-system-class"},
+        {"header":"7.1 Scaled-Duties Intensity","level":4,"line_start":568,"line_end":586,"anchor":null},
+        {"header":"7.2 Informed Participation Floor","level":4,"line_start":587,"line_end":590,"anchor":null},
+        {"header":"7.3 Resilience and Continuity","level":4,"line_start":591,"line_end":611,"anchor":null},
+        {"header":"7.4 Concentration Thresholds and Mitigation Triggers","level":4,"line_start":612,"line_end":627,"anchor":null},
+        {"header":"7.5 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)","level":4,"line_start":628,"line_end":640,"anchor":null},
+        {"header":"7.6 Commercial-Use Surcharges and Reinvestment","level":4,"line_start":641,"line_end":650,"anchor":null},
+        {"header":"8. Reclassification","level":3,"line_start":651,"line_end":711,"anchor":"#8-reclassification"},
+        {"header":"8.1 Reclassification Edges","level":4,"line_start":665,"line_end":679,"anchor":null},
+        {"header":"8.2 Reclassification Requirement","level":4,"line_start":680,"line_end":711,"anchor":null},
+        {"header":"9. Domain Taxonomy and Ordinary Examples","level":3,"line_start":712,"line_end":763,"anchor":"#9-domain-taxonomy-and-ordinary-examples"},
+        {"header":"9.1 Published Domain Map","level":4,"line_start":727,"line_end":750,"anchor":"#91-published-domain-map"},
+        {"header":"9.2 Ordinary Application Examples","level":4,"line_start":751,"line_end":763,"anchor":"#92-ordinary-application-examples"},
+        {"header":"10. Classification as Steward","level":3,"line_start":764,"line_end":816,"anchor":null},
+        {"header":"11. Stewardship Criticality Levels","level":3,"line_start":817,"line_end":844,"anchor":null},
+        {"header":"12. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":845,"line_end":929,"anchor":"#12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
+        {"header":"12.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":860,"line_end":877,"anchor":"#121-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"12.2 Insider Reporting of a Domain Crossing","level":4,"line_start":878,"line_end":896,"anchor":"#122-insider-reporting-of-a-domain-crossing"},
+        {"header":"12.3 Light Classification Challenge Procedure","level":4,"line_start":897,"line_end":929,"anchor":"#123-light-classification-challenge-procedure"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {
@@ -2332,9 +2332,9 @@
       ]
     },
     "subcore_10.040_standing_measurement.md": {
-      "total_lines": 798,
+      "total_lines": 800,
       "sections": [
-        {"header":"SUBCORE 10-D: STANDING MEASUREMENT — QUESTION 2, HOW GOOD OR BAD WAS IT?","level":1,"line_start":1,"line_end":798,"anchor":null},
+        {"header":"SUBCORE 10-D: STANDING MEASUREMENT — QUESTION 2, HOW GOOD OR BAD WAS IT?","level":1,"line_start":1,"line_end":800,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":91,"anchor":null},
         {"header":"2. Why Standing Measurement Exists","level":3,"line_start":92,"line_end":126,"anchor":"#2-why-standing-measurement-exists"},
         {"header":"3. Question 2 — How Good or Bad Was It?","level":3,"line_start":127,"line_end":211,"anchor":null},
@@ -2350,18 +2350,18 @@
         {"header":"5. Route Descriptor Catalogs and Measurement Roles","level":3,"line_start":347,"line_end":391,"anchor":null},
         {"header":"5.1 Contribution Route Descriptor Catalog and Measurement Roles","level":4,"line_start":372,"line_end":383,"anchor":"#benefit-route-descriptors-q1-measurement-role"},
         {"header":"5.2 Violation Route Descriptor Catalog and Measurement Roles","level":4,"line_start":384,"line_end":391,"anchor":"#benefit-route-descriptors-q2-measurement-role"},
-        {"header":"6. Slot Grammar and Shared Scaling","level":3,"line_start":392,"line_end":497,"anchor":null},
+        {"header":"6. Slot Grammar and Shared Scaling","level":3,"line_start":392,"line_end":499,"anchor":null},
         {"header":"6.1 Table 1 — Slot Display Labels","level":4,"line_start":418,"line_end":437,"anchor":"#711-what-the-slot-grammar-does"},
-        {"header":"6.2 Shared Impact-Scaling Rules","level":4,"line_start":438,"line_end":497,"anchor":null},
-        {"header":"7. Constitutional Inputs to Axis Assignment","level":3,"line_start":498,"line_end":548,"anchor":"#lequ-at-risk"},
-        {"header":"7.1 Definition Inputs","level":4,"line_start":521,"line_end":524,"anchor":null},
-        {"header":"7.2 Principle Inputs","level":4,"line_start":525,"line_end":528,"anchor":null},
-        {"header":"7.3 Rights-Floor and Article Inputs","level":4,"line_start":529,"line_end":548,"anchor":null},
-        {"header":"8. Unified Proportional LEQU Scale — Contribution and Violation Axes","level":3,"line_start":549,"line_end":672,"anchor":null},
-        {"header":"9. Standard Contribution Measures","level":3,"line_start":673,"line_end":704,"anchor":null},
-        {"header":"10. Measurement Illustrations","level":3,"line_start":705,"line_end":723,"anchor":null},
-        {"header":"11. Hand-Off to Question 3 — Cross-Question Measurement Hooks","level":3,"line_start":724,"line_end":798,"anchor":null},
-        {"header":"11.1 Similar-Looking Facts That Must Stay Separate","level":4,"line_start":779,"line_end":798,"anchor":null}
+        {"header":"6.2 Shared Impact-Scaling Rules","level":4,"line_start":438,"line_end":499,"anchor":null},
+        {"header":"7. Constitutional Inputs to Axis Assignment","level":3,"line_start":500,"line_end":550,"anchor":"#lequ-at-risk"},
+        {"header":"7.1 Definition Inputs","level":4,"line_start":523,"line_end":526,"anchor":null},
+        {"header":"7.2 Principle Inputs","level":4,"line_start":527,"line_end":530,"anchor":null},
+        {"header":"7.3 Rights-Floor and Article Inputs","level":4,"line_start":531,"line_end":550,"anchor":null},
+        {"header":"8. Unified Proportional LEQU Scale — Contribution and Violation Axes","level":3,"line_start":551,"line_end":674,"anchor":null},
+        {"header":"9. Standard Contribution Measures","level":3,"line_start":675,"line_end":706,"anchor":null},
+        {"header":"10. Measurement Illustrations","level":3,"line_start":707,"line_end":725,"anchor":null},
+        {"header":"11. Hand-Off to Question 3 — Cross-Question Measurement Hooks","level":3,"line_start":726,"line_end":800,"anchor":null},
+        {"header":"11.1 Similar-Looking Facts That Must Stay Separate","level":4,"line_start":781,"line_end":800,"anchor":null}
       ]
     },
     "subcore_10.050_integration_record_processing_order.md": {
@@ -4043,11 +4043,11 @@
       ]
     },
     "corpus_systems/cs_08.305_system_classification_machinery.md": {
-      "total_lines": 379,
+      "total_lines": 381,
       "sections": [
-        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":379,"anchor":null},
-        {"header":"CS-8.305 §1 Purpose, Role, and Scope","level":2,"line_start":40,"line_end":134,"anchor":null},
-        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":135,"line_end":379,"anchor":"#14-alignment-status-certification-and-ambiguity-default"}
+        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":381,"anchor":null},
+        {"header":"CS-8.305 §1 Purpose, Role, and Scope","level":2,"line_start":40,"line_end":136,"anchor":null},
+        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":137,"line_end":381,"anchor":"#14-alignment-status-certification-and-ambiguity-default"}
       ]
     },
     "corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md": {

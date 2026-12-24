@@ -480,7 +480,9 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
 - **What it measures:** danger to others that verified conduct created, or failed to control where there was a duty to. An attempt at violence that caused no harm is measured the same way.
 - **How big it is:** how likely the harm was, times how many it would have reached, times the LEQU each would have lost. It is judged from what was known or should have been known at the time, with its uncertainty stated.
 - **Irreversible or catastrophic outcomes:** where the conduct was knowing or reckless, and a realistic outcome of it, and not one that is merely conceivable, was [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, LEQU at risk is not less than the LEQU that would be lost in the worst such outcome. Ordinary negligence is measured by the expected loss alone.
-- **For a process:** a process's **yearly LEQU at risk** is the same product for each way the process can fail or cause harm, taken per year and added across those ways. Where a realistic outcome of the process is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, it is not less than the LEQU that would be lost in the worst such outcome. [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) applies it.
+- **For a process:** a process's **yearly LEQU at risk** is the same product for each way the process can fail or cause harm, taken per year and added across those ways.
+  - **Worst outcome:** where a realistic outcome of the process is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, it is not less than the LEQU that would be lost in the worst such outcome.
+  - **Where it is applied:** [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) applies it and states its one exception, for shared existential causal pathways.
 
 **How it counts:**
 
