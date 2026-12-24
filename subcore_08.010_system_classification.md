@@ -393,18 +393,20 @@ In both patterns, society recovers from a failure without irreversible loss of c
   - **Material:** its external effects are material, as the external-effects route of [§5.4 Class L](#54-class-l-local-limited-impact-and-non-critical-systems) defines that
   - **Widespread:** those material effects reach many communities and are not local or bounded. Selling or shipping a few things far away is not enough
 
-How to apply the coordination route and the systemic-risk route:
+How to apply each route:
 
-- **Its role in coordination:**
-  - serve as a **coordination or interaction layer**
-  - **organize, mediate, or shape** collective coordination, information visibility, exchange, or institutional behavior at scale
-- **What counts as materially shaping coordination** across participants, organizations, or institutions, beyond a **bounded, replaceable** context:
+- **Risk routes:**
+  - **Yearly risk:** the figure decides by itself, whatever the system makes or does
+  - **Systemic risk:** a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained. Apply the [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) test to it before settling on Class C
+- **Coordination route:** the system organizes, mediates, or shapes how others coordinate, exchange, or see information, beyond a **bounded, replaceable** context. Any of these counts:
   - affecting decision-making, visibility, or interaction patterns **at scale**
   - creating shared coordination norms, expectations, or dependencies **beyond** a bounded local context
   - functioning as a **persistent mediation layer** for multi-party interaction or exchange
-- **Capacity to cascade:**
-  - a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained
-  - for such a system, apply the [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) test before settling on Class C
+- **Reliance route:** judge how participants and organizations rely on the system, and how hard it would be for them to replace it. It need not be an operational prerequisite for them. If they could not keep core function without it, apply the [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) test
+- **Wide-effects route:** judge where the effects land, not where the Operating Party is based:
+  - **What to look at:** the products, buildings, or services in use, and the work sites, materials, and waste behind them
+  - **What counts as widespread:** material effects in many communities, whether from one large site or many small ones under common control
+  - **What does not matter:** the system need not coordinate anyone, and buyers may be free to go elsewhere
 
 **Not Class C when:**
 
