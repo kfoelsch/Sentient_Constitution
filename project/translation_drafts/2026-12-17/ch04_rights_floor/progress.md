@@ -72,6 +72,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVI-C: Funding Integrity](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) | 19/19 | drafted_unreviewed |
 | [Article II-B: Repair, Maintenance, and Independent Servicing](core_04.000_rights_part_a.md#article-ii-b-repair-maintenance-and-independent-servicing) | 19/19 | drafted_unreviewed |
 | [Article XII-A: Assembly, Dissent, and Peaceful Protest](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) | 19/19 | drafted_unreviewed |
+| [Article V-A: Dependency Mapping and Resource-Flow Transparency](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -92,7 +93,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) | 0/19 | needs_comparison |
 | [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 0/19 | needs_comparison |
 | [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) | 0/19 | needs_comparison |
-| [Article V-A: Dependency Mapping and Resource-Flow Transparency](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) | 0/19 | needs_comparison |
 | [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 0/19 | needs_comparison |
 | [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) | 0/19 | needs_comparison |
 | [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) | 0/19 | needs_comparison |

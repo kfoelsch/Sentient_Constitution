@@ -6792,32 +6792,108 @@
       "source_anchor": "#article-v-a-dependency-mapping-and-resource-flow-transparency",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "6ffa738d509fdc10d1534940969242b566d65cd0b86eca93dd24ab9d0f2be5ea",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/ar.md",
+          "draft_sha256": "64c78b1391185e71a31b3620647a745347b4229ab25aa9be8490ef051d4923b8"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/bn.md",
+          "draft_sha256": "089ece6e7a3fedb484196493647667505f1581b80ac436fe19f56df4a412e6be"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/es.md",
+          "draft_sha256": "0cc1a770185990a29f6c899db3be0ff25121001529ee28df76259ef8643a9047"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/fa.md",
+          "draft_sha256": "6ca231168b633d8e3959adbf10a7498047c4376568bf1ea83b95b2acfff9f900"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/fr.md",
+          "draft_sha256": "d20b951c5886fa536b57712ac5201e6920b7336bbc04ebdf3b8e2b9ee74545c9"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/hi.md",
+          "draft_sha256": "187bd25ef2670925428d0341489e65f9055c12f335d84861b53c424d42414bae"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/id.md",
+          "draft_sha256": "fdc49f4e60160002ac05fd87ed24c850940084404211b395c75463781cb37d96"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/ja.md",
+          "draft_sha256": "2bf0033546b2afe84c3fc62ad5707d862c32229d326797b372a635070114e53a"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/ko.md",
+          "draft_sha256": "69af4df4d0c21a48bd2d4f03c4661649541c17d5d1d689ec1136d7302bc4278b"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/mr.md",
+          "draft_sha256": "88b401481f9a9829f0eb24c85e230ce31804b171b6ef1c9b625ac406646b3dda"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/pt.md",
+          "draft_sha256": "571e05292845432fe9b4148ba28457e4ca5785a1e9c32e8a9ca38eea5ae5523f"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/ru.md",
+          "draft_sha256": "7986285fa605ae20b6083814eb1e39ca7ebac04ec1b87ec9695bae5ec26ac881"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/ta.md",
+          "draft_sha256": "dd1b4d8fb3f6afbae402c3cb3d1965fbbf005f7878af3934a776e3c9b1db2529"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/te.md",
+          "draft_sha256": "50b60d836432287403d9a33bdea7971095b288bcabf0b9c505cf65c3a2655abb"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/th.md",
+          "draft_sha256": "aff1604129e0ba146aa480e1c33d11721483d55e2a8e29efd1d4dc8db5bdc2be"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/tr.md",
+          "draft_sha256": "d3a6781bc1495f5f1354c6b049194668a0e21b7458ac11217307ac73400e7b24"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/ur.md",
+          "draft_sha256": "d2fa1eb025d2743efb9ffd16849bdf244ac5bc8bb4ee0ef36fec62fb7ea6f37f"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/vi.md",
+          "draft_sha256": "89fd468970986956617a2643c20c3f4211458d2c5470b57f056ebaea7a11ead8"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-a-dependency-mapping-and-resource-flow-transparency/zh.md",
+          "draft_sha256": "1d4ff866d92fbd89c08a4559955fe7fa3b59ed70422c25cc063d214f0d1bbed8"
+        }
+      }
     },
     "article-v-b-cross-system-fairness-and-sustainability": {
       "source_file": "core_04.000_rights_part_a.md",
