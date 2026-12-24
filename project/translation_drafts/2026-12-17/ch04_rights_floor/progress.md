@@ -73,12 +73,12 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article II-B: Repair, Maintenance, and Independent Servicing](core_04.000_rights_part_a.md#article-ii-b-repair-maintenance-and-independent-servicing) | 19/19 | drafted_unreviewed |
 | [Article XII-A: Assembly, Dissent, and Peaceful Protest](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) | 19/19 | drafted_unreviewed |
 | [Article V-A: Dependency Mapping and Resource-Flow Transparency](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) | 19/19 | drafted_unreviewed |
+| [Article I: Environmental Survival](core_04.000_rights_part_a.md#article-i-environmental-survival) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
-| [Article I: Environmental Survival](core_04.000_rights_part_a.md#article-i-environmental-survival) | 0/19 | needs_comparison |
 | [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 0/19 | needs_comparison |
 | [Article II: Material Stewardship and Durable-Use Integrity](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) | 0/19 | needs_comparison |
 | [Article II-C: Designed Obsolescence and Incentive Discipline](core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) | 0/19 | needs_comparison |

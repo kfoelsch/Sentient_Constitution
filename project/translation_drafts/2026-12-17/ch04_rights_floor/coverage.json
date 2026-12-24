@@ -5970,32 +5970,108 @@
       "source_anchor": "#article-i-environmental-survival",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "443ead9c9041cbf7c2d79da7c293cef1950a64c95be8fa18b96de3f6559f7fa0",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/ar.md",
+          "draft_sha256": "dc4efd0695dc74582efac91305360cd587dbc1392a4de481e3aee7ee09211ed9"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/bn.md",
+          "draft_sha256": "eb4acf9027f26d70526e10db9dc3189753a3c0c234d08dc52381367254f8a65c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/es.md",
+          "draft_sha256": "309d0b34d8fac0dd51e355883c54f3b592bfa4fabea4cb006f1c82ff9eee7528"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/fa.md",
+          "draft_sha256": "a83feffdb418ceff21e92c232579496c092ff2a8da4c88200894a2c51f8cbfd5"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/fr.md",
+          "draft_sha256": "e21e06757236a9c0ba1b9bcd2565e78f4d40e66d716ac36e7714cde3be82d5ea"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/hi.md",
+          "draft_sha256": "715a1d646dccef483dfebabd4320646ec3203cdd2a8afae182fa9a62e8f8af05"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/id.md",
+          "draft_sha256": "6cca5a4fea36a33613f27bbcf53f26ecfa6a62d9bdff6305a89fb6b78d515785"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/ja.md",
+          "draft_sha256": "6032648c16ad0eb3513c1fed91d65f0020f8b8129a9cf5b6843d6cdefbc230b8"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/ko.md",
+          "draft_sha256": "6f034d3ea0082d21bd23786fb184026f440145ce70860d7345d3051f1372f7ec"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/mr.md",
+          "draft_sha256": "3c4c9b2c4ff5495c3f62fd407c2fe4446361237f09879357d22f376af47ec746"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/pt.md",
+          "draft_sha256": "e3061eca3b78cf717091640bbb90d83b70d3aa885b71630b32c57b54b05622fb"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/ru.md",
+          "draft_sha256": "68693b4b2a73f551f4a45aa148a7e5b09f769052b0fa86c6c0e4992d2b2c40c6"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/ta.md",
+          "draft_sha256": "875d5a83507ed205d907a34a792e5d6e7feba6ed0a241a31c3bc15837718a79b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/te.md",
+          "draft_sha256": "afcfe1e0920280cfa44bebda7c135cd1312d0ede61385453355aa4426bfc609e"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/th.md",
+          "draft_sha256": "a2ec2631031a2e7b81f6942977c8f506ef23198f854284c273702cc1ff361b5d"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/tr.md",
+          "draft_sha256": "8f5a79fdec5a46530117c54ea9a1f7fa9a45b8c4b8c518d9e0d277736f2d2cb9"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/ur.md",
+          "draft_sha256": "86a03e0d88ab118a6edbfc388c92b569e9ec67b3be1136d8fa0a46a034ea8e7c"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/vi.md",
+          "draft_sha256": "094f6cad614f200b5d6ed7fa925c7bdf381397c0e0162a03e26f63febf650e12"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-environmental-survival/zh.md",
+          "draft_sha256": "a3cd5171867678764af2b8e4be467da88d41c158eba77e2cd492e89bd7241959"
+        }
+      }
     },
     "article-i-b-ecological-footprint-and-transparency": {
       "source_file": "core_04.000_rights_part_a.md",
