@@ -245,10 +245,10 @@ This section takes the risk, impact, and dependency assessed under [§3 How to C
 <a id="risk-line"></a>
 A System's system class is at least the system class its **yearly LEQU at risk** reaches below, measured under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) across all its processes, using the bands of the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes):
 
-- **At least Class L:** slot 3 or higher (at least 1/625 LEQU per year, about 47 days of an 80-year life);
-- **At least Class C:** slot 5 or higher (at least 1/25 LEQU per year, about 3.2 years of an 80-year life);
-- **At least Class B:** slot 6 or higher (at least 1/5 LEQU per year, about 16 years of an 80-year life); and
-- **At least Class A:** slot 8 or higher (at least 5 LEQU per year).
+- **At least Class A:** slot 8 or higher (at least 5 LEQU per year);
+- **At least Class B:** slot 6 or higher (at least 1/5 LEQU per year, about 16 years of an 80-year life);
+- **At least Class C:** slot 5 or higher (at least 1/25 LEQU per year, about 3.2 years of an 80-year life); and
+- **At least Class L:** slot 3 or higher (at least 1/625 LEQU per year, about 47 days of an 80-year life).
 
 The risk line sets the lowest system class a System can have. The other tests for each system class can raise it from there and never lower it. A low result here never lowers a system class that another test sets, and staying below it never releases a System from any Constitutional Constraint. Risk that **Subcore 2-A §3** (*Measuring a Process's Risk*) does not count, such as risk a sentient accepts for themselves alone, does not count here.
 
