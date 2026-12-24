@@ -501,8 +501,6 @@ An ordinary community group stays Class P as long as what it does stays below ev
 - **What it writes:** one short statement saying why its activity is below every line is enough.
 - **If someone disagrees:** they must say which line they think the group has crossed, and how. The group then shows that it is below that line.
 
-Every [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) binds a Class P Operating Party in full, as it binds an Operating Party of every system class: Safety, Truth, and the Rights Floor, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*). What is lighter at Class P is process: publishing a System Charter or Institutional Charter, whole-system evaluation, and the forms and cadence in [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity). It is never a Constitutional Constraint.
-
 ---
 ### 6. Dependency Types (Dep-A–P)
 
