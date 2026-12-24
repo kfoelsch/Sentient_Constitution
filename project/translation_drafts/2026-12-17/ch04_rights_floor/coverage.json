@@ -6254,32 +6254,108 @@
       "source_anchor": "#article-ii-c-designed-obsolescence-and-incentive-discipline",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "8c6b79c25f5566bf22c4ea6add1f560c441ca18d3ae8c742ebcaa1a1ccc6b549",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/ar.md",
+          "draft_sha256": "40ae59eb310eec82b92f07638381df9c8df6d5cc3c5c257df63077cda63f0e84"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/bn.md",
+          "draft_sha256": "091625f62b3811df68b67c0e2caa7458b865c7466fe0d9ad92cb9ad96c1c9bf5"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/es.md",
+          "draft_sha256": "52c91f4f4a0e03871412cf4cb187ba8843a37847f0b2fd3da8a395c4c28bb040"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/fa.md",
+          "draft_sha256": "e4e1665037e040cafe80c967da9947912aa241f2718485013c623d66d41da50e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/fr.md",
+          "draft_sha256": "b6125fca4e598e7f30528d749d0cd7f25721e8ab09c0086ab2130d613140f9da"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/hi.md",
+          "draft_sha256": "3e9fd0bc9b13325e2d697280d88d4dbd6cd022da28b35bea16c1b381680bf862"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/id.md",
+          "draft_sha256": "3f82fdc8f33ebce878ad37fc99b487d1f6661827dd1c6c6826ffe062654d2c05"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/ja.md",
+          "draft_sha256": "35e0f424f6b9bf8e992b822c595972a9907dc2f1a2d9ae8ded9e65c7898be4fc"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/ko.md",
+          "draft_sha256": "5a28117cff35918ffd633076666f9555c1dd63ce0355f3e0957ff0b8045ded16"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/mr.md",
+          "draft_sha256": "0113c9e76ebe44c1c2ecee1241b2dee244b7f3daf1e06cedac38c602ddaba731"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/pt.md",
+          "draft_sha256": "7b2d9299c1c0cf7a9d951d6655b858fdc807a51d2eb6bc17a720adfdc3e85e4c"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/ru.md",
+          "draft_sha256": "a825f633f475202df8cbfd24b8b066b0af35021040f01f68ab1c3e76424f74da"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/ta.md",
+          "draft_sha256": "94982a9af7c8d057b0f4bc7724d81c4fcc82691fe4cbb246622ea934f0ccdeee"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/te.md",
+          "draft_sha256": "62c54b647052ffb9e39a7b7ae0b7349564ee96bba576f7662906587c291f8cc2"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/th.md",
+          "draft_sha256": "84fa2650e34fa1817e823306144e0650091fea60d55fc8ef381f0182c7c76e02"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/tr.md",
+          "draft_sha256": "f2a2d5fc87481e377adb4a3d746ad6815ab995171c967f195671413abad77154"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/ur.md",
+          "draft_sha256": "eebe713fb4d503577e8f6532a7c2c003839e8ddb36adb694710a4cb37a8bd9a8"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/vi.md",
+          "draft_sha256": "1a9d79b8643dd785211b328ec117352beb787dac3654a8991a8acc9a4a57bd0e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-c-designed-obsolescence-and-incentive-discipline/zh.md",
+          "draft_sha256": "0f7179fc48cf8158bbdd494b97440059f351ded3201af8d32d3780023b9fcca4"
+        }
+      }
     },
     "article-ii-d-post-sale-access-and-subscription-integrity": {
       "source_file": "core_04.000_rights_part_a.md",
