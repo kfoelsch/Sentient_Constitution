@@ -157,92 +157,92 @@
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/bn.md",
-          "draft_sha256": "38a5d8adf3a785e48006401a439883d37dd463a222e7b3218045a19b36f07869"
+          "draft_sha256": "9a5bdb09020177f3350760d54ee7813b9ab8d9c0f27adddf26d244614b06c7e5"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/es.md",
-          "draft_sha256": "92a64c7ed1686df3646d8342bd349f444ac506ec082756eb9e1288273c96626d"
+          "draft_sha256": "bdf0a91b349affff8e10af908d199b32bc27974b08823c7a208a59bc5cf3423b"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/fa.md",
-          "draft_sha256": "84ce12dab128fd5f6dd0b20fcc4e24df2d639a1993e3a5254e11f658961f3037"
+          "draft_sha256": "a067ea228cce86d0140129424ae1832c754d828027ef647ff7e9beb45c2626e1"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/fr.md",
-          "draft_sha256": "46fd7954e3b12f7d22e10f1f02d83af4141ce52b30488be42f371c39f1b66000"
+          "draft_sha256": "70f8f22be595948c5c71c56af462d49ea0d4aa232f73b10d40b8769302c321bd"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/hi.md",
-          "draft_sha256": "f80337d12502e98a15d573682bc49875a125f7d8749c3040b371c9e73eb29f7c"
+          "draft_sha256": "67c6301744d8cbb273cf4cac79e6441dd2447e20704288d29e4c283ee1ef6461"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/id.md",
-          "draft_sha256": "1b5df8961f6afa0a2e2697b5b86f975a672eaef1a7681f4eeb203154aeae1638"
+          "draft_sha256": "82171de8b075956e2da326130c5029dd52d9e32e8211ea95b07923659afc1058"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/ja.md",
-          "draft_sha256": "4b651cd2b2a48da180be07f83b3d5d9b6481b4d9a3a5ff04037e78b2b5e8594b"
+          "draft_sha256": "f63553c0becb95b834d61c4a593b17158cd78679d289f2f350b4aad2c9ba1848"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/ko.md",
-          "draft_sha256": "ee2c3899fcdc9690573a2ba2e981aeb781137a463091c0d2bd4723af537c0d30"
+          "draft_sha256": "af310c417e781b5a6ac81cd0f8f98bd8cfffc29838d6a86891ca250a49baa7c3"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/mr.md",
-          "draft_sha256": "f0f8f57cfa7c8e35a7a225ef751abfdfddf06cf79fbd0040f07af6672d8c6cf5"
+          "draft_sha256": "d37c066730ffb16a0c65333a6182429e6364bade4781a722d942f19b40539cf7"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/pt.md",
-          "draft_sha256": "2637c95bb68653ab257230af6890dc9101cdd965bba71e3b0f91439c871028ca"
+          "draft_sha256": "e6c9494d07d327291f2c8d59c741bc6648c8304da97a09668f7e62b30fecca75"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/ru.md",
-          "draft_sha256": "4b9ad7bae7a5b70c1a52d665e9fdecd1f3c4f22acb1bb84141e6c03515d4f5c6"
+          "draft_sha256": "d86d2cbc8d3ee7ba9fcac824d53dd46ece3528a6b29594db3e7aed5986130ae2"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/ta.md",
-          "draft_sha256": "dc9ed51f18c2438bd819871ee8f5c8f83a21a77ef14dfdefae51dd097807bf25"
+          "draft_sha256": "5ed16fcb21d1cc7658d14b363da3883045e289139f61f8725154725831f260d4"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/te.md",
-          "draft_sha256": "63ebeec0ac757929352419d46f402b3e70c34830b63490763535855067e66a25"
+          "draft_sha256": "b62447ad647f769c646c4bd4f01f3b3c940a7abc6f5e6e413b23f264caff0ba0"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/th.md",
-          "draft_sha256": "53f145433c2579e1d9bcd46a0419bae25b0f8ab4534e9f9e35f17c5cac5877ca"
+          "draft_sha256": "a5dfdbc2757f96bc43b79cd9ae947b37deba3b546c8e8e52cf5d8cb299568b24"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/tr.md",
-          "draft_sha256": "201fd045214136aa623414075be30940d79ac388f20c10da4643ea4575b78649"
+          "draft_sha256": "a9d6a7fb2c215b71b64dd600cc5e4af308f458dab48a0ef2e86b029d42e00bd8"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/ur.md",
-          "draft_sha256": "d32990eaf1c76051940e4e526557b26a404322dfb6146fe5bfa573bae6b7d0db"
+          "draft_sha256": "04efd01eb282a01030d7bf9b37648fbbb1c379f5bc8e1618a354e37eaddbc5a5"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/vi.md",
-          "draft_sha256": "88a5cb92c34d0b16e30898ab786e89564a3f1bc40e70e37c8554b9b89f9f07b1"
+          "draft_sha256": "c7bdf56dd7b97fd8252a5596e3f08e0f79d693e05d128578d10bf933726d6b43"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vi-d-accessibility/zh.md",
-          "draft_sha256": "05125992dc8b7d9e6efea9f2a879a93add36b4446a85c957817fb4b47294e913"
+          "draft_sha256": "2db6d0f8eb193ee7a88a3d362012e58e14953e70241ff34322e82ea8423f12f1"
         }
       }
     },
@@ -296,7 +296,7 @@
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_020_rights_part_c/article-xi-a-freedom-of-conscience-religion-and-comparable-worldview/ja.md",
-          "draft_sha256": "290f95cad0e46756b770b7411b60283e6362aef30dd46868b7b1cadbd29bce60"
+          "draft_sha256": "09c84593435664dbee53ac67bda58bb13f699f8fbb936c29b8b3dc4ed08f6e04"
         },
         "ko": {
           "status": "drafted_unreviewed",
@@ -370,32 +370,32 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-c-prohibition-of-false-trust-and-misleading-reliance/ar.md",
-          "draft_sha256": "9df3adb532a6bf4126a5d70efa0fc6da7fb9585215b185cb9bb8b1f54326c062"
+          "draft_sha256": "38cd895530ea32ae1ea8f8b4b843bd948f463ea21175ee458335ecf8b9b41a60"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-c-prohibition-of-false-trust-and-misleading-reliance/bn.md",
-          "draft_sha256": "0f03c5c7a733fc7970517536cb2c8f3c2437a207a000c0b6f8b1f95e75fc6ffa"
+          "draft_sha256": "bb224b95784d706f9218d19148fb5bfd8de407ef639891e0c3574d1cdbfc0aa7"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-c-prohibition-of-false-trust-and-misleading-reliance/es.md",
-          "draft_sha256": "638f3177d7e6673aa019b9e7b2fd8bcd4c78ba1eebacbdcc35adf06f1dcc6d2e"
+          "draft_sha256": "2c9edf0768383344762791b5c0cf9004ad76e16e3bd6cac99eab0f65f739c692"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-c-prohibition-of-false-trust-and-misleading-reliance/fa.md",
-          "draft_sha256": "91503be38a5732b693218ec96aafc38a2c0bea5fed6c81e7d6860cb432d79061"
+          "draft_sha256": "d4d08651b85d99a46417ad7836746e8f9ae8e08d7e9ee8547408b986dd5ab794"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-c-prohibition-of-false-trust-and-misleading-reliance/fr.md",
-          "draft_sha256": "ffbbea1fd462430578bb8954a7a72042ddddad681b0d78bed4ce0675fa7d3d01"
+          "draft_sha256": "be502189c852be3d9d77b3fba8941a1dd0a8191942308c92e5e3b163e4160782"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-c-prohibition-of-false-trust-and-misleading-reliance/hi.md",
-          "draft_sha256": "7bf5881758ce6b727c3a22764d46088bb19c0f2752e6794cd4c1363fd7424c45"
+          "draft_sha256": "324737d4f379e771b0a43f34ec33d36f65abc2a598442a30c5027cd9f8351d51"
         },
         "id": {
           "status": "drafted_unreviewed",

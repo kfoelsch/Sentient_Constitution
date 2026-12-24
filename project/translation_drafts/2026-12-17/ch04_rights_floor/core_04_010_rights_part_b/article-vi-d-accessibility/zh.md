@@ -7,7 +7,7 @@
 
 <details><summary><strong>关联</strong></summary>
 
-- 上游依据：第二章原则——[§3 基本目标：福祉](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)、[§7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)、[§5.2 通俗语言无障碍](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)，以及[子核心8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)。
+- 上游依据：第二章原则——[§3 基本目标：福祉](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)、[§7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)、[§5.2 通俗语言无障碍](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)，以及[子核心8-B §4](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) · [子核心8-B §6 权利底线和领域评估](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)。
 - 下游关联：**VI-A**尊严底线；**VI-C**不歧视与充分包容；**IV-A**平等教育机会（教育专属无障碍仍由该条负责，本条规定跨领域权利底线）；**X-B**治理参与；**XIV**利益相关方参与；**XVIII**独立核验；参与测量族；[子核心8-B §6.5](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation)。
 - 与第三章定义 *Accessibility*、*Protected Characteristics*、*Substantive Fairness*、*Materiality*、*Dependency*、*Meaningful Agency*，以及[第二章§5.2](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)、[§3.1.5](core_02.000_values_principles.md#315-present-capability-and-proactive-help)一并阅读。
 </details>

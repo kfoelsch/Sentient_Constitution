@@ -7,7 +7,7 @@
 
 <details><summary><strong>参照関係</strong></summary>
 
-- 上位原則：第2章の[§3 基本目的：ウェルビーイング](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)、[§7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)、[§5.2 平易な言葉によるアクセシビリティ](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)、および[サブコア8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)。
+- 上位原則：第2章の[§3 基本目的：ウェルビーイング](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)、[§7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)、[§5.2 平易な言葉によるアクセシビリティ](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)、および[サブコア8-B §4](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) · [サブコア8-B §6 権利の最低基準と分野別評価](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)。
 - 下位への接続：**VI-A**の尊厳基準、**VI-C**の非差別と完全な包摂、**IV-A**の平等な教育アクセス（教育固有のアクセシビリティは同条が担い、本条は横断的な権利基準を定める）、**X-B**の統治参加、**XIV**の利害関係者参加、**XVIII**の独立検証、参加測定群、[サブコア8-B §6.5](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation)。
 - 第3章の定義 *Accessibility*、*Protected Characteristics*、*Substantive Fairness*、*Materiality*、*Dependency*、*Meaningful Agency* と、第2章[§5.2](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)、[§3.1.5](core_02.000_values_principles.md#315-present-capability-and-proactive-help)を併せて読む。
 </details>
