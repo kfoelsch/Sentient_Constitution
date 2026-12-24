@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-24T15:52:14+00:00",
+  "generated_at": "2026-12-24T17:16:05+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -2583,7 +2583,7 @@
     [194,null,"4.1 Risk Line"],
     [194,null,"5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems"],
     [194,null,"5.2 Class B: Critical, High-Dependency, Systemically Significant Systems"],
-    [194,null,"5.3 Class C: Coordinated, High-Dependency, Non-Critical Systems"],
+    [194,null,"5.3 Class C: Wide-Impact, Non-Critical Systems"],
     [194,null,"5.4 Class L: Local, Limited-Impact, and Non-Critical Systems"],
     [194,null,"5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems"],
     [194,null,"5.6 Class P Ordinary Community Activity"],

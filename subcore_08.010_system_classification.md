@@ -268,7 +268,7 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 |--------------|------|--------|------------|
 | **Class A** | At least 25 LEQU per year, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that the system could bring about by itself or that nothing independent of it could stop in time | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
 | **Class B** | At least 5 LEQU per year, or a material contribution to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that also needs another independent failure and that an independent safeguard can stop in time | Failure stops dependents' core function, but does not by itself cause immediate loss of survival conditions (counts only together with the dependency test) | Required for dependents to function normally, though substitution is still possible within survival-relevant timeframes (counts only together with the impact test) |
-| **Class C** | At least 1 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
+| **Class C** | At least 1 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions, or has material effects that reach many communities | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
 | **Class L** | At least 1/5 LEQU per year | Material effects beyond a private unit, but local and containable | Meaningful outside reliance, but limited and replaceable |
 | **Class P** (all three must hold) | Below 1/5 LEQU per year | Effects stay private, or below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | No meaningful outside reliance |
 
@@ -318,7 +318,7 @@ This section only decides which system class fits. These later tables say what c
 
 *In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties. The same goes for a system that could bring about an existential disaster by itself, or that is the last thing standing in the way of one.*
 
-Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
+Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure). A system can also be Class A by its risk alone, such as a very large manufacturer whose yearly LEQU at risk reaches the Class A band, even if no one depends on it.
 
 **Class A — threshold** (any one route is enough)
 - **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
@@ -343,7 +343,7 @@ Besides these routes, Class A takes in the following:
 
 *In plain terms: dependents cannot keep core function without this system, but survival is not immediately lost if it fails and substitution remains possible within survival-relevant time — still strict, continuously validated duties. A system that adds to an existential danger also belongs here if the disaster would need another, separate failure and an independent safeguard can stop it in time.*
 
-Class B systems are typically infrastructure, control or routing, or access-gateway layers that others depend on across a society, a nation, or several domains. They may gate access to critical infrastructure or essential services, but do not independently determine whether survival-critical resources are available. Their failures may cascade and still be contained or recovered from within survival-relevant timeframes, though unmitigated or combined failures may escalate toward survival-critical impact.
+Class B systems are typically infrastructure, control or routing, or access-gateway layers that others depend on across a society, a nation, or several domains. They may gate access to critical infrastructure or essential services, but do not independently determine whether survival-critical resources are available. Their failures may cascade and still be contained or recovered from within survival-relevant timeframes, though unmitigated or combined failures may escalate toward survival-critical impact. A system can also be Class B by its risk alone, even if no one depends on it.
 
 **Class B — threshold** (at least Class B by any one route)
 - **Risk route:** the yearly LEQU at risk reaches the Class B band of the [§4.1 Risk Line](#41-risk-line)
@@ -372,11 +372,16 @@ Typical patterns of Class B systems:
 - the risk result is below Class B, dependents can continue in degraded/alternative configurations, and the system does not materially contribute to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
 - survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets the existential-risk route of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
 
-#### 5.3 Class C: Coordinated, High-Dependency, Non-Critical Systems
+#### 5.3 Class C: Wide-Impact, Non-Critical Systems
 
-*In plain terms: the system shapes coordination at scale but is not an operational prerequisite for Class A/B function — still fully enforceable duties, proportional to risk, impact, and dependency.*
+*In plain terms: the system reaches many communities, by what it makes or does or by how it coordinates others, but Class A and Class B systems can work without it. Its duties are still fully enforceable, in proportion to its risk, impact, and dependency.*
 
-Class C systems typically work through information flows, economic interaction, or collective behavior. Their effects may be widespread and leaving them may be hard, but those who depend on them can replace them with time and effort and recover without irreversible loss of critical societal function. Their failures ordinarily stay locally containable or limited to one sector. Dependence on them is evaluated at the participant, organization, or coordination level, not as an operational prerequisite.
+Class C systems have wide effects, but critical functions can go on without them. They follow two typical patterns, and one system can fit both:
+
+- **Makers, builders, and sellers:** they affect many communities through what they produce, build, or sell, and through their work sites, materials, and waste. Examples are a national furniture manufacturer and a company that builds non-essential projects across a region. Buyers can usually go elsewhere.
+- **Coordination systems:** they work through information flows, economic interaction, or collective behavior. Examples are a large marketplace and a scheduling platform that many institutions use. Leaving them may be hard, but those who depend on them can replace them with time and effort.
+
+In both patterns, society recovers from a failure without irreversible loss of critical function, and the failure ordinarily stays locally containable or limited to one sector.
 
 **Class C — threshold** (at least Class C by any one route)
 - **Risk routes** (either is enough):
@@ -384,10 +389,13 @@ Class C systems typically work through information flows, economic interaction, 
   - **Systemic risk:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
 - **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
 - **Reliance route:** larger populations, organizations, or systems depend on it in a way that is **broad, durable, and hard to replace**
+- **Wide-effects route** (both must hold):
+  - **Material:** its external effects are material, as the external-effects route of [§5.4 Class L](#54-class-l-local-limited-impact-and-non-critical-systems) defines that
+  - **Widespread:** those material effects reach many communities and are not local or bounded. Selling or shipping a few things far away is not enough
 
-Characteristics of Class C systems:
+How to apply the coordination route and the systemic-risk route:
 
-- **Its role:**
+- **Its role in coordination:**
   - serve as a **coordination or interaction layer**
   - **organize, mediate, or shape** collective coordination, information visibility, exchange, or institutional behavior at scale
 - **What counts as materially shaping coordination** across participants, organizations, or institutions, beyond a **bounded, replaceable** context:
@@ -401,13 +409,13 @@ Characteristics of Class C systems:
 **Not Class C when:**
 
 - the system is an operational prerequisite for Class A/B function → **B** (or **A**)
-- the risk result is below Class C and effects stay bounded/local without material coordination shaping or broad, durable, hard-to-replace reliance → **L**
+- the risk result is below Class C and effects stay bounded/local without material coordination shaping or broad, durable, hard-to-replace reliance, as with a neighborhood furniture workshop or a local builder → **L** or below
 
 #### 5.4 Class L: Local, Limited-Impact, and Non-Critical Systems
 
 *In plain terms: effects go beyond a private unit but stay local, replaceable, and containable — real accountability at a lighter scale, with reclassification when coordination or dependency grows.*
 
-Class L systems typically provide modest local coordination, services, or participation. They may create meaningful but bounded obligations, but not irreversible external effects beyond local scope. Their failures cause disruption, inconvenience, or bounded harm within local boundaries.
+Class L systems typically provide modest local goods, building work, services, coordination, or participation. They may create meaningful but bounded obligations, but not irreversible external effects beyond local scope. Their failures cause disruption, inconvenience, or bounded harm within local boundaries.
 
 **Class L — threshold** (at least Class L by either route)
 - **Risk route:** the yearly LEQU at risk reaches the Class L band of the [§4.1 Risk Line](#41-risk-line)
@@ -434,11 +442,11 @@ Class L systems typically provide modest local coordination, services, or partic
     - incremental expansion in reliance, user base, or functional necessity that makes disengagement **materially difficult** requires **re-evaluation**
     - sufficient scale for **cumulative or systemic** effects requires **reclassification**
 
-**Class L classification reminders:** **Local or regional scope alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance** → evaluate as **Class C**.
+**Class L classification reminders:** **Local or regional scope alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance**, or material effects that reach many communities → evaluate as **Class C**.
 
 **Not Class L when:**
 
-- it materially shapes coordination beyond a bounded replaceable context, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
+- it materially shapes coordination beyond a bounded replaceable context, its material effects reach many communities, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
 - the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
 
 #### 5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems
@@ -545,7 +553,7 @@ Dependency type often matches the impact-class letter — but it is a separate f
 |--------------|----------------------|----------|
 | Class A | [Dep-A — Absolute dependency](#41-dep-a-absolute-dependency) | Same letter does **not** mean they are the same finding — record **both** |
 | Class B | [Dep-B — Operational dependency](#42-dep-b-operational-dependency) | Class B asks how severe the effects are; Dep-B asks whether others need it for normal operation with substitutes still available in time |
-| Class C | [Dep-C — Coordination dependency](#43-dep-c-coordination-dependency) | Class C asks about coordination influence without being required for Class A/B function; Dep-C asks whether others rely on it to coordinate while still able to operate without it |
+| Class C | [Dep-C — Coordination dependency](#43-dep-c-coordination-dependency) | Class C asks about wide effects or coordination influence without being required for Class A/B function; Dep-C asks whether others rely on it to coordinate while still able to operate without it |
 | Class L | [Dep-L — Limited dependency](#44-dep-l-limited-dependency) | Same letter does **not** mean they are the same finding — record **both** |
 | Class P | [Dep-P — No meaningful external dependency](#61-dependency-types-standardized-reliance-categories) | Same letter does **not** mean they are the same finding — record **both** |
 

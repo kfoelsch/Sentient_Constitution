@@ -154,11 +154,11 @@ Every later check (certification, standing, forum review) asks whether a system 
 
 A System Charter or Institutional Charter is the published scope of a Chartered Party: what it claims authority to do, what it does not, and who holds each seat when it acts. It is the scope that the seats in Chapter Six are placed under and that certification in Chapter Eight reads back against real operation. Whether an Operating Party has to publish one depends on its class: **required at Class L or higher, voluntary at Class P.** If it has to publish one, it also has to keep it accurate.
 
-The five system impact classes are the frame for everything below. From most to least consequential, in one line each:
+The five system impact classes are the frame for everything below. From most to least consequential, in one line each (a high enough yearly risk can also place a system in any system class from Class L up by itself):
 
 - **Class A, survival-critical, foundational, and irreplaceable:** failure within survival-relevant time, with no viable substitute, means loss of survival conditions.
 - **Class B, critical, high-dependency, and systemically significant:** dependents cannot keep core function without it. Survival is not immediately lost, and substitution is still possible in time.
-- **Class C, coordinated, high-dependency, and non-critical:** it shapes coordination at scale but is not an operational prerequisite for Class A or Class B function.
+- **Class C, wide-impact and non-critical:** it affects many communities, by what it makes or does or by how it coordinates others, but is not an operational prerequisite for Class A or Class B function.
 - **Class L, local, limited-impact, and non-critical:** its effects reach beyond a private unit but are local, replaceable, and containable.
 - **Class P, personal, private-use, isolated, and experimental:** its effects stay inside a private unit, with no meaningful outside reliance.
 
