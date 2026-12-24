@@ -5,12 +5,6 @@
 <!-- source-anchor: #article-xiv-a-stakeholder-system-participation-and-representation -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: fba03b6eeb2cfe316da42142856e8c79ff6ecc3e26a41eb77b296f44b03338e5 -->
-<!-- source-title: Article XIV-A: Stakeholder System Participation and Representation -->
-<!-- source-anchor: #article-xiv-a-stakeholder-system-participation-and-representation -->
-<!-- translation-status: AI-assisted, unreviewed -->
-
 #### 第十四-A条：利益相关方的系统参与与代表
 <details>
 <summary><strong><span style="color: #2563eb;">脉络</span></strong></summary>

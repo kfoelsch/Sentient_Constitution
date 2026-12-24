@@ -5,12 +5,6 @@
 <!-- source-anchor: #article-ii-f-continuity-and-operator-shutdown -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: cdfb4ff7442fd477fbbc8ad9b5089f71cb030b08c57f6793d28902ffc112025d -->
-<!-- source-title: Article II-F: Continuity and Operator Shutdown -->
-<!-- source-anchor: #article-ii-f-continuity-and-operator-shutdown -->
-<!-- translation-status: AI-assisted, unreviewed -->
-
 #### ఆర్టికల్ II-F: నిరంతరత మరియు ఆపరేటర్ సేవ ముగింపు
 
 <details>

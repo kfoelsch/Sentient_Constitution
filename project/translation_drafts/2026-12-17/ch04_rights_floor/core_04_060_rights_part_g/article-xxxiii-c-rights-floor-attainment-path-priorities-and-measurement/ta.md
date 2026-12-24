@@ -5,12 +5,6 @@
 <!-- source-anchor: #article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 798a18634b5c58ff3ad160d72082d8c62cb451a0d6483d2065e4cd644eb61d1b -->
-<!-- source-title: Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement -->
-<!-- source-anchor: #article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement -->
-<!-- translation-status: AI-assisted, unreviewed -->
-
 #### XXXIII-C: உரிமைத் தளத்தை அடையும் பாதை, முன்னுரிமைகள் மற்றும் அளவீடு
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>

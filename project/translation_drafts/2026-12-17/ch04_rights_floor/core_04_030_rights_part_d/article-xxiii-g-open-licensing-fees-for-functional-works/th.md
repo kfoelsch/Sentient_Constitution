@@ -5,12 +5,6 @@
 <!-- source-anchor: #article-xxiii-g-open-licensing-fees-for-functional-works -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- source-file-sha256: a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5 -->
-<!-- canonical-section-sha256: 0d5c33e363f42dde716cffd7f0a0ab97d93b181f4319dbc1d2b01fe59f3c6cae -->
-<!-- source-title: Article XXIII-G: Open-Licensing Fees for Functional Works -->
-<!-- source-anchor: #article-xxiii-g-open-licensing-fees-for-functional-works -->
-<!-- translation-status: AI-assisted, unreviewed -->
-
 #### ค่าธรรมเนียมใบอนุญาตเปิดสำหรับงานเชิงหน้าที่ · XXIII-G
 <details>
 <summary><strong><span style="color: #2563eb;">ที่มาและการเชื่อมโยง</span></strong></summary>

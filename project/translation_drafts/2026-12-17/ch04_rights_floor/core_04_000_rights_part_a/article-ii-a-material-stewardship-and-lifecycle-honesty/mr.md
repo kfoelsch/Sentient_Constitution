@@ -5,12 +5,6 @@
 <!-- source-anchor: #article-ii-a-material-stewardship-and-lifecycle-honesty -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-<!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 58401fdacba1dae84db8aec29d1f68608d026460ccbb0176902911baa2425125 -->
-<!-- source-title: Article II-A: Material Stewardship and Lifecycle Honesty -->
-<!-- source-anchor: #article-ii-a-material-stewardship-and-lifecycle-honesty -->
-<!-- translation-status: AI-assisted, unreviewed -->
-
 #### अनुच्छेद II-A: भौतिक उत्तरदायी व्यवस्थापन आणि जीवनचक्र प्रामाणिकता
 
 <details>
