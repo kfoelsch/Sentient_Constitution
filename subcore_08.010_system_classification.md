@@ -261,9 +261,9 @@ This table summarizes the tests by dimension. The full tests in the section for 
 | System class | Risk | Impact | Dependency |
 |--------------|------|--------|------------|
 | **Class A** | At least 5 LEQU per year, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
-| **Class B** | At least 1/5 LEQU per year | No separate test | Dependents cannot keep core function without it, though substitution is still possible within survival-relevant timeframes |
-| **Class C** | At least 1/25 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions | No separate test |
-| **Class L** | At least 1/625 LEQU per year | Material effects beyond a private unit, but local and containable | No separate test; reliance is limited |
+| **Class B** | At least 1/5 LEQU per year | None of its own; reached through risk or dependency | Dependents cannot keep core function without it, though substitution is still possible within survival-relevant timeframes |
+| **Class C** | At least 1/25 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
+| **Class L** | At least 1/625 LEQU per year | Material effects beyond a private unit, but local and containable | Meaningful outside reliance, but limited and replaceable |
 | **Class P** (all three must hold) | Below 1/625 LEQU per year | Effects stay private, or below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | No meaningful outside reliance |
 
 <a id="cs-local-systemic-classification-language"></a>
@@ -475,12 +475,14 @@ Class B is read as follows:
 #### 7.1 Eligibility Threshold
 
 **Class C — threshold** (at least Class C by any one route)
-- **Risk route:** the yearly LEQU at risk reaches the Class C band of the [§4.1 Risk Line](#41-risk-line)
-- **Systemic-risk route:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
+- **Risk routes** (either is enough):
+  - **Yearly risk:** the yearly LEQU at risk reaches the Class C band of the [§4.1 Risk Line](#41-risk-line)
+  - **Systemic risk:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
 - **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
+- **Reliance route:** larger populations, organizations, or systems depend on it in a way that is **broad, durable, and hard to replace**
 - **Not Class C when:**
   - the system is an operational prerequisite for Class A/B function → **B** (or **A**)
-  - the risk result is below Class C and effects stay bounded/local without material coordination shaping → **L**
+  - the risk result is below Class C and effects stay bounded/local without material coordination shaping or broad, durable, hard-to-replace reliance → **L**
 
 #### 7.2 Binding Eligibility Detail
 
@@ -584,7 +586,7 @@ Class C is read as follows:
   - Effects remain localized, bounded, non-systemic, and reasonably containable
   - No high-dependency reliance for large populations, critical functions, or foundational systems
 - **Not Class L when:**
-  - it materially shapes coordination beyond a bounded replaceable context → **C**
+  - it materially shapes coordination beyond a bounded replaceable context, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
   - the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
 
 #### 8.2 Binding Eligibility Detail
