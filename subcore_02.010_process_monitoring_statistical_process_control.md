@@ -168,6 +168,7 @@ Each process has a **monitoring class**, set as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class).
+- Downstream: [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) (*tested in a System's certification*); [Subcore 9-A §4 The Eight Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#4-the-eight-evaluation-items) (*item 8, tested in an Institution's certification*).
 - Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (17.000 §5) (*Review cadence*).
 
 </details>

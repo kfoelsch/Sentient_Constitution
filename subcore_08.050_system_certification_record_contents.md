@@ -120,6 +120,7 @@ The System Certification Record must identify, at minimum:
   - defects or certification conditions where evaluation or disclosure remains incomplete.
 
   These risk findings live on this System Certification Record. They are not a separate named risk-disclosure record or a fifth mandatory named component record.
+- **Findings on the duties for the system class:** for each duty tested under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class), whether it is met in operation and on what evidence;
 
 <a id="33-system-data-types-record"></a>
 
