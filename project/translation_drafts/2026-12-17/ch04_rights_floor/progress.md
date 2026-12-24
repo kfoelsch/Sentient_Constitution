@@ -61,4 +61,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 
 | [Article I-A: Environmental Preconditions and Ecological Integrity](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) | 19/19 | drafted_unreviewed |
 
+| [Article I-D: Existential Risk and Ecological Recovery Capacity](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) | 19/19 | drafted_unreviewed |
+
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.

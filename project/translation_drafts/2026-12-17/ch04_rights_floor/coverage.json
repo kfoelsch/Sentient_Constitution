@@ -5854,6 +5854,115 @@
           "draft_sha256": "8fe241c2bb682aeb9ea6134dd2e9f03960877420a6151fb27c5152e2fe6e00ba"
         }
       }
+    },
+    "article-i-d-existential-risk-and-ecological-recovery-capacity": {
+      "source_file": "core_04.000_rights_part_a.md",
+      "source_title": "Article I-D: Existential Risk and Ecological Recovery Capacity",
+      "source_anchor": "#article-i-d-existential-risk-and-ecological-recovery-capacity",
+      "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
+      "source_section_sha256": "7cf424d312db294099dc92229957bd31bfec9d6b748b37945e0f4217b1c79c72",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/ar.md",
+          "draft_sha256": "4da463fbdfb4aed06e45129368b3569b5851ab7805763ca80a940862d6ae338d"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/bn.md",
+          "draft_sha256": "5e165f676915ce74d4fc1b427b7c51d74db0c5985407ac8e495edc690bed8c8c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/es.md",
+          "draft_sha256": "7edd4741f4489039e9378cd5771e34856946b6e58e5ff9617c257b2860a759d7"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/fa.md",
+          "draft_sha256": "3e8f628f7736c58d4ea0ece8c8abfa4a23d0ec07421910a42220c0cfd260d60c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/fr.md",
+          "draft_sha256": "9caad23712ed15b1c49034c5f2b19868ab5d3f31f0ba38cd29bae91ff3445475"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/hi.md",
+          "draft_sha256": "d77ccd4960214b92bbce7c98f6cdc59209b257db8366b8e0ce66f94f2eb27f8d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/id.md",
+          "draft_sha256": "23ed8a9302ce780841d88dcfb4c3888fbfc726f0ef05fe3e95277810d7fbb948"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/ja.md",
+          "draft_sha256": "30e1564fd02c51b5ab0bf89309e4d677b043e7145c871d2a722de40f83efd54e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/ko.md",
+          "draft_sha256": "4f641034af458348e16dc84b13a59538de3be51501f36663ded176ef25ad443e"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/mr.md",
+          "draft_sha256": "5ad0b555bbeec654fa29592a0d62143d5329b1f5ea552a7a004e20dc60df8c74"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/pt.md",
+          "draft_sha256": "9fef079df7e7fcbaf4ff9e72c535d0ef9446df8668558bfa279670322e5c7e4d"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/ru.md",
+          "draft_sha256": "01444a8d86333a49c1688a34bf78999189362b82c5cb6d5082621b7a80b6d37a"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/ta.md",
+          "draft_sha256": "2efd9feed8453849e0d6f9853eca81da96f3b50dea064ac7b0b62911f6500a90"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/te.md",
+          "draft_sha256": "fec5f851c53802341ba97226298f23c8d7ff4769c23808349b9fd045544b0ec2"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/th.md",
+          "draft_sha256": "1a950e8d6fbc6bd3d6a54063a55d2a09c36548454603d3fbb5f1b8663b37866e"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/tr.md",
+          "draft_sha256": "33ab3762747b16605256dccb9b89a8f6d98220efece1451b26546c910d58f833"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/ur.md",
+          "draft_sha256": "752e966eca613a7c5f7180f565e9624ec3ede770227a5131810de4ec2befdb5b"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/vi.md",
+          "draft_sha256": "cd070c2361f8d618cc2a52dff5703a65f41c2fc441f7b5d5ec80b953fcffa59a"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-d-existential-risk-and-ecological-recovery-capacity/zh.md",
+          "draft_sha256": "849f4a4bcc6747164139efe1331aa337f424c462e0f66eab27f9b2cb56add86c"
+        }
+      }
     }
   }
 }
