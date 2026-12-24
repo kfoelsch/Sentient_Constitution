@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-24T13:31:25+00:00",
+  "generated_at": "2026-12-24T13:38:15+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -520,7 +520,7 @@
         {"header":"6. The Charter Role Map and Standing-Record Custody","level":3,"line_start":544,"line_end":725,"anchor":"#6-the-charter-role-map-and-standing-record-custody"},
         {"header":"6.1 What the Seats Are, and Why They Exist","level":4,"line_start":589,"line_end":600,"anchor":"#61-what-the-seats-are-and-why-they-exist"},
         {"header":"6.2 What Makes a Seat Placement Valid","level":4,"line_start":601,"line_end":610,"anchor":"#62-what-makes-a-seat-placement-valid"},
-        {"header":"6.3 What a System Charter or Institutional Charter Owes the Map","level":4,"line_start":611,"line_end":619,"anchor":"#63-what-a-system-charter-or-institutional-charter-owes-the-map"},
+        {"header":"6.3 How a System Charter or Institutional Charter Must Provide the Map","level":4,"line_start":611,"line_end":619,"anchor":"#63-how-a-system-charter-or-institutional-charter-must-provide-the-map"},
         {"header":"6.4 Which System Charter or Institutional Charter Holds Which Map","level":4,"line_start":620,"line_end":627,"anchor":"#64-which-system-charter-or-institutional-charter-holds-which-map"},
         {"header":"6.5 Changing Seat Rules and Seat Holders","level":4,"line_start":628,"line_end":643,"anchor":"#65-changing-seat-rules-and-seat-holders"},
         {"header":"6.6 Standing-Record Custody","level":4,"line_start":644,"line_end":674,"anchor":"#66-standing-record-custody"},

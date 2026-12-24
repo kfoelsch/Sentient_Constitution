@@ -35,7 +35,7 @@ No capability showing has been made. No forum has verified a violation. The rank
 
 ## Parties and stated stakes
 
-Stakes below are **what the party says or what the facts show they are seeking**. They are not a finding that the Constitution owes them that thing.
+Stakes below are **what the party says or what the facts show they are seeking**. They are not a finding that the Constitution entitles them to that thing.
 
 ### Dana
 

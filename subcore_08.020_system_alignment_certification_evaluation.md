@@ -1612,7 +1612,7 @@ Reviewers must watch for:
 - **False claims of access:**
   - accommodations that exist only on paper;
   - "general access" claims that rely on default features but give no one real capacity to take part;
-  - arguments that the system is only partly material, used to shrink the accommodations it owes;
+  - arguments that the system is only partly material, used to shrink the accommodations it must provide;
 - **Exclusion:**
   - exclusion that conflicts with [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion); and
   - design that shuts sentients out indirectly, through scheduling, venue choice, credentialing, compute access, or similar mechanics (denial by proxy).
@@ -1628,7 +1628,7 @@ Evaluation must test real participation, not paper compliance, for every sentien
 - **How needs change over time:** profiles may be **constant** (they stay the same), **episodic** (they come and go), or **developmental** (they change as the sentient develops). All three are covered the same way, and each is judged by what the sentient can do now, not by what they could do before or by a label, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 - **What does not satisfy this section:**
   - a **general access** claim, where access looks broad overall but leaves a specific group of affected sentients without real access; and
-  - **selective-materiality scaling**, where the system is argued to be only partly material in order to shrink the accommodations it owes, so that sentients fall below the participation that **Article VI-D** (*Accessibility*) protects.
+  - **selective-materiality scaling**, where the system is argued to be only partly material in order to shrink the accommodations it must provide, so that sentients fall below the participation that **Article VI-D** (*Accessibility*) protects.
 
 <a id="653-system-class-scaling-and-escalation"></a>
 ##### 6.5.3 System Class Scaling and Escalation

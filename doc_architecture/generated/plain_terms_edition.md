@@ -2610,11 +2610,11 @@ the System Charter or Institutional Charter is where the seats get names. It car
 
 [Source](../../core_05.000_charters.md#62-what-makes-a-seat-placement-valid)
 
-##### 6.3 What a System Charter or Institutional Charter Owes the Map
+##### 6.3 How a System Charter or Institutional Charter Must Provide the Map
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_05.000_charters.md#63-what-a-system-charter-or-institutional-charter-owes-the-map)
+[Source](../../core_05.000_charters.md#63-how-a-system-charter-or-institutional-charter-must-provide-the-map)
 
 ##### 6.4 Which System Charter or Institutional Charter Holds Which Map
 

@@ -225,7 +225,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 - Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
-  - [Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6) (*what the System Charter or Institutional Charter owes the map*);
+  - [Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6) (*how the System Charter or Institutional Charter must provide the map*);
   - [Chapter Six §6 Published Placement, Vacancy, and Substitution](../core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) (6.000 §6) (*the published map of seats*);
   - [Subcore 8-D §3.1.1 Four Seats in a Certification](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) (S8-D §3.1.1) and
   - [Subcore 8-F §3.1 Minimum Record Contents](../subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (*certification seats and the record of them*);

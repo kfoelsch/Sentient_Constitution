@@ -174,7 +174,7 @@ Failure to invoke or correctly apply any materially required **Chapter Three** d
 
 Section 4 requires a trace map; this section requires the system to expose enough of itself for that map to be checked in practice.
 
-**Starting from the System Charter or Institutional Charter.** The observability a system owes starts from what it publicly claims, and is not limited by it:
+**Starting from the System Charter or Institutional Charter.** The observability a system must provide starts from what it publicly claims, and is not limited by it:
 
 - **System Charter:** access must reach every in-scope activity and every material dependency the System Charter states, and the System Data Types Record it points to ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), items 3, 5, and 13);
 - **Institutional Charter:** for an institution, access must reach the institution's own stated items and every System Charter its Institutional Charter holds ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds));

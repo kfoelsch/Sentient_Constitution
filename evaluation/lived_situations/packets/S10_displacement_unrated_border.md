@@ -33,7 +33,7 @@ No forum has verified any violation. The adopter’s System Charter or Instituti
 
 ## Parties and stated stakes
 
-Stakes below are **what the party says or what the facts show they are seeking**. They are not a finding that the Constitution owes them that thing.
+Stakes below are **what the party says or what the facts show they are seeking**. They are not a finding that the Constitution entitles them to that thing.
 
 ### Noor
 
