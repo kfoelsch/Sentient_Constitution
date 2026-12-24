@@ -22,7 +22,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
-- Read with: [Subcore 8-A §4.2 Risk Line](subcore_08.010_system_classification.md#risk-line); [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
+- Read with: [Subcore 8-A §4.1 Risk Line](subcore_08.010_system_classification.md#risk-line); [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
 
 </details>
 
@@ -94,10 +94,10 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 **How the assessment is used:**
 
-- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §4.2 Risk Line](subcore_08.010_system_classification.md#risk-line), the higher class applies until better data show otherwise.
+- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §4.1 Risk Line](subcore_08.010_system_classification.md#risk-line), the higher class applies until better data show otherwise.
 - **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
 - **What the figure does and does not do:**
-  - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §4.2 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
+  - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
   - **It restricts no one:** a high figure is not by itself a reason to halt, limit, license, or penalize any sentient or Operating Party. Any such restriction needs its own showing under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*).
   - **It accuses no one:** it is not an entry in anyone's Standing Record. Conduct that puts others at risk is recorded only after a verified violation finding, as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) provides.
 

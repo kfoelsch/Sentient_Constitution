@@ -49,7 +49,7 @@ Subcore 8-A is the constitutional owner of **system classification**:
 
 - **Classifying a system:**
   - [§3 How to Classify a System](#3-how-to-classify-a-system) sets the steps, the core dimensions (dependency, risk, impact, and aggregate effects), the highest-applicable real-world rule, system boundaries and survival timeframes, operational criticality, and temporal and adversarial dynamics;
-  - [§4 System Impact Classifications](#4-system-impact-classifications) compares the five impact classes, the boundaries between them, and the risk line;
+  - [§4 System Impact Classifications](#4-system-impact-classifications) sets the risk line, which is the first test, and compares the five impact classes and the boundaries between them;
   - [§5 Class A](#5-class-a-survival-critical-foundational-and-irreplaceable-systems) through [§9 Class P](#9-class-p-personal-private-use-isolated-and-experimental-systems) state the full rules for **Class A**, **Class B**, **Class C**, **Class L**, and **Class P**;
   - [§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
 - **Duties, reclassification, and domains:**
@@ -114,8 +114,8 @@ Classify a system in this order:
    - **Boundary:** draw it around what the system actually affects ([§3.3 System Boundaries and Survival Timeframes](#33-system-boundaries-and-survival-timeframes)).
    - **Dimensions:** assess dependency, risk, and impact together, under real conditions ([§3.1 Classification Dimensions](#31-classification-dimensions); [§3.2 Real-World Application](#32-real-world-application)).
 2. **Find the system class:**
-   - **Compare the tests:** start with Class A ([§5.1 Eligibility Threshold](#51-eligibility-threshold)) and work down to Class P ([§9.1 Eligibility Threshold](#91-eligibility-threshold)).
-   - **Check the risk line:** it can raise the system class and never lowers it ([§4.2 Risk Line](#42-risk-line)).
+   - **Test risk first:** the yearly LEQU at risk sets the lowest system class the system can have ([§4.1 Risk Line](#41-risk-line)).
+   - **Apply the other tests:** start with Class A ([§5.1 Eligibility Threshold](#51-eligibility-threshold)) and work down to Class P ([§9.1 Eligibility Threshold](#91-eligibility-threshold)). They can raise the system class and never lower it below the risk result.
    - **Take the highest that applies:** where more than one system class could fit, the highest applicable one governs ([§3.2 Real-World Application](#32-real-world-application)).
    - **Where it is uncertain:** govern at the highest plausible system class until it is resolved ([CS-8.305 §1.2 Classification and Existential Risk](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk)).
 3. **Record both findings:** the impact class and the dependency type ([§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap)).
@@ -248,18 +248,9 @@ Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.m
 | **L** | Local, limited-impact, and non-critical | Effects beyond a private unit but local, replaceable, and containable |
 | **P** | Personal, private-use, isolated, and experimental | Private use, or ordinary community activity below every domain-materiality line, without material externalization |
 
-#### 4.1 Neighbor Boundaries
+#### 4.1 Risk Line
 
-| Edge | Classify as the higher class when… | Classify as the lower class when… |
-|------|-------------------------------------|-----------------------------------|
-| **A ↔ B** | Survival-critical path; no viable substitute in survival-relevant timeframes ([§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), critical-path dependency); or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) by itself | Failure does not independently cause immediate loss of survival conditions; substitution/recovery remains possible in those timeframes; and no credible Existential Risk |
-| **B ↔ C** | Dependents **cannot** maintain core functionality without the system, even in degraded or less-efficient modes (includes system-wide operational degradation across dependents disrupting coordination, functionality, or reliability across multiple systems or domains) | Dependents can **continue** in degraded or alternative configurations |
-| **C ↔ L** | System **materially shapes coordination outcomes** across participants, organizations, or institutions (any geography) — including affecting decision-making, visibility, or interaction patterns **at scale**; creating shared coordination norms, expectations, or dependencies **beyond** a bounded local context; or functioning as a **persistent mediation layer** for multi-party interaction or exchange | System does **not** materially shape coordination beyond a **bounded, replaceable** context |
-| **L ↔ P** | Effects extend beyond a private unit and cross a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (recurring or structured engagement, shared expectations, and measurable shared-infrastructure impact prompt that assessment and decide nothing alone), or cumulative effects are no longer meaningfully private | Effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and are substantially contained within the private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
-
-#### 4.2 Risk Line
-
-*In plain terms: the more harm a System can be expected to do to others per year, the higher its system class must be, whatever the other tests say.*
+*In plain terms: this is the first test. The more harm a System can be expected to do to others per year, the higher its system class must be, whatever the other tests say.*
 
 <a id="risk-line"></a>
 A System's system class is at least the system class its **yearly LEQU at risk** reaches below, measured under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) across all its processes, using the bands of the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes):
@@ -269,7 +260,16 @@ A System's system class is at least the system class its **yearly LEQU at risk**
 - **At least Class B:** slot 6 or higher (at least 1/5 LEQU per year, about 16 years of an 80-year life); and
 - **At least Class A:** slot 8 or higher (at least 5 LEQU per year).
 
-The risk line only raises a system class. It never lowers one that the tests for each system class set, and staying below it never releases a System from any Constitutional Constraint. Risk that **Subcore 2-A §3** (*Measuring a Process's Risk*) does not count, such as risk a sentient accepts for themselves alone, does not count here.
+The risk line sets the lowest system class a System can have. The other tests for each system class can raise it from there and never lower it. A low result here never lowers a system class that another test sets, and staying below it never releases a System from any Constitutional Constraint. Risk that **Subcore 2-A §3** (*Measuring a Process's Risk*) does not count, such as risk a sentient accepts for themselves alone, does not count here.
+
+#### 4.2 Neighbor Boundaries
+
+| Edge | Classify as the higher class when… | Classify as the lower class when… |
+|------|-------------------------------------|-----------------------------------|
+| **A ↔ B** | Survival-critical path; no viable substitute in survival-relevant timeframes ([§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), critical-path dependency); or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) by itself | Failure does not independently cause immediate loss of survival conditions; substitution/recovery remains possible in those timeframes; and no credible Existential Risk |
+| **B ↔ C** | Dependents **cannot** maintain core functionality without the system, even in degraded or less-efficient modes (includes system-wide operational degradation across dependents disrupting coordination, functionality, or reliability across multiple systems or domains) | Dependents can **continue** in degraded or alternative configurations |
+| **C ↔ L** | System **materially shapes coordination outcomes** across participants, organizations, or institutions (any geography) — including affecting decision-making, visibility, or interaction patterns **at scale**; creating shared coordination norms, expectations, or dependencies **beyond** a bounded local context; or functioning as a **persistent mediation layer** for multi-party interaction or exchange | System does **not** materially shape coordination beyond a **bounded, replaceable** context |
+| **L ↔ P** | Effects extend beyond a private unit and cross a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (recurring or structured engagement, shared expectations, and measurable shared-infrastructure impact prompt that assessment and decide nothing alone), or cumulative effects are no longer meaningfully private | Effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and are substantially contained within the private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
 
 ### 5. Class A: Survival-Critical, Foundational, and Irreplaceable Systems
 
@@ -279,16 +279,17 @@ The risk line only raises a system class. It never lowers one that the tests for
 
 #### 5.1 Eligibility Threshold
 
-**Class A — threshold** (either route is enough)
+**Class A — threshold** (any one route is enough)
+- **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
 - **Survival route** (both must hold):
   - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
   - **No viable** fallback, redundancy, or substitution exists within those timeframes
 - **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
-- **Not Class A when:** a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else in [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail) applies → evaluate **B** or below
+- **Not Class A when:** the risk result is below Class A, a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else in [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail) applies → evaluate **B** or below
 
 #### 5.2 Binding Eligibility Detail
 
-Besides the two routes in [§5.1 Eligibility Threshold](#51-eligibility-threshold), Class A takes in the following:
+Besides the routes in [§5.1 Eligibility Threshold](#51-eligibility-threshold), Class A takes in the following:
 
 - Class A also **includes** systems that:
   - **directly provide, control, or sustain** substrate-level systems required for sentient survival (e.g. food, water, energy, healthcare, environmental stability)
@@ -371,15 +372,16 @@ For classification purposes, **"systemic"** in this Class B catalog uses the [§
 
 #### 6.1 Eligibility Threshold
 
-**Class B — threshold**
-- **All of these hold:**
+**Class B — threshold** (at least Class B by either route)
+- **Risk route:** the yearly LEQU at risk reaches the Class B band of the [§4.1 Risk Line](#41-risk-line)
+- **Dependency route** (all must hold):
   - Operationally required for **normal** dependent functioning
   - Failure does **not** independently cause **immediate** loss of survival conditions
   - Mitigable, bypassable, recoverable, or substitutable within survival-relevant timeframes under contingency, even at significant disruption, degradation, or cost
   - Dependents **cannot** maintain **core functionality** (even degraded) without it
 - **Exceptions:**
   - **Not Class B when:**
-    - dependents can continue in degraded/alternative configurations → **C**
+    - the risk result is below Class B and dependents can continue in degraded/alternative configurations → **C**
     - survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **A**
 
 #### 6.2 Binding Eligibility Detail
@@ -470,12 +472,13 @@ Class B is read as follows:
 
 #### 7.1 Eligibility Threshold
 
-**Class C — threshold** (at least Class C by either route)
+**Class C — threshold** (at least Class C by any one route)
+- **Risk route:** the yearly LEQU at risk reaches the Class C band of the [§4.1 Risk Line](#41-risk-line)
 - **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
 - **Systemic-risk route:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
 - **Not Class C when:**
   - the system is an operational prerequisite for Class A/B function → **B** (or **A**)
-  - effects stay bounded/local without material coordination shaping → **L**
+  - the risk result is below Class C and effects stay bounded/local without material coordination shaping → **L**
 
 #### 7.2 Binding Eligibility Detail
 
@@ -566,15 +569,17 @@ Class C is read as follows:
 
 #### 8.1 Eligibility Threshold
 
-**Class L — threshold**
-- External effects extend beyond a single private unit (as [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) defines it) and are material, meaning either:
-  - the Operating Party's own activity crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (for example, it may take [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that bind others); or
-  - its effects are a material externalization of harm, risk, dependency, or constitutional burden. Ordinary community activity below every line stays Class P
-- Effects remain localized, bounded, non-systemic, and reasonably containable
-- No high-dependency reliance for large populations, critical functions, or foundational systems
+**Class L — threshold** (at least Class L by either route)
+- **Risk route:** the yearly LEQU at risk reaches the Class L band of the [§4.1 Risk Line](#41-risk-line)
+- **External-effects route** (all must hold):
+  - External effects extend beyond a single private unit (as [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) defines it) and are material, meaning either:
+    - the Operating Party's own activity crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (for example, it may take [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that bind others); or
+    - its effects are a material externalization of harm, risk, dependency, or constitutional burden. Ordinary community activity below every line stays Class P
+  - Effects remain localized, bounded, non-systemic, and reasonably containable
+  - No high-dependency reliance for large populations, critical functions, or foundational systems
 - **Not Class L when:**
   - it materially shapes coordination beyond a bounded replaceable context → **C**
-  - effects stay inside a private unit, or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
+  - the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
 
 #### 8.2 Binding Eligibility Detail
 
@@ -677,10 +682,13 @@ Class L is read as follows:
 #### 9.1 Eligibility Threshold
 
 **Class P — retention** (all must hold)
-- External effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and create no material expectations, coordination, or reliance beyond the private unit
-- Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see [§9.6 Class P Ordinary Community Activity](#96-class-p-ordinary-community-activity))
-- No material externalization of harm, risk, dependency, or constitutional burden
+- **Risk:** the yearly LEQU at risk stays below the Class L band of the [§4.1 Risk Line](#41-risk-line)
+- **External effects** (all must hold):
+  - External effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and create no material expectations, coordination, or reliance beyond the private unit
+  - Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see [§9.6 Class P Ordinary Community Activity](#96-class-p-ordinary-community-activity))
+  - No material externalization of harm, risk, dependency, or constitutional burden
 - **Not Class P when:**
+  - the yearly LEQU at risk reaches the Class L band or higher → at least the system class of that band
   - material externalization of harm, risk, dependency, or constitutional burden → at least **L**
   - recurring/structured engagement, shared expectations, or measurable shared-infrastructure impact beyond the private unit that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → at least **L** (without such a crossing these are indicators that prompt a domain check)
   - its own activity is material in any domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, it takes [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled) → at least **L**
@@ -976,11 +984,11 @@ Adversarial and strategic dynamics that materially increase impact, dependency, 
 | From → toward | Reclassify when… |
 |---------------|------------------|
 | **Into A** (from any lower system class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispensable to survival-critical systems; reaches integration where continued operation is required for survival-critical systems; disruption causes immediate loss of access to essential resources with no fallback within sentient survival-relevant timeframes; failure would produce immediate, widespread, severe harm including collapse/sustained failure of essential environmental or societal systems; failure would produce irreversible degradation of survival-critical conditions; or the system comes to present credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk). Apply the Class A eligibility and critical-path rules of [§5.1 Eligibility Threshold](#51-eligibility-threshold) and [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail). |
-| **B → A** | Apply the **Into A** row together with [§5.1 Eligibility Threshold](#51-eligibility-threshold), [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), and [§4.1 Neighbor Boundaries](#41-neighbor-boundaries). |
-| **C → B** | Dependents can no longer maintain core function without the system — apply [§6.1 Eligibility Threshold](#61-eligibility-threshold), [§6.2 Binding Eligibility Detail](#62-binding-eligibility-detail), and [§4.1 Neighbor Boundaries](#41-neighbor-boundaries) for Class B. Survival-critical conditions → **Into A**. |
+| **B → A** | Apply the **Into A** row together with [§5.1 Eligibility Threshold](#51-eligibility-threshold), [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), and [§4.2 Neighbor Boundaries](#42-neighbor-boundaries). |
+| **C → B** | Dependents can no longer maintain core function without the system — apply [§6.1 Eligibility Threshold](#61-eligibility-threshold), [§6.2 Binding Eligibility Detail](#62-binding-eligibility-detail), and [§4.2 Neighbor Boundaries](#42-neighbor-boundaries) for Class B. Survival-critical conditions → **Into A**. |
 | **L → C or higher** | Broad, durable, hard-to-replace dependency across larger populations, organizations, or systems; material systemic effects including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) or cross-domain failures; the system affects, gates, or integrates with critical infrastructure, essential services, or foundational systems; it materially influences large-scale public coordination, governance processes, or access to essential resources; or external effects are no longer localized, bounded, containable, or proportionate to Class L. |
 | **P → at least L** | Material externalization of harm, risk, or effects beyond the unit — including measurable off-unit harm risk; meaningful load, instability, or vulnerability on shared infrastructure; required external mitigation, governance, or response; meaningful dependency for outside sentients or systems; nontrivial interaction with shared or critical infrastructure; adverse effects on nonparticipants’ rights, resources, opportunities, or participation; activity that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the unit, including [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) taken over others, which they must follow or may rely on as settled; or accumulation of users, stakeholders, integrations, or external effects that crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). **Indicators that prompt a domain check, and move the Operating Party up only if the domain check finds a crossing:** multiple independent participants beyond a private unit; recurring or structured inter-participant interaction; shared expectations, reliance, or coordination among nonparticipants; reliance by nonparticipants; accumulation of users, stakeholders, or integrations such that the system is no longer meaningfully private, isolated, or self-risk-bearing. |
-| **Any system class → higher, by risk** | The System's yearly LEQU at risk reaches a higher band of the [§4.2 risk line](#risk-line). |
+| **Any system class → higher, by risk** | The System's yearly LEQU at risk reaches a higher band of the [§4.1 risk line](#risk-line). |
 
 **Class P note:** Sensitive or high-value information processing alone does **not** trigger reclassification unless it introduces external impact, external dependency, or material risk beyond the private unit. A materially binding act taken wholly inside the private unit (for example, a household assistant approving the household's own spending) does not trigger reclassification. Giving aid, goods, labor, or services that no one is required to accept is conduct, not a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act); it is judged under the other triggers in this row.
 
@@ -1109,7 +1117,7 @@ An organization is a **Critical System Steward** if any of these is true:
 Other rules that follow from this:
 
 - A Class C operator that does not meet a relationship indicator stays under the ordinary class duties of **this Subcore**, with no **CS-20.305** (*Critical system stewardship*) overlay.
-- If a Class C layer has become something Class A or Class B function cannot do without, reclassify the system under [§4.1 neighbor boundaries](#41-neighbor-boundaries) (**B ↔ C**) and apply the Class A or Class B presumption.
+- If a Class C layer has become something Class A or Class B function cannot do without, reclassify the system under [§4.2 neighbor boundaries](#42-neighbor-boundaries) (**B ↔ C**) and apply the Class A or Class B presumption.
 - Class L and Class P do not, by themselves, make an organization a steward.
 
 **Relationship indicators.** Any one of these is enough to show the Class A/B or gated Class C relationship. None of them replaces the class finding:
