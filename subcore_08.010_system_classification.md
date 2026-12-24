@@ -568,7 +568,7 @@ Find the system's class in the summary, then read its section. The sections gove
 | **Process monitoring** | As results arrive | Control charts | Run charts | Counts over time | Ordinary care |
 | **Stepping in** | Immediate | Rapid | Defined | Set time limit | Operator control |
 | **Failure** | Tested continuously | Modeled and disclosed | Visible and controlled | Visible and contained | Stays private |
-| **Continuity** | Never stops | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
+| **Continuity** | Keeps running | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
 
 These rules apply to every section:
 
