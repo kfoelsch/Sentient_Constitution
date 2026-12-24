@@ -69,6 +69,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) | 19/19 | drafted_unreviewed |
 | [Article XIII-B: Institutional Formation and Business Creation](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) | 19/19 | drafted_unreviewed |
 | [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) | 19/19 | drafted_unreviewed |
+| [Article XVI-C: Funding Integrity](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -142,7 +143,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVI: Influence and Anti-Corruption Safeguards](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) | 0/19 | needs_comparison |
 | [Article XVI-A: Influence-Contact and Lobbying Boundaries](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) | 0/19 | needs_comparison |
 | [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
-| [Article XVI-C: Funding Integrity](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) | 0/19 | needs_comparison |
 | [Article XVI-D: Authentic Voices and System-Mediated Influence](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) | 0/19 | needs_comparison |
 | [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 0/19 | needs_comparison |
 | [Article XVII-A: Reliability and Trustworthiness Baseline](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) | 0/19 | needs_comparison |

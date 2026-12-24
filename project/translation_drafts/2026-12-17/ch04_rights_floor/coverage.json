@@ -8541,32 +8541,108 @@
       "source_anchor": "#article-xvi-c-funding-integrity",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "8561d2e947cbe3bf1682a4cd0b346d31d0f256050e7f6d03972c54c63301841d",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/ar.md",
+          "draft_sha256": "cb54375fb7b5ddae52fef383d8405cbfd0e0092b5214c1813f38c45983796580"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/bn.md",
+          "draft_sha256": "f30a83a5f9164dbe12e601ab0c4da3fa191536b2631b0c420a2423516e700adb"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/es.md",
+          "draft_sha256": "eff355690c317be60d978f1c91ce11965b2aa6a01bb2aaf39c33f5ac2ca90b99"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/fa.md",
+          "draft_sha256": "062749421c99db46a45e4f0703a61ca61cf45c1e3cac557daaca1fcca6b99507"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/fr.md",
+          "draft_sha256": "e72ac79a2b9f23d29277bdf382e49e75f460051b1f9f2565f3d55139baa5eb7c"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/hi.md",
+          "draft_sha256": "6644b360dfda7608df1913343b7b469b041bb91e8ed4b1b2cc49e464fbb060e6"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/id.md",
+          "draft_sha256": "d5bb9905d92d5567e1c9769d544703921dfef0a97cee11ba1e1a3344946f7439"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/ja.md",
+          "draft_sha256": "897e7633fc72105c5bdd85119dfffd5f78a11607937a94fbf77c46b12aeb5c47"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/ko.md",
+          "draft_sha256": "4c5ba7de3e4b7a77355ac4d8d0213fcfe12023782dae36efb1d1f0b57194ceb9"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/mr.md",
+          "draft_sha256": "398be4d8d30c955e0428bc003b85b964b6a9384583c9e2ab51f342fef53d2b3c"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/pt.md",
+          "draft_sha256": "7d85a1077deb6c1b084cf7cab89495cea92fd56fe143d968fbbfcda7c424c44e"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/ru.md",
+          "draft_sha256": "5a8e621b29a30661693adf7891d8e80e46f14551e7cfac54fdeb4ac9ac99c79d"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/ta.md",
+          "draft_sha256": "3ba39b47827f167caba02b0617a562ed4e81e19f159d2d5a9792ade59956bb53"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/te.md",
+          "draft_sha256": "16f37b28261cd3bb3f8e20d8276b532918fd6f3648333ea052b14d39cf896083"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/th.md",
+          "draft_sha256": "b3be6e27d07a2d14cc1cdbadfd4ac5819ca5197be2ff77ede4120feeeec46d9c"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/tr.md",
+          "draft_sha256": "ca6a4980460d6acb06b348ca60d83f000cffab6f6d394e877018b48783b9f044"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/ur.md",
+          "draft_sha256": "303d317464c8507b8f1e41f04cd7da1b06cca989c40b9904b0fe1bf3ab7ea0d2"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/vi.md",
+          "draft_sha256": "826de099e5c25b96e102ef73d839997c02683edc2a2943ecf25e1badb873fe2f"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-c-funding-integrity/zh.md",
+          "draft_sha256": "9be7328ec177eaa4aeb53a2dbed5b5f858115e3b0d7c540eeaefd12f1226718f"
+        }
+      }
     },
     "article-xvi-d-authentic-voices-and-system-mediated-influence": {
       "source_file": "core_04.020_rights_part_c.md",
