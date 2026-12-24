@@ -28,7 +28,11 @@ Subcore 8-A is the constitutional owner of **system classification**:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Read with: [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+- Read with:
+  - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
+  - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+  - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); and
+  - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
 
 </details>
 
@@ -36,19 +40,19 @@ Subcore 8-A is the constitutional owner of **system classification**:
 
 *In plain terms: this file says how big a system's stakes are. Every system gets an impact class and a dependency type based on real-world effects, and that system class sets how much scrutiny, duty, and stewardship care it carries across the Constitution.*
 
-**Purpose:** Subcore 8-A sets one constitutional standard for classifying systems by actual dependency, risk, and impact so that duties, oversight, and stewardship scale with what is at stake.
+**Purpose:** Subcore 8-A sets one constitutional standard for classifying systems by actual risk, dependency, and impact so that duties, oversight, and stewardship scale with what is at stake.
 
 **Role:** Where it sits:
 
 - [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Subcore 8-B — System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) apply system classification to certification and review.
-- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) owns the canonical definitions of *Dependency*, *Risk*, and *Material Impact*; this Subcore owns how systems are classified using those meanings.
+- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) owns the canonical definitions of *Risk*, *Dependency*, and *Material Impact*; this Subcore owns how systems are classified using those meanings.
 - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §16.3 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
 - [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*) owns steward obligations.
 
 **Subcore scope:** This Subcore covers:
 
 - **Classifying a system:**
-  - [§3 How to Classify a System](#3-how-to-classify-a-system) sets the steps, the core dimensions (dependency, risk, impact, and aggregate effects), the highest-applicable real-world rule, system boundaries and survival timeframes, operational criticality, and temporal and adversarial dynamics;
+  - [§3 How to Classify a System](#3-how-to-classify-a-system) sets the steps, the core dimensions (risk, dependency, impact, and aggregate effects), the highest-applicable real-world rule, system boundaries and survival timeframes, operational criticality, and temporal and adversarial dynamics;
   - [§4 System Impact Classifications](#4-system-impact-classifications) sets the risk line, which is the first test, and compares the five impact classes and the boundaries between them;
   - [§5 Class A](#5-class-a-survival-critical-foundational-and-irreplaceable-systems) through [§9 Class P](#9-class-p-personal-private-use-isolated-and-experimental-systems) state the full rules for **Class A**, **Class B**, **Class C**, **Class L**, and **Class P**;
   - [§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
@@ -100,19 +104,23 @@ If every system carried the full weight of every duty, small and private systems
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Read with: [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact), [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency), and [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
+- Read with:
+  - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
+  - [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); and
+  - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact).
 
 </details>
 
 <br>
 
-*In plain terms: this is where the Constitution says how big a system's stakes are. Assess dependency, risk, and impact together, apply that assessment to real operating conditions, and escalate to the highest class those conditions require. Every system gets an impact class and a dependency type, and the class sets how much scrutiny and duty the system carries everywhere else in the Constitution.*
+*In plain terms: this is where the Constitution says how big a system's stakes are. Assess risk, dependency, and impact together, apply that assessment to real operating conditions, and escalate to the highest system class those conditions require. Every system gets a system class and a dependency type, and the system class sets how much scrutiny and duty the system carries everywhere else in the Constitution.*
 
 Classify a system in this order:
 
 1. **Assess the system:**
    - **Boundary:** draw it around what the system actually affects ([§3.3 System Boundaries and Survival Timeframes](#33-system-boundaries-and-survival-timeframes)).
-   - **Dimensions:** assess dependency, risk, and impact together, under real conditions ([§3.1 Classification Dimensions](#31-classification-dimensions); [§3.2 Real-World Application](#32-real-world-application)).
+   - **Dimensions:** assess risk, dependency, and impact together, under real conditions ([§3.1 Classification Dimensions](#31-classification-dimensions); [§3.2 Real-World Application](#32-real-world-application)).
 2. **Find the system class:**
    - **Test risk first:** the yearly LEQU at risk sets the lowest system class the system can have ([§4.1 Risk Line](#41-risk-line)).
    - **Apply the other tests:** start with Class A ([§5.1 Eligibility Threshold](#51-eligibility-threshold)) and work down to Class P ([§9.1 Eligibility Threshold](#91-eligibility-threshold)). They can raise the system class and never lower it below the risk result.
@@ -123,12 +131,10 @@ Classify a system in this order:
 <a id="31-classification-dimensions"></a>
 #### 3.1 Classification Dimensions
 
-*In plain terms: rate the system on dependency, risk, and impact together — including dependency chains, interactions, and scale effects — not one dial at a time.*
+*In plain terms: rate the system on risk, dependency, and impact together — including dependency chains, interactions, and scale effects — not one dial at a time.*
 
 Classify every material-impact system on these together under real-world and foreseeable operation:
 
-- **Dependency** — how much others rely on the system, and whether workable alternatives exist
-  - **dependency chains** upstream and downstream
 - **Risk** — harm from failure, misuse, or degradation, including:
   - **How it arrives:**
     - how **likely** it is
@@ -138,11 +144,13 @@ Classify every material-impact system on these together under real-world and for
     - whether it can be **undone**
   - **When effects land:**
     - **immediate**, **delayed**, **cumulative**, and **irreversible** effects
+- **Dependency** — how much others rely on the system, and whether workable alternatives exist
+  - **dependency chains** upstream and downstream
 - **Impact** — how wide, how large, and how severe the effects are on sentients, environments, and other systems
   - **interaction** effects that produce emergent outcomes
 - **Aggregate** effects at scale (actual and foreseeable), including when many similar systems produce cumulative effects that materially change conditions
 
-These labels apply the [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) Independent Definitions (*Dependency*, *Risk*, *Material Impact*, including irreversibility where applicable) inside **this Subcore**.
+These labels apply the [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) Independent Definitions (*Risk*, *Dependency*, *Material Impact*, including irreversibility where applicable) inside **this Subcore**.
 
 Where any of those factors materially change the picture, the classification must reflect that change.
 
@@ -153,7 +161,7 @@ Where any of those factors materially change the picture, the classification mus
 
 Classification must match how the system actually operates — not a best-case lab picture. Adjust the finding when dependency chains, interaction effects, aggregate effects, adversarial dynamics, or **threshold** behaviors materially alter conditions.
 
-Use the **highest applicable** classification where credible risk touches **survival-critical** systems, **foundational** infrastructure, or **large-scale** sentient wellbeing. Reclassify when dependency, risk, impact, interaction, or scale changes conditions materially — including through aggregation, coupling, or adversarial dynamics.
+Use the **highest applicable** classification where credible risk touches **survival-critical** systems, **foundational** infrastructure, or **large-scale** sentient wellbeing. Reclassify when risk, dependency, impact, interaction, or scale changes conditions materially — including through aggregation, coupling, or adversarial dynamics.
 
 #### 3.3 System Boundaries and Survival Timeframes
 
@@ -175,7 +183,7 @@ Boundaries and timeframes are set as follows:
 **Critical** vs **non-critical** depends on **time sensitivity** of harm and **viable substitutes under stress**:
 
 - A system is **operationally critical** where loss or degradation would, within **relevant operational timeframes**, cause **material harm** that **cannot** be prevented through available, timely, effective **substitution**
-- Where substitution is feasible but **constrained, delayed, or degraded**, classification must reflect the **highest** dependency and risk present under those conditions
+- Where substitution is feasible but **constrained, delayed, or degraded**, classification must reflect the **highest** risk and dependency present under those conditions
 
 #### 3.5 Temporal and Systemic Effects
 
@@ -186,7 +194,7 @@ Assessments must account for the following where they materially alter classific
 
 #### 3.6 Adversarial and Strategic Dynamics
 
-Risk assessment must include the following where they materially alter impact, dependency, or risk:
+Risk assessment must include the following where they materially alter risk, dependency, or impact:
 
 - **adversarial use**
 - **strategic exploitation**
@@ -207,8 +215,8 @@ Risk assessment must include the following where they materially alter impact, d
   - **Definitions:**
     - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **Implementation terms:**
-      - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
       - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
+      - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
       - [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
       - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
     - [Systemic](definitions/capture_and_resistance.md#defc-s103-systemic); [Systemic Materiality](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record).
@@ -226,9 +234,9 @@ These class letters name **impact classes** — how severe and structural the sy
 
 Impact-class findings apply the Chapter Three meanings of:
 
-- [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-- [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk), including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) and [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) where implicated.
+- [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk), including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) and [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) where implicated;
+- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); and
+- [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact).
 
 Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
@@ -264,6 +272,8 @@ The risk line sets the lowest system class a System can have. The other tests fo
 
 #### 4.2 Neighbor Boundaries
 
+The [§4.1 Risk Line](#41-risk-line) comes first: the lower system class in each row applies only where the risk result also allows it.
+
 | Edge | Classify as the higher class when… | Classify as the lower class when… |
 |------|-------------------------------------|-----------------------------------|
 | **A ↔ B** | Survival-critical path; no viable substitute in survival-relevant timeframes ([§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), critical-path dependency); or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) by itself | Failure does not independently cause immediate loss of survival conditions; substitution/recovery remains possible in those timeframes; and no credible Existential Risk |
@@ -281,10 +291,10 @@ The risk line sets the lowest system class a System can have. The other tests fo
 
 **Class A — threshold** (any one route is enough)
 - **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
+- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
 - **Survival route** (both must hold):
   - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
   - **No viable** fallback, redundancy, or substitution exists within those timeframes
-- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
 - **Not Class A when:** the risk result is below Class A, a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else in [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail) applies → evaluate **B** or below
 
 #### 5.2 Binding Eligibility Detail
@@ -474,8 +484,8 @@ Class B is read as follows:
 
 **Class C — threshold** (at least Class C by any one route)
 - **Risk route:** the yearly LEQU at risk reaches the Class C band of the [§4.1 Risk Line](#41-risk-line)
-- **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
 - **Systemic-risk route:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
+- **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
 - **Not Class C when:**
   - the system is an operational prerequisite for Class A/B function → **B** (or **A**)
   - the risk result is below Class C and effects stay bounded/local without material coordination shaping → **L**
@@ -815,7 +825,7 @@ Every [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-con
 
 **Dual-axis rule:** **Impact classes** use **Class A–P**. **Dependency types** use **Dep-A–P** (same letter band, `Dep-` prefix). This section owns **dependency types** (reliance categories). **[Subcore 8-A §§4–9](#4-system-impact-classifications)** owns **impact classes** (Survival-critical through Personal/private). A [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state **both** the applicable **dependency type(s)** and the **impact class**. Matching letter bands **correlate often** but **do not** collapse the axes into one finding.
 
-**Dependency, interaction, and boundary classification overview:** System classification reflects combined impact, dependency, and risk. **Dependency classification** describes structure and strength of reliance, and must account for the following when they materially alter reliance:
+**Dependency, interaction, and boundary classification overview:** System classification reflects combined risk, dependency, and impact. **Dependency classification** describes structure and strength of reliance, and must account for the following when they materially alter reliance:
 
 - **How dependence spreads:**
   - dependency **chains**
@@ -979,18 +989,18 @@ Commercial-scale use of shared capacity is governed as follows:
 
 #### 12.1 Reclassification Edges
 
-Adversarial and strategic dynamics that materially increase impact, dependency, or risk follow [§3.6](#36-adversarial-and-strategic-dynamics) (*Adversarial and Strategic Dynamics*).
+Adversarial and strategic dynamics that materially increase risk, dependency, or impact follow [§3.6](#36-adversarial-and-strategic-dynamics) (*Adversarial and Strategic Dynamics*).
 
 | From → toward | Reclassify when… |
 |---------------|------------------|
+| **Any system class → higher, by risk** | The System's yearly LEQU at risk reaches a higher band of the [§4.1 risk line](#risk-line). |
 | **Into A** (from any lower system class) | System assumes essential survival functions (food, water, energy, healthcare, or environmental stability); becomes indispensable to survival-critical systems; reaches integration where continued operation is required for survival-critical systems; disruption causes immediate loss of access to essential resources with no fallback within sentient survival-relevant timeframes; failure would produce immediate, widespread, severe harm including collapse/sustained failure of essential environmental or societal systems; failure would produce irreversible degradation of survival-critical conditions; or the system comes to present credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk). Apply the Class A eligibility and critical-path rules of [§5.1 Eligibility Threshold](#51-eligibility-threshold) and [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail). |
 | **B → A** | Apply the **Into A** row together with [§5.1 Eligibility Threshold](#51-eligibility-threshold), [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail), and [§4.2 Neighbor Boundaries](#42-neighbor-boundaries). |
 | **C → B** | Dependents can no longer maintain core function without the system — apply [§6.1 Eligibility Threshold](#61-eligibility-threshold), [§6.2 Binding Eligibility Detail](#62-binding-eligibility-detail), and [§4.2 Neighbor Boundaries](#42-neighbor-boundaries) for Class B. Survival-critical conditions → **Into A**. |
 | **L → C or higher** | Broad, durable, hard-to-replace dependency across larger populations, organizations, or systems; material systemic effects including [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) or cross-domain failures; the system affects, gates, or integrates with critical infrastructure, essential services, or foundational systems; it materially influences large-scale public coordination, governance processes, or access to essential resources; or external effects are no longer localized, bounded, containable, or proportionate to Class L. |
 | **P → at least L** | Material externalization of harm, risk, or effects beyond the unit — including measurable off-unit harm risk; meaningful load, instability, or vulnerability on shared infrastructure; required external mitigation, governance, or response; meaningful dependency for outside sentients or systems; nontrivial interaction with shared or critical infrastructure; adverse effects on nonparticipants’ rights, resources, opportunities, or participation; activity that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the unit, including [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) taken over others, which they must follow or may rely on as settled; or accumulation of users, stakeholders, integrations, or external effects that crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). **Indicators that prompt a domain check, and move the Operating Party up only if the domain check finds a crossing:** multiple independent participants beyond a private unit; recurring or structured inter-participant interaction; shared expectations, reliance, or coordination among nonparticipants; reliance by nonparticipants; accumulation of users, stakeholders, or integrations such that the system is no longer meaningfully private, isolated, or self-risk-bearing. |
-| **Any system class → higher, by risk** | The System's yearly LEQU at risk reaches a higher band of the [§4.1 risk line](#risk-line). |
 
-**Class P note:** Sensitive or high-value information processing alone does **not** trigger reclassification unless it introduces external impact, external dependency, or material risk beyond the private unit. A materially binding act taken wholly inside the private unit (for example, a household assistant approving the household's own spending) does not trigger reclassification. Giving aid, goods, labor, or services that no one is required to accept is conduct, not a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act); it is judged under the other triggers in this row.
+**Class P note:** Sensitive or high-value information processing alone does **not** trigger reclassification unless it introduces material risk beyond the private unit, external dependency, or external impact. A materially binding act taken wholly inside the private unit (for example, a household assistant approving the household's own spending) does not trigger reclassification. Giving aid, goods, labor, or services that no one is required to accept is conduct, not a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act); it is judged under the other triggers in this row.
 
 #### 12.2 Reclassification Requirement
 
@@ -1002,18 +1012,18 @@ Systems must undergo **continuous or regularly scheduled** evaluation sufficient
 
 For a system claimed to remain **Class P**, that evaluation becomes mandatory upon reclassification to **Class L** or higher, or where the operator voluntarily asserts constitutional compliance for the system.
 
-**System classification** must be **reassessed** whenever material changes alter impact, dependency, or risk. Reclassification must reflect the **highest applicable** classification under updated conditions, including the following:
+**System classification** must be **reassessed** whenever material changes alter risk, dependency, or impact. Reclassification must reflect the **highest applicable** classification under updated conditions, including the following:
 
 - **Keep it current:**
   - **Do** **not** retain a prior classification where underlying conditions no longer support it
-- **Reassess for growth:**
-  - **Reassess** where **scale, reach, or adoption** materially increases
-  - **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
-  - **Reassess** where **new couplings** introduce emergent or cross-domain effects
 - **Reassess for new risk:**
   - **Reassess** where **adversarial** dynamics, misuse potential, or threat exposure changes materially
   - **Reassess** where **resilience, redundancy, or fallback** is degraded or removed
   - **Reassess** where **failure modes** (including delayed or cascading effects) are newly identified or materially revised
+- **Reassess for growth:**
+  - **Reassess** where **scale, reach, or adoption** materially increases
+  - **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
+  - **Reassess** where **new couplings** introduce emergent or cross-domain effects
 
 Classification reassessment under this subsection must be:
 
@@ -1060,7 +1070,7 @@ At minimum, publish entries for:
   - **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
   - **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
 
-Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real impact, dependency, or risk is higher than that domain’s usual pattern.
+Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real risk, dependency, or impact is higher than that domain’s usual pattern.
 
 <a id="132-ordinary-application-examples"></a>
 #### 13.2 Ordinary Application Examples
