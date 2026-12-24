@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-24T15:25:37+00:00",
+  "generated_at": "2026-12-24T15:44:00+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2624,33 +2624,33 @@
       ]
     },
     "subcore_18.010_taxation.md": {
-      "total_lines": 586,
+      "total_lines": 595,
       "sections": [
-        {"header":"SUBCORE 18-A: TAXATION","level":1,"line_start":2,"line_end":586,"anchor":"#subcore-18-a-taxation"},
+        {"header":"SUBCORE 18-A: TAXATION","level":1,"line_start":2,"line_end":595,"anchor":"#subcore-18-a-taxation"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Tax Rules Are the Same for Every Adopter","level":3,"line_start":40,"line_end":75,"anchor":"#2-why-the-tax-rules-are-the-same-for-every-adopter"},
         {"header":"3. Tests Every Tax Must Pass","level":3,"line_start":76,"line_end":111,"anchor":"#3-tests-every-tax-must-pass"},
-        {"header":"4. Good Tax Policies","level":3,"line_start":112,"line_end":325,"anchor":"#4-good-tax-policies"},
+        {"header":"4. Good Tax Policies","level":3,"line_start":112,"line_end":334,"anchor":"#4-good-tax-policies"},
         {"header":"4.1 Revenue Priorities","level":4,"line_start":127,"line_end":175,"anchor":"#41-revenue-priorities"},
         {"header":"4.2 Preferred Designs","level":4,"line_start":176,"line_end":199,"anchor":"#42-preferred-designs"},
         {"header":"4.3 Taxes on Harm","level":4,"line_start":200,"line_end":220,"anchor":"#43-taxes-on-harm"},
         {"header":"4.4 Tax Breaks Under Review","level":4,"line_start":221,"line_end":236,"anchor":"#44-tax-breaks-under-review"},
         {"header":"4.5 The Profits Tax Floor","level":4,"line_start":237,"line_end":260,"anchor":"#45-the-profits-tax-floor"},
         {"header":"4.6 Tax Incentives","level":4,"line_start":261,"line_end":289,"anchor":"#46-tax-incentives"},
-        {"header":"4.7 Environmental Permit Markets","level":4,"line_start":290,"line_end":325,"anchor":"#47-environmental-permit-markets"},
-        {"header":"5. Barred Tax Policies","level":3,"line_start":326,"line_end":385,"anchor":"#5-barred-tax-policies"},
-        {"header":"5.1 Never Allowed","level":4,"line_start":341,"line_end":365,"anchor":"#51-never-allowed"},
-        {"header":"5.2 Allowed Only with Reasons and Review","level":4,"line_start":366,"line_end":385,"anchor":"#52-allowed-only-with-reasons-and-review"},
-        {"header":"6. Ease of Use","level":3,"line_start":386,"line_end":415,"anchor":"#6-ease-of-use"},
-        {"header":"7. Enforcement","level":3,"line_start":416,"line_end":493,"anchor":"#7-enforcement"},
-        {"header":"7.1 A Graduated Response","level":4,"line_start":431,"line_end":441,"anchor":"#71-a-graduated-response"},
-        {"header":"7.2 Penalties and Interest","level":4,"line_start":442,"line_end":452,"anchor":"#72-penalties-and-interest"},
-        {"header":"7.3 Fair and Even Enforcement","level":4,"line_start":453,"line_end":468,"anchor":"#73-fair-and-even-enforcement"},
-        {"header":"7.4 Limits on Collection","level":4,"line_start":469,"line_end":482,"anchor":"#74-limits-on-collection"},
-        {"header":"7.5 Separate Seats","level":4,"line_start":483,"line_end":493,"anchor":"#75-separate-seats"},
-        {"header":"8. Making and Changing Tax Rules","level":3,"line_start":494,"line_end":520,"anchor":"#8-making-and-changing-tax-rules"},
-        {"header":"9. Taxpayer Rights","level":3,"line_start":521,"line_end":550,"anchor":"#9-taxpayer-rights"},
-        {"header":"10. Outcome Review Measures","level":3,"line_start":551,"line_end":586,"anchor":"#10-outcome-review-measures"}
+        {"header":"4.7 Environmental Permit Markets","level":4,"line_start":290,"line_end":334,"anchor":"#47-environmental-permit-markets"},
+        {"header":"5. Barred Tax Policies","level":3,"line_start":335,"line_end":394,"anchor":"#5-barred-tax-policies"},
+        {"header":"5.1 Never Allowed","level":4,"line_start":350,"line_end":374,"anchor":"#51-never-allowed"},
+        {"header":"5.2 Allowed Only with Reasons and Review","level":4,"line_start":375,"line_end":394,"anchor":"#52-allowed-only-with-reasons-and-review"},
+        {"header":"6. Ease of Use","level":3,"line_start":395,"line_end":424,"anchor":"#6-ease-of-use"},
+        {"header":"7. Enforcement","level":3,"line_start":425,"line_end":502,"anchor":"#7-enforcement"},
+        {"header":"7.1 A Graduated Response","level":4,"line_start":440,"line_end":450,"anchor":"#71-a-graduated-response"},
+        {"header":"7.2 Penalties and Interest","level":4,"line_start":451,"line_end":461,"anchor":"#72-penalties-and-interest"},
+        {"header":"7.3 Fair and Even Enforcement","level":4,"line_start":462,"line_end":477,"anchor":"#73-fair-and-even-enforcement"},
+        {"header":"7.4 Limits on Collection","level":4,"line_start":478,"line_end":491,"anchor":"#74-limits-on-collection"},
+        {"header":"7.5 Separate Seats","level":4,"line_start":492,"line_end":502,"anchor":"#75-separate-seats"},
+        {"header":"8. Making and Changing Tax Rules","level":3,"line_start":503,"line_end":529,"anchor":"#8-making-and-changing-tax-rules"},
+        {"header":"9. Taxpayer Rights","level":3,"line_start":530,"line_end":559,"anchor":"#9-taxpayer-rights"},
+        {"header":"10. Outcome Review Measures","level":3,"line_start":560,"line_end":595,"anchor":"#10-outcome-review-measures"}
       ]
     },
     "subcore_19.010_special_enforcement.md": {

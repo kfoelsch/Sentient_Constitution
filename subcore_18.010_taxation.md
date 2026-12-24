@@ -289,7 +289,7 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 
 #### 4.7 Environmental Permit Markets
 
-*In plain terms: a polity may sell a shrinking number of permits for some kinds of environmental harm and let their holders trade them. The number falls every year, survival needs come first, and harm that stays in one place cannot be moved around by paying for it.*
+*In plain terms: a polity may sell a shrinking number of permits for some kinds of environmental harm and let their holders trade them. The number falls every year, survival needs come first, harm that stays in one place cannot be moved around by paying for it, and crowding harm into one place costs steeply more.*
 
 [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) requires each polity adopter to limit environmental stress. An assembly may carry out a limit through a harm tax, direct rules, a permit market, or a mix. A **permit market** sells permits that each allow one unit of a named pressure, such as one ton of a greenhouse gas, and lets holders trade them. No polity has to use one. One that does follows these rules:
 
@@ -312,14 +312,23 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 - **Survival first:** what sentients need to survive is set aside before any sale, and no one has to buy a permit for it.
 - **Sold at open auction:** all other permits are sold at open auction with a published minimum price, and none is given away to those who caused the harm in the past.
 - **No cornering the market:** the assembly caps how many permits one holder, together with everyone under common control with it, may hold.
-- **Use of the money:** it is treated as revenue from a tax on harm under [§4.1 Revenue Priorities](#41-revenue-priorities) and [§4.3 Taxes on Harm](#43-taxes-on-harm), including the offset for those with the lowest incomes.
+- **Use of the money:** what permits sell for is treated as revenue from a tax on harm under [§4.1 Revenue Priorities](#41-revenue-priorities) and [§4.3 Taxes on Harm](#43-taxes-on-harm), including the offset for those with the lowest incomes.
+
+**Concentration charge:**
+
+*In plain terms: piling harm into one place costs extra, and the cost climbs so steeply that cutting the harm is almost always cheaper than concentrating it.*
+
+- **When it applies:** on top of the permit, a holder pays a concentration charge for each unit it releases or uses in a place where harm is concentrated. It counts the local harm that comes with the traded pressure too, such as the soot released along with a greenhouse gas. It applies to old and new sources alike, and never to what sentients need to survive.
+- **How high it is:** it starts well before a place reaches its local limit and climbs steeply from there. The assembly sets it by a published schedule, high enough that cutting the harm is almost always cheaper than concentrating it, and raises it whenever the results show it is too low.
+- **What it never buys:** paying it never allows a place to go over its local limit.
+- **Where the money goes:** first to protecting and repairing the places and communities that bear the harm.
 
 **Checks:**
 
 - **One permit for each unit:** each unit released needs one permit, once, and a permit for one pressure never covers another. The assembly's rule says who must hold it, such as whoever first brings a fuel into the economy.
 - **Open register:** every sale, trade, holding, and use is in a public register. Releases are measured and independently checked, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the register.
 - **Going over:** a release without a permit is not settled by paying for it. The holder gives up permits for the same amount from its next holding, and the violation is decided and remedied like any other.
-- **Local harm watched:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#45-environmental-stress) checks whether trading moves harm toward particular places or communities. Where it does, the assembly narrows or stops the trading that causes it.
+- **Backstop:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#45-environmental-stress) checks whether harm is still moving toward particular places or communities despite the concentration charge. Where it is, the assembly raises the charge, and narrows or stops the trading that causes it until the charge works.
 
 <a id="5-barred-tax-policies"></a>
 
