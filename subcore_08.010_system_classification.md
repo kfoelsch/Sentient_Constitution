@@ -302,7 +302,7 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 
 *In plain terms: this is the full test for each system class, from Class A down to Class P. The comparison table in the section before this one is the short version.*
 
-What follows from a system class is set for all of them together:
+This section only decides which system class fits. Once you know the system class, look it up in these later tables, which each cover all five:
 
 - [§6.2 Correlation with Impact Classes](#62-correlation-with-impact-classes): the dependency type that often goes with each system class
 - [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity): what each system class owes
