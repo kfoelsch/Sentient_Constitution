@@ -492,9 +492,14 @@ How far containment goes depends on the pattern:
 
 #### 5.6 Class P Ordinary Community Activity
 
-An Operating Party whose activity stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) remains Class P even when it has many participants, meets regularly, and is relied on and valued by those it serves. A quilting circle that gives quilts to newly arrived refugees is the pattern. Participant count and recurrence are indicators: they prompt a domain check and never decide the system class alone.
+An ordinary community group stays Class P as long as what it does stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). That is true even if it has many members, meets often, and matters a great deal to those it helps. For example, a quilting circle that gives quilts to newly arrived refugees is Class P.
 
-An Operating Party that claims Class P carries the burden of showing it ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)), by the short written statement described in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); a challenge must name a specific crossing in a named domain, and the Operating Party then shows it is below that line.
+**Size is a reason to check, not an answer.** Having many members or meeting often is a reason to check whether the group has crossed one of those lines. It never decides the system class by itself.
+
+**The group must be able to show that it is Class P** ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)):
+
+- **What it writes:** one short statement saying why its activity is below every line is enough.
+- **If someone disagrees:** they must say which line they think the group has crossed, and how. The group then shows that it is below that line.
 
 Every [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) binds a Class P Operating Party in full, as it binds an Operating Party of every system class: Safety, Truth, and the Rights Floor, including the environmental protections in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and **Article I-D** (*Existential Risk and Ecological Recovery Capacity*). What is lighter at Class P is process: publishing a System Charter or Institutional Charter, whole-system evaluation, and the forms and cadence in [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity). It is never a Constitutional Constraint.
 
