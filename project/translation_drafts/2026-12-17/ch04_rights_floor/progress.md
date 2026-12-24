@@ -54,4 +54,9 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article I-C: Intergenerational Responsibility](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) | 19/19 | drafted_unreviewed |
 
+| [Article II-A: Material Stewardship and Lifecycle Honesty](core_04.000_rights_part_a.md#article-ii-a-material-stewardship-and-lifecycle-honesty) | 19/19 | drafted_unreviewed |
+| [Article II-F: Continuity and Operator Shutdown](core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) | 19/19 | drafted_unreviewed |
+| [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) | 19/19 | drafted_unreviewed |
+| [Article XXIII-G: Open-Licensing Fees for Functional Works](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) | 19/19 | drafted_unreviewed |
+
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.

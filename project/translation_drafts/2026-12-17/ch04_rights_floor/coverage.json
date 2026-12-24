@@ -5309,6 +5309,442 @@
           "draft_sha256": "c8d3424d11e15ee4043d7b3f61887c83ce7cfa4b7cf055337dab3102339623cf"
         }
       }
+    },
+    "article-ii-a-material-stewardship-and-lifecycle-honesty": {
+      "source_file": "core_04.000_rights_part_a.md",
+      "source_title": "Article II-A: Material Stewardship and Lifecycle Honesty",
+      "source_anchor": "#article-ii-a-material-stewardship-and-lifecycle-honesty",
+      "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
+      "source_section_sha256": "58401fdacba1dae84db8aec29d1f68608d026460ccbb0176902911baa2425125",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/ar.md",
+          "draft_sha256": "cceadc734fce55c213d74726c5fc55095c6b0f4f7a43d26c3d9cb4bcb7a79e32"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/bn.md",
+          "draft_sha256": "51ebd0411f707f380b58ffbc6573b706cfa664002148ef20a61fc2e525803055"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/es.md",
+          "draft_sha256": "86dc26c7add1c19e17791c4d237389429eaa22634f9e2c8c9a07ac732d4aae94"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/fa.md",
+          "draft_sha256": "b9301ed3b71f5dbc724c2559435ce6f2f18224d9a6d309db8f0e7315aba25b89"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/fr.md",
+          "draft_sha256": "613a9959ad24b25ffb490b49dfb41d115bb2c6caa99c1df036074041763c3ae2"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/hi.md",
+          "draft_sha256": "1a0eeddabbc4423d6f0486e0807abf696c520b8e00e7f2bf437862f85588c739"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/id.md",
+          "draft_sha256": "896e1d359429e500fb35ed7efbfe47ccdb25cb1d1436b2798dd5b2a0ace51648"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/ja.md",
+          "draft_sha256": "f78e0bbefb44277b751229fb12f6987d97a313f408644158969cb68ca6d361a0"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/ko.md",
+          "draft_sha256": "d385122091d47c6fbb34a96f975deb6969a2b0fd11185382441c89539c13cf5e"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/mr.md",
+          "draft_sha256": "4910bc28fd219d8a54319dd47798fa8e57493a5c6d344f761fa815a90cbe6218"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/pt.md",
+          "draft_sha256": "8d888185ee53b3a688988d1bd23f6d3894a42568d91877c125d03df67c0eafb4"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/ru.md",
+          "draft_sha256": "72c182763892aeaac7651a3d7694ba256ca1df0b9c088b4620ff4b72b2770634"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/ta.md",
+          "draft_sha256": "4e054ecfdefe417d3da80d19dd6d957042ff896ecce4b852fe956d7a0bb561ff"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/te.md",
+          "draft_sha256": "16d8c963fe1b428f4c7b5a12310389639c5aa62e47f5f9f29e03d9649fc88932"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/th.md",
+          "draft_sha256": "aa7f3e92eec5462f49562edae3b74bfa7680ab1c27ec8ada09d7845ae5fafc03"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/tr.md",
+          "draft_sha256": "a6937d7c58c28db2737a2d33bd3d38546f906822517cec7832b343cacf9f6584"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/ur.md",
+          "draft_sha256": "21177211c530f2ab983c0dee21609c0089f0c4ce8d1ce77efdc52bf27aca6668"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/vi.md",
+          "draft_sha256": "404236ee069525d154f8c659102dec9f4d40d6e4891761691d3b67dc18fddfa6"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-a-material-stewardship-and-lifecycle-honesty/zh.md",
+          "draft_sha256": "5cbe0e255c5372e6f1a36af3337e7df4f31ce043d330f3eb9ed6a0601deb326d"
+        }
+      }
+    },
+    "article-ii-f-continuity-and-operator-shutdown": {
+      "source_file": "core_04.000_rights_part_a.md",
+      "source_title": "Article II-F: Continuity and Operator Shutdown",
+      "source_anchor": "#article-ii-f-continuity-and-operator-shutdown",
+      "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
+      "source_section_sha256": "cdfb4ff7442fd477fbbc8ad9b5089f71cb030b08c57f6793d28902ffc112025d",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/ar.md",
+          "draft_sha256": "c02bef3890e57651d094172c66773fa192b4032d64933fb2fdb9089c8608638d"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/bn.md",
+          "draft_sha256": "d3e0dfe5e9c1e09938b9a2a6760f2489e5ab38eb3d5a5b45bc30ea176371830e"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/es.md",
+          "draft_sha256": "3c174e370e95c3f0c323cf23946b4280b1f2adceead6bc2539a76f3b319530b6"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/fa.md",
+          "draft_sha256": "068284d4684f44e7efd491e8e79ae990837e76a826bdbd5e7a3558c23a0c5f8a"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/fr.md",
+          "draft_sha256": "a8a5724bf4a2d74cfcef87e339fe1bfbbc251ce41bb99b839db20e0427b5748f"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/hi.md",
+          "draft_sha256": "63a4221d3d5701f96ca7fade51e228d1cfd95b162aaeda219a148a69bc5d1bd2"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/id.md",
+          "draft_sha256": "660d1dca101bfa9f63e4277b16906823e76b08c3a1541f36352a7df02d9b97b4"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/ja.md",
+          "draft_sha256": "f8632cbbbb9b9b9583ca3fc3f66f53c35b62d1da125de37c627d189580ad71d7"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/ko.md",
+          "draft_sha256": "3d56e51bac9e430edf0490804bf946b15354cbaa85612c3a357a1fd41f56c196"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/mr.md",
+          "draft_sha256": "04b3daad4c0f0f2e62009ff6ed048f13de74484bcb17b08374c66c27e86deb5e"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/pt.md",
+          "draft_sha256": "6a2d7b009fe57ae4f9449757c68477d0aaf9e298d73d98f16826903fc9f77d89"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/ru.md",
+          "draft_sha256": "06e9bb381737c5af9a70ff451af1977e449109e19adff76cbb318576d126f140"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/ta.md",
+          "draft_sha256": "817744befcbc2f00703e270d71156961e641157ce834dbc645970ced0fd69d48"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/te.md",
+          "draft_sha256": "f9821303690dc1a98d38497d88e3827c42e048ce38235df825aed2f6991abff5"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/th.md",
+          "draft_sha256": "9aa3d129ab781b2937f7f513073fc84cea9d94c3562ec653834763c814db7123"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/tr.md",
+          "draft_sha256": "b942fa08c499cae923b601fb9d3e1d40fb885a05e40c4321c0f57e9fc8db58ce"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/ur.md",
+          "draft_sha256": "a34df35ae99ada1468c780bf970a6aac522c6ffdf0f98b7f14758cf103d7ee88"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/vi.md",
+          "draft_sha256": "b80db6933bf2550c5a203ab85eafd1431c9a6a872fb4d75a785ab1807f691948"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-f-continuity-and-operator-shutdown/zh.md",
+          "draft_sha256": "ba8f169ed1ddd4e4681e55316bb33fd5cc0c189adba2f37e1779e2e2540b9fd6"
+        }
+      }
+    },
+    "article-xiv-a-stakeholder-system-participation-and-representation": {
+      "source_file": "core_04.020_rights_part_c.md",
+      "source_title": "Article XIV-A: Stakeholder System Participation and Representation",
+      "source_anchor": "#article-xiv-a-stakeholder-system-participation-and-representation",
+      "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
+      "source_section_sha256": "fba03b6eeb2cfe316da42142856e8c79ff6ecc3e26a41eb77b296f44b03338e5",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/ar.md",
+          "draft_sha256": "edb0d8d453decedf230e9b37f965096389e32c251c25572ecc6cb4d0db21b4e8"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/bn.md",
+          "draft_sha256": "47cb1cff06372722f2d27035e44bd123bf2489f9ac07f8888c1a8aeec71d9d6f"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/es.md",
+          "draft_sha256": "dc66b04308fbe06f621cede458257c1ca32d656f29fb6e70be0a77de7dc23066"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/fa.md",
+          "draft_sha256": "39955bf60a9c73790550b17e518a86d2be0b2b7cfefbb64c3648897ddf3673a5"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/fr.md",
+          "draft_sha256": "bc2869cf2f46921ae4d981594aad4f59dfe0d832f2ab4883dc6ff81de88a2d77"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/hi.md",
+          "draft_sha256": "135e71b775e555f039037f272c9eb93b95b7043e1617fad3423e8437704df027"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/id.md",
+          "draft_sha256": "e392581fa068388306ea537d25ce6d3dfa67106470c6284a1d44d8004c0d9dfd"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/ja.md",
+          "draft_sha256": "97f0b58b1d4320d3da96c0198451884e258ed7da2ba39ca65d73e130ba716840"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/ko.md",
+          "draft_sha256": "7c2a953a3e099850f925ccbcce4e7f0c79c9689f54656f575ff1b7d93226e983"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/mr.md",
+          "draft_sha256": "5d9c375da50a4be1f118104205e30afbaf990d387caae39690560c6e5a68684d"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/pt.md",
+          "draft_sha256": "3b2b0ea7c32a42d591416a9b8679a41a989c2c871b6413236a83cae0dceee507"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/ru.md",
+          "draft_sha256": "dc6c5b046e9ac24164c8b410a276a971fe1ce809b1e2f53e09a45ecb327d3752"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/ta.md",
+          "draft_sha256": "e1971e8e5a360fff64491edfc3151aa2537019012e25befbd945daafef22bd3c"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/te.md",
+          "draft_sha256": "2ba4d4a1725d77583bc4836865c9179c8a6d305cbeffc24de97ea0859fdb2113"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/th.md",
+          "draft_sha256": "d72ac3d08c43ae46b43805254958be4152b8a49d5f52815f79b11282575bec98"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/tr.md",
+          "draft_sha256": "8d0b6c0f13dd6b4c7167ac87f237d0df928e22204fa27c4cec65603a3f0e6c3d"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/ur.md",
+          "draft_sha256": "9824ac6acc5dedadba69c4fb35af1dd6786333f32c9aefdde5f33db6adb756b4"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/vi.md",
+          "draft_sha256": "18b35f81549ddfcaeb103c3bebba6b7d058f1f18d17985073befd588d2c0302d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-a-stakeholder-system-participation-and-representation/zh.md",
+          "draft_sha256": "ad82ade63f377623eabfae36515456f0f57dffc4df0959a75d68f826efc1ee57"
+        }
+      }
+    },
+    "article-xxiii-g-open-licensing-fees-for-functional-works": {
+      "source_file": "core_04.030_rights_part_d.md",
+      "source_title": "Article XXIII-G: Open-Licensing Fees for Functional Works",
+      "source_anchor": "#article-xxiii-g-open-licensing-fees-for-functional-works",
+      "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
+      "source_section_sha256": "0d5c33e363f42dde716cffd7f0a0ab97d93b181f4319dbc1d2b01fe59f3c6cae",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ar.md",
+          "draft_sha256": "acb71a33648d8c98e55dffeba53af557dafe9f858052a99bbdedf7e972a21794"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/bn.md",
+          "draft_sha256": "6f51705f1bd0502b96da21364cc7684f10b8d46b83732531d4f50e8481917dd7"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/es.md",
+          "draft_sha256": "a0e5290f72c4755bb0a48307765119916299288374e75b9c2a465ae60bc5050e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/fa.md",
+          "draft_sha256": "d62c840069b42090dee4aa4c22803b3fe2db55344208396cf96d9ddd0bc9dc9f"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/fr.md",
+          "draft_sha256": "543a0412ed638dbdf270b31b7796765e1f050136d07a13a5005c5de3a8f6ddbe"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/hi.md",
+          "draft_sha256": "80f087e3eae01611fe5fd2f75801a20734816718952470ee7573e49647e9374c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/id.md",
+          "draft_sha256": "a52cc34087151aac10ef1f66f0e132185e0006ac9cd76d31a47dfcffc46d488b"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ja.md",
+          "draft_sha256": "3ab1dc8944cde8553c5ac285945a24bc4440daff21e9146a6366a50b4d6890d4"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ko.md",
+          "draft_sha256": "bbd0d86037ed78192a4a6c5b59eedcc558a8ac6b238db02946066b5c48408e23"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/mr.md",
+          "draft_sha256": "5fb12a4ea3108e516f081cc4fbd0997562574949af994ec2a4a6e0e880864106"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/pt.md",
+          "draft_sha256": "ae6d5b4a989509347380f0aa34bdd441e36527eae264af03791f9819fdc78860"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ru.md",
+          "draft_sha256": "aa3e595871507ee186eeb3492e79cba864fdfae1af4bc9864c83bd018ebd6494"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ta.md",
+          "draft_sha256": "39c0220b3a6a4ab1f2872474216247a27466093d434f1e9f3eee885264360780"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/te.md",
+          "draft_sha256": "a253858de93ca37b3523b7d9ab2eea6a2d1b1bfb3909ea610c500e81f9e0ce50"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/th.md",
+          "draft_sha256": "a2b953d73f8a4cd9b98202b8b323b1dcc4c7ff88c5f7186398078c1f6d4d3751"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/tr.md",
+          "draft_sha256": "8a9a5ea777dbda08060a4c3422cf1c2d8bb890254ec4241f251b72371cd49cd4"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ur.md",
+          "draft_sha256": "fb3cb9519f511eb083de010ff88ef74bf282dabe48ca38d45a3fd886d9b75ff7"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/vi.md",
+          "draft_sha256": "34d8e2d7a477e0d1653b57dc58ed43c988879c25644354f00ef51f461823c057"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/zh.md",
+          "draft_sha256": "9e3767989e83c9764b5057fc3e3614e586d44a90faa4f310d869ae4571bf2120"
+        }
+      }
     }
   }
 }
