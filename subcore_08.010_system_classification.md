@@ -250,6 +250,11 @@ A System's system class is at least the system class its **yearly LEQU at risk**
 - **At least Class C:** slot 7 or higher (at least 1 LEQU per year, or one full life); and
 - **At least Class L:** slot 6 or higher (at least 1/5 LEQU per year, or 16 years of an 80-year life).
 
+**Environmental stress:** many sources, each of them small, can together wear down the living systems that sentients depend on. Greenhouse gases are one part of that combined load ([Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*)). For environmental stress, and for any other danger that builds up from many sources:
+
+- **The share decides:** a System counts the share it adds, across every pressure it puts on living systems, under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress). That share, with its other risk, sets its place on the bands above. A small source stays low, and a large one rises as high as Class A.
+- **When the existential-risk routes apply:** adding a share is not by itself a material contribution under the existential-risk routes of [§5 The System Class Tests](#5-the-system-class-tests). Those routes apply only where the System's own amount could by itself bring about the outcome or cross a tipping point.
+
 The risk line sets the lowest system class a System can have. The other tests for each system class can raise it from there and never lower it. A low result here never lowers a system class that another test sets, and staying below it never releases a System from any Constitutional Constraint. Risk that **Subcore 2-A §3** (*Measuring a Process's Risk*) does not count, such as risk a sentient accepts for themselves alone, does not count here.
 
 #### 4.2 The System Classes Compared
@@ -316,7 +321,7 @@ Class A systems typically have impacts at societal, environmental, or planetary 
 
 **Class A — threshold** (any one route is enough)
 - **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
-- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met, and either of these is true:
+- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met, and either of these is true (for environmental stress, see [§4.1 Risk Line](#41-risk-line)):
   - **It could be the cause:** its own failure, misuse, or ordinary operation, together with any failures that would follow from it, could bring about the outcome without another independent failure
   - **Nothing else would stop it:** no safeguard independent of the system and its Operating Party has been shown able to stop the outcome before the harm becomes irreversible
 - **Survival route** (both must hold):
@@ -341,7 +346,7 @@ Class B systems are typically infrastructure, control or routing, or access-gate
 
 **Class B — threshold** (at least Class B by any one route)
 - **Risk route:** the yearly LEQU at risk reaches the Class B band of the [§4.1 Risk Line](#41-risk-line)
-- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), however unlikely the outcome is. It stays in Class B, and out of Class A, only while all of these hold for every such causal pathway:
+- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), however unlikely the outcome is (for environmental stress, see [§4.1 Risk Line](#41-risk-line)). It stays in Class B, and out of Class A, only while all of these hold for every such causal pathway:
   - **Another failure is needed:** the outcome also requires at least one failure that is independent of the system and would not follow from the system's own failure
   - **An independent safeguard can stop it:** a safeguard outside the control of the system's Operating Party has been shown able to stop the outcome before the harm becomes irreversible
   - **Assessed together:** both points still hold when systems under common control, or systems that could fail from the same cause, are assessed as one

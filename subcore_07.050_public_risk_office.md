@@ -221,6 +221,9 @@ Each assessment follows these rules:
 
 - **Measurement and standards:**
   - **One measure of risk:** the office assesses each risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units ([Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk)).
+  - **Figures for environmental stress:** for each pressure on living systems, such as greenhouse gases, water use, habitat loss, or lasting pollutants, it publishes how many Lifespan Equivalent Units each unit added can be expected to cost others:
+    - **What the figure covers:** every material kind of harm, how the pressures worsen one another, how stressed the affected ecosystem already is, and the chance of crossing a tipping point, with its uncertainty stated and updated as the evidence changes
+    - **Who uses it:** Operating Parties, under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)
   - **Process risk and class:** it may review the yearly LEQU at risk and monitoring class that an Operating Party publishes for a process under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk), and challenge one it finds too low, including where it would raise the class under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line).
   - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under [§6 Referral](#6-referral).
 - **Balance and confidence:**

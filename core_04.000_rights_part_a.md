@@ -522,7 +522,7 @@ This Article sets out the floor that protects future generations:
 
 *In plain terms: when a system or decision could plausibly threaten sentient survival or ecological recovery capacity, regulators must apply highest scrutiny — even if the danger is small, slow, or contested.*
 
-This Article sets out when highest scrutiny applies to existential and ecological-recovery risk, what the evaluation requires, and who carries the burden:
+This Article sets out when highest scrutiny applies to existential and ecological-recovery risk, what the evaluation requires, who carries the burden, and how environmental stress from many sources is limited:
 
 - **Key terms:** This Article turns on two terms defined in Chapter Three:
   - **[Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk):** the risk of harm large enough to threaten civilization-scale or survival-critical layers of sentient life, including rare, low-probability paths that would be catastrophic if they occurred. It does not cover ordinary local harm, reversible operational incidents, or routine safety issues.
@@ -546,6 +546,20 @@ This Article sets out when highest scrutiny applies to existential and ecologica
   - This Article still does not set a numeric target.
   - **Article I-B** (*Ecological Footprint and Transparency*) remains the footprint-measurement rule only; it does not by itself require reduction.
   - Continuing without those named measures, while a credible risk pathway remains open, is non-compliant.
+- **Environmental stress:** Many sources, each of them small, can together wear down the [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) faster than they recover. That combined load is **environmental stress**. Greenhouse gases are one part of it. Others include lost habitat and species, overused fresh water, lost soil, nutrient runoff, acidifying oceans, dirty air, and lasting pollutants.
+  - **How it is judged:**
+    - **Judged as a whole:** these pressures worsen one another, so they are judged together, for each affected ecosystem and for the planet.
+    - **No trading one for another:** doing better on one pressure does not excuse going over the limit on another.
+    - **Each source's share:** how much stress one system adds counts toward its system class under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress).
+  - **A limit on the total:** each polity adopter must set, by its assembly's general rule, published limits on what sources within its authority may add. There is a limit for each material pressure, and the limits together must keep the total within what living systems can recover from. The limits must:
+    - rest on published, independent evidence, including the monitoring of the [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office), with uncertainty stated and resolved toward safety;
+    - explain openly why the polity's part of the world total is fair;
+    - divide that part fairly among the sources, putting what sentients need to survive first; and
+    - set dated steps, report the total every year, and be tightened when the evidence calls for it.
+  - **What the limits are not:**
+    - **No license to harm:** staying within a share never makes lawful a harm that this Constitution or the assembly's rules forbid.
+    - **No number here:** this Article requires the limits and does not set their amounts, so that the amounts can follow the evidence.
+  - **Other dangers that build up:** the same rules apply to any other danger that many sources add to until the total creates a credible causal pathway to **Existential Risk**.
 
 ### Article II: Material Stewardship and Durable-Use Integrity
 
