@@ -159,9 +159,21 @@ Where any of those factors materially change the picture, the classification mus
 
 *In plain terms: read the dimensions against how the system actually runs — then escalate or reclassify when real conditions raise the stakes.*
 
-Classification must match how the system actually operates — not a best-case lab picture. Adjust the finding when dependency chains, interaction effects, aggregate effects, adversarial dynamics, or **threshold** behaviors materially alter conditions.
+Classification must match how the system actually operates — not a best-case lab picture:
 
-Use the **highest applicable** classification where credible risk touches **survival-critical** systems, **foundational** infrastructure, or **large-scale** sentient wellbeing. Reclassify when risk, impact, dependency, interaction, or scale changes conditions materially — including through aggregation, coupling, or adversarial dynamics.
+- **Adjust the finding** when any of these materially alter conditions:
+  - dependency chains
+  - interaction or aggregate effects
+  - adversarial dynamics
+  - **threshold** behaviors
+- **Use the highest applicable classification** where credible risk touches any of these:
+  - **survival-critical** systems
+  - **foundational** infrastructure
+  - **large-scale** sentient wellbeing
+- **Reclassify** when risk, impact, dependency, interaction, or scale changes conditions materially, including through:
+  - aggregation
+  - coupling
+  - adversarial dynamics
 
 #### 3.3 System Boundaries and Survival Timeframes
 
