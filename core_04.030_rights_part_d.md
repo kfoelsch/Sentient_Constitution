@@ -1548,7 +1548,7 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
 - **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) covers disclosure, the two-phase term, always-open uses, and stricter rules for functional works; and
 - **Article XXIII-G** (*Open-Licensing Fees for Functional Works*) sets how LEQU-based open-licensing fees are calculated, capped, published, and challenged.
 
-**No narrowing:** [Subcore 8-A System Impact Classifications](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
+**No narrowing:** [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the implementation text listed for this Article put it into practice, and they cannot narrow the floors set here.
 
 #### Article XXIII-A: Sandboxed Scope
 <details>

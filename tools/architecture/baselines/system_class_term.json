@@ -11,10 +11,6 @@
       "snippet": "  - Keep running, degrade safely, or shut down safely — whichever fits the class and the situation"
     },
     {
-      "key": "subcore_08.010_system_classification.md::18ba10a0d09e",
-      "snippet": "The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact clas"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::2578309779b7",
       "snippet": "  - **when the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more cr"
     },
@@ -25,10 +21,6 @@
     {
       "key": "subcore_08.010_system_classification.md::28750897ea1c",
       "snippet": "| Edge | Classify as the higher class when… | Classify as the lower class when… |"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2c63a659420d",
-      "snippet": "**Class posture strip (one-line differentials):**"
     },
     {
       "key": "subcore_08.010_system_classification.md::460ca8fe33bd",

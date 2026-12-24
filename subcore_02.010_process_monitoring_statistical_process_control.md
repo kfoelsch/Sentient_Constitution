@@ -106,7 +106,7 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §4 System Impact Classifications](subcore_08.010_system_classification.md#4-system-impact-classifications).
+- Upstream: [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
 - Read with: [Subcore 8-A §11.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#111-scaled-duties-intensity).
 
 </details>
@@ -117,7 +117,7 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 Each process has a **monitoring class**, set as follows:
 
-- **Process class:** apply the class tests of [Subcore 8-A §§4–9](subcore_08.010_system_classification.md#4-system-impact-classifications), including the risk line, to the process alone, as if it were a System of its own.
+- **Process class:** apply the class tests of [Subcore 8-A §§4–9](subcore_08.010_system_classification.md#4-finding-the-system-class), including the risk line, to the process alone, as if it were a System of its own.
 - **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
 - **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
 

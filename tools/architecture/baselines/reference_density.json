@@ -335,12 +335,12 @@
       "snippet": "The ruling's force runs through a **shared technical or expert-evidence standard** maintained or recognized under **CF-16.440** (*Technical specialist forums an"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::7308bdea0d97",
-      "snippet": "They are not CJS-3.105 (*operational cluster library (oDef)*) operational cluster labels, not **[Subcore 4-A](../subcore_04.010_data_types.md#subcore-4-a-data-t"
-    },
-    {
       "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::ab3944218cd3",
       "snippet": "When a disposition carries **CF-16.420 §3.2** (*Scope-Anchored Disposition Effect*), **CF-16.420 §3.3** (*Published Panel-Rule Disposition Effect*), or **CF-16."
+    },
+    {
+      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::fd049204f586",
+      "snippet": "They are not CJS-3.105 (*operational cluster library (oDef)*) operational cluster labels, not **[Subcore 4-A](../subcore_04.010_data_types.md#subcore-4-a-data-t"
     },
     {
       "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::05bf754dda0e",
@@ -907,10 +907,6 @@
       "snippet": "This rule covers roles with materially binding effect where [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classif"
     },
     {
-      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::1a2a7b759b56",
-      "snippet": "**Class L** and **Class P** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) "
-    },
-    {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::1da32da9347c",
       "snippet": "Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutiona"
     },
@@ -931,8 +927,16 @@
       "snippet": "Domain detail remains in **CI-6.205** (*Institutional design, separation of powers, and authority custody*), **CI-20.205** (*Appointment, competency, rotation, "
     },
     {
+      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::5f0ad7cc532b",
+      "snippet": "**Class L** and **Class P** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) "
+    },
+    {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::61e467f45419",
       "snippet": "This file is the joint-structure implementation home for **CJS-24.110** (*Specific joint interlocks and shared abstractions*), including **CJS-24.110 §1** (*Hyb"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::9191a48d4ec9",
+      "snippet": "For implementation routing, **Class A**, **Class B**, and **Class C** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md"
     },
     {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::af300d538711",
@@ -941,10 +945,6 @@
     {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::cc62b3eb886c",
       "snippet": "- any class-, forum-, institution-, emergency-, or substitution-specific safeguards required by **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::f68db259ac4e",
-      "snippet": "For implementation routing, **Class A**, **Class B**, and **Class C** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md"
     },
     {
       "key": "corpus_joint_structure/cjs_reader_guide.md::706bd9ab3246",
