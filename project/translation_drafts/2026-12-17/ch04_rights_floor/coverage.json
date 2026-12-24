@@ -6475,32 +6475,108 @@
       "source_anchor": "#article-iii-f-safe-products-and-health-information",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "82efd0db1e9b0063bcff387801c7d89bc4075b1c3933fee6dc4dd87a93d06603",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/ar.md",
+          "draft_sha256": "97d8fada97c1120d384da0b25e4f9bcd59b5505a7f79a094aaa8f37cb92b258a"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/bn.md",
+          "draft_sha256": "86c357e0ee99116359f5978307daa9457d48a2b7b2f4f33c5c032193074df2a2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/es.md",
+          "draft_sha256": "7e9ea62dc24d21401a34fbe0b0fed97296804caa98e14372df97591a10aade83"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/fa.md",
+          "draft_sha256": "2ce274d85b142326a6822ddf3ca4668059c8b6616ad298bcf4327fe7cebc98a1"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/fr.md",
+          "draft_sha256": "dca92d1016afee7c5e0c679a2de4dceb7cb621071dbfb9b960ac9bca6664614b"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/hi.md",
+          "draft_sha256": "47375efa51f1d25ba36e3ede40defa653fdf759bb464bed72dc894168d2c3b84"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/id.md",
+          "draft_sha256": "e6a171023686ceaf9e9c656df68565a925ff5543cf073b1d92bd674d9dcfc6b3"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/ja.md",
+          "draft_sha256": "b4ac87735b7c9ed413ef1f6950455bc9b3841c6b6466b578284c204fd74d9780"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/ko.md",
+          "draft_sha256": "a6064beb40db616398fe9160dc8b4a8ed23fb81b4dafa7c5fc7af1d4f438a116"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/mr.md",
+          "draft_sha256": "6252bb2071b5fe0690a9e0b33b7d3d4047f3c52e0fa11f13762d45629a865e47"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/pt.md",
+          "draft_sha256": "bbcdff3665a6fdf4b7fff942a9f5a1113e8e84ac5aa101c498f2d5090bfcf9e3"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/ru.md",
+          "draft_sha256": "d8dd7f679a48380d9f1523b474c3fc547fd6790fd7b5fb744fb5075275c79d39"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/ta.md",
+          "draft_sha256": "ff527ba79359974e4f59844b6b00d1e56d458e030eddf4b57ff28546c5a1d3ba"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/te.md",
+          "draft_sha256": "b1b3574d9f86105a75bb1a26c24b2db104626869383ad2fb39fdac837e8db54f"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/th.md",
+          "draft_sha256": "df7fe80826d8ff7172e9773d93c821f1982e780e2b46c3b34022072436e38164"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/tr.md",
+          "draft_sha256": "2696a729e6a9b5f7a4e3cd54eac95c62d575107425349496945771769f4a4acf"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/ur.md",
+          "draft_sha256": "2a926eba4ccbd3aef5c25d16a9eb7991db4000d155369aec69dd25719dc4ea9b"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/vi.md",
+          "draft_sha256": "039547275d0799ba83f1817da17ee109eb8e9631fecfd8fc53f5e562a30866b2"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/zh.md",
+          "draft_sha256": "ec8a13181f610e07c26ca953083784152c6276f293e785a9266258bb0c3bc8b6"
+        }
+      }
     },
     "article-iv-right-to-sentient-centered-education": {
       "source_file": "core_04.000_rights_part_a.md",
