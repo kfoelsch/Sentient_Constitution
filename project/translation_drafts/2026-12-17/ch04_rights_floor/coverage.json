@@ -7926,33 +7926,109 @@
       "source_title": "Article XIII-B: Institutional Formation and Business Creation",
       "source_anchor": "#article-xiii-b-institutional-formation-and-business-creation",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
-      "source_section_sha256": "0633106f210a54efb038508ef3fb75658c4f2ffa9de410a2838133fc1fe466bc",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "source_section_sha256": "4cd83724df9aeafb7aecb16f3fe8017627e4910af8f47c5a0bc9a3620ae62789",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ar.md",
+          "draft_sha256": "c3df691fc30f0602655640b8db714c7ee17937919274069acc8a099a383e48ee"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/bn.md",
+          "draft_sha256": "72077e38209fcbec408d2ab4c0027c006b357bb5553bf2f491127a0b2ea45b9c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/es.md",
+          "draft_sha256": "9d2c9d8ff2c5a26876b3a864fc70f589c2b3b66e1af4e2c00208c18177e0bfec"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/fa.md",
+          "draft_sha256": "588009b42d20c319a0210141d8e0bc2feb8d2729c27e8641eca62dd5a8dcb68a"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/fr.md",
+          "draft_sha256": "c450f01763e3204f8c01798cb0ab5409d4338354e30fc158ed712ffb93ac28b5"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/hi.md",
+          "draft_sha256": "00ea98c2958fbae7f9d271a19c38485987e9d1d1b012f4d0aa41f190a247b812"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/id.md",
+          "draft_sha256": "208e81456e6b63dff35e1999d9f9705e30dc5d417a90ec834d1490e6eae9344f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ja.md",
+          "draft_sha256": "b6c79a5c213cf604b0c8a46b7d5c2bec473a436d0e64f182321eafe031809c14"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ko.md",
+          "draft_sha256": "42e6f909ebde6c1de3db4e79a7afd7b03fe68b69ce7f42bdf17205c935b21be2"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/mr.md",
+          "draft_sha256": "d1ece9dc3917e79d68f5567a451488794481a3555b1114ab1b02474e86ce87cc"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/pt.md",
+          "draft_sha256": "a3a19ad98b4a5a888fa5b65b04a129c88e76ac133b6317c82b5f1c9ddd816ed7"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ru.md",
+          "draft_sha256": "ecb9d338fd72091344f74d1bfd4e36ea6a974bf45c506baa6123b0b87ac66d21"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ta.md",
+          "draft_sha256": "6f620f99421ef5016aae6aa36a35605e606f3c099ba79f7f7b5daadbf271abd3"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/te.md",
+          "draft_sha256": "b4c59348766f2f7de62cc1e286c95cea8cf1eb1f867ae5ccacbc5f4a13ac2eab"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/th.md",
+          "draft_sha256": "196e4fdbaa80b9db5409b6c7fe2ca95b04ce1cdef112c7ec5d50f9342201e4ef"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/tr.md",
+          "draft_sha256": "32d330a9ea6ab8271a95a1551932305c46932c25849359ac324bad5f3bf29a81"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ur.md",
+          "draft_sha256": "08ef03c68fdf343710606d43d9e1699e617880ebcd8e93f5335095b06ba75024"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/vi.md",
+          "draft_sha256": "105d392292c135925f8901fd34bd097a963994124eb0b2ab64d733db1e5efcf9"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/zh.md",
+          "draft_sha256": "5fce32887f80390ee4871b540c3e8c4196d51420bfd5c8641c04c679a53eed04"
+        }
+      }
     },
     "article-xiii-c-recertification-for-new-material-authority": {
       "source_file": "core_04.020_rights_part_c.md",

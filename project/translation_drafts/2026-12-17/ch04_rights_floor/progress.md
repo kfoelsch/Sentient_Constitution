@@ -67,6 +67,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article II-E: Data Handling and Network Dependency](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) | 19/19 | drafted_unreviewed |
+| [Article XIII-B: Institutional Formation and Business Creation](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -128,7 +129,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 0/19 | needs_comparison |
 | [Article XIII: Institutional Formation, Authority, and Practice](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) | 0/19 | needs_comparison |
 | [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
-| [Article XIII-B: Institutional Formation and Business Creation](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) | 0/19 | needs_comparison |
 | [Article XIII-C: Recertification for New Material Authority](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) | 0/19 | needs_comparison |
 | [Article XIII-D: Practice Licenses and Practice Clearances](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) | 0/19 | needs_comparison |
 | [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) | 0/19 | needs_comparison |
