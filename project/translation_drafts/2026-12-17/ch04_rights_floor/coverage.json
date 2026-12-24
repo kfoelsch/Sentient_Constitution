@@ -8511,32 +8511,108 @@
       "source_anchor": "#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "ef77a2da20390ea3fdbf4156bffe08f331ea780ce9fc677e37cab59e5fcbdb94",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ar.md",
+          "draft_sha256": "147d6165c2dd46a9b56a44e951e7ac941fa8e009af4ba537149cb4f3480716ed"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/bn.md",
+          "draft_sha256": "3fb2738a3bd7d5a28e96f2b8c693b02e3aaa2513bec8c54b18910e784abbd4e2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/es.md",
+          "draft_sha256": "e501b9f86da83b19ccb8064c00eeba50225841d2901f2d22900cd36b86996530"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/fa.md",
+          "draft_sha256": "e80b14afdd8268a41d18681055ce2cb765a7b90243f1a84a796df114b852cc95"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/fr.md",
+          "draft_sha256": "6fa452e41be3785d4dc28aabbbfb889b837e0a7a77c29280b896409ca945eb18"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/hi.md",
+          "draft_sha256": "42e4102808288f293a754e4646b35c3f0f268fc7e934ceaf863f929d1e59de66"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/id.md",
+          "draft_sha256": "3dd017a3bbb1c13b5d69acbd71d91feab7950f8c7962e8a06deb4e4af8d5d303"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ja.md",
+          "draft_sha256": "8b9a08b3def83dc76f7f50a524552819698153b1f87806ec1ce8968189ac9f36"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ko.md",
+          "draft_sha256": "5d62b74f953fd73006a7dc64ac19d7ab3b2829bc5e5b63b94d91beab80fda457"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/mr.md",
+          "draft_sha256": "2e2ed14ab276a4b2054293ff7b8af486412104d3184fd0f920a5a4648d243297"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/pt.md",
+          "draft_sha256": "4018a2357d1002c17eeb4713acb739e6251457724336aa8476033a3f02455c56"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ru.md",
+          "draft_sha256": "b023d8852a4c482ce042aa2385f1d341769759184b329bd3659dd5af72fa06a8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ta.md",
+          "draft_sha256": "c480448d7b112a1bd0ec83af0d6e1e37adc574da001fbc55682ba0a67e90e7eb"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/te.md",
+          "draft_sha256": "3eeaf3e5c65bd50e217528167f8ccc12fad66fe77fcbb0540f9867df1b1d1d89"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/th.md",
+          "draft_sha256": "7b7a785feffe68ff2a78d71184e8c3398553f0b383450239bd2d6328bde7778a"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/tr.md",
+          "draft_sha256": "b7d80a7acc1d26a037847ba9799cad236cd2e8790ef02cceebfa766c73f3101a"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ur.md",
+          "draft_sha256": "77abf53c51d793eacfc983f8116c004a303ac911fb775fc36d434182c3075da1"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/vi.md",
+          "draft_sha256": "f33ca0802b48b8c6aaffc25f95109da604f85590fe0244e7f32f617d2bb7a661"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/zh.md",
+          "draft_sha256": "18c884cf851a36caa1d4e61d271c6db849cd85169012132b2edfd036b1020d18"
+        }
+      }
     },
     "article-xvii-f-resilience-and-self-healing-baseline": {
       "source_file": "core_04.030_rights_part_d.md",

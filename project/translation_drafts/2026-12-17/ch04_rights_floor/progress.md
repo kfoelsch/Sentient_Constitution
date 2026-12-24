@@ -58,6 +58,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXIII-G: Open-Licensing Fees for Functional Works](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) | 19/19 | drafted_unreviewed |
 | [Article I-A: Environmental Preconditions and Ecological Integrity](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) | 19/19 | drafted_unreviewed |
 | [Article I-D: Existential Risk and Ecological Recovery Capacity](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) | 19/19 | drafted_unreviewed |
+| [Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -140,7 +141,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVII-A: Reliability and Trustworthiness Baseline](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) | 0/19 | needs_comparison |
 | [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) | 0/19 | needs_comparison |
 | [Article XVII-D: Incentive-Alignment Constraint](core_04.030_rights_part_d.md#article-xvii-d-incentive-alignment-constraint) | 0/19 | needs_comparison |
-| [Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) | 0/19 | needs_comparison |
 | [Article XVII-F: Resilience and Self-Healing Baseline](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) | 0/19 | needs_comparison |
 | [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) | 0/19 | needs_comparison |
 | [Article XVIII-B: Distributed Oversight and Anti-Monopoly Review](core_04.030_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review) | 0/19 | needs_comparison |
