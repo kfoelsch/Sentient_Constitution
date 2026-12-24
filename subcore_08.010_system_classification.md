@@ -564,6 +564,7 @@ Find the system's class in the summary, then read its section. The sections gove
 | **Governance** | Independent and crisis-ready | Formal | Structured | Light but real | None required |
 | **Transparency** | Complete | Comprehensive | Clear and layered | Clear | Enough for those inside |
 | **Being understood** | Maximum | Strict | Strong | Proportionate | Internal |
+| **Certification (SAC)**, with its certification interval | Full depth, 3 months | Full depth, 6 months | Full depth, 1 year | Lighter, 2 years | Voluntary |
 | **Audits** | Continuous, in real time | Deep and continuous | Robust | Usable when needed | Self-checks |
 | **Process monitoring** | As results arrive | Control charts | Run charts | Counts over time | Ordinary care |
 | **Stepping in** | Immediate | Rapid | Defined | Set time limit | Operator control |
@@ -574,8 +575,12 @@ These rules apply to every section:
 
 - **How strictness is set:** duties scale under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 - **Operating terms:** the terms in **CJS-3.105** (*Operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) apply as strictly as the core duty of the system's class.
-- **Being understood:** this duty comes from [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*).
-- **Process monitoring:** the full method is in [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires).
+- **Certification:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
+- **Rules behind these duties:**
+  - **SAC depth:** [§8.2 Reclassification Requirement](#82-reclassification-requirement) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
+  - **SAC timing:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) owns the intervals and the audit halfway through each one.
+  - **Being understood:** [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
+  - **Process monitoring:** [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) holds the full method.
 
 ##### 7.1.1 Class A Duties
 
@@ -591,6 +596,7 @@ A Class A system carries every duty at its maximum:
   - **Transparency:** it is as complete as security and resistance to abuse allow, precise, and always kept current. Experts and oversight bodies can see how the system behaves, what its risks are, and what it depends on.
   - **Being understood:** the maximum standard applies.
 - **Checks and stepping in:**
+  - **Certification:** SAC is mandatory at full depth, on the Class A certification interval of **3 months**.
   - **Audits:** they are continuous, detailed, and independently verifiable, with real-time monitoring and forensic analysis. They look for systemic risk, such as harm that spreads across domains or through several dependent systems.
   - **Process monitoring:** everything Class B requires, plus sensitive detection of small lasting shifts and monitoring as results arrive. The Public Audit Office verifies the method and the figures at each certification and audit. Tolerances tighten toward six sigma.
   - **Stepping in:** it is immediate, reliable, and fail-safe, and it still works when the system is degraded or under attack. Authorized stakeholders can halt, isolate, or reconfigure the system in real time, and they coordinate across connected critical systems. Clear rules settle which intervention wins when two conflict.
@@ -612,6 +618,7 @@ A Class B system carries strict, high-assurance duties:
   - **Transparency:** it is comprehensive, precise, and always kept current. Stakeholders can understand how the system behaves, what it depends on, what its risks are, and how it interacts with other systems.
   - **Being understood:** a strict, high-assurance standard applies.
 - **Checks and stepping in:**
+  - **Certification:** SAC is mandatory at full depth, on the Class B certification interval of **6 months**.
   - **Audits:** they are deep, continuous, and independently verifiable. They cover the system's integrity, systemic risk, and formal oversight.
   - **Process monitoring:** it uses control charts with stated limits, published tolerances, readings that show whether the process is in control and in tolerance, and reported capability. The Public Audit Office verifies the method.
   - **Stepping in:** it is rapid, reliable, and has several layers. It can halt, constrain, or change the system's behavior, is coordinated with those who depend on the system, and is fast enough for the systemic harm that can reasonably be foreseen.
@@ -633,6 +640,7 @@ A Class C system carries strong, enforceable duties:
   - **Transparency:** it is clear, accessible, and layered. Participants and stakeholders can understand, at scale, how the system behaves, what it depends on, and what its risks and limits are.
   - **Being understood:** a strong standard applies, with complexity audits when the system's scale, coupling, or depth of coordination calls for them.
 - **Checks and stepping in:**
+  - **Certification:** SAC is mandatory at full depth, on the Class C certification interval of **1 year**.
   - **Audits:** they are robust, reliable, and usable in practice. They support systemic investigation, tracing outcomes, checking fairness, and accountability across large, connected groups of users.
   - **Process monitoring:** it uses run charts with published signal rules. Each signal is investigated, fixed, and checked, and a summary is published.
   - **Stepping in:** there are defined, effective ways to change, pause, or constrain the system. How fast they work fits its scale and the harm that can be foreseen. Several parties coordinate where that is needed.
@@ -653,6 +661,7 @@ A Class L system carries standard duties, in proportion to its limited effects:
   - **Transparency:** it is clear and accessible. It supports informed use, understanding the risks, and challenge where needed.
   - **Being understood:** a proportionate standard applies. The operator discloses more when someone contests it, and protection against attack is scaled to its limited impact.
 - **Checks and stepping in:**
+  - **Certification:** SAC is mandatory but proportionate, with simpler records where permitted, on the Class L certification interval of **2 years**. It is done before the operator relies on any claim about classification, governance, limits, or compliance.
   - **Audits:** the evidence exists and is usable in practice, enough to investigate issues, resolve disputes, and answer for meaningful harm.
   - **Process monitoring:** the operator keeps comparable counts and reviews them in time order at each certification and audit.
   - **Stepping in:** for **local** harm, the operator changes, pauses, corrects, or constrains the system within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
@@ -673,6 +682,7 @@ A Class P system follows these duties mainly as internal guidance, for as long a
   - **Transparency:** the operator and voluntary participants can understand how the system behaves and what its limits and risks are.
   - **Being understood:** no standing independent complexity audit or public report on comprehensibility is required. The comprehensibility standard and the operating terms listed at the start of this section still guide the design, so that opaque or brittle behavior does not harm others and force a higher system class.
 - **Checks and stepping in:**
+  - **Certification:** SAC is encouraged but voluntary. It becomes mandatory if the system is reclassified to Class L or higher, or if the operator claims that the system complies with this Constitution.
   - **Audits:** they are minimal or informal, such as self-checks, debugging, recovery, and voluntary review.
   - **Process monitoring:** nothing is required under Subcore 2-A beyond the notes that ordinary care needs.
   - **Stepping in:** the operator can directly change, pause, contain, or stop the system.
