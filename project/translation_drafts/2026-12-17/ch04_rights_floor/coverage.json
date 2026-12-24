@@ -10005,99 +10005,327 @@
       "source_title": "Article XXXIII-A: Phased Adoption and Rights-Floor Continuity",
       "source_anchor": "#article-xxxiii-a-phased-adoption-and-rights-floor-continuity",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
-      "source_section_sha256": "21879554e3c89bc43e42832f34c3ca0843cd51544c155c33fffa1974e1023bd4",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "source_section_sha256": "9bdf25b02070876e0cf1f5f820f0afa61c3a7ee4e732303d08041cc00224b587",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/ar.md",
+          "draft_sha256": "38459186aa4ae874e8751db5627e54d50d5ea523810e3cae29db13ec0045b646"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/bn.md",
+          "draft_sha256": "f7ccc9d50a6773dd728984e173407d97a03b2ec5f2e671e8e32db1bc52884469"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/es.md",
+          "draft_sha256": "883d44fa4d5f0d08c522abb495bc683dec006aa79b8014ef1b9f7144e4b84dad"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/fa.md",
+          "draft_sha256": "bcaf5a7bef292adc86c67d33ac3c759d11750e44eb6694cc6b7852fdef24625c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/fr.md",
+          "draft_sha256": "8815ed31347b33924f5c34319f6b2cea66128e12ca8b1b022813643bc11831bb"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/hi.md",
+          "draft_sha256": "d2983ec897b918fff87ac9d4756b56019db055c3005e12118b540f5b3ca2212e"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/id.md",
+          "draft_sha256": "bec16672b4f660d8729e53b58789039890eda8cc7f74dc54bd1345e3e7a9956f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/ja.md",
+          "draft_sha256": "c5445a4650996850c272e217ea449e886fe69d0bdb5aa1fd4502c460e1a1267b"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/ko.md",
+          "draft_sha256": "c9cba2a399751e4a3a8053f5cdb21f8842fbb1be061613df8e000d99e894aa66"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/mr.md",
+          "draft_sha256": "ac564b9ad411833b3fb0c00a9fcbe62cad688e689772d1aed7a6d9095abbb35a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/pt.md",
+          "draft_sha256": "a391bf5d77c36c6baeb1127a1ca78240e63feff63365ceddb3f08940fa36d411"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/ru.md",
+          "draft_sha256": "7881e04e67ff6f635da93d9e456f224d3a34a52f73748aed60fe96140bc26d23"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/ta.md",
+          "draft_sha256": "19d7b2f121e71e77f040682e3ebd2f12ca1bbe16ba44f294011ca4f592c75e38"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/te.md",
+          "draft_sha256": "8050ae51ce8fb66f426d1466a2ecb1d09e3f40f777442d04252bb0aa6b9f49e6"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/th.md",
+          "draft_sha256": "12e177820163f0652d5e04ca642edd7c331942c3b6c19f3cbb403c28e27cdb92"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/tr.md",
+          "draft_sha256": "0af3d2b8cf1f6a268344d02f6902db64b838b6f21644c52164a6e9aa02ad7f17"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/ur.md",
+          "draft_sha256": "5844104668f8b611ac3f8f98d7438c695e34c736e897abfca7e5d12d5351acc1"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/vi.md",
+          "draft_sha256": "079471ad9afd4db56be3bd33177000d0a49ac3c84c49426cfca17fdd2164e5ea"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-a-phased-adoption-and-rights-floor-continuity/zh.md",
+          "draft_sha256": "49f0f2cc39f1ffbe231a4438b2545c284a442af67dbda44eaf867f3dbebdcfa9"
+        }
+      }
     },
     "article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness": {
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXIII-B: Restraint Duties, Delivery Duties, and Enforcement Readiness",
       "source_anchor": "#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
-      "source_section_sha256": "8da62bfa10f0b97921a0602168067cfc1e1c9606ace1d15948d46b78f68b9ae7",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "source_section_sha256": "f8ef7949fb2d559ebb8af9a0b1b002303830bbc46bbcb1629bf19a329797af0f",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/ar.md",
+          "draft_sha256": "cc580136f4a230bd104ab93ea2bb73d96af24b598fb0bd2bcabef23c072bbcbe"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/bn.md",
+          "draft_sha256": "e6e26fd3fafd7bd5cce833948e268b8d3b78a05fa39825ae49e45155caedc753"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/es.md",
+          "draft_sha256": "0652f0e14f45c10ab8333c4c465da983b80eb9a77b1160b35e6bcca4682be037"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/fa.md",
+          "draft_sha256": "46f34370784e66fa7358db5b84a68d427c1ff25d9a9d319d3907101f4d0efd23"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/fr.md",
+          "draft_sha256": "11287f3234a52f5f8ff9f27d8bd423e47e8d65e3e248ac07ae0ab65c38dd2a92"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/hi.md",
+          "draft_sha256": "aba486185e1b8b31fbf67b47420630fae65c4789c3685173ecd0cabe0f5ee657"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/id.md",
+          "draft_sha256": "7cbe88023db65dc4368a00f9db5cffb8e95e5a8fb7c5ac1a6e974a53f693897e"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/ja.md",
+          "draft_sha256": "93cdaf13ec9169db445f2b8107c5ee5411dc8bd660f816a7ce467f4484e806f3"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/ko.md",
+          "draft_sha256": "39eb8ba6832cb30816f7e1dae1e24239bdfa9e01e31f2eada26470438666b794"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/mr.md",
+          "draft_sha256": "30eaacd79ddc34631aa03864a6de37e9aec32aeb470f2a534ab5f8b1853356c9"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/pt.md",
+          "draft_sha256": "f2f726769a4df0a1e80c2844b9d6ee4572c707280630fa63666f88246ea0fe0f"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/ru.md",
+          "draft_sha256": "da0e7b449abc9e07f3aa4517d9588e8e28062aab28bd247bd4adca91d7d0e153"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/ta.md",
+          "draft_sha256": "8986e6691e512b896655f4d871018e9ca4f9112ab8758457df1a413e6727f149"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/te.md",
+          "draft_sha256": "cb02d1478d4b3ccc26bc76533ca1ec99b3f949f6f040ba5c424d1a4458340e52"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/th.md",
+          "draft_sha256": "c67f64016a2f154511a690bb7ae3d12a4552b0ceaeb8ed5e2ab9b94dc0ab0e72"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/tr.md",
+          "draft_sha256": "d9b4ccc793e880bafa0501cf86d3b9a07f80b877a9384fde25eb1eb8ccac7d62"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/ur.md",
+          "draft_sha256": "289ebd16339f52a041db8aeacfb0aa47bfed94c615a29c303671025891eacb13"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/vi.md",
+          "draft_sha256": "4a6b11b704b787c1502c41b3518ecc7d8402e0951aa8b77d24e7f166f16d3423"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness/zh.md",
+          "draft_sha256": "2bbf19f4807fd77cbd4064129ea7673f2e0412f525bb388241cbd94a4f8abce7"
+        }
+      }
     },
     "article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception": {
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception",
       "source_anchor": "#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
-      "source_section_sha256": "76ca25d0c0e79c7aea2f57d3524a81f839b7f4abf75966a1102339d126841c81",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "source_section_sha256": "9046d3165fbb1837713e4e0eb49b04b6f33a729e95597bfcdb7d67f2a22d5c16",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/ar.md",
+          "draft_sha256": "054aeb08116284149f641cb013a99405d8995a5990ff3dcf309507fd664fa0ba"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/bn.md",
+          "draft_sha256": "d6de4051b597b114362b3dbec4ddd72ad8c3ca62933aed3b8edf5093b1c5fa8c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/es.md",
+          "draft_sha256": "b5b38bc6749c28a666b118008be5e7095e67a39ebd20a3611362b2f147f4e61e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/fa.md",
+          "draft_sha256": "09c6341f83ec306a149b06d32457ef708405c1b637089060741ebb39e888cc4e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/fr.md",
+          "draft_sha256": "f683f2edacc91b3d42e10890c650a8597b03d44dc0e9ecef3a6f9ac575031420"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/hi.md",
+          "draft_sha256": "623750c83bf3a935802d8c39c73b0e45a9290df2cc7116b6fc954b8bc2873314"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/id.md",
+          "draft_sha256": "0da5954901761dcbdc2f5c0d78ac394ced4ffc3962b180ec88010dada8ae21f2"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/ja.md",
+          "draft_sha256": "a61cb3862775f7404f08c836ba75f6f41e6038e80008e2276b3cc95d8156086e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/ko.md",
+          "draft_sha256": "05c93194831c65cb0b361b2802fc1a20297c7faa75720d384af2d1f3fda5032c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/mr.md",
+          "draft_sha256": "012adbcb118b34b2f4c13dafe09f417d2ffab11cce93e6c4a984ba15c50a5e7a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/pt.md",
+          "draft_sha256": "909e8c4133887eb732ce8d310aa39ecd348553340cd19cd00e128a89a8286b77"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/ru.md",
+          "draft_sha256": "a3510ac488e0c754ae9dbacc8a18b0125466cb479d90d57a57f38e586ecb525e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/ta.md",
+          "draft_sha256": "351a2ae9a45c0001b55dc43eaf738d695e46b9c5b95e6349b4514ba803ca813e"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/te.md",
+          "draft_sha256": "c175348b781abf68284992923cdb3e14331480a210b681eed755d27b80edf329"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/th.md",
+          "draft_sha256": "56295e3a70755dbaff5e764beb2347cec2ba28d2635d2c497af86a044fe95564"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/tr.md",
+          "draft_sha256": "50b137357e27315355cc37da89138d3520644ac5d4e071842e5c7da979aee91e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/ur.md",
+          "draft_sha256": "816f6244efb0ff9266b482165ae79b47b1c00db8175dd807eaa3c8802faf7722"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/vi.md",
+          "draft_sha256": "5171664bd3ad93915bf617b4e054e6fed7af53f048197091155af258f419a19b"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception/zh.md",
+          "draft_sha256": "204c914b6edc53ce1e9117c0f9fd51d4c8e50d080ddcb45a8ec31e29f5d8b6e3"
+        }
+      }
     },
     "article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization": {
       "source_file": "core_04.060_rights_part_g.md",
