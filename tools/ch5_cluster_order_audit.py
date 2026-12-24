@@ -117,9 +117,11 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                       'Def.C-S4.2 Ecological Integrity',
                                                                       'Def.C-S4.3 Ecological Recovery '
                                                                       'Capacity',
-                                                                      'Def.C-S4.4 Intergenerational '
+                                                                      'Def.C-S4.4 Environmental Stress '
+                                                                      'Share',
+                                                                      'Def.C-S4.5 Intergenerational '
                                                                       'Responsibility',
-                                                                      'Def.C-S4.5 Sustainability'],
+                                                                      'Def.C-S4.6 Sustainability'],
  '### Def.C-S5 Emergency and Contingency Cluster': ['Def.C-S5.1 Constitutional Emergency and Contingency',
                                                     'Def.C-S5.2 Emergency and Contingency',
                                                     'Def.C-S5.3 Emergency Pre-Deliberation Action (Binding '

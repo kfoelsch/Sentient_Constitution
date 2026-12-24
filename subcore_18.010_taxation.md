@@ -212,7 +212,7 @@ A tax may be used on purpose to make those who cause a measurable harm to others
 **Discouragement rule.** Where the purpose of a tax is to discourage an activity that adults may lawfully choose, such as gambling or the use of intoxicants, the rate follows these rules instead of the cost-of-harm rate above:
 
 - **High enough to discourage:** the rate is set to make the activity noticeably costlier, so that it is discouraged.
-- **Not high enough to feed crime:** the rate stays below the level at which the activity moves to unlicensed, smuggled, or criminal supply. Each year the revenue office publishes an estimate of the share of each taxed activity that takes place outside lawful supply. Where that share is material or rising, the assembly lowers the rate or strengthens enforcement against unlawful supply, and says which in its Act Record.
+- **Not high enough to feed crime:** the rate stays below the level at which the activity moves to unlicensed, smuggled, or criminal supply. Each year the revenue office publishes an estimate of the share of each taxed activity that takes place outside lawful supply. Where that part is material or rising, the assembly lowers the rate or strengthens enforcement against unlawful supply, and says which in its Act Record.
 - **Not a ban:** a discouragement tax does not forbid the activity, and its rate is never set so high that it works as a ban in place of a general rule.
 - **Help, not only price:** the assembly reports with each budget what it spends on prevention and on treatment for dependence, alongside what the tax raises.
 
@@ -305,7 +305,7 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 - **Fewer every year:** the number of permits never exceeds the limit, and falls every year until the total is within what living systems can recover from. After that it stays within it.
 - **Permits, not property:** a permit expires at the end of its stated period. The assembly may cut the number faster when the evidence calls for it, and owes holders no compensation for the cut.
 - **No loopholes:** paying for a reduction somewhere else (an offset) never takes the place of a permit, and no permit is borrowed from a later year.
-- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's share under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that share sets.
+- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
 
 **Fair sale and use:**
 
@@ -586,7 +586,7 @@ Each year, the revenue office of each tier publishes:
   - **The profits-tax floor:** the number of businesses below the floor before top-up, and the top-up tax collected, under [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
   - **Tax incentives:** for each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), its cost, the number of beneficiaries, the top-up tax collected from its beneficiaries under the profits-tax floor, the sums repaid for broken commitments, and progress on the measure of success of its entry on the strategic-development list.
 
-At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. A rising tax gap, a rising cost of complying, a fall in the share filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal is evidence that the rules need changing, and the assembly must say in its Act Record what it will change.
+At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. A rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal is evidence that the rules need changing, and the assembly must say in its Act Record what it will change.
 
 ---
 

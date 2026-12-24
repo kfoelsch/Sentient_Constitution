@@ -3099,10 +3099,6 @@
       "snippet": "ungrouped | CI-7.210 §4: Strategic-Development List Form | 1. **Reference** and the date it was added;"
     },
     {
-      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::afb68985708c",
-      "snippet": "inline-list | CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template | - **Resources:** rising and falling uses; reserves and depletion rates; su"
-    },
-    {
       "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::fd684192d9de",
       "snippet": "ungrouped | CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template | - the risk register, in the fields of **CI-7.210 §2** (*Long-Term Risk Regis"
     },
@@ -4391,6 +4387,10 @@
       "snippet": "ungrouped | Def.P-S4.4 Non-Separation | - safety;"
     },
     {
+      "key": "definitions/ecology_and_sustainability.md::5a24ab7fa157",
+      "snippet": "ungrouped | Def.C-S4.5 Intergenerational Responsibility | - delayed;"
+    },
+    {
       "key": "definitions/ecology_and_sustainability.md::5b46071c7209",
       "snippet": "ungrouped | Def.C-S4.1 Ecological Footprint | - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)"
     },
@@ -4399,20 +4399,16 @@
       "snippet": "ungrouped | Def.C-S4.3 Ecological Recovery Capacity | - **Thresholds and system shifts:** threshold crossings, extinction cascades, and climate or biogeoc"
     },
     {
-      "key": "definitions/ecology_and_sustainability.md::96690454bf12",
-      "snippet": "ungrouped | Def.C-S4.5 Sustainability | - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);"
+      "key": "definitions/ecology_and_sustainability.md::c924cfdd38c5",
+      "snippet": "ungrouped | Def.C-S4.6 Sustainability | - lifecycle;"
     },
     {
-      "key": "definitions/ecology_and_sustainability.md::c743e52810f4",
-      "snippet": "ungrouped | Def.C-S4.5 Sustainability | - lifecycle;"
+      "key": "definitions/ecology_and_sustainability.md::d9633f21198f",
+      "snippet": "ungrouped | Def.C-S4.6 Sustainability | - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);"
     },
     {
       "key": "definitions/ecology_and_sustainability.md::da6f16c57d0d",
       "snippet": "ungrouped | Def.C-S4.3 Ecological Recovery Capacity | - **Ecological conditions:**"
-    },
-    {
-      "key": "definitions/ecology_and_sustainability.md::e0aae91446d5",
-      "snippet": "ungrouped | Def.C-S4.4 Intergenerational Responsibility | - delayed;"
     },
     {
       "key": "definitions/efficiency_capacity_dependency.md::12cce2d68560",
@@ -6781,10 +6777,6 @@
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::4f0ef42baf99",
       "snippet": "overlong | 8. Supervised Operation and Receivership | - **Rung 4, supervised operation:** The forum appoints an interim steward or monitor with named powe"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::5d40a13abba4",
-      "snippet": "overlong | 9. Dissolution | - a share that would go to an owner or insider found at fault, or to an entity caught by the lock in"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::5e85c9908f94",

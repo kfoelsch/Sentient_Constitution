@@ -20,7 +20,7 @@
 Each brief opens with a **thesis headline** (this situation is ordinary, large, or already in everyone's path), then three lines:
 
 1. **Alive in it now** — share of everyone counted worldwide (living humans in a census or labor survey), unless the brief says it is counting jobs, households, or businesses instead.
-2. **Counted in world output** — share of what national books count as production, or the closest honest analog when that share is not published (wealth, food grown, unpaid care, systems already in the path of daily life).
+2. **Counted in world output** — share of what national books count as production, or the closest honest analog when that figure is not published (wealth, food grown, unpaid care, systems already in the path of daily life).
 3. **Meet it in a full life** — how ordinary it is to pass through this situation, or to be the child, helper, customer, or dependent in one.
 
 A fourth line appears only when the interesting fact is a **gap** (many living it, little counted), a **trend**, or **who already depends on it**.

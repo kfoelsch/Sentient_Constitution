@@ -217,6 +217,10 @@
       "prefer": "the named scale: protection level (Treatment of Life by Status), stewardship level (CSS-A to CSS-C), access level or disclosure level (transparency and audit access), severity level, evidence level, verification level; numbered forms (Level 1 to Level 4) and 'level of ...' stay; 'tier' names only the forum urgency tiers (Tier A/B/C/L/P); enforced by avoid-bare-level"
     },
     {
+      "avoid": "share / shares (bare noun: the share, its share, each system's share)",
+      "prefer": "say what it is a share of (share of the revenue, share of the work), or the defined term Environmental Stress Share (Chapter Three); the verb (bodies that share a reserve), 'share of ...', 'share in ...', and qualified compounds stay; enforced by avoid-bare-share"
+    },
+    {
       "avoid": "certify a question / certified question(s) / refer, certify, or stay (the forum move that sends a question to another forum)",
       "prefer": "question for ruling and send for ruling (Chapter Twenty-Two section 4); the other moves are refer (hand the question to the family that owns it), transfer (move the whole matter), and stay (pause); certify and certification stay for the certification process and its outcomes (provisional, full, conditional, deferred); enforced by avoid-certify-question"
     },

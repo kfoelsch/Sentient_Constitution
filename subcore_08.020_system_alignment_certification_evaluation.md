@@ -1264,7 +1264,7 @@ Documented problems that count under [Chapter Two §6 Trust and Trustworthiness]
         - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality),
       - **Environment:**
         - [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint), and
-        - [Sustainability](definitions/ecology_and_sustainability.md#defc-s45-sustainability) (Chapter Three).
+        - [Sustainability](definitions/ecology_and_sustainability.md#defc-s46-sustainability).
   - Upstream: Principles: Chapter Two
     - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity),
     - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*adopter-set concentration levels and the step-up in §6.3.5*),
@@ -1347,7 +1347,7 @@ The details are kept elsewhere:
     - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality),
     and scaled by:
     - [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) and
-    - [Sustainability](definitions/ecology_and_sustainability.md#defc-s45-sustainability).
+    - [Sustainability](definitions/ecology_and_sustainability.md#defc-s46-sustainability).
 - **Article V-B** (*Cross-System Fairness and Sustainability*) sets the factors for allocating fairly and the minimum floor itself.
 - The systems implementation text sets those details, where it applies:
   - [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship) (*Resource allocation and funding stewardship*) sets:
@@ -1376,7 +1376,7 @@ Certification must judge both for fairness and proportion, under [Substantive Fa
   - how easily the system could be replaced, and whether alternatives exist;
 - **Environment:**
   - the system's [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint), where it is significant; and
-  - long-term [Sustainability](definitions/ecology_and_sustainability.md#defc-s45-sustainability).
+  - long-term [Sustainability](definitions/ecology_and_sustainability.md#defc-s46-sustainability).
 
 Reviewers must go by what actually happens and what is documented — not by labels, one-off transfers, or claims that aren't on the map. They compare the maps and records as they stand at the time of evaluation. Not having an allocation formula or numeric target is not a reason to put the evaluation off.
 
@@ -1798,7 +1798,7 @@ Documented false trust, perverse incentives, inaccessible challenge paths, and r
   - Upstream:
     - [§3](#3-system-class-evaluation) (*system class evaluation*); **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**;
     - [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint),
-    - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility), and
+    - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), and
     - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) (Chapter Three).
   - Upstream: Principles: Chapter Two
     - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and

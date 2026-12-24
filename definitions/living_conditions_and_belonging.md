@@ -123,7 +123,7 @@ This file is the constitutional owner of definitions on **living conditions and 
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
   - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
-  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility),
+  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility),
   - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing),
   - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity),
   - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions),
@@ -172,7 +172,7 @@ This file is the constitutional owner of definitions on **living conditions and 
       - to **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
       - where adopter-jurisdiction determinations of historical territorial claims are at stake, also to [Chapter Twenty-Four](../core_24.000_incorporation.md) §2 (*Custody, Editions, and Operative Effect*), §3 (*Safeguards*), and §4 (*Adoption Framing and Scope of Authority*), without this entry making the adjudication.
     - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty-One non-regression](../core_21.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) applies where community-continuity transmission across generations is materially implicated.
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) applies where community-continuity transmission across generations is materially implicated.
     - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
 <a id="indigenous-continuity-constitutional-c"></a>
 - **What must hold**
@@ -207,7 +207,7 @@ This file is the constitutional owner of definitions on **living conditions and 
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
-  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility),
+  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility),
   - [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity),
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
@@ -248,11 +248,11 @@ This file is the constitutional owner of definitions on **living conditions and 
     - accessibility cost; or
     - translation burden.
   - **Secondary measure:** other measures that can show cultural and heritage continuity is failing even when individual-level protection looks satisfied:
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility); and
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility); and
     - [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity).
 
     **Secondary assessment:** When evaluating the primary trace, apply:
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) where heritage transmission across generations is materially implicated; and
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) where heritage transmission across generations is materially implicated; and
     - [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity) where community-level continuity is materially implicated (community-anchored floor; owner floors **Article VI-C** (*Nondiscrimination*) and **Article I-A** (*Environmental Preconditions and Ecological Integrity*)).
 
     This entry's individual-level protection reads together with that community-level floor, without either narrowing the other.

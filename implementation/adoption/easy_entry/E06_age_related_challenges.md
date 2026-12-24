@@ -23,7 +23,7 @@ These figures describe a recognizable situation. They do not change the Rights F
 
 | | |
 |---|---|
-| **Alive in it now** | about **10 in 100** of everyone counted worldwide are ages 65 or older. That share is heading toward about **21 in 100** by 2074. |
+| **Alive in it now** | about **10 in 100** of everyone counted worldwide are ages 65 or older. That proportion is heading toward about **21 in 100** by 2074. |
 | **Counted in world output** | older humans hold a large share of wealth and consumption. Care for them sits inside unpaid cooking, cleaning, and looking-after hours that ILO (2018) would count as about **9%** of world GDP if paid at a local hourly minimum wage — hours national books usually omit. |
 | **Meet it in a full life** | the usual path in much of the world is to live long enough for daily things to get harder — and nearly everyone will help someone through age-related challenges. |
 

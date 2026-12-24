@@ -650,7 +650,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - [Proportionate Cross-System Support](efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support),
   - [Shared-System Capacity](efficiency_capacity_dependency.md#defc-s25-shared-system-capacity),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness), and
-  - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability). For other senses of "extraction," see
+  - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability). For other senses of "extraction," see
   - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational),
   - [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), and
   - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint).
@@ -693,7 +693,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **Secondary measure:** co-measures that scale how much extraction matters:
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
     - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness); and
-    - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability).
+    - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability).
 
     **Secondary assessment:** When evaluating the primary trace, treat extraction as material where it persists and the substrate is critical, weakly substitutable, or asymmetrically relied on. Carry material extraction into [Proportionate Cross-System Support](efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) adequacy review and, where the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) materiality trigger applies, into [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification).
 <a id="cross-system-extraction-c"></a>
@@ -812,7 +812,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
   - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint),
-  - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability),
+  - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability),
   - [Shared-System Capacity](efficiency_capacity_dependency.md#defc-s25-shared-system-capacity),
   - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification), and
   - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
@@ -838,7 +838,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
       - substitutability of the relied-on function;
       - availability of alternatives to it;
       - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) where material; and
-      - long-term [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability).
+      - long-term [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability).
 
       This entry is the support **Article V-B** (*Cross-System Fairness and Sustainability*) requires of systems that extract from shared foundations. It does not prescribe:
       - equal splits;
@@ -861,7 +861,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **Secondary measure:** co-measures that can defeat adequacy even when transfers are formally documented:
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
     - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
-    - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability); and
+    - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability); and
     - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness).
 
     **Secondary assessment:** When evaluating the primary trace, scale required support to:

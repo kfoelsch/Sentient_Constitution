@@ -159,7 +159,7 @@ The office assesses and collects every tax an assembly enacts, under [Subcore 18
 - **Serving taxpayers:**
   - **Taxpayer rights:** it publishes and keeps the rights of Subcore 18-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
   - **Ease of use:** it meets the duties of Subcore 18-A §6 (*Ease of Use*).
-  - **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 18-A §8 (*Coordinated tiers*), and passes each tier its share.
+  - **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 18-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
 
 <a id="5-forecasts-and-certified-figures"></a>
 ### 5. Forecasts and Certified Figures
@@ -244,7 +244,7 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 The **debt ceiling** is **twenty-five percent** of trend output: an adopter's public debt may not pass one quarter of the output its economy produces in a normal year.
 
 - **Lower, never higher:** an adopter may set a lower ceiling in its implementation text. No adopter, assembly, or office may set a higher one.
-- **All tiers together:** the ceiling applies to the public debt of all tiers of an adopter together. Implementation text divides it among the tiers that borrow, and a tier that passes its share has passed the ceiling for its own budget.
+- **All tiers together:** the ceiling applies to the public debt of all tiers of an adopter together. Implementation text divides it among the tiers that borrow, and a tier that passes its share of the ceiling has passed the ceiling for its own budget.
 - **The purpose:** the room between the ceiling and the debt at which a crisis becomes dangerous is kept for borrowing in an emergency, not for ordinary spending.
 
 <a id="72-how-debt-is-measured"></a>

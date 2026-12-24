@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2245
+# Archived doc_architecture move history: moves 2217–2246
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -61,3 +61,5 @@ Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand two hundred and forty-fourth move (Bullet owner opening in Subcore 8-A, custodian, asked in session, 2026-12-23, wording only).** Converted the constitutional-owner opening in [Subcore 8-A System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification) into a four-item bulleted list, removed the redundant trailing sentence about systems-corpus procedures, replaced bare `class` with `system class` (shrinking `tools/architecture/baselines/system_class_term.json` by 1 entry), and refreshed AI corpus indexes. No rule changed.
 
 **Two thousand two hundred and forty-fifth move (Refresh Chapter Four translation coverage, custodian, asked in session, 2026-12-23, translation drafts only).** Replaced the stale 19-locale [Article XXXI-A](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxi-a-bounded-interpretive-mandate-and-public-reasons/ar.md) set with complete, AI-assisted, unreviewed drafts from the current source revision. All 19 source link targets are retained, including the updated Contestability definition anchor. The tracker records current source file and section hashes. Other stale sections remain `refresh_needed`; prior drafts do not count as current. Drafts remain in `project/translation_drafts/`; published translation files were not synchronized. No rule changed. Committed.
+
+**Two thousand two hundred and forty-sixth move (Bullet Role in Subcore 8-A §1, custodian, asked in session, 2026-12-23, wording only).** Converted the `**Role:**` paragraph in [Subcore 8-A §1 Purpose, Role, and Scope](../subcore_08.010_system_classification.md#1-purpose-role-and-scope) into a four-item bulleted list under `**Role:** Where it sits:`, shrinking `tools/architecture/baselines/reference_density.json` by 1 entry, and refreshed AI corpus indexes. No rule changed.

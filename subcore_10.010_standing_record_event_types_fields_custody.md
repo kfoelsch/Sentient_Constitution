@@ -322,7 +322,7 @@ On such a Standing Record:
         - **If someone contests it:** The contest goes to a forum, not back to the verifying authority.
   - the participants are subjects and, where they seek recognition, claimants. In a collective record under [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records):
     - **Co-participants:** Each is a claimant.
-    - **A member's statement about another member's share:** It is an input, never verification.
+    - **A member's statement about another member's share of the work:** It is an input, never verification.
 - **Materials and seats:**
   - the materials that support the Standing Record come from two places:
     - **Non-participants:** Beneficiaries, neighbors, and other non-participants supply attestations as verification materials under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).

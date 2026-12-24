@@ -183,7 +183,7 @@ The **Constitutional Forum** takes up a proposal for determination when it has a
 
 Sign-off is counted from the electorate record published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), by a party independent of the proposers.
 - Each distinct subject signs once, as with one subject, one vote under **Chapter Twenty §6.1** (*Entitlement and Eligibility*).
-- Creating sentients, or inducing branches to elect to be distinct, in order to reach the share is non-compliant conduct by the creator.
+- Creating sentients, or inducing branches to elect to be distinct, in order to reach the required share of signatures is non-compliant conduct by the creator.
 - Signing and responding are open petition and public comment on the Forum Case Record, and are protected as such under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 ##### 3.2.4 Counting a Forum or Steward Majority

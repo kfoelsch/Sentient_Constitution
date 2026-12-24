@@ -220,7 +220,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
       - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — claimed best-interest or convenience that diverges from the new sentient's actual interests.
     - Large-scale or capacity-driven in-scope creation must also satisfy:
       - Chapter Two §18 (*Systemic Evaluation Requirement*) non-concentration and productive-capacity rules;
-      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) where later populations are materially affected; and
+      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) where later populations are materially affected; and
       - the independent review before it begins, where [Article VIII-D](../core_04.010_rights_part_b.md#viii-d-review-before-large-scale-creation) (*Large-Scale Creation*) requires one.
     - Do not treat ordinary pregnancy or childbirth — intended or accidental — as Instantiation Consent non-compliance, and do not use imperfect conditions facing a birthing parent as a substitute for that assessment.
 <a id="instantiation-consent-constitutional-c"></a>

@@ -1828,7 +1828,7 @@ This Article sets out the rules for rewarding inventions, processes, and functio
 
 <br>
 
-*In plain terms: during the open-licensing phase of a functional work, the fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the verified gain, and a smaller share the more widely the invention is used, but never less than 1% unless the inventor chooses to charge less or waive the fee. It does not depend on what the market will bear. The one-half share is an outer limit that an adopter may set lower; the 1% fee floor sets a minimum where a fee is charged unless the inventor chooses lower.*
+*In plain terms: during the open-licensing phase of a functional work, the fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the verified gain, and a smaller share of it the more widely the invention is used, but never less than 1% unless the inventor chooses to charge less or waive the fee. It does not depend on what the market will bear. The one-half limit is an outer limit that an adopter may set lower; the 1% fee floor sets a minimum where a fee is charged unless the inventor chooses lower.*
 
 During the open-licensing phase under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*), the open-licensing fee must be set in proportion to the verified constitutional benefit the invention contributes, measured in [Lifespan Equivalent Units (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) on the Contribution Axis under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*unified proportional LEQU scale*):
 
@@ -1839,10 +1839,10 @@ During the open-licensing phase under **Article XXIII-F** (*Inventions, Processe
 
   The more an invention verifiably raises productivity or wellbeing, the larger the reward.
 - **Share of the gain:** The fee may take only a share of the verified gain, so that users keep a real part of the benefit.
-  - The share may never exceed half of the verified gain.
-  - The share must fall as the number of sentients who benefit from the invention grows. Breadth is counted by the sentients who actually benefit, not by the number of licensees.
-  - The share must not fall so fast that the invention's total reward shrinks as its use widens.
-  - Where a fee is charged, the share may not fall below 1% of the verified gain except at the voluntary request of the inventor (who may always set a lower fee or waive it). This floor does not require a fee where **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) or an adoption document calls for prizes, pooled access, public buyout, or open access instead.
+  - The fee may never exceed half of the verified gain.
+  - The share of the gain must fall as the number of sentients who benefit from the invention grows. Breadth is counted by the sentients who actually benefit, not by the number of licensees.
+  - The share of the gain must not fall so fast that the invention's total reward shrinks as its use widens.
+  - Where a fee is charged, it may not fall below 1% of the verified gain except at the voluntary request of the inventor (who may always set a lower fee or waive it). This floor does not require a fee where **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) or an adoption document calls for prizes, pooled access, public buyout, or open access instead.
 - **Prohibited fee bases:** The fee must not be based on market power, scarcity, switching costs, or what a user could be pressured to pay.
 - **Publication, equal terms, and challenge:** The fee schedule, including the time estimate and wage rate used, must be published, the same for all users in comparable circumstances, and open to challenge.
 - **Always-open uses protected:** A fee may not be set so as to price out the always-open uses under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).

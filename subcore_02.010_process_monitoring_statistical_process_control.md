@@ -106,11 +106,11 @@ Dangers too severe for an average alone are handled this way:
 
 #### 3.3 Environmental Stress
 
-*In plain terms: many small loads on nature add up to a large one. Each process counts its own share of that load, so a small source stays small and a large source cannot hide in the crowd.*
+*In plain terms: many small loads on nature add up to a large one. Each process counts the part it adds, so a small source stays small and a large source cannot hide in the crowd.*
 
-[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its share:
+[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share):
 
-- **Finding the share:**
+- **Finding the Environmental Stress Share:**
   - **For each pressure:** multiply the amount the process adds per year by the LEQU that each unit can be expected to cost others over its whole effect
   - **All pressures together:** add the results across every pressure the process puts on living systems, counting the same harm only once
   - **Where it lands:** a load on an ecosystem that is already stressed counts at the higher cost it has there
@@ -118,10 +118,10 @@ Dangers too severe for an average alone are handled this way:
 - **Products count too:**
   - **What is added:** whoever extracts, makes, or imports a product also counts what it releases or uses up in ordinary use and disposal, such as the gases from a fuel when it is burned
   - **Who does not add it:** a seller that only passes the product on counts its own operations, not the product's use
-  - **Counted once in the total:** the user counts the same release in its own share. Shares only place each system in a system class, so both may count it, while the total that limits are set on counts it once
-- **What the share means:**
-  - **No excuse in being one of many:** the share counts in full, whether or not stopping this one source would change the outcome
-  - **Not the whole catastrophe:** the share takes the place of the worst-outcome rule in [§3.2 Severe Dangers](#32-severe-dangers), unless the process's own amount could by itself bring about the outcome or cross a tipping point
+  - **Counted once in the total:** the user counts the same release in its own Environmental Stress Share. These figures only place each system in a system class, so both may count it, while the total that limits are set on counts it once
+- **What the figure means:**
+  - **No excuse in being one of many:** the Environmental Stress Share counts in full, whether or not stopping this one source would change the outcome
+  - **Not the whole catastrophe:** the Environmental Stress Share takes the place of the worst-outcome rule in [§3.2 Severe Dangers](#32-severe-dangers), unless the process's own amount could by itself bring about the outcome or cross a tipping point
 - **The figure per unit:** the Public Risk Office publishes it under [Subcore 7-E §4.2 How It Assesses Risk](subcore_07.050_public_risk_office.md#42-how-it-assesses-risk). Until it does, the Operating Party uses the best published independent estimate and says which.
 
 The same method applies to any other danger that builds up from many sources.

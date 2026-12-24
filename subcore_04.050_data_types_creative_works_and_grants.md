@@ -270,7 +270,7 @@ Information **about** the work (Type I for personal information and Type H for n
 
 **Blended works** — contributions cannot practically be separated; for example, a document written jointly line by line, a joint recording, or a jointly made image:
 - every contributor may keep and export a **full copy** for their own use, within the release scope already set;
-- **widening** the release scope — including public release as **Type W** — requires the direction of each contributor whose share is material, unless the contributors agreed otherwise in advance;
+- **widening** the release scope — including public release as **Type W** — requires the direction of each contributor whose share of the work is material, unless the contributors agreed otherwise in advance;
 - no single contributor may **destroy** the whole; and
 - a contributor who wants out may remove their attribution, block further widening, and remove their contribution where it can be removed.
 
@@ -287,7 +287,7 @@ Before a blended work is released as **Type W**, its contributors must choose, a
 - **Joint takedown** — the work stays public unless the contributors agree to take it down. Any contributor may still remove their attribution and, where possible, their contribution.
 - **Individual takedown** — any contributor may take the work down from public view, returning it to **Type Y**.
 
-The system must present both options on equal terms, without defaults, bundling, or pressure. If a blended work was published without a recorded choice, **joint takedown** applies, and any contributor may still remove their attribution and, where possible, their contribution. Deletion of a blended work in full requires the agreement of every contributor whose share is material.
+The system must present both options on equal terms, without defaults, bundling, or pressure. If a blended work was published without a recorded choice, **joint takedown** applies, and any contributor may still remove their attribution and, where possible, their contribution. Deletion of a blended work in full requires the agreement of every contributor whose share of the work is material.
 
 
 #### 5.3 Permanent Contributions to Collective Projects
@@ -321,7 +321,7 @@ Extenuating-circumstance deletion must **not** be used to destroy evidence of ha
 
 These rules cover contributors who cannot act and contributors who disagree:
 - Where a contributor whose direction is required cannot be reached, the work's release scope may be **narrowed** but not **widened**.
-- A deceased contributor's share is handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
+- A deceased contributor's share of the work is handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
 - While contributors dispute a release, takedown, or deletion, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm. Disputes must have an accessible, timely path to resolution under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 - Every contributor keeps their **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), and may ask to have it removed.
 
@@ -511,7 +511,7 @@ A commercial grant may cover only **works** that are **Type Y** or **Type W** wh
   - an institution, system, or other non-sentient party is never the **creator** of a work. Where employees, contractors, or members make a work, they are its creators, and the institution holds commercial rights in it only through **Type U** or **Type T**;
   - rights a system needs only to host, store, display, or deliver a work at the creator's request are **not** a commercial grant. They are service use under [§3](#3-type-y-yours) (*Type Y: Yours*), and a system may not enlarge them into a grant; and
 - **Multiple contributors:**
-  - in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share is material, unless they agreed otherwise in advance ([§5](#5-shared-works) (*Shared Works*)).
+  - in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share of the work is material, unless they agreed otherwise in advance ([§5](#5-shared-works) (*Shared Works*)).
 
 
 #### 8.2 Making a Grant
