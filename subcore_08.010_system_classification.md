@@ -52,8 +52,8 @@ Subcore 8-A is the constitutional owner of **system classification**:
 **Subcore scope:** This Subcore covers:
 
 - **Classifying a system:**
-  - [§3 How to Classify a System](#3-how-to-classify-a-system) sets the steps, system boundaries, the core dimensions (risk, impact, dependency, and aggregate effects), the highest-applicable real-world rule, survival timeframes, operational criticality, and temporal and adversarial dynamics;
-  - [§4 System Impact Classifications](#4-system-impact-classifications) sets the risk line, which is the first test, and compares the five impact classes and the boundaries between them;
+  - [§3 How to Classify a System](#3-how-to-classify-a-system) sets the steps, system boundaries, the core dimensions (risk, impact, dependency, and aggregate effects), survival timeframes, operational criticality, and temporal and adversarial dynamics;
+  - [§4 System Impact Classifications](#4-system-impact-classifications) sets the highest-applicable rule and the risk line, which is the first test, and compares the five impact classes and the boundaries between them;
   - [§5 Class A](#5-class-a-survival-critical-foundational-and-irreplaceable-systems) through [§9 Class P](#9-class-p-personal-private-use-isolated-and-experimental-systems) state the full rules for **Class A**, **Class B**, **Class C**, **Class L**, and **Class P**;
   - [§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
 - **Duties, reclassification, and domains:**
@@ -124,7 +124,7 @@ Classify a system in this order:
 2. **Find the system class:**
    - **Test risk first:** the yearly LEQU at risk sets the lowest system class the system can have ([§4.1 Risk Line](#41-risk-line)).
    - **Apply the other tests:** start with Class A ([§5.1 Eligibility Threshold](#51-eligibility-threshold)) and work down to Class P ([§9.1 Eligibility Threshold](#91-eligibility-threshold)). They can raise the system class and never lower it below the risk result.
-   - **Take the highest that applies:** where more than one system class could fit, the highest applicable one governs ([§3.2 Classification Dimensions](#32-classification-dimensions)).
+   - **Take the highest that applies:** where more than one system class could fit, the highest applicable one governs ([§4 System Impact Classifications](#4-system-impact-classifications)).
    - **Where it is uncertain:** govern at the highest plausible system class until it is resolved ([CS-8.305 §1.2 Classification and Existential Risk](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk)).
 3. **Record both findings:** the impact class and the dependency type ([§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap)).
 
@@ -142,7 +142,7 @@ Set the system's boundary as follows:
 <a id="32-classification-dimensions"></a>
 #### 3.2 Classification Dimensions
 
-*In plain terms: rate the system on risk, impact, and dependency together, as it actually runs — including dependency chains, interactions, and scale effects — not one dial at a time. When more than one system class could fit, the highest one wins.*
+*In plain terms: rate the system on risk, impact, and dependency together, as it actually runs — including dependency chains, interactions, and scale effects — not one dial at a time.*
 
 Classify every material-impact system on these together, under real-world and foreseeable operation and not a best-case lab picture:
 
@@ -170,10 +170,6 @@ Reach the finding this way:
   - [§3.5 Temporal and Systemic Effects](#35-temporal-and-systemic-effects), such as a threshold effect
   - [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics)
 - **Reclassify** under [§12 Reclassification](#12-reclassification) when conditions change later
-- **Use the highest applicable classification** where credible risk touches any of these:
-  - **survival-critical** systems
-  - **foundational** infrastructure
-  - **large-scale** sentient wellbeing
 
 #### 3.3 Survival Timeframes
 
@@ -236,7 +232,13 @@ Risk assessment must include the following where they materially alter risk, imp
 
 *In plain terms: the letters here name impact classes — how severe and structural a system's effects are. When more than one impact class could fit, the highest applicable impact class governs. Compare the system classes here, then read the section for the one that fits.*
 
-These system class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties. Letter order in this catalog is for reading clarity; **highest applicable** classification governs under [§3.2 Classification Dimensions](#32-classification-dimensions).
+These system class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties.
+
+Letter order in this catalog is for reading clarity; the **highest applicable** classification governs. Use the highest applicable classification where credible risk touches any of these:
+
+- **survival-critical** systems
+- **foundational** infrastructure
+- **large-scale** sentient wellbeing
 
 Impact-class findings apply the Chapter Three meanings of:
 

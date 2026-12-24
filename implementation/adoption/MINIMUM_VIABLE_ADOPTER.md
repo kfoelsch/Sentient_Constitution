@@ -84,7 +84,7 @@ This page does **not**:
 | **B** | Critical, high-dependency, systemically significant | Dependents cannot keep core function without it; survival not immediately lost |
 | **A** | Survival-critical, foundational, irreplaceable | Failure within survival-relevant time with no viable substitute → loss of survival conditions |
 
-Highest applicable class governs ([Subcore 8-A §3.2](../../subcore_08.010_system_classification.md#32-classification-dimensions)). A forty-person lab running a widely used model is not Class P because the crew is small.
+Highest applicable class governs ([Subcore 8-A §4](../../subcore_08.010_system_classification.md#4-system-impact-classifications)). A forty-person lab running a widely used model is not Class P because the crew is small.
 
 **Check before you pick P.** Answer the nine questions in [Domain-Specific Materiality](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) for everything the Operating Party does as an Operating Party: survival and essential access; safety; authority over others; livelihood and economic terms; custody; information and truth; dependence and exit; ecology; systemic and irreversible effects. One yes puts the Operating Party at Class L or higher, whatever *N* is, and it must publish a System Charter or Institutional Charter. Nine nos, each with a short written reason, leave it at Class P however many members it has: a quilting circle that gives quilts to refugees is the pattern. This page does not decide the question; the Chapter Three entry does.
 
