@@ -65,6 +65,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-H: Anti-Constitutional Use of Property and Resources](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) | 19/19 | drafted_unreviewed |
 | [Article II-E: Data Handling and Network Dependency](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) | 19/19 | drafted_unreviewed |
+| [Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) | 19/19 | drafted_unreviewed |
+| [Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -188,8 +190,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) | 0/19 | needs_comparison |
 | [Article XXXII: Constitutional Evolution and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) | 0/19 | needs_comparison |
 | [Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) | 0/19 | needs_comparison |
-| [Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) | 0/19 | needs_comparison |
-| [Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
 

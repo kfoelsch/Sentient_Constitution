@@ -10409,65 +10409,217 @@
       "source_anchor": "#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
       "source_section_sha256": "5170d46c796f443cfa954849ff47d8c87d21a1960165035fbaf3c95dc7e632e3",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/ar.md",
+          "draft_sha256": "d1c3048279395986117470cb5c4101ca670ecfc4d7d345922bace3d106160716"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/bn.md",
+          "draft_sha256": "1acf6966b09cd87da112efd69eac19bd3e5464f253da01b1a4b662412b731035"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/es.md",
+          "draft_sha256": "65adb4eaca4f353118eb02669b2e5f2b681b6a7eba47faabefc0c7bbb6a6f475"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/fa.md",
+          "draft_sha256": "02a08b646d5c763676cfef5499e6eaddf19c59587df127a70bd0e0ec2ce35e34"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/fr.md",
+          "draft_sha256": "12f92a5059b2712711768a59e13cd552986f779fab68b762c5c737d26a53104b"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/hi.md",
+          "draft_sha256": "5fce2c8744e47336b5a82aa77db035044637261890f1908585380dfc6b5bb7d2"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/id.md",
+          "draft_sha256": "4f123267d14fe13e020e102376bb75a0d739d865aba9ea37ae2ae931aae09416"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/ja.md",
+          "draft_sha256": "90dab124167a7be9c18b86e0b0bfafc5111842b197db35a935ef634601a617bf"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/ko.md",
+          "draft_sha256": "2a9881d8bb4e98b7d67bb3bd239f816e267b57d775f80321d01ee720c18c05e5"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/mr.md",
+          "draft_sha256": "e1494a316fc1b4454dd3e2a11bde400ed5085f3d8684cd9535d95a1a38f1e89c"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/pt.md",
+          "draft_sha256": "60e77ab99553b070c42830fe3b910cea8b4b3dbe6c8506d5fba2fafb32dc3ce4"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/ru.md",
+          "draft_sha256": "7af52cc81faccc104ffa136b2a81282c5ac10dc0e2a53da432793fc5578a3258"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/ta.md",
+          "draft_sha256": "78170c26d675af94a02f5db148bdc3eb1ee4ce95946bf50e3e71ec3d1171163d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/te.md",
+          "draft_sha256": "ad7f6d6a396c835d4f69b9598a70c0a346b3221efef0c33ba40d234e8121d43d"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/th.md",
+          "draft_sha256": "b1a5739ace4958f587c57802af3639b4c9f3ea90d9108674e25d897680e1da38"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/tr.md",
+          "draft_sha256": "2505527d6cb8f415a600a53762e5b84f8de37a24832a2ec1bdfeb47825386d64"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/ur.md",
+          "draft_sha256": "dac2ad3e5809971385f120b6aa6ca03086fe18d1b46352a2916de2b7d59dc666"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/vi.md",
+          "draft_sha256": "aeda63b45a06051bfc1af7f9825845357d9776213992496c4fb2fe5f942eef99"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/zh.md",
+          "draft_sha256": "85ea6e5f89c33c0befbc8991bf494a2f289271602e6a5c13cfc42e41a2825fc2"
+        }
+      }
     },
     "article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability": {
       "source_file": "core_04.060_rights_part_g.md",
       "source_title": "Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability",
       "source_anchor": "#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
-      "source_section_sha256": "cef9d05f71976f9f293af75d9ce0e33aba223c80d561896727e0d448fc55ba33",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "source_section_sha256": "3fc3c05525d222cd93772a62ce1efc4746f8ede9bfc0382161df064f4fda70ab",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/ar.md",
+          "draft_sha256": "e823a43861a76879cf6e3a204c0ca25daf726dc0ac73f5caa8bed1da6221faf1"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/bn.md",
+          "draft_sha256": "46d50620c9361f9518a850338d43695cd85ec822d74fd18ffbf93ac79541d953"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/es.md",
+          "draft_sha256": "c03f54afa34f56865cfda671f6073490a95277bd1702a417b40bc3655817c02b"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/fa.md",
+          "draft_sha256": "b17bed425e0e7d537302896bbffb257efaba94cafa1982b70c71a89d7c437cf3"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/fr.md",
+          "draft_sha256": "ce5314d3e7ada404bf25b380f2e07808a2bf7604e6cd1cb1ff465bc6f6d5318a"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/hi.md",
+          "draft_sha256": "97befda35f1955f02f77d6f34bd186aa03d7e0fcbb650a4dabcd9534b35523c5"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/id.md",
+          "draft_sha256": "28c25754b1e5af78af22d93f3618501446fdd3d74e087e6ed8af6476622836d9"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/ja.md",
+          "draft_sha256": "80a0b86a1c965b3f5c2a1df218de4fd63c9683e77fe16efd75dd486b0f01a55b"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/ko.md",
+          "draft_sha256": "26588b06797952d428813a70f7cdf83c0972074a83ff948bf790da39c2c10537"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/mr.md",
+          "draft_sha256": "4b038d1daffaa0944edccd1a350179dd160bacdb4ecd7f4d7364d90a0f38575a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/pt.md",
+          "draft_sha256": "4a0256810617160afd91612a487f664e3abe4b7c20bf9e81ab0ec3a8adcc09fe"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/ru.md",
+          "draft_sha256": "9efa775a9a033afadb87606c56a0c9cdeacf29acf6f9a5a16c3635fb6b6f9d24"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/ta.md",
+          "draft_sha256": "b2bf2f1e8e0e8e91b17774b4763fc3e794f5a3b12cc66db89a581f8863fe1d04"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/te.md",
+          "draft_sha256": "80366d96b07faa78214541672621a6c9cc87727091078a4c8af2a42fd6593841"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/th.md",
+          "draft_sha256": "14930f3f8bcb97cbc3f91b97b86b3b308fd7063e8da6bd4dc8b3689c19afa158"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/tr.md",
+          "draft_sha256": "9af396db0e11c6e373caad4d36c2b7383adadaebe282fda5d917d4951ae565c3"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/ur.md",
+          "draft_sha256": "dc452b6faadee7a184784be5ca6ddb93483e73d90191c97704872df6b187f937"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/vi.md",
+          "draft_sha256": "db410a58faade2b1dd957000c8c884b5c29a18e217d0572cb64b9cafcc0f5bf4"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/zh.md",
+          "draft_sha256": "8dc30acefef49113bbd00aa70089a1c04dd8564c25fdae9181e1c814151ece3c"
+        }
+      }
     },
     "article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives": {
       "source_file": "core_04.060_rights_part_g.md",
