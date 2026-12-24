@@ -310,7 +310,7 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 
 This section only decides which system class fits. These later tables say what comes next for each system class, from Class A to Class P:
 
-- [§6.2 Correlation with Impact Classes](#62-correlation-with-impact-classes): the dependency type that often goes with each system class
+- [§6 Dependency Types (Dep-A–P)](#6-dependency-types-dep-ap): the second finding to record beside the system class
 - [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity): the duties an Operating Party must meet for a system in each system class, and how strict they are
 - [§8.1 Reclassification Edges](#81-reclassification-edges): what moves a system from one system class to another
 
@@ -514,54 +514,23 @@ An ordinary community group stays Class P as long as what it does stays below ev
 
 <br>
 
-*In plain terms: separately record how hard it is to replace the system — Absolute, Operational, Coordination, Limited, or none meaningful — using Dep-A through Dep-P so the dependency axis stays distinct from impact Class A–P, even when the letter bands match.*
+*In plain terms: the system class says how high a system's stakes are. The dependency type says how much others rely on it and how hard it is to replace. Write down both.*
 
-**Dual-axis rule:** **Impact classes** use **Class A–P**. **Dependency types** use **Dep-A–P** (same letter band, `Dep-` prefix). This section owns **dependency types** (reliance categories). **[Subcore 8-A §§4–9](#4-finding-the-system-class)** owns **impact classes** (Survival-critical through Personal/private). A [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state **both** the applicable **dependency type(s)** and the **impact class**. Matching letter bands **correlate often** but **do not** collapse the axes into one finding.
+Every system gets one or more of these dependency types:
 
-**Dependency, interaction, and boundary classification overview:** System classification reflects combined risk, impact, and dependency. **Dependency classification** describes structure and strength of reliance, and must account for the following when they materially alter reliance:
+| Dependency type | How others rely on it | Can they replace it? |
+|-----------------|-----------------------|----------------------|
+| <a id="dep-a-absolute-dependency"></a>**Dep-A — Absolute dependency** | Losing it takes away survival conditions immediately or almost immediately | No: there is no viable fallback, redundancy, or substitution within **survival-relevant** timeframes |
+| <a id="dep-b-operational-dependency"></a>**Dep-B — Operational dependency** | They need it to function **normally** | Yes, within survival-relevant timeframes |
+| <a id="dep-c-coordination-dependency"></a>**Dep-C — Coordination dependency** | It materially shapes coordination, interaction, or outcomes across participants or systems | They can keep their core function without it |
+| <a id="dep-l-limited-dependency"></a>**Dep-L — Limited dependency** | They rely on it only in **bounded** contexts | Yes, with reasonable time and effort and no systemic impact |
+| <a id="dep-p-no-meaningful-external-dependency"></a>**Dep-P — No meaningful external dependency** | No one relies on it beyond a private unit or voluntary participants | No replacement is needed |
 
-- **How dependence spreads:**
-  - dependency **chains**
-  - **interaction** and **emergent** effects (reflect **combined** effects; **highest applicable** classification governs)
-  - **aggregation**
-- **Replacement and attack:**
-  - **substitutability**
-  - **adversarial** dynamics, including **intentional manipulation**, **coordinated attack**, and **strategic degradation** when they materially alter behavior or risk
+Find and record the dependency type this way:
 
-All system classifications must:
-
-- **explicitly identify** applicable **dependency type(s)**
-- align with the **highest level** present under **normal, degraded, and adversarial** conditions
-
-**Resilience** requirements scale with classification so systems maintain acceptable function under stress, degradation, and partial failure proportional to risk, impact, and dependency.
-
-<a id="61-dependency-types-standardized-reliance-categories"></a>
-#### 6.1 Dependency Types (Standardized Reliance Categories)
-
-Standardized reliance categories:
-
-- **Required dependencies:**
-  - <a id="41-class-a-absolute-dependency"></a><a id="41-dep-a-absolute-dependency"></a>**Dep-A — Absolute dependency** — no viable fallback, redundancy, or substitution within **survival-relevant** timeframes; loss of continuity yields immediate or near-immediate loss of survival conditions
-  - <a id="42-class-b-operational-dependency"></a><a id="42-dep-b-operational-dependency"></a>**Dep-B — Operational dependency** — required for **normal** functioning of dependents; fallback, redundancy, or substitution exists within survival-relevant timeframes
-- **Lighter dependencies:**
-  - <a id="43-class-c-coordination-dependency"></a><a id="43-dep-c-coordination-dependency"></a>**Dep-C — Coordination dependency** — materially shapes coordination, interaction, or outcomes across participants or systems, but is **not** required for core functional operation
-  - <a id="44-class-l-limited-dependency"></a><a id="44-dep-l-limited-dependency"></a>**Dep-L — Limited dependency** — confined to **bounded** contexts; replaceable within reasonable time and effort without systemic impact
-  - **Dep-P — No meaningful external dependency** — contained within a private unit or among voluntary participants; no reliance beyond that boundary
-
-<a id="62-correlation-with-impact-classes"></a>
-#### 6.2 Correlation with Impact Classes
-
-Dependency type often matches the impact-class letter — but it is a separate finding:
-
-| Impact class | Often coincides with | Reminder |
-|--------------|----------------------|----------|
-| Class A | [Dep-A — Absolute dependency](#41-dep-a-absolute-dependency) | Same letter does **not** mean they are the same finding — record **both** |
-| Class B | [Dep-B — Operational dependency](#42-dep-b-operational-dependency) | Class B asks how severe the effects are; Dep-B asks whether others need it for normal operation with substitutes still available in time |
-| Class C | [Dep-C — Coordination dependency](#43-dep-c-coordination-dependency) | Class C asks about wide effects or coordination influence without being required for Class A/B function; Dep-C asks whether others rely on it to coordinate while still able to operate without it |
-| Class L | [Dep-L — Limited dependency](#44-dep-l-limited-dependency) | Same letter does **not** mean they are the same finding — record **both** |
-| Class P | [Dep-P — No meaningful external dependency](#61-dependency-types-standardized-reliance-categories) | Same letter does **not** mean they are the same finding — record **both** |
-
-A matching letter is never enough by itself. Record **both** the impact class and the dependency type(s).
+- **Use the strongest reliance found:** look at normal, degraded, and adversarial conditions. Include reliance that runs through dependency chains, comes from systems acting together, or adds up across many systems.
+- **Record it beside the system class:** the [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state both. The letters often match, but one finding never stands in for the other. For example, a very large manufacturer can be Class A by its risk alone while its buyers rely on it only at Dep-L.
+- **Where it is used:** the dependency type helps decide who is a Critical System Steward ([§10 Classification as Steward](#10-classification-as-steward)) and whether a component may be held to lighter duties ([CS-8.305 §7 Classification Governance, Disclosure, and Challenge](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).
 
 <a id="7-duties-for-each-system-class"></a>
 ### 7. Duties for Each System Class
@@ -812,7 +781,7 @@ The tests use the affected system's [System Classification Record](definitions/s
 An organization is a **Critical System Steward** if any of these is true:
 
 - **It stewards a Class A or Class B system:** to steward a system means to operate, govern, recover, or hold material authority over it.
-- **It stewards a Dep-A or Dep-B dependency of a Class A or Class B system:** that includes a concentrated component, an infrastructure layer, or a restoration route those systems cannot run, recover, or be governed without. See [Dep-A](#41-dep-a-absolute-dependency) and [Dep-B](#42-dep-b-operational-dependency).
+- **It stewards a Dep-A or Dep-B dependency of a Class A or Class B system:** that includes a concentrated component, an infrastructure layer, or a restoration route those systems cannot run, recover, or be governed without. See [Dep-A](#dep-a-absolute-dependency) and [Dep-B](#dep-b-operational-dependency).
 - **It stewards a Class C system or dependency and meets at least one relationship indicator below:** this is the "gated Class C" case.
   - **Chokepoints:** it usually means the organization is a chokepoint, for Class A or Class B dependents, or for Class C coordination that sentients cannot practically replace within the required time.
   - **Comparable harm:** it also applies where the organization's failure or withdrawal would hurt dependents about as much as a Class B failure, so that they could not keep core function even in degraded modes.
@@ -830,7 +799,7 @@ Other rules that follow from this:
 - It is a chokepoint in intervention, override, or restoration routes that cannot be bypassed within the required time.
 - Its failure would create system-level risk comparable to a partial failure of the affected class.
 
-**Not every vendor.** A [Dep-L](#44-dep-l-limited-dependency) or [Dep-P](#61-dependency-types-standardized-reliance-categories) supplier, or any other bounded, replaceable contributor, does not become a steward just because it appears in an A/B dependency chain.
+**Not every vendor.** A [Dep-L](#dep-l-limited-dependency) or [Dep-P](#dep-p-no-meaningful-external-dependency) supplier, or any other bounded, replaceable contributor, does not become a steward just because it appears in an A/B dependency chain.
 
 ### 11. Stewardship Criticality Levels
 

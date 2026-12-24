@@ -1745,9 +1745,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2251:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2251_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2251_ARCHIVED_2026-12-24.md) (base commit `dde06f2c5`). Entries retain their original wording.
-
-**Two thousand two hundred and fifty-second move (Remove redundant Chapter Three ownership lines in Subcore 8-A §3.1, custodian, asked in session, 2026-12-23, wording only).** Removed the two redundant sentences (`**Chapter Three** owns the meanings corpus-wide. **This Subcore** owns how classification uses those meanings.`) from [Subcore 8-A](subcore_08.010_system_classification.md) `§3.1` (*Classification dimensions*) (already stated in §1 **Role**), linked the remaining Chapter Three reference, shrunk `tools/architecture/baselines/chapter_cite_name.json` by 2 entries, and refreshed AI corpus indexes. No rule changed.
+**Historical moves 2217–2252:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2252_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2252_ARCHIVED_2026-12-24.md) (base commit `b96c55f06`). Entries retain their original wording.
 
 **Two thousand two hundred and fifty-third move (Define concentration monitoring locally in Subcore 8-A §4.1, custodian, asked in session, 2026-12-23, clarification).** Defined **concentration monitoring** locally at the start of [Subcore 8-A](subcore_08.010_system_classification.md) `§4.1` (*Concentration thresholds and mitigation triggers*), linked it to [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) (`Def.A-S5.2`) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable), added those links and **CJS-3.125 §11.1** to §4 Trace, replaced `class-scaled` with `system-class-scaled` (shrinking `tools/architecture/baselines/system_class_term.json` by 1 entry), and refreshed AI corpus indexes. No rule changed.
 
@@ -1878,5 +1876,14 @@ Whether a maker or seller also counts what its products release in use is left o
 **Two thousand three hundredth move (Put the Class P community-activity rules in everyday words, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §5.6 Class P Ordinary Community Activity](subcore_08.010_system_classification.md#56-class-p-ordinary-community-activity), the first two paragraphs now say in plain language when a community group stays Class P, that size only prompts a check, and how the group shows its system class if challenged. No rule changed.
 
 **Two thousand three hundred and first move (Remove a repeated statement from Subcore 8-A §5.6, custodian, asked in session, 2026-12-24, wording only).** The closing paragraph of [Subcore 8-A §5.6 Class P Ordinary Community Activity](subcore_08.010_system_classification.md#56-class-p-ordinary-community-activity) said that every Constitutional Constraint binds Class P in full and that only process is lighter. That stays in the opening of §5.5, in the opening and the *Core duty* row of §7.1, and, for charters, in Chapter Five §3, so it was removed here. No rule changed.
+
+**Two thousand three hundred and second move (Simplify Subcore 8-A §6 to one table, custodian, asked in session, 2026-12-24, wording only).** The custodian asked whether [Subcore 8-A §6 Dependency Types](subcore_08.010_system_classification.md#6-dependency-types-dep-ap) could be simpler. It is now one table of the five dependency types and three rules:
+
+- **Merged:** §6.1 and §6.2 are gone as subsections. The five definitions are rows of the table, and the reminder to record both findings, stated seven times before, is stated once with an example.
+- **Removed as repeats:** the classification overview (§3.2 and §3.6 state it) and the resilience sentence (§7.3 states it).
+- **Added:** a pointer to the two places that use the dependency type, §10 and CS-8.305.
+- **Anchors:** the numbered anchors of the five types were replaced, and links were updated.
+
+No definition or rule changed.
 
 **Next file:** [README.md](README.md)
