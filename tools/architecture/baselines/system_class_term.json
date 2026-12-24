@@ -87,10 +87,6 @@
       "snippet": "- Its failure would create system-level risk comparable to a partial failure of the affected class."
     },
     {
-      "key": "subcore_08.010_system_classification.md::f4db838936e5",
-      "snippet": "If every system carried the full weight of every duty, small and private systems could not exist, and the burden would push work toward those best able to evade"
-    },
-    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::603f703550a2",
       "snippet": "  - classifying the system by class, which sets how deep the evaluation goes and how often it is repeated (**section 3**);"
     },
