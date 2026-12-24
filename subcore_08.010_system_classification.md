@@ -436,13 +436,12 @@ Class L systems typically provide modest local goods, building work, services, c
 - **What it is not:**
   - are **not operational prerequisites** for critical infrastructure, essential services, large-scale coordination, or societal stability
   - involve participants who can **opt out, disengage, or transition** without disproportionate harm or loss
-- **Bounds and growth:**
-  - **“Bounded”** covers:
-    - **immediate scope**
-    - **cumulative** scale and dependency intensity over time
-  - **Re-evaluation triggers:**
-    - incremental expansion in reliance, user base, or functional necessity that makes disengagement **materially difficult** requires **re-evaluation**
-    - sufficient scale for **cumulative or systemic** effects requires **reclassification**
+- **Staying bounded:** effects count as bounded only if they pass both checks:
+  - **Now:** they reach a limited area and a limited number of sentients
+  - **Over time:** they stay limited as they add up, and as more sentients come to depend on the system
+- **When it grows:**
+  - **Evaluate it again:** when growth in its users, or in how much they rely on or need it, makes leaving **materially difficult**
+  - **Reclassify it:** when it becomes large enough for its effects to be **cumulative or systemic**
 
 **Class L classification reminders:** **Local or regional scope alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance**, or material effects that reach many communities → evaluate as **Class C**.
 

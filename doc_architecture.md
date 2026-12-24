@@ -1745,9 +1745,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2248:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2248_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2248_ARCHIVED_2026-12-24.md) (base commit `2276793c2`). Entries retain their original wording.
-
-**Two thousand two hundred and forty-ninth move (Refresh Chapter Four translation coverage, custodian, asked in session, 2026-12-23, translation drafts only).** Replaced the stale 19-locale [Article VI-B](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-vi-b-sentience-status-adjudication-floor/ar.md) set with complete, AI-assisted, unreviewed drafts from the current source revision, including the current Article VIII-E reference. Updated the stale tracker section hash to match the current source extraction. All 37 source href targets are retained. Other stale sections remain `refresh_needed`; prior drafts do not count as current. Drafts remain in `project/translation_drafts/`; published translation files were not synchronized. No rule changed. Committed.
+**Historical moves 2217–2249:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2249_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2249_ARCHIVED_2026-12-24.md) (base commit `ef0456beb`). Entries retain their original wording.
 
 **Two thousand two hundred and fiftieth move (Refresh Chapter Four translation coverage, custodian, asked in session, 2026-12-23, translation drafts only).** Replaced the stale 19-locale [Article XXIV-D](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-d-open-formats-and-standards/ar.md) set with complete, AI-assisted, unreviewed drafts from the current source revision. All 29 source href occurrences, including repeated definition and data links, are retained across all locales. The tracker records current source file and section hashes. Other stale sections remain `refresh_needed`; prior drafts do not count as current. Drafts remain in `project/translation_drafts/`; published translation files were not synchronized. No rule changed. Committed.
 
@@ -1878,5 +1876,7 @@ Whether a maker or seller also counts what its products release in use is left o
 - **Coordination and systemic risk:** the same tests, with the repeated role description folded into one sentence.
 - **Reliance:** restores the rule, dropped by mistake in move 2297, that reliance is judged at the participant, organization, or coordination level and not as an operational prerequisite.
 - **Wide effects:** new guidance. Judge where the effects land, count sites under common control together, and do not require coordination or a lack of other sellers.
+
+**Two thousand two hundred and ninety-ninth move (Clarify what "bounded" means for Class L, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §5.4](subcore_08.010_system_classification.md#54-class-l-local-limited-impact-and-non-critical-systems), "Bounded covers immediate scope" and "cumulative scale and dependency intensity over time" now read as two checks, one for now and one over time. The triggers for evaluating a growing system again are in their own entry, reworded. No test changed.
 
 **Next file:** [README.md](README.md)
