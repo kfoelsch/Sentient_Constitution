@@ -245,10 +245,10 @@ This section takes the risk, impact, and dependency assessed under [§3 How to C
 <a id="risk-line"></a>
 A System's system class is at least the system class its **yearly LEQU at risk** reaches below, measured under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) across all its processes, using the bands of the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes):
 
-- **At least Class A:** slot 8 or higher (at least 5 LEQU per year);
-- **At least Class B:** slot 6 or higher (at least 1/5 LEQU per year, about 16 years of an 80-year life);
-- **At least Class C:** slot 5 or higher (at least 1/25 LEQU per year, about 3.2 years of an 80-year life); and
-- **At least Class L:** slot 3 or higher (at least 1/625 LEQU per year, about 47 days of an 80-year life).
+- **At least Class A:** slot 9 (at least 25 LEQU per year, or 25 full 80-year lives);
+- **At least Class B:** slot 8 or higher (at least 5 LEQU per year, or five full lives);
+- **At least Class C:** slot 7 or higher (at least 1 LEQU per year, or one full life); and
+- **At least Class L:** slot 6 or higher (at least 1/5 LEQU per year, or 16 years of an 80-year life).
 
 The risk line sets the lowest system class a System can have. The other tests for each system class can raise it from there and never lower it. A low result here never lowers a system class that another test sets, and staying below it never releases a System from any Constitutional Constraint. Risk that **Subcore 2-A §3** (*Measuring a Process's Risk*) does not count, such as risk a sentient accepts for themselves alone, does not count here.
 
@@ -260,11 +260,11 @@ This table summarizes the tests by dimension. The full tests in the section for 
 
 | System class | Risk | Impact | Dependency |
 |--------------|------|--------|------------|
-| **Class A** | At least 5 LEQU per year, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
-| **Class B** | At least 1/5 LEQU per year | Failure stops dependents' core function, but does not by itself cause immediate loss of survival conditions (counts only together with the dependency test) | Required for dependents to function normally, though substitution is still possible within survival-relevant timeframes (counts only together with the impact test) |
-| **Class C** | At least 1/25 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
-| **Class L** | At least 1/625 LEQU per year | Material effects beyond a private unit, but local and containable | Meaningful outside reliance, but limited and replaceable |
-| **Class P** (all three must hold) | Below 1/625 LEQU per year | Effects stay private, or below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | No meaningful outside reliance |
+| **Class A** | At least 25 LEQU per year, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
+| **Class B** | At least 5 LEQU per year | Failure stops dependents' core function, but does not by itself cause immediate loss of survival conditions (counts only together with the dependency test) | Required for dependents to function normally, though substitution is still possible within survival-relevant timeframes (counts only together with the impact test) |
+| **Class C** | At least 1 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
+| **Class L** | At least 1/5 LEQU per year | Material effects beyond a private unit, but local and containable | Meaningful outside reliance, but limited and replaceable |
+| **Class P** (all three must hold) | Below 1/5 LEQU per year | Effects stay private, or below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | No meaningful outside reliance |
 
 <a id="cs-local-systemic-classification-language"></a>
 **Local “systemic” (classification posture):** In this impact-class catalog, **“systemic”** denotes capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) across dependents — not merely large-scale or widespread impact. That posture language is **distinct from** two other things:
