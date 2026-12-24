@@ -2,7 +2,7 @@
   "chapter": 4,
   "chapter_title": "Foundational Rights (current Chapter Four numbering)",
   "edition": "SC-Corpus-2026.11.25",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "draft_root": "project/translation_drafts/2026-12-17/ch04_rights_floor",
   "published_translation_files_touched": false,
   "translation_status": "AI-assisted drafts are unreviewed and remain unsynchronized.",
@@ -5089,6 +5089,224 @@
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/zh.md",
           "draft_sha256": "ca9c2b69f2c702c06f9b038931988836a5cd46fddadae06bcb309b8a53e57cf9"
+        }
+      }
+    },
+    "article-i-c-intergenerational-responsibility": {
+      "source_file": "core_04.000_rights_part_a.md",
+      "source_title": "Article I-C: Intergenerational Responsibility",
+      "source_anchor": "#article-i-c-intergenerational-responsibility",
+      "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
+      "source_section_sha256": "b2e865b7abfd5d7400d9d3216f59a961c2bd3b057509aa7af16fd42341855c92",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ar.md",
+          "draft_sha256": "3c80ebf903d78586a2fccd09c13c1b0ddf22a887934b24582ebe1b00c47946b2"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/bn.md",
+          "draft_sha256": "ce6510e1bb902f176a6a02b565c7b9c4f45aca53ae9fb3a6ce4df8a4b21270e2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/es.md",
+          "draft_sha256": "5de5264e65ff160a9fe61004c9ccd19d6275ce4b22ee2c33e33c879adba68d8b"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/fa.md",
+          "draft_sha256": "ab2cd50bdf9216b127043208ab04d66b723ee1f15f2045d3e88b546fa6d11e77"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/fr.md",
+          "draft_sha256": "da3742a164ae24fa09645004b0b0e4696e2f031bc84460dc62eb3e821d8f5233"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/hi.md",
+          "draft_sha256": "45b32a1d9587ed1a888c3f3ef816e48479eaef46f96399e9a25c0bc4a2b443a7"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/id.md",
+          "draft_sha256": "ad1c763749b604e74658b308c8cb8b88ac07d56d680d0248ae5716307e9efcba"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ja.md",
+          "draft_sha256": "b42f474150efca7b8b6068d7d4b2c924c448e8f51570db8c12cc1c3282a38ea4"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ko.md",
+          "draft_sha256": "bc021f046140e109a7fe4b9dbab83709fe501382b831290e9ce2b8d3fa35f780"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/mr.md",
+          "draft_sha256": "2892b5aaec2d5485e496c881a7ebb38fc60183a4de4f4233951e78f357c2d688"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/pt.md",
+          "draft_sha256": "913c3655f389105cd30dd3e0aa19163ae27a95f492b47bf78db04cd45fc7a369"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ru.md",
+          "draft_sha256": "dc4136d2a1bc77a6e3b1bd5e2e9bbd5d38c0d8bc50341fcd57cab8d907180928"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ta.md",
+          "draft_sha256": "91e34bef2ab4fce519b1af3ec4a0e93f5203c22d406e51a468d2a5e2d594787e"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/te.md",
+          "draft_sha256": "49a8ebd1b93da73ac01191ee7f87e7896abb54ec56a9995de63574db82f46cad"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/th.md",
+          "draft_sha256": "1c53505f125d119041b1ff97f6919ca3d41ad616d3531243a0272c3da4dec9ba"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/tr.md",
+          "draft_sha256": "d94b10eeb7f333df0ad2a65659ab4c2615745c207b3a070935898037246632b1"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ur.md",
+          "draft_sha256": "4453fc5871caf878b71be8f95a21721ccbd47e3dd4b0ce4e8ad2140f19e55661"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/vi.md",
+          "draft_sha256": "7d261246a6ca1f99f98fea8816caad84734ffffc52b794dd18e2451c9923928b"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/zh.md",
+          "draft_sha256": "e87a8664bc0c60e6bf201a5a3d2a4fda9b2ddb62387678ab409de257caa98f46"
+        }
+      }
+    },
+    "article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement": {
+      "source_file": "core_04.060_rights_part_g.md",
+      "source_title": "Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement",
+      "source_anchor": "#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement",
+      "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
+      "source_section_sha256": "798a18634b5c58ff3ad160d72082d8c62cb451a0d6483d2065e4cd644eb61d1b",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ar.md",
+          "draft_sha256": "945880ac2844ad03922cf06a151816b3ea70972b262a8d5510d7c01419389b04"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/bn.md",
+          "draft_sha256": "21afaf1df60e4dc6c543d956affbd4b7c62e8bac9bde0f9816c91b9f23d95782"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/es.md",
+          "draft_sha256": "a88be3be1eafd85f6591cfbf977ce0bf51bacf65d37874a14ab0a9df80ba2372"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/fa.md",
+          "draft_sha256": "730d181dff45041480a8252358cf467dfb8032b8673cb9a1c14c17bc06e129c4"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/fr.md",
+          "draft_sha256": "c432534e1326af487bfbc624478d70c5ff6bdc546beb8d757e4bfd426411232a"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/hi.md",
+          "draft_sha256": "6b9b5e534e2050e6bb6018a086663aa9058e98f987a094bcdb1c44e521ebc4bf"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/id.md",
+          "draft_sha256": "b9641f250097c70b8c1ae33cc1a06bdd49bab37034a267ab7e3811903a9073ea"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ja.md",
+          "draft_sha256": "943ab694eca814a95f205c665e6eb4d1d2b79863eb906d0124afdd6cddc80dc8"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ko.md",
+          "draft_sha256": "3783a2b938b346bef1dc8fea9814971f8b9f56476905794f4b8bd48fd826210b"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/mr.md",
+          "draft_sha256": "fe172f790ffd472222b048f247529a82318abe93d8da2c409c7a325f35b45c14"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/pt.md",
+          "draft_sha256": "6f2fa24e367a587b72b986985bf84460c75939ed44cb6ef34fac5168fb2968ae"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ru.md",
+          "draft_sha256": "858e9242ff76668c329c73ea515ea407d4912da242c1b873a3959c7e2db7cddf"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ta.md",
+          "draft_sha256": "10041943e5e611a6ab0619cab7a8e6252b442663996c056c11b3265b3890acf3"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/te.md",
+          "draft_sha256": "66056ca09d4ed1e0e67f1037f55673e444b0a2cc9f552ace238fe28ef6aa37de"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/th.md",
+          "draft_sha256": "b778bc4fc97e96233d8eff82cc9b95fdf37563a1ec1af7bb8037d0cff084fe70"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/tr.md",
+          "draft_sha256": "058489dc5386eca91d39b95cfa8b3662c7ed6d216f7525cd83257a57ac23b776"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ur.md",
+          "draft_sha256": "d1e98abd1ffa42fab50609e90740bbfa6252b5d8ba7f311f937016b872e9bd8d"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/vi.md",
+          "draft_sha256": "5ca4b08779e0c4fc00320b8d05b2f7fc520ad13057667fa67ae81e82ba3d261d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/zh.md",
+          "draft_sha256": "c8d3424d11e15ee4043d7b3f61887c83ce7cfa4b7cf055337dab3102339623cf"
         }
       }
     }

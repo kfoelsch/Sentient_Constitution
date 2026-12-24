@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20",
+  "timestamp": "2026-12-24",
   "workflow": "CH1_CJS3_PRINCIPLE_ALIGNMENT_CHECK",
   "principles": {
     "Preamble \u00a71": {
@@ -319,17 +319,17 @@
     },
     "16.5": {
       "title": "Duty to Resist",
-      "line": 1264,
+      "line": 1265,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
     "16.6": {
       "title": "Portable Competence",
-      "line": 1356,
+      "line": 1357,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
     "16.7": {
       "title": "Duty to Represent Stakeholder Interests",
-      "line": 1444,
+      "line": 1445,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
     "17": {

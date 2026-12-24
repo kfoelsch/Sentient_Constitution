@@ -51,4 +51,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) | 19/19 | drafted_unreviewed |
 | [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | 19/19 | drafted_unreviewed |
 
+| [Article I-C: Intergenerational Responsibility](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) | 19/19 | drafted_unreviewed |
+| [Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) | 19/19 | drafted_unreviewed |
+
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
