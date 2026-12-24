@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-24T12:06:07+00:00",
+  "generated_at": "2026-12-24T13:31:25+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1921,7 +1921,7 @@
         {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":472,"line_end":533,"anchor":null},
         {"header":"6.1 Dependency Types (Standardized Reliance Categories)","level":4,"line_start":506,"line_end":518,"anchor":"#61-dependency-types-standardized-reliance-categories"},
         {"header":"6.2 Correlation with Impact Classes","level":4,"line_start":519,"line_end":533,"anchor":"#62-correlation-with-impact-classes"},
-        {"header":"7. What Each System Class Owes","level":3,"line_start":534,"line_end":635,"anchor":"#7-what-each-system-class-owes"},
+        {"header":"7. Duties for Each System Class","level":3,"line_start":534,"line_end":635,"anchor":"#7-duties-for-each-system-class"},
         {"header":"7.1 Scaled-Duties Intensity","level":4,"line_start":553,"line_end":571,"anchor":null},
         {"header":"7.2 Informed Participation Floor","level":4,"line_start":572,"line_end":575,"anchor":null},
         {"header":"7.3 Resilience and Continuity","level":4,"line_start":576,"line_end":596,"anchor":null},

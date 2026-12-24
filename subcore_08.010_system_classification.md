@@ -57,7 +57,7 @@ Subcore 8-A is the constitutional owner of **system classification**:
   - [§5 The System Class Tests](#5-the-system-class-tests) states the full test for **Class A**, **Class B**, **Class C**, **Class L**, and **Class P**;
   - [§6 Dependency Types (Dep-A–P)](#6-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
 - **Duties, reclassification, and domains:**
-  - [§7 What Each System Class Owes](#7-what-each-system-class-owes) sets the scaled duties, the informed participation floor, resilience and continuity, concentration monitoring and triggers, and scarce-capacity handling;
+  - [§7 Duties for Each System Class](#7-duties-for-each-system-class) sets the scaled duties, the informed participation floor, resilience and continuity, concentration monitoring and triggers, and scarce-capacity handling;
   - [§8 Reclassification](#8-reclassification) sets what moves a system to a higher system class, when it is reassessed, and how deep the evaluation goes;
   - [§9 Domain Taxonomy and Ordinary Examples](#9-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples;
 - **Stewardship and domain-crossing procedures:**
@@ -208,7 +208,7 @@ Risk assessment must include the following where they materially alter risk, imp
   - [§6](#6-dependency-types-dep-ap) (*Dependency types* — dual axis with this catalog).
 - **Downstream:**
   - **Rules for each system class:** [§5 The System Class Tests](#5-the-system-class-tests).
-  - **What follows from a system class:** [§7 What Each System Class Owes](#7-what-each-system-class-owes); [§8 Reclassification](#8-reclassification).
+  - **What follows from a system class:** [§7 Duties for Each System Class](#7-duties-for-each-system-class); [§8 Reclassification](#8-reclassification).
 - **Read with:**
   - **Definitions:**
     - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
@@ -530,8 +530,8 @@ Dependency type often matches the impact-class letter — but it is a separate f
 
 A matching letter is never enough by itself. Record **both** the impact class and the dependency type(s).
 
-<a id="7-what-each-system-class-owes"></a>
-### 7. What Each System Class Owes
+<a id="7-duties-for-each-system-class"></a>
+### 7. Duties for Each System Class
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
