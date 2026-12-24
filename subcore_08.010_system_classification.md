@@ -320,7 +320,6 @@ Class A systems typically have impacts at societal, environmental, or planetary 
 - **Survival route** (both must hold):
   - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
   - **No viable** fallback, redundancy, or substitution exists within those timeframes
-- **Not Class A when:** the risk result is below Class A, a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else listed below applies → evaluate **B** or below
 
 Besides these routes, Class A takes in the following:
 
@@ -329,6 +328,8 @@ Besides these routes, Class A takes in the following:
   - fail in ways that **result in immediate** loss of sentient life or survival conditions
   - **produce irreversible** loss of survival conditions or critical system integrity within relevant timeframes
 - **Critical-path dependency:** reclassify as Class A where the system **lies on a dependency path** whose failure would cause loss of survival conditions within **sentient survival-relevant timeframes** and has **no viable** fallback, redundancy, or substitution within those timeframes
+
+**Not Class A when:** the risk result is below Class A, a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else listed above applies → evaluate **B** or below
 
 #### 5.2 Class B: Critical, High-Dependency, Systemically Significant Systems
 
@@ -343,10 +344,6 @@ Class B systems are typically infrastructure, control or routing, or access-gate
   - Failure does **not** independently cause **immediate** loss of survival conditions
   - Mitigable, bypassable, recoverable, or substitutable within survival-relevant timeframes under contingency, even at significant disruption, degradation, or cost
   - Dependents **cannot** maintain **core functionality** (even degraded) without it
-- **Exceptions:**
-  - **Not Class B when:**
-    - the risk result is below Class B and dependents can continue in degraded/alternative configurations → **C**
-    - survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **A**
 
 Typical patterns of Class B systems:
 
@@ -356,6 +353,11 @@ Typical patterns of Class B systems:
 - **Its failure:**
   - failures **propagate indirectly** through dependency chains
   - dependents **cannot** maintain core functionality, even in degraded or less-efficient modes; this includes system-wide operational degradation across dependents that disrupts coordination, functionality, or reliability across multiple systems or domains
+
+**Not Class B when:**
+
+- the risk result is below Class B and dependents can continue in degraded/alternative configurations → **C**
+- survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **A**
 
 #### 5.3 Class C: Coordinated, High-Dependency, Non-Critical Systems
 
@@ -369,9 +371,6 @@ Class C systems typically work through information flows, economic interaction, 
   - **Systemic risk:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
 - **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
 - **Reliance route:** larger populations, organizations, or systems depend on it in a way that is **broad, durable, and hard to replace**
-- **Not Class C when:**
-  - the system is an operational prerequisite for Class A/B function → **B** (or **A**)
-  - the risk result is below Class C and effects stay bounded/local without material coordination shaping or broad, durable, hard-to-replace reliance → **L**
 
 Characteristics of Class C systems:
 
@@ -385,6 +384,11 @@ Characteristics of Class C systems:
 - **Capacity to cascade:**
   - a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained
   - for such a system, apply the [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) test before settling on Class C
+
+**Not Class C when:**
+
+- the system is an operational prerequisite for Class A/B function → **B** (or **A**)
+- the risk result is below Class C and effects stay bounded/local without material coordination shaping or broad, durable, hard-to-replace reliance → **L**
 
 #### 5.4 Class L: Local, Limited-Impact, and Non-Critical Systems
 
@@ -400,9 +404,6 @@ Class L systems typically provide modest local coordination, services, or partic
     - its effects are a material externalization of harm, risk, dependency, or constitutional burden. Ordinary community activity below every line stays Class P
   - Effects remain localized, bounded, non-systemic, and reasonably containable
   - No high-dependency reliance for large populations, critical functions, or foundational systems
-- **Not Class L when:**
-  - it materially shapes coordination beyond a bounded replaceable context, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
-  - the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
 
 **Class L includes** systems that:
 
@@ -422,6 +423,11 @@ Class L systems typically provide modest local coordination, services, or partic
 
 **Class L classification reminders:** **Local or regional scope alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance** → evaluate as **Class C**.
 
+**Not Class L when:**
+
+- it materially shapes coordination beyond a bounded replaceable context, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
+- the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
+
 #### 5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems
 
 *In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every class. If effects stay inside a private unit with no meaningful outside reliance, the process around the constraints is mainly internal guidance — reclassify at least to Class L when externalization becomes real. A group whose ordinary giving, making, teaching, caring, hosting, and sharing stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) also stays Class P, and it must show that.*
@@ -434,11 +440,6 @@ Class P systems typically support personal use, experimentation, learning, creat
   - External effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and create no material expectations, coordination, or reliance beyond the private unit
   - Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see [§5.6 Class P Ordinary Community Activity](#56-class-p-ordinary-community-activity))
   - No material externalization of harm, risk, dependency, or constitutional burden
-- **Not Class P when:**
-  - the yearly LEQU at risk reaches the Class L band or higher → at least the system class of that band
-  - material externalization of harm, risk, dependency, or constitutional burden, or cumulative effects that are no longer meaningfully private → at least **L**
-  - recurring/structured engagement, shared expectations, or measurable shared-infrastructure impact beyond the private unit that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → at least **L** (without such a crossing these are indicators that prompt a domain check)
-  - its own activity is material in any domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, it takes [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled) → at least **L**
 
 Class P has two typical patterns, a private unit and ordinary community activity:
 
@@ -459,6 +460,13 @@ How far containment goes depends on the pattern:
 
 - **Private unit:** containment includes informational and behavioral dimensions, so that outputs, data, or effects do not indirectly propagate into broader systems
 - **Ordinary community activity:** activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is not held to that containment test
+
+**Not Class P when:**
+
+- the yearly LEQU at risk reaches the Class L band or higher → at least the system class of that band
+- material externalization of harm, risk, dependency, or constitutional burden, or cumulative effects that are no longer meaningfully private → at least **L**
+- recurring/structured engagement, shared expectations, or measurable shared-infrastructure impact beyond the private unit that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → at least **L** (without such a crossing these are indicators that prompt a domain check)
+- its own activity is material in any domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, it takes [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled) → at least **L**
 
 #### 5.6 Class P Ordinary Community Activity
 
