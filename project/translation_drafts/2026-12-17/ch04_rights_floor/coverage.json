@@ -6069,32 +6069,108 @@
       "source_anchor": "#article-ii-b-repair-maintenance-and-independent-servicing",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "b44d2e4b157807b1e66859667981052a2442b4a9c0f1a10442c50d933f31d2aa",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/ar.md",
+          "draft_sha256": "d2c6f2c6a82b4baf15f580994013719a99203fc823d4713cbe2fecabb1599226"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/bn.md",
+          "draft_sha256": "f34c40bf5dc39e61e75d76ed09fab8b975d760a319fd959861eae4157b5d3eb2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/es.md",
+          "draft_sha256": "0e60319e7cdf1a227efaab58b633710c425c34241a64288287a446503886678d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/fa.md",
+          "draft_sha256": "b4735d83ed49b48b0b3173118233aded2392a65525bb8965159fffd535964f89"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/fr.md",
+          "draft_sha256": "7768e819662548463e3e93d7932b9262495eae41b1ed0e9cdfeb7a3811f076ca"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/hi.md",
+          "draft_sha256": "505d48b42dc5b372caabdfde93a8add3545e3e9289b669b77293466297b8fa1a"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/id.md",
+          "draft_sha256": "c22018b1dd5e8581b773d4d93a4eb3202c4dd7d3bc54433eebb5d77e018d049a"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/ja.md",
+          "draft_sha256": "9c27833b316b4584e480190bde302551ceba07ba7bf52b1ce8e1c664ff7fd656"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/ko.md",
+          "draft_sha256": "4af2f1c51cddb0e791b32fdaab38dc503be72e49f23bdeb4b5f1c560573c2238"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/mr.md",
+          "draft_sha256": "4b3f87c2516f3452c61dea60b703667daf2d629e47d77406e525334908ec29ca"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/pt.md",
+          "draft_sha256": "0f5a1e69778f2b8cc55523619f4d04033c463c8cdba6a60ba7110bdfdb85b8a4"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/ru.md",
+          "draft_sha256": "b8240dc53dbef6d85e084310b8e166d3f0f1c31b2db651b72e5f6984219fedb1"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/ta.md",
+          "draft_sha256": "bfb37b42cff8c6ad49e8735b6d6b27988cc07d7fd030fe7e3d2acb3a163be49d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/te.md",
+          "draft_sha256": "e6c9025bf3bf2f8f1db0a3bfc0fb320b1d8b8b3ddfc508f5d5e9d3ac4025f978"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/th.md",
+          "draft_sha256": "c23eeca18f8211a927723e35c29b67c1ae417ae0de2df1321d2b6a7d8319ab3c"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/tr.md",
+          "draft_sha256": "678156858893fe80df4b93a175725aaa4ae232f89b16a4f76df8192fd7f103dd"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/ur.md",
+          "draft_sha256": "d59b5ea6c98935457c779d210fb9a6ccb545b4606dbeba05d36c86db11667304"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/vi.md",
+          "draft_sha256": "01ad2be576e06f276e007d44081faebd21f461afd8bc0c1408c164ed948b4bec"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/zh.md",
+          "draft_sha256": "ab8ac32ea21ff57374aaabdaa4b607088baf6936ea41ca603c59a3048d14daef"
+        }
+      }
     },
     "article-ii-c-designed-obsolescence-and-incentive-discipline": {
       "source_file": "core_04.000_rights_part_a.md",
@@ -7838,32 +7914,108 @@
       "source_anchor": "#article-xii-a-assembly-dissent-and-peaceful-protest",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "97344ddf8f9b89eae96b820b9cc2cf8ea642b128d7dd2f31694c7a46f3c2b815",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/ar.md",
+          "draft_sha256": "d66e82341d85ddcbe381c2cfaa240e323f60935a6e124a4de79094678b746448"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/bn.md",
+          "draft_sha256": "119ce929afb4ea86e3a1e634c321f8fee31b1def28a12d323c7e897b75285712"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/es.md",
+          "draft_sha256": "8e7d7c9bc83af6c8f19e0b5fb565102da54d9d66a371df85530b55b1a2f607ab"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/fa.md",
+          "draft_sha256": "524aa49c76a2eb87389350f6019411421d8bc621896a3c4b93d264aab21888a4"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/fr.md",
+          "draft_sha256": "9e7c7370d52308182dbcf77256179e09bfc0fe2e8e601eaa28c5f7bfdfbc6a10"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/hi.md",
+          "draft_sha256": "58a237f25478ded0d2910c526f010ad8e39cd3dc8983dc0fd13a030ca8ae5b68"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/id.md",
+          "draft_sha256": "23a6dafcf603fa7e7e4d83f2e54b177b41d55928136270f7809a1aff4cf63105"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/ja.md",
+          "draft_sha256": "75ed3ecc516a896fc9c6f6732bfabcd36bacade9cc8ac04b9bf53ade25faa745"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/ko.md",
+          "draft_sha256": "0e9881fb4f03c769113e154a5d35cf28b5caccded51f71be1df0b1a9afd37566"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/mr.md",
+          "draft_sha256": "3df9ed84570bb2a8ac3932f3b41fca9301c4d8805d139eb02e64f66bc326310e"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/pt.md",
+          "draft_sha256": "61d44c5f84a2fcd67247e4794b34bd62f34a402b655d9eb2a4414a318e3ee159"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/ru.md",
+          "draft_sha256": "76ead7fd235c7f3798df1a4daf43dae246ced9f75db06c042dcb7a8b150ff671"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/ta.md",
+          "draft_sha256": "90b2ae480928c94cec26f6342d144df128e2897eac24c8bf3c6af99df09d20fd"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/te.md",
+          "draft_sha256": "0b0ff1de3748d3ba50d75a8916c20b31fb7ac54f65bbe8dcc403e860ef6cfd31"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/th.md",
+          "draft_sha256": "5e76228a52423247308b31638de51e2bcf42d516895cdd5cc4a59323b166db1f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/tr.md",
+          "draft_sha256": "9ec2a5a107268294c4032666b9ba1663b1ae8eb5d7de58f183868e94835894f5"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/ur.md",
+          "draft_sha256": "94681da8d91b4a830f88034a38c987f836d4184dc2280b0a3126973c4a08c1dd"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/vi.md",
+          "draft_sha256": "79a897bff5f7e02c33e359af2b74b1711e80bc5af4dff9e94b74674677cadc9b"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/zh.md",
+          "draft_sha256": "34509c1f5259c4e118d5f86a294ac2f73b4f6b19d4ecf7dc47b7a926568876d9"
+        }
+      }
     },
     "article-xii-b-non-imposition-and-consent-in-association": {
       "source_file": "core_04.020_rights_part_c.md",

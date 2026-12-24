@@ -70,6 +70,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XIII-B: Institutional Formation and Business Creation](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) | 19/19 | drafted_unreviewed |
 | [Article III-F: Safe Products and Health Information](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) | 19/19 | drafted_unreviewed |
 | [Article XVI-C: Funding Integrity](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) | 19/19 | drafted_unreviewed |
+| [Article II-B: Repair, Maintenance, and Independent Servicing](core_04.000_rights_part_a.md#article-ii-b-repair-maintenance-and-independent-servicing) | 19/19 | drafted_unreviewed |
+| [Article XII-A: Assembly, Dissent, and Peaceful Protest](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -78,7 +80,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article I: Environmental Survival](core_04.000_rights_part_a.md#article-i-environmental-survival) | 0/19 | needs_comparison |
 | [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 0/19 | needs_comparison |
 | [Article II: Material Stewardship and Durable-Use Integrity](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) | 0/19 | needs_comparison |
-| [Article II-B: Repair, Maintenance, and Independent Servicing](core_04.000_rights_part_a.md#article-ii-b-repair-maintenance-and-independent-servicing) | 0/19 | needs_comparison |
 | [Article II-C: Designed Obsolescence and Incentive Discipline](core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) | 0/19 | needs_comparison |
 | [Article II-D: Post-Sale Access and Subscription Integrity](core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) | 0/19 | needs_comparison |
 | [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) | 0/19 | needs_comparison |
@@ -125,7 +126,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
 | [Article XI-E: Press and Journalistic Activity](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) | 0/19 | needs_comparison |
 | [Article XII: Assembly, Association, and Cooperative Interaction](core_04.020_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) | 0/19 | needs_comparison |
-| [Article XII-A: Assembly, Dissent, and Peaceful Protest](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) | 0/19 | needs_comparison |
 | [Article XII-B: Non-Imposition and Consent in Association](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) | 0/19 | needs_comparison |
 | [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 0/19 | needs_comparison |
 | [Article XIII: Institutional Formation, Authority, and Practice](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) | 0/19 | needs_comparison |
