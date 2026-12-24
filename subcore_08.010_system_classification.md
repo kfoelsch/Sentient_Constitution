@@ -311,7 +311,7 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 This section only decides which system class fits. These later tables say what comes next for each system class, from Class A to Class P:
 
 - [§6 Dependency Types (Dep-A–P)](#6-dependency-types-dep-ap): the second finding to record beside the system class
-- [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity): the duties an Operating Party must meet for a system in each system class, and how strict they are
+- [§7.1 Duties by System Class](#71-duties-by-system-class): the duties an Operating Party must meet for a system in each system class, and how strict they are
 - [§8.1 Reclassification Edges](#81-reclassification-edges): what moves a system from one system class to another
 
 #### 5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems
@@ -550,30 +550,139 @@ Find and record the dependency type this way:
 
 <br>
 
-*In plain terms: the system class sets the duties. The table compares them side by side, and the parts after it cover being understood, holding up under stress, watching for concentrated control, and sharing scarce capacity.*
+*In plain terms: the system class sets the duties. A short table compares them, each system class then has its own section, and the later parts cover being understood, holding up under stress, watching for concentrated control, and sharing scarce capacity.*
 
-#### 7.1 Scaled-Duties Intensity
+#### 7.1 Duties by System Class
 
-*In plain terms: the same duty labels apply across classes; only intensity changes — from maximal and non-negotiable (A) down to self-assessed process and internal guidance (P). Every Constitutional Constraint binds at every class: the table scales how a duty is carried, never whether a constraint applies.*
+*In plain terms: every system class has the same kinds of duties. What changes is how strict they are, from the strictest at Class A to mainly internal guidance at Class P. Every Constitutional Constraint binds at every system class. The system class changes how a duty is carried, never whether a constraint applies.*
 
-Wider sources for these duties are in the Trace of [§5 The System Class Tests](#5-the-system-class-tests). Binding intensity and normative detail for all system classes are stated here. Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+Find the system's class in the summary, then read its section. The sections govern, and the summary is only a quick view:
 
 | Duty | Class A | Class B | Class C | Class L | Class P |
 |------|---------|---------|---------|---------|---------|
-| **CJS-3.105 (*Operational cluster library (oDef)*) through CJS-3.135 (*Integrative cross-leg operations (oDef.22–oDef.23)*) application profile** | Maximum, uncompromising levels for the highest risk, survival-critical impact, and absolute dependency | Strict, high-assurance levels for high risk, systemic importance, capacity to propagate disruption across dependents, and entrenched dependency | Strong, enforceable levels for material risk, large-scale coordination, non-trivial external impact, and meaningful dependency | Standard but proportionate for limited risk, bounded external impact, and limited dependency | Primarily internal guidance and bounded design constraints for process, absent material external risk, impact, or dependency (Constitutional Constraints bind in full) |
-| **Core duty** | Maximal, non-negotiable, continuously enforced and validated; extreme reliability, resilience, and integrity under all reasonably foreseeable and adversarial conditions including degraded states; discretion minimal and limited to preserving survival, safety, and system integrity | Strict, enforceable, continuously validated; high reliability, accountability, and integrity under normal and adversarial conditions; limited operator discretion where it could materially affect dependent populations or systems | Fully applicable and enforceable; proportional to risk, impact, and dependency; robust accountability, transparency, and fairness; operator flexibility bounded by accountability for external effects, shared use, and dependency formation | Applicable and enforceable; scale to limited risk, impact, and dependency; basic accountability, transparency, fairness, and correction; substantial operator flexibility | Every Constitutional Constraint binds in full; the process that carries it is mainly guidance for operators and voluntary participants while Class P holds; broad operator discretion over design and process ends when effects extend beyond Class P |
-| **Transparency** | Complete to the maximum extent consistent with system security and abuse resistance; precise and continuously maintained; sufficient for expert and institutional oversight of behavior, risks, and dependencies | Comprehensive, precise, and continuously maintained; stakeholders can understand behavior, dependencies, risks, and systemic interactions | Clear, accessible, and layered; participants and stakeholders understand behavior, dependencies, risks, and limitations at scale | Clear and accessible; support informed use, risk understanding, and contestability where needed | Sufficient for operator and voluntary participants to understand behavior, limits, and risks |
-| **Auditability** | Continuous, high-fidelity, and independently verifiable; real-time monitoring and forensic analysis; systemic risk detection (cross-domain propagation and multi-system dependency impact) | Deep, continuous, and independently verifiable; covers integrity evaluation, systemic risk detection, and formal oversight | Robust, reliable, and practically usable; supports systemic investigation, tracing outcomes, fairness evaluation, and accountability across large interconnected bases | Present and practically usable; support investigation of issues, dispute resolution, and accountability for meaningful harms | Minimal or informal; self-assessment, debugging, recovery, and voluntary review |
-| **Intervention capability** | Immediate, reliable, fail-safe mechanisms that remain functional under degraded or adversarial conditions; authorized stakeholders can halt, isolate, or reconfigure in real time; coordination across interconnected critical systems; clear priority, arbitration, or override hierarchies for conflicting interventions | Rapid, reliable, multi-layered mechanisms that halt, constrain, or modify behavior; coordinate across dependents; respond within timeframes aligned to reasonably foreseeable systemic harm | Defined, effective mechanisms to modify, pause, or constrain behavior; timeframes appropriate to scale and foreseeable harm; coordinated multi-party intervention where required | Modify, pause, correct, or constrain within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*), for **local** harm | Direct operator control to modify, pause, contain, or discontinue |
-| **Failure integrity** | Failure modes explicitly modeled, minimized, and continuously tested; defaults fail-safe or survival-preserving; uncontrolled or unbounded [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable | Explicitly modeled and disclosed; fail-safe or fail-contained where possible; designed to prevent uncontrolled or unbounded cascading failure or systemic disruption | Observable, controlled, and non-deceptive; **must not** silently propagate or escalate beyond the system’s dependency domain | Observable and contained; **prevent** escalation to broader systemic harm | Failures **remain within** the private boundary; **must not** externalize material harm |
-| **Resilience and continuity** | Continuous operation within survival-relevant tolerances; redundancy, geographic and systemic distribution, fallback/recovery for essential function, and contingency for degraded performance; controlled, observable, survival-preserving degradation under partial failure; treat prolonged disruption as a critical emergency | High-assurance continuity with redundancy, fallback modes, and cross-system recovery; treat prolonged disruption as a systemic risk event | Strong recovery expected; coordinated recovery that minimizes cascading disruption across dependent participants and systems | Reasonable recovery; prolonged disruption should **not** create disproportionate participant harm | Basic recovery, rollback, or correction where feasible; **no** formal continuity guarantees required |
-| **Governance** | Formal, multi-layered, and capture-resistant; constrained-scope authority, independent oversight and audit, emergency protocols, and accountability in normal and crisis conditions; test structures against failure, capture, and adversarial manipulation; Class A organizational and steward intensity continues under [CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md) (**CSS-A**; [Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab)) | Formal, structured, and enforceable; clear authority/accountability; independent oversight or audit where appropriate; stakeholder representation/challenge; safeguards against concentration of power or systemic capture; Class B intensity continues under [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md) (**CSS-B**; [Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab)) | Structured and accountable; clear responsibility; stakeholder feedback and challenge/dispute resolution; safeguards against capture, hidden control, and unilateral decisions that materially affect participants; Critical System Steward overlay under [§10 Classification as Steward](#10-classification-as-steward) only when gated | Lightweight but real; basic accountability, feedback, correction, and dispute handling; safeguards against avoidable opacity, arbitrariness, and abuse within bounded scope | **No** formal external governance or participatory requirements while validly Class P |
-| **Comprehensibility / CS-4.315** | **Maximum** ([CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md) / **Article XX** (*Comprehensibility and Complexity Stewardship*)) | **Strict / high-assurance** | **Strong** — complexity audits when scale, coupling, or coordination depth warrant | **Proportionate** — deeper disclosure on contest; adversarial robustness scaled to bounded impact | **Internal / minimal external** — no standing independent complexity audits or public CS-4.315 reporting while Class P holds; CS-4.315 and corresponding [CJS-3.105 Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) terms still guide design so opaque or brittle behavior does not cause material externalization that forces reclassification |
-| **Process monitoring / [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires)** | **Maximum** — Class B duties, plus sensitive detection of small sustained shifts, monitoring as results arrive, and method and figures verified by the Public Audit Office at each certification and audit; tolerances tighten toward six sigma | **Strict** — control charts with stated limits, published tolerances, in-control and in-tolerance readings, capability reported, and method verified by the Public Audit Office | **Strong** — run charts with published signal rules; each signal investigated, fixed, and checked; summary published | **Basic** — comparable counts kept and reviewed in time order at each certification and audit | **None** under Subcore 2-A beyond records ordinary care needs |
+| **Core duty** | Maximum | Strict | Strong | Basic | Guidance |
+| **Governance** | Independent and crisis-ready | Formal | Structured | Light but real | None required |
+| **Transparency** | Complete | Comprehensive | Clear and layered | Clear | Enough for those inside |
+| **Being understood** | Maximum | Strict | Strong | Proportionate | Internal |
+| **Audits** | Continuous, in real time | Deep and continuous | Robust | Usable when needed | Self-checks |
+| **Process monitoring** | As results arrive | Control charts | Run charts | Counts over time | Ordinary care |
+| **Stepping in** | Immediate | Rapid | Defined | Set time limit | Operator control |
+| **Failure** | Tested continuously | Modeled and disclosed | Visible and controlled | Visible and contained | Stays private |
+| **Continuity** | Never stops | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
+
+These rules apply to every section:
+
+- **How strictness is set:** duties scale under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+- **Operating terms:** the terms in **CJS-3.105** (*Operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) apply as strictly as the core duty of the system's class.
+- **Being understood:** this duty comes from [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*).
+- **Process monitoring:** the full method is in [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires).
+
+##### 7.1.1 Class A Duties
+
+*In plain terms: survival can depend on this system, or its risk is among the gravest, so its duties are the strictest and are never negotiable.*
+
+A Class A system carries every duty at its maximum:
+
+- **Overall standard:**
+  - **Core duty:** its duties are non-negotiable, and they are continuously enforced and checked. It must be extremely reliable, resilient, and sound under every condition that can reasonably be foreseen, including attack and degraded operation. The operator has very little discretion, and only to preserve survival, safety, and the system's integrity.
+  - **Governance:** it is formal, has several layers, and resists capture. Authority is limited in scope. There is independent oversight and audit, there are emergency protocols, and those in charge answer for what they do in normal times and in a crisis. The structures are tested against failure, capture, and manipulation.
+  - **Stewards:** the organization also carries the **CSS-A** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
+- **Openness:**
+  - **Transparency:** it is as complete as security and resistance to abuse allow, precise, and always kept current. Experts and oversight bodies can see how the system behaves, what its risks are, and what it depends on.
+  - **Being understood:** the maximum standard applies.
+- **Checks and stepping in:**
+  - **Audits:** they are continuous, detailed, and independently verifiable, with real-time monitoring and forensic analysis. They look for systemic risk, such as harm that spreads across domains or through several dependent systems.
+  - **Process monitoring:** everything Class B requires, plus sensitive detection of small lasting shifts and monitoring as results arrive. The Public Audit Office verifies the method and the figures at each certification and audit. Tolerances tighten toward six sigma.
+  - **Stepping in:** it is immediate, reliable, and fail-safe, and it still works when the system is degraded or under attack. Authorized stakeholders can halt, isolate, or reconfigure the system in real time, and they coordinate across connected critical systems. Clear rules settle which intervention wins when two conflict.
+- **Failure and recovery:**
+  - **Failure:** the ways it can fail are explicitly modeled, minimized, and continuously tested. By default it fails safe or preserves survival. Uncontrolled or unbounded [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable.
+  - **Continuity:** it runs continuously, within the limits survival allows. It has redundancy, is spread across places and systems, can fall back and recover its essential functions, and has a plan for degraded performance. If part of it fails, it degrades in a controlled and visible way that preserves survival. A prolonged disruption is a critical emergency.
+
+##### 7.1.2 Class B Duties
+
+*In plain terms: others cannot do their core work without this system, or its risk is very high, so its duties are strict and constantly checked.*
+
+A Class B system carries strict, high-assurance duties:
+
+- **Overall standard:**
+  - **Core duty:** its duties are strict, enforceable, and continuously checked. It must be highly reliable, accountable, and sound in normal conditions and under attack. The operator's discretion is limited wherever it could materially affect the sentients or systems that depend on it.
+  - **Governance:** it is formal, structured, and enforceable, with clear authority and accountability. There is independent oversight or audit where appropriate, and stakeholders are represented and can challenge decisions. Safeguards prevent concentrated power and systemic capture.
+  - **Stewards:** the organization also carries the **CSS-B** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
+- **Openness:**
+  - **Transparency:** it is comprehensive, precise, and always kept current. Stakeholders can understand how the system behaves, what it depends on, what its risks are, and how it interacts with other systems.
+  - **Being understood:** a strict, high-assurance standard applies.
+- **Checks and stepping in:**
+  - **Audits:** they are deep, continuous, and independently verifiable. They cover the system's integrity, systemic risk, and formal oversight.
+  - **Process monitoring:** it uses control charts with stated limits, published tolerances, readings that show whether the process is in control and in tolerance, and reported capability. The Public Audit Office verifies the method.
+  - **Stepping in:** it is rapid, reliable, and has several layers. It can halt, constrain, or change the system's behavior, is coordinated with those who depend on the system, and is fast enough for the systemic harm that can reasonably be foreseen.
+- **Failure and recovery:**
+  - **Failure:** the ways it can fail are explicitly modeled and disclosed. It fails safe or stays contained where possible, and it is designed to prevent uncontrolled or unbounded cascading failure and systemic disruption.
+  - **Continuity:** it gives high assurance, with redundancy, fallback modes, and recovery across systems. A prolonged disruption is treated as a systemic risk event.
+
+##### 7.1.3 Class C Duties
+
+*In plain terms: this system reaches many communities, but critical functions can go on without it. Its duties are strong and fully enforceable, in proportion to its effects.*
+
+A Class C system carries strong, enforceable duties:
+
+- **Overall standard:**
+  - **Core duty:** its duties apply in full and are enforceable, in proportion to its risk, impact, and dependency. It must be robustly accountable, transparent, and fair. The operator has flexibility, but answers for outside effects, shared use, and the dependency it creates.
+  - **Governance:** it is structured and accountable, with clear responsibility. Stakeholders can give feedback, challenge decisions, and have disputes resolved. Safeguards prevent capture, hidden control, and one-sided decisions that materially affect participants.
+  - **Stewards:** Critical System Steward duties apply only where [§10 Classification as Steward](#10-classification-as-steward) brings the organization in.
+- **Openness:**
+  - **Transparency:** it is clear, accessible, and layered. Participants and stakeholders can understand, at scale, how the system behaves, what it depends on, and what its risks and limits are.
+  - **Being understood:** a strong standard applies, with complexity audits when the system's scale, coupling, or depth of coordination calls for them.
+- **Checks and stepping in:**
+  - **Audits:** they are robust, reliable, and usable in practice. They support systemic investigation, tracing outcomes, checking fairness, and accountability across large, connected groups of users.
+  - **Process monitoring:** it uses run charts with published signal rules. Each signal is investigated, fixed, and checked, and a summary is published.
+  - **Stepping in:** there are defined, effective ways to change, pause, or constrain the system. How fast they work fits its scale and the harm that can be foreseen. Several parties coordinate where that is needed.
+- **Failure and recovery:**
+  - **Failure:** failures are visible, controlled, and never hidden or misrepresented. They **must not** silently spread or grow beyond those who depend on the system.
+  - **Continuity:** strong recovery is expected. It is coordinated to keep disruption from cascading to the participants and systems that depend on it.
+
+##### 7.1.4 Class L Duties
+
+*In plain terms: this system's effects are local and limited. It answers for them with real but light duties, and the operator keeps a lot of freedom.*
+
+A Class L system carries standard duties, in proportion to its limited effects:
+
+- **Overall standard:**
+  - **Core duty:** its duties apply and are enforceable, scaled to its limited risk, impact, and dependency. It must meet basic accountability, transparency, fairness, and correction. The operator has substantial flexibility.
+  - **Governance:** it is light but real, with basic accountability, feedback, correction, and dispute handling. Safeguards prevent avoidable secrecy, arbitrary decisions, and abuse within the limits of what it does.
+- **Openness:**
+  - **Transparency:** it is clear and accessible. It supports informed use, understanding the risks, and challenge where needed.
+  - **Being understood:** a proportionate standard applies. The operator discloses more when someone contests it, and protection against attack is scaled to its limited impact.
+- **Checks and stepping in:**
+  - **Audits:** the evidence exists and is usable in practice, enough to investigate issues, resolve disputes, and answer for meaningful harm.
+  - **Process monitoring:** the operator keeps comparable counts and reviews them in time order at each certification and audit.
+  - **Stepping in:** for **local** harm, the operator changes, pauses, corrects, or constrains the system within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
+- **Failure and recovery:**
+  - **Failure:** failures are visible and contained, and they are **prevented** from growing into broader systemic harm.
+  - **Continuity:** recovery is reasonable, and a prolonged disruption should **not** cause disproportionate harm to participants.
+
+##### 7.1.5 Class P Duties
+
+*In plain terms: this system stays private or below every line that matters to others, so the process around its duties is mainly guidance. The Constitutional Constraints still bind in full.*
+
+A Class P system follows these duties mainly as internal guidance, for as long as it stays Class P:
+
+- **Overall standard:**
+  - **Core duty:** every Constitutional Constraint binds in full. The process that carries it is mainly guidance for the operator and voluntary participants. The operator's broad discretion over design and process ends when the system's effects extend beyond Class P.
+  - **Governance:** there are **no** formal outside governance or participation requirements while the system is validly Class P.
+- **Openness:**
+  - **Transparency:** the operator and voluntary participants can understand how the system behaves and what its limits and risks are.
+  - **Being understood:** no standing independent complexity audit or public report on comprehensibility is required. The comprehensibility standard and the operating terms listed at the start of this section still guide the design, so that opaque or brittle behavior does not harm others and force a higher system class.
+- **Checks and stepping in:**
+  - **Audits:** they are minimal or informal, such as self-checks, debugging, recovery, and voluntary review.
+  - **Process monitoring:** nothing is required under Subcore 2-A beyond the notes that ordinary care needs.
+  - **Stepping in:** the operator can directly change, pause, contain, or stop the system.
+- **Failure and recovery:**
+  - **Failure:** failures **stay within** the private boundary and **must not** cause material harm outside it.
+  - **Continuity:** the operator recovers, rolls back, or corrects where feasible. **No** formal guarantee of continuity is required.
 
 #### 7.2 Informed Participation Floor
 
-As a general floor (not a system-class eligibility test), participants must be able to **reasonably understand** role and impact. Transparency and comprehensibility intensity scales with system class under [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity), carrying out [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*).
+As a general floor (not a system-class eligibility test), participants must be able to **reasonably understand** role and impact. How much more the operator must explain depends on the system class, under *Transparency* and *Being understood* in [§7.1 Duties by System Class](#71-duties-by-system-class).
 
 #### 7.3 Resilience and Continuity
 
