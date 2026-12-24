@@ -305,7 +305,7 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 This section only decides which system class fits. These later tables say what comes next for each system class, from Class A to Class P:
 
 - [§6.2 Correlation with Impact Classes](#62-correlation-with-impact-classes): the dependency type that often goes with each system class
-- [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity): what each system class owes
+- [§7.1 Scaled-Duties Intensity](#71-scaled-duties-intensity): the duties an Operating Party must meet for a system in each system class, and how strict they are
 - [§8.1 Reclassification Edges](#81-reclassification-edges): what moves a system from one system class to another
 
 #### 5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems
