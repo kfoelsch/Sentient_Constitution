@@ -10398,33 +10398,109 @@
       "source_title": "Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives",
       "source_anchor": "#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
-      "source_section_sha256": "3ab30953646ebaafe6febfff526daf15d12e798623ce8894fbe5cadb055b6954",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "source_section_sha256": "8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/ar.md",
+          "draft_sha256": "b419a563b5fd7bd127028c8f78d06b4a75cd54063903d133bc5d8c071c5cfc1e"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/bn.md",
+          "draft_sha256": "eb69e225d1ed4a345a713fa4f07f816bea1600963753663bd08922cb540c36f7"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/es.md",
+          "draft_sha256": "acd2dd06b2cd0ce75c6c90b64d0792e711f8257d513020b6e6035e65a09c624c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/fa.md",
+          "draft_sha256": "d88989b5c28719629b7990dc81b220269bf409883504baca229751781812acaf"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/fr.md",
+          "draft_sha256": "2fe774d30ff7a4024b53637062292b8a1ea4b3ce8fe4213b6de286b80fb4d1d1"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/hi.md",
+          "draft_sha256": "332f38023b5fe6b6373053d1b0014847c7d5b6968228ceb9f2784be284af0346"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/id.md",
+          "draft_sha256": "7b3c8f2e472aeb7e0ee3ff8f285db255f536243847c9c79761d5bda9d18d61cf"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/ja.md",
+          "draft_sha256": "3fc437d5ecffa99c0baa67079834c4debe0846d4f9c0023af270fc384160cae3"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/ko.md",
+          "draft_sha256": "bd7133de775620287bff97e10546fd2d0b98bdb5122ba7e4d9c6b3128355a5f3"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/mr.md",
+          "draft_sha256": "0c6e6a1cd3216a37b367102251fd919fc08fb7bd9067b5b487161373c4819904"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/pt.md",
+          "draft_sha256": "3f9ae43fcc9bb89bc04b402aa23c0902c1ee916a6f110d9b91cac9c012e5ac90"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/ru.md",
+          "draft_sha256": "37943a69adb397cdeb0ba853a6f7fecb7d4e8187b92734cc5126eb1269eda63e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/ta.md",
+          "draft_sha256": "bce7435277bf2b9515649e045f5a63c3bc781b01afd6c873300e733f99ff974b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/te.md",
+          "draft_sha256": "77c7a1715a9776d759717bb6993757951b73062e36477335bda53accbdf6140a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/th.md",
+          "draft_sha256": "76bff1c83a658d46eb1e1ea82781808f2e7d3ace85688ecda86abb49d4fe8683"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/tr.md",
+          "draft_sha256": "ce854420c4cf5004ff156ea063215f9380a1eed2c82251fa878c9d451bb93cef"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/ur.md",
+          "draft_sha256": "5e1aae7d4fc0b62b9ab365b1b82bfc48b2bd7cc391256b452dd190f367529ad3"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/vi.md",
+          "draft_sha256": "bd578ea5a5a3bf5579fa6e70315f331e4afaf5942ac671146b96f3de1da8c85c"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives/zh.md",
+          "draft_sha256": "40005af74da6d5e75bb1d10835dc4de0bbc6e99084a3cf551bdd3d8bdbe3e72a"
+        }
+      }
     },
     "article-xxxiii-h-anti-constitutional-use-of-property-and-resources": {
       "source_file": "core_04.060_rights_part_g.md",
@@ -10432,32 +10508,108 @@
       "source_anchor": "#article-xxxiii-h-anti-constitutional-use-of-property-and-resources",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
       "source_section_sha256": "88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/ar.md",
+          "draft_sha256": "1967802d5bdf73a67bd8f132708d5c9405a2c79307bc467f1c6c78ee4ca99cc0"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/bn.md",
+          "draft_sha256": "d982e529baa89338cccbccb2a1236411c6222d1ba6bce3e45401d89d7120d324"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/es.md",
+          "draft_sha256": "126d033dedc54982b30af5db2513f0377ed2f5803d28d07facdf05de9d397b0d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/fa.md",
+          "draft_sha256": "98b38fbf9559e5f3b9f68ba8cafb6b6ed90dcc6a5f75fb63739d3cfd5c8c27de"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/fr.md",
+          "draft_sha256": "8395e7bdb7e33891d7108328753a1c391c790e0d7b01c5d5d121fcf5c01688dd"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/hi.md",
+          "draft_sha256": "368ec234ed77cc8ed40edcbe01545ab12c3dd9341daafd280525311848352dfc"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/id.md",
+          "draft_sha256": "ce111c659fce6abc269b64c0b8c30b4be8deca2292a79b58d7687a1b3806b137"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/ja.md",
+          "draft_sha256": "2af946306bfbbc1cf9d19c8b6be6f62ce1dafc395256d4ccb628684ebb42c9db"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/ko.md",
+          "draft_sha256": "84cf522fee4c06fad68212a1f86dd2ceb9120206fada19a8978000c48090bc0d"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/mr.md",
+          "draft_sha256": "0a9ec6cfa27e2658d9b5201268c83d9fffec06f6b5108789409b66ecfdd61f96"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/pt.md",
+          "draft_sha256": "8e6e8e2e020f333c5ae035184daf94ab35c185e69532581b9a9a380c6f2900bf"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/ru.md",
+          "draft_sha256": "52e4a27df170cdace2367ad8748d5c1daaaea615457eb7ef059c215aebfa8051"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/ta.md",
+          "draft_sha256": "bf66f0c77d13b09b1f9f794eb729a8e7be4141c78dae5346af1cbcb840e90864"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/te.md",
+          "draft_sha256": "2f0d7d7e89635f80266e43088d32e15bdfbf8cb478595503121e1d609cc837a0"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/th.md",
+          "draft_sha256": "b5ca9045d0a8e2c58423a2dc08e5c6029eefe2adbc7d52e6ccc8412b5cefa4f4"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/tr.md",
+          "draft_sha256": "6c5b2779aad7fc1e9e30ffbc21520a44fdf36a4a9187d7c55c3d628cacd16b36"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/ur.md",
+          "draft_sha256": "216749a753d31790a231397c740177cb575000535737f1a0f5e0c98b0b1efb0e"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/vi.md",
+          "draft_sha256": "46bc4cb1883f5fc9df0e758c6ab32a93cd59c4ba1e022dea4723f77e079a20db"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-h-anti-constitutional-use-of-property-and-resources/zh.md",
+          "draft_sha256": "6f7f35969e62c5774bb8009eb2157a7f4986199fed674501b82307a907422a72"
+        }
+      }
     }
   }
 }

@@ -62,6 +62,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXIII-A: Phased Adoption and Rights-Floor Continuity](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-B: Restraint Duties, Delivery Duties, and Enforcement Readiness](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) | 19/19 | drafted_unreviewed |
+| [Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) | 19/19 | drafted_unreviewed |
+| [Article XXXIII-H: Anti-Constitutional Use of Property and Resources](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -188,8 +190,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) | 0/19 | needs_comparison |
 | [Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) | 0/19 | needs_comparison |
 | [Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) | 0/19 | needs_comparison |
-| [Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) | 0/19 | needs_comparison |
-| [Article XXXIII-H: Anti-Constitutional Use of Property and Resources](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
 
