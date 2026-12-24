@@ -9,16 +9,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ที่มาและการเชื่อมโยง</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
-  - [§17 การกำกับดูแลภายใต้ระเบียบวินัยแห่งการดูแลรับผิดชอบ](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [มาตรา LEQU แบบสัดส่วนรวม — แกนการมีส่วนร่วมและการละเมิด](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+- ที่มา: หลักการ: บทที่สอง
+  - [§17 การกำกับดูแลภายใต้วินัยการดูแลรับผิดชอบ](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
+  - [§19 ความสอดคล้องของแรงจูงใจและการครอบงำระบบ](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- อ่านร่วมกับ: [XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*สิ่งประดิษฐ์ กระบวนการ และระบบเชิงหน้าที่*) สำหรับการเปิดเผย ระยะเวลาสองช่วง และการใช้ที่เปิดเสมอ. [โครงสร้างย่อย 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) สำหรับการวัด LEQU.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [รางวัลนวัตกรรมและการต่อต้านการปิดกั้น](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [หน่วยอายุขัยเทียบเท่า](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
 - [ค่าตอบแทนที่เป็นธรรม](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 

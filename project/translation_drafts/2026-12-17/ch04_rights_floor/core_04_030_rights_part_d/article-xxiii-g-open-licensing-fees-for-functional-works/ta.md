@@ -9,16 +9,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
-  - [§17 பொறுப்பாளர் ஒழுங்கின் கீழ் ஆளுகை](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [ஒருங்கிணைந்த விகிதாசார LEQU அளவுகோல் — பங்களிப்பு மற்றும் மீறல் அச்சுகள்](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+- மூலம்: கொள்கைகள்: அத்தியாயம் இரண்டு
+  - [§17 பொறுப்பான பராமரிப்பு ஒழுங்கின் கீழ் ஆட்சி](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
+  - [§19 ஊக்க ஒத்திசைவும் அமைப்புக் கைப்பற்றலும்](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- இவற்றுடன் படிக்கவும்: [XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*கண்டுபிடிப்புகள், செயல்முறைகள் மற்றும் செயல்பாட்டு அமைப்புகள்*) வெளிப்படுத்தல், இரு கட்டக் காலம் மற்றும் எப்போதும் திறந்த பயன்பாடுகளுக்கு. [துணை அமைப்பு 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) LEQU அளவீட்டிற்கு.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [புதுமை வெகுமதியும் அடைப்புக்கு எதிர்ப்பும்](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [சமத்துவ வாழ்நாள் அலகுகள்](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
 - [நியாயமான ஈடு](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 

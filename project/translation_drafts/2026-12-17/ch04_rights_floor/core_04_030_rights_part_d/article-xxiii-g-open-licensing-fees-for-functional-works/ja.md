@@ -9,16 +9,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">関連関係</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
-  - [§17 スチュワードシップ規律下の統治](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [統一比例LEQU尺度 — 貢献軸と違反軸](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+- 上流: 原則: 第2章
+  - [§17 責任ある管理の規律に基づく統治](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
+  - [§19 インセンティブの整合とシステムの支配](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- 併せて読む: [XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*発明、プロセス、機能的システム*) 開示、二段階の期間、常時開放用途について. [下位構造 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) LEQUの測定について.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [革新への報酬と囲い込み防止](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [等価寿命単位](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
 - [公正な報酬](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 

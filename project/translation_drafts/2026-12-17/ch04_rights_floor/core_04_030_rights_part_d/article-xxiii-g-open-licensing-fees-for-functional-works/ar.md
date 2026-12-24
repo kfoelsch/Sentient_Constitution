@@ -9,16 +9,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
-  - [§17 الحوكمة في ظل انضباط الوصاية](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [مقياس LEQU النسبي الموحد — محورا المساهمة والانتهاك](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+- المصدر: المبادئ: الفصل الثاني
+  - [§17 الحوكمة وفق الانضباط المسؤول](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
+  - [§19 مواءمة الحوافز والاستحواذ على النظام](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- يُقرأ مع: [XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*الاختراعات والعمليات والأنظمة الوظيفية*) لأحكام الإفصاح والمدة ذات المرحلتين والاستخدامات المفتوحة دائمًا. [التقييم 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) لقياس LEQU.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [مكافأة الابتكار ومنع الاحتكار](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [وحدات العمر المكافئ](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
 - [التعويض العادل](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 

@@ -9,16 +9,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
-  - [§17 Emanet Sorumluluğu Disiplini Altında Yönetişim](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [Birleşik Orantılı LEQU Ölçeği — Katkı ve İhlal Eksenleri](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+- Kaynak: İlkeler: İkinci Bölüm
+  - [§17 Sorumlu Gözetim Disiplini Altında Yönetişim](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
+  - [§19 Teşvik Uyumu ve Sistemin Ele Geçirilmesi](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Birlikte okuyun: [XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Buluşlar, Süreçler ve İşlevsel Sistemler*) açıklama, iki aşamalı süre ve her zaman açık kullanımlar için. [Alt yapı 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) LEQU ölçümü için.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [Yenilik Ödülü ve Çevrelemeye Karşı Koruma](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [Eşdeğer Yaşam Birimleri](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
 - [Adil Karşılık](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 

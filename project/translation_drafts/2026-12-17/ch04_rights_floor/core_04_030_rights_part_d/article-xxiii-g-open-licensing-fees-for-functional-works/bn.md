@@ -9,16 +9,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ-সূত্র</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
-  - [§17 তত্ত্বাবধানের শৃঙ্খলার অধীনে শাসন](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [সমন্বিত আনুপাতিক LEQU স্কেল — অবদান ও লঙ্ঘন অক্ষ](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+- উৎস: নীতি: দ্বিতীয় অধ্যায়
+  - [§17 দায়িত্বশীল শাসনের অধীনে পরিচালনা](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
+  - [§19 প্রণোদনার সামঞ্জস্য ও ব্যবস্থা দখল](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- সঙ্গে পড়ুন: [XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*উদ্ভাবন, প্রক্রিয়া ও কার্যকর ব্যবস্থা*) প্রকাশ, দুই পর্যায়ের মেয়াদ ও সর্বদা উন্মুক্ত ব্যবহার সম্পর্কে. [উপকাঠামো 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) LEQU পরিমাপের জন্য.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [উদ্ভাবনের পুরস্কার ও আবদ্ধকরণ প্রতিরোধ](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [সমতুল্য জীবনকাল একক](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
 - [ন্যায্য পারিশ্রমিক](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 

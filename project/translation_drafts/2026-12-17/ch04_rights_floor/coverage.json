@@ -5652,97 +5652,206 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ar.md",
-          "draft_sha256": "7617ed694c79675c14f17ca10ba073cd64a1c5eb6a189cd9c83d5e1644f8c6cf"
+          "draft_sha256": "3b8c4a569adf6451720d21a4016b6d221e4c0a4aee400429298abf86b37b4e15"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/bn.md",
-          "draft_sha256": "c3b711a235389382cc23e50519b236bac0d8db93d1736f5fa35d9f419ac79558"
+          "draft_sha256": "3747103fd5629115b02edbb4eac9fe1fd8dca99eea30432a40f9c262f86442f9"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/es.md",
-          "draft_sha256": "3461e45f9f4381881af708032a41e927ac90051344e1026d91f4058593592802"
+          "draft_sha256": "95b2d2f0d622dae20a35aefaa19a656f9c0718a52453d5c90f8b620b601030ea"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/fa.md",
-          "draft_sha256": "4e40c3a4cdd2104f54482962903c7df3e75f02693fb73af2ed6bf56715622979"
+          "draft_sha256": "f5f2a8d7b1d892e33091679bc1dda434fce2569342ef48fd75fe8989de58f023"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/fr.md",
-          "draft_sha256": "c90c7de5c9a67ebc6792dddc8f918c024f163b7e84f2c79fe65a1f2f75c163b2"
+          "draft_sha256": "4e38233b4c13f2c67b94e6b081e092564ac0f9925ca54f7c6b36b999e207295f"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/hi.md",
-          "draft_sha256": "f5b1f39114a8f4b8fde23be5430bec3b06279b02cfaef3b6b3747d0145fb18be"
+          "draft_sha256": "a7a9d27a260e57ebaf8c89ea170c0dd46349835325d6fd51b31f55bdbc2d62b0"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/id.md",
-          "draft_sha256": "0dc5ea80be8ee892ad6e8436bd2dd4c99efa6a0f4c01fcc3747befa205ad10f4"
+          "draft_sha256": "6e6d1798ce0a06242ee432ae2cd40f2ffb0fd6778d4c05027abe44d84ab7118b"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ja.md",
-          "draft_sha256": "166142c737a8347a13c5212f8ad2fdc7a530b4cea958ce94acb4ef54deea1458"
+          "draft_sha256": "cb386d70e773b675f96a660ee3ac57f9258ce27448e293c7b63fd50b761ba093"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ko.md",
-          "draft_sha256": "a51743ec4c2b6083f67004d102d5a7e898aaf920a5624e4030dae9835a5408da"
+          "draft_sha256": "ab5feea2fce16dac014c5ea388475ace46b6fd7782d250d56cf7b99af2a2bc4c"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/mr.md",
-          "draft_sha256": "72a39ccc950f1a450ae3260864d277ef08b65db1046fdc8588fc6f945804449b"
+          "draft_sha256": "e3c530603914a4549c98dd0f4c39d86a91e1185ce2dacd24ab60dc04b32b7130"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/pt.md",
-          "draft_sha256": "a4ae7188ebefecaafdeecae2a997d3a3200d12acb6edd029199b90befe5886b9"
+          "draft_sha256": "265b399d676017a5d6f8a668c0742524a40bdefd88078441d944199a4aa16cb0"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ru.md",
-          "draft_sha256": "231e5ffa0afca317621355ebdaee9d9b1ce155782387f9776e040f2867006621"
+          "draft_sha256": "4951cef5bdee86efa89d506415040f893a10e5066c14deb08b4be1280d2406a0"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ta.md",
-          "draft_sha256": "746770a374b4c513700a142d1c30f606859a56b753b9d1cf672133eec2127426"
+          "draft_sha256": "08e420f63c2d16e650783e04f23f7dd38a82f4a8e7da2450fda84948f0211e8a"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/te.md",
-          "draft_sha256": "bfdf68141fbd3e0953b530aacfe8b09c75600e910941e1518440afe95c7b0738"
+          "draft_sha256": "5bf1033abeee30d517dcb9f3cdb29d32ba1ae0d421530a3cca576b7ff8941c3a"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/th.md",
-          "draft_sha256": "eeff2a32d40b62da90442e8269f5c79c24976d7a7ab1b018403a26c7c64a4005"
+          "draft_sha256": "32e4211b0022dd22745d5051cd73bea11f77fbe4d5776fcaccce6a8bfeb9d291"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/tr.md",
-          "draft_sha256": "b21401ae5fd23b0b0da3268b6c5feae04348875aa255639636feaaade4e8c085"
+          "draft_sha256": "be152a54b9172efb738093543c08fcbc44d5946d4e299accafb592cdb20f0a67"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ur.md",
-          "draft_sha256": "4ef936f1e85cc2051adb4a62ff112473b60af1d7ddd4bb83d5c759075f89d33b"
+          "draft_sha256": "c3dec86a6d85bc750f1845e706c16b4792772d50149248ac18ecb1c4031550b6"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/vi.md",
-          "draft_sha256": "b410f997df5ff77ce063088596d3daff0f78ba2e106082a6d5d82e68738d5d22"
+          "draft_sha256": "653540df6b4617b1e0bbae18f338534e55b8e02549d52d7f992c6159490f23d4"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/zh.md",
-          "draft_sha256": "816940a789d999afbf662f463f5a69436096a5a2f2de0d5cb9341b38d2c4f72f"
+          "draft_sha256": "16560e502785782f78a6a50e6440e605693b8f88b3892dd453f423d143e4d60c"
+        }
+      }
+    },
+    "article-i-a-environmental-preconditions-and-ecological-integrity": {
+      "source_file": "core_04.000_rights_part_a.md",
+      "source_title": "Article I-A: Environmental Preconditions and Ecological Integrity",
+      "source_anchor": "#article-i-a-environmental-preconditions-and-ecological-integrity",
+      "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
+      "source_section_sha256": "86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
+      "expected_locale_count": 19,
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/ar.md",
+          "draft_sha256": "79a6b2d234ef43d4f0227d256d97e6184056a9c50c6e4e38a51fad6b083e198c"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/bn.md",
+          "draft_sha256": "d4aad0feb4b02bab160a50ba47457b708a09532ec5c2cc348a6198b57dd8726b"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/es.md",
+          "draft_sha256": "70be90da7cabeaf38ae2041f43e6c180e970d2cc17d4009c3f085975ac354ae8"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/fa.md",
+          "draft_sha256": "276af9631ce3275dbf2c9e0eeb2b4a959c87f73663d82a068f2bc4df6a8cf700"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/fr.md",
+          "draft_sha256": "71136389c4b45a0b57f664739fbfcbbaf3809863aa2a094a7a909775f9b4fa60"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/hi.md",
+          "draft_sha256": "c8b00d8485b42a498418b2395e76baa142b7967496c003688bd5482d0c9bc04c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/id.md",
+          "draft_sha256": "6f502e9ec61feed2e7d9b6aab8dfc664e29d36b4980fb5aeb03e6e8ce3db7c5f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/ja.md",
+          "draft_sha256": "34f12e5d132baf185515669ebd0e330df027d1a958fc97c6b21306548f426a6c"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/ko.md",
+          "draft_sha256": "83d0aea9c8ce573054aef3afa5c74f72989d32f955ab4ea0d3fdbda3a5ec4d41"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/mr.md",
+          "draft_sha256": "805c06f93e42638607df37ecdc1aeaaa5aa24671a88fa8b115194265806b7cbf"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/pt.md",
+          "draft_sha256": "c6102b95849e4083148d02299804636cc0d8d92948d10ac582bef8fc73aa99b5"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/ru.md",
+          "draft_sha256": "1ecda8a0bc6fae63fc580cffb32a19d51a288cf6afd37a35143907e4ccc276bd"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/ta.md",
+          "draft_sha256": "5338284f673b253c4d1f13aba6da2b7fedaa7d9fa401dd029f4cf400943d5a9a"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/te.md",
+          "draft_sha256": "9b56611b192d293a832f7a2356d600c02b017bbc820f9dc5ff34802df5971f06"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/th.md",
+          "draft_sha256": "b064b838bc201b367ee1f13e65ab361dc2a5c00df00efedd014117f93e296ebe"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/tr.md",
+          "draft_sha256": "32a2ebe57f2686d2b1de9e5f3c35aa4c3ef3a66aeb748986610b013ad3b58d17"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/ur.md",
+          "draft_sha256": "59120abf9f48bffdad02e5f843ad376ea2f451bc6cbbda78e91adf21bba4dc38"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/vi.md",
+          "draft_sha256": "220b222c0035a79a580715038badcbdc7c2dd00201452de2d197389b204d24ae"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-a-environmental-preconditions-and-ecological-integrity/zh.md",
+          "draft_sha256": "8fe241c2bb682aeb9ea6134dd2e9f03960877420a6151fb27c5152e2fe6e00ba"
         }
       }
     }

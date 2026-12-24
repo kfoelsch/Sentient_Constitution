@@ -59,4 +59,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) | 19/19 | drafted_unreviewed |
 | [Article XXIII-G: Open-Licensing Fees for Functional Works](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) | 19/19 | drafted_unreviewed |
 
+| [Article I-A: Environmental Preconditions and Ecological Integrity](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) | 19/19 | drafted_unreviewed |
+
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.

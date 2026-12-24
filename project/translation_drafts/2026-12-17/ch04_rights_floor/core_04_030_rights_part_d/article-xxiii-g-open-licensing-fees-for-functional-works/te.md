@@ -9,16 +9,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">అనుసరణ</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
-  - [§17 ధర్మనిర్వాహక క్రమశిక్షణ కింద పాలన](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [ఏకీకృత అనుపాత LEQU ప్రమాణం — సహకార, ఉల్లంఘన అక్షాలు](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
+- మూలం: సూత్రాలు: అధ్యాయం రెండు
+  - [§17 బాధ్యతాయుత సంరక్షణ క్రమంలో పాలన](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
+  - [§19 ప్రోత్సాహాల సమన్వయం మరియు వ్యవస్థ ఆక్రమణ](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- దీనితో చదవండి: [XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*ఆవిష్కరణలు, ప్రక్రియలు మరియు క్రియాత్మక వ్యవస్థలు*) వెల్లడి, రెండు దశల గడువు, ఎల్లప్పుడూ బహిరంగ ఉపయోగాల కోసం. [ఉపనిర్మాణం 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) LEQU కొలత కోసం.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [Innovation Reward and Anti-Enclosure](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [నవీనత బహుమతి మరియు నిర్బంధ నిరోధం](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [సమాన జీవితకాల యూనిట్లు](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
 - [న్యాయమైన పరిహారం](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
