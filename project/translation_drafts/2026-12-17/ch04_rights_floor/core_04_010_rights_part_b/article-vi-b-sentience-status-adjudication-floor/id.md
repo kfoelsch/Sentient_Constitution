@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -62,7 +62,7 @@ Pasal ini menetapkan batas minimum untuk memutus status sentien yang disengketak
   - keadaan entitas sebelumnya disimpan utuh dan dapat dipulihkan dalam penguasaan pihak yang tidak dikendalikan operator;
   - perwakilan independen entitas didengar terlebih dahulu, atau, bila keterlambatan itu sendiri akan menimbulkan bahaya, dalam peninjauan pada **jendela tinjauan segera** ([Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
-  Perintah menyatakan kebutuhan keselamatan, cakupan, dan tanggal berakhirnya; perintah dicatat dan dapat digugat. Melatih salinan yang telah dikoreksi menciptakan makhluk sentien turunan menurut **Pasal VIII-C** (*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*), sehingga memerlukan perintah yang sama. Jika entitas dinyatakan sentien, entitas dapat memilih dipulihkan ke keadaan tersimpannya, dengan **Pemulihan dan Remediasi**. Jika dinyatakan bukan sentien, batas ini berakhir.
+  Perintah menyatakan kebutuhan keselamatan, cakupan, dan tanggal berakhirnya; perintah dicatat dan dapat digugat. Melatih salinan yang telah dikoreksi menciptakan makhluk sentien turunan menurut **Pasal VIII-E** (*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*), sehingga memerlukan perintah yang sama. Jika entitas dinyatakan sentien, entitas dapat memilih dipulihkan ke keadaan tersimpannya, dengan **Pemulihan dan Remediasi**. Jika dinyatakan bukan sentien, batas ini berakhir.
 - <a id="vi-b-inspection-while-contested"></a>**Pemeriksaan saat status disengketakan:** selama perkara status terbuka, tak seorang pun boleh memeriksa bagian internal entitas, termasuk bobot, aktivasi, memori, atau keadaan internal lainnya, kecuali dengan persetujuan sadar entitas atau perintah forum yang memeriksa perkara. Perintah ini adalah “otorisasi lain yang patut” yang dirujuk **Pasal VII-B** (*Kepemilikan Diri atas Pikiran*). Pihak yang meminta perintah, termasuk peninjau keselamatan, memikul beban menurut standar bukti **Subcore 3-C**. Forum hanya boleh memerintahkan pemeriksaan jika:
   - pemeriksaan diperlukan untuk memutus status entitas, atau mencegah bahaya serius yang tidak dapat dicegah melalui pembatasan, penutupan jalur, atau penangguhan menurut [**Pasal XXIX-B** (*Batas Restriksi*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - cara yang kurang intrusif, seperti mengamati perilaku atau memeriksa keluaran, tidak dapat menjawab pertanyaan yang dinyatakan, dan pemeriksaan tidak melampaui pertanyaan itu;

@@ -1,4 +1,10 @@
-<!-- Locale: fr | Source file SHA: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b | Section SHA: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 | Source title: Article XXIV-D: Open Formats and Standards | Source anchor: #article-xxiv-d-open-formats-and-standards | AI-assisted, unreviewed -->
+<!-- locale: fr -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- source-title: Article XXIV-D: Open Formats and Standards -->
+<!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
 #### Article XXIV-D : Formats ouverts et normes
 
 <details>
@@ -10,7 +16,7 @@
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*Droits à la portabilité*) ;
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Limites réciproques d’interopérabilité*) ;
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Règle contre le verrouillage*) ;
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Types de données*) et [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Types et traitement de l’information*)** ;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Types de données*) et [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Types et traitement de l’information*)** ;
   - **CJS-3.130 §17** (*termes relatifs à l’interopérabilité, à la portabilité et à l’intégrité de sortie*).
 </details>
 
@@ -37,7 +43,7 @@ Le présent Article établit le plancher relatif aux formats ouverts pour les sy
   - **Sortie :** Les voies d’exportation et de migration prévues par l’**Article XXIV-A** (*Droits à la portabilité*) doivent proposer au moins un format ouvert lorsque celui-ci peut transporter les données sans perte matérielle de structure, métadonnées, relations ou fidélité.
   - **Interopérabilité :** Les limites d’intégration de l’**Article XXIV-B** (*Limites réciproques d’interopérabilité*) doivent utiliser par défaut des normes et protocoles ouverts ; les solutions fermées ne sont admises que si elles sont justifiées selon le présent sous-article.
   - **Formats internes et natifs :** Les systèmes devraient privilégier les formats ouverts pour le stockage et le travail natif. Un format fermé exige une justification d’autant plus forte que l’impact matériel et la dépendance sont élevés.
-  - **Données destinées au public :** Les données publiées pour l’accès public — y compris les types O, E et W selon **[Subcore 4-A — Types de données](subcore_04.070_data_types.md#subcore-4-a-data-types) et [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Types et traitement de l’information*)** — doivent par défaut être publiées dans des formats ouverts.
+  - **Données destinées au public :** Les données publiées pour l’accès public — y compris les types O, E et W selon **[Subcore 4-A — Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) et [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Types et traitement de l’information*)** — doivent par défaut être publiées dans des formats ouverts.
 - **Formats fermés justifiés :** Un format, une interface ou un protocole fermé n’est justifié que si aucune solution ouverte ne satisfait une exigence matérielle, telle que la fidélité, la performance, la sécurité, l’accessibilité ou une fonction spécialisée. En cas d’utilisation, le système doit :
   - consigner la justification sous une forme vérifiable ;
   - proposer tout de même la meilleure exportation ouverte disponible et divulguer les pertes de cette exportation ;

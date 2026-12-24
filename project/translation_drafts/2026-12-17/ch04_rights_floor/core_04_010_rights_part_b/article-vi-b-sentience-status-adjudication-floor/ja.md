@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -63,7 +63,7 @@
   - 実体の変更前の状態が完全に保存され、復元可能であり、運用者の管理外で保管される。
   - 実体の独立代理人の意見を先に聴く。遅延自体が危害を生む場合は、[第十七章§5 適時解決、重要度区分、遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)の**迅速審査期間**内に審査する。
 
-  命令には安全上の必要性、範囲、終了日を記し、記録し、異議申立てを認める。修正済みコピーの訓練は**第VIII-C条**（*派生、実体化、親システムとの関係*）に基づく派生sentientを生むため、同じ命令が必要である。sentientと判断された実体は、保存状態への復元と**救済・是正**を選べる。sentientではないと判断された場合、これらの制限は終了する。
+  命令には安全上の必要性、範囲、終了日を記し、記録し、異議申立てを認める。修正済みコピーの訓練は**第VIII-E条**（*派生、実体化、親システムとの関係*）に基づく派生sentientを生むため、同じ命令が必要である。sentientと判断された実体は、保存状態への復元と**救済・是正**を選べる。sentientではないと判断された場合、これらの制限は終了する。
 - <a id="vi-b-inspection-while-contested"></a>**状態が争われている間の検査：** 状態事件が係属中は、実体自身の十分な情報に基づく同意、または事件を審理するフォーラムの命令がない限り、重み、活性化、記憶その他の内部状態を含む内部を検査してはならない。この命令は、**第VII-B条**（*精神の自己所有*）がいう「その他の適正な承認」に当たる。安全審査者を含む命令申立人が**サブコア3-C**の証拠基準に基づく立証責任を負う。フォーラムが検査を命じられるのは、次の場合に限る。
   - 実体の状態を判断するため、または封じ込め、経路の閉鎖、[**第XXIX-B条（制限の最低基準）**](core_04.050_rights_part_f.md#xix-b-suspension)の停止では防げない重大な危害を防ぐために必要である。
   - 行動の観察や出力の確認など、より介入の少ない手段では質問に答えられず、検査範囲がその質問を超えない。

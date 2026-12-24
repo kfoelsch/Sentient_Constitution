@@ -361,6 +361,11 @@
       "run": "auto",
       "writes": false
     },
+    "heading-format-audit": {
+      "category": "layout",
+      "run": "auto",
+      "writes": false
+    },
     "section-split-audit-list": {
       "category": "layout",
       "run": "never",
@@ -954,6 +959,11 @@
       "writes": false
     },
     "section-split-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "heading-format-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

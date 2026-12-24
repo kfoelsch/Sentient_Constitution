@@ -926,7 +926,7 @@ The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Smal
   - **Any independent relying body may verify:** the verify seat is satisfied by any independent body with published authority to rely on the Standing Record, not by how formal it is; where no such body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
   - **No group needed:** a sentient acting alone may seek a record of their own contribution, and a group without a System Charter or Institutional Charter, or one that is not an Institution, does not block its members.
 - **Inputs and seats:**
-  - **Own materials are inputs:** a claimant's own account, logs, and photos, and a member's statement about another member's share, are inputs and never verification.
+  - **Own materials are inputs:** a claimant's own account, logs, and photos, and a member's statement about another member's share of the work, are inputs and never verification.
   - **Seats stay separate:** no one both verifies and holds the same Standing Record, and neither seat may be a claimant or inside a claimant's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); the same holds for a violation Standing Record in an informal setting.
 - **Limits:**
   - **No formal-institution bar:** requiring verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the arbitrary-gatekeeping pattern of [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).

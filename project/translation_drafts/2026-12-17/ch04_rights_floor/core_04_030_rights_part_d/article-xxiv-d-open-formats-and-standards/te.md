@@ -1,4 +1,9 @@
-<!-- Locale: te | Source file SHA: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b | Section SHA: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 | Source title: Article XXIV-D: Open Formats and Standards | Source anchor: #article-xxiv-d-open-formats-and-standards | AI-assisted, unreviewed -->
+<!-- locale: te -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- source-title: Article XXIV-D: Open Formats and Standards -->
+<!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
 #### ఆర్టికల్ XXIV-D: ఓపెన్ ఫార్మాట్లు మరియు ప్రమాణాలు
 
@@ -11,7 +16,7 @@
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*Portability Rights*);
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) మరియు [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) మరియు [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 </details>
 
@@ -40,7 +45,7 @@
   - **నిష్క్రమణ:** **Article XXIV-A** (*Portability Rights*) కింద ఎగుమతి, మార్పిడి మార్గాలు—నిర్మాణం, మెటాడేటా, సంబంధాలు లేదా నిష్ఠలో గణనీయమైన నష్టం లేకుండా డేటాను మోయగల ఓపెన్ ఫార్మాట్ ఉన్నచోట—కనీసం ఒక ఓపెన్ ఫార్మాట్‌ను అందించాలి.
   - **పరస్పర అనుసంధానం:** **Article XXIV-B** (*Reciprocal Interoperability Boundaries*) కింద అనుసంధాన సరిహద్దులు సాధారణంగా ఓపెన్ ప్రమాణాలు, ప్రోటోకాళ్లను ఉపయోగించాలి; ఈ ఉప-ఆర్టికల్ ప్రకారం సమర్థించబడినప్పుడే మూసివున్న వాటిని ఉపయోగించాలి.
   - **అంతర్గత, స్థానిక ఫార్మాట్లు:** నిల్వ మరియు స్థానిక పని ఫార్మాట్లకు వ్యవస్థలు ఓపెన్ ఎంపికలను ప్రాధాన్యపరచాలి. మూసివున్న ఫార్మాట్‌కు ప్రభావం, ఆధారపడటానికి అనుగుణంగా మరింత బలమైన సమర్థన అవసరం.
-  - **ప్రజలకు కనిపించే డేటా:** ప్రజా ప్రాప్తి కోసం ప్రచురించే డేటా—**[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) మరియు [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** కింద Type O, Type E, Type W సహా—సాధారణంగా ఓపెన్ ఫార్మాట్లలో ప్రచురించాలి.
+  - **ప్రజలకు కనిపించే డేటా:** ప్రజా ప్రాప్తి కోసం ప్రచురించే డేటా—**[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) మరియు [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** కింద Type O, Type E, Type W సహా—సాధారణంగా ఓపెన్ ఫార్మాట్లలో ప్రచురించాలి.
 - **సమర్థించబడిన మూసివున్న ఫార్మాట్లు:** నిష్ఠ, పనితీరు, భద్రత, సైబర్ భద్రత, ప్రాప్యత లేదా ప్రత్యేక పనితీరువంటి గణనీయమైన అవసరాన్ని ఏ ఓపెన్ ప్రత్యామ్నాయమూ తీర్చలేనప్పుడే మూసివున్న ఫార్మాట్, ఇంటర్‌ఫేస్ లేదా ప్రోటోకాల్ సమర్థించబడుతుంది. దానిని ఉపయోగిస్తే వ్యవస్థ తప్పనిసరిగా:
   - సమర్థనను ఆడిట్ చేయగల రూపంలో నమోదు చేయాలి;
   - అందుబాటులో ఉన్న ఉత్తమ ఓపెన్ ఎగుమతిని ఇంకా అందించి, ఆ ఎగుమతిలో ఏమి కోల్పోతుందో వెల్లడించాలి;

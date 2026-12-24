@@ -645,7 +645,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions),
   - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity),
   - [Ecological Recovery Capacity](ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), and
-  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility).
+  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
 
 </details>
 

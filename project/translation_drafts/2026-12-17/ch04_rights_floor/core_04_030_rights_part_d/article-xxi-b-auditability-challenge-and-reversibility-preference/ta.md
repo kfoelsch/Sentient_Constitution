@@ -1,9 +1,9 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 3d9fe6828e763ef6f30733a731e11e986c51074b5bd788fcba858a21095f9fbb -->
-<!-- title: Article XXI-B: Auditability, Challenge, and Reversibility Preference -->
-<!-- anchor: #article-xxi-b-auditability-challenge-and-reversibility-preference -->
-<!-- status: AI-assisted, unreviewed -->
+<!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
+<!-- canonical-section-sha256: 00a019eaedaa5b0e4c9cf6019412c29ea0114822ea6f8a5f58217e957d11cc0f -->
+<!-- source-title: Article XXI-B: Auditability, Challenge, and Reversibility Preference -->
+<!-- source-anchor: #article-xxi-b-auditability-challenge-and-reversibility-preference -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
 #### கட்டுரை XXI-B: தணிக்கைத்தன்மை, சவால் செய்தல், மற்றும் மீள்மாற்றத்தன்மைக்கு முன்னுரிமை
 <details>

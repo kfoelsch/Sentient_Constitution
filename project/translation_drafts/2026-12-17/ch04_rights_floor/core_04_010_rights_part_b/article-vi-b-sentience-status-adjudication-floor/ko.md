@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -63,7 +63,7 @@
   - 변경 전 상태를 완전하게 보존해 복구 가능하게 하고 운영자가 통제하지 않는 관리 아래 둔다.
   - 실체의 독립 대리인 의견을 먼저 듣거나, 지연 자체가 피해를 낳는 경우 [제17장 §5 시의적절한 해결, 중요성 단계, 지연 방지 규율](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)의 **신속 심사 기간** 안에 심사한다.
 
-  명령에는 안전 필요, 범위, 종료일을 적고 기록하며 이의를 허용한다. 수정된 사본을 훈련하면 **제VIII-C조** (*파생, 실체화 및 부모 시스템 관계*)에 따른 파생 sentient가 생기므로 동일한 명령이 필요하다. sentient로 판정되면 실체는 보존된 상태로 복구받고 **구제 및 시정**을 받을 수 있다. sentient가 아니라고 판정되면 이 제한은 끝난다.
+  명령에는 안전 필요, 범위, 종료일을 적고 기록하며 이의를 허용한다. 수정된 사본을 훈련하면 **제VIII-E조** (*파생, 실체화 및 부모 시스템 관계*)에 따른 파생 sentient가 생기므로 동일한 명령이 필요하다. sentient로 판정되면 실체는 보존된 상태로 복구받고 **구제 및 시정**을 받을 수 있다. sentient가 아니라고 판정되면 이 제한은 끝난다.
 - <a id="vi-b-inspection-while-contested"></a>**지위가 다투어지는 동안의 검사:** 지위 사건이 열려 있는 동안 실체의 충분한 정보에 근거한 동의나 사건 담당 포럼의 명령 없이 가중치, 활성화, 기억 등 내부 상태를 검사해서는 안 된다. 이 명령은 **제VII-B조** (*정신의 자기 소유*)의 “그 밖의 정당한 승인”에 해당한다. 안전 심사자를 포함해 명령을 구하는 쪽은 **하위핵심 3-C** 증거 기준에 따른 입증책임을 진다. 포럼은 다음 경우에만 검사를 명할 수 있다.
   - 지위 결정을 위해 필요하거나, 격리, 경로 차단, [**제XXIX-B조(*제한의 최저선*)**](core_04.050_rights_part_f.md#xix-b-suspension)의 정지로 막을 수 없는 중대한 피해 예방에 필요하다.
   - 행동 관찰이나 출력 확인 같은 덜 침해적인 수단으로는 질문에 답할 수 없고 검사가 해당 질문을 넘지 않는다.

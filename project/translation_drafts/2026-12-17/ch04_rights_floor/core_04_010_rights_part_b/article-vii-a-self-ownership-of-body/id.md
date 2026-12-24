@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -45,7 +45,7 @@ Pasal ini melindungi kepemilikan diri setiap makhluk sentien atas tubuh dan susu
 - **Persyaratan kesehatan publik:** kewajiban vaksinasi atau perawatan pencegahan maupun tes serupa membatasi hak menolak perawatan. Persyaratan semacam itu hanya diizinkan jika lulus [Bab Dua §7.1 Disiplin Pembatasan](core_02.000_values_principles.md#71-limitation-discipline) dan memenuhi seluruh syarat berikut:
   - **Neraca bahaya mendukungnya:** bahaya terhadap makhluk sentien lain yang diperkirakan dapat dicegah, diukur dalam [Unit Setara Masa Hidup (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ), harus jelas melebihi bahaya yang diperkirakan menimpa makhluk sentien yang wajib mematuhinya, juga diukur dalam LEQU. Angka kedua mencakup risiko kesehatan dari tindakan dan hilangnya kendali atas tubuh sendiri, dalam batas [Subcore 10-D §3.2 Batas Penggunaan LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ). Risiko yang hanya menimpa makhluk sentien itu sendiri tidak dihitung untuk mendukung kewajiban.
   - **Pengecualian memakai neraca yang sama:** siapa pun yang diperkirakan menanggung bahaya dari tindakan lebih besar daripada bagian pribadinya dari bahaya yang dicegah, mendapat pengecualian agar tak ada makhluk sentien menanggung kerugian bersih. Ruang bagi masalah nurani tetap ada menurut [**Pasal XI-A** (*Kebebasan Nurani, Agama, dan Pandangan Dunia yang Sebanding*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview), sesuai [Proporsionalitas](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-  - **Makhluk sentien yang sedang berkembang:** jika makhluk sentien yang sedang berkembang belum dapat memberikan persetujuan terinformasi, pengasuh memutuskan menurut standar kepentingan terbaik dalam [**Pasal VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Makhluk Sentien yang Sedang Berkembang, Kepentingan Terbaik, dan Kapabilitas Bertahap*).
+  - **Makhluk sentien yang sedang berkembang:** jika makhluk sentien yang sedang berkembang belum dapat memberikan persetujuan terinformasi, pengasuh memutuskan menurut standar kepentingan terbaik dalam [**Pasal VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Makhluk Sentien yang Sedang Berkembang, Kepentingan Terbaik, dan Kapabilitas Bertahap*).
     - Perlindungan yang diberikan tindakan itu kepada makhluk yang sedang berkembang sendiri diperhitungkan dalam keputusan tersebut, tetapi tidak mendukung persyaratan kesehatan publik.
     - Nurani atau kenyamanan pengasuh tidak menggantikan nurani makhluk yang sedang berkembang.
     - Penolakan yang tidak memenuhi standar kepentingan terbaik ditinjau menurut Pasal itu, bukan dipaksakan menurut aturan kesehatan publik ini.

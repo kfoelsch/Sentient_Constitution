@@ -2026,7 +2026,7 @@ inventors must explain an invention well enough for others to rebuild it, and ca
 
 ##### Article XXIII-G: Open-Licensing Fees for Functional Works
 
-during the open-licensing phase of a functional work, the fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the verified gain, and a smaller share the more widely the invention is used, but never less than 1% unless the inventor chooses to charge less or waive the fee. It does not depend on what the market will bear. The one-half share is an outer limit that an adopter may set lower; the 1% fee floor sets a minimum where a fee is charged unless the inventor chooses lower.
+during the open-licensing phase of a functional work, the fee is worked out as fair wages for the time the invention saves or the good it does, so inventions that make everyone more productive earn more. The fee may take at most half of the verified gain, and a smaller share of it the more widely the invention is used, but never less than 1% unless the inventor chooses to charge less or waive the fee. It does not depend on what the market will bear. The one-half limit is an outer limit that an adopter may set lower; the 1% fee floor sets a minimum where a fee is charged unless the inventor chooses lower.
 
 [Source](../../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works)
 
@@ -2610,11 +2610,11 @@ the System Charter or Institutional Charter is where the seats get names. It car
 
 [Source](../../core_05.000_charters.md#62-what-makes-a-seat-placement-valid)
 
-##### 6.3 What a System Charter or Institutional Charter Owes the Map
+##### 6.3 How a System Charter or Institutional Charter Must Provide the Map
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_05.000_charters.md#63-what-a-system-charter-or-institutional-charter-owes-the-map)
+[Source](../../core_05.000_charters.md#63-how-a-system-charter-or-institutional-charter-must-provide-the-map)
 
 ##### 6.4 Which System Charter or Institutional Charter Holds Which Map
 

@@ -565,6 +565,13 @@
       "status": "blocking"
     },
     {
+      "id": "MD-HEADING-FORMAT-01",
+      "legacy_ref": "headings have no trailing period and numbered subsections use Markdown headings",
+      "summary": "Markdown headings (# through ######) in the binding corpus may not end in a trailing period (excluding ellipses), and numbered subsections use real Markdown headings (#### N.K Title) rather than standalone bold-numbered lines (**N.K. Title.**). Older bold-numbered subsections sit in a shrink-only baseline.",
+      "make_target": "heading-format-audit",
+      "status": "blocking"
+    },
+    {
       "id": "CHAPTER-S2-WHY-01",
       "legacy_ref": "section 2 explains why the chapter or file exists",
       "summary": "Every core chapter lead file (core_NN.000) and every subcore lead file has a ### 2. Why … section that contains a **Grounded in:** label on its own line followed by a bulleted list. The Preamble and Chapter Two (principle text) are exempt.",

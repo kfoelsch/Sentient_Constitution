@@ -1,4 +1,9 @@
-<!-- Locale: pt | Source file SHA: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b | Section SHA: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 | Source title: Article XXIV-D: Open Formats and Standards | Source anchor: #article-xxiv-d-open-formats-and-standards | AI-assisted, unreviewed -->
+<!-- locale: pt -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- source-title: Article XXIV-D: Open Formats and Standards -->
+<!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
+<!-- translation-status: AI-assisted, unreviewed -->
 
 #### Artigo XXIV-D: Formatos e Padrões Abertos
 
@@ -11,7 +16,7 @@
   - [Artigo XXIV-A](#article-xxiv-a-portability-rights) (*Direitos de Portabilidade*);
   - [Artigo XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Limites Recíprocos de Interoperabilidade*);
   - [Artigo XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Regra contra Aprisionamento Tecnológico*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Tipos de Dados*) e [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos e Tratamento de Informação*) — Tipos e tratamento de informação**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Tipos de Dados*) e [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos e Tratamento de Informação*) — Tipos e tratamento de informação**;
   - **CJS-3.130 §17** (*termos de interoperabilidade, portabilidade e integridade da saída*).
 </details>
 
@@ -35,7 +40,7 @@ Este Artigo estabelece o patamar de formatos abertos exigido dos sistemas:
   - **Saída:** As vias de exportação e migração do **Artigo XXIV-A** (*Direitos de Portabilidade*) devem oferecer ao menos um formato aberto sempre que ele puder transportar os dados sem perda material de estrutura, metadados, relações ou fidelidade.
   - **Interoperabilidade:** Os limites de integração do **Artigo XXIV-B** (*Limites Recíprocos de Interoperabilidade*) devem usar, por padrão, padrões e protocolos abertos; opções fechadas só podem ser usadas quando justificadas por este subartigo.
   - **Formatos internos e nativos:** Os sistemas devem preferir formatos abertos para armazenamento e trabalho nativo. Um formato fechado exige justificativa tanto mais forte quanto maiores forem o impacto material e a dependência.
-  - **Dados voltados ao público:** Dados publicados para acesso público — inclusive os Tipos O, E e W conforme **[Subcore 4-A — Tipos de Dados](subcore_04.070_data_types.md#subcore-4-a-data-types) e [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos e tratamento de informação*)** — devem, por padrão, ser publicados em formatos abertos.
+  - **Dados voltados ao público:** Dados publicados para acesso público — inclusive os Tipos O, E e W conforme **[Subcore 4-A — Tipos de Dados](subcore_04.010_data_types.md#subcore-4-a-data-types) e [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos e tratamento de informação*)** — devem, por padrão, ser publicados em formatos abertos.
 - **Formatos fechados justificados:** Um formato, interface ou protocolo fechado só se justifica quando nenhuma alternativa aberta satisfaz uma exigência material, como fidelidade, desempenho, segurança, acessibilidade ou função especializada. Quando usar uma opção fechada, o sistema deve registrar a justificativa de forma auditável; oferecer a melhor exportação aberta disponível e divulgar suas perdas; documentá-la o suficiente para permitir migração ou depositar a documentação em custódia independente; e rever periodicamente a escolha, inclusive a cada certificação ou revalidação de impacto material, à medida que amadurecem alternativas abertas. Conveniência, economia operacional ou posição estabelecida não bastam, por si sós, para justificar formato fechado. Um formato fechado cujo efeito principal seja impedir saída ou mudança viola o **Artigo XXIV-C** (*Regra contra Aprisionamento Tecnológico*).
 - **Transição de Adoção:** Um sistema já em operação quando este subartigo começar a se aplicar deve divulgar um plano de migração e cumprir, por padrão, os deveres de interoperabilidade, formato interno e dados públicos no prazo de **um ano**.
   - Os adotantes podem definir outro prazo de Transição de Adoção para classes de sistemas, com justificativa publicada, por meio da incorporação em [Capítulo Vinte e Quatro](core_24.000_incorporation.md).

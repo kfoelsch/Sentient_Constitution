@@ -84,10 +84,10 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
       - [Stewardship](stewardship_and_trust.md#defc36-stewardship)
       - [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing)
     - **sustainability and ecology:**
-      - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability)
+      - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
       - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity)
       - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
-      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility)
+      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)
     - **shared foundations:**
       - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
       - [Proportionate Cross-System Support](efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support)
@@ -130,13 +130,13 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
   - [*Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](safety_resilience_emergency.md#defc-s6-resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
   - [Def.C3 *Stewardship, Governance Discipline, and Shared-System Capacity*](stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)
 - **Sustainability:**
-  - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability)
+  - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
   - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint)
   - [*Ecological Integrity, Footprint, and Sustainability*](ecology_and_sustainability.md#ecological-footprint-semi-independent)
 - **Ecological wellbeing:**
   - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity)
   - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
-  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility)
+  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)
 - **Dependency and cross-system support:**
   - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*)
   - [Cross-System Extraction](efficiency_capacity_dependency.md#defc-s31-cross-system-extraction)

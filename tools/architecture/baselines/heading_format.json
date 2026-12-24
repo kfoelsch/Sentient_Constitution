@@ -1,0 +1,138 @@
+{
+  "rule": "MD-HEADING-FORMAT-01",
+  "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
+  "entries": [
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::32fe29d21ccf",
+      "snippet": "bold-subsection | **8.5. Update the System Data Types Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::3e76fd1d99ff",
+      "snippet": "bold-subsection | **8.7. Default uncertain System Data Types Record fields.**"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::71b7738531fd",
+      "snippet": "bold-subsection | **8.6. Correct the System Data Types Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::7914b3e9a914",
+      "snippet": "bold-subsection | **8.1. Own the System Data Types Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::898c3aaafb8d",
+      "snippet": "bold-subsection | **8.4. Challenge the System Data Types Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::9013041ea049",
+      "snippet": "bold-subsection | **8.2. Disclose the System Data Types Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::b35429d9ac19",
+      "snippet": "bold-subsection | **8.3. Audit the System Data Types Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::1a36307cbb13",
+      "snippet": "bold-subsection | **1.1. Holistic classification.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::1ec0053ea2bb",
+      "snippet": "bold-subsection | **1.4. Alignment-status certification and ambiguity default.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::1fbee0046038",
+      "snippet": "bold-subsection | **7.6. Correct the System Classification Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::28407d7e8a51",
+      "snippet": "bold-subsection | **7.8. Org roles that protect the System Classification Record (Class A/B).**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::3339cd4f09d1",
+      "snippet": "bold-subsection | **7.1. Own the System Classification Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::351d950a3962",
+      "snippet": "bold-subsection | **7.10. Record component findings under the system's class.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::5221004f39f0",
+      "snippet": "bold-subsection | **7.7. Default uncertain System Classification Record fields.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::69ed13914419",
+      "snippet": "bold-subsection | **1.2. Classification and existential risk.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::811591f48ffb",
+      "snippet": "bold-subsection | **7.9. Prove the class stated in the System Classification Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::8bbd75341652",
+      "snippet": "bold-subsection | **7.5. Update the System Classification Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::b8fc3ab6fa69",
+      "snippet": "bold-subsection | **7.3. Audit the System Classification Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::bc51b049507b",
+      "snippet": "bold-subsection | **1.3. Mandatory, functional classification.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c38b8f543119",
+      "snippet": "bold-subsection | **7.4. Challenge the System Classification Record.**"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::da09b2dac984",
+      "snippet": "bold-subsection | **7.2. Disclose the System Classification Record.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::390cc5bdd752",
+      "snippet": "bold-subsection | **5.2. Constraint on cross-domain linkage.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::539317b615e1",
+      "snippet": "bold-subsection | **4.5. Proportional attribution and retention.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::555fc129d67a",
+      "snippet": "bold-subsection | **7.3. Collection notice and deletion.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::58d83d5bc667",
+      "snippet": "bold-subsection | **7.2. Continuity-critical collection and exportability.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::6342c9057e97",
+      "snippet": "bold-subsection | **4.3. Integrity of data handling and transformation.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::8acbca6dbe79",
+      "snippet": "bold-subsection | **5.4. Creative, expressive, and low-risk attribution exception.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::9191c670ad82",
+      "snippet": "bold-subsection | **5.3. Attribution and accountability requirements.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::91e6412546ca",
+      "snippet": "bold-subsection | **4.4. Accountability and attribution in data use.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::b83b122fc9c0",
+      "snippet": "bold-subsection | **5.1. Separation of data domains.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::d382c771212b",
+      "snippet": "bold-subsection | **7.1. Identity self-ownership and recoverability.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::f984243dec1e",
+      "snippet": "bold-subsection | **4.2. Transparency levels and audit access.**"
+    },
+    {
+      "key": "subcore_04.020_data_governance_and_control.md::fecb734786d5",
+      "snippet": "bold-subsection | **4.1. Reclassification and lifecycle governance.**"
+    }
+  ]
+}

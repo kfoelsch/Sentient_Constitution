@@ -39,10 +39,6 @@
       "snippet": "§5 What Each Class Requires: 5 groups"
     },
     {
-      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::f941ed18c933",
-      "snippet": "§3 Measuring a Process's Risk: 2 groups"
-    },
-    {
       "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::b73bf39003b7",
       "snippet": "§4 Mandatory and Discretionary Triggers: 2 groups"
     },
@@ -245,18 +241,6 @@
     {
       "key": "subcore_07.200_public_root_cause_evaluation_office.md::95b980048823",
       "snippet": "§3 Independence and Placement: 3 groups"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::02ed743f70b8",
-      "snippet": "§6 Domain Taxonomy, Ordinary Examples, and Scarce-Capacity Handling: 5 groups"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::79e449d42508",
-      "snippet": "§4 Dependency Types (Dep-A–P): 4 groups"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::c35cc9316da3",
-      "snippet": "§3 Criticality, Concentration, Temporal, and Adversarial Factors: 5 groups"
     },
     {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::85606ac01ee8",

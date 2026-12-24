@@ -99,7 +99,7 @@ Cross-domain governance, separation, and record-keeping rules carry out the data
 
 *In plain terms: the same rules cannot fit a weather report and a medical record. Typing data says which protections each kind carries, so a system cannot treat sensitive data as if it were open.*
 
-Data about sentients can protect them or be used against them, and the difference often depends on what kind of data it is and who can reach it. Without fixed types, a system can label sensitive data as routine, combine harmless pieces into a profile, or hold back public information it owes. The types and their access bands give every system the same starting point: what is open by default, what only audits may see, what is restricted, and what belongs to its creator.
+Data about sentients can protect them or be used against them, and the difference often depends on what kind of data it is and who can reach it. Without fixed types, a system can label sensitive data as routine, combine harmless pieces into a profile, or hold back information it must make public. The types and their access bands give every system the same starting point: what is open by default, what only audits may see, what is restricted, and what belongs to its creator.
 
 **Grounded in:**
 

@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 2-A** under Chapter Two (*Values and Principles*).
 >
 > **Upstream:** [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
-> **Downstream:** [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
+> **Downstream:** [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
 
 </details>
 
@@ -22,7 +22,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
-- Read with: [Subcore 8-A §7.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials) (*the risk line*); [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
+- Read with: [Subcore 8-A §4.1 Risk Line](subcore_08.010_system_classification.md#risk-line); [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
 
 </details>
 
@@ -86,18 +86,54 @@ A process can be steady and still cause too much harm. So each reading asks two 
 
 *In plain terms: each process's risk is stated as the harm it can be expected to do to others per year, in Lifespan Equivalent Units, using the same method as everywhere else in this Constitution.*
 
-Each Operating Party assesses the risk of each of its processes on these terms:
+Each Operating Party assesses the risk of each of its processes on the terms of this section.
+
+#### 3.1 The Basic Measure
+
+Every process is measured this way:
 
 - **The measure:** the process's **yearly LEQU at risk**, measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) provides for a process: for each way the process can fail or cause harm, how likely that is per year, times how many it would reach, times the LEQU each would lose, added across the ways it can fail.
-- **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
 - **What does not count:** a risk that falls only on the sentient who chose it, and a risk disclosed to and accepted by those who bear it and managed with care, as **Subcore 10-D** provides.
 
-**How the assessment is used:**
+#### 3.2 Severe Dangers
 
-- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §7.1 Risk line](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials), the higher class applies until better data show otherwise.
+Dangers too severe for an average alone are handled this way:
+
+- **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+- **Shared existential causal pathways:** a causal pathway to [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets every condition of the existential-risk route in [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) is handled apart:
+  - **Published beside the figure:** it is assessed and published beside the yearly LEQU at risk, not added into it, and it makes the system at least Class B by that route
+  - **Everything else counts:** all other harm the process can do counts in full, and so does a causal pathway that fails any of those conditions
+
+#### 3.3 Environmental Stress
+
+*In plain terms: many small loads on nature add up to a large one. Each process counts the part it adds, so a small source stays small and a large source cannot hide in the crowd.*
+
+[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share):
+
+- **Finding the Environmental Stress Share:**
+  - **For each pressure:** multiply the amount the process adds per year by the LEQU that each unit can be expected to cost others over its whole effect
+  - **All pressures together:** add the results across every pressure the process puts on living systems, counting the same harm only once
+  - **Where it lands:** a load on an ecosystem that is already stressed counts at the higher cost it has there
+  - **No splitting:** sources under common control are added together
+- **Products count too:**
+  - **What is added:** whoever extracts, makes, or imports a product also counts what it releases or uses up in ordinary use and disposal, such as the gases from a fuel when it is burned
+  - **Who does not add it:** a seller that only passes the product on counts its own operations, not the product's use
+  - **Counted once in the total:** the user counts the same release in its own Environmental Stress Share. These figures only place each system in a system class, so both may count it, while the total that limits are set on counts it once
+- **What the figure means:**
+  - **No excuse in being one of many:** the Environmental Stress Share counts in full, whether or not stopping this one source would change the outcome
+  - **Not the whole catastrophe:** the Environmental Stress Share takes the place of the worst-outcome rule in [§3.2 Severe Dangers](#32-severe-dangers), unless the process's own amount could by itself bring about the outcome or cross a tipping point
+- **The figure per unit:** the Public Risk Office publishes it under [Subcore 7-E §4.2 How It Assesses Risk](subcore_07.050_public_risk_office.md#42-how-it-assesses-risk). Until it does, the Operating Party uses the best published independent estimate and says which.
+
+The same method applies to any other danger that builds up from many sources.
+
+#### 3.4 How the Assessment Is Used
+
+Each assessment is stated, published, and used on these terms:
+
+- **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §4.1 Risk Line](subcore_08.010_system_classification.md#risk-line), the higher class applies until better data show otherwise.
 - **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
 - **What the figure does and does not do:**
-  - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
+  - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
   - **It restricts no one:** a high figure is not by itself a reason to halt, limit, license, or penalize any sentient or Operating Party. Any such restriction needs its own showing under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*).
   - **It accuses no one:** it is not an entry in anyone's Standing Record. Conduct that puts others at risk is recorded only after a verified violation finding, as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) provides.
 
@@ -106,8 +142,8 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §7.1 Eligibility and Threshold Differentials](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials).
-- Read with: [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity).
+- Upstream: [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
+- Read with: [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity).
 
 </details>
 
@@ -117,7 +153,7 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 Each process has a **monitoring class**, set as follows:
 
-- **Process class:** apply the class tests of [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-eligibility-and-threshold-differentials), including its risk line, to the process alone, as if it were a System of its own.
+- **Process class:** apply the class tests of [Subcore 8-A §§4–5](subcore_08.010_system_classification.md#4-finding-the-system-class), including the risk line, to the process alone, as if it were a System of its own.
 - **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
 - **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
 
@@ -131,7 +167,7 @@ Each process has a **monitoring class**, set as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity).
+- Upstream: [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity).
 - Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (17.000 §5) (*Review cadence*).
 
 </details>

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -45,7 +45,7 @@
 - **公衆衛生上の要件：** ワクチン接種または同様の予防治療・検査の要件は、医療を拒否する権利を制限する。[第二章§7.1 制限規律](core_02.000_values_principles.md#71-limitation-discipline)を満たし、次の全条件を満たす場合のみ許される。
   - **害の比較が要件を支持する：** 要件が他のsentientに防ぐと予測される害を[寿命相当単位（LEQU）](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)で測定した値が、従うsentientに与えると予測される害（同じくLEQUで測定）を明確に上回る。後者には措置の健康リスクと身体の自己決定を失う害を含め、[サブコア10-D §3.2 LEQU利用の限界](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ)に従う。そのsentientだけに及ぶ危険は要件の根拠に数えない。
   - **例外にも同じ比較を適用：** 措置の予測される害が、その人に割り当てられる予防利益を上回る場合、その人を免除する。sentientに純損失を負わせてはならない。[**第XI-A条**（*良心、宗教、同等の世界観の自由*）](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview)に基づく良心上の余地は、[比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality)に沿って残る。
-  - **発達中のsentient：** まだ十分な情報に基づく同意をできない発達中のsentientについては、養育者が[**第VIII-D条**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability)（*発達中のsentient、最善の利益、段階的能力*）の最善利益基準に従って決める。
+  - **発達中のsentient：** まだ十分な情報に基づく同意をできない発達中のsentientについては、養育者が[**第VIII-F条**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability)（*発達中のsentient、最善の利益、段階的能力*）の最善利益基準に従って決める。
     - 措置が発達中のsentient自身を守る利益はその判断に算入するが、公衆衛生要件の正当化には算入しない。
     - 養育者自身の良心や便宜を発達中のsentientの利益の代わりにしてはならない。
     - 最善利益基準を満たさない拒否は同条に基づき審査し、この公衆衛生規則で強制しない。

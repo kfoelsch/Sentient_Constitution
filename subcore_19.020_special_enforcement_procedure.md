@@ -306,7 +306,7 @@ The evaluator must apply [Subcore 2-B — Root-Cause Analysis and Corrective Act
 - **Opening an evaluation:**
   - **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement): the same kind of binding order repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same body or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
   - **Automatic triggers:** an evaluation also opens without a referral when:
-    - the same body misses time limits, or has refusals, stalling, or mal-enforcement findings, in more than a published share of its cases over a review period. Each adopter publishes the share and the period, and the threshold may not be set so high that a recurring failure escapes evaluation; or
+    - the same body misses time limits, or has refusals, stalling, or mal-enforcement findings, in more than a published share of its cases over a review period. Each adopter publishes that share of cases and the period, and the threshold may not be set so high that a recurring failure escapes evaluation; or
     - any step of enforcement causes a death or serious bodily injury.
 
     The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.

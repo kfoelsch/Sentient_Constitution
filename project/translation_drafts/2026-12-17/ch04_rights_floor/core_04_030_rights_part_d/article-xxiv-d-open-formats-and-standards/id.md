@@ -1,4 +1,10 @@
-<!-- Locale: id | Source file SHA: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b | Section SHA: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 | Source title: Article XXIV-D: Open Formats and Standards | Source anchor: #article-xxiv-d-open-formats-and-standards | AI-assisted, unreviewed -->
+<!-- locale: id -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- source-title: Article XXIV-D: Open Formats and Standards -->
+<!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
 #### Pasal XXIV-D: Format dan Standar Terbuka
 
 *Secara sederhana: sistem sebaiknya memakai format, antarmuka, dan protokol terbuka yang dapat dibaca dan diterapkan siapa saja tanpa izin atau biaya, kecuali tidak ada pilihan terbuka yang memenuhi kebutuhan. Jalur keluar harus selalu mencakup format terbuka bila dapat digunakan. Aturan ini mengikat sistem, bukan individu yang memilih format untuk karyanya sendiri; format terbuka tidak berarti kontennya terbuka.*
@@ -16,7 +22,7 @@ Pasal ini menetapkan batas dasar format terbuka bagi sistem:
   - **Keluar:** Jalur ekspor dan migrasi berdasarkan **Pasal XXIV-A** (*Hak Portabilitas*) harus menawarkan setidaknya satu format terbuka jika format itu dapat membawa data tanpa kehilangan material dalam struktur, metadata, hubungan, atau fidelitas.
   - **Interoperabilitas:** Batas integrasi menurut **Pasal XXIV-B** (*Batas Interoperabilitas Timbal Balik*) harus menggunakan standar dan protokol terbuka sebagai pilihan baku; pilihan tertutup hanya boleh digunakan jika dibenarkan menurut subpasal ini.
   - **Format internal dan asli:** Sistem sebaiknya mengutamakan format terbuka untuk penyimpanan dan format kerja asli. Format tertutup memerlukan alasan yang makin kuat seiring dampak material dan ketergantungan.
-  - **Data untuk umum:** Data yang diterbitkan untuk akses publik—termasuk jenis O, E, dan W menurut **[Subcore 4-A — Jenis Data](subcore_04.070_data_types.md#subcore-4-a-data-types) dan [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Jenis dan penanganan informasi*)**—harus diterbitkan dalam format terbuka sebagai pilihan baku.
+  - **Data untuk umum:** Data yang diterbitkan untuk akses publik—termasuk jenis O, E, dan W menurut **[Subcore 4-A — Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types) dan [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Jenis dan penanganan informasi*)**—harus diterbitkan dalam format terbuka sebagai pilihan baku.
 - **Format tertutup yang dibenarkan:** Format, antarmuka, atau protokol tertutup hanya dapat dibenarkan jika tidak ada alternatif terbuka yang memenuhi persyaratan material, seperti fidelitas, kinerja, keselamatan, keamanan, aksesibilitas, atau fungsi khusus. Jika digunakan, sistem harus:
   - mencatat alasan dalam bentuk yang dapat diaudit;
   - tetap menawarkan ekspor terbuka terbaik yang tersedia dan mengungkapkan hal yang hilang dalam ekspor itu;
@@ -36,7 +42,7 @@ Pasal ini menetapkan batas dasar format terbuka bagi sistem:
 <details><summary><strong>Jejak</strong></summary>
 
 - Hulu: [Bab Dua §15.3 Aspirasi Keterbukaan](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration), [Bab Dua §7 Kebebasan](core_02.000_values_principles.md#7-freedom-bounded-agency), dan [§11 Struktur Pasar](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-- Baca bersama: [Pasal XX](#article-xx-comprehensibility-and-complexity-stewardship); [Pasal XXIV-A](#article-xxiv-a-portability-rights); [Pasal XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries); [Pasal XXIV-C](#article-xxiv-c-anti-lock-in-rule); [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types); [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling); CJS-3.130 §17.
+- Baca bersama: [Pasal XX](#article-xx-comprehensibility-and-complexity-stewardship); [Pasal XXIV-A](#article-xxiv-a-portability-rights); [Pasal XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries); [Pasal XXIV-C](#article-xxiv-c-anti-lock-in-rule); [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types); [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling); CJS-3.130 §17.
 </details>
 
 <details><summary><strong>Definisi (O · M · A · C)</strong></summary>

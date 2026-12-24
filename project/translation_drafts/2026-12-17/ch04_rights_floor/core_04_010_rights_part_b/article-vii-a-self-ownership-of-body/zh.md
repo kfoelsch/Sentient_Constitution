@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,7 +43,7 @@
 - **公共卫生要求：**疫苗要求或类似的预防性治疗、检测要求，会限制拒绝护理的权利。只有通过[第二章§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)检验并满足以下每项条件时才允许：
   - **损害衡量结果支持该要求：**预计可为其他 sentient 避免的损害，以[寿命等效单位（LEQU）](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)计，必须明显超过预计施加给必须遵从者的损害，也以 LEQU 计。后一个数值同时计入措施带来的健康风险和失去身体自主权的损害，并受[子核心10-D §3.2 LEQU 使用限制](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ)约束。仅由该 sentient 自己承担的风险不得计入支持要求。
   - **豁免遵循同一衡量：**对某人而言，措施预计造成的损害超过其所分担避免损害的部分时，该人必须豁免，使任何 sentient 都不会承受净损失。依照[**第十一章-A条**（*良心、宗教及类似世界观自由*）](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview)，良心事项仍须有空间，并符合[比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality)。
-  - **正在发展的 sentient：**尚不能作出知情同意的 sentient，由照护者依照[**第八章-D条**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability)（*正在发展的 Sentient、最佳利益与渐进能力*）的最佳利益标准决定。措施给该 sentient 本身带来的保护应计入该决定，但不计入支持公共卫生要求的损害。照护者的良心或便利不得代替正在发展的 sentient 的利益。不符合最佳利益标准的拒绝，应依据该条复核，不得依本公共卫生规则执行。不得因照护者的决定而以暴露限制切断正在发展的 sentient 获得照护或教育。
+  - **正在发展的 sentient：**尚不能作出知情同意的 sentient，由照护者依照[**第八章-D条**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability)（*正在发展的 Sentient、最佳利益与渐进能力*）的最佳利益标准决定。措施给该 sentient 本身带来的保护应计入该决定，但不计入支持公共卫生要求的损害。照护者的良心或便利不得代替正在发展的 sentient 的利益。不符合最佳利益标准的拒绝，应依据该条复核，不得依本公共卫生规则执行。不得因照护者的决定而以暴露限制切断正在发展的 sentient 获得照护或教育。
   - **优先采用退出机制：**公共卫生措施的默认形式是可退出项目。措施自动向每个 sentient 提供（例如默认预约），但仅在当时获得 sentient 的知情[同意](definitions/agency_consent_expression.md#defp-s12-consent)后实施；对于正在发展的 sentient，则依前述规则由照护者同意。拒绝应简单且不受惩罚。只有已公布的 LEQU 估算表明，可退出项目加上信息共享仍不足以按损害衡量保护他人时，才可施加下列后果的强制要求。其他替代方式只有在同一衡量下提供可比保护时才计入，例如定期检测并在阳性后隔离，且确实减少传播。
   - **限制暴露，不得拘禁：**拒绝要求的 sentient 可被排除在风险集中的指定场所之外，例如护理院、医院或与易受伤害 sentient 近距离接触的工作场所。限制应按同一损害衡量确定，平等适用于造成类似风险的 sentient（若措施不能阻止传播，也包括已遵从者），范围和期限不得超过风险，并且可以质疑。隔离或检疫只适用于已感染或暴露的 sentient，无论其是否遵从，作为依[**第二十九章-B条**](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)（*限制底线*）施加的自由限制。仅仅拒绝绝不能成为拘禁理由。
   - **公开且临时：**要求必须有终止日期；公布其依据证据及 LEQU 估算；定期复核；受影响的每个 sentient 都可依[程序公平](definitions/community_and_fairness.md#defp-s31-procedural-fairness)向独立复核者提出质疑。

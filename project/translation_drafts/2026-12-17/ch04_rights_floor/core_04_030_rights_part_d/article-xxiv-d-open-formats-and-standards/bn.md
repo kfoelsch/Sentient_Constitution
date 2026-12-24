@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*স্থানান্তরযোগ্যতার অধিকার*);
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*পারস্পরিক আন্তঃকার্যক্ষমতার সীমা*);
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*লক-ইন বিরোধী নিয়ম*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*তথ্যের ধরন*) এবং [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*তথ্যের ধরন ও ব্যবস্থাপনা*) — তথ্যের ধরন ও ব্যবস্থাপনা**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*তথ্যের ধরন*) এবং [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*তথ্যের ধরন ও ব্যবস্থাপনা*) — তথ্যের ধরন ও ব্যবস্থাপনা**;
   - **CJS-3.130 §17** (*আন্তঃকার্যক্ষমতা, স্থানান্তরযোগ্যতা ও প্রস্থান-অখণ্ডতার শর্তাবলি*)।
 </details>
 
@@ -43,7 +43,7 @@
   - **প্রস্থান:** **Article XXIV-A** (*স্থানান্তরযোগ্যতার অধিকার*) অনুযায়ী রপ্তানি ও স্থানান্তরের পথগুলোতে অন্তত একটি উন্মুক্ত ফরম্যাট দিতে হবে, যেখানে তা তথ্যের কাঠামো, মেটাডেটা, সম্পর্ক বা বিশ্বস্ততায় বস্তুগত ক্ষতি ছাড়া তথ্য বহন করতে পারে।
   - **আন্তঃকার্যক্ষমতা:** **Article XXIV-B** (*পারস্পরিক আন্তঃকার্যক্ষমতার সীমা*) অনুযায়ী একীভবনের সীমানায় উন্মুক্ত মান ও প্রোটোকল ডিফল্টভাবে ব্যবহার করতে হবে; বন্ধ বিকল্প কেবল এই উপ-অনুচ্ছেদে ন্যায্যতা দেখালে ব্যবহার করা যাবে।
   - **অভ্যন্তরীণ ও নিজস্ব ফরম্যাট:** তথ্য সংরক্ষণ ও নিজস্ব কাজের ফরম্যাটে সিস্টেমের উন্মুক্ত বিকল্পকে অগ্রাধিকার দেওয়া উচিত। বন্ধ ফরম্যাটের পক্ষে বস্তুগত প্রভাব ও নির্ভরতা বৃদ্ধির সঙ্গে বাড়তি শক্তিশালী যুক্তি দিতে হবে।
-  - **জনসাধারণের জন্য তথ্য:** জনসাধারণের প্রবেশের জন্য প্রকাশিত তথ্য—**[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) এবং [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*তথ্যের ধরন ও ব্যবস্থাপনা*)** অনুযায়ী Type O, Type E, ও Type W-সহ—ডিফল্টভাবে উন্মুক্ত ফরম্যাটে প্রকাশ করতে হবে।
+  - **জনসাধারণের জন্য তথ্য:** জনসাধারণের প্রবেশের জন্য প্রকাশিত তথ্য—**[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) এবং [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*তথ্যের ধরন ও ব্যবস্থাপনা*)** অনুযায়ী Type O, Type E, ও Type W-সহ—ডিফল্টভাবে উন্মুক্ত ফরম্যাটে প্রকাশ করতে হবে।
 - **ন্যায্যতাসম্পন্ন বন্ধ ফরম্যাট:** কোনো উন্মুক্ত বিকল্প বস্তুগত প্রয়োজন—যেমন বিশ্বস্ততা, কর্মক্ষমতা, নিরাপত্তা, সুরক্ষা, প্রবেশগম্যতা বা বিশেষায়িত কাজ—পূরণ না করলেই কেবল বন্ধ ফরম্যাট, ইন্টারফেস বা প্রোটোকল ন্যায্য হতে পারে। এটি ব্যবহার করলে সিস্টেমকে:
   - নিরীক্ষাযোগ্যভাবে ন্যায্যতার কারণ নথিভুক্ত করতে হবে;
   - উপলব্ধ সেরা উন্মুক্ত রপ্তানি দিতে হবে এবং তাতে কী হারায় তা জানাতে হবে;

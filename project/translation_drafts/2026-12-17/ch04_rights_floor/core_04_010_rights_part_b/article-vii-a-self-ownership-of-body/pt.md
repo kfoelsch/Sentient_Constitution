@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -48,7 +48,7 @@ Este Artigo protege a autopropriedade do corpo e da composição genética (ou e
 - **Requisitos de saúde pública:** Uma exigência de vacinação ou de tratamento preventivo ou teste semelhante limita o direito de recusar cuidados. Só é permitida se passar pela [Disciplina de Limitação do Capítulo Dois §7.1](core_02.000_values_principles.md#71-limitation-discipline) e satisfizer todas estas condições:
   - **O balanço de danos a favorece:** o dano a outros sentients que se espera evitar, medido em [Unidades Equivalentes de Vida (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ), supera claramente o dano esperado para quem deve cumprir, também medido em LEQU. Esse segundo valor inclui risco à saúde e perda de controle sobre o próprio corpo, nos limites do [Subcore 10-D §3.2 Limites ao Uso de LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ). Risco que recaia somente sobre o próprio sentient não justifica a exigência.
   - **As exceções seguem o mesmo balanço:** fica dispensado quem sofreria com a medida mais dano do que sua parcela do dano evitado. Nenhum sentient pode ser obrigado a suportar perda líquida. Mantém-se espaço para consciência nos termos do [**Artigo XI-A** (*Liberdade de consciência, religião e visão de mundo comparável*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview), conforme a [Proporcionalidade](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-  - **Sentients em desenvolvimento:** se ainda não puder dar consentimento informado, o cuidador decide segundo o melhor interesse do [**Artigo VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Sentients em Desenvolvimento, Melhor Interesse e Capacidade Gradual*).
+  - **Sentients em desenvolvimento:** se ainda não puder dar consentimento informado, o cuidador decide segundo o melhor interesse do [**Artigo VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Sentients em Desenvolvimento, Melhor Interesse e Capacidade Gradual*).
     - A proteção que a medida dá ao próprio sentient em desenvolvimento conta na decisão, mas não no cálculo para justificar a exigência de saúde pública.
     - A consciência ou conveniência do cuidador não substitui o interesse do sentient em desenvolvimento.
     - Uma recusa que não cumpra o melhor interesse é examinada conforme aquele Artigo, e não imposta por esta regra de saúde pública.

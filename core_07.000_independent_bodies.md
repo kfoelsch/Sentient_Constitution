@@ -711,16 +711,16 @@ Every adopter has these offices, grouped as in the chart:
 
 **Technical:**
 
-- **Public Risk Office** ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)): watches material risks to others in every field, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Policy, Research Evaluation, Compensation, Standards, Root-Cause Evaluation, Health.
+- **Public Risk Office** ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)): watches material risks to others in every field, monitors environmental stress as a primary responsibility, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Policy, Research Evaluation, Compensation, Standards, Root-Cause Evaluation, Ecology, Health.
 - **Public Research Evaluation Office** ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)): rates the research claims that public decisions rely on, commissions replications, and keeps the public registry of replications and corrections. *Works with:* Policy, Stewardship, Information, Risk, Safety, Creation and Invention, Ecology, Standards, Education.
 - **Public Root-Cause Evaluation Office** ([Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office)): assigns independent leads for root-cause analyses and keeps the public register of lessons across bodies. *Works with:* Risk, Safety, and any body whose failure it analyzes.
 - **Public Standards Office** ([Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office)): publishes free, open, vendor-neutral technical standards, reference designs, and verification registries. *Works with:* Risk, Safety, Research Evaluation, Infrastructure, Ecology, Contracting, Education.
-- **Public Health Office** ([Subcore 7-Y](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office)): watches population health and warns early, buys and distributes vaccines and other countermeasures free at the point of use, keeps essential medicines affordable and in supply, puts preventive care first through free preventive services and community programs, and advises in health emergencies. *Works with:* Information, Risk, Safety, Research Evaluation, Standards, Contracting, Creation and Invention, Ecology, Education.
+- **Public Health Office** ([Subcore 7-Y](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office)): watches population health, distributes vaccines free, keeps essential medicines affordable, puts prevention first, treats mental health as health, and advises in health emergencies. *Works with:* Information, Risk, Safety, Research Evaluation, Standards, Contracting, Creation and Invention, Ecology, Education.
 
 **Infrastructure and ecology:**
 
 - **Public Infrastructure Office** ([Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office)): keeps the asset-condition register and a ready project shelf, and runs the countercyclical capital-spending throttle. *Works with:* Policy, Stewardship, Information, Tax, Contracting, Ecology, Standards.
-- **Public Ecology Office** ([Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office)): monitors ecological baselines, protects urgent thresholds, and runs a countercyclical restoration shelf. *Works with:* Stewardship, Tax, Research Evaluation, Infrastructure, Contracting, Standards.
+- **Public Ecology Office** ([Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office)): monitors ecological baselines, protects urgent thresholds, and runs a countercyclical restoration shelf. *Works with:* Stewardship, Risk, Tax, Research Evaluation, Infrastructure, Contracting, Standards.
 
 ---
 

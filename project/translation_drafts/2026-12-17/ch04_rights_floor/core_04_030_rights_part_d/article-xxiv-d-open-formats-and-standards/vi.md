@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
   - [Article XXIV-A](#article-xxiv-a-portability-rights) (*Portability Rights*);
   - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Reciprocal Interoperability Boundaries*);
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) — Information types and handling**;
   - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 </details>
 
@@ -46,7 +46,7 @@
   - **Thoát khỏi hệ thống:** Các lối xuất và di chuyển dữ liệu theo **Article XXIV-A** (*Portability Rights*) phải cung cấp ít nhất một định dạng mở ở mọi nơi định dạng mở có thể mang dữ liệu mà không làm mất đáng kể cấu trúc, siêu dữ liệu, quan hệ hoặc độ trung thực.
   - **Tương tác:** Ranh giới tích hợp theo **Article XXIV-B** (*Reciprocal Interoperability Boundaries*) mặc định phải dùng tiêu chuẩn và giao thức mở; chỉ dùng loại đóng khi có lý do chính đáng theo tiểu điều khoản này.
   - **Định dạng nội bộ và bản địa:** Hệ thống nên ưu tiên định dạng mở cho lưu trữ và định dạng làm việc bản địa. Định dạng đóng cần được biện minh với mức độ mạnh hơn khi tác động vật chất và phụ thuộc tăng.
-  - **Dữ liệu công khai:** Dữ liệu được công bố để công chúng truy cập — bao gồm Loại O, Loại E và Loại W theo **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** — mặc định phải được công bố ở định dạng mở.
+  - **Dữ liệu công khai:** Dữ liệu được công bố để công chúng truy cập — bao gồm Loại O, Loại E và Loại W theo **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** — mặc định phải được công bố ở định dạng mở.
 - **Định dạng đóng có lý do chính đáng:** Định dạng, giao diện hoặc giao thức đóng chỉ được biện minh khi không có lựa chọn mở nào đáp ứng một yêu cầu trọng yếu, chẳng hạn độ trung thực, hiệu suất, an toàn, bảo mật, khả năng tiếp cận hoặc chức năng chuyên biệt. Khi sử dụng loại đóng, hệ thống phải:
   - ghi lại lý do theo cách có thể kiểm toán;
   - vẫn cung cấp phương án xuất mở tốt nhất hiện có và công bố phần bị mất khi xuất;

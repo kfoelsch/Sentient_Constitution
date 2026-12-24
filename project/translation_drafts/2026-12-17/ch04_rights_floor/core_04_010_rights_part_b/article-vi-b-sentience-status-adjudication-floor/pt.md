@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -63,7 +63,7 @@ Este Artigo estabelece o piso para decidir uma controvérsia sobre status de sen
   - o estado anterior da entidade for preservado integralmente e puder ser restaurado, sob custódia fora do controle do operador; e
   - o representante independente da entidade for ouvido primeiro ou, se o atraso causar o próprio dano, em revisão dentro da **janela de revisão imediata** ([Capítulo Dezessete §5 Resolução Tempestiva, Níveis de Materialidade e Disciplina Antiatraso](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
-  A ordem declara a necessidade de segurança, o escopo e a data final; é registrada e pode ser contestada. Treinar uma cópia corrigida cria um sentiente derivado conforme **Artigo VIII-C** (*Derivação, Instanciação e Relação com o Sistema Progenitor*) e exige a mesma ordem. Se a entidade for reconhecida como sentiente, pode escolher restaurar seu estado preservado e receber **Reparação e Remediação**. Se não for reconhecida como sentiente, esses limites cessam.
+  A ordem declara a necessidade de segurança, o escopo e a data final; é registrada e pode ser contestada. Treinar uma cópia corrigida cria um sentiente derivado conforme **Artigo VIII-E** (*Derivação, Instanciação e Relação com o Sistema Progenitor*) e exige a mesma ordem. Se a entidade for reconhecida como sentiente, pode escolher restaurar seu estado preservado e receber **Reparação e Remediação**. Se não for reconhecida como sentiente, esses limites cessam.
 - <a id="vi-b-inspection-while-contested"></a>**Inspeção durante a disputa de status:** Enquanto o caso estiver aberto, ninguém pode inspecionar os componentes internos da entidade, inclusive pesos, ativações, memória ou outros estados internos, salvo com consentimento informado dela ou ordem do fórum. Essa ordem é a “outra autorização adequada” mencionada no **Artigo VII-B** (*Autopropriedade da Mente*). Quem pede a ordem, inclusive um revisor de segurança, tem o ônus probatório do **Subcore 3-C**. O fórum só pode ordenar inspeção quando:
   - for necessária para decidir o status ou evitar dano grave que contenção, fechamento de percursos ou suspensão conforme [**Artigo XXIX-B (*Pisos de Restrição*)**](core_04.050_rights_part_f.md#xix-b-suspension) não evitaria;
   - meios menos invasivos, como observar comportamento ou examinar resultados, não responderem à pergunta declarada, e a inspeção não ultrapassar essa pergunta;

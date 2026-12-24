@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
   - [XXIV-A Maddesi](#article-xxiv-a-portability-rights) (*Taşınabilirlik Hakları*);
   - [XXIV-B Maddesi](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Karşılıklı Birlikte Çalışabilirlik Sınırları*);
   - [XXIV-C Maddesi](#article-xxiv-c-anti-lock-in-rule) (*Kilitlenmeyi Önleme Kuralı*);
-  - **[Alt Çekirdek 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Veri Türleri*) ve [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Bilgi türleri ve işlenmesi*) — bilgi türleri ve işlenmesi**;
+  - **[Alt Çekirdek 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Veri Türleri*) ve [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Bilgi türleri ve işlenmesi*) — bilgi türleri ve işlenmesi**;
   - **CJS-3.130 §17** (*birlikte çalışabilirlik, taşınabilirlik ve çıkış bütünlüğü terimleri*).
 </details>
 
@@ -45,7 +45,7 @@ Bu Madde, sistemler için açık biçimlere ilişkin taban kuralları belirler:
   - **Çıkış:** **XXIV-A Maddesi** (*Taşınabilirlik Hakları*) kapsamındaki dışa aktarma ve geçiş yolları, açık biçimin veriyi yapı, üst veri, ilişkiler veya doğruluk bakımından önemli kayıp olmadan taşıyabildiği her durumda en az bir açık biçim sunmalıdır.
   - **Birlikte çalışabilirlik:** **XXIV-B Maddesi** (*Karşılıklı Birlikte Çalışabilirlik Sınırları*) kapsamındaki entegrasyon sınırları varsayılan olarak açık standart ve protokoller kullanmalı; kapalı olanları yalnızca bu alt madde uyarınca gerekçelendirildiklerinde kullanmalıdır.
   - **Dahili ve yerel biçimler:** Sistemler depolama ve yerel çalışma biçimleri için açık biçimleri tercih etmelidir. Kapalı biçim, önemli etki ve bağımlılık arttıkça daha güçlü gerekçe gerektirir.
-  - **Kamuya sunulan veriler:** Kamu erişimine açılan veriler — **[Alt Çekirdek 4-A — Veri Türleri](subcore_04.070_data_types.md#subcore-4-a-data-types) ve [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Bilgi türleri ve işlenmesi*)** kapsamındaki O, E ve W türleri dahil — varsayılan olarak açık biçimlerde yayımlanmalıdır.
+  - **Kamuya sunulan veriler:** Kamu erişimine açılan veriler — **[Alt Çekirdek 4-A — Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) ve [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Bilgi türleri ve işlenmesi*)** kapsamındaki O, E ve W türleri dahil — varsayılan olarak açık biçimlerde yayımlanmalıdır.
 - **Gerekçelendirilmiş kapalı biçimler:** Kapalı biçim, arayüz veya protokol ancak hiçbir açık seçenek doğruluk, performans, güvenlik, emniyet, erişilebilirlik veya özel işlev gibi önemli bir gereksinimi karşılamıyorsa gerekçelendirilebilir. Böyle bir seçenek kullanıldığında sistem:
   - gerekçeyi denetlenebilir biçimde kaydetmeli;
   - mevcut en iyi açık dışa aktarma seçeneğini sunmaya ve bunun kayıplarını açıklamaya devam etmeli;

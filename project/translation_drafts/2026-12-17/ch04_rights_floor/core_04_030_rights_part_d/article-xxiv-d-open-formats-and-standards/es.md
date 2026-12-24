@@ -1,4 +1,10 @@
-<!-- Locale: es | Source file SHA: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b | Section SHA: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 | Source title: Article XXIV-D: Open Formats and Standards | Source anchor: #article-xxiv-d-open-formats-and-standards | AI-assisted, unreviewed -->
+<!-- locale: es -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- source-title: Article XXIV-D: Open Formats and Standards -->
+<!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
 #### Artículo XXIV-D: Formatos y estándares abiertos
 
 <details>
@@ -10,7 +16,7 @@
   - [Artículo XXIV-A](#article-xxiv-a-portability-rights) (*Derechos de portabilidad*);
   - [Artículo XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries) (*Límites recíprocos de interoperabilidad*);
   - [Artículo XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Regla contra el bloqueo de salida*);
-  - **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Tipos de datos*) y [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos de información y tratamiento*) — Tipos de información y tratamiento**;
+  - **[Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types) (*Tipos de datos*) y [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos de información y tratamiento*) — Tipos de información y tratamiento**;
   - **CJS-3.130 §17** (*términos de interoperabilidad, portabilidad e integridad de salida*).
 </details>
 
@@ -28,7 +34,7 @@
 
 Este Artículo establece el mínimo exigible de formatos abiertos para los sistemas:
 
-- **Preferencia por lo abierto:** Los sistemas deben utilizar formatos, interfaces y protocolos abiertos. La obligación se hace más estricta cuanto mayores sean el impacto material y la dependencia.
+- **Preferencia por lo abierto:** Los sistemas deberían utilizar formatos, interfaces y protocolos abiertos. La obligación se hace más estricta cuanto mayores sean el impacto material y la dependencia.
 - **Qué se considera abierto:** Un formato, interfaz o protocolo es abierto cuando:
   - su especificación completa está disponible públicamente;
   - cualquiera puede implementarlo sin permiso, tarifas ni regalías; y
@@ -38,8 +44,8 @@ Este Artículo establece el mínimo exigible de formatos abiertos para los siste
 - **Obligaciones por capa:**
   - **Salida:** Las vías de exportación y migración previstas en el **Artículo XXIV-A** (*Derechos de portabilidad*) deben ofrecer al menos un formato abierto siempre que este pueda transportar los datos sin pérdida material de estructura, metadatos, relaciones o fidelidad.
   - **Interoperabilidad:** Los límites de integración del **Artículo XXIV-B** (*Límites recíprocos de interoperabilidad*) deben utilizar por defecto estándares y protocolos abiertos, y solo podrán utilizar los cerrados cuando estén justificados conforme a este subartículo.
-  - **Formatos internos y nativos:** Los sistemas deben preferir formatos abiertos para el almacenamiento y el trabajo nativo. La justificación necesaria para un formato cerrado aumenta con el impacto material y la dependencia.
-  - **Datos de acceso público:** Los datos publicados para acceso público —incluidos los tipos O, E y W conforme a **[Subcore 4-A — Tipos de datos](subcore_04.070_data_types.md#subcore-4-a-data-types) y [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos de información y tratamiento*)**— deben publicarse por defecto en formatos abiertos.
+  - **Formatos internos y nativos:** Los sistemas deberían preferir formatos abiertos para el almacenamiento y el trabajo nativo. La justificación necesaria para un formato cerrado aumenta con el impacto material y la dependencia.
+  - **Datos de acceso público:** Los datos publicados para acceso público —incluidos los tipos O, E y W conforme a **[Subcore 4-A — Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) y [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos de información y tratamiento*)**— deben publicarse por defecto en formatos abiertos.
 - **Formatos cerrados justificados:** Un formato, interfaz o protocolo cerrado solo se justifica cuando ninguna alternativa abierta satisface un requisito material, como fidelidad, rendimiento, seguridad, protección, accesibilidad o una función especializada. Cuando se utilice uno, el sistema debe:
   - registrar la justificación de forma auditable;
   - ofrecer aun así la mejor exportación abierta disponible e informar de lo que se pierde en ella;

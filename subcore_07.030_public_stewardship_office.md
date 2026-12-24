@@ -224,7 +224,7 @@ Across these horizons, at a minimum the outlook covers:
   - **Resources:**
       - resource uses that are rising, and how long supply can keep up;
       - resource uses that are falling, and what that frees up;
-      - reserves and rates of depletion, substitutes, and the share that is reused or recycled;
+      - reserves and rates of depletion, substitutes, and the share of each that is reused or recycled;
   - **Economy:**
       - cost trends for essentials such as energy, food, housing, key materials, and labor;
       - economic cycles: where the economy stands in the cycle, and the likely risk, depth, and timing of downturns;
@@ -371,7 +371,7 @@ The duty to plan falls on every public body and on every system or institution l
         - the governing authority and each public office, department, or agency acting under it;
         - each Independent Body, for the risks in its own domain; and
         - any other public body that the outlook names as holding responsibility for a risk in the register;
-    - **Systems and institutions:** every system or institution of Class A, Class B, or Class C under [Subcore 8-A §7 System Impact Classifications](subcore_08.010_system_classification.md#7-system-impact-classifications) or its institutional counterpart, whether public or private.
+    - **Systems and institutions:** every system or institution of Class A, Class B, or Class C under [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class) or its institutional counterpart, whether public or private.
 - **Below Class C:** a Class L or Class P system or institution may plan against the outlook but is not required to.
 
 <a id="72-what-a-stewardship-plan-contains"></a>
@@ -613,7 +613,7 @@ Every use of the fund is public, free of conflicts of interest, and judged by it
   - No member, reviewer, or staff member takes part in a decision that concerns themselves or anyone with whom they have a financial, family, or professional tie.
 - **A cap:**
   - **A cap per recipient:** so that the fund cannot become a channel for one favored recipient, no single recipient may receive more than a set share of the fund in any outlook cycle:
-      - **The cap:** the adopter publishes the share in advance. By default it is one-twentieth (5 percent) of the fund for the cycle;
+      - **The cap:** the adopter publishes the share of the fund in advance. By default it is one-twentieth (5 percent) of the fund for the cycle;
       - **Counted together:** awards to a recipient and to any body it controls, or that controls it, count toward the same cap;
       - **Prizes:** a prize won in open competition is paid in full even if it takes the winner over the cap, because its terms were published before anyone competed.
 - **Reporting:**
@@ -655,7 +655,7 @@ Part of the fund pays for research whose value lies in understanding rather than
 The basic-research share is set and divided as follows:
 
 - At least one-third of the fund is reserved for basic research: open-ended inquiry that seeks understanding rather than a product.
-- The office sets the share and the broad fields only, and ranks the fields by urgency, drawing on the risks and priorities in the outlook and register. Individual grants are decided on merit by review panels of qualified researchers drawn by lot, and the office may not choose, veto, or steer individual projects or their findings.
+- The office sets the share of the fund and the broad fields only, and ranks the fields by urgency, drawing on the risks and priorities in the outlook and register. Individual grants are decided on merit by review panels of qualified researchers drawn by lot, and the office may not choose, veto, or steer individual projects or their findings.
 - Grants do not depend on any expected commercial or political return.
 
 <a id="102-unconventional-research"></a>

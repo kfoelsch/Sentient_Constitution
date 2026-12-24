@@ -367,7 +367,7 @@ Chapter Three defines those conditions under [Environmental Preconditions](defin
 
 - [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 - [Ecological Integrity](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity) · [O](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity) · [M](definitions/ecology_and_sustainability.md#ecological-integrity-constitutional-a) · [A](definitions/ecology_and_sustainability.md#ecological-integrity-constitutional-a) · [C](definitions/ecology_and_sustainability.md#ecological-integrity-constitutional-c)
-- [Sustainability](definitions/ecology_and_sustainability.md#defc-s45-sustainability) · [O](definitions/ecology_and_sustainability.md#defc-s45-sustainability) · [M](definitions/ecology_and_sustainability.md#sustainability-a) · [A](definitions/ecology_and_sustainability.md#sustainability-a) · [C](definitions/ecology_and_sustainability.md#sustainability-c)
+- [Sustainability](definitions/ecology_and_sustainability.md#defc-s46-sustainability) · [O](definitions/ecology_and_sustainability.md#defc-s46-sustainability) · [M](definitions/ecology_and_sustainability.md#sustainability-a) · [A](definitions/ecology_and_sustainability.md#sustainability-a) · [C](definitions/ecology_and_sustainability.md#sustainability-c)
 - [Natural Systems Standing](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) · [O](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) · [M](definitions/sentience_and_personhood.md#natural-systems-standing-a) · [A](definitions/sentience_and_personhood.md#natural-systems-standing-a) · [C](definitions/sentience_and_personhood.md#natural-systems-standing-c)
 - [Animal Life](definitions/sentience_and_personhood.md#defp11-animal-life) · [O](definitions/sentience_and_personhood.md#defp11-animal-life) · [M](definitions/sentience_and_personhood.md#animal-life-constitutional-a) · [A](definitions/sentience_and_personhood.md#animal-life-constitutional-a) · [C](definitions/sentience_and_personhood.md#animal-life-constitutional-c)
 - [Elevated Communicative Life](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) · [O](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) · [M](definitions/sentience_and_personhood.md#elevated-communicative-life-constitutional-a) · [A](definitions/sentience_and_personhood.md#elevated-communicative-life-constitutional-a) · [C](definitions/sentience_and_personhood.md#elevated-communicative-life-constitutional-c)
@@ -470,7 +470,7 @@ Chapter Three defines [Ecological Footprint](definitions/ecology_and_sustainabil
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) · [O](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) · [M](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
+- [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [O](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [M](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
 - [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
@@ -482,7 +482,7 @@ Chapter Three defines [Ecological Footprint](definitions/ecology_and_sustainabil
 
 This Article sets out the floor that protects future generations:
 
-- **Future generations:** [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) in Chapter Three constrains disproportionate, irreversible, or unrepresented burdens on:
+- **Future generations:** [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) constrains disproportionate, irreversible, or unrepresented burdens on:
   - future sentients;
   - continuity of environmental preconditions.
   
@@ -500,7 +500,7 @@ This Article sets out the floor that protects future generations:
   - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
   - [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions),
   - [Ecological Recovery Capacity](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity),
-  - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility), and
+  - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), and
   - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
 - Downstream: **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
 </details>
@@ -510,6 +510,7 @@ This Article sets out the floor that protects future generations:
 
 - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) · [O](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) · [M](definitions/safety_resilience_emergency.md#existential-risk-a) · [A](definitions/safety_resilience_emergency.md#existential-risk-a) · [C](definitions/safety_resilience_emergency.md#existential-risk-c)
 - [Ecological Recovery Capacity](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) · [O](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) · [M](definitions/ecology_and_sustainability.md#ecological-recovery-capacity-constitutional-a) · [A](definitions/ecology_and_sustainability.md#ecological-recovery-capacity-constitutional-a) · [C](definitions/ecology_and_sustainability.md#ecological-recovery-capacity-constitutional-c)
+- [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) · [O](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) · [M](definitions/ecology_and_sustainability.md#environmental-stress-share-a) · [A](definitions/ecology_and_sustainability.md#environmental-stress-share-a) · [C](definitions/ecology_and_sustainability.md#environmental-stress-share-c)
 - [Foreseeability](definitions/truth_and_publication.md#defo22-foreseeability) · [O](definitions/truth_and_publication.md#defo22-foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
 - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
 - [Self-Healing](definitions/safety_resilience_emergency.md#defc-s68-self-healing) · [O](definitions/safety_resilience_emergency.md#defc-s68-self-healing) · [M](definitions/safety_resilience_emergency.md#self-healing-constitutional-a) · [A](definitions/safety_resilience_emergency.md#self-healing-constitutional-a) · [C](definitions/safety_resilience_emergency.md#self-healing-constitutional-c)
@@ -522,7 +523,7 @@ This Article sets out the floor that protects future generations:
 
 *In plain terms: when a system or decision could plausibly threaten sentient survival or ecological recovery capacity, regulators must apply highest scrutiny — even if the danger is small, slow, or contested.*
 
-This Article sets out when highest scrutiny applies to existential and ecological-recovery risk, what the evaluation requires, and who carries the burden:
+This Article sets out when highest scrutiny applies to existential and ecological-recovery risk, what the evaluation requires, who carries the burden, and how environmental stress from many sources is limited:
 
 - **Key terms:** This Article turns on two terms defined in Chapter Three:
   - **[Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk):** the risk of harm large enough to threaten civilization-scale or survival-critical layers of sentient life, including rare, low-probability paths that would be catastrophic if they occurred. It does not cover ordinary local harm, reversible operational incidents, or routine safety issues.
@@ -546,6 +547,21 @@ This Article sets out when highest scrutiny applies to existential and ecologica
   - This Article still does not set a numeric target.
   - **Article I-B** (*Ecological Footprint and Transparency*) remains the footprint-measurement rule only; it does not by itself require reduction.
   - Continuing without those named measures, while a credible risk pathway remains open, is non-compliant.
+- **Environmental stress:** Many sources, each of them small, can together wear down the [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) faster than they recover. That combined load is **environmental stress**. Greenhouse gases are one part of it. Others include lost habitat and species, overused fresh water, lost soil, nutrient runoff, acidifying oceans, dirty air, and lasting pollutants.
+  - **How it is judged:**
+    - **Judged as a whole:** these pressures worsen one another, so they are judged together, for each affected ecosystem and for the planet.
+    - **No swapping one for another:** doing better on one pressure does not excuse going over the limit on another.
+    - **[Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share):** how much stress one system adds counts toward its system class under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress).
+  - **A limit on the total:** each polity adopter must set, by its assembly's general rule, published limits on what sources within its authority may add. There is a limit for each material pressure, and the limits together must keep the total within what living systems can recover from. The limits must:
+    - rest on published, independent evidence, including the stress monitoring of the Public Risk Office ([Subcore 7-E §4.5 Environmental Stress](subcore_07.050_public_risk_office.md#45-environmental-stress)) and the field measurements of the Public Ecology Office, with uncertainty stated and resolved toward safety;
+    - explain openly why the polity's part of the world total is fair;
+    - divide that part fairly among the sources, putting what sentients need to survive first; and
+    - set dated steps, report the total every year, and be tightened when the evidence calls for it.
+  - **Using the limits:**
+    - **How a limit is carried out:** through harm taxes, direct rules, a permit market, or a mix. A permit market must meet the safeguards of [Subcore 18-A §4.7 Environmental Permit Markets](subcore_18.010_taxation.md#47-environmental-permit-markets).
+    - **No license to harm:** staying within a limit never makes lawful a harm that this Constitution or the assembly's rules forbid.
+    - **No number here:** this Article requires the limits and does not set their amounts, so that the amounts can follow the evidence.
+  - **Other dangers that build up:** the same rules apply to any other danger that many sources add to until the total creates a credible causal pathway to **Existential Risk**.
 
 ### Article II: Material Stewardship and Durable-Use Integrity
 
@@ -607,7 +623,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) · [O](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) · [M](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
+- [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [O](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [M](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
 - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
@@ -832,7 +848,7 @@ When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*)
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) · [O](definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) · [M](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
+- [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [O](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [M](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
 - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Negligence](definitions/accountability_and_redress.md#defa-s115-negligence) · [O](definitions/accountability_and_redress.md#defa-s115-negligence) · [M](definitions/accountability_and_redress.md#negligence-a) · [A](definitions/accountability_and_redress.md#negligence-a) · [C](definitions/accountability_and_redress.md#negligence-c)
 

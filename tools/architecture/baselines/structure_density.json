@@ -3099,10 +3099,6 @@
       "snippet": "ungrouped | CI-7.210 §4: Strategic-Development List Form | 1. **Reference** and the date it was added;"
     },
     {
-      "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::afb68985708c",
-      "snippet": "inline-list | CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template | - **Resources:** rising and falling uses; reserves and depletion rates; su"
-    },
-    {
       "key": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::fd684192d9de",
       "snippet": "ungrouped | CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template | - the risk register, in the fields of **CI-7.210 §2** (*Long-Term Risk Regis"
     },
@@ -4391,6 +4387,10 @@
       "snippet": "ungrouped | Def.P-S4.4 Non-Separation | - safety;"
     },
     {
+      "key": "definitions/ecology_and_sustainability.md::5a24ab7fa157",
+      "snippet": "ungrouped | Def.C-S4.5 Intergenerational Responsibility | - delayed;"
+    },
+    {
       "key": "definitions/ecology_and_sustainability.md::5b46071c7209",
       "snippet": "ungrouped | Def.C-S4.1 Ecological Footprint | - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)"
     },
@@ -4399,20 +4399,16 @@
       "snippet": "ungrouped | Def.C-S4.3 Ecological Recovery Capacity | - **Thresholds and system shifts:** threshold crossings, extinction cascades, and climate or biogeoc"
     },
     {
-      "key": "definitions/ecology_and_sustainability.md::96690454bf12",
-      "snippet": "ungrouped | Def.C-S4.5 Sustainability | - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);"
+      "key": "definitions/ecology_and_sustainability.md::c924cfdd38c5",
+      "snippet": "ungrouped | Def.C-S4.6 Sustainability | - lifecycle;"
     },
     {
-      "key": "definitions/ecology_and_sustainability.md::c743e52810f4",
-      "snippet": "ungrouped | Def.C-S4.5 Sustainability | - lifecycle;"
+      "key": "definitions/ecology_and_sustainability.md::d9633f21198f",
+      "snippet": "ungrouped | Def.C-S4.6 Sustainability | - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);"
     },
     {
       "key": "definitions/ecology_and_sustainability.md::da6f16c57d0d",
       "snippet": "ungrouped | Def.C-S4.3 Ecological Recovery Capacity | - **Ecological conditions:**"
-    },
-    {
-      "key": "definitions/ecology_and_sustainability.md::e0aae91446d5",
-      "snippet": "ungrouped | Def.C-S4.4 Intergenerational Responsibility | - delayed;"
     },
     {
       "key": "definitions/efficiency_capacity_dependency.md::12cce2d68560",
@@ -5959,10 +5955,6 @@
       "snippet": "ungrouped | 5.2 Graduated Countercyclical Throttle | - **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators "
     },
     {
-      "key": "subcore_07.170_public_ecology_office.md::72737321d859",
-      "snippet": "ungrouped | 8. Working with Other Bodies | - **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infra"
-    },
-    {
       "key": "subcore_07.170_public_ecology_office.md::812ee5ba54da",
       "snippet": "overlong-prose | 2. Why the Public Ecology Office Exists | Ecological restoration is a natural countercyclical partner to heavy public infrastructure. Heavy in"
     },
@@ -6079,10 +6071,6 @@
       "snippet": "ungrouped | 8. Working with Other Bodies | - **Defense:** the defense forces plan their size and readiness against its assessments under [Subco"
     },
     {
-      "key": "subcore_07.250_public_health_office.md::1806b97f4c3a",
-      "snippet": "ungrouped | 12. Statistical Process Control | - **Warning time:** time from the first signal of a health threat to a published warning;"
-    },
-    {
       "key": "subcore_07.250_public_health_office.md::6d709a3e1235",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - vaccines and other countermeasures the office buys are free at the point of use, allocated by a pu"
     },
@@ -6107,28 +6095,20 @@
       "snippet": "overlong-prose | 2. Why the Public Health Office Exists | Epidemics spread faster than ordinary politics moves, and the first days decide how many fall ill. H"
     },
     {
-      "key": "subcore_08.010_system_classification.md::0906d60ab6e5",
-      "snippet": "ungrouped | 5. Boundaries, Timeframes, and Resilience | - <a id=\"51-system-boundaries\"></a>**System boundaries**"
+      "key": "subcore_08.010_system_classification.md::07442303c945",
+      "snippet": "overlong | 12.3 Light Classification Challenge Procedure | - **when the answer is due:** inside the **response window**, counted from the challenge. The window"
     },
     {
-      "key": "subcore_08.010_system_classification.md::5f0af1dc0f80",
-      "snippet": "overlong | 15.3 Light Classification Challenge Procedure | - **when the answer is due:** inside the **response window**, counted from the challenge. The window"
+      "key": "subcore_08.010_system_classification.md::80ca73117e63",
+      "snippet": "ungrouped | 12.3 Light Classification Challenge Procedure | - a pending challenge leaves the Operating Party running, and the result is a System Charter or Inst"
     },
     {
-      "key": "subcore_08.010_system_classification.md::600d264b186e",
-      "snippet": "ungrouped | 15.3 Light Classification Challenge Procedure | - a pending challenge leaves the Operating Party running, and the result is a System Charter or Inst"
+      "key": "subcore_08.010_system_classification.md::8ce205c1cb21",
+      "snippet": "ungrouped | 12.3 Light Classification Challenge Procedure | - **The Operating Party answers first:** a challenge goes first to the Operating Party's published c"
     },
     {
-      "key": "subcore_08.010_system_classification.md::80ecf1a5894f",
-      "snippet": "ungrouped | 15.3 Light Classification Challenge Procedure | - **The Operating Party answers first:** a challenge goes first to the Operating Party's published c"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::a1759fef0af1",
-      "snippet": "ungrouped | 15.2 Insider Reporting of a Domain Crossing | - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what "
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::e0135ed4f249",
-      "snippet": "overlong-prose | 7.1 Eligibility and Threshold Differentials | **Class P — ordinary community activity.** An Operating Party whose activity stays below every li"
+      "key": "subcore_08.010_system_classification.md::c458db51c70a",
+      "snippet": "ungrouped | 12.2 Insider Reporting of a Domain Crossing | - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what "
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::06f068ecb78a",
@@ -6797,10 +6777,6 @@
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::4f0ef42baf99",
       "snippet": "overlong | 8. Supervised Operation and Receivership | - **Rung 4, supervised operation:** The forum appoints an interim steward or monitor with named powe"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::5d40a13abba4",
-      "snippet": "overlong | 9. Dissolution | - a share that would go to an owner or insider found at fault, or to an entity caught by the lock in"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::5e85c9908f94",

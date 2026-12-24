@@ -59,7 +59,7 @@ Not everyone needs the same level of detail. The explanation should fit who you 
 - **If you run a system,** you need to understand it deeply enough to operate it safely.
 - **If you oversee a system,** you need enough detail to check what it really does and how it fails.
 
-The bigger the system's impact, the more understanding it owes people. And when many people's rights or participation are at stake, the explanation can't be kept where **only specialists** can reach it.
+The bigger the system's impact, the more it must help people understand it. And when many people's rights or participation are at stake, the explanation can't be kept where **only specialists** can reach it.
 
 #### You shouldn't need an expert to push back
 

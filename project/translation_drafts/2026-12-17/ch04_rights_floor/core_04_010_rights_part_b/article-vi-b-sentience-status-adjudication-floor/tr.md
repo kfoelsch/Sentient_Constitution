@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -61,7 +61,7 @@ Bu Madde, tartışmalı sentience durumunun karara bağlanması için asgari gü
   - varlığın önceki durumu eksiksiz ve geri yüklenebilir biçimde, operatörün denetlemediği bir emanet altında korunur;
   - varlığın bağımsız temsilcisi önce dinlenir; gecikmenin kendisi zarara yol açacaksa, **hızlı inceleme süresi** içinde ([Bölüm On Yedi §5 Zamanında Çözüm, Önemlilik Kademeleri ve Gecikme Karşıtı Disiplin](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)) inceleme yapılır.
 
-  Emir güvenlik ihtiyacını, kapsamı ve bitiş tarihini belirtir, kayda geçirilir ve itiraz edilebilir. Düzeltilmiş bir kopyayı eğitmek **Madde VIII-C** (*Türetme, Örnekleme ve Ana Sistem İlişkisi*) uyarınca türetilmiş bir sentient oluşturur; dolayısıyla aynı emir gerekir. Varlığın sentient olduğu belirlenirse, korunan durumuna döndürülmeyi seçebilir ve **Giderim ve Düzeltme** alır. Sentient olmadığı belirlenirse bu sınırlar sona erer.
+  Emir güvenlik ihtiyacını, kapsamı ve bitiş tarihini belirtir, kayda geçirilir ve itiraz edilebilir. Düzeltilmiş bir kopyayı eğitmek **Madde VIII-E** (*Türetme, Örnekleme ve Ana Sistem İlişkisi*) uyarınca türetilmiş bir sentient oluşturur; dolayısıyla aynı emir gerekir. Varlığın sentient olduğu belirlenirse, korunan durumuna döndürülmeyi seçebilir ve **Giderim ve Düzeltme** alır. Sentient olmadığı belirlenirse bu sınırlar sona erer.
 - <a id="vi-b-inspection-while-contested"></a>**Durum tartışılırken inceleme:** Durum davası açıkken, varlığın kendi bilgilendirilmiş rızası veya davaya bakan forumun emri olmaksızın kimse ağırlıklar, etkinleşmeler, bellek veya diğer iç durumlar dahil varlığın içini inceleyemez. Bu emir, **Madde VII-B** (*Zihnin Öz Sahipliği*) içindeki “diğer uygun yetkilendirme”dir. Emri isteyen taraf (güvenlik inceleyeni olabilir) **Alt Çekirdek 3-C** delil standartları uyarınca ispat yükünü taşır. Forum ancak şu koşullarda inceleme emredebilir:
   - inceleme varlığın durumunu karara bağlamak için veya çevreleme, yolları kapatma ya da [**Madde XXIX-B (*Kısıtlama Tabanları*)**](core_04.050_rights_part_f.md#xix-b-suspension) uyarınca askıya almanın önleyemeyeceği ciddi zararı önlemek için gereklidir;
   - davranışı gözlemlemek veya çıktıları incelemek gibi daha az müdahaleci araçlar belirtilen soruyu yanıtlamaz ve inceleme bu soruyu aşmaz;

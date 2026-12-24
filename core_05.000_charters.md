@@ -154,15 +154,15 @@ Every later check (certification, standing, forum review) asks whether a system 
 
 A System Charter or Institutional Charter is the published scope of a Chartered Party: what it claims authority to do, what it does not, and who holds each seat when it acts. It is the scope that the seats in Chapter Six are placed under and that certification in Chapter Eight reads back against real operation. Whether an Operating Party has to publish one depends on its class: **required at Class L or higher, voluntary at Class P.** If it has to publish one, it also has to keep it accurate.
 
-The five system impact classes are the frame for everything below. From most to least consequential, in one line each:
+The five system impact classes are the frame for everything below. From most to least consequential, in one line each (a high enough yearly risk can also place a system in any system class from Class L up by itself):
 
 - **Class A, survival-critical, foundational, and irreplaceable:** failure within survival-relevant time, with no viable substitute, means loss of survival conditions.
 - **Class B, critical, high-dependency, and systemically significant:** dependents cannot keep core function without it. Survival is not immediately lost, and substitution is still possible in time.
-- **Class C, coordinated, high-dependency, and non-critical:** it shapes coordination at scale but is not an operational prerequisite for Class A or Class B function.
+- **Class C, wide-impact and non-critical:** it affects many communities, by what it makes or does or by how it coordinates others, but is not an operational prerequisite for Class A or Class B function.
 - **Class L, local, limited-impact, and non-critical:** its effects reach beyond a private unit but are local, replaceable, and containable.
 - **Class P, personal, private-use, isolated, and experimental:** its effects stay inside a private unit, with no meaningful outside reliance.
 
-[Subcore 8-A §7 System Impact Classifications](subcore_08.010_system_classification.md#7-system-impact-classifications) holds the full definitions. Classes A, B, C, and L must publish and Class P may, and [§3.2 Which Classes Are Covered](#32-which-classes-are-covered) says how an Institution takes its class, from the Systems it runs or from its own impact.
+[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class) holds the full definitions. Classes A, B, C, and L must publish and Class P may, and [§3.2 Which Classes Are Covered](#32-which-classes-are-covered) says how an Institution takes its class, from the Systems it runs or from its own impact.
 
 <a id="31-who-must-publish"></a>
 #### 3.1 Who Must Publish
@@ -548,7 +548,7 @@ Some parts of a System Charter or Institutional Charter scale with class and som
 
 - [§6.1 What the Seats Are, and Why They Exist](#61-what-the-seats-are-and-why-they-exist) reminds the reader of the four seats and why no party may fill the pairings Chapter Six prohibits on the same act.
 - [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid) says that Chapter Six sets the tests (independence, vacancy and substitution, merged hosting), and the map only records who sits where.
-- [§6.3 What a System Charter or Institutional Charter Owes the Map](#63-what-a-system-charter-or-institutional-charter-owes-the-map) says that the System Charter or Institutional Charter must contain the map or point to it, and that a missing map, a dead pointer, or an out-of-date map is a defect in that System Charter or Institutional Charter.
+- [§6.3 How a System Charter or Institutional Charter Must Provide the Map](#63-how-a-system-charter-or-institutional-charter-must-provide-the-map) says that the System Charter or Institutional Charter must contain the map or point to it, and that a missing map, a dead pointer, or an out-of-date map is a defect in that System Charter or Institutional Charter.
 - [§6.4 Which System Charter or Institutional Charter Holds Which Map](#64-which-system-charter-or-institutional-charter-holds-which-map) covers several Systems under one Institutional Charter, and a shared map.
 - [§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders) says that changing who may hold a seat is an amendment, and changing who holds it now is a new dated version of the map that takes effect only after notice and a chance to contest.
 - [§6.6 Standing-Record Custody](#66-standing-record-custody) says what the map must say for Standing Records, and has two parts: [§6.6.1 Operator Standing Records](#661-operator-standing-records) and [§6.6.2 Stakeholder Standing Records](#662-stakeholder-standing-records).
@@ -607,8 +607,8 @@ Chapter Six sets the tests, and the map only records who sits where:
 - **Vacancy, substitutes, and delegation:** who steps in when a holder is absent or conflicted ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)).
 - **Merged hosting:** the only cases where a small party may put two seats in one office. The map lists each permitted arrangement and the independence safeguard that goes with it ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)).
 
-<a id="63-what-a-system-charter-or-institutional-charter-owes-the-map"></a>
-#### 6.3 What a System Charter or Institutional Charter Owes the Map
+<a id="63-how-a-system-charter-or-institutional-charter-must-provide-the-map"></a>
+#### 6.3 How a System Charter or Institutional Charter Must Provide the Map
 
 A System Charter or Institutional Charter either contains its Charter Role Map or points to it with a [Charter Pointer](#52-charter-pointers), so a reader who starts at the System Charter or Institutional Charter can find who holds each seat. It has a defect if:
 

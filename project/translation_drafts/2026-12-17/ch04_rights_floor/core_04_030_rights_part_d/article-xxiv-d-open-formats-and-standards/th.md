@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 5983fa549ab6d700d5fe0847f6b4a6f5715af243d5cf55b7b379f4b24cec9f08 -->
+<!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
+<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,17 +13,18 @@
 - [Article XXIV-A](#article-xxiv-a-portability-rights)
 - [Article XXIV-B](#article-xxiv-b-reciprocal-interoperability-boundaries)
 - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule)
-- [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types)
+- [Subcore 4-A](subcore_04.010_data_types.md#subcore-4-a-data-types)
 - [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)
+- [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) · [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)
 - [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in)
 - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality)
 - [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration)
 - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency)
 - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure)
-- [Systemic Lock-In (M)](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [Systemic Lock-In (C)](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [Dependency (M)](definitions/efficiency_capacity_dependency.md#dependency-a) · [Dependency (C)](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Proportionality (M)](definitions/harm_and_proportionality.md#proportionality-a) · [Proportionality (C)](definitions/harm_and_proportionality.md#proportionality-c)
+- [Systemic Lock-In (O)](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
+- [Dependency (O)](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Proportionality (O)](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 - [Chapter Twenty-Four](core_24.000_incorporation.md)
 
 ระบบควรเลือกใช้รูปแบบ อินเทอร์เฟซ และโพรโทคอลแบบเปิด โดยหน้าที่นี้เข้มข้นขึ้นตามผลกระทบที่มีนัยสำคัญและระดับการพึ่งพา รูปแบบ อินเทอร์เฟซ หรือโพรโทคอลถือว่าเปิดเมื่อมีข้อกำหนดฉบับสมบูรณ์เผยแพร่ต่อสาธารณะ ทุกฝ่ายนำไปใช้ได้โดยไม่ต้องขออนุญาตหรือชำระค่าธรรมเนียมและค่าสิทธิ และไม่มีฝ่ายเดียวเปลี่ยนแปลงได้โดยลำพัง หรือผู้อื่นสามารถแยกสาขาและดูแลต่อได้โดยเสรีเมื่อผู้สนับสนุนถอนตัว รูปแบบที่มีเอกสารแต่ไม่ผ่านข้อใดข้อหนึ่งถือว่าปิดสำหรับบทบัญญัตินี้ แม้ยังดีกว่ารูปแบบที่ไม่มีเอกสาร

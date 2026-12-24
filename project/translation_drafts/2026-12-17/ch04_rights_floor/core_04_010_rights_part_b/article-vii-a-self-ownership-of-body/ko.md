@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -48,7 +48,7 @@
 - **공중보건 요건:** 예방 치료나 검사 요건(백신 의무 포함)은 치료를 거부할 권리를 제한한다. 이는 [제2장 §7.1 제한 규율](core_02.000_values_principles.md#71-limitation-discipline)을 통과하고 다음 조건을 모두 충족할 때만 허용된다.
   - **피해의 균형이 정당화:** 요건으로 막을 것으로 예상되는 다른 sentient의 피해를 [수명 등가 단위(LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)로 계산한 값이, 준수해야 하는 sentient에게 예상되는 피해(역시 LEQU로 측정)를 명백히 넘어야 한다. 후자는 조치의 건강 위험과 신체 통제권 상실을 모두 포함하며 [하위핵심 10-D §3.2 LEQU 사용 한계](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ)를 따른다. 해당 sentient에게만 돌아가는 위험은 요건을 정당화하는 계산에 포함되지 않는다.
   - **예외도 같은 균형에 따름:** 조치로 예상되는 피해가 해당 sentient에게 배분되는 예방 이익을 넘는 사람은 면제된다. 어느 sentient도 순손실을 부담하게 해서는 안 된다. [**제XI-A조** (*양심·종교·유사 세계관의 자유*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview)의 양심 관련 여지는 [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality)에 따라 유지된다.
-  - **발달 중 sentient:** 아직 충분한 정보에 근거해 동의할 수 없는 발달 중 sentient에 대해서는 돌봄 제공자가 [**제VIII-D조**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*발달 중 sentient, 최선의 이익 및 단계적 역량*)의 최선의 이익 기준에 따라 결정한다.
+  - **발달 중 sentient:** 아직 충분한 정보에 근거해 동의할 수 없는 발달 중 sentient에 대해서는 돌봄 제공자가 [**제VIII-F조**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*발달 중 sentient, 최선의 이익 및 단계적 역량*)의 최선의 이익 기준에 따라 결정한다.
     - 해당 조치가 발달 중 sentient 자신을 보호하는 이익은 그 결정에 포함하지만 공중보건 요건을 정당화하는 계산에는 포함하지 않는다.
     - 돌봄 제공자 자신의 양심이나 편의를 발달 중 sentient의 이익인 것처럼 대체할 수 없다.
     - 최선의 이익 기준을 충족하지 못한 거부는 이 조항에 따라 심사하며 이 공중보건 규칙으로 강제하지 않는다.

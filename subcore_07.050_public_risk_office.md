@@ -34,7 +34,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 *In plain terms: the Constitution says no one may put others at risk they did not accept. An independent office watches for such risks across every field, says in public what it finds and how sure it is, warns early, and sends what it finds to the bodies that can act. It cannot stop anyone or punish anyone. It is kept apart from the office that produces the official statistics, so that warnings never bend the numbers and the numbers are never used to single anyone out.*
 
-**Purpose:** The Public Risk Office makes sure that material risks to others are seen, assessed honestly, and brought before the bodies that can act on them early enough to matter, as [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) requires.
+**Purpose:** The Public Risk Office makes sure that material risks to others are seen, assessed honestly, and brought before the bodies that can act on them early enough to matter, as [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) requires. Monitoring environmental stress is one of its primary responsibilities.
 
 **Role:** Where it sits:
 
@@ -50,6 +50,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 - **Its work:**
   - watches and assesses material risks to others across every field ([§4 Watching and Assessing Risk](#4-watching-and-assessing-risk)), including the risk finding on which a practice license or practice clearance may be required;
+  - [§4.5 Environmental Stress](#45-environmental-stress): monitors environmental stress at all times, as a primary responsibility;
   - keeps the Public Risk Register and issues warnings ([§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings)); and
   - refers risks to the forums and other bodies that can act on them ([§6 Referral](#6-referral)).
 - **Its bounds:**
@@ -187,12 +188,15 @@ The office informs and refers; it holds no coercive or adjudicative power, and i
 
 *In plain terms: the office looks for risks that others may not see or may not want seen, weighs the risks of acting against the risks of restricting, and says how sure it is.*
 
-This section has four parts:
+This section has five parts:
 
-- [§4.1 What It Watches](#41-what-it-watches);
-- [§4.2 How It Assesses Risk](#42-how-it-assesses-risk);
-- [§4.3 Practice License and Clearance Findings](#43-practice-license-and-clearance-findings); and
-- [§4.4 Where Its Information Comes From](#44-where-its-information-comes-from).
+- **Watching and assessing:**
+  - [§4.1 What It Watches](#41-what-it-watches);
+  - [§4.2 How It Assesses Risk](#42-how-it-assesses-risk);
+  - [§4.5 Environmental Stress](#45-environmental-stress);
+- **Findings and sources:**
+  - [§4.3 Practice License and Clearance Findings](#43-practice-license-and-clearance-findings); and
+  - [§4.4 Where Its Information Comes From](#44-where-its-information-comes-from).
 
 <a id="41-what-it-watches"></a>
 #### 4.1 What It Watches
@@ -202,7 +206,7 @@ This section has four parts:
 The office watches these risks:
 
 - **Material risks to others:** risks that are material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and fall on sentients who did not accept them, in any field.
-- **Risks across bodies:** risks that build across many bodies at once, such as shared dependencies, concentration, and harms that spread from one system to another, which no single body's own assessment would show.
+- **Risks across bodies:** risks that build across many bodies at once, such as [environmental stress](#45-environmental-stress), shared dependencies, concentration, and harms that spread from one system to another, which no single body's own assessment would show.
 - **Where it looks first:** public bodies, and systems and Institutions of Class C or higher, are watched as a matter of course. Others are assessed only on a credible signal, such as a protected report, a published incident, or a referral.
   - **Certification plans for risk:** risk planning is already part of certification:
     - **Systems:** certification checks that a system's systemic risk was evaluated, under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge).
@@ -221,7 +225,10 @@ Each assessment follows these rules:
 
 - **Measurement and standards:**
   - **One measure of risk:** the office assesses each risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units ([Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk)).
-  - **Process risk and class:** it may review the yearly LEQU at risk and monitoring class that an Operating Party publishes for a process under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk), and challenge one it finds too low, including where it would raise the class under the [Subcore 8-A §7.1 risk line](subcore_08.010_system_classification.md#risk-line).
+  - **Figures for environmental stress:** for each pressure on living systems, such as greenhouse gases, water use, habitat loss, or lasting pollutants, it publishes how many Lifespan Equivalent Units each unit added can be expected to cost others:
+    - **What the figure covers:** every material kind of harm, how the pressures worsen one another, how stressed the affected ecosystem already is, and the chance of crossing a tipping point, with its uncertainty stated and updated as the evidence changes
+    - **Who uses it:** Operating Parties, under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)
+  - **Process risk and class:** it may review the yearly LEQU at risk and monitoring class that an Operating Party publishes for a process under [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk), and challenge one it finds too low, including where it would raise the class under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line).
   - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under [§6 Referral](#6-referral).
 - **Balance and confidence:**
   - **Mitigation strategies and interdependent scenarios:** each assessment goes beyond a single yes-or-no comparison under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Weighing both sides*):
@@ -261,6 +268,27 @@ The office's information comes from three sources:
 - **Its own access:** it may obtain the information its duties need under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information), from public bodies and from any body whose risk to others it is assessing.
 - **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
 - **Public statistics:** it uses the Public Information Office's published statistics and may question in public whether a statistic captures a risk.
+
+<a id="45-environmental-stress"></a>
+#### 4.5 Environmental Stress
+
+*In plain terms: watching the total load on nature is one of this office's main jobs. It adds up what everyone is doing to living systems, says in public whether the total is too much, and warns early when it is.*
+
+Monitoring environmental stress, the combined load that [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) describes, is a primary responsibility of the office. It is done at all times and does not wait for a report or a referral:
+
+- **What it monitors:**
+  - **Each pressure and the total:** every material pressure on living systems, how the pressures worsen one another, and the total they make, for each affected ecosystem and for the planet
+  - **Room left:** how near the total is to a tipping point, and to the limits each polity adopter sets
+  - **Where it comes from:** which kinds of sources, and which systems and Institutions of Class C or higher, add the most, with each release counted once in the total
+- **What it publishes:**
+  - **A yearly report:** an **Environmental Stress Report**, published every year, with the total, its trend, and the figures per unit of [§4.2 How It Assesses Risk](#42-how-it-assesses-risk)
+  - **A finding on the limits:** whether each polity's limits exist, are being met, and are tight enough for the evidence
+  - **A finding on permit markets:** where a polity uses one under [Subcore 18-A §4.7 Environmental Permit Markets](subcore_18.010_taxation.md#47-environmental-permit-markets), where harm is concentrated, whether trading moves it toward particular places or communities, and whether the concentration charge is high enough to prevent that
+  - **An early warning:** a warning under [§5.2 Warnings and Naming](#52-warnings-and-naming) where the total is over a limit or heading there, or where a limit is missing or too loose
+- **How it works with others:**
+  - **The Public Ecology Office:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) measures the condition of ecosystems on the ground. This office uses those measurements, adds up the stress from all sources, and judges the risk. Neither directs the other
+  - **Slow dangers stay in view:** the office keeps monitoring stress that builds slowly, even where the worst harm would arrive after the first outlook horizon, and links its entries to the Long-Term Risk Register
+  - **No power to set limits:** assemblies set the limits, and forums decide whether one was broken
 
 <a id="5-the-public-risk-register-and-warnings"></a>
 ### 5. The Public Risk Register and Warnings
@@ -410,7 +438,8 @@ These three offices supply outcome data, long-horizon coordination, and safety r
   - **How warnings are scored:** this office's past warnings are scored against outcome data that the Public Information Office publishes, under [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge). Where no such data exists, this office says so.
 - **The Public Stewardship Office:** the two offices divide risk by time:
   - **This office:** present risks, and risks that may arrive or need action within the first outlook horizon (5 years) of [Subcore 7-C §4 Long-Term Outlook](subcore_07.030_public_stewardship_office.md#4-long-term-outlook);
-  - **The Public Stewardship Office:** longer-term risks, in its Long-Term Risk Register; and
+  - **The Public Stewardship Office:** longer-term risks, in its Long-Term Risk Register;
+  - **Environmental stress:** this office monitors it at every horizon, under [§4.5 Environmental Stress](#45-environmental-stress); and
   - **Shared risks:** where a risk is in both registers, each entry links the other, and each office keeps its own findings. A risk that moves from one horizon to the other is passed on with its history.
 - **The Public Safety Office:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records what happened, and this office judges what may happen. This office uses its safety data — in totals unless that office's rules allow more — for its findings and for practice-license and clearance reviews, and may score its past warnings against that office's outcome data.
 
@@ -479,6 +508,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 - **Warnings scored:** its findings and warnings compared, over time, with the published outcome data of the Public Information Office and the Public Safety Office, as [§7 Working with the Other Offices](#7-working-with-the-other-offices) provides.
 - **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
+- **Environmental stress:** how closely its past estimates of the total and its trend match what was later measured.
 - **Timeliness:** time from a report or referral to a published finding, and findings overturned on challenge.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.

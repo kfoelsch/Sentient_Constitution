@@ -38,10 +38,11 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
   - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity) — the condition and resilience of natural systems required for sentient survival; and
   - [Ecological Recovery Capacity](ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) — the capacity of ecosystems and life-supporting systems to regenerate after severe harm.
 - **Environmental burden and durability:**
-  - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) — attributable environmental flows across lifecycles; and
-  - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability) — capacity to maintain environmental preconditions without burden-shifting to other communities, systems, or future sentients.
+  - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) — attributable environmental flows across lifecycles;
+  - [Environmental Stress Share](ecology_and_sustainability.md#defc-s44-environmental-stress-share) — the part of the combined load on living systems that one source adds; and
+  - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability) — capacity to maintain environmental preconditions without burden-shifting to other communities, systems, or future sentients.
 - **Future effects:**
-  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) — duty to account for foreseeable effects of present decisions on future sentients and ecological systems.
+  - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) — duty to account for foreseeable effects of present decisions on future sentients and ecological systems.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
 
@@ -65,10 +66,10 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
   - **Cluster and ecological conditions:**
     - [Ecological Integrity, Footprint, and Sustainability cluster](ecology_and_sustainability.md#ecological-footprint-semi-independent);
     - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity); and
-    - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability).
+    - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability).
   - **Environmental and intergenerational context:**
     - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility).
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
   - **Evidence and evaluation:**
     - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact);
     - [Transparency](transparency_and_audit.md#defo17-transparency); and
@@ -93,7 +94,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
     - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
   - **Out of scope:**
     - ordinary local amenity metrics with no attributable lifecycle or [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) burden; or
-    - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity) or [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability) as sibling concepts —
+    - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity) or [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability) as sibling concepts —
     those sit under their own homes when footprint disclosure is not the question.
 <a id="ecological-footprint-a"></a>
 - **How to measure and assess**
@@ -145,8 +146,8 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
     - [Ecological Recovery Capacity](ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity).
   - **Footprint and future continuity:**
     - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
-    - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability); and
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility).
+    - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability); and
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
   - **Standing and impact controls:**
     - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing);
     - [Harm](harm_and_proportionality.md#defa15-harm);
@@ -183,7 +184,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
   - **Secondary measure:** co-measures that can defeat integrity claims even when local compliance appears satisfied:
     - **Condition and continuity:**
       - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
-      - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability)
+      - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
       - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint)
     - **Harm and governance scale:**
       - [Harm](harm_and_proportionality.md#defa15-harm)
@@ -230,10 +231,10 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
   - **Conditions and integrity:**
     - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
     - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity)
-    - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability)
+    - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
   - **Risk and continuity:**
     - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk)
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility)
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
   - **Adjacent recovery concepts:**
     - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility)
@@ -283,10 +284,10 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
     - **Ecological conditions:**
       - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
       - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity)
-      - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability)
+      - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
     - **Long-horizon and system exposure:**
       - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk)
-      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility)
+      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)
       - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
     - **Adjacent recovery concepts:**
       - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility)
@@ -309,10 +310,54 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 ---
 
 
+<a id="environmental-stress-share"></a>
+
+#### Def.C-S4.4 Environmental Stress Share
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: [Subcore 2-A §3.3 Environmental Stress](../subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) (*how it is measured*) and [Subcore 8-A §4.1 Risk Line](../subcore_08.010_system_classification.md#41-risk-line) (*how it sets a system class*).
+- Owner floor: [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
+- Cluster component: [Ecological Integrity, Footprint, and Sustainability](ecology_and_sustainability.md#ecological-footprint-semi-independent).
+- Read with:
+  - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
+  - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions);
+  - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk); and
+  - [Lifespan Equivalent Unit (LEQU)](sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ).
+
+</details>
+
+<br>
+
+*In plain terms: how much of the total load on nature one source is responsible for, stated as the harm that part can be expected to do to others.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the part of environmental stress that one process, [System](systems_institutions_charters.md#defc-s98-system), or Institution adds per year, across every pressure it puts on living systems. Environmental stress is the combined load that many sources put on the [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes.
+    - **Rule:** state it in Lifespan Equivalent Units, as the harm it can be expected to cost others. It counts in full, whether or not stopping that one source would change the outcome.
+    - **Products:** whoever extracts, makes, or imports a product also counts the product's ordinary use and disposal.
+    - **Not a defense:** being one of many sources, splitting a source into parts, or buying permits or offsets does not make it smaller.
+  - **Out of scope:**
+    - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint), which discloses environmental burdens and does not state them as expected harm to others; or
+    - the part of a limit or the number of permits that an assembly gives a source, which says what the source may add and not what it does add.
+<a id="environmental-stress-share-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** for each pressure, multiply the amount added per year by the expected harm per unit, then add the results, counting the same harm only once. The full method is in **Subcore 2-A §3.3** (*Environmental Stress*).
+<a id="environmental-stress-share-c"></a>
+- **What must hold**
+  - **Primary failure:** leaving out or understating a material pressure, a product's use, or a source under common control.
+  - **Secondary failure:** treating a small Environmental Stress Share as permission for harm that this Constitution or an assembly's rules forbid.
+
+---
+
+
 <a id="intergenerational-responsibility"></a>
 <a id="intergenerational-responsibility-constitutional"></a>
 
-#### Def.C-S4.4 Intergenerational Responsibility
+#### Def.C-S4.5 Intergenerational Responsibility
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -326,7 +371,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
       - [Ecological Recovery Capacity](ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)
     - **Footprint and conditions:**
       - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint)
-      - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability)
+      - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
       - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
   - **Community continuity:**
     - [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity),
@@ -376,7 +421,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
       - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
     - **Footprint and continuity:**
       - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint)
-      - [Sustainability](ecology_and_sustainability.md#defc-s45-sustainability)
+      - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
     - **Community continuity and standing:**
       - [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity)
       - [Language, Culture, and Heritage](living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage)
@@ -402,7 +447,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 
 <a id="sustainability"></a>
 
-#### Def.C-S4.5 Sustainability
+#### Def.C-S4.6 Sustainability
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -414,7 +459,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
     - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
     - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
     - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility).
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
   - **Capacity and stewardship:**
     - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity);
     - [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); and
@@ -438,7 +483,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
     - **Not a defense:** productivity, efficiency, or growth does not establish sustainability where ecological integrity or environmental preconditions materially deteriorate.
   - **Out of scope:**
     - short-horizon efficiency or growth metrics not claimed as sustainability; or
-    - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) accounting alone, or [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) as a sibling duty —
+    - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) accounting alone, or [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) as a sibling duty —
     those sit under their own homes when durable ecological and wellbeing continuity is not the claim.
 <a id="sustainability-a"></a>
 - **How to measure and assess**
@@ -459,7 +504,7 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
     - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
     - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
     - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility).
+    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
 
     **Secondary assessment:** When evaluating the primary trace, require consistency with:
     - ecological integrity;

@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -48,7 +48,7 @@
 - **सार्वजनिक-आरोग्य अटी:** लसीकरणाची अट किंवा प्रतिबंधात्मक उपचार/चाचणीची तत्सम अट उपचार नाकारण्याचा हक्क मर्यादित करते. ती [प्रकरण दोन §7.1 मर्यादा-अनुशासन](core_02.000_values_principles.md#71-limitation-discipline) पूर्ण करून खालील सर्व अटी पूर्ण करते तेव्हाच मान्य:
   - **हानीचा समतोल तिच्या बाजूने:** अटीमुळे इतर sentient ना टळेल अशी अपेक्षित हानी [आयुष्य-समतुल्य एकक (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) मध्ये मोजल्यावर, पालन करावे लागणाऱ्यांना होणाऱ्या अपेक्षित हानीपेक्षा स्पष्टपणे जास्त असावी. दुसऱ्या मोजमापात उपायाचा आरोग्यधोका आणि शरीरावरील नियंत्रण गमावणे दोन्ही, [उपमूल 10-D §3.2 LEQU वापरण्याच्या मर्यादा](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) प्रमाणे, धरले जातात. फक्त त्या sentient वर पडणारी जोखीम अट समर्थित करत नाही.
   - **सूटही त्याच समतोलानुसार:** उपायाची अपेक्षित हानी त्या व्यक्तीच्या टळणाऱ्या हानीतील वाट्यापेक्षा जास्त असल्यास तिला सूट; कोणत्याही sentient वर निव्वळ तोटा लादू नये. [**अनुच्छेद XI-A** (*विवेक, धर्म आणि तुल्य विश्वदृष्टीचे स्वातंत्र्य*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) अंतर्गत विवेकासाठी जागा [प्रमाणबद्धते](definitions/harm_and_proportionality.md#defa-i7-proportionality)नुसार राहते.
-  - **विकसनशील sentient:** माहितीपूर्ण संमती देऊ न शकणाऱ्या विकसनशील sentient साठी काळजीवाहू [**अनुच्छेद VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*विकसनशील sentient, सर्वोत्तम हित आणि वाढती क्षमता*) मधील सर्वोत्तम-हित मानकानुसार निर्णय घेतो.
+  - **विकसनशील sentient:** माहितीपूर्ण संमती देऊ न शकणाऱ्या विकसनशील sentient साठी काळजीवाहू [**अनुच्छेद VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*विकसनशील sentient, सर्वोत्तम हित आणि वाढती क्षमता*) मधील सर्वोत्तम-हित मानकानुसार निर्णय घेतो.
     - उपाय विकसनशील sentient स्वतःचे संरक्षण करतो तो फायदा निर्णयात धरला जातो, पण सार्वजनिक-आरोग्य अटीच्या समतोलात मोजला जात नाही.
     - काळजीवाहूचा स्वतःचा विवेक किंवा सोय विकसनशील sentient च्या हिताची जागा घेऊ शकत नाही.
     - सर्वोत्तम-हित मानक न पाळणारा नकार त्या अनुच्छेदाखाली तपासला जातो; या सार्वजनिक-आरोग्य नियमानुसार अंमलात आणला जात नाही.

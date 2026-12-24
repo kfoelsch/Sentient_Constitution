@@ -40,15 +40,15 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXII-A: Info-Sphere Plurality and Anti-Monopoly](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) | 19/19 | drafted_unreviewed |
 | [Article XXIV-A: Portability Rights](core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) | 19/19 | drafted_unreviewed |
 | [Article XXIV-B: Reciprocal Interoperability Boundaries](core_04.030_rights_part_d.md#article-xxiv-b-reciprocal-interoperability-boundaries) | 19/19 | drafted_unreviewed |
-| [Article XXIV-C: Anti-Lock-In Rule](core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) | 0/19 | refresh_needed |
-| [Article XXI-B: Auditability, Challenge, and Reversibility Preference](core_04.030_rights_part_d.md#article-xxi-b-auditability-challenge-and-reversibility-preference) | 0/19 | refresh_needed |
-| [Article IV-C: Lifelong and Adaptive Learning and Contestability](core_04.000_rights_part_a.md#article-iv-c-lifelong-and-adaptive-learning-and-contestability) | 0/19 | refresh_needed |
-| [Article XXIV-D: Open Formats and Standards](core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) | 0/19 | refresh_needed |
-| [Article XXXI-A: Bounded Interpretive Mandate and Public Reasons](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) | 0/19 | refresh_needed |
+| [Article XXIV-C: Anti-Lock-In Rule](core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) | 19/19 | drafted_unreviewed |
+| [Article XXI-B: Auditability, Challenge, and Reversibility Preference](core_04.030_rights_part_d.md#article-xxi-b-auditability-challenge-and-reversibility-preference) | 19/19 | drafted_unreviewed |
+| [Article IV-C: Lifelong and Adaptive Learning and Contestability](core_04.000_rights_part_a.md#article-iv-c-lifelong-and-adaptive-learning-and-contestability) | 19/19 | drafted_unreviewed |
+| [Article XXIV-D: Open Formats and Standards](core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) | 19/19 | drafted_unreviewed |
+| [Article XXXI-A: Bounded Interpretive Mandate and Public Reasons](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) | 19/19 | drafted_unreviewed |
 | [Article XVIII-D: Duties to Give Facts](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-C: Standing Forums and Record Supervision](core_04.050_rights_part_f.md#article-xxviii-c-standing-forums-and-record-supervision) | 19/19 | drafted_unreviewed |
-| [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) | 0/19 | refresh_needed |
-| [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | 0/19 | refresh_needed |
+| [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) | 19/19 | drafted_unreviewed |
+| [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | 19/19 | drafted_unreviewed |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.

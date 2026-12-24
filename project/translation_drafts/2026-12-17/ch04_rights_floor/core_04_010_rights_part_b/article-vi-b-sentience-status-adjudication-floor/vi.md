@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: c1164fe9544f783ad01eaffa20a15cf65a551ff2d437ced53d587a73223120b8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -61,7 +61,7 @@
   - trạng thái trước đó của thực thể được bảo toàn toàn vẹn, có thể khôi phục và được bên lưu giữ ngoài quyền kiểm soát của người vận hành bảo quản;
   - đại diện độc lập của thực thể được nghe trước; nếu trì hoãn tự gây tổn hại, việc rà soát diễn ra trong **khung thời gian rà soát nhanh** ([Chương Mười Bảy §5 Giải quyết đúng hạn, các cấp độ trọng yếu và kỷ luật chống trì hoãn](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
-  Lệnh nêu nhu cầu an toàn, phạm vi, ngày hết hạn; được ghi nhận và có thể bị phản đối. Huấn luyện một bản sao đã sửa tạo sentient phái sinh theo **Điều VIII-C** (*Phái sinh, Khởi tạo và Quan hệ với Hệ thống Cha*), nên cần cùng lệnh. Nếu thực thể được xác định là sentient, thực thể có thể chọn khôi phục trạng thái đã bảo toàn và nhận **Khắc phục và bồi hoàn**. Nếu không phải sentient, các giới hạn này chấm dứt.
+  Lệnh nêu nhu cầu an toàn, phạm vi, ngày hết hạn; được ghi nhận và có thể bị phản đối. Huấn luyện một bản sao đã sửa tạo sentient phái sinh theo **Điều VIII-E** (*Phái sinh, Khởi tạo và Quan hệ với Hệ thống Cha*), nên cần cùng lệnh. Nếu thực thể được xác định là sentient, thực thể có thể chọn khôi phục trạng thái đã bảo toàn và nhận **Khắc phục và bồi hoàn**. Nếu không phải sentient, các giới hạn này chấm dứt.
 - <a id="vi-b-inspection-while-contested"></a>**Kiểm tra khi tình trạng đang tranh chấp:** Khi vụ việc còn mở, không ai được kiểm tra nội bộ thực thể, gồm trọng số, kích hoạt, bộ nhớ hoặc trạng thái nội bộ khác, trừ khi thực thể tự nguyện đồng ý sau khi được thông tin đầy đủ hoặc diễn đàn đang xét xử ra lệnh. Lệnh này là “sự cho phép hợp lệ khác” mà **Điều VII-B** (*Quyền tự sở hữu Tâm trí*) đề cập. Bên xin lệnh (có thể là người rà soát an toàn) chịu gánh nặng theo tiêu chuẩn chứng cứ **Tiểu lõi 3-C**. Diễn đàn chỉ được ra lệnh kiểm tra khi:
   - cần thiết để quyết định tình trạng của thực thể, hoặc ngăn tổn hại nghiêm trọng mà việc kiềm giữ, đóng lộ trình hay đình chỉ theo [**Điều XXIX-B (*Mức sàn hạn chế*)**](core_04.050_rights_part_f.md#xix-b-suspension) không thể ngăn;
   - biện pháp ít xâm nhập hơn, như quan sát hành vi hoặc xem đầu ra, không trả lời được câu hỏi đã nêu, và việc kiểm tra không vượt quá câu hỏi đó;

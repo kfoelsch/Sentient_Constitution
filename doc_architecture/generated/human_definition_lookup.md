@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **348** registry terms carry a source gloss.
+Coverage: **0** of **349** registry terms carry a source gloss.
 
 ## Start here
 
@@ -135,6 +135,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Emergency Pre-Deliberation Action (Binding Collective Choice) | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) |
 | Enforcement Record | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s19-enforcement-record) |
 | Environmental Preconditions | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) |
+| Environmental Stress Share | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) |
 | Epistemic Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo21-epistemic-integrity) |
 | Essential Record | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa24-essential-record) |
 | Essential-Environment Non-Commodification | *(no plain-terms gloss in source)* | [Source](../../definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification) |
@@ -206,7 +207,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Integrity Trigger | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s45-integrity-trigger) |
 | Inter-Adopter Standard | *(no plain-terms gloss in source)* | [Source](../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) |
 | Interested Party | *(no plain-terms gloss in source)* | [Source](../../definitions/governance_architecture.md#defa-s46-interested-party) |
-| Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) |
+| Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) |
 | Interim Hold | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s113-interim-hold) |
 | Interim Protection | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-i25-interim-protection) |
 | Irreversible Deprivation Measure | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure) |
@@ -342,7 +343,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Substrate Class | *(no plain-terms gloss in source)* | [Source](../../definitions/sentience_and_personhood.md#defp18-substrate-class) |
 | Subversion | *(no plain-terms gloss in source)* | [Source](../../definitions/capture_and_resistance.md#defa-i8-subversion) |
 | Surveillance Boundary | *(no plain-terms gloss in source)* | [Source](../../definitions/privacy_and_information.md#defc24-surveillance-boundary) |
-| Sustainability | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s45-sustainability) |
+| Sustainability | *(no plain-terms gloss in source)* | [Source](../../definitions/ecology_and_sustainability.md#defc-s46-sustainability) |
 | Sustained High-Gravity Pattern | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa313-sustained-high-gravity-pattern) |
 | System | *(no plain-terms gloss in source)* | [Source](../../definitions/systems_institutions_charters.md#defc-s98-system) |
 | System Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-s81-system-alignment-certification) |

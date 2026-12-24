@@ -551,6 +551,22 @@ def run_internal_regression_checks() -> None:
         "A level that an adopter has set is not a scale.\n",
     ):
         raise RuntimeError("Internal regression failed: ordinary degree senses of level were flagged.")
+    share_findings = scan_avoid_bare_share(
+        "core_04.000_rights_part_a.md",
+        "The share decides.\n"
+        "Each system's share counts.\n"
+        "It passes each tier its share.\n"
+        "The share of the revenue, a share in decisions, and its Environmental Stress Share are qualified forms.\n"
+        "Bodies that share a reserve, and conduct that shares one feature, use the verb.\n"
+        "Shared systems and sharing are not matched, and `the share` in code is not read.\n"
+        "Where that share is rising, act.\n",
+    )
+    if [f.line for f in share_findings] != [1, 2, 3, 7]:
+        raise RuntimeError(
+            "Internal regression failed: bare share was not flagged or qualified forms broke.",
+        )
+    if scan_avoid_bare_share("doc_architecture.md", "The share decides.\n"):
+        raise RuntimeError("Internal regression failed: bare share was flagged in the exempt move-log file.")
     placement_findings = scan_avoid_bare_placement(
         "core_06.000_functional_independence_separation_of_duties.md",
         "The placement applies to the act.\n"
@@ -1232,6 +1248,50 @@ def scan_avoid_bare_level(rel_path: str, text: str) -> list[Finding]:
             if word in _LEVEL_BARE_PRECEDERS or word == "^":
                 findings.append(
                     Finding(file=rel_path, line=idx, rule="avoid-bare-level", text=raw.strip()),
+                )
+                break
+    return findings
+
+
+# Bare **share** (custodian decision, 2026-12-24): the noun always says what it is a share of ("share of the revenue") or carries
+# its kind ("Environmental Stress Share"). The verb ("bodies that share a reserve", "each shares it") stays.
+_BARE_SHARE_EXEMPT = frozenset({"doc_architecture.md"})  # its dated move log keeps the wording each move used
+_SHARE_WORD = re.compile(r"(?<![A-Za-z0-9-])(shares?)(?![A-Za-z0-9-])", re.IGNORECASE)
+_SHARE_BARE_PRECEDERS = _LEVEL_BARE_PRECEDERS | frozenset({"own", "smaller", "larger", "bigger", "whose"})
+_SHARE_QUALIFIED_AFTER = re.compile(r"\s*(?:\*\*)?\s+(?:of|in)\b", re.IGNORECASE)
+_SHARE_VERB_AFTER = re.compile(
+    r"\s+(?:a|an|the|this|that|these|those|one|its|their|our|his|her|it|them|most|more|all|any|some|no|common|responsibility|information|elements|with)\b",
+    re.IGNORECASE,
+)
+_SHARE_VERB_SUBJECTS = frozenset({"that", "these", "those", "each", "all", "some", "one", "other", "any"})
+
+
+def scan_avoid_bare_share(rel_path: str, text: str) -> list[Finding]:
+    """Reject the bare noun **share** / **shares**: say what it is a share of, or use the defined term (Environmental Stress Share)."""
+    if rel_path in _BARE_SHARE_EXEMPT:
+        return []
+
+    findings: list[Finding] = []
+    in_fence = False
+    for idx, raw in enumerate(text.splitlines(), start=1):
+        if raw.strip().startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        check_line = _mask_inline_code_and_link_targets(raw)
+        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+        for match in _SHARE_WORD.finditer(check_line):
+            after = check_line[match.end() :]
+            if _SHARE_QUALIFIED_AFTER.match(after):
+                continue
+            word = _pathway_preceding_word(check_line, match.start())
+            possessive = re.search(r"(?:['\u2019]s|s['\u2019])$", word) is not None
+            if word in _SHARE_VERB_SUBJECTS and _SHARE_VERB_AFTER.match(after):
+                continue
+            if word in _SHARE_BARE_PRECEDERS or possessive:
+                findings.append(
+                    Finding(file=rel_path, line=idx, rule="avoid-bare-share", text=raw.strip()),
                 )
                 break
     return findings
@@ -2560,6 +2620,7 @@ def report_markdown(run_date: str, scope: list[str], findings: list[Finding]) ->
         "- **`avoid-bare-check`:** in every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01), reject the noun **check** / **checks** after a determiner or generic adjective (**the check**, **a failed check**, **its check**) → say which check: **formation check**, or the named part (standing check, authenticity check, staff safeguards check), or name what is checked. **Allowed:** verb uses (**the Chartered Party checks and records**, **check whether**, **check for**), qualified compounds (**formation check**, **standing check**, **authenticity check**, **staff safeguards check**), the term of art **independent check**, and **check window**.",
         "- **`avoid-bare-recheck`:** in every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01), reject the noun **re-check** / **re-checks** / **recheck** / **rechecks** unless it follows **formation** → say **formation re-check**, or in other contexts **recertification**, **certification interval**, or the thing reassessed. **Allowed:** the verb forms (**re-checked**, **re-checking**) and **formation re-check**.",
         "- **`avoid-bare-level`:** in every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01), reject the noun **level** / **levels** after a determiner or generic word (**the level**, **that level**, **those levels**) or at the start of a sentence, bullet, or cell → say which scale: **protection level**, **stewardship level**, **access level**, **disclosure level**, **severity level**, **evidence level**, **verification level**. **Allowed:** numbered forms (**Level 1** to **Level 4** in Treatment of Life by Status), **level of …**, ordinary degree senses (**at the level of**, **a level that**, **the level at which**), and any qualified compound. \"Tier\" names only the forum urgency tiers.",
+        "- **`avoid-bare-share`:** in every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01), reject the noun **share** / **shares** after a determiner, a possessive, or a generic word (**the share**, **its share**, **each system's share**) → say what it is a share of (**share of the revenue**), or use the defined term **Environmental Stress Share** (Chapter Three). **Allowed:** **share of …**, **share in …**, any qualified compound (**Environmental Stress Share**), and the verb (**bodies that share a reserve**, **shared**, **sharing**).",
         "- **`avoid-certify-question`:** in every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01), reject \"certify a question\" and its family (**certified question(s)**, **uncertified questions**, **certification questions**, a question the lead forum **certifies**, the lists **refer, certify, or stay** and **referral, certification, and stay**, **certify or escalate**, and the heading **Escalation and certification**) → say **question for ruling** and **send for ruling** (Chapter Fourteen §6), with **refer**, **transfer**, and **stay** as the other moves. **Allowed:** every certification outcome and process (provisional, full, conditional, deferred, system, institutional, recertification) and **certification challenge**.",
         "- **`avoid-bare-pass`:** in every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01), reject the noun **pass** after a determiner (**the pass**, **a pass**, **each pass**, **the passes**) → say **certification pass** (a whole run of a certification, validation, or recertification), **component evaluation** (one component's part of it; Chapter Eight Part B §6.1), or **review pass**; for a result say **passing result**. **Allowed:** the verb (**passes the tests**, **must pass**), **pass of …**, **pass/fail** and **pass or fail**, and any qualified compound (**first pass**, **full pass**).",
         "- **`avoid-alignment-record`:** in every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01), reject the retired term **alignment record** / **alignment records** / **alignment-record** (outside Markdown link targets, inline code, and HTML ``id`` attributes) → say **System Certification Record** or **Institutional Certification Record** (**System or Institutional Certification Record** for both) for the record of a certification outcome, or **Forum Case Record** for a forum's file on a dispute. **Allowed:** **alignment certification**, **ongoing alignment validation**, and any full record name.",
@@ -2650,6 +2711,7 @@ def main() -> int:
         findings.extend(scan_avoid_bare_check(rel_path, text))
         findings.extend(scan_avoid_bare_recheck(rel_path, text))
         findings.extend(scan_avoid_bare_level(rel_path, text))
+        findings.extend(scan_avoid_bare_share(rel_path, text))
         findings.extend(scan_avoid_bare_placement(rel_path, text))
         findings.extend(scan_avoid_bare_designation(rel_path, text))
         findings.extend(scan_avoid_bare_pass(rel_path, text))

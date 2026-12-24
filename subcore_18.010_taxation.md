@@ -29,7 +29,7 @@
 
 *In plain terms: Chapter Eighteen says that only an assembly may set a tax. This file says what a fair, simple tax must look like, which tax designs are good and which are barred, how taxes are collected and enforced, and what anyone who owes tax may rely on.*
 
-**Purpose:** Subcore 18-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
+**Purpose:** Subcore 18-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the safeguards for environmental permit markets, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
 
 **Role:** [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) states the guarantees: no tax is levied except by an assembly's general rule, and each tier taxes only within its matters under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers). This file says how that power is used. It does not set any adopter's tax bases or rates. Each assembly chooses those, within the rules below.
 
@@ -212,7 +212,7 @@ A tax may be used on purpose to make those who cause a measurable harm to others
 **Discouragement rule.** Where the purpose of a tax is to discourage an activity that adults may lawfully choose, such as gambling or the use of intoxicants, the rate follows these rules instead of the cost-of-harm rate above:
 
 - **High enough to discourage:** the rate is set to make the activity noticeably costlier, so that it is discouraged.
-- **Not high enough to feed crime:** the rate stays below the level at which the activity moves to unlicensed, smuggled, or criminal supply. Each year the revenue office publishes an estimate of the share of each taxed activity that takes place outside lawful supply. Where that share is material or rising, the assembly lowers the rate or strengthens enforcement against unlawful supply, and says which in its Act Record.
+- **Not high enough to feed crime:** the rate stays below the level at which the activity moves to unlicensed, smuggled, or criminal supply. Each year the revenue office publishes an estimate of the share of each taxed activity that takes place outside lawful supply. Where that part is material or rising, the assembly lowers the rate or strengthens enforcement against unlawful supply, and says which in its Act Record.
 - **Not a ban:** a discouragement tax does not forbid the activity, and its rate is never set so high that it works as a ban in place of a general rule.
 - **Help, not only price:** the assembly reports with each budget what it spends on prevention and on treatment for dependence, alongside what the tax raises.
 
@@ -284,6 +284,51 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 - **Checks:**
   - **Independent review first:** before the vote, an independent seat reviews and publishes an opinion on whether the incentive serves an entry on the strategic-development list at a reasonable cost. An incentive that passes this review meets [§5.2 Allowed Only with Reasons and Review](#52-allowed-only-with-reasons-and-review) for naming an industry.
   - **No bidding between tiers:** no tier offers a tax incentive to draw an activity that already takes place in another tier of the same polity. Where an activity strategic to more than one tier needs support, the tiers agree one incentive under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers).
+
+<a id="47-environmental-permit-markets"></a>
+
+#### 4.7 Environmental Permit Markets
+
+*In plain terms: a polity may sell a shrinking number of permits for some kinds of environmental harm and let their holders trade them. The number falls every year, survival needs come first, harm that stays in one place cannot be moved around by paying for it, and crowding harm into one place costs steeply more.*
+
+[Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) requires each polity adopter to limit environmental stress. An assembly may carry out a limit through a harm tax, direct rules, a permit market, or a mix. A **permit market** sells permits that each allow one unit of a named pressure, such as one ton of a greenhouse gas, and lets holders trade them. No polity has to use one. One that does follows these rules:
+
+**What may be traded:**
+
+- **Where location does not matter:** permits may be traded anywhere in the market only for a pressure that does the same harm wherever it is released, such as greenhouse gases.
+- **Where location matters:** permits may be traded only within the same ecosystem, such as water use within one watershed, and only if no place in it ends up over its own limit.
+- **Never traded:** releases of toxic substances, loss of a species, and loss of habitat that cannot be replaced.
+- **Joint markets:** polities may share one market only where every one of them meets these rules.
+
+**What a permit is:**
+
+- **Fewer every year:** the number of permits never exceeds the limit, and falls every year until the total is within what living systems can recover from. After that it stays within it.
+- **Permits, not property:** a permit expires at the end of its stated period. The assembly may cut the number faster when the evidence calls for it, and owes holders no compensation for the cut.
+- **No loopholes:** paying for a reduction somewhere else (an offset) never takes the place of a permit, and no permit is borrowed from a later year.
+- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
+
+**Fair sale and use:**
+
+- **Survival first:** what sentients need to survive is set aside before any sale, and no one has to buy a permit for it.
+- **Sold at open auction:** all other permits are sold at open auction with a published minimum price, and none is given away to those who caused the harm in the past.
+- **No cornering the market:** the assembly caps how many permits one holder, together with everyone under common control with it, may hold.
+- **Use of the money:** what permits sell for is treated as revenue from a tax on harm under [§4.1 Revenue Priorities](#41-revenue-priorities) and [§4.3 Taxes on Harm](#43-taxes-on-harm), including the offset for those with the lowest incomes.
+
+**Concentration charge:**
+
+*In plain terms: piling harm into one place costs extra, and the cost climbs so steeply that cutting the harm is almost always cheaper than concentrating it.*
+
+- **When it applies:** on top of the permit, a holder pays a concentration charge for each unit it releases or uses in a place where harm is concentrated. It counts the local harm that comes with the traded pressure too, such as the soot released along with a greenhouse gas. It applies to old and new sources alike, and never to what sentients need to survive.
+- **How high it is:** it starts well before a place reaches its local limit and climbs steeply from there. The assembly sets it by a published schedule, high enough that cutting the harm is almost always cheaper than concentrating it, and raises it whenever the results show it is too low.
+- **What it never buys:** paying it never allows a place to go over its local limit.
+- **Where the money goes:** first to protecting and repairing the places and communities that bear the harm.
+
+**Checks:**
+
+- **One permit for each unit:** each unit released needs one permit, once, and a permit for one pressure never covers another. The assembly's rule says who must hold it, such as whoever first brings a fuel into the economy.
+- **Open register:** every sale, trade, holding, and use is in a public register. Releases are measured and independently checked, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the register.
+- **Going over:** a release without a permit is not settled by paying for it. The holder gives up permits for the same amount from its next holding, and the violation is decided and remedied like any other.
+- **Backstop:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#45-environmental-stress) checks whether harm is still moving toward particular places or communities despite the concentration charge. Where it is, the assembly raises the charge, and narrows or stops the trading that causes it until the charge works.
 
 <a id="5-barred-tax-policies"></a>
 
@@ -541,7 +586,7 @@ Each year, the revenue office of each tier publishes:
   - **The profits-tax floor:** the number of businesses below the floor before top-up, and the top-up tax collected, under [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
   - **Tax incentives:** for each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), its cost, the number of beneficiaries, the top-up tax collected from its beneficiaries under the profits-tax floor, the sums repaid for broken commitments, and progress on the measure of success of its entry on the strategic-development list.
 
-At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. A rising tax gap, a rising cost of complying, a fall in the share filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal is evidence that the rules need changing, and the assembly must say in its Act Record what it will change.
+At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. A rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal is evidence that the rules need changing, and the assembly must say in its Act Record what it will change.
 
 ---
 

@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: d5696e1e05ec8bf749d8bddf07229a4b7c43d050acb139434a90a853e8da2936 -->
-<!-- canonical-section-sha256: 92cfd857d8a6b2aeea683f9ce7ad35e33f47e98ac4e5ba17e2a0bb688314ccc8 -->
+<!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
+<!-- canonical-section-sha256: f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574 -->
 <!-- source-title: Article VII-A: Self-Ownership of Body -->
 <!-- source-anchor: #article-vii-a-self-ownership-of-body -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -46,7 +46,7 @@
 - **ข้อกำหนดด้านสาธารณสุข:** ข้อกำหนดให้ฉีดวัคซีนหรือรับการป้องกัน/ตรวจคัดกรองคล้ายกันจำกัดสิทธิปฏิเสธการรักษา อนุญาตได้เมื่อผ่าน [บทที่สอง §7.1 วินัยในการจำกัด](core_02.000_values_principles.md#71-limitation-discipline) และครบทุกเงื่อนไขต่อไปนี้:
   - **ดุลความเสียหายสนับสนุนข้อกำหนด:** ความเสียหายต่อ sentient อื่นที่คาดว่าจะป้องกันได้ วัดเป็น [หน่วยเทียบเท่าอายุขัย (LEQU)](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) ต้องมากกว่าความเสียหายที่คาดว่าจะเกิดแก่ sentient ที่ต้องปฏิบัติตามอย่างชัดเจน โดยวัดเป็น LEQU เช่นกัน ตัวเลขหลังนับทั้งความเสี่ยงสุขภาพของมาตรการและการสูญเสียการควบคุมร่างกาย ตาม [ซับคอร์ 10-D §3.2 ข้อจำกัดการใช้ LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) ความเสี่ยงที่ตกแก่ sentient คนนั้นคนเดียวไม่นับสนับสนุนข้อกำหนด
   - **ข้อยกเว้นเป็นไปตามดุลเดียวกัน:** ผู้ใดที่ความเสียหายคาดหมายจากมาตรการมากกว่าส่วนแบ่งความเสียหายที่ตนช่วยป้องกันได้ ต้องได้รับยกเว้น เพื่อไม่ให้ sentient คนใดต้องรับความเสียหายสุทธิ ยังคงมีที่ว่างสำหรับมโนธรรมตาม [**มาตรา XI-A** (*เสรีภาพทางมโนธรรม ศาสนา และโลกทัศน์ที่เทียบเคียง*)](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) โดยสอดคล้องกับ [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality)
-  - **sentient ที่กำลังพัฒนา:** หาก sentient ที่กำลังพัฒนายังให้ความยินยอมโดยรู้ข้อมูลไม่ได้ ผู้ดูแลตัดสินตามมาตรฐานประโยชน์สูงสุดใน [**มาตรา VIII-D**](#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Sentient ที่กำลังพัฒนา ประโยชน์สูงสุด และความสามารถตามลำดับขั้น*)
+  - **sentient ที่กำลังพัฒนา:** หาก sentient ที่กำลังพัฒนายังให้ความยินยอมโดยรู้ข้อมูลไม่ได้ ผู้ดูแลตัดสินตามมาตรฐานประโยชน์สูงสุดใน [**มาตรา VIII-F**](#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Sentient ที่กำลังพัฒนา ประโยชน์สูงสุด และความสามารถตามลำดับขั้น*)
     - ประโยชน์ที่มาตรการให้แก่ sentient ที่กำลังพัฒนานั้นนับในการตัดสิน แม้ไม่นับสนับสนุนข้อกำหนดสาธารณสุข
     - มโนธรรมหรือความสะดวกของผู้ดูแลใช้แทนของ sentient ที่กำลังพัฒนาไม่ได้
     - การปฏิเสธที่ไม่ผ่านมาตรฐานประโยชน์สูงสุดให้ทบทวนตามมาตรานั้น ไม่บังคับตามกฎสาธารณสุขนี้
