@@ -64,6 +64,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) | 19/19 | drafted_unreviewed |
 | [Article XXXIII-H: Anti-Constitutional Use of Property and Resources](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) | 19/19 | drafted_unreviewed |
+| [Article II-E: Data Handling and Network Dependency](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -75,7 +76,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article II-B: Repair, Maintenance, and Independent Servicing](core_04.000_rights_part_a.md#article-ii-b-repair-maintenance-and-independent-servicing) | 0/19 | needs_comparison |
 | [Article II-C: Designed Obsolescence and Incentive Discipline](core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) | 0/19 | needs_comparison |
 | [Article II-D: Post-Sale Access and Subscription Integrity](core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) | 0/19 | needs_comparison |
-| [Article II-E: Data Handling and Network Dependency](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) | 0/19 | needs_comparison |
 | [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) | 0/19 | needs_comparison |
 | [Article III-A: Survival](core_04.000_rights_part_a.md#article-iii-a-survival) | 0/19 | needs_comparison |
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |

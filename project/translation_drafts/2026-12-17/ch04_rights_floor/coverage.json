@@ -6168,32 +6168,108 @@
       "source_anchor": "#article-ii-e-data-handling-and-network-dependency",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "0363dfed5994b392c7e627c13d0e25424df86aa1f243a264409b4bd784ff490e",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ar.md",
+          "draft_sha256": "bf5f89e73eb8f51845b67f1d4247704b9510df90f587829d2330f241dadbf0f6"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/bn.md",
+          "draft_sha256": "e009f40009e7abc3233b66817844629bbb0ddb8bacfeb917a7dfcab03eaf2a74"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/es.md",
+          "draft_sha256": "1af5e49bea3133b7d5520a9bb468b26d16bfd9145be35ac3a9af5c3ba4496f30"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/fa.md",
+          "draft_sha256": "c891eb6b934f29f66b01a0d9a219939bbedae21def71279edab327ad6636e949"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/fr.md",
+          "draft_sha256": "64ea68125683b710cb40090c9cb2d8b92c4ee6fd0d84bf11bc423c0d73a0bd3c"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/hi.md",
+          "draft_sha256": "34e4ddbbf14eccdd9dcbd042c01ffdcb3fe9154a87caad3da633b29412c8d994"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/id.md",
+          "draft_sha256": "718c66277668246398954729cadc66d0261ba578aa089831688081069615f092"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ja.md",
+          "draft_sha256": "909973ddf0534b9cdf46c1d961b7541fe0046b3680064d82e3c31ac6e29933f2"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ko.md",
+          "draft_sha256": "cf595a945024df520e8328be8e88539146056c57c31b65514f81128986910018"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/mr.md",
+          "draft_sha256": "83689fbf8fe9b43463455fed906d6fc7d796a7366b1d74ef7c6e2cd4176b0ed7"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/pt.md",
+          "draft_sha256": "98387f27f0f69894f1d1e8885af7d5e4d9b169985f6fd932d6f55bf88fcf179b"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ru.md",
+          "draft_sha256": "07e7f7e1ccd3336f6766855828000a0190eb520079a7906f4a4b12e23b10697a"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ta.md",
+          "draft_sha256": "30c08ee0486bdfcd87c89738d48c7cc85810329ec5792f64bbde50444541534b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/te.md",
+          "draft_sha256": "295080f63247d2497b4f06a304bc733da1c5c13bc1f565163b08432bd506fc58"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/th.md",
+          "draft_sha256": "bc5a2275189dd939993b3160b3210b25af766cbfe9353c795738985f95fa9685"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/tr.md",
+          "draft_sha256": "ded4d4c4bcfbafc866e757e9ea80f1ccc568c530cec0b022de7079bed202cf09"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ur.md",
+          "draft_sha256": "93ac8bbda3c6e539addbf6cca34b95727813d171375a6783f9c82b6295c809b1"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/vi.md",
+          "draft_sha256": "04d9e4ee7102fe1682f87b5be44daa544ede206cff1bc1ab7a01035be76a781e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/zh.md",
+          "draft_sha256": "a04f9de65a0142b0fe16d2a9bc8e47ab1e20b564efdfdf1698b5ad7167a87a2b"
+        }
+      }
     },
     "article-iii-survival-and-essential-access": {
       "source_file": "core_04.000_rights_part_a.md",
