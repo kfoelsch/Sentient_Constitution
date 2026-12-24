@@ -1888,6 +1888,6 @@ No definition or rule changed.
 
 - **Definition:** Dep-C is now *Broad dependency*, in place of *Coordination dependency*. It covers systems that shape coordination, as before, and broad and durable reliance on any other system, where dependents can keep their core function without it.
 - **Effect:** a component that others rely on this way does not qualify for lighter duties under CS-8.305, which allows them only at Dep-L or Dep-P.
-- **Labels:** four places glossed Class C as *coordination dependency*, which is a dependency type and not a system class. They now say *wide-impact, non-critical*, the title of Class C since move 2297.
+- **Labels:** four places glossed Class C as *coordination dependency*, which is a dependency type and not a system class. They now say *wide-impact, non-critical*, the title of Class C since move 2297. CF-16.405 §8 glossed Class A and Class B the same way, and now uses their titles too.
 
 **Next file:** [README.md](README.md)
