@@ -279,7 +279,7 @@ Monitoring environmental stress, the combined load that [Article I-D](core_04.00
 - **What it monitors:**
   - **Each pressure and the total:** every material pressure on living systems, how the pressures worsen one another, and the total they make, for each affected ecosystem and for the planet
   - **Room left:** how near the total is to a tipping point, and to the limits each polity adopter sets
-  - **Where it comes from:** which kinds of sources, and which systems and Institutions of Class C or higher, add the most
+  - **Where it comes from:** which kinds of sources, and which systems and Institutions of Class C or higher, add the most, with each release counted once in the total
 - **What it publishes:**
   - **A yearly report:** an **Environmental Stress Report**, published every year, with the total, its trend, and the figures per unit of [§4.2 How It Assesses Risk](#42-how-it-assesses-risk)
   - **A finding on the limits:** whether each polity's limits exist, are being met, and are tight enough for the evidence

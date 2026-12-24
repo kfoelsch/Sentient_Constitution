@@ -115,6 +115,10 @@ Dangers too severe for an average alone are handled this way:
   - **All pressures together:** add the results across every pressure the process puts on living systems, counting the same harm only once
   - **Where it lands:** a load on an ecosystem that is already stressed counts at the higher cost it has there
   - **No splitting:** sources under common control are added together
+- **Products count too:**
+  - **What is added:** whoever extracts, makes, or imports a product also counts what it releases or uses up in ordinary use and disposal, such as the gases from a fuel when it is burned
+  - **Who does not add it:** a seller that only passes the product on counts its own operations, not the product's use
+  - **Counted once in the total:** the user counts the same release in its own share. Shares only place each system in a system class, so both may count it, while the total that limits are set on counts it once
 - **What the share means:**
   - **No excuse in being one of many:** the share counts in full, whether or not stopping this one source would change the outcome
   - **Not the whole catastrophe:** the share takes the place of the worst-outcome rule in [§3.2 Severe Dangers](#32-severe-dangers), unless the process's own amount could by itself bring about the outcome or cross a tipping point
