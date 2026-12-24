@@ -52,7 +52,7 @@ Subcore 8-A is the constitutional owner of **system classification**:
 **Subcore scope:** This Subcore covers:
 
 - **Classifying a system:**
-  - [§3 How to Classify a System](#3-how-to-classify-a-system) sets the steps, the core dimensions (risk, impact, dependency, and aggregate effects), the highest-applicable real-world rule, system boundaries and survival timeframes, operational criticality, and temporal and adversarial dynamics;
+  - [§3 How to Classify a System](#3-how-to-classify-a-system) sets the steps, system boundaries, the core dimensions (risk, impact, dependency, and aggregate effects), the highest-applicable real-world rule, survival timeframes, operational criticality, and temporal and adversarial dynamics;
   - [§4 System Impact Classifications](#4-system-impact-classifications) sets the risk line, which is the first test, and compares the five impact classes and the boundaries between them;
   - [§5 Class A](#5-class-a-survival-critical-foundational-and-irreplaceable-systems) through [§9 Class P](#9-class-p-personal-private-use-isolated-and-experimental-systems) state the full rules for **Class A**, **Class B**, **Class C**, **Class L**, and **Class P**;
   - [§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
@@ -114,22 +114,33 @@ If every system carried the full weight of every duty, small and private systems
 
 <br>
 
-*In plain terms: this is where the Constitution says how big a system's stakes are. Assess risk, impact, and dependency together, apply that assessment to real operating conditions, and escalate to the highest system class those conditions require. Every system gets a system class and a dependency type, and the system class sets how much scrutiny and duty the system carries everywhere else in the Constitution.*
+*In plain terms: this is where the Constitution says how big a system's stakes are. Draw the boundary, assess risk, impact, and dependency together, apply that assessment to real operating conditions, and escalate to the highest system class those conditions require. Every system gets a system class and a dependency type, and the system class sets how much scrutiny and duty the system carries everywhere else in the Constitution.*
 
 Classify a system in this order:
 
 1. **Assess the system:**
-   - **Boundary:** draw it around what the system actually affects ([§3.2 System Boundaries and Survival Timeframes](#32-system-boundaries-and-survival-timeframes)).
-   - **Dimensions:** assess risk, impact, and dependency together, under real conditions ([§3.1 Classification Dimensions](#31-classification-dimensions)).
+   - **Boundary:** draw it around what the system actually affects ([§3.1 System Boundaries](#31-system-boundaries)).
+   - **Dimensions:** assess risk, impact, and dependency together, under real conditions ([§3.2 Classification Dimensions](#32-classification-dimensions)).
 2. **Find the system class:**
    - **Test risk first:** the yearly LEQU at risk sets the lowest system class the system can have ([§4.1 Risk Line](#41-risk-line)).
    - **Apply the other tests:** start with Class A ([§5.1 Eligibility Threshold](#51-eligibility-threshold)) and work down to Class P ([§9.1 Eligibility Threshold](#91-eligibility-threshold)). They can raise the system class and never lower it below the risk result.
-   - **Take the highest that applies:** where more than one system class could fit, the highest applicable one governs ([§3.1 Classification Dimensions](#31-classification-dimensions)).
+   - **Take the highest that applies:** where more than one system class could fit, the highest applicable one governs ([§3.2 Classification Dimensions](#32-classification-dimensions)).
    - **Where it is uncertain:** govern at the highest plausible system class until it is resolved ([CS-8.305 §1.2 Classification and Existential Risk](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk)).
 3. **Record both findings:** the impact class and the dependency type ([§10 Dependency Types (Dep-A–P)](#10-dependency-types-dep-ap)).
 
-<a id="31-classification-dimensions"></a>
-#### 3.1 Classification Dimensions
+#### 3.1 System Boundaries
+
+*In plain terms: before rating a system, decide what counts as “the system” by what it actually affects.*
+
+Set the system's boundary as follows:
+
+- Draw the boundary from what the system **actually does** to sentients and other systems — not from who owns it, which jurisdiction claims it, or what the operator’s org chart says
+- Harm or dependence that spills **outside** the operator’s nominal scope still counts as **inside** the system’s **effective boundary**
+- When more sentients or systems depend on it, and substitutes get harder to find, raise the classification and the governance that goes with it
+- Classification uses the **Chapter Three** meanings (*System Boundaries*, *Dependency*, *Material Impact*); it does **not** replace those definitions elsewhere
+
+<a id="32-classification-dimensions"></a>
+#### 3.2 Classification Dimensions
 
 *In plain terms: rate the system on risk, impact, and dependency together, as it actually runs — including dependency chains, interactions, and scale effects — not one dial at a time. When more than one system class could fit, the highest one wins.*
 
@@ -156,44 +167,38 @@ Reach the finding this way:
 
 - **Reflect every material change** in the picture, whether it comes from:
   - any of the factors above
-  - [§3.4 Temporal and Systemic Effects](#34-temporal-and-systemic-effects), such as a threshold effect
-  - [§3.5 Adversarial and Strategic Dynamics](#35-adversarial-and-strategic-dynamics)
+  - [§3.5 Temporal and Systemic Effects](#35-temporal-and-systemic-effects), such as a threshold effect
+  - [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics)
 - **Reclassify** under [§12 Reclassification](#12-reclassification) when conditions change later
 - **Use the highest applicable classification** where credible risk touches any of these:
   - **survival-critical** systems
   - **foundational** infrastructure
   - **large-scale** sentient wellbeing
 
-#### 3.2 System Boundaries and Survival Timeframes
+#### 3.3 Survival Timeframes
 
-*In plain terms: decide what counts as “the system” by what it actually affects, and say out loud how much time sentients have when it fails.*
+*In plain terms: say out loud how much time sentients have when the system fails.*
 
-Boundaries and timeframes are set as follows:
+Set survival-relevant timeframes as follows:
 
-- <a id="111-system-boundaries"></a>**System boundaries**
-  - Draw the boundary from what the system **actually does** to sentients and other systems — not from who owns it, which jurisdiction claims it, or what the operator’s org chart says
-  - Harm or dependence that spills **outside** the operator’s nominal scope still counts as **inside** the system’s **effective boundary**
-  - When more sentients or systems depend on it, and substitutes get harder to find, raise the classification and the governance that goes with it
-  - Classification uses the **Chapter Three** meanings (*System Boundaries*, *Dependency*, *Material Impact*); it does **not** replace those definitions elsewhere
-- <a id="112-sentient-survival-relevant-timeframes"></a>**Sentient survival-relevant timeframes**
-  - Use a published, shared, checkable way to define how much time matters for survival when this system fails
-  - State those time assumptions in the classification — including any environmental, technological, or local conditions they depend on
+- Use a published, shared, checkable way to define how much time matters for survival when this system fails
+- State those time assumptions in the classification — including any environmental, technological, or local conditions they depend on
 
-#### 3.3 Operational Criticality Threshold
+#### 3.4 Operational Criticality Threshold
 
 **Critical** vs **non-critical** depends on **time sensitivity** of harm and **viable substitutes under stress**:
 
 - A system is **operationally critical** where loss or degradation would, within **relevant operational timeframes**, cause **material harm** that **cannot** be prevented through available, timely, effective **substitution**
 - Where substitution is feasible but **constrained, delayed, or degraded**, classification must reflect the **highest** risk and dependency present under those conditions
 
-#### 3.4 Temporal and Systemic Effects
+#### 3.5 Temporal and Systemic Effects
 
 Assessments must account for the following where they materially alter classification or risk:
 
 - **delayed, cumulative, and probabilistic** effects
 - **threshold, tipping-point, or phase-transition** behavior, with classification reflecting **post-threshold** conditions when they materially increase harm, systemic instability, or irreversibility
 
-#### 3.5 Adversarial and Strategic Dynamics
+#### 3.6 Adversarial and Strategic Dynamics
 
 Risk assessment must include the following where they materially alter risk, impact, or dependency:
 
@@ -231,7 +236,7 @@ Risk assessment must include the following where they materially alter risk, imp
 
 *In plain terms: the letters here name impact classes — how severe and structural a system's effects are. When more than one impact class could fit, the highest applicable impact class governs. Compare the system classes here, then read the section for the one that fits.*
 
-These system class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties. Letter order in this catalog is for reading clarity; **highest applicable** classification governs under [§3.1 Classification Dimensions](#31-classification-dimensions).
+These system class letters name **impact classes** — how severe and structural the system's effects are — and group shared scaled duties. Letter order in this catalog is for reading clarity; **highest applicable** classification governs under [§3.2 Classification Dimensions](#32-classification-dimensions).
 
 Impact-class findings apply the Chapter Three meanings of:
 
@@ -346,7 +351,7 @@ Class A is read as follows:
 - **Topic routing:**
   - [§3](#3-how-to-classify-a-system) (*How to Classify a System*).
   - [§10](#10-dependency-types-dep-ap) (*Dependency types* — Absolute dependency often coincides).
-  - [§3.2](#32-system-boundaries-and-survival-timeframes) (*System Boundaries and Survival Timeframes*) and [§11.3](#113-resilience-and-continuity) (*Resilience and Continuity*).
+  - [§3.3](#33-survival-timeframes) (*Survival Timeframes*) and [§11.3](#113-resilience-and-continuity) (*Resilience and Continuity*).
   - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - **Read with:**
   - **Implementation terms:**
@@ -448,7 +453,7 @@ Class B is read as follows:
 - **Topic routing:**
   - [§3](#3-how-to-classify-a-system) (*How to Classify a System*).
   - [§10](#10-dependency-types-dep-ap) (*Dependency types* — Operational dependency often coincides).
-  - [§3.2](#32-system-boundaries-and-survival-timeframes) (*System Boundaries and Survival Timeframes*) and [§11.3](#113-resilience-and-continuity) (*Resilience and Continuity*).
+  - [§3.3](#33-survival-timeframes) (*Survival Timeframes*) and [§11.3](#113-resilience-and-continuity) (*Resilience and Continuity*).
   - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - **Read with:**
   - **Implementation terms:**
@@ -990,7 +995,7 @@ Commercial-scale use of shared capacity is governed as follows:
 
 #### 12.1 Reclassification Edges
 
-Adversarial and strategic dynamics that materially increase risk, impact, or dependency follow [§3.5](#35-adversarial-and-strategic-dynamics) (*Adversarial and Strategic Dynamics*).
+Adversarial and strategic dynamics that materially increase risk, impact, or dependency follow [§3.6](#36-adversarial-and-strategic-dynamics) (*Adversarial and Strategic Dynamics*).
 
 | From → toward | Reclassify when… |
 |---------------|------------------|
@@ -1103,7 +1108,7 @@ Markets, payment rails, matchers, ranking engines, and other intermediaries stay
     - [§4 system impact classifications](#4-system-impact-classifications).
 - Downstream: [§15 Stewardship Criticality Levels](#15-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
 - Read with:
-  - [§3.2 System Boundaries and Survival Timeframes](#32-system-boundaries-and-survival-timeframes) and [§11.3 Resilience and Continuity](#113-resilience-and-continuity);
+  - [§3.3 Survival Timeframes](#33-survival-timeframes) and [§11.3 Resilience and Continuity](#113-resilience-and-continuity);
   - **CJS-3.130 §16** (*dependency integrity and disclosure terms*);
   - [CS-D03](corpus_systems/cs_00.305_registry_and_reading_rules.md#domain-topic-owner-map-cs-d) (*Critical system stewardship levels*).
 

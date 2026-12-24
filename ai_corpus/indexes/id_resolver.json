@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-23T21:26:43+00:00",
+  "generated_at": "2026-12-24T10:20:33+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -539,7 +539,7 @@
     "CS-4.355 §8": {"file":"corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md","anchor":"#cs-4355-8-exit-restoration-and-post-incident-revalidation","heading":"CS-4.355 §8 Exit, Restoration, and Post-Incident Revalidation","line":178,"kind":"section"},
     "CS-8.305": {"file":"corpus_systems/cs_08.305_system_classification_machinery.md","anchor":"#cs-8305-system-classification-machinery","heading":"CS-8.305: System Classification Machinery","line":2,"kind":"family"},
     "CS-8.305 §1": {"file":"corpus_systems/cs_08.305_system_classification_machinery.md","anchor":"#cs-8305-1-purpose-role-and-scope","heading":"CS-8.305 §1 Purpose, Role, and Scope","line":40,"kind":"section"},
-    "CS-8.305 §7": {"file":"corpus_systems/cs_08.305_system_classification_machinery.md","anchor":"#cs-8305-7-classification-governance-disclosure-and-challenge","heading":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","line":132,"kind":"section"},
+    "CS-8.305 §7": {"file":"corpus_systems/cs_08.305_system_classification_machinery.md","anchor":"#cs-8305-7-classification-governance-disclosure-and-challenge","heading":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","line":135,"kind":"section"},
     "CS-8.315": {"file":"corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md","anchor":"#cs-8315-system-alignment-certification-run-sheet","heading":"CS-8.315: System Alignment Certification Run Sheet","line":1,"kind":"family"},
     "CS-8.315 §2": {"file":"corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md","anchor":"#cs-8315-2-run-sheet","heading":"CS-8.315 §2 Run Sheet","line":43,"kind":"section"},
     "CS-8.315 §3": {"file":"corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md","anchor":"#cs-8315-3-gaps-and-silence","heading":"CS-8.315 §3 Gaps and Silence","line":69,"kind":"section"},
