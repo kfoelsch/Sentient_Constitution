@@ -522,7 +522,7 @@ Every system gets one or more of these dependency types:
 |-----------------|-----------------------|----------------------|
 | <a id="dep-a-absolute-dependency"></a>**Dep-A — Absolute dependency** | Losing it takes away survival conditions immediately or almost immediately | No: there is no viable fallback, redundancy, or substitution within **survival-relevant** timeframes |
 | <a id="dep-b-operational-dependency"></a>**Dep-B — Operational dependency** | They need it to function **normally** | Yes, within survival-relevant timeframes |
-| <a id="dep-c-coordination-dependency"></a>**Dep-C — Coordination dependency** | It materially shapes coordination, interaction, or outcomes across participants or systems | They can keep their core function without it |
+| <a id="dep-c-broad-dependency"></a>**Dep-C — Broad dependency** | It materially shapes coordination, interaction, or outcomes across participants or systems, or larger populations, organizations, or systems rely on it in a **broad and durable** way | Replacing it may be hard, but they can keep their core function without it |
 | <a id="dep-l-limited-dependency"></a>**Dep-L — Limited dependency** | They rely on it only in **bounded** contexts | Yes, with reasonable time and effort and no systemic impact |
 | <a id="dep-p-no-meaningful-external-dependency"></a>**Dep-P — No meaningful external dependency** | No one relies on it beyond a private unit or voluntary participants | No replacement is needed |
 
