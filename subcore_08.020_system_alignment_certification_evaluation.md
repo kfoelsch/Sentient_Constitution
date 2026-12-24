@@ -210,7 +210,7 @@ Certification depth, record burden, certification interval, stakeholder review, 
 - Higher-impact, higher-dependency, and higher-risk systems require stronger proof, clearer records, and more practicable participation — including substantive accessibility, stakeholder input, and challenge routes scaled to who relies on the system.
 - Lower system classes and bounded scopes still require honest classification and proportionate assurance; they do not receive a free pass from material obligations where external effects exist.
 
-The process applies by impact class, as the [Subcore 8-A reclassification requirement](subcore_08.010_system_classification.md#122-reclassification-requirement), read with **CS-8.305** (*System classification machinery*), sets out:
+The process applies by impact class, as the [Subcore 8-A reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement), read with **CS-8.305** (*System classification machinery*), sets out:
 
 - **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation), [§5 Evaluations Where Implicated](#5-evaluations-where-implicated), and [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations), each as its own sub-phase applies, is mandatory at full depth;
 - **Class L:** the same evaluation is mandatory but proportionate, with a longer default certification interval and simpler records where CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) permits; and
@@ -382,7 +382,7 @@ flowchart TB
   - **Classification:**
     - [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record);
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, including **
-    - [Subcore 8-A §12.2 reclassification requirement](subcore_08.010_system_classification.md#122-reclassification-requirement)** (*Reclassification requirement* — triggers, system-class-scaled evaluation depth, and SAC verification bridge) and **
+    - [Subcore 8-A §8.2 reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement)** (*Reclassification requirement* — triggers, system-class-scaled evaluation depth, and SAC verification bridge) and **
     - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)** (*Classification Governance, Disclosure, and Challenge*) — System Classification Record governance duties and the SAC bridge;
   - **Lifecycle and robustness:**
     - [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle);
@@ -434,7 +434,7 @@ This section states what certification must verify:
     - nominal scope;
     - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) text alone; or
     - self-description alone;
-  - that the system's class was re-checked under the **[Subcore 8-A §12.2 reclassification requirement](subcore_08.010_system_classification.md#122-reclassification-requirement)** whenever a significant change called for it; and
+  - that the system's class was re-checked under the **[Subcore 8-A §8.2 reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement)** whenever a significant change called for it; and
   - that the [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) shows the **highest system class that applies** under current conditions.
 - **Assurance and regression testing:**
   - that system-class-scaled assurance, infrastructure robustness, and regression coverage match the assigned system class under:
@@ -463,7 +463,7 @@ This subsection states what certification must verify about certification status
   - certification defects under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes), not minor paperwork mistakes, include:
     - claiming a lower risk class than the system deserves;
     - breaking the system into pieces to dodge tougher rules; or
-    - keeping an old system class label after conditions have changed, including failure to reassess under the **[Subcore 8-A §12.2 reclassification requirement](subcore_08.010_system_classification.md#122-reclassification-requirement)**;
+    - keeping an old system class label after conditions have changed, including failure to reassess under the **[Subcore 8-A §8.2 reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement)**;
   - certification defects under CS-4.345 (*System lifecycle*) include:
     - skipping regression tests;
     - relying on outdated results;
@@ -481,7 +481,7 @@ System class sets how deeply every evaluation in this chapter is carried out —
 
 - Higher-class systems require proportionately stronger evidence that each applicable evaluation was actually performed, not asserted. No system class may settle for credentials, labels, or accommodations that exist only on paper, or for assessments and decisions that nobody can see into.
 - Lower system classes still require an honest, proportionate evaluation wherever a trigger applies.
-- System class never permits skipping a required evaluation. A system whose real role outgrows its system class must be reclassified and re-evaluated at the higher depth. Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §12.2](subcore_08.010_system_classification.md#122-reclassification-requirement)** (*Reclassification requirement*), and they reopen review under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers). Concentration past a threshold that an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) is further evidence of that growth. Reassessment does not wait for a threshold to be crossed, and a threshold that is unset or set too high does not delay it.
+- System class never permits skipping a required evaluation. A system whose real role outgrows its system class must be reclassified and re-evaluated at the higher depth. Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §8.2](subcore_08.010_system_classification.md#82-reclassification-requirement)** (*Reclassification requirement*), and they reopen review under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers). Concentration past a threshold that an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) is further evidence of that growth. Reassessment does not wait for a threshold to be crossed, and a threshold that is unset or set too high does not delay it.
 
 Participation and proportionality requirements scale the same way:
 
@@ -649,7 +649,7 @@ A system's own governance, incentives, and contestability are still evaluated he
 
 It is published through the [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) at public-baseline fidelity, under the substitute and hold-back rules of the **[Subcore 4-B §6 Type O baseline](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)**. For **Class A**, **Class B**, and **Class C** systems it is also part of the [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and [§4.4.1 Type O Baseline Disclosure](#441-type-o-baseline-disclosure) verifies that it is actually published.
 
-For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-A §11.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#111-scaled-duties-intensity). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
+For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
 
 <a id="42-systemic-scope-and-risk-factors"></a>
 #### 4.2 Systemic Scope and Risk Factors

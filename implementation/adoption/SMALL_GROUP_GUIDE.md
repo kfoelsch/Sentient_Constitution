@@ -179,7 +179,7 @@ Whoever takes the fitness screen in step 3 also reads its [instructions](../../e
 
 *In plain terms: your answers can go out of date. Check them when something changes.*
 
-**Read** (about 1,100 words): [Subcore 8-A §§16.2–16.3](../../subcore_08.010_system_classification.md#162-insider-reporting-of-a-domain-crossing), on what happens when someone notices that you have crossed a line.
+**Read** (about 1,100 words): [Subcore 8-A §§12.2–12.3](../../subcore_08.010_system_classification.md#122-insider-reporting-of-a-domain-crossing), on what happens when someone notices that you have crossed a line.
 
 **Answer the nine questions again** at least once a year (a suggestion of this guide) and before you:
 

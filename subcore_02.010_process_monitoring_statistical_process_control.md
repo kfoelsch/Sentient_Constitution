@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 2-A** under Chapter Two (*Values and Principles*).
 >
 > **Upstream:** [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
-> **Downstream:** [Subcore 8-A §11.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#111-scaled-duties-intensity); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
+> **Downstream:** [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
 
 </details>
 
@@ -107,7 +107,7 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- Read with: [Subcore 8-A §11.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#111-scaled-duties-intensity).
+- Read with: [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity).
 
 </details>
 
@@ -117,7 +117,7 @@ Each Operating Party assesses the risk of each of its processes on these terms:
 
 Each process has a **monitoring class**, set as follows:
 
-- **Process class:** apply the class tests of [Subcore 8-A §§4–9](subcore_08.010_system_classification.md#4-finding-the-system-class), including the risk line, to the process alone, as if it were a System of its own.
+- **Process class:** apply the class tests of [Subcore 8-A §§4–5](subcore_08.010_system_classification.md#4-finding-the-system-class), including the risk line, to the process alone, as if it were a System of its own.
 - **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
 - **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
 
@@ -131,7 +131,7 @@ Each process has a **monitoring class**, set as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §11.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#111-scaled-duties-intensity).
+- Upstream: [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity).
 - Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (17.000 §5) (*Review cadence*).
 
 </details>

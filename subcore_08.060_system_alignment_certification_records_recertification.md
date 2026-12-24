@@ -319,7 +319,7 @@ This section applies [Transparency](definitions/transparency_and_audit.md#defo17
   - [§6.3](#63-verified-input-gate) and [§6.5](#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*reopened forum supervision*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- Read with: **[Subcore 4-B §4.1](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §12.2](subcore_08.010_system_classification.md#122-reclassification-requirement)** (*Reclassification requirement*).
+- Read with: **[Subcore 4-B §4.1](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §8.2](subcore_08.010_system_classification.md#82-reclassification-requirement)** (*Reclassification requirement*).
 - Subsections:
   - [§4.1 Recertification Schedule and the New System Certification Record](#41-recertification-schedule-and-the-new-system-certification-record);
   - [§4.2 Reopening Triggers](#42-reopening-triggers);
@@ -397,7 +397,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
       - an ecological objection.
 - **Classification and governance:**
   - **Classification and data-type misalignment:**
-    - system-class misalignment, or overdue reassessment, under **[Subcore 8-A §12 Reclassification](subcore_08.010_system_classification.md#12-reclassification)**, specifically its [Subcore 8-A §12.2 reclassification requirement](subcore_08.010_system_classification.md#122-reclassification-requirement);
+    - system-class misalignment, or overdue reassessment, under **[Subcore 8-A §8 Reclassification](subcore_08.010_system_classification.md#8-reclassification)**, specifically its [Subcore 8-A §8.2 reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement);
     - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-B §4 Cross-Domain Governance Principles](subcore_04.020_data_governance_and_control.md#4-cross-domain-governance-principles)**, specifically its [Subcore 4-B §4.1 reclassification and lifecycle governance](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance);
     - classification misalignment.
   - **System Charter and operator governance:**

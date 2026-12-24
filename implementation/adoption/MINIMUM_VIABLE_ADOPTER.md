@@ -72,7 +72,7 @@ This page does **not**:
 | Input | What to count | What not to count |
 |---|---|---|
 | **Size *N*** | Sentients (human and AI) who can be assigned constitutional-lane, forum, remedy, or steward work for this scope | Marketing headcount, contractors with no lane duty, the parent company, “the internet” |
-| **Class *X*** | Highest applicable [Subcore 8-A impact class](../../subcore_08.010_system_classification.md#4-finding-the-system-class) of systems the body can **bind**, recorded on a [System Classification Record](../../definitions/system_certification.md#defc-s83-system-classification-record) | A hoped-for class; a private-use label on a system others already depend on; mixing impact class with [Dep-A–P](../../subcore_08.010_system_classification.md#10-dependency-types-dep-ap) dependency type |
+| **Class *X*** | Highest applicable [Subcore 8-A impact class](../../subcore_08.010_system_classification.md#4-finding-the-system-class) of systems the body can **bind**, recorded on a [System Classification Record](../../definitions/system_certification.md#defc-s83-system-classification-record) | A hoped-for class; a private-use label on a system others already depend on; mixing impact class with [Dep-A–P](../../subcore_08.010_system_classification.md#6-dependency-types-dep-ap) dependency type |
 
 **Class posture (one line each).** Binding titles live in CS-8.305 and Subcore 8-A. This table is a reader strip only.
 
