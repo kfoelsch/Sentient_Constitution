@@ -29,7 +29,7 @@
 
 *In plain terms: Chapter Eighteen says that only an assembly may set a tax. This file says what a fair, simple tax must look like, which tax designs are good and which are barred, how taxes are collected and enforced, and what anyone who owes tax may rely on.*
 
-**Purpose:** Subcore 18-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
+**Purpose:** Subcore 18-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the safeguards for environmental permit markets, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
 
 **Role:** [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) states the guarantees: no tax is levied except by an assembly's general rule, and each tier taxes only within its matters under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers). This file says how that power is used. It does not set any adopter's tax bases or rates. Each assembly chooses those, within the rules below.
 
@@ -284,6 +284,42 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 - **Checks:**
   - **Independent review first:** before the vote, an independent seat reviews and publishes an opinion on whether the incentive serves an entry on the strategic-development list at a reasonable cost. An incentive that passes this review meets [§5.2 Allowed Only with Reasons and Review](#52-allowed-only-with-reasons-and-review) for naming an industry.
   - **No bidding between tiers:** no tier offers a tax incentive to draw an activity that already takes place in another tier of the same polity. Where an activity strategic to more than one tier needs support, the tiers agree one incentive under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers).
+
+<a id="47-environmental-permit-markets"></a>
+
+#### 4.7 Environmental Permit Markets
+
+*In plain terms: a polity may sell a shrinking number of permits for some kinds of environmental harm and let their holders trade them. The number falls every year, survival needs come first, and harm that stays in one place cannot be moved around by paying for it.*
+
+[Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) requires each polity adopter to limit environmental stress. An assembly may carry out a limit through a harm tax, direct rules, a permit market, or a mix. A **permit market** sells permits that each allow one unit of a named pressure, such as one ton of a greenhouse gas, and lets holders trade them. No polity has to use one. One that does follows these rules:
+
+**What may be traded:**
+
+- **Where location does not matter:** permits may be traded anywhere in the market only for a pressure that does the same harm wherever it is released, such as greenhouse gases.
+- **Where location matters:** permits may be traded only within the same ecosystem, such as water use within one watershed, and only if no place in it ends up over its own limit.
+- **Never traded:** releases of toxic substances, loss of a species, and loss of habitat that cannot be replaced.
+- **Joint markets:** polities may share one market only where every one of them meets these rules.
+
+**What a permit is:**
+
+- **Fewer every year:** the number of permits never exceeds the limit, and falls every year until the total is within what living systems can recover from. After that it stays within it.
+- **Permits, not property:** a permit expires at the end of its stated period. The assembly may cut the number faster when the evidence calls for it, and owes holders no compensation for the cut.
+- **No loopholes:** paying for a reduction somewhere else (an offset) never takes the place of a permit, and no permit is borrowed from a later year.
+- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's share under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that share sets.
+
+**Fair sale and use:**
+
+- **Survival first:** what sentients need to survive is set aside before any sale, and no one has to buy a permit for it.
+- **Sold at open auction:** all other permits are sold at open auction with a published minimum price, and none is given away to those who caused the harm in the past.
+- **No cornering the market:** the assembly caps how many permits one holder, together with everyone under common control with it, may hold.
+- **Use of the money:** it is treated as revenue from a tax on harm under [§4.1 Revenue Priorities](#41-revenue-priorities) and [§4.3 Taxes on Harm](#43-taxes-on-harm), including the offset for those with the lowest incomes.
+
+**Checks:**
+
+- **One permit for each unit:** each unit released needs one permit, once, and a permit for one pressure never covers another. The assembly's rule says who must hold it, such as whoever first brings a fuel into the economy.
+- **Open register:** every sale, trade, holding, and use is in a public register. Releases are measured and independently checked, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the register.
+- **Going over:** a release without a permit is not settled by paying for it. The holder gives up permits for the same amount from its next holding, and the violation is decided and remedied like any other.
+- **Local harm watched:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#45-environmental-stress) checks whether trading moves harm toward particular places or communities. Where it does, the assembly narrows or stops the trading that causes it.
 
 <a id="5-barred-tax-policies"></a>
 

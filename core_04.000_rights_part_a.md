@@ -549,14 +549,15 @@ This Article sets out when highest scrutiny applies to existential and ecologica
 - **Environmental stress:** Many sources, each of them small, can together wear down the [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) faster than they recover. That combined load is **environmental stress**. Greenhouse gases are one part of it. Others include lost habitat and species, overused fresh water, lost soil, nutrient runoff, acidifying oceans, dirty air, and lasting pollutants.
   - **How it is judged:**
     - **Judged as a whole:** these pressures worsen one another, so they are judged together, for each affected ecosystem and for the planet.
-    - **No trading one for another:** doing better on one pressure does not excuse going over the limit on another.
+    - **No swapping one for another:** doing better on one pressure does not excuse going over the limit on another.
     - **Each source's share:** how much stress one system adds counts toward its system class under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress).
   - **A limit on the total:** each polity adopter must set, by its assembly's general rule, published limits on what sources within its authority may add. There is a limit for each material pressure, and the limits together must keep the total within what living systems can recover from. The limits must:
     - rest on published, independent evidence, including the stress monitoring of the Public Risk Office ([Subcore 7-E §4.5 Environmental Stress](subcore_07.050_public_risk_office.md#45-environmental-stress)) and the field measurements of the Public Ecology Office, with uncertainty stated and resolved toward safety;
     - explain openly why the polity's part of the world total is fair;
     - divide that part fairly among the sources, putting what sentients need to survive first; and
     - set dated steps, report the total every year, and be tightened when the evidence calls for it.
-  - **What the limits are not:**
+  - **Using the limits:**
+    - **How a limit is carried out:** through harm taxes, direct rules, a permit market, or a mix. A permit market must meet the safeguards of [Subcore 18-A §4.7 Environmental Permit Markets](subcore_18.010_taxation.md#47-environmental-permit-markets).
     - **No license to harm:** staying within a share never makes lawful a harm that this Constitution or the assembly's rules forbid.
     - **No number here:** this Article requires the limits and does not set their amounts, so that the amounts can follow the evidence.
   - **Other dangers that build up:** the same rules apply to any other danger that many sources add to until the total creates a credible causal pathway to **Existential Risk**.

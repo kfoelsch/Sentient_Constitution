@@ -283,6 +283,7 @@ Monitoring environmental stress, the combined load that [Article I-D](core_04.00
 - **What it publishes:**
   - **A yearly report:** an **Environmental Stress Report**, published every year, with the total, its trend, and the figures per unit of [§4.2 How It Assesses Risk](#42-how-it-assesses-risk)
   - **A finding on the limits:** whether each polity's limits exist, are being met, and are tight enough for the evidence
+  - **A finding on permit markets:** where a polity uses one under [Subcore 18-A §4.7 Environmental Permit Markets](subcore_18.010_taxation.md#47-environmental-permit-markets), whether trading moves harm toward particular places or communities
   - **An early warning:** a warning under [§5.2 Warnings and Naming](#52-warnings-and-naming) where the total is over a limit or heading there, or where a limit is missing or too loose
 - **How it works with others:**
   - **The Public Ecology Office:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) measures the condition of ecosystems on the ground. This office uses those measurements, adds up the stress from all sources, and judges the risk. Neither directs the other
