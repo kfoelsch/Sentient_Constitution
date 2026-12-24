@@ -274,62 +274,6 @@ This table summarizes the tests by dimension. The full tests in the section for 
 
 ### 5. Class A: Survival-Critical, Foundational, and Irreplaceable Systems
 
-*In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties.*
-
-**Impact posture:** Highest applicable survival-critical system class ([§3 How to Classify a System](#3-how-to-classify-a-system); [§4 Finding the System Class](#4-finding-the-system-class)).
-
-#### 5.1 Eligibility Threshold
-
-**Class A — threshold** (any one route is enough)
-- **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
-- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
-- **Survival route** (both must hold):
-  - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
-  - **No viable** fallback, redundancy, or substitution exists within those timeframes
-- **Not Class A when:** the risk result is below Class A, a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else in [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail) applies → evaluate **B** or below
-
-#### 5.2 Binding Eligibility Detail
-
-Besides the routes in [§5.1 Eligibility Threshold](#51-eligibility-threshold), Class A takes in the following:
-
-- Class A also **includes** systems that:
-  - **directly provide, control, or sustain** substrate-level systems required for sentient survival (e.g. food, water, energy, healthcare, environmental stability)
-  - fail in ways that **result in immediate** loss of sentient life or survival conditions
-  - **produce irreversible** loss of survival conditions or critical system integrity within relevant timeframes
-- **Critical-path dependency:** reclassify as Class A where the system **lies on a dependency path** whose failure would cause loss of survival conditions within **sentient survival-relevant timeframes** and has **no viable** fallback, redundancy, or substitution within those timeframes
-
-#### 5.3 Role, Boundaries, and Failures
-
-The role, reach, failures, and dependencies of Class A systems are:
-
-- **Place and reach:**
-  - **Substrate and role:**
-    - Foundational survival substrate
-    - Directly determines or constrains survival-critical resources, environmental conditions, or societal systems
-  - **System boundaries:**
-    - Impacts extend to societal, environmental, or planetary scales
-    - Not replaceable within survival-relevant timeframes under normal or reasonably foreseeable conditions
-- **Failure and reliance:**
-  - **Failures:**
-    - Immediate severe harm
-    - Near-immediate loss of survival conditions propagating without viable containment
-    - Cannot be meaningfully contained
-    - May spread rapidly as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)
-  - **Dependencies:**
-    - Absolute or near-absolute reliance
-    - Viable alternatives do not exist or cannot be activated in relevant timeframes
-
-#### 5.4 Operational Interpretation
-
-Class A is read as follows:
-
-- **What it is:**
-  - Foundational survival infrastructure
-  - Continuous reliable operation is a prerequisite for wellbeing and societal continuity
-  - Failures are immediate existential or large-scale survival-risk events
-
-#### 5.5 Duties, Dependency Type, and Reclassification
-
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -355,13 +299,35 @@ Class A is read as follows:
 
 <br>
 
-*In plain terms: maximal transparency, continuous audit, fail-safe intervention, survival-preserving failure modes, and capture-resistant governance — with no room to understate the stakes.*
+*In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties.*
 
-**Apply:** [§11.1 Scaled-Duties Intensity](#111-scaled-duties-intensity) — **Class A** column (maximum / uncompromising).
+This section holds the full Class A test. What follows from it is set for all system classes together:
 
-**Dependency type:** [§10.2 Correlation with Impact Classes](#102-correlation-with-impact-classes) — **Dep-A** row for Class A.
+- [§10.2 Correlation with Impact Classes](#102-correlation-with-impact-classes): the dependency type that often goes with Class A
+- [§11.1 Scaled-Duties Intensity](#111-scaled-duties-intensity): what a Class A system owes, in the **Class A** column
+- [§12.1 Reclassification Edges](#121-reclassification-edges): what moves a system into Class A, in the **Into A** row
 
-**Reclassification:** [§12.1 Reclassification Edges](#121-reclassification-edges) — **Into A** row.
+#### 5.1 Eligibility Threshold
+
+**Class A — threshold** (any one route is enough)
+- **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
+- **Existential-risk route:** the system presents **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met
+- **Survival route** (both must hold):
+  - Failure within **sentient survival-relevant timeframes** **directly** causes **loss of survival conditions**
+  - **No viable** fallback, redundancy, or substitution exists within those timeframes
+- **Not Class A when:** the risk result is below Class A, a viable substitute exists in survival-relevant time, failure does not directly cause loss of survival conditions, **and** nothing else in [§5.2 Binding Eligibility Detail](#52-binding-eligibility-detail) applies → evaluate **B** or below
+
+#### 5.2 Binding Eligibility Detail
+
+Besides the routes in [§5.1 Eligibility Threshold](#51-eligibility-threshold), Class A takes in the following:
+
+- Class A also **includes** systems that:
+  - **directly provide, control, or sustain** substrate-level systems required for sentient survival (e.g. food, water, energy, healthcare, environmental stability)
+  - fail in ways that **result in immediate** loss of sentient life or survival conditions
+  - **produce irreversible** loss of survival conditions or critical system integrity within relevant timeframes
+- **Critical-path dependency:** reclassify as Class A where the system **lies on a dependency path** whose failure would cause loss of survival conditions within **sentient survival-relevant timeframes** and has **no viable** fallback, redundancy, or substitution within those timeframes
+
+Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
 
 ### 6. Class B: Critical, High-Dependency, Systemically Significant Systems
 
@@ -892,7 +858,7 @@ A matching letter is never enough by itself. Record **both** the impact class an
 
 *In plain terms: the same duty labels apply across classes; only intensity changes — from maximal and non-negotiable (A) down to self-assessed process and internal guidance (P). Every Constitutional Constraint binds at every class: the table scales how a duty is carried, never whether a constraint applies.*
 
-Per-class Trace and citation homes remain on §§5.5–9.5 (*Duties, Dependency Type, and Reclassification*). Binding intensity and normative detail for all system classes are stated here. Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+Per-class Trace and citation homes are the Trace of [§5 Class A](#5-class-a-survival-critical-foundational-and-irreplaceable-systems) and §§6.5–9.5 (*Duties, Dependency Type, and Reclassification*). Binding intensity and normative detail for all system classes are stated here. Duty intensity is scaled by [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
 | Duty | Class A | Class B | Class C | Class L | Class P |
 |------|---------|---------|---------|---------|---------|
