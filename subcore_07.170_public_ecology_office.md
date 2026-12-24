@@ -42,7 +42,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
   - enacting environmental laws, land-use rules, emissions limits, and harm taxes belongs to assemblies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide);
   - adjudicating ecological disputes, violations, and ordered remediation belongs to [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums);
   - publishing century-scale outlooks, basic research grants, and innovation prizes belongs to the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)); and
-  - watching present cross-domain risks and issuing warnings belongs to the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)).
+  - [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office): monitoring total environmental stress, watching present cross-domain risks, and issuing warnings.
 
 **Scope:** The office:
 
@@ -255,14 +255,24 @@ The office's power is limited as follows:
 
 *In plain terms: the office coordinates with the Infrastructure Office on countercyclical timing, feeds ecological data to the Stewardship and Risk offices, and relies on independent audits and scientific evaluation.*
 
-The office works with other bodies as follows:
+The office works with other bodies as equals, in two groups.
 
-- **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
+#### 8.1 Risk and Restoration Work
+
+These bodies share its measurements and its restoration work:
+
+- **The Public Risk Office:** sends its field measurements to [Subcore 7-E §4.5 Environmental Stress](subcore_07.050_public_risk_office.md#45-environmental-stress), which adds up the stress from all sources and warns when it is too much. Neither office directs the other.
 - **The Public Stewardship Office:** shares ecological baseline data with [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Subcore 7-C.
+- **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
+- **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+
+#### 8.2 Standards, Checks, and Funding
+
+These bodies set its measuring standards, check its results, and route its funds:
+
+- **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 - **The Public Research Evaluation Office and Public Audit Office:** [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
 - **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
-- **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
-- **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

@@ -552,7 +552,7 @@ This Article sets out when highest scrutiny applies to existential and ecologica
     - **No trading one for another:** doing better on one pressure does not excuse going over the limit on another.
     - **Each source's share:** how much stress one system adds counts toward its system class under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress).
   - **A limit on the total:** each polity adopter must set, by its assembly's general rule, published limits on what sources within its authority may add. There is a limit for each material pressure, and the limits together must keep the total within what living systems can recover from. The limits must:
-    - rest on published, independent evidence, including the monitoring of the [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office), with uncertainty stated and resolved toward safety;
+    - rest on published, independent evidence, including the stress monitoring of the Public Risk Office ([Subcore 7-E §4.5 Environmental Stress](subcore_07.050_public_risk_office.md#45-environmental-stress)) and the field measurements of the Public Ecology Office, with uncertainty stated and resolved toward safety;
     - explain openly why the polity's part of the world total is fair;
     - divide that part fairly among the sources, putting what sentients need to survive first; and
     - set dated steps, report the total every year, and be tightened when the evidence calls for it.
