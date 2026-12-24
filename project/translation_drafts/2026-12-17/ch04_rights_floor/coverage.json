@@ -8251,32 +8251,108 @@
       "source_anchor": "#article-xii-b-non-imposition-and-consent-in-association",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "6ed22a152fcd4de99fbf6b4c3175eccc788d706f0d8dbb7816f083e563c7f936",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/ar.md",
+          "draft_sha256": "81ca7484879b9f80100bcf948388d56f6246619b93eb805f568665b10abe02d3"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/bn.md",
+          "draft_sha256": "7e1be6a9e2ebf7addf8e3fc97baa22e6659616ced8f919742fee2b74013343b8"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/es.md",
+          "draft_sha256": "266070ddfdb75344a54b1241ff8b3befd0ee9c7e3bc9774e860a0c4642ba9537"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/fa.md",
+          "draft_sha256": "9987497a258b4b957b19f4bf6db47c18563bfabdbf2a5aa0a1ebcd8a69e5aa9b"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/fr.md",
+          "draft_sha256": "d6f07a74d62475da17bb839d623c8e39223853237124fc2b4d1673c0263d294b"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/hi.md",
+          "draft_sha256": "e31a05e27110ad69d72f31bcddabc3f3b423fe5dda44d0eecdd9ff92e7cdd498"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/id.md",
+          "draft_sha256": "512ccea02a9c56076eb52a957685d6a03fb44c90606b173eee42e17b97f11e8c"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/ja.md",
+          "draft_sha256": "5bab2d18e94d21935232d6c70dd4ae8b21e0f19615eddbd47e32ec79743b9d95"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/ko.md",
+          "draft_sha256": "44adb07df2dc514831ec3dddf939829030306d94da8d30f1df9b08c5ad0867d3"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/mr.md",
+          "draft_sha256": "454fb84171b40a19c65f161fffec95c4922f7af879b9af26c354855b85d82634"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/pt.md",
+          "draft_sha256": "36180f9bf7cd054879d283f617d8564969c47c1725f310ce4ed61181d54851ad"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/ru.md",
+          "draft_sha256": "845b40a9b7be95e5bc5eac3186b73b4a4c0a57b03d5a80404206d82a85bff504"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/ta.md",
+          "draft_sha256": "f725f7b092f7c7560af4645c03ac1ce4e91333a23a76eb81557381132cd5d71b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/te.md",
+          "draft_sha256": "648177f454144fc44c22a4e9c5ce6edd3fbb3b7aa53725b69ad35db69c258599"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/th.md",
+          "draft_sha256": "b0e3fbcb9baad83ea6de1677394ae02374155e468a28f08a8c289e419eaaf74a"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/tr.md",
+          "draft_sha256": "44a4ec704c017ff646bf5f2b293d364c9b3a1f1bdd3060f64d33941d7ce7478c"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/ur.md",
+          "draft_sha256": "ecea53798af8bdac5c6c99bb74357d2e09b4e3ce8a07b1e7cd6d4cc123074b2b"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/vi.md",
+          "draft_sha256": "d5e172caf512931044c80e9aa5506520c086c9c66ea0a1d052193293612c5475"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/zh.md",
+          "draft_sha256": "92beeefdf092d6614c35cf1038e06225403f11b0253066a9379ce6b58a68c367"
+        }
+      }
     },
     "article-xii-c-collective-harm-boundary-and-enforcement-interface": {
       "source_file": "core_04.020_rights_part_c.md",

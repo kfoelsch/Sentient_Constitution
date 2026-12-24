@@ -75,6 +75,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article V-A: Dependency Mapping and Resource-Flow Transparency](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) | 19/19 | drafted_unreviewed |
 | [Article I: Environmental Survival](core_04.000_rights_part_a.md#article-i-environmental-survival) | 19/19 | drafted_unreviewed |
 | [Article II-C: Designed Obsolescence and Incentive Discipline](core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) | 19/19 | drafted_unreviewed |
+| [Article XII-B: Non-Imposition and Consent in Association](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -126,7 +127,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
 | [Article XI-E: Press and Journalistic Activity](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) | 0/19 | needs_comparison |
 | [Article XII: Assembly, Association, and Cooperative Interaction](core_04.020_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) | 0/19 | needs_comparison |
-| [Article XII-B: Non-Imposition and Consent in Association](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) | 0/19 | needs_comparison |
 | [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 0/19 | needs_comparison |
 | [Article XIII: Institutional Formation, Authority, and Practice](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) | 0/19 | needs_comparison |
 | [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
