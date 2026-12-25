@@ -8837,32 +8837,108 @@
       "source_anchor": "#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "0562e258d06a48ee93a7f6f5ee72f3b628e0df0dd944291e527e1961500d52ba",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/ar.md",
+          "draft_sha256": "50ce34801715d0bd93c0c9e24ac3d64632834dd25cbd813b0ed86b7a0329ba12"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/bn.md",
+          "draft_sha256": "60cb78b8a317de8c4b42fbbe3164c35b32bdffcb37fea8a8fc6d02bfdcd0ed2f"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/es.md",
+          "draft_sha256": "7503b83b06903cb320f32f62841d9adc290f339f5a1f3938ee93c28023f55441"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/fa.md",
+          "draft_sha256": "ffb550c4144b1f719d7e4bbe42d3398a287fc77fa88c2952db1e9dce459b25aa"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/fr.md",
+          "draft_sha256": "0d04ead43c76a7eda5b7f607c3380ffdf0b14bd8c84c661e2cae5af0b5ca0729"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/hi.md",
+          "draft_sha256": "76009e158ca1321a22d6b5365355141f41c308cb7c9fac43fcd7b0cd6acf062f"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/id.md",
+          "draft_sha256": "c4aea08ab3acd42c19c2c30e2e2decf9c636f072c4a2519444945ade846011e9"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/ja.md",
+          "draft_sha256": "341e1e76f6fafbe5c19d670c8bbe1ce9532a1acab5e35fe0ed8c85878aa782fc"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/ko.md",
+          "draft_sha256": "dd8bf54d813d2686b6458a1d97ba2125439ac14614b5e002aeffe6de3fd6b314"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/mr.md",
+          "draft_sha256": "c80a785bc8260794093e146070b94f76c473d9170511475cc01831387aaa0c5f"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/pt.md",
+          "draft_sha256": "5669380fe2343d7156b391055e9ffc749a7f0ee1ab6f6bcf649709de04e5919f"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/ru.md",
+          "draft_sha256": "424667a1342797f2a62a10e1a0971698f8463562833143d06693781b3cd106ec"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/ta.md",
+          "draft_sha256": "b61b8f625e45661bc1d4ad6a3af5b2e4d464d59d20f21520b6bdc4b6413f8663"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/te.md",
+          "draft_sha256": "63aa4fa37088da120663a16a0c5320dd81b5ae63a98c19e0df8b11e2fa8f2bda"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/th.md",
+          "draft_sha256": "283370cba0d0361bb8a846082b2a9bae7e50511f0fc1d010ffe9fbd2cdd6595e"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/tr.md",
+          "draft_sha256": "85b52e20628a47e33601c99503c6ce42c2ce8c4ac8f5627cd835faefa6b3aadf"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/ur.md",
+          "draft_sha256": "49ea6bb480f4cb475608d429160c5ae2a3240d6160d87292553f756706139d9f"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/vi.md",
+          "draft_sha256": "2e26d3a69da835f5417fa159ef3c2de5f4ed1813e74f38da8d069167fc0ac4b1"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/zh.md",
+          "draft_sha256": "062542a8341561576ef0c72e778ec8f9d0962ed591a65702538bb167d0c48c70"
+        }
+      }
     },
     "article-viii-family-care-and-developing-sentients": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -12143,32 +12219,108 @@
       "source_anchor": "#article-xv-b-procedural-integrity-and-external-review",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "9e7be0722de609af9ad50dacf94c8900941bb0856fad1be4cc69b2b4226122e5",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/ar.md",
+          "draft_sha256": "f06ff28d004fc0677f9b577fbda2596fca37e808da34ad59932bc1e8ef3b78fd"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/bn.md",
+          "draft_sha256": "a68367592a9c21c259d4b3dd3af400a28e88fe43d47fbad35fd77afc9a41d64a"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/es.md",
+          "draft_sha256": "5a46db733fa610a22db47dc6a6ede51b804054f4f7e862cfb4d9c11460a8cbc1"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/fa.md",
+          "draft_sha256": "2d4130cd32b265e3908af6304614894bced0facd2088f1b16fe7d287b413aa84"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/fr.md",
+          "draft_sha256": "903ccd4d71740a68861050b374eb70a8d5079dade47aff0fb8d163e18e63826b"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/hi.md",
+          "draft_sha256": "21b584eb57fa89f32cfb37e570c63444faf22d26b85ba33f0dabca3df51ba01f"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/id.md",
+          "draft_sha256": "18c390f868e36caae146f355fd2b4cc42f32256ef5ba291c34a51b9d212d1d81"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/ja.md",
+          "draft_sha256": "2a9ff29b129b512f209f387dcdf11018b3609c0fd5cbc3f15fc145f9032fbe41"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/ko.md",
+          "draft_sha256": "0b8f055308333764781ec6d16f9c9637935f0e4047e01e6c71bb96b60e212745"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/mr.md",
+          "draft_sha256": "58b837bd93576bc037508639426665464b3ea897c28039a5d1ab36d8903a1cd5"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/pt.md",
+          "draft_sha256": "d9216b428bd0e79d4d2879aa22c239dad619ddfadfca6adf4fd6cd1aa8a038fb"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/ru.md",
+          "draft_sha256": "ea08df2d31d8465855ad786d3a8ea89dbdb360237f25659d0c91d2d716b1c202"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/ta.md",
+          "draft_sha256": "f57c209ccd1192751ed0695631b47dd7eb0a14892e989ab471899882798e81df"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/te.md",
+          "draft_sha256": "5f20f949b8dcff5601b33043f752c93422eb7c7762c19aa31f4491729008a96b"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/th.md",
+          "draft_sha256": "8630f10f7df13e0d7c6ba0def7d6b3691f89d0a88522f48b6c86d840397ec7b0"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/tr.md",
+          "draft_sha256": "5f473bc09fb4bd11f50d3c10dd346ec86877db7902266a28360a9f5d1ddae250"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/ur.md",
+          "draft_sha256": "0566dd7f0642eecae4ed369660853aaec6a39bbb012dc7cf4c3a679f1ffeda1d"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/vi.md",
+          "draft_sha256": "98cd04423c9e4825678351f56b0478c6f4dc2797e5ca871a9687502bde228e6f"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/zh.md",
+          "draft_sha256": "bca2a49d43b3cdbd3505f8c7fe5bbfb393ac778771235f6e5f61e305437dd1c3"
+        }
+      }
     },
     "article-xv-c-removal-for-cause-and-revalidation": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -13837,32 +13989,108 @@
       "source_anchor": "#article-xxiv-interoperability-portability-and-exit-integrity",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "3244a72b5b9bf401654d0bdff5f44c750caf253c49978246f213d1a5a16dbe23",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/ar.md",
+          "draft_sha256": "84dc4e0ce16d89a74c2a8619259353889a8d435eac4058bad287eb5ef234f875"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/bn.md",
+          "draft_sha256": "1a338ab8b45588b474c255b436acd0a2fc42788468a5ffce646700452a9b7419"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/es.md",
+          "draft_sha256": "b2368c19df18069dbc767ba14d838ef0606fa93aa59de2818a8baf81c0515b9c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/fa.md",
+          "draft_sha256": "4ccec85d9bf9093317ebda3bf7e4826975a9dab439d8045371cb7eee73ecca58"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/fr.md",
+          "draft_sha256": "b97512b88882e54d4552ca747af9125440e29914ad78c7ca48beaf945d4eb021"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/hi.md",
+          "draft_sha256": "0beb2145b056175d0c0c4b5d707de737bae41a0d520bf9af6a314c340d277650"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/id.md",
+          "draft_sha256": "230234757c0bbbe1f6d3d0d92411174a9d1e6ccd3855933870a55fc0e1af3203"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/ja.md",
+          "draft_sha256": "fe1764ddb9f55d2e7c4568e520069b36dccff1286f0bb4fc8ad57d1a6a543e3e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/ko.md",
+          "draft_sha256": "1aae92705d4fa26b7e720dbbd775331a58e24598f4d10b90358ac42288c2863f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/mr.md",
+          "draft_sha256": "413a323d04237ae2aec067fa35e084541dbd9202dd3779d0ac63bf01db831974"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/pt.md",
+          "draft_sha256": "96bdccb3fcd4f0f453415a0b3ae321119eaf368492734d8caea3f47797fb0574"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/ru.md",
+          "draft_sha256": "39482b737d7c76c6bf1324e29b219314a94a64fd07d6fd97a60c0c0519b3585f"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/ta.md",
+          "draft_sha256": "8a72728c27b3661180e6892b41779a214be225d0a6cd364e9f34416d519addb4"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/te.md",
+          "draft_sha256": "a7b73a3cdc197fa44575bc07daa53288bf334cb3b1594b6a4041af9725de6686"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/th.md",
+          "draft_sha256": "d3bb14f3ac8e96125f1f59718329192b2d049894af916e8500cbea1fb7836ffa"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/tr.md",
+          "draft_sha256": "42a18b39f24b71a08b992712a70148e29547e0714538732352ec64fa66e6693e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/ur.md",
+          "draft_sha256": "622264113d6f89a171b734391f93edfb36a7f6361242f1fc0366cd474c852883"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/vi.md",
+          "draft_sha256": "916aaf4e36641d36b4a7b098fc032ecbe552b62f9f15fea01dc7f2976997b2d0"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/zh.md",
+          "draft_sha256": "9696224512ec885165c96623452b6ff3aefa74dc04f9e7533e3b32e9ec606ae3"
+        }
+      }
     },
     "article-xxv-movement-migration-refuge-and-non-statelessness": {
       "source_file": "core_04.040_rights_part_e.md",
@@ -14768,32 +14996,108 @@
       "source_anchor": "#article-xxviii-f-violations-and-standing-locks",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "4b5a877de6c65d644c3a06ea0da8439a33d92558fd5053cb4aaafdfe4f35944f",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/ar.md",
+          "draft_sha256": "592af73163475edc31ae6789df3666e120fbedc242ca3df961ce0c34b4b86b5c"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/bn.md",
+          "draft_sha256": "0f79cbc9bc16856eaed8b0b76ac86600d5cc16f9f418236fc89d2efafe979da7"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/es.md",
+          "draft_sha256": "2be0b2d4e6e51e889230236c15702204c6b8f108b251c2d27574bceb62e95986"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/fa.md",
+          "draft_sha256": "32f0d0101b0a308287e00bdba3b526082be6298b48b75bd2b08b7d4d3ed73b26"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/fr.md",
+          "draft_sha256": "0aeb6a2d8fd214e7cf25a87c930eac89f8f2fe4a54bb7f9bd5b30f368300032b"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/hi.md",
+          "draft_sha256": "e2a04199957265ec58f26788ea397f26fac5094a12f8eb897d8124df7d60fc31"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/id.md",
+          "draft_sha256": "046fe8fac38cc479231efe07b1a91a11f39ab80145fdbe916564322cb68563e3"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/ja.md",
+          "draft_sha256": "b2faecf8766e11447eebc32babf83adbe87350d1b7af650a57938425a5b3ac6e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/ko.md",
+          "draft_sha256": "83f6a1e3c66230eac647a7159a89a777b8dbcdb1c5d797dfc79b8d700e5a9aa7"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/mr.md",
+          "draft_sha256": "7db1aaade16e63c63038eb53401b507d5a040315a8b7aefcced25ae226e81220"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/pt.md",
+          "draft_sha256": "a7d7d1383abac6f2987a2df40524c96c08be76f11d16dafd6b525a849eb7bc6d"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/ru.md",
+          "draft_sha256": "6c20d0f81bff23991003ea221e7b8095bf5c434645877d930b20da9b047cb2bb"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/ta.md",
+          "draft_sha256": "33444a372d46dfd9ab28b9e9842ed6dc9e571768d082d74851b4aac6cf7331cd"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/te.md",
+          "draft_sha256": "392d24ad01c36bf04451e5f918f78e4bc1a0d417353ebebcaf6226752e9cfc04"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/th.md",
+          "draft_sha256": "fe210e2afac654e368b2e29643ff53900c54c3999b05eeceb3a967f7b6b74c32"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/tr.md",
+          "draft_sha256": "e2641081ff44a22c286e52dbf62680d4e796aa62571274df64ddd4d71171cd5d"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/ur.md",
+          "draft_sha256": "065edbc83117cc0bf1c8ecbf28a4413b18277f4200e89dc6f669109e2ef499dd"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/vi.md",
+          "draft_sha256": "3ffd87df0d4c63ca7defabc7e2a53375dc5a87b91d955cdc6ce38ea8557cb41f"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/zh.md",
+          "draft_sha256": "dfd9dc74cd6a8bc9b2079d3dae1c765f6aa385289630b8307bc6d4916b29cb00"
+        }
+      }
     },
     "article-xxviii-g-voting-and-special-locks": {
       "source_file": "core_04.050_rights_part_f.md",
