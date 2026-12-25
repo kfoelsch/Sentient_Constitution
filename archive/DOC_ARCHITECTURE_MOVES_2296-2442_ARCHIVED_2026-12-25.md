@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2441
+# Archived doc_architecture move history: moves 2296–2442
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -384,3 +384,5 @@ Committed.
 - **[Subcore 7-V §4.1 Open Frameworks](../subcore_07.220_public_education_office.md#41-open-frameworks) and §8 (*Working with Other Bodies*):** the two offices build one framework together.
 
 Committed.
+
+**Two thousand four hundred and forty-second move (Two-year emergency reserve minimum, custodian, asked in session, 2026-12-25, new rule).** [Chapter Eighteen §8.6 Unlocking Reserve Funding](../core_18.000_assemblies.md#86-unlocking-reserve-funding) now sets the emergency reserve minimum at two years of a tier's expected response costs, built month by month on the same schedule as a body's reserve. The Public Reserve Office watches it under [Subcore 7-U §5.2 Watching Emergency Funding](../subcore_07.210_public_reserve_office.md#52-watching-emergency-funding): it publishes how long each reserve would last, warns early, and tests payment in each funding cycle. It watches the money only, not a tier's plans, stocks, or staff. Committed.
