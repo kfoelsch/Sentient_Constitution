@@ -29,7 +29,7 @@
 
 - [헌법 계약 계층](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)과 시스템 이해관계자 참여 모두에 적용된다. [헌법 계약 계층](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [이해관계자의 시스템 참여](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions)은 실질적으로 구속력 있는 행위를 포함한 용어를 정의한다.
-- 이후의 모든 헌법 절차는 네 자리의 배정과 사용을 설명해야 한다. 이후 장은 더 강한 보호를 추가할 수 있으나 이 장을 좁힐 수 없다. §10 참조.
+- 후속 헌법 절차는 네 좌석을 어떻게 배정하고 사용하는지 설명해야 합니다. 후속 장은 분리, 회피, 보관, 패널 또는 심사에 더 엄격한 요건을 추가할 수 있으며 §10에 따라 이 장을 축소할 수 없습니다.
 
 **장 범위:** 이 장은 제3장이 정의한 모든 [실질적으로 구속력 있는 행위](definitions/governance_architecture.md#defa-s33-materially-binding-act)에 적용되며 다음을 포함한다
 
@@ -40,6 +40,18 @@
 - 공개, 배포, 지속 또는 철회;
 - 지급 또는 배분; 및
 - 이의제기 처리.
+
+이 장의 절:
+
+- 업무를 분리하는 이유 · 왜 네 좌석인가 (**§2**);
+- 4석 헌법요건 (**§3**);
+- 독립성, 이해충돌 및 통제선 (**§4**);
+- 잘못된 좌석으로의 이관 (**§5**);
+- 공표된 배치, 공석 및 대체 (**§6**);
+- 비례적 확장 및 통합 운영 (**§7**);
+- 비상 및 긴급 조치 (**§8**);
+- 행위 기록 및 귀속 가능한 인계 (**§9**);
+- 후속 절차와의 관계 (**§10**);
 
 이 장의 좌석은 특정 행위에서 누가 무엇을 할 수 있는지 정하며 직함이 아닙니다. 동일한 sentient, 사무실 또는 시스템이 행위마다 서로 다른 좌석을 맡을 수 있습니다. 직함, 위임, 기술적 능력 또는 단계를 수행할 수 있는 능력은 해당 행위에서 맡은 좌석의 범위를 넓히지 않습니다.
 

@@ -29,7 +29,7 @@
 
 - Aplica-se à [Camada do Contrato Constitucional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) e à Participação das Partes Interessadas no Sistema. [Camada do Contrato Constitucional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Participação de Stakeholders no Sistema](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - O [Capítulo Três](core_03.000_definitions_home.md#chapter-three-foundational-definitions) define seus termos, incluindo Ato Materialmente Vinculante.
-- Cada processo constitucional posterior deve explicar a atribuição e o uso dos quatro assentos. Um capítulo posterior pode acrescentar salvaguardas mais fortes e não pode restringir este capítulo, conforme §10.
+- Cada processo constitucional posterior deve explicar como atribui e utiliza os quatro assentos. Um capítulo posterior pode acrescentar requisitos mais rigorosos de separação, impedimento, custódia, colegiado ou revisão e não pode restringir este capítulo, conforme §10.
 
 **Alcance do capítulo:** Este capítulo se aplica a todo [Ato Materialmente Vinculante](definitions/governance_architecture.md#defa-s33-materially-binding-act) definido no Capítulo Três, incluindo
 
@@ -40,6 +40,18 @@
 - uma liberação, implantação, continuidade ou retirada;
 - um desembolso ou alocação; e
 - uma decisão sobre uma contestação.
+
+As seções do capítulo:
+
+- Por que as funções são separadas · Por que quatro postos (**§2**);
+- Requisito Constitucional de Quatro Assentos (**§3**);
+- Independência, Conflito e Linhas de Controle (**§4**);
+- Encaminhamento ao Assento Errado (**§5**);
+- Alocação Publicada, Vacância e Substituição (**§6**);
+- Escalonamento Proporcional e Hospedagem Combinada (**§7**);
+- Ação Emergencial e Urgente (**§8**);
+- Registros de Ato e Transferências Atribuíveis (**§9**);
+- Relação com Processos Posteriores (**§10**);
 
 Os assentos deste capítulo definem quem pode fazer o quê em determinado ato; não são cargos. O mesmo ser senciente, cargo ou sistema pode ocupar assentos diferentes para atos diferentes. Um título, delegação, capacidade técnica ou aptidão para executar uma etapa não amplia o assento ocupado para aquele ato.
 

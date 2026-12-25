@@ -29,7 +29,7 @@
 
 - Hem [Anayasal Sözleşme Katmanı](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)na hem de Paydaşların Sisteme Katılımına uygulanır. [Anayasal Sözleşme Katmanı](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Paydaşların Sistem Katılımı](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions), Maddi Olarak Bağlayıcı İşlem dahil terimleri tanımlar.
-- Sonraki her anayasal süreç dört koltuğu nasıl atadığını ve kullandığını açıklamalıdır. Sonraki bölüm daha güçlü güvenceler ekleyebilir ve bu bölümü daraltamaz, §10'a bakın.
+- Sonraki her anayasal süreç dört koltuğu nasıl atayıp kullandığını açıklamalıdır. Sonraki bir bölüm ayrım, çekilme, muhafaza, kurul veya inceleme için daha güçlü şartlar ekleyebilir ve §10 uyarınca bu bölümü daraltamaz.
 
 **Bölüm kapsamı:** Bu bölüm Üçüncü Bölümün tanımladığı her Maddi Olarak Bağlayıcı İşleme uygulanır, bunlara şunlar dahildir [Maddi Açıdan Bağlayıcı Eylem](definitions/governance_architecture.md#defa-s33-materially-binding-act)
 
@@ -40,6 +40,18 @@
 - yayımlama, devreye alma, sürdürme veya geri çekme;
 - ödeme veya tahsis; ve
 - bir itirazın karara bağlanması.
+
+Bölümün kısımları:
+
+- İşler neden ayrılır · Neden dört koltuk (**§2**);
+- Dört Koltuklu Anayasal Gereksinim (**§3**);
+- Bağımsızlık, Çıkar Çatışması ve Kontrol Hatları (**§4**);
+- Yanlış Koltuğa Yönlendirme (**§5**);
+- Yayımlanmış Yerleşim, Boş Koltuk ve Yedekleme (**§6**);
+- Orantılı Ölçeklendirme ve Koltukların Ortak Barındırılması (**§7**);
+- Acil ve Zorunlu Eylem (**§8**);
+- Eylem Kayıtları ve Atfedilebilir Devirler (**§9**);
+- Sonraki Süreçlerle İlişki (**§10**);
 
 Bu bölümdeki koltuklar, belirli bir eylem için kimin ne yapabileceğini tanımlar; bunlar görev unvanı değildir. Aynı algılayan, makam veya sistem farklı eylemler için farklı koltuklarda bulunabilir. Bir unvan, yetki devri, teknik kapasite ya da bir adımı gerçekleştirme imkânı, o eylem için tutulan koltuğun kapsamını genişletmez.
 

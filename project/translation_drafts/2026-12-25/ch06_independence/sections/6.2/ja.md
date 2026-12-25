@@ -1,0 +1,10 @@
+<!-- locale: ja -->
+<!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
+<!-- canonical-section-sha256: 100be3d5008ad1686275e026f383a7d768b1815bd64a1fbe1244f89f637a5e27 -->
+<!-- source-title: 6.2 Where the Map Is Kept -->
+<!-- source-anchor: #62-where-the-map-is-kept -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 6.2 地図の保管場所
+
+地図は採用者の[システム憲章](definitions/systems_institutions_charters.md#defc-s911-system-charter)または[機関憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)の中か、それらとともに保管する。自らが担う席の共通地図を公表する団体の構成員は、その地図を参照により採用できる（[§7.3 共同で担う席](#73-seats-held-in-common)）。ただし、自らの代行者と独立した経路も指定する。クラスPの採用者は本章の対象外で（[§1](#1-purpose-role-and-scope)）、地図を公表する必要はない。任意のシステム憲章または機関憲章とともに、あるいは単独で公表してもよい（[5.000 §6 憲章役割図と地位記録の保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)）。

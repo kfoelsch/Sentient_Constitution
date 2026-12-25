@@ -29,7 +29,7 @@
 
 - Bab ini berlaku pada [Lapisan Kontrak Konstitusional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) dan [Partisipasi Pemangku Kepentingan dalam Sistem](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
 - [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) mendefinisikan istilahnya, termasuk Tindakan yang Mengikat secara Material.
-- Setiap proses konstitusional berikutnya harus menjelaskan penempatan dan penggunaan keempat kursi. Bab berikutnya dapat menambah perlindungan yang lebih ketat dan tidak boleh mempersempit bab ini, lihat §10.
+- Setiap proses konstitusional berikutnya harus menjelaskan cara menetapkan dan menggunakan keempat kursi. Bab berikutnya dapat menambah persyaratan pemisahan, pengunduran diri karena konflik, kustodi, panel, atau peninjauan yang lebih ketat dan tidak boleh mempersempit bab ini menurut §10.
 
 **Cakupan bab:** Bab ini berlaku bagi setiap [Tindakan yang Mengikat secara Material](definitions/governance_architecture.md#defa-s33-materially-binding-act) menurut Bab Tiga, termasuk
 
@@ -40,6 +40,18 @@
 - pelepasan, penerapan, kelanjutan, atau penarikan;
 - pencairan atau alokasi; dan
 - disposisi atas suatu tantangan.
+
+Bagian-bagian bab:
+
+- Mengapa tugas dipisahkan · Mengapa empat kursi (**§2**);
+- Persyaratan Konstitusional Empat Kursi (**§3**);
+- Kemandirian, Konflik, dan Garis Kendali (**§4**);
+- Pengalihan ke Kursi yang Keliru (**§5**);
+- Penempatan, Kekosongan, dan Penggantian yang Dipublikasikan (**§6**);
+- Penskalaan Proporsional dan Penampungan Gabungan (**§7**);
+- Tindakan Darurat dan Mendesak (**§8**);
+- Catatan Tindakan dan Serah Terima yang Dapat Diatribusikan (**§9**);
+- Hubungan dengan Proses Berikutnya (**§10**);
 
 Kursi dalam bab ini menentukan siapa boleh melakukan apa untuk tindakan tertentu; kursi bukanlah jabatan kerja. Sentient, kantor, atau sistem yang sama dapat memegang kursi berbeda untuk tindakan berbeda. Gelar, delegasi, kemampuan teknis, atau kemampuan melakukan suatu langkah tidak memperluas kursi yang dipegang untuk tindakan tersebut.
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2353
+# Archived doc_architecture move history: moves 2296–2354
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -90,3 +90,12 @@ No duty changed.
 **Two thousand three hundred and fifty-second move (Repair Chapter Four draft citations, custodian, asked in session, 2026-12-25, translation drafts only).** Corrected definition filenames and restored source links in unreviewed drafts for Articles VI-B, XXVII-F, and XXXI-C. Updated draft hashes in the tracker. No rule changed. Committed.
 
 **Two thousand three hundred and fifty-third move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-C: Labor and Economic Floor](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ar.md), [Article IV-B: Capability-Building Education Right](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ar.md), [Article V-B: Cross-System Fairness and Sustainability](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ar.md), [Article X-C: Stakeholder Role and Participation Rights](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ar.md), [Article XXII: Info-Sphere Integrity](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ar.md), [Article XXII-D: Scientific Publication, Review, and Replication Integrity](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and fifty-fourth move (Group the duties in Subcore 8-A §7.1 into categories, custodian, asked in session, 2026-12-24).** The custodian asked for the term *intervention* in place of *stepping in*, for categories in the duties table, and for internal and external, and passive and active, auditing to be told apart. In Subcore 8-A §7.1 (now [Subcore 8-G Duties by System Class](../subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)):
+
+- **Categories:** the table and the five class sections now group the duties under governance, openness, auditing, and failure and recovery. Intervention sits under governance, and process monitoring under auditing.
+- **Kinds of auditing:** a second table separates internal from external auditing, and passive (automatic) from active (carried out by sentients). Process monitoring, Automated Constitutional Auditing (CS-4.345 §7), independent audits, and System Alignment Certification already existed and are placed in it.
+- **New duty:** internal audits, from continuous audits by separate staff at Class A to a simple self-review at Class L. They never take the place of an audit that must be independent.
+- **Matching text:** [Subcore 8-B §4.5](../subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) uses the same categories and the term *intervention*.
+
+No other duty changed.

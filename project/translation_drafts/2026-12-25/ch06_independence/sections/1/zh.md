@@ -29,7 +29,7 @@
 
 - 本章适用于[宪法契约层](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)和利益相关者系统参与。 [宪法契约层](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [利益相关方参与系统](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - [第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)定义本章使用的术语，包括具有实质约束力的行为。
-- 后续每个宪法程序都必须说明如何分配和使用四个席位。后续章节可以增加更严格的保障，不得缩减本章要求，见§10。
+- 此后每个宪制程序都必须说明如何分配和使用四个席位。后续章节可增加更严格的分离、回避、保管、合议组或审查要求，依§10不得缩小本章范围。
 
 **本章范围:** 本章适用于第三章定义的每项具有实质约束力的行为，包括 [实质性约束行为](definitions/governance_architecture.md#defa-s33-materially-binding-act)
 
@@ -40,6 +40,18 @@
 - 发布、部署、继续或撤回；
 - 支付或分配；以及
 - 对质疑的处置。
+
+本章各节:
+
+- 为何分离职责 · 为何设四个席位 (**§2**);
+- 四席宪法要求 (**§3**);
+- 独立、利益冲突与控制线 (**§4**);
+- 错误席位转交 (**§5**);
+- 公布配置、空缺与替代 (**§6**);
+- 按比例扩展与合并承载 (**§7**);
+- 紧急与急迫行动 (**§8**);
+- 行为记录与可归责交接 (**§9**);
+- 与后续流程的关系 (**§10**);
 
 本章中的席位界定针对某项具体行为，谁可以做什么；它们不是职位名称。同一有感知者、公职或系统可以针对不同的行为担任不同席位。头衔、委托、技术能力或执行某一步骤的能力，都不会扩大其针对该行为所持有的席位权限。
 

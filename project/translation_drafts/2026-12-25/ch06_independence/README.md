@@ -4,7 +4,7 @@ This tracker covers the current Chapter Six source. Drafts are AI-assisted, unre
 
 ## Source comparison and drafting decision
 
-Current `core_06.000_functional_independence_separation_of_duties.md` SHA-256 `98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778`. The comparison snapshot is `54c18ab5a^` at the same path, SHA-256 `e44195577db7fb48c4e2317fdc40536238bd9073a66ade6252ccf4f432fdd05f`. The 19 published locale files under `translations/<locale>/core_07_functional_independence_segregation_of_duties.md` predate the current organization and vary in coverage. Historical partial updates in [ch7-8](../2026-10-25/ch7-8/) do not establish complete coverage.
+Current `core_06.000_functional_independence_separation_of_duties.md` SHA-256 `98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778`. The comparison snapshot is `54c18ab5a^` at the same path, SHA-256 `e44195577db7fb48c4e2317fdc40536238bd9073a66ade6252ccf4f432fdd05f`. The 19 published locale files under `translations/<locale>/core_07_functional_independence_segregation_of_duties.md` predate the current organization and vary in coverage. Historical partial updates in [ch7-8](../../2026-10-25/ch7-8/) do not establish complete coverage.
 
 Reuse aligned passages where reliable, remap current links and citations, and draft missing or changed passages. Published non-Spanish versions often flatten subsections and omit later material, so missing passages require fresh drafting. The word counts below are rough English sequence-matching estimates, excluding link destinations and HTML. They do not measure tokens or separately identify moves and citation changes.
 
@@ -35,7 +35,8 @@ Reuse aligned passages where reliable, remap current links and citations, and dr
 
 ## Coverage
 
-Current coverage: **11/22 sections fully drafted**, 1 partially drafted, 228 unreviewed locale drafts.
+Current coverage: **21/22 sections fully drafted**, 1 partially drafted, 418 unreviewed locale drafts.
+
 
 §2 omits one historical example and its explanation. This gap requires review before publication.
 

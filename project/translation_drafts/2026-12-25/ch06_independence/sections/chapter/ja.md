@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">コーパス内の位置（非運用）：ファイル構成と読解規則</span></strong></summary>
 
-> 本ファイルは感覚ある存在の憲法の一部であり、残りの中核本文と一体として読んだ場合にのみ拘束力を持つ。第六章は過程横断的な機能的独立と職務分離を定める。公表された席の配置図を載せる憲章の第五章に続き、システム整合認証から始まる憲法上の過程に先立つ。 [5](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+> 本ファイルは感覚ある存在の憲法の一部であり、残りの中核本文と一体として読んだ場合にのみ拘束力を持つ。第六章は過程横断的な機能的独立と職務分離を定める。公表された席の配置図を載せる憲章の第五章に続き、システム整合認証から始まる憲法上の過程に先立つ。 [システム憲章または機関憲章](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — システム整合認証](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
 > - 憲法上の所管：別々の席による実質的拘束行為の職務分離、行為記録の最低内容、行為者とその実質的支配線からの独立、公表配置、利益相反・欠員・代替・誤った席への経路、比例的な共同配置、帰属可能な引継ぎ、後続過程の最低独立条件。独立機関の標準要件は2026-11-20に第七章へ移った。 [重大な拘束力を持つ行為の記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [物的支配ライン](definitions/governance_architecture.md#defa-s48-material-control-line)
 > - 原則の出典は機能的独立を維持することを求め、ここでの席構造を示す。 [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)

@@ -29,7 +29,7 @@
 
 - Il s’applique à la couche du contrat constitutionnel et à la participation des parties prenantes au système. [Couche de contrat constitutionnel](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Participation au système des parties prenantes](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - Le chapitre Trois définit ses termes, dont Acte matériellement contraignant. [Chapitre Trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
-- Toute procédure constitutionnelle ultérieure doit expliquer comment elle attribue et utilise les quatre sièges. Un chapitre ultérieur peut ajouter des garanties plus strictes sans restreindre ce chapitre, voir §10.
+- Chaque processus constitutionnel ultérieur doit expliquer comment il attribue et utilise les quatre sièges. Un chapitre ultérieur peut imposer des exigences plus strictes de séparation, récusation, garde, composition du collège ou révision, sans restreindre ce chapitre selon §10.
 
 **Portée du chapitre:** Ce chapitre s’applique à chaque [Acte matériellement contraignant](definitions/governance_architecture.md#defa-s33-materially-binding-act) défini au chapitre Trois, notamment
 
@@ -40,6 +40,18 @@
 - une version, un déploiement, une continuation ou un retrait ;
 - un décaissement ou une allocation ; et
 - une disposition d'un défi.
+
+Les sections du chapitre:
+
+- Pourquoi séparer les fonctions · Pourquoi quatre sièges (**§2**);
+- Exigence constitutionnelle de quatre sièges (**§3**);
+- Indépendance, conflits et lignes de contrôle (**§4**);
+- Acheminement au mauvais siège (**§5**);
+- Placement publié, poste vacant et remplacement (**§6**);
+- Mise à l'échelle proportionnelle et hébergement fusionné (**§7**);
+- Urgence et action urgente (**§8**);
+- Enregistrements d'actes et transferts attribuables (**§9**);
+- Relation avec les processus ultérieurs (**§10**);
 
 Les sièges du présent chapitre définissent qui peut faire quoi pour un acte donné ; ce ne sont pas des titres de poste. Le même sentient, bureau ou système peut occuper des sièges différents pour des actes différents. Un titre, une délégation, une capacité technique ou la capacité d’effectuer une étape n’élargit pas le siège occupé pour cet acte.
 

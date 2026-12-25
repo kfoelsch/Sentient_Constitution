@@ -29,7 +29,7 @@
 
 - Se aplica tanto a la [Capa de Contrato Constitucional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) como a la [Participación de las Partes Interesadas en el Sistema](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
 - El [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) define sus términos, incluido el Acto Materialmente Vinculante.
-- Cada proceso constitucional posterior debe explicar cómo asigna y utiliza los cuatro puestos. Un capítulo posterior puede añadir garantías más estrictas y no puede restringir este capítulo, según §10.
+- Cada proceso constitucional posterior debe explicar cómo asigna y utiliza los cuatro puestos. Un capítulo posterior puede añadir requisitos más estrictos de separación, recusación, custodia, panel o revisión, y no puede restringir este capítulo, según §10.
 
 **Alcance del capítulo:** Este capítulo se aplica a todo [Acto Materialmente Vinculante](definitions/governance_architecture.md#defa-s33-materially-binding-act), según lo define el Capítulo Tres, incluidos
 
@@ -40,6 +40,18 @@
 - una liberación, despliegue, continuación o retirada;
 - un desembolso o una asignación; y
 - la resolución de una impugnación.
+
+Las secciones del capítulo:
+
+- Por qué se separan las funciones · Por qué cuatro puestos (**§2**);
+- Requisito constitucional de cuatro escaños (**§3**);
+- Independencia, conflictos y líneas de control (**§4**);
+- Enrutamiento al puesto incorrecto (**§5**);
+- Asignación publicada, vacantes y sustituciones (**§6**);
+- Escala proporcional y alojamiento conjunto (**§7**);
+- Acción de emergencia y urgente (**§8**);
+- Registros de Acto y traspasos atribuibles (**§9**);
+- Relación con procesos posteriores (**§10**);
 
 Los puestos de este capítulo definen quién puede hacer qué respecto de un acto particular; no son títulos de empleo. Un mismo senciente, cargo o sistema puede ocupar puestos distintos para actos distintos. Un título, una delegación, una capacidad técnica o la posibilidad de realizar un paso no amplía el puesto que se ocupa para ese acto.
 

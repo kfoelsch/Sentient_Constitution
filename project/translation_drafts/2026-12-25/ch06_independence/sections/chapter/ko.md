@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">본문 내 위치(비운영): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> 이 파일은 감각 존재 헌법의 일부이며 나머지 핵심 본문과 하나로 읽을 때만 구속력이 있다. 제6장은 절차 전반의 기능적 독립과 직무 분리를 다룬다. 공표된 자리 지도를 담은 헌장의 제5장 뒤에, 시스템 정합성 인증으로 시작하는 헌법 절차 앞에 놓인다. [5](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+> 이 파일은 감각 존재 헌법의 일부이며 나머지 핵심 본문과 하나로 읽을 때만 구속력이 있다. 제6장은 절차 전반의 기능적 독립과 직무 분리를 다룬다. 공표된 자리 지도를 담은 헌장의 제5장 뒤에, 시스템 정합성 인증으로 시작하는 헌법 절차 앞에 놓인다. [시스템 헌장 또는 기관 헌장](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — 시스템 정합성 인증](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
 > - 헌법상 소관은 별도 자리로 구속 행위의 직무를 분리하는 것, 행위 기록의 보편적 최소 내용, 행위자와 물질적 통제선으로부터의 독립, 공표된 배치, 충돌·공석·대체·잘못된 자리의 경로, 비례적 공동 배치, 귀속 가능한 인계와 후속 절차의 최소 독립 조건이다. 독립기관 표준 요건은 2026-11-20에 제7장으로 옮겼다. [실질적 구속 행위 기록](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [중요 통제선](definitions/governance_architecture.md#defa-s48-material-control-line)
 > - 원칙 출처는 기능적 독립 유지를 요구하고 여기의 자리 구조를 가리킨다. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)

@@ -29,7 +29,7 @@
 
 - Áp dụng cho cả Lớp Hợp đồng Hiến pháp và Sự tham gia của các bên liên quan trong hệ thống. [Tầng Hợp đồng Hiến pháp](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Sự tham gia của Bên liên quan vào Hệ thống](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) định nghĩa các thuật ngữ, gồm Hành vi ràng buộc trọng yếu.
-- Mọi quy trình hiến pháp sau đó phải giải thích cách phân bổ và sử dụng cả bốn vị trí. Chương sau có thể thêm bảo đảm mạnh hơn và không được thu hẹp chương này, xem §10.
+- Mỗi quy trình hiến định về sau phải giải thích cách phân công và sử dụng cả bốn vị trí. Chương sau có thể bổ sung yêu cầu chặt chẽ hơn về tách biệt, từ chối tham gia, lưu giữ, hội đồng hoặc xem xét và không được thu hẹp chương này theo §10.
 
 **Phạm vi chương:** Chương này áp dụng cho mọi [Hành vi ràng buộc trọng yếu](definitions/governance_architecture.md#defa-s33-materially-binding-act) theo định nghĩa ở Chương Ba, gồm
 
@@ -40,6 +40,18 @@
 - việc phát hành, triển khai, tiếp tục hoặc rút lại;
 - một khoản giải ngân hoặc phân bổ; và
 - việc giải quyết một khiếu nại.
+
+Các mục của chương:
+
+- Vì sao phải tách các công việc · Vì sao có bốn ghế (**§2**);
+- Yêu cầu Hiến pháp về bốn ghế (**§3**);
+- Tính độc lập, xung đột và tuyến kiểm soát (**§4**);
+- Định tuyến sai vị trí (**§5**);
+- Phân công được công bố, vị trí khuyết và thay thế (**§6**);
+- Điều chỉnh theo tỷ lệ và bố trí chung (**§7**);
+- Hành động khẩn cấp và cấp bách (**§8**);
+- Hồ sơ Hành vi và bàn giao có thể quy trách nhiệm (**§9**);
+- Quan hệ với các quy trình về sau (**§10**);
 
 Các vị trí trong chương này xác định ai được làm gì đối với một hành vi cụ thể; đó không phải là chức danh công việc. Cùng một sentient, chức vụ hay hệ thống có thể đảm nhiệm các vị trí khác nhau đối với các hành vi khác nhau. Chức danh, ủy quyền, năng lực kỹ thuật hoặc khả năng thực hiện một bước không mở rộng vị trí đang nắm giữ đối với hành vi đó.
 

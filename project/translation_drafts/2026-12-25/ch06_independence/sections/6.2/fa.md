@@ -1,0 +1,10 @@
+<!-- locale: fa -->
+<!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
+<!-- canonical-section-sha256: 100be3d5008ad1686275e026f383a7d768b1815bd64a1fbe1244f89f637a5e27 -->
+<!-- source-title: 6.2 Where the Map Is Kept -->
+<!-- source-anchor: #62-where-the-map-is-kept -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 6.2 نقشه کجا نگهداری می‌شود
+
+نقشه در [منشور سیستم](definitions/systems_institutions_charters.md#defc-s911-system-charter) یا [منشور نهادی](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) پذیرنده یا همراه آن‌ها نگهداری می‌شود. عضو گروهی که نقشه مشترکی برای کرسی‌های میزبانی‌شده منتشر می‌کند می‌تواند آن را با ارجاع بپذیرد ([§7.3 کرسی‌های مشترک](#73-seats-held-in-common))، ولی جانشین و مسیر مستقل خود را نیز نام می‌برد. پذیرنده کلاس P بیرون از دامنه این فصل است ([§1](#1-purpose-role-and-scope)) و نیازی به انتشار نقشه ندارد. با این حال می‌تواند آن را به‌تنهایی یا همراه منشور داوطلبانه سیستم یا نهاد منتشر کند ([5.000 §6 نقشهٔ نقش‌های منشور و نگهداری سوابق احراز صلاحیت](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
