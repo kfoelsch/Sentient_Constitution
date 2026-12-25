@@ -37,7 +37,7 @@ This file is the constitutional owner of definitions on **living conditions and 
   - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
@@ -64,7 +64,7 @@ This file is the constitutional owner of definitions on **living conditions and 
 
     **Primary assessment:** Reach substantive effect:
     - detect pricing, speculative reallocation, or comparable market-structured pressure that defeats essential-environment access at scale implicating the survival-floor;
-    - apply [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) to distributional effects;
+    - apply [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) to distributional effects;
     - reject "market-structuring" framings that narrow the floor without satisfying [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) limitations discipline;
     - substrate-class commodification schemes targeting synthetic-hosting tenancy are evaluated on the same terms.
 <a id="essential-environment-non-commodification-constitutional-c"></a>
@@ -121,7 +121,7 @@ This file is the constitutional owner of definitions on **living conditions and 
 - Read with:
   - [Language, Culture, and Heritage](living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage),
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
   - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility),
   - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing),
@@ -164,7 +164,7 @@ This file is the constitutional owner of definitions on **living conditions and 
     - exclusive — "indigenous, so protected without showing material implication".
 
     Then apply:
-    - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) to policies that produce disparate effects on community continuity; and
+    - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) to policies that produce unequal effects on community continuity; and
     - [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) under **Article VI-C** (*Nondiscrimination*) to any displacement, narrowing, or burden on the community-continuity floor.
 
     Routing and read-with:
@@ -418,7 +418,7 @@ This file is the constitutional owner of definitions on **living conditions and 
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency); and
     - [Essential-Environment Non-Commodification](living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
 
-    **Secondary assessment:** When evaluating the primary trace, apply [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) scaling where the sentient materially depends on the particular substrate or compute environment for continued participation.
+    **Secondary assessment:** When evaluating the primary trace, apply [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) scaling where the sentient materially depends on the particular substrate or compute environment for continued participation.
 <a id="tenure-security-constitutional-c"></a>
 <a id="occupancy-continuity-constitutional-c"></a>
 - **What must hold**

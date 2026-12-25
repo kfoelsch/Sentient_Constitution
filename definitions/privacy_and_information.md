@@ -286,7 +286,7 @@ See **Anti-Segmentation Principle**.
     - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary);
   - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types): how its data type is set;
   - related tests:
-    - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact);
+    - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact);
     - [No-Bypass](interpretation_and_compliance.md#defi-i10-no-bypass).
 
 </details>

@@ -128,7 +128,7 @@ MEASUREMENT_FAMILIES = {
     "Substantive Fairness": [
         "substantive fairness",
         "nondiscrimination",
-        "disparate impact",
+        "unequal impact",
         "protected characteristic",
         "equal basic rights",
     ],

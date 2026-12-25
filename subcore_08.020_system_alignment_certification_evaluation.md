@@ -1505,12 +1505,12 @@ Documented gaps in support count under [Chapter Two §6 Trust and Trustworthines
   - Upstream:
     - **Record and measurement:**
       - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Disparate Impact as constitutional measurement*); **Article VI-C** (*Nondiscrimination*);
+      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Unequal Impact as constitutional measurement*); **Article VI-C** (*Nondiscrimination*);
     - **Defined terms:**
       - **Fairness and protected traits:**
         - [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness),
         - [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-        - [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+        - [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
       - **Culture and limits:**
         - [Language, Culture, and Heritage](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage),
         - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity), and
@@ -1539,7 +1539,7 @@ Documented gaps in support count under [Chapter Two §6 Trust and Trustworthines
 
 This section applies where a materially impactful system materially classifies, ranks, prices, gates, excludes, or allocates burdens and benefits among sentients — including through eligibility rules, model features, ranking logic, platform policy, or comparable decision pathways.
 
-System alignment certification must evaluate **nondiscrimination** under **Article VI-C** (*Nondiscrimination*), [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness), and [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) where the materiality trigger applies.
+System alignment certification must evaluate **nondiscrimination** under **Article VI-C** (*Nondiscrimination*), [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness), and [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) where the materiality trigger applies.
 
 <a id="641-evaluation-requirement"></a>
 ##### 6.4.1 Evaluation Requirement
@@ -1555,7 +1555,7 @@ The certification process must determine whether the system's materially relied-
 Evaluation must, scaled to [material stake](core_00.000_preamble.md#material-stake):
 
 - test burden-and-benefit patterns under [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness); and
-- test proxy or disparate-impact risk under [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact).
+- test proxy or unequal-impact risk under [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact).
 
 Differential treatment is acceptable only where documented [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity), [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), and substantive fairness justify it. Evaluation must reflect functional effect, not nominal neutrality, declared intent, or label alone.
 
@@ -1568,7 +1568,7 @@ System class sets how deeply a system is evaluated. It does not allow anyone to 
   - the System Certification Record must carry the strongest burden-and-benefit and proxy analysis, not a generic best-practice statement; and
   - hidden cost-shifting does not satisfy [Chapter Two §3.1.2 Benefits and Burdens](core_02.000_values_principles.md#312-benefits-and-burdens).
 - **Systems whose matching or routing logic affects emergency care, benefits, or credential access:**
-  - the System Certification Record must document disparate-impact and substantive-fairness findings at operational criticality; and
+  - the System Certification Record must document unequal-impact and substantive-fairness findings at operational criticality; and
   - the reason is that fairness under [Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) means sentients are not treated by unexplained rules or left carrying costs that others avoid.
 - **Systems whose shift, vendor, or booking logic materially ranks or excludes participants:**
   - the system must not keep a token fairness paragraph in place of real analysis;
@@ -1609,7 +1609,7 @@ Documented proxy discrimination or substantive unfairness counts under [Chapter 
       - **Agency and protected traits:**
         - [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency),
         - [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-        - [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+        - [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
       - **Fairness and limits:**
         - [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness),
         - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity), and
@@ -1681,7 +1681,7 @@ Reviewers must watch for:
   - exclusion that conflicts with [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion); and
   - design that shuts sentients out indirectly, through scheduling, venue choice, credentialing, compute access, or similar mechanics (denial by proxy).
 
-Certification must also apply [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) to how accommodations are designed. Any limit on accommodation must be documented and must satisfy [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity), [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), and [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+Certification must also apply [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) to how accommodations are designed. Any limit on accommodation must be documented and must satisfy [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity), [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), and [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 <a id="652-profiles-in-scope"></a>
 ##### 6.5.2 Profiles in Scope

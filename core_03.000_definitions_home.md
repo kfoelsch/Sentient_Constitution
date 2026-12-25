@@ -563,7 +563,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality)
 - [Proportionate Cross-System Support](definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support)
 - [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity)
-- [Protected Characteristic Proxying and Disparate Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)
+- [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)
 - [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics)
 - [Protected Data and Internal-State Publication Constraint](definitions/truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint)
 - [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary)

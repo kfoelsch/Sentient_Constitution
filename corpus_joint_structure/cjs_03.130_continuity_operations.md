@@ -861,7 +861,7 @@ Transparency disclosures and stakeholder legibility
 
 - Read with:
   - **Joint Structure:**
-    - **CJS-3.120 §9** (*Participation: Salience Integrity and Attention-Allocation Terms*) and **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.120 §9** (*Participation: Attention Integrity and Allocation Terms*) and **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
     - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
     - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
     - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).

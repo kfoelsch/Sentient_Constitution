@@ -44,19 +44,19 @@
 flowchart TB
     SP1["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SP2["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    E(["Event<br/><br/>A bounded event, or a defined pattern<br/>of repeated conduct"])
-    D{"§4.3, §4.5, §6<br/>Verified trigger?"}
+    E(["رویداد<br/><br/>رویدادی محدود یا الگویی تعریف‌شده<br/>از رفتار تکراری"])
+    D{"§4.3، §4.5، §6<br/>محرک تأییدشده؟"}
     O["§7 گشایش سابقه<br/><br/>مرجع نام‌برده گشایش را تأیید می‌کند.<br/>متولی جداگانه آن را ثبت می‌کند.<br/>§4.2 موضوع مطلع می‌شود"]
     C["§4 هر سابقه چه می‌گوید<br/><br/>موضوع، دامنه و بازهٔ زمانی<br/>یک رویداد محدود یا الگوی تعریف‌شده<br/>واقعیت‌های تأییدشده و مورد اختلاف<br/>شواهد، انتساب و مسیر اعتراض<br/>وضعیت بازبینی، اصلاح و جایگزینی"]
     subgraph K["§4.1 دو نوع سابقه، هرگز در نمرهٔ خالص ادغام نمی‌شوند"]
-        Con["§4.1 Contribution Standing Record<br/><br/>Verified help<br/>Subcore 10-D §4.2 Measured on the Contribution Axis"]
-        Vio["§4.1 Violation Standing Record<br/><br/>Verified harm, including accountability failures<br/>Subcore 10-D §4.2 Measured on the Violation Axis"]
+        Con["§4.1 سابقهٔ جایگاه مشارکت<br/><br/>کمک تأییدشده<br/>زیربخش 10-D §4.2 سنجش بر محور مشارکت"]
+        Vio["§4.1 سابقهٔ جایگاه تخلف<br/><br/>آسیب تأییدشده، از جمله شکست پاسخگویی<br/>زیربخش 10-D §4.2 سنجش بر محور تخلف"]
         Con ~~~ Vio
     end
     L["§4.4 سوابق مرتبط<br/><br/>یک موضوع در طول زمان چند سابقه دارد.<br/>سوابق مرتبط ارجاع متقابل دارند ولی یکدیگر را خنثی نمی‌کنند"]
     X[["زیربخش 10-F — پرسش ۳<br/><br/>بیرون این پرونده<br/><br/>پیامدها از سوابق به دست می‌آیند<br/>و هرگز آن‌ها را بازنویسی نمی‌کنند"]]
     N["§4.3 محرک نیستند<br/><br/>ادعا، محبوبیت<br/>یا مخالفت حفاظت‌شده"]
-    S(["§4.2 Silence is the default<br/><br/>No record. Having none is the ordinary state<br/>and says nothing about anyone"])
+    S(["§4.2 سکوت پیش‌فرض است<br/><br/>بدون سابقه. نداشتن سابقه حالت عادی است<br/>و دربارهٔ کسی چیزی نمی‌گوید"])
     E --> D
     D ~~~ SP1
     SP1 ~~~ SP2
@@ -66,7 +66,7 @@ flowchart TB
     O --> C
     C --> K
     K --> L
-    L -.->|"§4.1 — every consequence<br/>must trace back to a record"| X
+    L -.->|"§4.1 — هر پیامد باید به سابقه‌ای<br/>قابل ردیابی باشد"| X
     style E fill:#1e293b,stroke:#64748b,color:#ffffff
     style N fill:#1e293b,stroke:#ea580c,color:#ffffff
     style S fill:#1e293b,stroke:#64748b,color:#ffffff

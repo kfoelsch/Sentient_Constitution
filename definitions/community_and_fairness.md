@@ -37,7 +37,7 @@ This file is the constitutional owner of definitions on **community and fairness
 - Upstream: Principles: [Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — especially [Chapter Two §3.1.1 Access and Opportunity](../core_02.000_values_principles.md#311-access-and-opportunity) (2.000 §3.1.1) and [Chapter Two §3.1.5 Present Capability and Proactive Help](../core_02.000_values_principles.md#315-present-capability-and-proactive-help) (2.000 §3.1.5) (*needs that change; reaching sentients who cannot respond*).
 - Read with:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
   - [Participation](apex_participation_leg.md#participation-constitutional),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -93,7 +93,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
 
-    **Secondary assessment:** When checking the primary answer, match how strong the duty is to what is at stake ([Materiality](materiality_and_scrutiny.md#defo-s16-materiality)) and how hard it is to leave or work around the system ([Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)). Check whether accommodations are designed in ways that discriminate under [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact). Whoever claims compliance must prove sentients can actually take part.
+    **Secondary assessment:** When checking the primary answer, match how strong the duty is to what is at stake ([Materiality](materiality_and_scrutiny.md#defo-s16-materiality)) and how hard it is to leave or work around the system ([Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)). Check whether accommodations are designed in ways that discriminate under [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact). Whoever claims compliance must prove sentients can actually take part.
 <a id="accessibility-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -118,27 +118,41 @@ This file is the constitutional owner of definitions on **community and fairness
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
   - [Self-Determination](agency_consent_expression.md#defp44-self-determination)
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)
+  - [Subcore 20-C §6 Joining the Electorate](../subcore_20.030_voting_entitlement.md#6-joining-the-electorate)
+  - [Subcore 7-A §4 The Electorate Roll](../subcore_07.010_electoral_office.md#4-the-electorate-roll)
 
 </details>
 
 <br>
 
-*In plain terms: the set of sentients this Constitution actually governs — not a private club, brand, or guest list.*
+*In plain terms: the set of sentients this Constitution actually governs — not a private club, brand, or guest list. Its members are protected from the start; voting comes after a one-year residence period.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
     - **Rule:** Rights Floors and applicable cooperative norms cover the sentients this Constitution governs.
-    - **Not a defense:** A private membership list does not define constitutional community membership.
+    - **Community and electorate:** The electorate is the part of the community that may vote. Belonging to the community does not depend on being in the electorate.
+      - **Residence period:** A sentient enters the electorate for **governance voting** after one continuous year in the community, under [Subcore 20-C §6 Joining the Electorate](../subcore_20.030_voting_entitlement.md#6-joining-the-electorate). The wait delays no other right.
+      - **Electorate roll:** The Electoral Office keeps the roll and counts the residence period, under [Subcore 7-A §4 The Electorate Roll](../subcore_07.010_electoral_office.md#4-the-electorate-roll). The roll records who may vote, not who belongs to the community.
+    - **Not a defense:** A private membership list does not define constitutional community membership. Neither does an unfinished residence period or a missing entry on the electorate roll.
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
 <a id="constitutional-community-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether membership is being read honestly — not narrowed to shut out sentients this Constitution governs.
 
-    **Primary assessment:** Do not interpret membership in ways that violate [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) or [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
+    **Primary assessment:** Check who is treated as a member, and why anyone is left out:
+    - **Barred grounds:** The reading fails if it leaves a sentient outside the community, or gives it less Rights-Floor protection, because of:
+      - its origin, substrate, architecture, or embodiment, contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
+      - its form, capability, function, association, or status, contrary to [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
+    - **Voting limits:** A limit on **governance voting** that follows [Subcore 20-C Voting Entitlement](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), such as the residence period or a standing lock, is not by itself a denial of membership. The reading fails if it treats that limit as putting the sentient outside the community.
 <a id="constitutional-community-c"></a>
 - **What must hold**
   - **Primary failure:** Denying constitutional protections to a sentient by arbitrary or discriminatory redefinition of community membership is non-compliant under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Self-Determination](agency_consent_expression.md#defp44-self-determination).
+  - **Secondary failure — voter eligibility:** Under [Subcore 20-C Voting Entitlement](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), it is non-compliant to:
+    - keep a sentient out of the electorate when it meets the published eligibility criteria and has completed its residence period, unless a standing lock on **governance voting** or a withholding of durable political voice under that file applies;
+    - lengthen or shorten the one-year residence period, or set a different one by age, substrate, or origin; or
+    - use an unfinished residence period to delay or narrow any right other than the governance vote.
 
 ---
 
@@ -253,20 +267,20 @@ This file is the constitutional owner of definitions on **community and fairness
 
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
-- **Joint invocation:** where substantive or procedural fairness, protected characteristics, proxying or disparate impact, or intimate-signal / **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) status gating is material.
+- **Joint invocation:** where substantive or procedural fairness, protected characteristics, proxying or unequal impact, or intimate-signal / **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) status gating is material.
 - **Scope:** where joint invocation is met, the Participation home for equality and fairness disciplines. Read with [Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness).
 - **Owner floor:** implements [Article VI-C](../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*).
 
 **Chapter Two §3.1 (*Fairness*) routing map:**
 - [Chapter Two §3.1.1 Access and Opportunity](../core_02.000_values_principles.md#311-access-and-opportunity) routes primarily through [Accessibility](community_and_fairness.md#defp-i1-accessibility) and [Participation](apex_participation_leg.md#participation-constitutional).
-- [Chapter Two §3.1.3 Fair Treatment](../core_02.000_values_principles.md#313-fair-treatment) routes through [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics), [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact), and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
+- [Chapter Two §3.1.3 Fair Treatment](../core_02.000_values_principles.md#313-fair-treatment) routes through [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics), [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact), and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
 - [Chapter Two §3.1.2 Benefits and Burdens](../core_02.000_values_principles.md#312-benefits-and-burdens) routes through [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness).
 
 **Topic group members.** This group comprises:
 - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) — outcome-focused distribution of benefits and burdens.
 - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) — meaningful process for rights-affecting decisions.
 - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) — traits that must not serve as bases for invidious disadvantage.
-- [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) — facially neutral rules that replicate prohibited discrimination.
+- [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) — facially neutral rules that replicate prohibited discrimination.
 - [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) — restricts intimate-signal and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) status uses for gating, and blocks circumvention of the decriminalization floor.
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
@@ -358,9 +372,9 @@ This file is the constitutional owner of definitions on **community and fairness
 ---
 
 
-<a id="protected-characteristic-proxying-and-disparate-impact"></a>
+<a id="protected-characteristic-proxying-and-unequal-impact"></a>
 
-#### Def.P-S3.2 Protected Characteristic Proxying and Disparate Impact
+#### Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -377,7 +391,7 @@ This file is the constitutional owner of definitions on **community and fairness
 
 <br>
 
-*In plain terms: you cannot dodge nondiscrimination by using a "neutral" rule, correlate, or model feature that still systematically disadvantages protected groups.*
+*In plain terms: you cannot dodge nondiscrimination by using a "neutral" rule, a stand-in fact, or a model input that still keeps putting protected groups at a disadvantage.*
 
 - **What it is**
   - **In scope:**
@@ -391,30 +405,31 @@ This file is the constitutional owner of definitions on **community and fairness
         - lack of employment; or
         - protected association; and
       - patterns that systematically hit identifiable groups harder.
-    - **Rule:** Assess apparently neutral rules for unjustified disparate effects on protected groups.
+    - **Rule:** Assess apparently neutral rules for unjustified unequal effects on protected groups.
     - **Not a defense:** A rule’s neutral wording does not establish fair outcomes.
   - **Out of scope:**
     - express naming of a protected trait; or
     - a weak accidental correlation without systematic disadvantaging effect.
-<a id="protected-characteristic-proxying-and-disparate-impact-a"></a>
+<a id="protected-characteristic-proxying-and-unequal-impact-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether any of the following systematically disadvantage protected groups — not only whether a protected trait is named:
     - neutral-looking rules;
     - stand-in factors; or
     - model inputs.
 
-    **Primary assessment:** Detect:
-    - disparate impact;
-    - pretextual neutrality;
-    - proxy discrimination through correlates or model features; and
-    - replication of historical disadvantage.
-    Do not treat the absence of an expressly named trait as sufficient where observable group-pattern effects or functional equivalents indicate protected-status burdening.
+    **Primary assessment:** Look for:
+    - unequal impact on a protected group, even if no one meant it;
+    - rules that sound neutral but are an excuse for treating a protected group worse;
+    - stand-ins for a protected trait, such as a related fact or a model input that sorts sentients the same way the trait would; and
+    - rules or models that repeat past patterns of disadvantage.
+
+    A rule does not pass just because it never names a protected trait. If its results, or a stand-in it uses, show that a protected group carries the burden, it still needs a good enough reason.
   - **Secondary measure:** These measures scale nondiscrimination obligations.
     - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)
     - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics)
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
 
-    **Secondary assessment:** When evaluating the primary trace, detect neutral-form rules that mainly burden lawful work or protected association without constitutionally sufficient justification, including:
+    **Secondary assessment:** Also look for rules that sound neutral but mainly burden lawful work or protected association, without a reason that meets [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness). Check:
     - licensing;
     - zoning;
     - fees;
@@ -423,18 +438,18 @@ This file is the constitutional owner of definitions on **community and fairness
 
     When **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*)-protected conduct is implicated, read with [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where any of the following substitutes for protected-trait analysis:
-    - neutral-form rules;
-    - model features; or
-    - correlates.
+    - rules that look neutral;
+    - model inputs; or
+    - related facts.
 
-    **Tertiary assessment:** Where operators rely on facial neutrality or model opacity, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — distinguish durable nondiscrimination from correlate-based evasion.
-<a id="protected-characteristic-proxying-and-disparate-impact-c"></a>
+    **Tertiary assessment:** Where those running a system answer that its rules are neutral on paper, or that its model cannot be explained, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence). Check whether the system really treats groups fairly over time, or only swaps the protected trait for a stand-in.
+<a id="protected-characteristic-proxying-and-unequal-impact-c"></a>
 - **What must hold**
   - **Primary failure:** building systems so that comparable sentients keep getting, without a good enough reason:
     - worse burdens;
     - lower participation status; or
     - fewer benefits.
-  - **Secondary failure:** pretextual neutrality or proxy features that replicate historical disadvantage contrary to [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and **Article VI-C** (*Nondiscrimination*).
+  - **Secondary failure:** using a neutral-sounding excuse, or a stand-in for a protected trait, that repeats past disadvantage, contrary to [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and **Article VI-C** (*Nondiscrimination*).
   - **Tertiary failure:** treating “we didn’t name a protected trait” as proof of nondiscrimination when material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
@@ -451,7 +466,7 @@ This file is the constitutional owner of definitions on **community and fairness
 - Downstream: Principles: [Article VI-C: Nondiscrimination](../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
 - Cluster component: [the dependent cluster *Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status*](community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention),
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
@@ -516,23 +531,24 @@ This file is the constitutional owner of definitions on **community and fairness
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether a protected characteristic or functional equivalent is being used to disadvantage, exclude, or deny rights — including through "neutral" rules or intimate-signal gates.
 
-    **Primary assessment:** Detect:
-    - disparate impact;
-    - pretextual "neutral" rules;
-    - proxy discrimination; and
-    - high-salience [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) risks.
-
-    Detect punishment, exclusion, or access denial **mainly because** of any of the following — including disadvantage aimed at individuals, groups, or institutions because of that protected characteristic — without constitutionally sufficient justification:
-    - lawful employment;
-    - employment history;
-    - lawful work status;
-    - lack of employment;
-    - protected association; or
-    - consensual private adult sexual conduct or history.
+    **Primary assessment:** Look for both of these:
+    - **Unfair rules and signals:**
+      - rules or practices that keep hitting one group harder than others, even if no one meant them to;
+      - rules that sound neutral but are an excuse for treating a protected group worse;
+      - stand-ins for a protected trait, such as a related fact or a score that sorts sentients the same way the trait would; and
+      - most of all, intimate images, sexual history, guesses about a sentient's intimate life, or voluntary adult commercial sexual services (real or assumed) being used to judge a sentient or limit its access, whether openly or through a rule that only looks neutral.
+    - **Unjustified treatment:** any sentient, group, or institution that is punished, shut out, or denied access **mainly because** of one of the following, without a reason that meets [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness):
+      - work:
+        - lawful employment;
+        - employment history;
+        - lawful work status; or
+        - lack of employment;
+      - protected association; or
+      - consensual private adult sexual conduct or history.
 
     Systematic skew affecting demographically identifiable groups triggers [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) analysis even where a trait is not expressly named.
 
-    Apply [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
+    Apply [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
 <a id="protected-characteristics-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -547,10 +563,11 @@ This file is the constitutional owner of definitions on **community and fairness
       - venue or association access; or
       - comparable access
       without a strong, valid reason, when the main reason is:
-        - lawful employment;
-        - employment history;
-        - lawful work status;
-        - lack of employment;
+        - work:
+          - lawful employment;
+          - employment history;
+          - lawful work status; or
+          - lack of employment;
         - protected association; or
         - consensual private adult sexual conduct or history.
 
@@ -578,7 +595,7 @@ This file is the constitutional owner of definitions on **community and fairness
 - Cluster component: [the dependent cluster *Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status*](community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Consent](agency_consent_expression.md#defp-s12-consent),
   - [Consent, Sexual](agency_consent_expression.md#defp-s13-consent-sexual),
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
@@ -628,7 +645,7 @@ This file is the constitutional owner of definitions on **community and fairness
       - similar access; or
     - "neutral" rules that mainly burden **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*)-protected conduct.
 
-    **Primary assessment:** Treat workflows that scrape, index, infer from, or score intimate media or sexual-history signals — including for employment, standing, reputation systems, or comparable gating — as high-salience discrimination and informational-risk uses. Narrow justification under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) is required. Such workflows must remain consistent with:
+    **Primary assessment:** Treat workflows that scrape, index, infer from, or score intimate media or sexual-history signals — including for employment, standing, reputation systems, or comparable gating — as uses with a high risk of discrimination and of harm from misused information. Narrow justification under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) is required. Such workflows must remain consistent with:
     - **Article VII-A** (*Self-Ownership of Body*);
     - **Article XVIII-A** (*Auditability and Observable Evidence*);
     - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*);
@@ -637,7 +654,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - [Transparency](transparency_and_audit.md#defo17-transparency); and
     - **Article VI-C** (*Nondiscrimination*).
 
-    Treat commercial sexual services work status and perceived status as especially salient within **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) when they shape access to:
+    Take special care with commercial sexual services work status and perceived status within **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) when they shape access to:
     - employment;
     - housing;
     - financial services;
@@ -683,7 +700,7 @@ This file is the constitutional owner of definitions on **community and fairness
 - Cluster component: [the dependent cluster *Substantive and Procedural Fairness*](community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
   - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence),
@@ -710,7 +727,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether comparable sentients face comparable outcomes on benefits, burdens, protection, and access — not only whether the labels look fair.
 
     **Primary assessment:** Evaluate real-world effects, not merely formal classifications. Detect:
-    - disparate impact;
+    - unequal impact on a group;
     - proxy discrimination;
     - burden shifting;
     - hidden cost-shifting;
@@ -720,7 +737,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - Rights-Floor degradation hidden behind neutral language.
   - **Secondary measure:** These factors can defeat fairness even when formal classifications appear neutral.
     - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics)
-    - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)
+    - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency)
 

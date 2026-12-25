@@ -1504,7 +1504,7 @@
     },
     {
       "cluster_id": "CJS-3.120 \u00a79",
-      "title": "Participation: Salience Integrity and Attention-Allocation Terms",
+      "title": "Participation: Attention Integrity and Allocation Terms",
       "file": "corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 522,
       "end_line": 731,
@@ -1530,7 +1530,7 @@
       ],
       "op_rules": [
         {
-          "label": "salience integrity and attention-allocation terms",
+          "label": "attention integrity and allocation terms",
           "line": 561,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -1552,7 +1552,7 @@
           "missing": []
         },
         {
-          "label": "Detection, mitigation, and corrective response",
+          "label": "Attention integrity minimum",
           "line": 595,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -1563,7 +1563,7 @@
           "missing": []
         },
         {
-          "label": "Engagement-conflict priority rule",
+          "label": "Detection, mitigation, and corrective response",
           "line": 612,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -1574,7 +1574,7 @@
           "missing": []
         },
         {
-          "label": "Explainability and disclosure sufficiency",
+          "label": "Engagement-conflict priority rule",
           "line": 629,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -1585,7 +1585,7 @@
           "missing": []
         },
         {
-          "label": "Incentives and adversarial resilience",
+          "label": "Explainability and disclosure sufficiency",
           "line": 646,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -1596,7 +1596,7 @@
           "missing": []
         },
         {
-          "label": "Material-visibility and risk legibility controls",
+          "label": "Incentives and adversarial resilience",
           "line": 663,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -1607,7 +1607,7 @@
           "missing": []
         },
         {
-          "label": "Proportional application",
+          "label": "Material-visibility and risk legibility controls",
           "line": 680,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -1618,7 +1618,7 @@
           "missing": []
         },
         {
-          "label": "Salience integrity minimum",
+          "label": "Proportional application",
           "line": 697,
           "has_what_it_is": true,
           "has_how_to_measure": true,

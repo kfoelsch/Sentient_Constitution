@@ -1,0 +1,22 @@
+<!-- locale: bn -->
+<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
+<!-- canonical-section-sha256: 97daf50ab47f5715824c5a28369133cb1469b8f0a1abc977a8accd6f72ba3f5d -->
+<!-- source-title: SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE -->
+<!-- source-anchor: #subcore-11-a-recency-and-competency-clearance -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="subcore-11-a-recency-and-competency-clearance"></a>
+# উপখণ্ড 11-A: সাম্প্রতিকতা ও দক্ষতার অনুমোদন
+<details>
+<summary><strong><span style="color: #2563eb;">সংকলনে অবস্থান (অকার্যকর): ফাইলের কাঠামো ও পাঠের নিয়ম</span></strong></summary>
+
+> এই ফাইলটি **সচেতন সত্তাদের সংবিধানের অংশ**। এটি [উপখণ্ড](definitions/corpus_and_authority.md#subcore) ফাইল, [একাদশ অধ্যায় অবদানের পরিণতি](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)-এর সঙ্গে সংযুক্ত এবং সেই অধ্যায়ের সমান বলসম্পন্ন। মূল পাঠ ও বাকি উপখণ্ডের সঙ্গে এক পাঠ হিসেবে পড়লেই এটি বাধ্যতামূলক। এটি **উপখণ্ড 11-A**। 2026-11-20 পর্যন্ত এর পাঠ তৎকালীন সপ্তদশ অধ্যায়ে ছিল, যা এখন একাদশ অধ্যায়। §3 ছিল §3.1-এর দ্বিতীয়ার্ধ (*সাম্প্রতিকতা ও বর্তমান প্রাসঙ্গিকতা*), আর §§4.1–4.4 ছিল §§3.2.1 থেকে 3.2.4। একাদশ অধ্যায় প্রতিটি নিশ্চয়তার জন্য এক লাইন রাখে এবং এখানে পূর্ণ পাঠের নির্দেশ দেয়।
+>
+> **পূর্ববর্তী উৎস:** [একাদশ অধ্যায় §3 অবদানের পরিণতি](core_11.000_contribution_consequences.md#3-contribution-consequences), যেখানে সিদ্ধান্তের ক্রম, প্রতিকার থেকে স্বাধীনতা, বিধিনিষেধের অগ্রাধিকার, দক্ষতার মানদণ্ড ও অনুমোদনের সংজ্ঞা এবং এই ফাইলের প্রতিটি নিশ্চয়তার জন্য এক লাইন রয়েছে।
+> **পরবর্তী উৎস:** [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement) (*নিয়োগ, দক্ষতা, পালাবদল ও অপসারণ*); [প্রযুক্তিগত ফোরামের ক্ষেত্র](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (*পুনঃপরীক্ষার মান*)।
+
+</details>
+
+<br>
+
+---

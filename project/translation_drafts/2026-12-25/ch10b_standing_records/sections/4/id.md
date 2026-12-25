@@ -44,19 +44,19 @@ Bagan mengikuti peristiwa untuk melihat apakah memicu Catatan Status dan apa yan
 flowchart TB
     SP1["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SP2["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    E(["Event<br/><br/>A bounded event, or a defined pattern<br/>of repeated conduct"])
-    D{"§4.3, §4.5, §6<br/>Verified trigger?"}
+    E(["Peristiwa<br/><br/>Peristiwa terbatas atau pola terdefinisi<br/>perilaku berulang"])
+    D{"§4.3, §4.5, §6<br/>Pemicu terverifikasi?"}
     O["§7 Buka catatan<br/><br/>Otoritas pembuka menyetujui.<br/>Kustodian terpisah mencatatnya.<br/>§4.2 Subjek diberi tahu"]
     C["§4 Yang dinyatakan setiap catatan<br/><br/>Subjek, cakupan, dan rentang waktu<br/>Satu peristiwa terbatas atau pola tertentu<br/>Fakta terverifikasi dan disengketakan<br/>Bukti, atribusi, dan jalur gugatan<br/>Keadaan peninjauan, koreksi, penggantian"]
     subgraph K["§4.1 Dua jenis catatan, tidak pernah digabung menjadi skor bersih"]
-        Con["§4.1 Contribution Standing Record<br/><br/>Verified help<br/>Subcore 10-D §4.2 Measured on the Contribution Axis"]
-        Vio["§4.1 Violation Standing Record<br/><br/>Verified harm, including accountability failures<br/>Subcore 10-D §4.2 Measured on the Violation Axis"]
+        Con["§4.1 Catatan Status Kontribusi<br/><br/>Bantuan terverifikasi<br/>Subkor 10-D §4.2 Diukur pada Sumbu Kontribusi"]
+        Vio["§4.1 Catatan Status Pelanggaran<br/><br/>Kerugian terverifikasi, termasuk kegagalan akuntabilitas<br/>Subkor 10-D §4.2 Diukur pada Sumbu Pelanggaran"]
         Con ~~~ Vio
     end
     L["§4.4 Catatan terkait<br/><br/>Satu subjek dapat memiliki beberapa catatan seiring waktu.<br/>Catatan terkait saling merujuk tetapi tidak saling mengimbangi"]
     X[["Subkor 10-F — Pertanyaan 3<br/><br/>Di luar berkas ini<br/><br/>Konsekuensi ditarik dari catatan<br/>dan tidak pernah menulis ulang catatan"]]
     N["§4.3 Bukan pemicu<br/><br/>Tuduhan, popularitas,<br/>atau perbedaan pendapat terlindungi"]
-    S(["§4.2 Silence is the default<br/><br/>No record. Having none is the ordinary state<br/>and says nothing about anyone"])
+    S(["§4.2 Diam adalah keadaan bawaan<br/><br/>Tanpa catatan. Tidak memiliki catatan adalah keadaan biasa<br/>dan tidak menyatakan apa pun tentang siapa pun"])
     E --> D
     D ~~~ SP1
     SP1 ~~~ SP2
@@ -66,7 +66,7 @@ flowchart TB
     O --> C
     C --> K
     K --> L
-    L -.->|"§4.1 — every consequence<br/>must trace back to a record"| X
+    L -.->|"§4.1 — setiap konsekuensi<br/>harus terlacak ke suatu catatan"| X
     style E fill:#1e293b,stroke:#64748b,color:#ffffff
     style N fill:#1e293b,stroke:#ea580c,color:#ffffff
     style S fill:#1e293b,stroke:#64748b,color:#ffffff

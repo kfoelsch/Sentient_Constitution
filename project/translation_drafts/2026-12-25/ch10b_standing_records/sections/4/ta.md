@@ -44,19 +44,19 @@
 flowchart TB
     SP1["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SP2["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    E(["Event<br/><br/>A bounded event, or a defined pattern<br/>of repeated conduct"])
-    D{"§4.3, §4.5, §6<br/>Verified trigger?"}
+    E(["நிகழ்வு<br/><br/>வரம்புள்ள நிகழ்வு அல்லது மீண்டும் நிகழும் நடத்தையின்<br/>வரையறுக்கப்பட்ட முறை"])
+    D{"§4.3, §4.5, §6<br/>உறுதிப்படுத்தப்பட்ட தூண்டுதல்?"}
     O["§7 பதிவைத் திறத்தல்<br/><br/>பெயரிடப்பட்ட அதிகாரம் ஒப்புதல் அளிக்கிறது.<br/>தனிப் பதிவுக் காவலர் பதிவிடுகிறார்.<br/>§4.2 பொருளுக்கு அறிவிப்பு"]
     C["§4 ஒவ்வொரு பதிவும் கூறுவது<br/><br/>பொருள், வரம்பு, காலம்<br/>ஒரு வரையறுக்கப்பட்ட நிகழ்வு அல்லது முறை<br/>சரிபார்க்கப்பட்ட, சர்ச்சைக்குரிய உண்மைகள்<br/>சான்று, பொறுப்புக் குறிப்பீடு, சவால் வழி<br/>மறுஆய்வு, திருத்தம், மாற்று நிலை"]
     subgraph K["§4.1 இரு பதிவு வகைகள், நிகர மதிப்பெண்ணாக இணைவதில்லை"]
-        Con["§4.1 Contribution Standing Record<br/><br/>Verified help<br/>Subcore 10-D §4.2 Measured on the Contribution Axis"]
-        Vio["§4.1 Violation Standing Record<br/><br/>Verified harm, including accountability failures<br/>Subcore 10-D §4.2 Measured on the Violation Axis"]
+        Con["§4.1 பங்களிப்பு நிலைப் பதிவு<br/><br/>உறுதிப்படுத்தப்பட்ட உதவி<br/>துணைப்பிரிவு 10-D §4.2 பங்களிப்பு அச்சில் அளவீடு"]
+        Vio["§4.1 மீறல் நிலைப் பதிவு<br/><br/>பொறுப்புக்கூறல் தோல்விகள் உட்பட உறுதிப்படுத்தப்பட்ட தீங்கு<br/>துணைப்பிரிவு 10-D §4.2 மீறல் அச்சில் அளவீடு"]
         Con ~~~ Vio
     end
     L["§4.4 இணைக்கப்பட்ட பதிவுகள்<br/><br/>ஒரே பொருளுக்குக் காலப்போக்கில் பல பதிவுகள் இருக்கலாம்.<br/>தொடர்புடைய பதிவுகள் ஒன்றையொன்று சுட்டும், ஈடுசெய்வதில்லை"]
     X[["துணைப்பிரிவு 10-F — கேள்வி 3<br/><br/>இக்கோப்புக்கு வெளியே<br/><br/>விளைவுகள் பதிவுகளிலிருந்து பெறப்படுகின்றன<br/>அவற்றை மாற்றுவதில்லை"]]
     N["§4.3 தூண்டுதல்கள் அல்ல<br/><br/>குற்றச்சாட்டு, புகழ்<br/>அல்லது பாதுகாக்கப்பட்ட எதிர்க்கருத்து"]
-    S(["§4.2 Silence is the default<br/><br/>No record. Having none is the ordinary state<br/>and says nothing about anyone"])
+    S(["§4.2 மௌனமே இயல்புநிலை<br/><br/>பதிவு இல்லை. பதிவு இல்லாததே சாதாரண நிலை<br/>அது யாரைப் பற்றியும் எதையும் கூறாது"])
     E --> D
     D ~~~ SP1
     SP1 ~~~ SP2
@@ -66,7 +66,7 @@ flowchart TB
     O --> C
     C --> K
     K --> L
-    L -.->|"§4.1 — every consequence<br/>must trace back to a record"| X
+    L -.->|"§4.1 — ஒவ்வொரு விளைவும் ஒரு பதிவுவரை<br/>தடமறியத்தக்கதாக இருக்க வேண்டும்"| X
     style E fill:#1e293b,stroke:#64748b,color:#ffffff
     style N fill:#1e293b,stroke:#ea580c,color:#ffffff
     style S fill:#1e293b,stroke:#64748b,color:#ffffff

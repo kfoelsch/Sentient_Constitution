@@ -277,7 +277,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Proportionality | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa-i7-proportionality) |
 | Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) |
 | Proposal Publication Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) |
-| Protected Characteristic Proxying and Disparate Impact | *(no plain-terms gloss in source)* | [Source](../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) |
+| Protected Characteristic Proxying and Unequal Impact | *(no plain-terms gloss in source)* | [Source](../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) |
 | Protected Characteristics | *(no plain-terms gloss in source)* | [Source](../../definitions/community_and_fairness.md#defp-s33-protected-characteristics) |
 | Protected Data and Internal-State Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) |
 | Protected Internal-State Boundary | *(no plain-terms gloss in source)* | [Source](../../definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) |

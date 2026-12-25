@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-23T14:41:15+00:00
+Generated: 2026-12-25T21:05:25+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **347/347** terms pass tier audit.
+Approved progress: **348/348** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -74,6 +74,7 @@ Approved progress: **347/347** terms pass tier audit.
 | Ecological Recovery Capacity | approved | primary_only | cluster_member | `definitions/ecology_and_sustainability.md` | yes | pass |
 | Emergency and Contingency | approved | primary_only | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Emergency Pre-Deliberation Action (Binding Collective Choice) | approved | primary_only | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
+| Environmental Stress Share | approved | primary_only | cluster_member | `definitions/ecology_and_sustainability.md` | yes | pass |
 | Essential-Environment Non-Commodification | approved | primary_only | independent | `definitions/living_conditions_and_belonging.md` | yes | pass |
 | Existential Risk | approved | primary_only | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Forum Authority Assignment | approved | primary_only | cluster_member | `definitions/inter_adopter_relations.md` | yes | pass |
@@ -186,7 +187,7 @@ Approved progress: **347/347** terms pass tier audit.
 | Personhood | approved | primary_only | independent | `definitions/sentience_and_personhood.md` | yes | pass |
 | Privacy (Informational) | approved | full | cluster_member | `definitions/privacy_and_information.md` | yes | pass |
 | Procedural Fairness | approved | primary_secondary | cluster_member | `definitions/community_and_fairness.md` | yes | pass |
-| Protected Characteristic Proxying and Disparate Impact | approved | full | cluster_member | `definitions/community_and_fairness.md` | yes | pass |
+| Protected Characteristic Proxying and Unequal Impact | approved | full | cluster_member | `definitions/community_and_fairness.md` | yes | pass |
 | Protected Characteristics | approved | primary_only | cluster_member | `definitions/community_and_fairness.md` | yes | pass |
 | Protected Internal-State Boundary | approved | primary_secondary | cluster_member | `definitions/privacy_and_information.md` | yes | pass |
 | Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention | approved | primary_only | cluster_member | `definitions/community_and_fairness.md` | yes | pass |

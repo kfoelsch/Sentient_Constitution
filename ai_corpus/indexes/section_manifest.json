@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T18:38:14+00:00",
+  "generated_at": "2026-12-25T21:10:13+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3169,20 +3169,20 @@
       ]
     },
     "definitions/community_and_fairness.md": {
-      "total_lines": 753,
+      "total_lines": 770,
       "sections": [
-        {"header":"DEFINITIONS: COMMUNITY AND FAIRNESS","level":1,"line_start":2,"line_end":753,"anchor":"#definitions-community-and-fairness"},
+        {"header":"DEFINITIONS: COMMUNITY AND FAIRNESS","level":1,"line_start":2,"line_end":770,"anchor":"#definitions-community-and-fairness"},
         {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
         {"header":"Def.P-I1 Accessibility","level":3,"line_start":30,"line_end":111,"anchor":"#accessibility-constitutional"},
-        {"header":"Def.P-I2 Constitutional Community","level":3,"line_start":112,"line_end":147,"anchor":"#constitutional-community"},
-        {"header":"Def.P-I7 Minority","level":3,"line_start":148,"line_end":195,"anchor":"#minority"},
-        {"header":"Def.P-I10 Ordinary Participation","level":3,"line_start":196,"line_end":251,"anchor":"#ordinary-participation"},
-        {"header":"Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination","level":3,"line_start":252,"line_end":753,"anchor":"#fairness-and-protected-status-semi-independent"},
-        {"header":"Def.P-S3.1 Procedural Fairness","level":4,"line_start":280,"line_end":362,"anchor":"#procedural-fairness-constitutional"},
-        {"header":"Def.P-S3.2 Protected Characteristic Proxying and Disparate Impact","level":4,"line_start":363,"line_end":445,"anchor":"#protected-characteristic-proxying-and-disparate-impact"},
-        {"header":"Def.P-S3.3 Protected Characteristics","level":4,"line_start":446,"line_end":566,"anchor":"#protected-characteristics-constitutional"},
-        {"header":"Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention","level":4,"line_start":567,"line_end":676,"anchor":"#protected-intimate-signal-gating-and-article-vii-e-status-circumvention"},
-        {"header":"Def.P-S3.5 Substantive Fairness","level":4,"line_start":677,"line_end":753,"anchor":"#substantive-fairness-constitutional"}
+        {"header":"Def.P-I2 Constitutional Community","level":3,"line_start":112,"line_end":161,"anchor":"#constitutional-community"},
+        {"header":"Def.P-I7 Minority","level":3,"line_start":162,"line_end":209,"anchor":"#minority"},
+        {"header":"Def.P-I10 Ordinary Participation","level":3,"line_start":210,"line_end":265,"anchor":"#ordinary-participation"},
+        {"header":"Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination","level":3,"line_start":266,"line_end":770,"anchor":"#fairness-and-protected-status-semi-independent"},
+        {"header":"Def.P-S3.1 Procedural Fairness","level":4,"line_start":294,"line_end":376,"anchor":"#procedural-fairness-constitutional"},
+        {"header":"Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact","level":4,"line_start":377,"line_end":460,"anchor":"#protected-characteristic-proxying-and-unequal-impact"},
+        {"header":"Def.P-S3.3 Protected Characteristics","level":4,"line_start":461,"line_end":583,"anchor":"#protected-characteristics-constitutional"},
+        {"header":"Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention","level":4,"line_start":584,"line_end":693,"anchor":"#protected-intimate-signal-gating-and-article-vii-e-status-circumvention"},
+        {"header":"Def.P-S3.5 Substantive Fairness","level":4,"line_start":694,"line_end":770,"anchor":"#substantive-fairness-constitutional"}
       ]
     },
     "definitions/corpus_and_authority.md": {
@@ -3801,7 +3801,7 @@
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":47,"anchor":null},
         {"header":"CJS-3.120 §7 Participation: Quorum and Participatory Legitimacy Terms","level":2,"line_start":48,"line_end":303,"anchor":null},
         {"header":"CJS-3.120 §8 Participation: Comprehensibility and Cognitive Accessibility Terms","level":2,"line_start":304,"line_end":521,"anchor":"#weighted-participation-c"},
-        {"header":"CJS-3.120 §9 Participation: Salience Integrity and Attention-Allocation Terms","level":2,"line_start":522,"line_end":731,"anchor":"#summary-integrity-c"},
+        {"header":"CJS-3.120 §9 Participation: Attention Integrity and Allocation Terms","level":2,"line_start":522,"line_end":731,"anchor":"#summary-integrity-c"},
         {"header":"CJS-3.120 §10 Participation: Disclosure Sufficiency and Observability Terms","level":2,"line_start":732,"line_end":898,"anchor":"#user-agency-and-control-c"}
       ]
     },

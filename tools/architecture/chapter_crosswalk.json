@@ -319,7 +319,7 @@
       "machine_id": "CJS-05120.10",
       "display_id": "CJS-3.120 \u00a710",
       "old_anchor": "cjs-310-participation-disclosure-sufficiency-and-observability-terms",
-      "new_anchor": "cjs-3120-9-participation-salience-integrity-and-attention-allocation-terms",
+      "new_anchor": "cjs-3120-9-participation-attention-integrity-and-allocation-terms",
       "header": "CJS-3.10 Participation: disclosure sufficiency and observability terms"
     },
     {
@@ -5191,7 +5191,7 @@
         "machine_id": "CJS-05120.9",
         "display_id": "CJS-3.120 \u00a79",
         "old_anchor": "cjs-39-participation-salience-integrity-and-attention-allocation-terms",
-        "new_anchor": "cjs-3120-9-participation-salience-integrity-and-attention-allocation-terms"
+        "new_anchor": "cjs-3120-9-participation-attention-integrity-and-allocation-terms"
       }
     ],
     "CJS-3.10": [
@@ -9584,7 +9584,7 @@
         },
         {
           "old_anchor": "cjs-310-participation-disclosure-sufficiency-and-observability-terms",
-          "new_anchor": "cjs-3120-9-participation-salience-integrity-and-attention-allocation-terms"
+          "new_anchor": "cjs-3120-9-participation-attention-integrity-and-allocation-terms"
         }
       ]
     },

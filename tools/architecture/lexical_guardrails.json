@@ -133,6 +133,14 @@
     {
       "avoid": "exculpatory, inculpatory",
       "prefer": "say what the material shows: that a sentient is not at fault, is less at fault, or is at fault"
+    },
+    {
+      "avoid": "disparate impact",
+      "prefer": "unequal impact, or say what happens: a rule keeps hitting one group harder than others"
+    },
+    {
+      "avoid": "salience, salient",
+      "prefer": "say what is meant: important, serious, high risk, or needs special care; attention for what a system makes sentients notice (Attention Integrity, CJS-3.120 §9)"
     }
   ],
   "ambiguous_labels": [

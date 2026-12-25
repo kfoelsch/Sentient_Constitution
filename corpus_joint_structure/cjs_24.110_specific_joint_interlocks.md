@@ -181,7 +181,7 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 
 - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit Process Home (oDef.3)*)
 - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*)
-- **CJS-3.120 §9** (*Participation: Salience Integrity and Attention-Allocation Terms*)
+- **CJS-3.120 §9** (*Participation: Attention Integrity and Allocation Terms*)
 - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*)
 - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*)
 - **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*)

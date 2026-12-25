@@ -709,7 +709,7 @@ This Article sets out where collective harm begins and how strictly that boundar
 - **Hostile environment threshold:** Cumulative patterned conduct that makes an associational, institutional, dependency, or comparable cooperative environment materially degrading to affected sentients crosses the **Collective Harm Boundary** even where no single act, in isolation, would.
   - The substantive test routes to:
     - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity;
-    - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Disparate Impact*; and
+    - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Unequal Impact*; and
     - **Article XII-B** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*).
   - Degradation is evaluated against any of: dignity, safety, equal standing or participation, and meaningful agency, applying **Harm** and **Materiality** under **Chapter Three**.
   - Formal-rule compliance, neutral-form policy, or absence of a single identifiable originating act does not defeat the threshold where cumulative effect, pattern, or designed conditions supply the material-impact pathway under **Chapter Three**.
