@@ -286,7 +286,7 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 - **Topic routing:**
   - [§3](#3-how-to-classify-a-system) (*How to Classify a System*).
   - [§6](#6-dependency-types-dep-ap) (*Dependency types* — often coincide with the system class).
-  - [§3.3](#33-survival-timeframes) (*Survival Timeframes*) and [§7.3](#73-resilience-and-continuity) (*Resilience and Continuity*).
+  - [§3.3 Survival Timeframes](#33-survival-timeframes), [§7.1.14 Failure and Resilience](#7114-failure-and-resilience), and [§7.1.15 Continuity](#7115-continuity).
   - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - **Read with:**
   - **Implementation terms:**
@@ -550,30 +550,31 @@ Find and record the dependency type this way:
 
 <br>
 
-*In plain terms: the system class sets the duties. A short table compares them, each duty then has its own section with one row for each system class, and the later parts cover being understood, holding up under stress, watching for concentrated control, and sharing scarce capacity.*
+*In plain terms: the system class sets the duties. A short table compares them, each duty then has its own section that says what each system class requires, and the last two parts cover sharing scarce capacity and charging for heavy use of it.*
 
 #### 7.1 Duties by System Class
 
 *In plain terms: every system class has the same kinds of duties. What changes is how strict they are, from the strictest at Class A to mainly internal guidance at Class P. Every Constitutional Constraint binds at every system class. The system class changes how a duty is carried, never whether a constraint applies.*
 
-Each duty has its own section below, with one row for each system class. The sections govern, and this summary is only a quick view:
+Each duty has its own section below that says what each system class requires. The sections govern, and this summary is only a quick view:
 
 | Category | Duty | Class A | Class B | Class C | Class L | Class P |
 |----------|------|---------|---------|---------|---------|---------|
 | **Overall** | [Core duty](#711-core-duty) | Maximum | Strict | Strong | Basic | Guidance |
 | **Governance** | [Authority and oversight](#712-authority-and-oversight) | Independent and crisis-ready | Formal | Structured | Light but real | None required |
 | **Governance** | [Intervention](#713-intervention) | Immediate | Rapid | Defined | Set time limit | Operator control |
-| **Openness** | [Transparency](#714-transparency) | Complete | Comprehensive | Clear and layered | Clear | Enough for those inside |
-| **Openness** | [Being understood](#715-being-understood) | Maximum | Strict | Strong | Proportionate | Internal |
-| **Internal auditing** | [Monitoring (passive)](#717-monitoring) | Continuous, finds small shifts early | Continuous, with control charts | Continuous, with run charts | Counts over time | Ordinary care |
-| **Internal auditing** | [Internal audits (active)](#718-internal-audits) | Continuous, by separate staff | Regular, by separate staff | Once each certification interval | Self-review | Self-checks |
-| **External auditing** | [Automated Constitutional Auditing (passive)](#717-monitoring) | Continuous, in real time | Continuous | Continuous | In proportion | Not required |
-| **External auditing** | [Independent audits (active)](#719-independent-audits) | Continuous and forensic | Deep and continuous | Robust | Usable when needed | Voluntary |
-| **External auditing** | [Certification (SAC, active)](#7110-certification), with its certification interval | Full depth, 3 months | Full depth, 6 months | Full depth, 1 year | Lighter, 2 years | Voluntary |
-| **Security** | [Protection](#7111-protection) | Layered, against the strongest attackers | Layered and strict | Strong | Basic safeguards | Operator's choice |
-| **Security** | [Attack testing and response](#7112-attack-testing-and-response) | Continuous testing, immediate response | Tested at least twice each certification interval, rapid response | Tested each certification interval, defined response | Known weaknesses fixed | Ordinary care |
-| **Failure and recovery** | [Failure](#7113-failure) | Tested continuously | Modeled and disclosed | Visible and controlled | Visible and contained | Stays private |
-| **Failure and recovery** | [Continuity](#7114-continuity) | Keeps running | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
+| **Governance** | [Concentration of control](#714-concentration-of-control) | Watched, with set thresholds | Watched, with set thresholds | Watched, with set thresholds | Watched where its outside impact is material | Not required |
+| **Openness** | [Transparency](#715-transparency) | Complete | Comprehensive | Clear and layered | Clear | Enough for those inside |
+| **Openness** | [Being understood](#716-being-understood) | Maximum | Strict | Strong | Proportionate | Internal |
+| **Internal auditing** | [Monitoring (passive)](#718-monitoring) | Continuous, finds small shifts early | Continuous, with control charts | Continuous, with run charts | Counts over time | Ordinary care |
+| **Internal auditing** | [Internal audits (active)](#719-internal-audits) | Continuous, by separate staff | Regular, by separate staff | Once each certification interval | Self-review | Self-checks |
+| **External auditing** | [Automated Constitutional Auditing (passive)](#718-monitoring) | Continuous, in real time | Continuous | Continuous | In proportion | Not required |
+| **External auditing** | [Independent audits (active)](#7110-independent-audits) | Continuous and forensic | Deep and continuous | Robust | Usable when needed | Voluntary |
+| **External auditing** | [Certification (SAC, active)](#7111-certification), with its certification interval | Full depth, 3 months | Full depth, 6 months | Full depth, 1 year | Lighter, 2 years | Voluntary |
+| **Security** | [Protection](#7112-protection) | Layered, against the strongest attackers | Layered and strict | Strong | Basic safeguards | Operator's choice |
+| **Security** | [Attack testing and response](#7113-attack-testing-and-response) | Continuous testing, immediate response | Tested at least twice each certification interval, rapid response | Tested each certification interval, defined response | Known weaknesses fixed | Ordinary care |
+| **Failure and recovery** | [Failure and resilience](#7114-failure-and-resilience) | Tested continuously | Modeled and disclosed | Visible and controlled | Visible and contained | Stays private |
+| **Failure and recovery** | [Continuity](#7115-continuity) | Keeps running | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
 
 These rules apply to every section:
 
@@ -631,8 +632,35 @@ These rules apply to every section:
 
 **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) sets who may intervene and within what limits, and **CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*) sets what makes it work.
 
-<a id="714-transparency"></a>
-##### 7.1.4 Transparency
+<a id="714-concentration-of-control"></a>
+##### 7.1.4 Concentration of Control
+
+*In plain terms: watch how much power gathers in one system, and act before no one can do without it.*
+
+**Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations:
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A, B, and C** | The operator does everything listed below. These are the system classes where concentration matters most. |
+| **Class L** | The operator does the same, in proportion, where the system has material external impact. |
+| **Class P** | None is required while the system is validly Class P. |
+
+The duty has two parts:
+
+- **Setting up monitoring:**
+  - For systems with **material external** impact (especially **Class A, B, and C**), define and maintain **concentration indicators** (e.g. control-share persistence, dependency concentration, interface gatekeeping, allocation-influence concentration)
+  - Define **trigger thresholds** for escalation, independent review, and mitigation intervention
+  - Define **mitigation playbooks** proportionate to severity, which may include:
+    - authority partitioning
+    - interoperability/portability expansion
+    - access non-discrimination controls
+    - structural separation where required
+- **Acting on it:**
+  - When triggers fire, **record and execute** a time-bound mitigation plan
+  - Failure to define thresholds, disclose concentration status, or implement triggered mitigation is **classification-governance non-compliance** and may require **stricter** reclassification
+
+<a id="715-transparency"></a>
+##### 7.1.5 Transparency
 
 *In plain terms: others can see how the system behaves and what its risks are.*
 
@@ -644,10 +672,12 @@ These rules apply to every section:
 | **Class L** | It is clear and accessible. It supports informed use, understanding the risks, and challenge where needed. |
 | **Class P** | The operator and voluntary participants can understand how the system behaves and what its limits and risks are. |
 
-<a id="715-being-understood"></a>
-##### 7.1.5 Being Understood
+<a id="716-being-understood"></a>
+##### 7.1.6 Being Understood
 
 *In plain terms: those the system affects can understand it.*
+
+As a general floor (not a system-class eligibility test), participants must be able to **reasonably understand** role and impact. How much more the operator must explain depends on the system class, as the table below and [§7.1.5 Transparency](#715-transparency) set out.
 
 | System class | What it requires |
 |--------------|------------------|
@@ -659,8 +689,8 @@ These rules apply to every section:
 
 [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
 
-<a id="716-auditing"></a>
-##### 7.1.6 Auditing
+<a id="717-auditing"></a>
+##### 7.1.7 Auditing
 
 *In plain terms: someone looks at how the system really performs. Some auditing runs by itself and some is done by sentients, and some is done by the operator and some by outsiders.*
 
@@ -679,8 +709,8 @@ Each kind of auditing does work the others cannot:
 
 **To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
-<a id="717-monitoring"></a>
-##### 7.1.7 Monitoring
+<a id="718-monitoring"></a>
+##### 7.1.8 Monitoring
 
 *In plain terms: this is the passive auditing. From Class C up it never stops while the system runs.*
 
@@ -718,8 +748,8 @@ Continuous monitoring has these limits:
 
 [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) holds the full method, and CS-4.345 §7 (*Non-Experimental Systems*) requires and limits Automated Constitutional Auditing.
 
-<a id="718-internal-audits"></a>
-##### 7.1.8 Internal Audits
+<a id="719-internal-audits"></a>
+##### 7.1.9 Internal Audits
 
 *In plain terms: the operator examines its own system and fixes what it finds.*
 
@@ -731,8 +761,8 @@ Continuous monitoring has these limits:
 | **Class L** | Before each certification, the operator reviews its own system in a simple way and corrects what it finds. |
 | **Class P** | They are minimal or informal, such as self-checks, debugging, and recovery. |
 
-<a id="719-independent-audits"></a>
-##### 7.1.9 Independent Audits
+<a id="7110-independent-audits"></a>
+##### 7.1.10 Independent Audits
 
 *In plain terms: auditors from outside examine the system, with evidence they can test.*
 
@@ -744,8 +774,8 @@ Continuous monitoring has these limits:
 | **Class L** | The evidence exists and is usable in practice, enough to investigate issues, resolve disputes, and answer for meaningful harm. |
 | **Class P** | Review by others is voluntary. |
 
-<a id="7110-certification"></a>
-##### 7.1.10 Certification
+<a id="7111-certification"></a>
+##### 7.1.11 Certification
 
 *In plain terms: a forum-supervised process verifies the whole system, again and again.*
 
@@ -764,8 +794,8 @@ Two other texts complete this duty:
 - **Depth:** [§8.2 Reclassification Requirement](#82-reclassification-requirement) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
 - **Timing:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) owns the intervals and the audit halfway through each one.
 
-<a id="7111-protection"></a>
-##### 7.1.11 Protection
+<a id="7112-protection"></a>
+##### 7.1.12 Protection
 
 *In plain terms: the system is hard to attack or misuse.*
 
@@ -781,8 +811,8 @@ Two other texts complete this duty:
 
 **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*) holds the full rules for this duty and the next, including the limits that keep defenses from overreaching.
 
-<a id="7112-attack-testing-and-response"></a>
-##### 7.1.12 Attack Testing and Response
+<a id="7113-attack-testing-and-response"></a>
+##### 7.1.13 Attack Testing and Response
 
 *In plain terms: the defenses are tried out before a real attacker does it, and there is an answer when an attack comes.*
 
@@ -794,10 +824,10 @@ Two other texts complete this duty:
 | **Class L** | The operator fixes known weaknesses and tells those affected when an attack or leak could harm them. |
 | **Class P** | Ordinary care is enough while effects stay inside the private boundary. |
 
-<a id="7113-failure"></a>
-##### 7.1.13 Failure
+<a id="7114-failure-and-resilience"></a>
+##### 7.1.14 Failure and Resilience
 
-*In plain terms: when the system breaks, it breaks in a way that is seen and contained.*
+*In plain terms: make the system tough enough to take a hit, and when it breaks, let it break in a way that is seen and contained.*
 
 | System class | What it requires |
 |--------------|------------------|
@@ -807,8 +837,20 @@ Two other texts complete this duty:
 | **Class L** | Failures are visible and contained, and they are **prevented** from growing into broader systemic harm. |
 | **Class P** | Failures **stay within** the private boundary and **must not** cause material harm outside it. |
 
-<a id="7114-continuity"></a>
-##### 7.1.14 Continuity
+At every system class, resilience scales in these ways:
+
+- **Matching the system class:**
+  - Build toughness that matches the system class under stress, disruption, partial failure, or attack
+  - Match the measures to how bad failure would be
+- **Holding up under stress:**
+  - Keep the system working well enough under stress and partial failure
+  - Stop failure from cascading through systems that depend on it
+- **Backups and limits:**
+  - Include backup, fallback, or replacement options scaled to how much others depend on it and how risky failure is
+  - Passing a checklist is not enough if the system is brittle, can fail without bound, or cannot stay safe under conditions that should have been expected
+
+<a id="7115-continuity"></a>
+##### 7.1.15 Continuity
 
 *In plain terms: the system keeps going, or comes back in time.*
 
@@ -820,48 +862,13 @@ Two other texts complete this duty:
 | **Class L** | Recovery is reasonable, and a prolonged disruption should **not** cause disproportionate harm to participants. |
 | **Class P** | The operator recovers, rolls back, or corrects where feasible. **No** formal guarantee of continuity is required. |
 
-#### 7.2 Informed Participation Floor
+At every system class, continuity scales in these ways:
 
-As a general floor (not a system-class eligibility test), participants must be able to **reasonably understand** role and impact. How much more the operator must explain depends on the system class, under *Transparency* and *Being understood* in [§7.1 Duties by System Class](#71-duties-by-system-class).
+- Keep running, degrade safely, or shut down safely — whichever fits the system class and the situation
+- Recover in timeframes that match the system class
+- Scale continuity with how much sentients, environments, and the info-sphere are affected; how much others depend on it; and whether harm could cascade or become permanent
 
-#### 7.3 Resilience and Continuity
-
-*In plain terms: make the system tough enough to take a hit, and able to keep going or recover in time.*
-
-Resilience and continuity scale with the system class as follows:
-
-- <a id="113-resilience-and-continuity-requirements"></a>**Resilience**
-  - **Matching the class:**
-    - Build toughness that matches the class under stress, disruption, partial failure, or attack
-    - Match the measures to how bad failure would be
-  - **Holding up under stress:**
-    - Keep the system working well enough under stress and partial failure
-    - Stop failure from cascading through systems that depend on it
-  - **Backups and limits:**
-    - Include backup, fallback, or replacement options scaled to how much others depend on it and how risky failure is
-    - Passing a checklist is not enough if the system is brittle, can fail without bound, or cannot stay safe under conditions that should have been expected
-- <a id="114-continuity"></a>**Continuity**
-  - Keep running, degrade safely, or shut down safely — whichever fits the class and the situation
-  - Recover in timeframes that match the class
-  - Scale continuity with how much sentients, environments, and the info-sphere are affected; how much others depend on it; and whether harm could cascade or become permanent
-
-#### 7.4 Concentration Thresholds and Mitigation Triggers
-
-**Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations, including the following:
-
-- **Setting up monitoring:**
-  - For systems with **material external** impact (especially **Class A, B, and C**), define and maintain **concentration indicators** (e.g. control-share persistence, dependency concentration, interface gatekeeping, allocation-influence concentration)
-  - Define **trigger thresholds** for escalation, independent review, and mitigation intervention
-  - Define **mitigation playbooks** proportionate to severity, which may include:
-    - authority partitioning
-    - interoperability/portability expansion
-    - access non-discrimination controls
-    - structural separation where required
-- **Acting on it:**
-  - When triggers fire, **record and execute** a time-bound mitigation plan
-  - Failure to define thresholds, disclose concentration status, or implement triggered mitigation is **classification-governance non-compliance** and may require **stricter** reclassification
-
-#### 7.5 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)
+#### 7.2 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)
 
 When a system offers scarce capacity — network access, compute, model inference, API calls, queue position, bandwidth, or similar throughput that can run short at peak demand — operators must publish **priority rules** scaled to classification and dependency.
 
@@ -874,7 +881,7 @@ When a system offers scarce capacity — network access, compute, model inferenc
 - **Class C** traffic and API use may use ordinary priority levels, commercial queues, rate limits, or paid high-volume interfaces where they do not create hidden exclusion, capture, or de facto operational necessity
   - If recurring peak shortages make Class C access practically necessary for dependent Class A or Class B workflows, re-evaluate both classification and priority rules under **this Subcore**
 
-#### 7.6 Commercial-Use Surcharges and Reinvestment
+#### 7.3 Commercial-Use Surcharges and Reinvestment
 
 Commercial-scale use of shared capacity is governed as follows:
 
@@ -1013,7 +1020,7 @@ Markets, payment rails, matchers, ranking engines, and other intermediaries stay
     - [§4 finding the system class](#4-finding-the-system-class).
 - Downstream: [§11 Stewardship Criticality Levels](#11-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
 - Read with:
-  - [§3.3 Survival Timeframes](#33-survival-timeframes) and [§7.3 Resilience and Continuity](#73-resilience-and-continuity);
+  - [§3.3 Survival Timeframes](#33-survival-timeframes), [§7.1.14 Failure and Resilience](#7114-failure-and-resilience), and [§7.1.15 Continuity](#7115-continuity);
   - **CJS-3.130 §16** (*dependency integrity and disclosure terms*);
   - [CS-D03](corpus_systems/cs_00.305_registry_and_reading_rules.md#domain-topic-owner-map-cs-d) (*Critical system stewardship levels*).
 

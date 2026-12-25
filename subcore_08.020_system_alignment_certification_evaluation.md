@@ -931,12 +931,12 @@ It also looks for evidence on attack, failure, and control:
   - **Protection:** the safeguards its system class requires are in place and hold up when tested.
   - **Attack testing and response:** the tests its system class requires took place, the weaknesses they found were fixed, and the response to any real attack was as fast as required.
 - **Failure and recovery:**
-  - **Failure:** the ways the system can fail are modeled, tested, contained, and disclosed as its system class requires.
-  - **Continuity:** fallback and recovery work within times that match the system class, under [Subcore 8-A §7.3 Resilience and Continuity](subcore_08.010_system_classification.md#73-resilience-and-continuity). A written plan alone does not show this.
+  - **Failure and resilience:** the ways the system can fail are modeled, tested, contained, and disclosed as its system class requires.
+  - **Continuity:** fallback and recovery work within times that match the system class, under [Subcore 8-A §7.1.15 Continuity](subcore_08.010_system_classification.md#7115-continuity). A written plan alone does not show this.
 - **Control and capacity:**
-  - **Concentration:** the indicators, thresholds, and mitigation plans of [Subcore 8-A §7.4 Concentration Thresholds and Mitigation Triggers](subcore_08.010_system_classification.md#74-concentration-thresholds-and-mitigation-triggers) exist, and a trigger that fired was acted on in time.
-  - **Scarce capacity:** where the system offers it, the priority rules of [Subcore 8-A §7.5 Scarce Capacity, APIs, and Traffic Priority](subcore_08.010_system_classification.md#75-scarce-capacity-apis-and-traffic-priority-class-abc) are published and were followed when capacity ran short.
-  - **Surcharges:** any commercial-use charge meets [Subcore 8-A §7.6 Commercial-Use Surcharges and Reinvestment](subcore_08.010_system_classification.md#76-commercial-use-surcharges-and-reinvestment).
+  - **Concentration:** the indicators, thresholds, and mitigation plans of [Subcore 8-A §7.1.4 Concentration of Control](subcore_08.010_system_classification.md#714-concentration-of-control) exist, and a trigger that fired was acted on in time.
+  - **Scarce capacity:** where the system offers it, the priority rules of [Subcore 8-A §7.2 Scarce Capacity, APIs, and Traffic Priority](subcore_08.010_system_classification.md#72-scarce-capacity-apis-and-traffic-priority-class-abc) are published and were followed when capacity ran short.
+  - **Surcharges:** any commercial-use charge meets [Subcore 8-A §7.3 Commercial-Use Surcharges and Reinvestment](subcore_08.010_system_classification.md#73-commercial-use-surcharges-and-reinvestment).
 
 **Duties tested elsewhere.** These findings are cited here and not made again:
 
