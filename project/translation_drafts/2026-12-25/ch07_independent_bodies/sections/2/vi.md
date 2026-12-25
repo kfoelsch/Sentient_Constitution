@@ -14,10 +14,10 @@ Nếu một cuộc gọi có thể đảo quyết định của viên chức, c�
 **Căn cứ:**
 
 - Lời nói đầu:
-  - [Tứ diện Hiến pháp](core_00.000_preamble.md#constitutional-tetrad):
+  - [Bộ Tứ Hiến pháp](core_00.000_preamble.md#constitutional-tetrad) — Các thành phần chương này đề cập:
     - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): Viên chức cơ quan độc lập vẫn chịu trách nhiệm về việc dùng chức vụ;
     - [Giám sát](definitions/apex_oversight_leg.md#oversight): Cơ quan không bị gây sức ép có thể kiểm tra người nắm quyền;
-  - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims):
+  - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims) — Hai mục tiêu chương này phục vụ:
     - [Hưng thịnh](core_00.000_preamble.md#flourishing): Các hữu thể nhận kết quả trung thực và đồng tiền lành mạnh đáng tin;
     - [Liên tục](core_00.000_preamble.md#continuity): Độc lập giữ chức năng công khi quyền lực thay đổi;
 - Nguyên tắc Chương Hai:
@@ -26,7 +26,7 @@ Nếu một cuộc gọi có thể đảo quyết định của viên chức, c�
   - [§19 Điều chỉnh khuyến khích và thao túng hệ thống](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 Phát hiện sự không phù hợp](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Các điều Chương Bốn:
-  - [Điều XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [Điều XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [Điều XVI-C Liêm chính tài trợ](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Điều XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Cấu trúc Chống Chi phối*);
+  - [Điều XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Xung đột Lợi ích, Quà tặng và Lợi ích được hưởng*);
+  - [Điều XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Liêm chính Tài trợ*);
+  - [Điều XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Kiểm toán, Minh bạch và Xác minh Độc lập*);

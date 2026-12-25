@@ -14,10 +14,10 @@ Si una llamada puede revocar la decisión de un funcionario, el público recibe 
 **Fundamentado en:**
 
 - Preámbulo:
-  - [Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+  - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad) — Los componentes que aborda este capítulo:
     - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): Los funcionarios de un organismo independiente responden por el uso de su cargo;
     - [Supervisión](definitions/apex_oversight_leg.md#oversight): Los organismos libres de presiones pueden examinar a quienes tienen poder;
-  - [Aims](core_00.000_preamble.md#two-constitutional-aims):
+  - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims) — Los dos fines a los que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): Los seres sintientes reciben resultados honestos y moneda sana en que confiar;
     - [Continuidad](core_00.000_preamble.md#continuity): La independencia mantiene las funciones públicas durante los cambios de poder;
 - Principios del Capítulo Dos:
@@ -26,7 +26,7 @@ Si una llamada puede revocar la decisión de un funcionario, el público recibe 
   - [§19 Alineación de incentivos y captura del sistema](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 Detección de desalineación](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Artículos del Capítulo Cuatro:
-  - [Artículo XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [Artículo XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [Artículo XVI-C Integridad de la financiación](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Artículo XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Estructura contra la captura*);
+  - [Artículo XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflictos de intereses, regalos y beneficios*);
+  - [Artículo XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Integridad de la financiación*);
+  - [Artículo XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Auditoría, transparencia y verificación independiente*);

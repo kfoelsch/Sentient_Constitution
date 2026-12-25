@@ -14,10 +14,10 @@
 **หลักฐาน:**
 
 - บทนำ:
-  - [จตุรภาคทางรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad):
+  - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) — ด้านที่บทนี้ครอบคลุม:
     - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): เจ้าหน้าที่หน่วยอิสระยังรับผิดชอบการใช้ตำแหน่ง;
     - [การกำกับดูแลตรวจสอบ](definitions/apex_oversight_leg.md#oversight): หน่วยที่ไร้แรงกดดันตรวจสอบผู้มีอำนาจได้;
-  - [สองเป้าประสงค์ทางรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims):
+  - [เป้าหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) — เป้าหมายทั้งสองที่บทนี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): สิ่งมีความรู้สึกได้รับผลที่ซื่อตรงและเงินที่มั่นคง;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ความเป็นอิสระทำให้หน้าที่สาธารณะต่อเนื่องเมื่ออำนาจเปลี่ยน;
 - หลักการบทที่สอง:
@@ -26,7 +26,7 @@
   - [§19 การจัดแรงจูงใจให้สอดคล้องและการครอบงำระบบ](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 การตรวจจับความไม่สอดคล้อง](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - มาตราบทที่สี่:
-  - [มาตรา XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [มาตรา XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [มาตรา XVI-C ความสุจริตของเงินทุน](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [มาตรา XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*โครงสร้างป้องกันการครอบงำ*);
+  - [มาตรา XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*ผลประโยชน์ทับซ้อน ของขวัญ และประโยชน์ตอบแทน*);
+  - [มาตรา XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*ความสุจริตด้านเงินทุน*);
+  - [มาตรา XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*การตรวจสอบ ความโปร่งใส และการยืนยันอย่างอิสระ*);

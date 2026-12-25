@@ -7,6 +7,8 @@
 
 #### 3.1 Định danh cơ quan
 
+*Nói đơn giản, cơ quan được coi là độc lập khi Hiến pháp gọi nó như vậy và khi đó phải đáp ứng mọi yêu cầu dưới đây.*
+
 Một cơ quan là Cơ quan Độc lập khi Hiến pháp này hoặc văn bản thực thi được chỉ định gọi tên như vậy bằng cách dẫn mục này. Văn bản nêu việc cơ quan làm. Có thể thêm yêu cầu nghiêm ngặt hơn, không được thu hẹp yêu cầu chuẩn.
 
 **Yêu cầu chuẩn và khác biệt khi áp dụng:**

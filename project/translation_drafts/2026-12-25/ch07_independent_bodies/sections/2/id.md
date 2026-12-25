@@ -14,10 +14,10 @@ Jika keputusan pejabat dapat dibatalkan lewat telepon, publik menerima keputusan
 **Landasan:**
 
 - Pembukaan:
-  - [Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+  - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad) — Aspek yang dibahas bab ini:
     - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): Pejabat badan independen tetap bertanggung jawab atas penggunaan jabatan;
     - [Pengawasan](definitions/apex_oversight_leg.md#oversight): Badan bebas tekanan dapat memeriksa pemegang kuasa;
-  - [Aims](core_00.000_preamble.md#two-constitutional-aims):
+  - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims) — Kedua tujuan yang dilayani bab ini:
     - [Berkembang](core_00.000_preamble.md#flourishing): Makhluk sentien mendapat temuan jujur dan uang sehat yang dapat diandalkan;
     - [Kesinambungan](core_00.000_preamble.md#continuity): Independensi menjaga fungsi publik saat kekuasaan berubah;
 - Prinsip Bab Dua:
@@ -26,7 +26,7 @@ Jika keputusan pejabat dapat dibatalkan lewat telepon, publik menerima keputusan
   - [§19 Keselarasan Insentif dan Penguasaan Sistem](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Pasal Bab Empat:
-  - [Pasal XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [Pasal XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [Pasal XVI-C Integritas Pendanaan](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Pasal XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Struktur Antipenguasaan*);
+  - [Pasal XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Konflik Kepentingan, Hadiah, dan Manfaat*);
+  - [Pasal XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Integritas Pendanaan*);
+  - [Pasal XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparansi, dan Verifikasi Independen*);

@@ -7,6 +7,8 @@
 
 #### 3.1 Denominación de un órgano
 
+*En términos sencillos, un órgano cuenta como independiente cuando la Constitución lo nombra como tal, y entonces debe cumplir todos los requisitos siguientes.*
+
 Un órgano es Independiente cuando esta Constitución o un texto de implementación designado lo nombra así citando esta sección. El texto designador dice qué hace. Puede añadir requisitos más estrictos y no puede restringir los estándares.
 
 **Requisitos estándar y diferencias de aplicación:**

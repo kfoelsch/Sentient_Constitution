@@ -45,6 +45,9 @@ def collect_support_groups(root: Path) -> list[tuple[str, list[Path]]]:
     guides = sorted(guides_dir.glob("*.md")) if guides_dir.is_dir() else []
     groups.append(("Guides and Overviews", guides))
 
+    manifestos = sorted((root / "project").glob("MANIFESTO*.md"))
+    groups.append(("Manifestos", manifestos))
+
     adoption_dir = root / "implementation" / "adoption"
     adoption = sorted(adoption_dir.glob("*.md")) if adoption_dir.is_dir() else []
     groups.append(("Adoption Kits", adoption))

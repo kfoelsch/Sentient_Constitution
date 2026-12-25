@@ -4,7 +4,7 @@
 
 ## 1. The time we lose
 
-In 2016, Arkansas told Tammy Dobbs that it would pay for [32 hours of home care a week instead of 56](https://cdt.org/insights/what-happens-when-computer-programs-automatically-cut-benefits-that-disabled-people-rely-on-to-survive/). Dobbs has cerebral palsy. She relied on paid help to get dressed, eat, and go out. The state had begun using an algorithm to decide how many hours of care to fund.
+In 2016, Arkansas told Tammy Dobbs that it would pay for 32 hours of home care a week instead of 56. Dobbs has cerebral palsy. She relied on paid help to get dressed, eat, and go out. The state had begun using an algorithm to decide how many hours of care to fund.
 
 Twenty-four hours disappeared from the weekly budget. Where did the work go?
 
@@ -14,7 +14,7 @@ Dobbs got help from Legal Aid of Arkansas and sued the state. Consider what we a
 
 We want to change who bears that burden. **Those who exercise power over our lives should have to explain their decisions, answer a challenge in time, and put right the harm they cause.**
 
-We wrote the [Sentient Constitution](../README.md) to show how that could work. We invite you to judge it by the same standard.
+We wrote the Sentient Constitution to show how that could work. We invite you to judge it by the same standard.
 
 ## 2. *Homo systematicus*
 
@@ -30,7 +30,7 @@ A child can tell us that something hurts. A dog may flinch when a hand reaches f
 
 That is why we use the word *sentient*. What matters is whether there is someone there who can experience what we do to them. Species alone cannot settle that question. Neither can the material from which a mind is made.
 
-We may face genuine uncertainty about whether an AI has experiences of its own. The Constitution provides [specific protections while a serious dispute about sentience is resolved](../definitions/sentience_and_personhood.md#defp12-contested-sentient-life). We can take the possibility of suffering seriously while remaining honest about what we know.
+We may face genuine uncertainty about whether an AI has experiences of its own. Under the Constitution, if there is serious doubt about an AI's sentience, it receives protection by default while its status is decided. Anyone seeking to deny that protection has to justify doing so. We can take the possibility of suffering seriously while remaining honest about what we know.
 
 ## 3. Flip the glass
 
@@ -52,7 +52,7 @@ We want public accounts that follow costs wherever they land. If a factory pollu
 
 An economy can grow while families fall behind. Once a family has paid its taxes, covered the rent or mortgage, and made any other debt payments, can it still afford food, transportation, utilities, care, and other basic necessities?
 
-The Constitution's [recession test](../subcore_07.030_public_stewardship_office.md#63-recession-test) looks first at how people at or below the median income are faring. It tracks how the cost of essentials changes compared with wages and benefits. It also measures what median income can buy after taxes, essential housing costs, and debt payments, adjusting for inflation.
+The Constitution's recession test looks first at how people at or below the median income are faring. It tracks how the cost of essentials changes compared with wages and benefits. It also measures what median income can buy after taxes, essential housing costs, and debt payments, adjusting for inflation.
 
 A useful measure makes it harder to claim success by handing someone else the bill.
 
@@ -66,20 +66,30 @@ Our proposal has two aims. Sentients should **flourish** and **endure**. It puts
 
 A common floor of rights limits what anyone may do in pursuit of those aims. The same standard of stewardship applies to humans and AI alike.
 
-What would that mean for someone who just received a notice like Tammy Dobbs's?
+### Who will help on Monday morning?
 
-Imagine you open the letter on Friday. Your hours will change on Monday. You have one question. *What am I supposed to do on Monday morning?*
+Imagine facing a cut like the one Tammy Dobbs faced. You open a letter on Friday. Your care hours will change on Monday.
 
-Here is how we would test the proposal.
+You call the agency. “I need help getting out of bed. Who's coming on Monday morning?”
 
-- **Can you understand the cut?** Can you see which facts and rules produced the number, including anything the agency got wrong about the help you need?
-- **Can you reach someone with authority?** If you start at the wrong office, can you still get your challenge to an independent reviewer without spending Friday chasing referrals?
-- **Can anyone act before Monday?** If waiting would put you in danger, can you get urgent protection while the facts are checked?
-- **What happens after a mistake comes to light?** Who restores what you lost, checks whether the same error affected others, and verifies that the fix worked?
+If the agency has adopted the Sentient Constitution, its work begins with your call.
 
-Try the draft's [guide for someone who cannot find where to turn](../implementation/adoption/easy_entry/E15_cannot_find_the_door.md). If you need a specialist just to discover where to begin, we have work to do.
+**While you wait for a decision**
 
-The Constitution has yet to be adopted. We do not know how much time or money it would save or cost. In a trial, count the hours spent by the people running the process. Count the hours spent by the person seeking help, too. Ask what happened on Monday morning.
+- **Take the request seriously.** You should be able to explain what happened in your own words. Wherever it can responsibly do so, the agency should find the right office for you.
+- **Act on the immediate risk.** If the cut would leave you facing serious ongoing harm, the agency must provide temporary help suited to that risk. In this case, that could mean keeping your morning visit in place while the review goes ahead.
+
+**When the agency reviews the cut**
+
+- **Explain the number.** The agency must explain how it calculated your hours and give you a way to challenge mistakes in the information it used.
+- **Provide independent review.** You must be able to reach a reviewer who can question the decision without taking orders from the office defending it.
+- **Repair the harm.** If the agency got it wrong, it must correct the mistake and address the harm it caused. If the same calculation cut care for others, the agency must look beyond your case.
+
+You should be able to get a hearing without learning how the algorithm works, hiring a lawyer, or organizing a public campaign.
+
+The Constitution has yet to be adopted. We do not know how much time or money it would save or cost. In a trial, count the hours the agency spends on the case. Count the hours you spend chasing an answer, too. Then ask the question that matters most to you.
+
+**Who helped you get out of bed on Monday morning?**
 
 ## 5. A day of your own
 
@@ -97,7 +107,7 @@ We want the gains from better tools and better institutions to reach us as time 
 
 Pick one system you know well. Think of the last time someone found a serious problem. What happened to the person who spoke up? What happened to the person who let it continue?
 
-Now ask the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions).
+Now ask the Two Fundamental Questions.
 
 1. **Does it reward conduct that tells the truth, repairs harm, and helps sentients flourish and endure?**
 2. **Does it reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs or risks onto others?**
@@ -106,10 +116,32 @@ A system passes only when the first answer is **yes** and the second is **no**. 
 
 Find one reward you would change. Tell someone who can change it what you saw and whose time, safety, or freedom is at stake.
 
-**Then try to break this draft.** Take a decision that cost you a day of your life. Follow the steps we propose. [Tell us where you got stuck](../CONTRIBUTING.md#lane-a), what it cost you to get that far, and what you needed at that moment.
+We built the systems that govern our lives. We can change what they reward, what they conceal, whom they protect, and whose interests they serve.
 
-We owe you an answer to the question we began with. How much of that day could we give you back?
+We offer the Sentient Constitution as a proposal open to examination, criticism, testing, and improvement.
+
+Ask the two questions of your workplace, your government, your bank, your school, and the technologies you depend on.
+
+**Then ask them of us.**
+
+Whatever systems we build next, let us keep asking the question that brought us here.
+
+**How much of a sentient's finite existence can we return to them to spend as they choose?**
 
 ---
 
-*This working draft is an invitation to discussion. It has no constitutional force and cannot narrow the numbered core files. Reading or sharing it does not constitute adoption. Explore the [Sentient Constitution](../README.md), read [Common Questions](../implementation/FAQ.md), or see [Using or Adopting It](../START_HERE.md).*
+## Foundations
+
+*This manifesto is a working draft. It has no constitutional force and cannot narrow any provision of the core. Reading or sharing it does not constitute adoption.*
+
+**The home care example**
+
+The Center for Democracy & Technology documents [Tammy Dobbs's experience in Arkansas](https://cdt.org/insights/what-happens-when-computer-programs-automatically-cut-benefits-that-disabled-people-rely-on-to-survive/). The Friday letter and Monday visit are an imagined test of the proposal.
+
+The proposed rules cover [understanding and challenging a decision](../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right), [access to review](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline), [reviewer independence](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines), and [temporary help and repair](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy).
+
+**Other constitutional sources**
+
+- [The Preamble and the Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions)
+- [Protection while sentience is in dispute](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)
+- [How the recession test measures purchasing power](../subcore_07.030_public_stewardship_office.md#63-recession-test)

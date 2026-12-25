@@ -14,10 +14,10 @@ Bir telefonla karar değiştirilebiliyorsa halk arayanın istediği kararı alı
 **Dayanak:**
 
 - Başlangıç:
-  - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad):
+  - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) — Bu bölümün ele aldığı unsurlar:
     - [Accountability](definitions/apex_accountability_leg.md#accountability): Bağımsız organ görevlileri makam kullanımından sorumludur;
     - [Gözetim](definitions/apex_oversight_leg.md#oversight): Baskıdan uzak organlar iktidar sahiplerini denetleyebilir;
-  - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims):
+  - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) — Bu bölümün hizmet ettiği iki amaç:
     - [Gelişim](core_00.000_preamble.md#flourishing): Duyarlı varlıklar güvenilir dürüst bulgular ve sağlam para edinir;
     - [Süreklilik](core_00.000_preamble.md#continuity): Bağımsızlık iktidar değişiminde kamu işlevlerini sürdürür;
 - İkinci Bölüm ilkeleri:
@@ -26,7 +26,7 @@ Bir telefonla karar değiştirilebiliyorsa halk arayanın istediği kararı alı
   - [§19 Teşvik Uyumu ve Sistemin Ele Geçirilmesi](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Dördüncü Bölüm maddeleri:
-  - [Madde XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [Madde XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [Madde XVI-C Finansman Bütünlüğü](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Madde XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Ele Geçirmeyi Önleyen Yapı*);
+  - [Madde XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Çıkar Çatışmaları, Hediyeler ve Menfaatler*);
+  - [Madde XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Finansman Bütünlüğü*);
+  - [Madde XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Denetim, Şeffaflık ve Bağımsız Doğrulama*);

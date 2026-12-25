@@ -14,10 +14,10 @@
 **ভিত্তি:**
 
 - প্রস্তাবনা:
-  - [সাংবিধানিক চতুষ্ক](core_00.000_preamble.md#constitutional-tetrad):
+  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad) — এই অধ্যায়ের সংশ্লিষ্ট দিকগুলো:
     - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): স্বাধীন সংস্থার কর্মকর্তারাও পদের ব্যবহারের জন্য জবাবদিহি করেন;
     - [তদারকি](definitions/apex_oversight_leg.md#oversight): চাপমুক্ত সংস্থা ক্ষমতাধরদের পরীক্ষা করতে পারে;
-  - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims):
+  - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims) — এই অধ্যায় যে দুটি লক্ষ্য পূরণ করে:
     - [সমুন্নতি](core_00.000_preamble.md#flourishing): সত্তারা নির্ভরযোগ্য সৎ ফল ও সুস্থ অর্থ পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ক্ষমতা বদলালেও স্বাধীনতা জনকার্য সচল রাখে;
 - দ্বিতীয় অধ্যায়ের নীতি:
@@ -26,7 +26,7 @@
   - [§19 প্রণোদনার সামঞ্জস্য ও সিস্টেম দখল](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 অসামঞ্জস্য শনাক্তকরণ](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - চতুর্থ অধ্যায়ের অনুচ্ছেদ:
-  - [অনুচ্ছেদ XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [অনুচ্ছেদ XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [অনুচ্ছেদ XVI-C অর্থায়নের অখণ্ডতা](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [অনুচ্ছেদ XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*দখল প্রতিরোধের কাঠামো*);
+  - [অনুচ্ছেদ XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*স্বার্থের সংঘাত, উপহার ও সুবিধা*);
+  - [অনুচ্ছেদ XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*অর্থায়নের সততা*);
+  - [অনুচ্ছেদ XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই*);

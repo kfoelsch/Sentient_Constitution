@@ -14,10 +14,10 @@
 **आधार:**
 
 - प्रस्तावना:
-  - [संवैधानिक चतुष्क](core_00.000_preamble.md#constitutional-tetrad):
+  - [संविधानाचे चार घटक](core_00.000_preamble.md#constitutional-tetrad) — या प्रकरणातील घटक:
     - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): स्वतंत्र संस्थेचे अधिकारी पदाच्या वापरासाठी उत्तरदायी राहतात;
     - [देखरेख](definitions/apex_oversight_leg.md#oversight): दबावमुक्त संस्था सत्ताधाऱ्यांची तपासणी करू शकतात;
-  - [दोन संवैधानिक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims):
+  - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) — हे प्रकरण ज्या दोन उद्दिष्टांना सेवा देते:
     - [समुन्नती](core_00.000_preamble.md#flourishing): जीवांना विश्वासार्ह प्रामाणिक निष्कर्ष आणि सुस्थितीतील पैसा मिळतो;
     - [सातत्य](core_00.000_preamble.md#continuity): सत्ता बदलली तरी स्वातंत्र्य सार्वजनिक कार्ये चालू ठेवते;
 - दुसऱ्या प्रकरणाची तत्त्वे:
@@ -26,7 +26,7 @@
   - [§19 प्रोत्साहन सुसंगती आणि प्रणाली ताबा](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 विसंरेखन शोधणे](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - चौथ्या प्रकरणाचे अनुच्छेद:
-  - [अनुच्छेद XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [अनुच्छेद XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [अनुच्छेद XVI-C निधीची अखंडता](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [अनुच्छेद XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*ताबा रोखणारी रचना*);
+  - [अनुच्छेद XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*हितसंबंधांचे संघर्ष, भेटवस्तू आणि लाभ*);
+  - [अनुच्छेद XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*निधीची सचोटी*);
+  - [अनुच्छेद XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी*);

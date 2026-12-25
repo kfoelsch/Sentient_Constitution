@@ -14,9 +14,9 @@
 >
 > **Đầu nguồn:** [Chương Sáu](core_06.000_functional_independence_separation_of_duties.md)
 >
-> **Tiểu mục:** [Văn phòng Bầu cử](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office); [Văn phòng Chính sách Công](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Văn phòng Quản hộ Công](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here); [Văn phòng Thông tin Công](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office); [Văn phòng Rủi ro Công](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); [Văn phòng An toàn Công](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office); [Văn phòng Kiểm toán Công](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office); [Văn phòng Thuế Công](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office); [Văn phòng Công khai Công](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office); [Văn phòng Đánh giá Nghiên cứu Công](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office); [Văn phòng Sáng tạo và Phát minh Công](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office); [Văn phòng Khắc phục và Phục hồi Công](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office); [Văn phòng Hỗ trợ Dự phòng Công](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office); [Văn phòng Bồi thường Công](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office); [Văn phòng Lãnh sự và Điều ước Công](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office); [Văn phòng Hạ tầng Công](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office); [Văn phòng Sinh thái Công](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office); [Văn phòng Hợp đồng Công](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office); [Văn phòng Tiêu chuẩn Công](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office); [Văn phòng Đánh giá Nguyên nhân Gốc Công](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office); [Văn phòng Dự trữ Công](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); [Văn phòng Giáo dục Công](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office); [Văn phòng Rà soát Quyền lực Ngoại lệ](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office); [Văn phòng Tình báo Công](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office); [Văn phòng Y tế Công cộng](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office). Các văn bản phụ kèm theo chứa quy tắc hoạt động của các văn phòng ở §7.
+> **Tiểu mục:** [Tiểu lõi 7-A — Văn phòng Bầu cử](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office); [Tiểu lõi 7-B — Văn phòng Chính sách Công](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Tiểu lõi 7-C — Văn phòng Quản hộ Công](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here); [Tiểu lõi 7-D — Văn phòng Thông tin Công](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office); [Tiểu lõi 7-E — Văn phòng Rủi ro Công](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); [Tiểu lõi 7-F — Văn phòng An toàn Công](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office); [Tiểu lõi 7-G — Văn phòng Kiểm toán Công](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office); [Tiểu lõi 7-H — Văn phòng Thuế Công](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office); [Tiểu lõi 7-I — Văn phòng Công khai Công](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office); [Tiểu lõi 7-J — Văn phòng Đánh giá Nghiên cứu Công](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office); [Tiểu lõi 7-K — Văn phòng Sáng tạo và Phát minh Công](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office); [Tiểu lõi 7-L — Văn phòng Khắc phục và Phục hồi Công](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office); [Tiểu lõi 7-M — Văn phòng Hỗ trợ Dự phòng Công](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office); [Tiểu lõi 7-N — Văn phòng Bồi thường Công](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office); [Tiểu lõi 7-O — Văn phòng Lãnh sự và Điều ước Công](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office); [Tiểu lõi 7-P — Văn phòng Hạ tầng Công](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office); [Tiểu lõi 7-Q — Văn phòng Sinh thái Công](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office); [Tiểu lõi 7-R — Văn phòng Hợp đồng Công](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office); [Tiểu lõi 7-S — Văn phòng Tiêu chuẩn Công](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office); [Tiểu lõi 7-T — Văn phòng Đánh giá Nguyên nhân Gốc Công](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office); [Tiểu lõi 7-U — Văn phòng Dự trữ Công](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); [Tiểu lõi 7-V — Văn phòng Giáo dục Công](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office); [Tiểu lõi 7-W — Văn phòng Rà soát Quyền lực Ngoại lệ](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office); [Tiểu lõi 7-X — Văn phòng Tình báo Công](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office); [Tiểu lõi 7-Y — Văn phòng Y tế Công cộng](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office). Các văn bản phụ kèm theo chứa quy tắc hoạt động của các văn phòng ở §7.
 >
-> **Tệp tiếp theo:** [Văn phòng Bầu cử](subcore_07.010_electoral_office.md)
+> **Tệp tiếp theo:** [Tiểu lõi 7-A — Văn phòng Bầu cử](subcore_07.010_electoral_office.md)
 
 </details>
 
@@ -34,31 +34,31 @@
   - [§7](#7-the-bodies-this-constitution-creates);
 - Hạ nguồn: Mỗi chương, văn bản phụ hoặc văn bản triển khai được chỉ định gọi một cơ quan là độc lập bằng cách dẫn §3.
 - Tiểu mục:
-  - [Văn phòng Bầu cử](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office).
-  - [Văn phòng Chính sách Công](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do).
-  - [Văn phòng Quản hộ Công](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
-  - [Văn phòng Thông tin Công](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
-  - [Văn phòng Rủi ro Công](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
-  - [Văn phòng An toàn Công](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
-  - [Văn phòng Kiểm toán Công](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
-  - [Văn phòng Thuế Công](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
-  - [Văn phòng Công khai Công](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
-  - [Văn phòng Đánh giá Nghiên cứu Công](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
-  - [Văn phòng Sáng tạo và Phát minh Công](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office).
-  - [Văn phòng Khắc phục và Phục hồi Công](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office).
-  - [Văn phòng Hỗ trợ Dự phòng Công](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office).
-  - [Văn phòng Bồi thường Công](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
-  - [Văn phòng Lãnh sự và Điều ước Công](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office).
-  - [Văn phòng Hạ tầng Công](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
-  - [Văn phòng Sinh thái Công](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
-  - [Văn phòng Hợp đồng Công](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
-  - [Văn phòng Tiêu chuẩn Công](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
-  - [Văn phòng Đánh giá Nguyên nhân Gốc Công](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office).
-  - [Văn phòng Dự trữ Công](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office).
-  - [Văn phòng Giáo dục Công](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office).
-  - [Văn phòng Rà soát Quyền lực Ngoại lệ](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
-  - [Văn phòng Tình báo Công](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office).
-  - [Văn phòng Y tế Công cộng](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office).
+  - [Tiểu lõi 7-A — Văn phòng Bầu cử](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office).
+  - [Tiểu lõi 7-B — Văn phòng Chính sách Công](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do).
+  - [Tiểu lõi 7-C — Văn phòng Quản hộ Công](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
+  - [Tiểu lõi 7-D — Văn phòng Thông tin Công](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
+  - [Tiểu lõi 7-E — Văn phòng Rủi ro Công](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
+  - [Tiểu lõi 7-F — Văn phòng An toàn Công](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
+  - [Tiểu lõi 7-G — Văn phòng Kiểm toán Công](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+  - [Tiểu lõi 7-H — Văn phòng Thuế Công](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
+  - [Tiểu lõi 7-I — Văn phòng Công khai Công](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
+  - [Tiểu lõi 7-J — Văn phòng Đánh giá Nghiên cứu Công](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
+  - [Tiểu lõi 7-K — Văn phòng Sáng tạo và Phát minh Công](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office).
+  - [Tiểu lõi 7-L — Văn phòng Khắc phục và Phục hồi Công](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office).
+  - [Tiểu lõi 7-M — Văn phòng Hỗ trợ Dự phòng Công](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office).
+  - [Tiểu lõi 7-N — Văn phòng Bồi thường Công](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
+  - [Tiểu lõi 7-O — Văn phòng Lãnh sự và Điều ước Công](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office).
+  - [Tiểu lõi 7-P — Văn phòng Hạ tầng Công](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
+  - [Tiểu lõi 7-Q — Văn phòng Sinh thái Công](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
+  - [Tiểu lõi 7-R — Văn phòng Hợp đồng Công](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+  - [Tiểu lõi 7-S — Văn phòng Tiêu chuẩn Công](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
+  - [Tiểu lõi 7-T — Văn phòng Đánh giá Nguyên nhân Gốc Công](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office).
+  - [Tiểu lõi 7-U — Văn phòng Dự trữ Công](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office).
+  - [Tiểu lõi 7-V — Văn phòng Giáo dục Công](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office).
+  - [Tiểu lõi 7-W — Văn phòng Rà soát Quyền lực Ngoại lệ](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
+  - [Tiểu lõi 7-X — Văn phòng Tình báo Công](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office).
+  - [Tiểu lõi 7-Y — Văn phòng Y tế Công cộng](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office).
 </details>
 
 <br>

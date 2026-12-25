@@ -14,10 +14,10 @@
 **بنیاد:**
 
 - دیباچہ:
-  - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad):
+  - [آئینی چار عناصر](core_00.000_preamble.md#constitutional-tetrad) — اس باب کے زیر بحث عناصر:
     - [جوابدہی](definitions/apex_accountability_leg.md#accountability): آزاد ادارے کے اہلکار عہدے کے استعمال کے جواب دہ ہیں;
     - [نگرانی](definitions/apex_oversight_leg.md#oversight): دباؤ سے آزاد ادارے طاقت والوں کی جانچ کر سکتے ہیں;
-  - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims):
+  - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) — وہ دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [شگفتگی](core_00.000_preamble.md#flourishing): حساس ہستیوں کو معتبر سچے نتائج اور مستحکم رقم ملتی ہے;
     - [تسلسل](core_00.000_preamble.md#continuity): اقتدار کی تبدیلی پر آزادی عوامی کام جاری رکھتی ہے;
 - دوسرے باب کے اصول:
@@ -26,7 +26,7 @@
   - [§19 ترغیبات کی ہم آہنگی اور نظام پر قبضہ](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 عدم ہم آہنگی کی شناخت](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - چوتھے باب کی دفعات:
-  - [دفعہ XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [دفعہ XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [دفعہ XVI-C مالی سالمیت](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [آرٹیکل XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*قبضہ روکنے کا ڈھانچہ*);
+  - [آرٹیکل XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*مفادات کا ٹکراؤ، تحائف اور فوائد*);
+  - [آرٹیکل XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*مالی اعانت کی دیانت*);
+  - [آرٹیکل XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*حسابرسی، شفافیت اور آزاد تصدیق*);

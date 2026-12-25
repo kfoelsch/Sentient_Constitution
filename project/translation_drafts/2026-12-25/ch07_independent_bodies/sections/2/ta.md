@@ -14,10 +14,10 @@
 **அடிப்படை:**
 
 - முன்னுரை:
-  - [அரசியலமைப்பு நான்மம்](core_00.000_preamble.md#constitutional-tetrad):
+  - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad) — இவ்வத்தியாயம் கையாளும் கூறுகள்:
     - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): சுயாதீன அமைப்பின் அதிகாரிகளும் பதவிப் பயன்பாட்டுக்கு பொறுப்பேற்கிறார்கள்;
     - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): அழுத்தமற்ற அமைப்புகள் அதிகாரமுள்ளவர்களைச் சரிபார்க்கலாம்;
-  - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims):
+  - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims) — இவ்வத்தியாயம் உதவும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உயிர்களுக்கு நம்பத்தகுந்த நேர்மையான முடிவுகளும் உறுதியான பணமும் கிடைக்கும்;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): அதிகாரம் மாறினாலும் சுதந்திரம் பொதுப் பணிகளைத் தொடரச் செய்கிறது;
 - இரண்டாம் அத்தியாயக் கொள்கைகள்:
@@ -26,7 +26,7 @@
   - [§19 ஊக்க ஒத்திசைவும் அமைப்புக் கைப்பற்றலும்](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 சீரின்மை கண்டறிதல்](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - நான்காம் அத்தியாயப் பிரிவுகள்:
-  - [கட்டுரை XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [கட்டுரை XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [பிரிவு XVI-C நிதி நேர்மை](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [உறுப்புரை XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*கைப்பற்றலைத் தடுக்கும் அமைப்பு*);
+  - [உறுப்புரை XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*நலன் முரண்பாடுகள், பரிசுகள் மற்றும் பயன்கள்*);
+  - [உறுப்புரை XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*நிதியளிப்பின் நேர்மை*);
+  - [உறுப்புரை XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*தணிக்கை, வெளிப்படைத்தன்மை மற்றும் சுயாதீனச் சரிபார்ப்பு*);

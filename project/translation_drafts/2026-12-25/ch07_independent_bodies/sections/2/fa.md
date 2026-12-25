@@ -14,10 +14,10 @@
 **مبنا:**
 
 - مقدمه:
-  - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad):
+  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) — جنبه‌های مورد توجه این فصل:
     - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): مسئولان نهاد مستقل همچنان پاسخگوی استفاده از مقام خود هستند;
     - [نظارت](definitions/apex_oversight_leg.md#oversight): نهادهای مصون از فشار می‌توانند صاحبان قدرت را بررسی کنند;
-  - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims):
+  - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) — هر دو هدفی که این فصل به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات حساس یافته‌های درست و پول سالم قابل اتکا دریافت می‌کنند;
     - [تداوم](core_00.000_preamble.md#continuity): استقلال با تغییر قدرت کارکردهای عمومی را حفظ می‌کند;
 - اصول فصل دو:
@@ -26,7 +26,7 @@
   - [§19 هم‌راستایی انگیزه‌ها و تسخیر سیستم](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 تشخیص ناسازگاری](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - مواد فصل چهار:
-  - [ماده XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [ماده XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [ماده XVI-C سلامت تأمین مالی](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [ماده XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*ساختار جلوگیری از تصرف*);
+  - [ماده XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*تعارض منافع، هدایا و مزایا*);
+  - [ماده XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*سلامت تأمین مالی*);
+  - [ماده XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*حسابرسی، شفافیت و راستی‌آزمایی مستقل*);

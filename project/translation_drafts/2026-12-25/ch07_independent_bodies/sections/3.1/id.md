@@ -7,6 +7,8 @@
 
 #### 3.1 Penamaan Badan
 
+*Singkatnya, badan dianggap independen jika Konstitusi menamainya demikian, dan kemudian harus memenuhi semua persyaratan di bawah ini.*
+
 Badan adalah Badan Independen bila Konstitusi ini atau teks pelaksanaan yang ditunjuk menamainya demikian dengan merujuk bagian ini. Teks itu menyatakan tugasnya. Syarat lebih ketat boleh ditambah, syarat standar tidak boleh dipersempit.
 
 **Syarat standar dan perbedaan penerapan:**

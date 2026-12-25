@@ -14,10 +14,10 @@
 **مؤسس في:**
 
 - الديباجة:
-  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad):
+  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) — الجوانب التي يتناولها الفصل:
     - [المساءلة](definitions/apex_accountability_leg.md#accountability): مسؤولو الهيئة المستقلة يظلون مسؤولين عن استخدام مناصبهم;
     - [الرقابة](definitions/apex_oversight_leg.md#oversight): تستطيع الهيئات التي لا تتعرض للضغط فحص أصحاب السلطة;
-  - [المقصدان الدستوريان](core_00.000_preamble.md#two-constitutional-aims):
+  - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims) — الغايتان اللتان يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): يحصل الكائنات الواعية على نتائج صادقة ومال سليم يمكن الاعتماد عليه;
     - [الاستمرارية](core_00.000_preamble.md#continuity): يحفظ الاستقلال استمرار الوظائف العامة عبر تغير السلطة;
 - مبادئ الفصل الثاني:
@@ -26,7 +26,7 @@
   - [§19 مواءمة الحوافز والاستحواذ على النظام](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 اكتشاف عدم الاتساق](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - مواد الفصل الرابع:
-  - [المادة XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [المادة XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [المادتان XVI-C سلامة التمويل](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [المادة XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*بنية منع الاستحواذ*);
+  - [المادة XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*تضارب المصالح والهدايا والمنافع*);
+  - [المادة XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*نزاهة التمويل*);
+  - [المادة XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*التدقيق والشفافية والتحقق المستقل*);

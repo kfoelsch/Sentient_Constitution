@@ -14,10 +14,10 @@
 **근거:**
 
 - 서문:
-  - [헌법 사원(四元)](core_00.000_preamble.md#constitutional-tetrad):
+  - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad) — 이 장이 다루는 요소:
     - [책임성](definitions/apex_accountability_leg.md#accountability): 독립기관 담당자도 직위 사용에 책임을 진다;
     - [감독](definitions/apex_oversight_leg.md#oversight): 압력에서 자유로운 기관은 권력자를 점검할 수 있다;
-  - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims):
+  - [두 헌법적 목적](core_00.000_preamble.md#two-constitutional-aims) — 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감각 존재는 믿을 수 있는 정직한 결과와 건전한 화폐를 얻는다;
     - [연속성](core_00.000_preamble.md#continuity): 독립은 권력 교체에도 공적 기능을 유지한다;
 - 제2장 원칙:
@@ -26,7 +26,7 @@
   - [§19 유인 정렬과 시스템 장악](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 불일치 탐지](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - 제4장 조항:
-  - [XV-A조](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [XVI-B조](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [조항 XVI-C 자금 무결성](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [제XV-A조](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*포획 방지 구조*);
+  - [제XVI-B조](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*이해충돌, 선물 및 혜택*);
+  - [제XVI-C조](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*재정 지원의 청렴성*);
+  - [제XVIII조](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*감사, 투명성 및 독립 검증*);

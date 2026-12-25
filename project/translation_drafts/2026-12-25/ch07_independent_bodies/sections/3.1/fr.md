@@ -7,6 +7,8 @@
 
 #### 3.1 Désignation d’un organisme
 
+*En termes simples, un organisme est indépendant lorsque la Constitution le nomme comme tel, et il doit alors satisfaire à toutes les exigences ci-dessous.*
+
 Un organisme est indépendant lorsque cette Constitution ou un texte de mise en œuvre désigné le nomme ainsi en citant cette section. Le texte indique ses fonctions. Il peut ajouter des exigences plus strictes et ne peut réduire les exigences standard.
 
 **Exigences standard et différences d’application:**

@@ -14,10 +14,10 @@
 **Основания:**
 
 - Преамбула:
-  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad):
+  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad) — Аспекты, рассматриваемые в этой главе:
     - [Подотчетность](definitions/apex_accountability_leg.md#accountability): Должностные лица независимого органа отвечают за использование должности;
     - [Надзор](definitions/apex_oversight_leg.md#oversight): Органы без давления могут проверять обладателей власти;
-  - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims):
+  - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims) — Обе цели, которым служит эта глава:
     - [Расцвет](core_00.000_preamble.md#flourishing): Чувствующие существа получают честные выводы и надежные деньги;
     - [Непрерывности](core_00.000_preamble.md#continuity): Независимость сохраняет публичные функции при смене власти;
 - Принципы главы Два:
@@ -26,7 +26,7 @@
   - [§19 Согласование стимулов и захват системы](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 Выявление несогласованности](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Статьи главы Четыре:
-  - [Статья XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [Статья XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [Статья XVI-C Добросовестность финансирования](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Статья XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Структура против захвата*);
+  - [Статья XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Конфликты интересов, подарки и выгоды*);
+  - [Статья XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Целостность финансирования*);
+  - [Статья XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Аудит, прозрачность и независимая проверка*);
