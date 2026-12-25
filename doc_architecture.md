@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and fifty-first move (Effort of relearning, custodian, asked in session, 2026-12-25, new text).** *It can change* in [Subcore 7-Y §9.1 The Mind and the Body](subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now says that relearning takes effort, usually in proportion to the past trauma, and that needing more time or help is not weakness. Committed.
-
 **Two thousand four hundred and fifty-second move (Recovery is not linear, custodian, asked in session, 2026-12-25, new text).** *Healing is possible* in [Subcore 7-Y §9.2 Trauma and Its Effects](subcore_07.250_public_health_office.md#92-trauma-and-its-effects) now says that recovery moves unevenly, that behavior can change before the feelings beneath it do, and that changed behavior is no ground to end care early. Committed.
 
 **Two thousand four hundred and fifty-third move (Draft Subcore 10-F, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-F sections](project/translation_drafts/2026-12-25/ch10f_standing_integration/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
@@ -1894,5 +1892,11 @@ No corpus text or audit rules changed.
 **Matching edits and cleanup:** Article XVI-A (*Offers and threats*) and Chapter Twenty §3.2.4 (*Enforcement*) now route to Subcore 4-F in place of the implementation corpora. §1 has its Purpose, Role, and Subcore scope labels, floors and Trace links are completed, the funding-log clock has a start day, and the time-window registry names the current owners. Committed.
 
 **Two thousand five hundredth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and first move (Standardize the integrity control map and integrity training in Subcore 4-F, custodian, asked in session, 2026-12-25, relocation and rule change).** The custodian asked whether the control maps and training that Subcore 4-F §3 left to CI-6.210 should be standard and sit in the subcore. They should: the trigger categories are the same for every adopter, CI-6.210 gave the map one line, and it had no training rule for §3 to point to. **Effect on rules:**
+
+- **New [Subcore 4-F §3.3](subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map):** every institution publishes an integrity control map that states the risk, safeguards, reporting route, and investigating seat for each category. It may add categories, never drop, merge, or rename them. It reviews the map on its class-based review cadence and after a verified finding shows a failed safeguard.
+- **New [Subcore 4-F §3.4](subcore_04.060_integrity_triggers_enforcement.md#34-integrity-training):** every institution trains members, panelists, officers, and staff on taking up a role, at least once in each new one-year **integrity-training interval**, and after a change that affects their work, on four set topics.
+- **What stays local:** [CI-6.210 §2](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-2-institutional-owner-files-and-named-routes) keeps the named role holders, a training log, local records, and escalation paths. The shared anti-capture control stack in CJS-3.110 §6 now says it carries out the map. Committed.
 
 **Next file:** [README.md](README.md)

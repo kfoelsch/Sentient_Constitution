@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-F**. Until 2026-12-18 it was Subcore 4-B, in `subcore_04.080_integrity_triggers_enforcement.md`. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
 >
 > **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
-> **Downstream:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md) (*disclosure audits*); [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md) (*filing and reconciliation*); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's control map, named owners, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
+> **Downstream:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md) (*disclosure audits*); [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md) (*filing and reconciliation*); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's named role holders, local records, and escalation routes); [CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
 
 </details>
 
@@ -26,7 +26,7 @@
 
 <br>
 
-*In plain terms: this file names the kinds of corruption and capture every institution must watch for, says what happens when one is reported (who investigates, what fair process it gets, what may be done before anything is proven, and what can follow), and says when it becomes a misconduct case. It also keeps the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures, outside reviews, and disclosure audits go. These are the same for every adopter.*
+*In plain terms: this file names the kinds of corruption and capture every institution must watch for, sets the control map and training each one keeps, says what happens when one is reported (who investigates, what fair process it gets, what may be done before anything is proven, and what can follow), and says when it becomes a misconduct case. It also keeps the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures, outside reviews, and disclosure audits go. These are the same for every adopter.*
 
 **Purpose:** **Subcore 4-F** makes corruption, capture, and hidden influence recognized, investigated, and answered for in the same way everywhere.
 
@@ -34,6 +34,7 @@ Subcore 4-F is the constitutional owner of:
 
 - **Triggers and what follows:**
   - the **integrity trigger categories** every institution uses, each with the floor it carries;
+  - the **integrity control map** and **integrity training** every institution keeps, in one standard form;
   - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
   - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
 - **Gifts, funding, recusal, and audits:**
@@ -41,7 +42,7 @@ Subcore 4-F is the constitutional owner of:
   - the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
   - the **disclosure audits** that verify [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures.
 
-**Role:** **Subcore 4-F** carries out the integrity floors of [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). Each institution's control map, named owners, and escalation routes stay in the institutions corpus. Standing Records, measurement, Question 3 consequences, and the separate misconduct designation keep their own owners; this file only routes to them.
+**Role:** **Subcore 4-F** carries out the integrity floors of [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). Each institution's named role holders, local records, and escalation routes stay in the institutions corpus. Standing Records, measurement, Question 3 consequences, and the separate misconduct designation keep their own owners; this file only routes to them.
 
 **Subcore scope:** Every [covered body](definitions/governance_architecture.md#defa-s41-covered-body), its members, panelists, officers, and staff; those who fund it or seek to influence it; and any other body or matter where this Constitution names an act as an integrity trigger.
 
@@ -97,6 +98,13 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 
 </details>
 
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
+- [Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)
+
+</details>
 <br>
 
 *In plain terms: institutions use a common set of trigger labels — corruption, fraud, self-dealing, capture, hidden conflicts, offers of benefit, threats, faked voices, and the rest — so training, control maps, and routing stay consistent. Each label says which rule it protects.*
@@ -106,7 +114,7 @@ An [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity
 - one of the categories below, in or around a covered body; or
 - an act that another provision of this Constitution expressly names as an integrity trigger, whatever body it concerns.
 
-Every institution uses these categories in its control maps and training under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+Every institution uses these categories, under these names, in its [integrity control map](#33-integrity-control-map) and its [integrity training](#34-integrity-training).
 
 The categories are in two groups, and each carries the floor named with it. A violation of the gift and funding rules of [§6 Gifts, Apparent Conflicts, and Funding Integrity](#6-gifts-apparent-conflicts-and-funding-integrity) is an integrity trigger in the category it fits.
 
@@ -150,6 +158,41 @@ These categories cover money, barred approaches, and influence that is hidden:
   - **Influence-contact concealment:** influence contact left unrecorded or undisclosed ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
   - **Fabricated or inauthentic voices:** a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*)); and
   - **Disclosure mismatch or pattern:** a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)).
+
+<a id="33-integrity-control-map"></a>
+
+#### 3.3 Integrity Control Map
+
+*In plain terms: every institution keeps one public list that shows, for each kind of corruption or capture that could happen there, what guards against it, who is responsible, and where a report goes.*
+
+Every institution, including every covered body, keeps and publishes an **integrity control map**. For each trigger category of §3.1 (*Inside a Body*) and §3.2 (*Influence on a Body*), it states:
+
+- **Risk:** the activities where the category could occur, such as approvals, procurement, payments, licensing, investigations, or audits, or the reason it could not occur there;
+- **Safeguards:** what prevents or detects it, and the role that answers for each safeguard, never the role the safeguard checks;
+- **Reporting:** how anyone can report it, with the protections of [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); and
+- **Investigation:** the integrity seat that investigates under [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off), and where the matter goes when that seat is not independent.
+
+These rules apply to every map:
+
+- **One set of categories:** an institution may add categories. It may not drop, merge, or rename the ones in this section.
+- **Kept current:** the map is reviewed on the institution's class-based [Chapter Seventeen §5 review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence), and corrected whenever a verified finding shows that a safeguard failed or was missing.
+- **What may be withheld:** only details that would expose a reporter or show how to get around a safeguard. The map says that something was withheld, and auditors and Integrity Forums see it in full.
+- **Scale:** the detail scales with [material stake](core_00.000_preamble.md#material-stake). A small institution's map may be a single page.
+
+<a id="34-integrity-training"></a>
+
+#### 3.4 Integrity Training
+
+*In plain terms: everyone who works in an institution learns the same warning signs, how to report them safely, and what to do about their own conflicts and gifts.*
+
+Every institution trains its members, panelists, officers, and staff when they take up their role, again at least once in each one-year **integrity-training interval**, and whenever the categories or its integrity control map change in a way that affects their work. The training covers:
+
+- **The categories:** each trigger category, with examples from the institution's own work;
+- **Their own duties:** disclosure, recusal, gifts, later roles, and influence contact, including the rules of [§6 Gifts, Apparent Conflicts, and Funding Integrity](#6-gifts-apparent-conflicts-and-funding-integrity);
+- **Reporting:** how to report a trigger, and how reporters are protected; and
+- **Fairness:** a trigger is not a finding, and those accused keep the process floors of [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off).
+
+Its depth scales with the role and with material stake. Missing or poor training is the institution's failure. It does not excuse a violation, and it is never a reason to refuse a report.
 
 <a id="4-what-a-trigger-sets-off"></a>
 

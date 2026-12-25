@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T22:04:54+00:00",
+  "generated_at": "2026-12-25T22:14:01+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1261,19 +1261,21 @@
       ]
     },
     "subcore_04.060_integrity_triggers_enforcement.md": {
-      "total_lines": 401,
+      "total_lines": 444,
       "sections": [
-        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":401,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":47,"anchor":null},
-        {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":48,"line_end":87,"anchor":null},
-        {"header":"3. Integrity Trigger Categories","level":3,"line_start":88,"line_end":155,"anchor":"#3-integrity-trigger-categories"},
-        {"header":"3.1 Inside a Body","level":4,"line_start":115,"line_end":134,"anchor":"#31-inside-a-body"},
-        {"header":"3.2 Influence on a Body","level":4,"line_start":135,"line_end":155,"anchor":"#32-influence-on-a-body"},
-        {"header":"4. What a Trigger Sets Off","level":3,"line_start":156,"line_end":225,"anchor":"#4-what-a-trigger-sets-off"},
-        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":226,"line_end":267,"anchor":"#5-when-a-trigger-becomes-misconduct"},
-        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":268,"line_end":324,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":325,"line_end":359,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":360,"line_end":401,"anchor":"#8-disclosure-audits"}
+        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":444,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":48,"anchor":null},
+        {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":49,"line_end":88,"anchor":null},
+        {"header":"3. Integrity Trigger Categories","level":3,"line_start":89,"line_end":198,"anchor":"#3-integrity-trigger-categories"},
+        {"header":"3.1 Inside a Body","level":4,"line_start":123,"line_end":142,"anchor":"#31-inside-a-body"},
+        {"header":"3.2 Influence on a Body","level":4,"line_start":143,"line_end":163,"anchor":"#32-influence-on-a-body"},
+        {"header":"3.3 Integrity Control Map","level":4,"line_start":164,"line_end":183,"anchor":"#33-integrity-control-map"},
+        {"header":"3.4 Integrity Training","level":4,"line_start":184,"line_end":198,"anchor":"#34-integrity-training"},
+        {"header":"4. What a Trigger Sets Off","level":3,"line_start":199,"line_end":268,"anchor":"#4-what-a-trigger-sets-off"},
+        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":269,"line_end":310,"anchor":"#5-when-a-trigger-becomes-misconduct"},
+        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":311,"line_end":367,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":368,"line_end":402,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":403,"line_end":444,"anchor":"#8-disclosure-audits"}
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
@@ -4377,13 +4379,13 @@
       ]
     },
     "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md": {
-      "total_lines": 137,
+      "total_lines": 141,
       "sections": [
-        {"header":"CI-6.210: Conflict Integrity, Anti-Capture, and Anti-Corruption","level":1,"line_start":1,"line_end":137,"anchor":null},
+        {"header":"CI-6.210: Conflict Integrity, Anti-Capture, and Anti-Corruption","level":1,"line_start":1,"line_end":141,"anchor":null},
         {"header":"CI-6.210 §1: Shared Anti-Capture Floors","level":2,"line_start":77,"line_end":89,"anchor":null},
-        {"header":"CI-6.210 §2: Institutional Owner Files and Named Routes","level":2,"line_start":90,"line_end":120,"anchor":null},
-        {"header":"CI-6.210 §3: Integrity Trigger Taxonomy and Cross-Layer Routing (Control Package)","level":2,"line_start":121,"line_end":126,"anchor":null},
-        {"header":"CI-6.210 §4: Gifts, Apparent Conflicts, and Funding Integrity","level":2,"line_start":127,"line_end":137,"anchor":null}
+        {"header":"CI-6.210 §2: Institutional Owner Files and Named Routes","level":2,"line_start":90,"line_end":124,"anchor":null},
+        {"header":"CI-6.210 §3: Integrity Trigger Taxonomy and Cross-Layer Routing (Control Package)","level":2,"line_start":125,"line_end":130,"anchor":null},
+        {"header":"CI-6.210 §4: Gifts, Apparent Conflicts, and Funding Integrity","level":2,"line_start":131,"line_end":141,"anchor":null}
       ]
     },
     "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md": {

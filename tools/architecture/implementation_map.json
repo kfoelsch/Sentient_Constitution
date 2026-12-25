@@ -429,6 +429,15 @@
     },
     {
       "file": "subcore_04.060_integrity_triggers_enforcement.md",
+      "heading": "3. Integrity Trigger Categories",
+      "owners": [
+        "CI-6.210",
+        "CJS-3.110 §6"
+      ],
+      "why": "Named role holders and local records for the integrity control map and training are kept in the institutions files; the shared anti-capture control stack is in the joint implementation files."
+    },
+    {
+      "file": "subcore_04.060_integrity_triggers_enforcement.md",
       "heading": "4. What a Trigger Sets Off",
       "owners": [
         "CI-6.210",

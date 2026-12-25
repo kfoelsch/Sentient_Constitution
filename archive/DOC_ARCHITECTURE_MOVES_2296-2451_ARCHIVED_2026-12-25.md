@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2450
+# Archived doc_architecture move history: moves 2296–2451
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -409,3 +409,5 @@ Committed.
 - **[Subcore 7-Y §9.5 How It Stays Safe](../subcore_07.250_public_health_office.md#95-how-it-stays-safe):** the flat promise that shared stories stay private is replaced by *Risk-aware sharing*: leaders must keep confidences but may not promise that others will, sentients learn to weigh the risk, and no one is invited to share openly before others who might punish it.
 
 Committed.
+
+**Two thousand four hundred and fifty-first move (Effort of relearning, custodian, asked in session, 2026-12-25, new text).** *It can change* in [Subcore 7-Y §9.1 The Mind and the Body](../subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now says that relearning takes effort, usually in proportion to the past trauma, and that needing more time or help is not weakness. Committed.
