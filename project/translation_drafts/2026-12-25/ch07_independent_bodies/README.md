@@ -57,7 +57,8 @@ Draft against the current source and preserve all link destinations and section 
 
 ## Coverage
 
-Current coverage: **3/44 sections fully drafted**, 0 partially drafted, 57 unreviewed locale drafts.
+Current coverage: **9/44 sections fully drafted**, 0 partially drafted, 171 unreviewed locale drafts.
+
 
 
 See [coverage.json](coverage.json) for source pins, locale status and draft hashes. Drafts require independent fluent review. Any omitted material is recorded in the relevant section status.
