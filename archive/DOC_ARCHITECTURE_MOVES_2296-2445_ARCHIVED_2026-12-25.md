@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2444
+# Archived doc_architecture move history: moves 2296–2445
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -390,3 +390,5 @@ Committed.
 **Two thousand four hundred and forty-third move (Mental health in prevention priority, custodian, asked in session, 2026-12-25, new rule text).** [Subcore 7-Y §8.1 Prevention First](../subcore_07.250_public_health_office.md#81-prevention-first) now names preventive care for the mind beside preventive care for the body, in the office's plans and budget requests. It also states that education is preventive care and puts it on the preventive services list, so it is free under §8.2 (*Removing Barriers*). Committed.
 
 **Two thousand four hundred and forty-fourth move (Schools, colleges, and universities named, custodian, asked in session, 2026-12-25, wording only).** [Subcore 7-Y §8.2 Removing Barriers](../subcore_07.250_public_health_office.md#82-removing-barriers) and §8.5 (*Mental Health Education*) now name schools, colleges, and universities among the places of learning they reach. Committed.
+
+**Two thousand four hundred and forty-fifth move (Shared rules for body and mind, custodian, asked in session, 2026-12-25, scope stated).** [Subcore 7-Y §8 Preventive Care and Mental Health](../subcore_07.250_public_health_office.md#8-preventive-care-and-mental-health) now says that §§8.1 to 8.3 apply in full to physical and mental health, and that §§8.4 and 8.5 add what mental health needs beyond that. Community programs (§8.3) list areas for the body and for the mind, and community health workers are trained to notice both. Committed.
