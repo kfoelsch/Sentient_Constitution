@@ -127,6 +127,13 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IX-C: Truthful Publication and High-Impact Publication Limits](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) | 19/19 | drafted_unreviewed |
 | [Article X-D: Inclusion and Exclusion Challenge Rights](core_04.010_rights_part_b.md#article-x-d-inclusion-and-exclusion-challenge-rights) | 19/19 | drafted_unreviewed |
 | [Article XXIX-B: Restriction Floors](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) | 19/19 | drafted_unreviewed |
+| [Article VIII-A: Family and Care Relationships](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) | 19/19 | drafted_unreviewed |
+| [Article VIII-G: Non-Separation](core_04.010_rights_part_b.md#article-viii-g-non-separation) | 19/19 | drafted_unreviewed |
+| [Article IX-A: Self-Ownership of Likeness and Reputation](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) | 19/19 | drafted_unreviewed |
+| [Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) | 19/19 | drafted_unreviewed |
+| [Article XXV-B: Refuge from Non-Compliance](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) | 19/19 | drafted_unreviewed |
+| [Article XXVIII-A: Standing Distinction](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) | 19/19 | drafted_unreviewed |
+| [Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -134,13 +141,10 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | --- | ---: | --- |
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
 | [Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) | 0/19 | needs_comparison |
-| [Article VIII-A: Family and Care Relationships](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) | 0/19 | needs_comparison |
 | [Article VIII-C: Creating New Sentients](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) | 0/19 | needs_comparison |
 | [Article VIII-D: Large-Scale Creation](core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) | 0/19 | needs_comparison |
 | [Article VIII-E: Derived Sentients and the Parent-System Relationship](core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) | 0/19 | needs_comparison |
 | [Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability](core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) | 0/19 | needs_comparison |
-| [Article VIII-G: Non-Separation](core_04.010_rights_part_b.md#article-viii-g-non-separation) | 0/19 | needs_comparison |
-| [Article IX-A: Self-Ownership of Likeness and Reputation](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) | 0/19 | needs_comparison |
 | [Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) | 0/19 | needs_comparison |
 | [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
@@ -165,10 +169,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) | 0/19 | needs_comparison |
 | [Article XX: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) | 0/19 | needs_comparison |
 | [Article XXIII: Innovation, Experimentation, and Creative Freedom](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom) | 0/19 | needs_comparison |
-| [Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) | 0/19 | needs_comparison |
 | [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) | 0/19 | needs_comparison |
 | [Article XXV: Movement, Migration, Refuge, and Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) | 0/19 | needs_comparison |
-| [Article XXV-B: Refuge from Non-Compliance](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) | 0/19 | needs_comparison |
 | [Article XXV-F: Limitation, Custody, and Emergency Discipline](core_04.040_rights_part_e.md#article-xxv-f-limitation-custody-and-emergency-discipline) | 0/19 | needs_comparison |
 | [Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) | 0/19 | needs_comparison |
 | [Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits](core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) | 0/19 | needs_comparison |
@@ -182,14 +184,12 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 0/19 | needs_comparison |
 | [Article XXVII-E: Safeguards on Covert Measures](core_04.040_rights_part_e.md#article-xxvii-e-safeguards-on-covert-measures) | 0/19 | needs_comparison |
 | [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) | 0/19 | needs_comparison |
-| [Article XXVIII-A: Standing Distinction](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) | 0/19 | needs_comparison |
 | [Article XXVIII-B: Contestability and Proportional Restriction Limits](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) | 0/19 | needs_comparison |
 | [Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) | 0/19 | needs_comparison |
 | [Article XXVIII-F: Violations and Standing Locks](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) | 0/19 | needs_comparison |
 | [Article XXVIII-G: Voting and Special Locks](core_04.050_rights_part_f.md#article-xxviii-g-voting-and-special-locks) | 0/19 | needs_comparison |
 | [Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment](core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) | 0/19 | needs_comparison |
 | [Article XXIX-E: Suspension](core_04.050_rights_part_f.md#article-xxix-e-suspension) | 0/19 | needs_comparison |
-| [Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
 

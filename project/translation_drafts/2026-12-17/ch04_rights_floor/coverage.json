@@ -8979,32 +8979,108 @@
       "source_anchor": "#article-viii-a-family-and-care-relationships",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/ar.md",
+          "draft_sha256": "608d3e145493e264794d7978c39bd4a83194e5935481820d5855cf8bc1eb6d5a"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/bn.md",
+          "draft_sha256": "f51b0491b5c5aee28a96a9d701be223a88f16849bb066012ed38756d54598840"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/es.md",
+          "draft_sha256": "a9b5302cb05b97d8c991c0df9bcc2e3b2bd53fb5af565bfd6b4bfcbe8c5255ce"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/fa.md",
+          "draft_sha256": "07017c9f46d617bbe4e8130b95e43c8e1656372fabafd526aa80f31fe737b51e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/fr.md",
+          "draft_sha256": "5fc305a7b8e6fdace0d5b273af197e8c89724138f89f629e11d9b4c8e635bd1d"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/hi.md",
+          "draft_sha256": "d851f304c339702c3fe546cd35c1944d9e733c73ede49645101856cfc2bc2884"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/id.md",
+          "draft_sha256": "ef03d1d04cce0680fd1692f785484af770a5d3ee15d49505137df125ab7b9d29"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/ja.md",
+          "draft_sha256": "e35fcbf59387fff2f2f7b1d7afa15d408e3f3f28750431fc8f95525de1f1f053"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/ko.md",
+          "draft_sha256": "2bafb1fb73df8409ce2aaf3a807d66e5ccc8b770f2b156e8931d9af9cc09986f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/mr.md",
+          "draft_sha256": "94fa9483573155d92410a10efaf0eeb4dd7d4d4c418f1bb6b97ff01985153de3"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/pt.md",
+          "draft_sha256": "08c3808254a26150e10b577e2611e24d6c807e5bce3c5e2a2d37999fa8ab8238"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/ru.md",
+          "draft_sha256": "ee3989c9c0fb9d0ce01c96552715dbf4b73eea1edada44d6c758843963546bc8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/ta.md",
+          "draft_sha256": "2189898ca8f586ad0499e9390e260b2062f05299061eefa754fcf2ec341f9dd2"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/te.md",
+          "draft_sha256": "a98b5708a583a311ec213f75261b5455050d300e96fc1bff1ff3a0b16fb9c8f5"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/th.md",
+          "draft_sha256": "0401588cc85546348528af5ac1ea80f26909fd4875a795ac7ee523c045e8ea91"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/tr.md",
+          "draft_sha256": "bd620be47e0e7eeea198d0b9b9d4e11eff962b9129de20e056a89ed551d028cc"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/ur.md",
+          "draft_sha256": "2346fe0092dd542520284c618d783d48c1875192a4892377245e53fb86efd90a"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/vi.md",
+          "draft_sha256": "e35675a358b6c2cb089a07ce7b22ddcd393fa8bca1631928f9d54919e6970ce6"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-a-family-and-care-relationships/zh.md",
+          "draft_sha256": "7cb751d18e26a4e6d8abbe10c4fa9398a595b01f7f9d0a193148d89ab890cf9c"
+        }
+      }
     },
     "article-viii-b-reproductive-and-lineage-autonomy": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -9253,32 +9329,108 @@
       "source_anchor": "#article-viii-g-non-separation",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/ar.md",
+          "draft_sha256": "6e86fed285a81a86d680b67c531dfed7e687a17d2cb7a02a9ae5a767a81d5c30"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/bn.md",
+          "draft_sha256": "3a3a2222eb49f2e47ced60907e05b4d87b14970360bc6f2c2f0d612d6153d06a"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/es.md",
+          "draft_sha256": "b521a8dba5f4c8d3e73b5c4160737d8348dc68f71edd25914b92227a896216fc"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/fa.md",
+          "draft_sha256": "ad5ef361f00861a56b34a624b37e40efde0d1dcbb85764dc41efd38a928ed868"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/fr.md",
+          "draft_sha256": "c7d175b35e86e3705247f8b40c3cd866a71c6aad6e48552f5ff172370a90c946"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/hi.md",
+          "draft_sha256": "741d9a484ac996a77c63d774f524328b3355e05c191ce378ca9db51dbfe80766"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/id.md",
+          "draft_sha256": "2f8d28f2390ea0c1391354ce49c8d616d5d323faa94a396e65c3bded1d6d9d9d"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/ja.md",
+          "draft_sha256": "e829a52408c8c0504b57f5145e0e683873df3c6e32b29b0b9d6acd9477e18625"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/ko.md",
+          "draft_sha256": "8f8928fe7f821d48dc48f49b16e6dc94842d6a98b9e7d0adf31fed974c529aac"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/mr.md",
+          "draft_sha256": "a1b33cfb1ca71365e2e3b073d4537d4263d99ead6eb628390d1e42ee03839628"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/pt.md",
+          "draft_sha256": "8701d5d33b27705325c0ff291c7753b8da675fe2ecf6790431df0df0a6e960ef"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/ru.md",
+          "draft_sha256": "185a3af3757bbfb175e8146e3d1e32db3fc4bb258f42aca11978d13b30b7fba8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/ta.md",
+          "draft_sha256": "9ddb22b3934fa757c7b68c207c8583e8cfbbb42dd1bc0c886bb2ff088db1d075"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/te.md",
+          "draft_sha256": "3e61b16c287cd9ac57158ec21f65f11dc5c0ebd37e1db94ed33122becc7cd5c3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/th.md",
+          "draft_sha256": "be4f491541b0c35a9ceb050c1cb9c1bdf54b5dbb062bb9066254cc0a065dc4e2"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/tr.md",
+          "draft_sha256": "6785e2160f169adfdd1a7e1b8419301df8f598182f6d31b4ef44d0421b1d73ce"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/ur.md",
+          "draft_sha256": "dba5b18958a92b25f4877c69ca09f095cb912e0741183a3e545c319654469f74"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/vi.md",
+          "draft_sha256": "e2f5651c189345f397b53380a944d5e61688ececd60f73ec6c02c8830f7aad26"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-g-non-separation/zh.md",
+          "draft_sha256": "1841964d2c3de0e628ca5cbba479f28c79d716f011ef44f224cbf3c1ba2dd9ba"
+        }
+      }
     },
     "article-ix-likeness-experiential-data-and-publication-rights": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -9395,32 +9547,108 @@
       "source_anchor": "#article-ix-a-self-ownership-of-likeness-and-reputation",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "c94fd5d27dd2f9fdce7b975f102abc132376693d62717727228e4d3e5f1fa088",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/ar.md",
+          "draft_sha256": "b3895b3800b31d4e366217e2a2ace45570af04a17d295634dd6f2d276977e63c"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/bn.md",
+          "draft_sha256": "932ce29ee0c772a1fd3a3a2ee2c8dbd4bc21d3e11732d1e7dbbc666010cd2fba"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/es.md",
+          "draft_sha256": "f22a61453cfc72b909a9c3ca52124d62d26c44990fff6feb046c49a4b409cf7b"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/fa.md",
+          "draft_sha256": "8f09078c6ebeb71c11afd134e19039b8c287632637adf5f536852531dc2d83df"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/fr.md",
+          "draft_sha256": "3fbaa231018f5e1c96607734bb6a0a15b6db12d86ff7c5a93a35bf70034f01bc"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/hi.md",
+          "draft_sha256": "cb1a946a00cdfda232ea33875870a015fac48e6937f8afbadcffb3586c09f04d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/id.md",
+          "draft_sha256": "d6f5e5db14005d86dd0e368d98646d12049942d0288f3949d170bd7f91f43fc9"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/ja.md",
+          "draft_sha256": "355cf7334de9c2e511ef0e9d3fc1ecf3fb8019014714fd3e53899afc815f478c"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/ko.md",
+          "draft_sha256": "24a41aca694b26639483cb9b38ec2537dbac05231eb90a5a6a504d1e44238a2a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/mr.md",
+          "draft_sha256": "e756f16c77050290c0e0c4181810145b9785ca6d78fdd91668da8e58eee4cfd8"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/pt.md",
+          "draft_sha256": "4e11c0c4d6bf6f89e80615e7cc48a139db30e47929fb0fa27470f4150b2d0808"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/ru.md",
+          "draft_sha256": "63f5c19d9fe4805037a3c094045938606393671cd40f3093831e27e9630ec33d"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/ta.md",
+          "draft_sha256": "51210f8991caf54ea34d711a06af0de05a4396e6fc4c68e69e613eee363a263f"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/te.md",
+          "draft_sha256": "bbf1e2e3dab55096aa6c6c6fb76d312e89cc62751b329aaf5dcef13a5d0d9910"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/th.md",
+          "draft_sha256": "695e74fef3aa35407cf412437470a17dc332a0f7b7e7bd8729031a5500a3ba60"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/tr.md",
+          "draft_sha256": "d8d958161c2ac45866981959b4e0ee49316a02606188899899bed4d6cb456f18"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/ur.md",
+          "draft_sha256": "da093b1ee01fec28aa50b9e508e0e47ab6052a8fe86889d2365a872eccddca54"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/vi.md",
+          "draft_sha256": "fa351991596ee9333ddc3c268f5675e50e63da95a022394a44a51b2989f25c2f"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-a-self-ownership-of-likeness-and-reputation/zh.md",
+          "draft_sha256": "373deb1cabb09fcb0916d495bb67c11d943ae60603e38c565ae66eb0c11112d1"
+        }
+      }
     },
     "article-ix-b-experiential-and-derived-data-rights": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -13054,32 +13282,108 @@
       "source_anchor": "#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "70b015d64654860688e1227d6061889d4a50b591d35ee3006961e04463fbe739",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/ar.md",
+          "draft_sha256": "ae2040e16cc4f99eb519af2dd8dbfdf503647a12bb570378d848f45dd0dac8d7"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/bn.md",
+          "draft_sha256": "e1d73766e59d68dd131c10238be0361519e18974eb109dd39870c4d14c4859ea"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/es.md",
+          "draft_sha256": "9686e2b917fd23fd6c94bcb86aca20b11c858fd04ce3bf7501ca895bd72dd7c5"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/fa.md",
+          "draft_sha256": "b8b9f12b25038ab504ea3025d4dc63f514053fa13aedd2604b87eabf05ce4cb1"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/fr.md",
+          "draft_sha256": "6b3ea8e6ad55d934d3bdf1e81a14d8b744f5a98172784da498d0bf10baf79405"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/hi.md",
+          "draft_sha256": "99c284124054daa8f4206779ea9bb8f91f8c9a550906e04c38f9f7b60443d21c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/id.md",
+          "draft_sha256": "d194b08d801bb7202e0c80be1fe3c41da88775e2328c134823145fc63fcebbf3"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/ja.md",
+          "draft_sha256": "ee887053316eb99e819f56e962537847fe98f1ae7ad334ee15484680504c9fdf"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/ko.md",
+          "draft_sha256": "33de0d3218ec366119c59dc586a9795f695bfb3de3b46ada3fa72d27961ab1e6"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/mr.md",
+          "draft_sha256": "6dcaf3d8162732ad39dd1ac59c78cfdeda3848afffd50280cc86174de6604521"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/pt.md",
+          "draft_sha256": "ef69a3ba7e19fc9dfcfa39e536fe2092ad2179fa3f9eedc0cbaaf4dbbedf7596"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/ru.md",
+          "draft_sha256": "5c64cc9796cfe9143b7b8450c69fa17fcefea4235441d5bf63598e86453f7bcd"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/ta.md",
+          "draft_sha256": "7bc8a70ccaa740cae21e83a442ae11828ced6e83d317c076174a546b0df8de7a"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/te.md",
+          "draft_sha256": "749ef911ba83a8ded727a7a4b62dcd4aece0b75e6e18899d0b2f587c6609c88a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/th.md",
+          "draft_sha256": "5aa852513bad7590d1359ce5b64c67c63ed3808a82e8011249edd22ae4220f27"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/tr.md",
+          "draft_sha256": "e982e83b83ac6b1dfde09f8890afef10fd9c35de7ba6b69973dc3b158126977b"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/ur.md",
+          "draft_sha256": "140a74f1ed1cbca1e7bae3dbc7ca34f0657ba4e3db43434eefaf148422ef3c95"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/vi.md",
+          "draft_sha256": "0599c01a0dc5f307042805fb128139ae70d3e850ecbd7c3ff74e051af790727e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure/zh.md",
+          "draft_sha256": "bf19c91c3ac31722d77e8ac8394cfe2fb9e2de099d8c332713decee729b65511"
+        }
+      }
     },
     "article-xxiii-e-creative-and-expressive-works": {
       "source_file": "core_04.030_rights_part_d.md",
@@ -13371,32 +13675,108 @@
       "source_anchor": "#article-xxv-b-refuge-from-non-compliance",
       "source_file_sha256": "9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65",
       "source_section_sha256": "1e057d3b133ba74691154e53ba012e2e875fc2d7c4aca5d1ec14f7fe9d0123d1",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/ar.md",
+          "draft_sha256": "66e2cf6f6a6ad154e6fd5ebbc1e64af35f286c9cdd5aed0cdab615d0a5a446d2"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/bn.md",
+          "draft_sha256": "61c5f3a038099e51b64cf8a90efdc76b94d075cdbaab2d7d2658dd9d87394e25"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/es.md",
+          "draft_sha256": "41c54b7c1b0fe7e773d584192107aba80a10f047e6573e4f27ba6f71c98f5a1c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/fa.md",
+          "draft_sha256": "d7db422d42b72dc7753eb54244f3f124811085bde0d9f021de984d79099260bd"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/fr.md",
+          "draft_sha256": "33c02caea7aab8bf60dd637dc03d0bc46b8f2c9209bb801c6dc3111037125fbc"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/hi.md",
+          "draft_sha256": "46666b5e02e6c16f4cab6d304d6e9072286b842b41cd92e85dfd454e0c605b4d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/id.md",
+          "draft_sha256": "a1ed81c5ec023263ac715e0a7c94b48fa8ff57af0b39969aec9d31e561275660"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/ja.md",
+          "draft_sha256": "e786edbcaf17a1fe58821f6c939c4e5046dc12327ee11921a7dc0ce527843592"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/ko.md",
+          "draft_sha256": "c81712cfafe43b5cfaf263af7d88715f2f1161f763dd4e4814c15855779ac75b"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/mr.md",
+          "draft_sha256": "d0e71d00bd749535ce9f43084893366d59003019d97a5020ab1ae4fafb865301"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/pt.md",
+          "draft_sha256": "29bbcaa263c2a96f6bf49aeede1f957862dc821457e4d142dea57c0dff433b20"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/ru.md",
+          "draft_sha256": "a40e70e9aa88b1d35fdbdc9e7666e497119269bd72c12f76cf2e39381551a163"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/ta.md",
+          "draft_sha256": "84370abdc0a1ed36f1331764a848a45e46b645eb0cb0d24fc2826ed503e04ab1"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/te.md",
+          "draft_sha256": "76d3b081797f4aa7a1da591e5778e8a65d5b32c9eaceca03ab456a9b8aed2ed0"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/th.md",
+          "draft_sha256": "8739c7715c09e2f2f1e4779b88a693bbcacc81c7770071dcd24e82709999d7b0"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/tr.md",
+          "draft_sha256": "7f648eccf21734f8a531c68c38426bf8b736c5d8bf0a301e105a9410e3ae95f2"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/ur.md",
+          "draft_sha256": "33ff753b6750b3b360d0a75fca843d1677ce889dc9ba0637abfe33fb7d4454df"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/vi.md",
+          "draft_sha256": "0c298185426a7b1bdb16b7fa0fff4b48a83a7afde9ed34264a99355f37c024fb"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-b-refuge-from-non-compliance/zh.md",
+          "draft_sha256": "025a191bc49b433904b7101cec2e1e1c10dbb24e2b5e1bfd7186b23fa528bdab"
+        }
+      }
     },
     "article-xxv-f-limitation-custody-and-emergency-discipline": {
       "source_file": "core_04.040_rights_part_e.md",
@@ -13833,32 +14213,108 @@
       "source_anchor": "#article-xxviii-a-standing-distinction",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "b49f97c6efbc6f0a975c648ef5eec0504000f53baa28cb0fdb6a343e1ed92e04",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/ar.md",
+          "draft_sha256": "fe41f035ca5c1f04b916198a5c986d4d91d52c73467492118d01903b80145d87"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/bn.md",
+          "draft_sha256": "61631c6c73d77f49888993b1cf33019ae3eb73edbad4549c6059b9acca9bf42e"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/es.md",
+          "draft_sha256": "c81b018de0025700345aa088aeeaf6c78a54336500bd11a8a7715ca3af107a54"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/fa.md",
+          "draft_sha256": "f3794c8216c000b8cdb42c2c3ca90aa716b246dd0fcbb2e3dcc3a321aee358c0"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/fr.md",
+          "draft_sha256": "e1a26818cbe5b08746a6ae3dcfee35dc8ce95aa687751cc60beff7e079235c9e"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/hi.md",
+          "draft_sha256": "903c4120d10fc2cb69ddc499f727ce44d1b9ff375c28e2f583deff8bc2a0dec5"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/id.md",
+          "draft_sha256": "1309bbdedc109830f815242943b64417f493631b37b877c55e83c7b557029d02"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/ja.md",
+          "draft_sha256": "f3e286aab88f70cdcd11660e0b3a9457c61af06d1bb6bb329067afab06ff1dcb"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/ko.md",
+          "draft_sha256": "eec257a8a61acaed7fea88de797860c483988218963915bd2f711b9f719d0c79"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/mr.md",
+          "draft_sha256": "e8c6d2658ffb592fdd5561851f88cf68e054acf740cb44e71c41ca7e7bc14ec2"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/pt.md",
+          "draft_sha256": "bfb46b0d995eeb949d63e1bb550132f05c5e42888d86d9302f9da8e624161337"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/ru.md",
+          "draft_sha256": "77272da0f6f335795a0f0f51d57406393311d548a24e85a3fc6315dd88c53b5a"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/ta.md",
+          "draft_sha256": "858985e1353dd348dd281d32b21ad8d9541bb0bc271398e22929e87edc72b061"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/te.md",
+          "draft_sha256": "c5a5fa5de66df6436bb70c5b8dc3ce1617e406d6c795613a52c22b37b55e0fbc"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/th.md",
+          "draft_sha256": "ee43bf6bea8182c51a339c5ba10cf559cc3b31c899403cb667c78e6bc319452d"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/tr.md",
+          "draft_sha256": "3983942f7468f5c9f65990e765c66a19db75f97b2a1229072d42bbfddc0e7338"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/ur.md",
+          "draft_sha256": "4fa56ac3e070c142c7f5d4702166fe7f235f22aab158bfc7aeafb2b9ca8d6cff"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/vi.md",
+          "draft_sha256": "3cd7f2f4321a0b244f4c7d1eecc00e9d68e7df9723627156b54a9d0d4ba5c780"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-a-standing-distinction/zh.md",
+          "draft_sha256": "670ae5608dcc029a45c112ef58d268d9e52d88d616e6f3c3a4bfa3686af9e1e4"
+        }
+      }
     },
     "article-xxviii-b-contestability-and-proportional-restriction-limits": {
       "source_file": "core_04.050_rights_part_f.md",
@@ -14609,32 +15065,108 @@
       "source_anchor": "#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
       "source_section_sha256": "dbf3464a5952f8adec153cefae796923968c630f756e32f5c9f9b33f791a7c56",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/ar.md",
+          "draft_sha256": "a6b90ac0cb75e70720c6dde8a919488786780fbad72d69c8de2c9707cf44ebf8"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/bn.md",
+          "draft_sha256": "1bc5d9c900af9ff808f98c229c7f856350adf646e4fe33a92299c731f6a35102"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/es.md",
+          "draft_sha256": "cea6c1b39a1640e4f3fae6c7c374d3ef0dd970b7ed1533b76edd614fab1b03bb"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/fa.md",
+          "draft_sha256": "2a3762c3879c30c5cde89ae9d1f408e8b56b7f2d0e9a3f4abc129499ab0a4429"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/fr.md",
+          "draft_sha256": "e50a484ce7d7ddfbffe33368dc83fb653a3af2e8769c375816452054baf89c24"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/hi.md",
+          "draft_sha256": "9794f4695e33dc24643b7afe9c6d3666c2456b171465556ce1bdb4cd15359b78"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/id.md",
+          "draft_sha256": "962cadd73f3c8b4a4614acec77a12df072720c4cf7b4803e6ddaccbcf3c9b052"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/ja.md",
+          "draft_sha256": "9b68492e303bef7ceb83ae2ae66ef7588f14463b575c62a3a8c4ec981a9c212a"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/ko.md",
+          "draft_sha256": "8abe375dbd8e3520a3825e1867b3bd5bc308110a2f147689b50f100986f91c3a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/mr.md",
+          "draft_sha256": "5e934803e2979cfa3c0951ec46e7e84bb2992c181c8025cec7829c4d3f71a263"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/pt.md",
+          "draft_sha256": "d77d4aa0ab617f8ea0ab77b21dac3ce2f5687d7c856c0e4f34d17ddf51cf84e3"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/ru.md",
+          "draft_sha256": "c23f32aa89c8905d4d206f23f6595a6358a0cbfe0b1539651727d73c6e1db62c"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/ta.md",
+          "draft_sha256": "a635104932e2eca6eec2d080bd60f8ff04c82cc0be5faf3a4de6f1574f9d631e"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/te.md",
+          "draft_sha256": "af9b5b092d874449102702a215c7435e4a4a97c8d05616877945291a50e488b1"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/th.md",
+          "draft_sha256": "220ea166dc0ff625bb922edaf44338e946a81f9e348d726332b6757afbac2809"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/tr.md",
+          "draft_sha256": "e3fd00358ca5c4cccb4195169c9de73eee9277b5ef9b76f3e1cd8c8ed31aa49d"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/ur.md",
+          "draft_sha256": "c2b60f87f21086bb0ef8f3c34387b108ff04e8770681f323b8ad55428bb50a9c"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/vi.md",
+          "draft_sha256": "78fc9e0811c0e3f089efb2cdcb2d15dbb73d9884e154a6ca683b65a9a1ee2488"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxiii-adoption-transition-governance-continuity-and-re-baselining/zh.md",
+          "draft_sha256": "d5e8c3a1e0c9b95342bfd54c12bc47cadd14a3a9d27ad70c0dfa6d16ef825a14"
+        }
+      }
     },
     "article-xxxiii-a-phased-adoption-and-rights-floor-continuity": {
       "source_file": "core_04.060_rights_part_g.md",
