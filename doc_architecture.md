@@ -1750,8 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and ninety-fifth move (Tighten Sections 2 and 3 of project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Changed "upward legibility" to "upward transparency" in Section 2 and moved the paragraph on how bad metrics prop up the existing priesthood (and how open metrics invert that dynamic) ahead of the SNAFU-to-SNAFA closing paragraphs in Section 3 of [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md), with a three-word transition ("Under today's gauges,") so "the result is SNAFU" points cleanly back to broken metrics. No rule changed.
-
 **Two thousand three hundred and ninety-sixth move (Move the small-business rule and the published domain map from Subcore 8-A to Subcore 9-A, custodian, asked in session, 2026-12-25, wording only).** The custodian asked to move both to the Institutional Alignment Certification (IAC) subcore, because both are about what organizations do, and to leave the ordinary examples in Subcore 8-A:
 
 - **Subcore 9-A:** the old Subcore 8-A §10 is now [§8](subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule) (*Small Businesses: Routine Decisions and Policy-Once Rule*), and the old §11.1 is now [§9](subcore_09.010_institution_class_evaluation_items.md#9-published-domain-map) (*Published Domain Map*), with subsections for what the map is for and which entries to publish.
@@ -1905,5 +1903,7 @@ Committed.
 **Two thousand four hundred and forty-third move (Mental health in prevention priority, custodian, asked in session, 2026-12-25, new rule text).** [Subcore 7-Y §8.1 Prevention First](subcore_07.250_public_health_office.md#81-prevention-first) now names preventive care for the mind beside preventive care for the body, in the office's plans and budget requests. It also states that education is preventive care and puts it on the preventive services list, so it is free under §8.2 (*Removing Barriers*). Committed.
 
 **Two thousand four hundred and forty-fourth move (Schools, colleges, and universities named, custodian, asked in session, 2026-12-25, wording only).** [Subcore 7-Y §8.2 Removing Barriers](subcore_07.250_public_health_office.md#82-removing-barriers) and §8.5 (*Mental Health Education*) now name schools, colleges, and universities among the places of learning they reach. Committed.
+
+**Two thousand four hundred and forty-fifth move (Shared rules for body and mind, custodian, asked in session, 2026-12-25, scope stated).** [Subcore 7-Y §8 Preventive Care and Mental Health](subcore_07.250_public_health_office.md#8-preventive-care-and-mental-health) now says that §§8.1 to 8.3 apply in full to physical and mental health, and that §§8.4 and 8.5 add what mental health needs beyond that. Community programs (§8.3) list areas for the body and for the mind, and community health workers are trained to notice both. Committed.
 
 **Next file:** [README.md](README.md)

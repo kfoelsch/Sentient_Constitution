@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T16:04:14+00:00",
+  "generated_at": "2026-12-25T16:07:24+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1915,9 +1915,9 @@
       ]
     },
     "subcore_07.250_public_health_office.md": {
-      "total_lines": 635,
+      "total_lines": 641,
       "sections": [
-        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":635,"anchor":"#subcore-7-y-public-health-office"},
+        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":641,"anchor":"#subcore-7-y-public-health-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":82,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Health Office Exists","level":3,"line_start":83,"line_end":117,"anchor":"#2-why-the-public-health-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":118,"line_end":152,"anchor":"#3-independence-and-placement"},
@@ -1943,17 +1943,17 @@
         {"header":"7.2 Prices and Purchasing","level":4,"line_start":372,"line_end":381,"anchor":"#72-prices-and-purchasing"},
         {"header":"7.3 Shortages and Supply of Last Resort","level":4,"line_start":382,"line_end":391,"anchor":"#73-shortages-and-supply-of-last-resort"},
         {"header":"7.4 Emergency Production","level":4,"line_start":392,"line_end":401,"anchor":"#74-emergency-production"},
-        {"header":"8. Preventive Care and Mental Health","level":3,"line_start":402,"line_end":493,"anchor":"#8-preventive-care-and-mental-health"},
-        {"header":"8.1 Prevention First","level":4,"line_start":419,"line_end":430,"anchor":"#81-prevention-first"},
-        {"header":"8.2 Removing Barriers","level":4,"line_start":431,"line_end":440,"anchor":"#82-removing-barriers"},
-        {"header":"8.3 Community Programs","level":4,"line_start":441,"line_end":453,"anchor":"#83-community-programs"},
-        {"header":"8.4 Mental Health","level":4,"line_start":454,"line_end":470,"anchor":"#84-mental-health"},
-        {"header":"8.5 Mental Health Education","level":4,"line_start":471,"line_end":493,"anchor":"#85-mental-health-education"},
-        {"header":"9. Public Guidance","level":3,"line_start":494,"line_end":514,"anchor":"#9-public-guidance"},
-        {"header":"10. Limits on Its Power","level":3,"line_start":515,"line_end":536,"anchor":"#10-limits-on-its-power"},
-        {"header":"11. Working with Other Bodies","level":3,"line_start":537,"line_end":567,"anchor":"#11-working-with-other-bodies"},
-        {"header":"12. Records, Audit, and Challenge","level":3,"line_start":568,"line_end":593,"anchor":"#12-records-audit-and-challenge"},
-        {"header":"13. Statistical Process Control","level":3,"line_start":594,"line_end":635,"anchor":"#13-statistical-process-control"}
+        {"header":"8. Preventive Care and Mental Health","level":3,"line_start":402,"line_end":499,"anchor":"#8-preventive-care-and-mental-health"},
+        {"header":"8.1 Prevention First","level":4,"line_start":422,"line_end":433,"anchor":"#81-prevention-first"},
+        {"header":"8.2 Removing Barriers","level":4,"line_start":434,"line_end":443,"anchor":"#82-removing-barriers"},
+        {"header":"8.3 Community Programs","level":4,"line_start":444,"line_end":459,"anchor":"#83-community-programs"},
+        {"header":"8.4 Mental Health","level":4,"line_start":460,"line_end":476,"anchor":"#84-mental-health"},
+        {"header":"8.5 Mental Health Education","level":4,"line_start":477,"line_end":499,"anchor":"#85-mental-health-education"},
+        {"header":"9. Public Guidance","level":3,"line_start":500,"line_end":520,"anchor":"#9-public-guidance"},
+        {"header":"10. Limits on Its Power","level":3,"line_start":521,"line_end":542,"anchor":"#10-limits-on-its-power"},
+        {"header":"11. Working with Other Bodies","level":3,"line_start":543,"line_end":573,"anchor":"#11-working-with-other-bodies"},
+        {"header":"12. Records, Audit, and Challenge","level":3,"line_start":574,"line_end":599,"anchor":"#12-records-audit-and-challenge"},
+        {"header":"13. Statistical Process Control","level":3,"line_start":600,"line_end":641,"anchor":"#13-statistical-process-control"}
       ]
     },
     "subcore_08.010_system_classification.md": {

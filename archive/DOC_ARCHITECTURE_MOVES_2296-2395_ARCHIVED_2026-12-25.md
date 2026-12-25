@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2394
+# Archived doc_architecture move history: moves 2296–2395
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -233,3 +233,5 @@ No rule changed.
 **Two thousand three hundred and ninety-third move (State the rule on a class finding for every class in Subcore 8-A §9.4, custodian, asked in session, 2026-12-24).** [Subcore 8-A §9.4 Operation Continues During a Challenge](../subcore_08.010_system_classification.md#94-operation-continues-during-a-challenge) said what follows only when a challenge ends in a finding of Class L. Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*) already states the rule for Class A, B, C, and L, and sets the windows at the Tier of the class found. Subcore 8-A now says the same.
 
 **Two thousand three hundred and ninety-fourth move (Add From SNAFU to SNAFA section to project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-24, project draft only).** Added Section 3 (*From SNAFU to SNAFA*) to [project/MANIFESTO_DRAFT.md](../project/MANIFESTO_DRAFT.md) on the inadequacy of GDP, unemployment, and inflation, omitted externalities (pollution, greenhouse gas emissions, and existential risks), and how honest metrics move systems toward full alignment while replacing an opaque priesthood with transparent stewardship; tightened the handoff into Section 4 and renumbered the closing section to Section 5. No rule changed.
+
+**Two thousand three hundred and ninety-fifth move (Tighten Sections 2 and 3 of project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Changed "upward legibility" to "upward transparency" in Section 2 and moved the paragraph on how bad metrics prop up the existing priesthood (and how open metrics invert that dynamic) ahead of the SNAFU-to-SNAFA closing paragraphs in Section 3 of [project/MANIFESTO_DRAFT.md](../project/MANIFESTO_DRAFT.md), with a three-word transition ("Under today's gauges,") so "the result is SNAFU" points cleanly back to broken metrics. No rule changed.

@@ -413,7 +413,10 @@ Where the steps in §7.3 (*Shortages and Supply of Last Resort*) will not end a 
 
 *In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, counts education as preventive care, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders. Everyone gets the chance to learn the signs of common mental-health conditions, and how to tell a healthy relationship or place from a harmful one.*
 
-The office puts prevention first, and treats mental health as part of health, under the five subsections below.
+The office puts prevention first, and treats mental health as part of health, under the five subsections below:
+
+- **For body and mind alike:** §8.1 (*Prevention First*), §8.2 (*Removing Barriers*), and §8.3 (*Community Programs*) apply in full to physical and mental health, and no plan, service list, or program may leave either one out; and
+- **For the mind:** §8.4 (*Mental Health*) and §8.5 (*Mental Health Education*) add what mental health needs beyond that, such as crisis help and suicide prevention.
 
 <a id="81-prevention-first"></a>
 #### 8.1 Prevention First
@@ -440,11 +443,14 @@ The office removes barriers to preventive care on these terms:
 <a id="83-community-programs"></a>
 #### 8.3 Community Programs
 
-The office deploys community health programs on these terms:
+The office deploys community health programs, for body and mind alike, on these terms:
 
+- **What programs cover:**
+  - **For the body:** areas such as nutrition, physical activity, maternal and child health, and harm reduction; and
+  - **For the mind:** areas such as recovery from trauma, support in grief, relief from isolation and heavy stress, and healthy relationships and parenting;
 - **How programs are built:**
-  - **With the community:** it designs each program with the community it serves, on published evidence and local need, in areas such as nutrition, physical activity, mental health, maternal and child health, and harm reduction;
-  - **Community health workers:** it funds providers and community associations to employ community health workers drawn from the communities they serve;
+  - **With the community:** it designs each program with the community it serves, on published evidence and local need;
+  - **Community health workers:** it funds providers and community associations to employ community health workers drawn from the communities they serve, trained to notice both physical and mental-health needs;
   - **Delivered through others:** programs run through providers, places of learning, and community associations, so the office stays out of giving care itself;
 - **How programs answer for results:**
   - **Measured:** each program has published goals and results, and the office changes or ends any program that its evidence shows is not working; and
