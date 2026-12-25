@@ -22,6 +22,8 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
+Chapter Thirteen final effect restoration and enforcement is partially drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md).
+
 ## Chapter Eleven current-source pass (2026-12-25)
 
 The [overview](2026-12-25/ch11_contribution_consequences/README.md) and
