@@ -918,11 +918,18 @@ Certification must evaluate whether the system meets, in actual operation, every
   - **Being understood:** those who rely on the system, run it, and oversee it can understand it as well as its system class requires. Complexity audits under CS-4.315 (*Comprehensibility and Complexity Stewardship*) are done where they are due, and their findings are acted on.
 - **Auditing:**
   - **Internal:**
-    - **Passive, process monitoring:** each process is monitored as closely as [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) requires. Signals were investigated and fixed, and the fixes were tested. Where Subcore 2-A requires the Public Audit Office to verify the method or the figures, that verification is in evidence.
+    - **Passive, monitoring:** each process is monitored as closely as [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) requires. Signals were investigated and fixed, and the fixes were tested. Where Subcore 2-A requires the Public Audit Office to verify the method or the figures, that verification is in evidence.
     - **Active, internal audits:** the operator audited its own system as its system class requires, by staff as separate from the work as that calls for, and corrected what it found.
+  - **Internal and external monitoring:** at Class A, B, and C, both ran continuously over processes, continuity, and security. Any break was reported, explained, and closed. The monitoring kept to its limits, including privacy.
   - **External:**
-    - **Passive, Automated Constitutional Auditing:** it runs as closely as the system class requires, and what it detected was reviewed by a sentient and acted on.
+    - **Passive, Automated Constitutional Auditing:** it runs as closely as the system class requires, on data the operator did not filter, and what it detected was reviewed by a sentient and acted on.
     - **Active, independent audits:** the audits its system class calls for took place, were as independent as required, and led to correction.
+
+It also looks for evidence on attack, failure, and control:
+
+- **Security:**
+  - **Protection:** the safeguards its system class requires are in place and hold up when tested.
+  - **Attack testing and response:** the tests its system class requires took place, the weaknesses they found were fixed, and the response to any real attack was as fast as required.
 - **Failure and recovery:**
   - **Failure:** the ways the system can fail are modeled, tested, contained, and disclosed as its system class requires.
   - **Continuity:** fallback and recovery work within times that match the system class, under [Subcore 8-A §7.3 Resilience and Continuity](subcore_08.010_system_classification.md#73-resilience-and-continuity). A written plan alone does not show this.

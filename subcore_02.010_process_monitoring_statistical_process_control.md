@@ -201,6 +201,8 @@ The duties are cumulative. Each class carries every duty of the classes below it
   - **Verified figures:** the Public Audit Office verifies the method and the figures at each certification and audit.
   - **Toward six sigma:** tolerances tighten as the process improves, with the long-term aim of about 3.4 results out of tolerance per million wherever the process can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a failure under this Subcore.
 
+**Continuous in Systems of Class A, B, and C:** a System of one of these system classes gathers and charts its results continuously, as they arrive, whatever the monitoring class of the process. [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class) sets this duty, and it also covers continuity and security there. The monitoring class still decides which methods, limits, and verification apply.
+
 **Rare and catastrophic events:** control charts cannot see events that are too rare to chart. Where §3 (*Measuring a Process's Risk*) finds a realistic irreversible or catastrophic outcome, at any class from L upward:
 
 - **Precursors:** track near misses and early warning signs of that outcome, and chart them where the data support it.
