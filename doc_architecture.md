@@ -1750,19 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and thirty-fifth move (Emergency sections become top-level sections, custodian, asked in session, 2026-12-25, structure and cites only).** Every binding section about an emergency that sat below the top level of its file now has its own numbered section, and the sections after it moved down one number. No rule changed meaning.
-
-- **[Subcore 7-Y §5 Emergency Thresholds](subcore_07.250_public_health_office.md#5-emergency-thresholds):** was §4.4. It has four subsections: the thresholds, starting early, the preventive measures schedule, and certifying a crossing.
-- **[Subcore 7-A §6 Emergencies](subcore_07.010_electoral_office.md#6-emergencies):** was §5.4.
-- **[Subcore 7-B §5 Emergency Measures](subcore_07.020_public_policy_office.md#5-emergency-measures):** was §4.4, now with two subsections.
-- **[Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession):** was §7.6.
-- **[Subcore 6-A §5 Emergencies](subcore_06.010_constitutional_lanes.md#5-emergencies):** was §4.3, now with two subsections.
-- **[Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession):** were §5.1 and §5.2. Both are split into subsections, and so are §5 and §8 (*Forum Support*), which the split rule then reached.
-- **Rule added:** EMERGENCY-SECTION-01 in the rules table, with its exemptions.
-- **Also split:** 7-A §11 and 7-H §9, under SECTION-SPLIT-01. Each promoted section gained a Trace block, a plain-terms line, and an entry in its file's scope. Every cite, link, scenario, and registry row follows the new numbers.
-
-Committed.
-
 **Two thousand four hundred and thirty-sixth move (Subcore 7-Y section 5 reordered, custodian, asked in session, 2026-12-25, order only).** [Subcore 7-Y §5 Emergency Thresholds](subcore_07.250_public_health_office.md#5-emergency-thresholds) now opens with the preventive measures schedule, moved from §5.3 to §5.1. The thresholds are §5.2, certifying a crossing moved from §5.4 to §5.3, and starting early is §5.4. The section's lead now says what a threshold is before the schedule uses the word. No rule changed. Committed.
 
 **Two thousand four hundred and thirty-seventh move (Election-postponement cites follow the new Electoral Office section, 2026-12-25, cites only).** Chapter Eighteen §8 (*Emergencies*) and Subcore 6-A §6.1 (*No Lasting Power and Temporary Continuity Authority*) now cite [Subcore 7-A §6 Emergencies](subcore_07.010_electoral_office.md#6-emergencies) for the certificate that an emergency makes a fair election impossible. The rule moved there in move 2435, and both still pointed at §5. Committed.
@@ -1907,5 +1894,7 @@ No limit was dropped. Committed.
 **Two thousand four hundred and eighty-third move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and eighty-fourth move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.6 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Also corrected Hindi overview text and localized cross-reference captions in the draft batches. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and eighty-fifth move (Plain wording in the Protected Characteristics assessment, custodian, asked in session, 2026-12-25, wording only).** The primary assessment of [Def.P-S3.3 Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics) now says in plain words what intimate-signal gating looks like instead of calling it a "high-salience" risk. It also names the three tests a justification must meet, which the entry already sets, instead of "constitutionally sufficient justification". Translations unchanged.
 
 **Next file:** [README.md](README.md)

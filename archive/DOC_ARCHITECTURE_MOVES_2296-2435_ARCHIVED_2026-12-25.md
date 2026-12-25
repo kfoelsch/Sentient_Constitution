@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2434
+# Archived doc_architecture move history: moves 2296–2435
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -335,3 +335,16 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 - **What happens automatically ([Chapter Eighteen §8](../core_18.000_assemblies.md#8-emergencies)):** the preventive measures are now in two groups. The new group, for exposures that do not spread, allows an immediate warning, stopping the supply and use of the named source until it tests safe (new automatic power over a source, not a sentient), free safe supplies and shelter with help to leave by choice, and free testing and treatment, never compelled. The type's examples and tier wording match. Closing a venue still needs an act of the executive.
 
 **Two thousand four hundred and thirty-fourth move (Draft Chapter Nine Subcore 9-D, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-D sections](../project/translation_drafts/2026-12-25/ch09d_forum_process_outcomes/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and thirty-fifth move (Emergency sections become top-level sections, custodian, asked in session, 2026-12-25, structure and cites only).** Every binding section about an emergency that sat below the top level of its file now has its own numbered section, and the sections after it moved down one number. No rule changed meaning.
+
+- **[Subcore 7-Y §5 Emergency Thresholds](../subcore_07.250_public_health_office.md#5-emergency-thresholds):** was §4.4. It has four subsections: the thresholds, starting early, the preventive measures schedule, and certifying a crossing.
+- **[Subcore 7-A §6 Emergencies](../subcore_07.010_electoral_office.md#6-emergencies):** was §5.4.
+- **[Subcore 7-B §5 Emergency Measures](../subcore_07.020_public_policy_office.md#5-emergency-measures):** was §4.4, now with two subsections.
+- **[Subcore 7-H §8 Pause in an Emergency or Recession](../subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession):** was §7.6.
+- **[Subcore 6-A §5 Emergencies](../subcore_06.010_constitutional_lanes.md#5-emergencies):** was §4.3, now with two subsections.
+- **[Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](../core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession):** were §5.1 and §5.2. Both are split into subsections, and so are §5 and §8 (*Forum Support*), which the split rule then reached.
+- **Rule added:** EMERGENCY-SECTION-01 in the rules table, with its exemptions.
+- **Also split:** 7-A §11 and 7-H §9, under SECTION-SPLIT-01. Each promoted section gained a Trace block, a plain-terms line, and an entry in its file's scope. Every cite, link, scenario, and registry row follows the new numbers.
+
+Committed.
