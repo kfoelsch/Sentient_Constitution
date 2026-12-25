@@ -611,7 +611,10 @@ A system moves up when it comes to meet the test of a higher system class. No se
 
 - **Risk first:** a system whose yearly LEQU at risk reaches a higher band of the [§4.1 Risk Line](#41-risk-line) is at least that system class.
 - **Then every other test:** [§5 The System Class Tests](#5-the-system-class-tests) also lists the signs that call for a new look at a system's class. A system may move up by more than one system class at once.
-- **Hostile use counts:** adversarial and strategic dynamics that materially increase risk, impact, or dependency are assessed under [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics).
+- **Hostile use counts:**
+  - **What it covers:** adversarial use, strategic exploitation, and coordinated misuse
+  - **When it counts:** where it materially increases risk, impact, or dependency
+  - **How it is assessed:** under [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics)
 
 #### 8.2 Evaluation Depth for Each System Class
 
