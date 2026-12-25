@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and fifty-ninth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Corrected the Portuguese rendering of Constitutional Tetrad in the Chapter Ten drafts and refreshed their hashes. Added headings 6, 6.1, 6.1.1, 6.1.2, 6.1.3, 6.1.4, 6.1.5, 6.2, 6.3, 6.4, 6.5 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
-
 **Two thousand four hundred and sixtieth move (Choosing what feels least bad, custodian, asked in session, 2026-12-25, new text).** [Subcore 7-Y §9.1 The Mind and the Body](subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now teaches how deciding by what hurts least shapes choices and habits, and why honest expectations about the effort of change support recovery. Committed.
 
 **Two thousand four hundred and sixty-first move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 7, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 8, 8.1, 8.2, 8.3, 8.4, 8.5 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
@@ -1903,5 +1901,7 @@ No corpus text or audit rules changed.
 - **Backlog:** 143 older items in other files are held in the shrink-only baseline, which goes from 158 to 301 entries. Committed.
 
 **Two thousand five hundred and eighth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.4 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and ninth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.5 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

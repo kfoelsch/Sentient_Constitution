@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2458
+# Archived doc_architecture move history: moves 2296–2459
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -425,3 +425,5 @@ Committed.
 **Two thousand four hundred and fifty-seventh move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.3, 4.4, 4.5, 4.6, 4.7, 4.7.1, 4.7.2, 4.7.3, 5, 5.1, 5.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and fifty-eighth move (Mental health is no excuse for bullying, custodian, asked in session, 2026-12-25, meaning added).** [Harassment and Bullying](../definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) now covers using a sentient's mental health, real or claimed, to discredit or silence them. It is weighed in the assessment, is no excuse for a pattern, and is no ground to set a complaint aside. Honest concern stays out of scope. Subcore 7-Y §9.5 points to it. Committed.
+
+**Two thousand four hundred and fifty-ninth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Corrected the Portuguese rendering of Constitutional Tetrad in the Chapter Ten drafts and refreshed their hashes. Added headings 6, 6.1, 6.1.1, 6.1.2, 6.1.3, 6.1.4, 6.1.5, 6.2, 6.3, 6.4, 6.5 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
