@@ -12,6 +12,8 @@ asked to continue with subagents. Drafts remain unreviewed and unpublished.
 
 Chapter Eleven contribution consequences is fully drafted in [Chapter Eleven contribution consequences](2026-12-25/ch11_contribution_consequences/README.md).
 
+Subcore 11-A recency and competency clearance is partially drafted in [Subcore 11-A recency and competency clearance](2026-12-25/ch11a_recency_competency_clearance/README.md).
+
 ## Chapter Ten Subcore 10-A pass (2026-12-25)
 
 Source: `subcore_10.010_standing_record_event_types_fields_custody.md`,
