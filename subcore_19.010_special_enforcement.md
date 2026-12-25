@@ -231,7 +231,7 @@ Every step is open to notice, challenge, and review, and harm it causes is cared
 
 #### 3.4 Special Enforcement Office
 
-Each adopter must provide a **Special Enforcement Office (SEO)** to carry out or coordinate authorized asset freezes, seizures, and other high-risk enforcement steps, including those involving foreseeable violence. Adopters may share a qualified regional SEO under [Subcore 6-A §7.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#73-separation-of-enforcement-offices).
+Each adopter must provide a **Special Enforcement Office (SEO)** to carry out or coordinate authorized asset freezes, seizures, and other high-risk enforcement steps, including those involving foreseeable violence. Adopters may share a qualified regional SEO under [Subcore 6-A §8.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#83-separation-of-enforcement-offices).
 
 - **Authority:** the forum names the enforcement body for each binding order. The SEO may act only within its lawful authority and the limits of the order. The rules for immediate danger in [§3.1.3 Immediate Danger](#313-immediate-danger) still apply.
 - **Domestic cases:** the [Subcore 19-C §5.1 Domestic Enforcement Office](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office) retains responsibility. Applying special enforcement safeguards does not transfer command or give the SEO access to protection requests.

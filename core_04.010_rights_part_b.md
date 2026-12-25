@@ -475,7 +475,7 @@ This Article protects each sentient's ownership of their own body and their gene
   - **Limits on enforcement:**
     - Physical force is never used under this public-health rule to give a measure to any sentient's body.
     - An exposure limit may change where or how a sentient works or takes part. It may not take away the survival, healthcare, or work guarantees in [**Article III** (*Survival and Essential Access*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) or the education guarantees in [**Article IV** (*Right to Sentient-Centered Education*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); essentials stay reachable by another route.
-    - Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §5.1 Emergency Measures and Continuation Burden**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+    - Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §6 Emergency Measures and Continuation Burden**](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 #### Article VII-B: Self-Ownership of Mind
 <details>

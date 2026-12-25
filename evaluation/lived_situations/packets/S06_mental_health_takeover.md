@@ -21,7 +21,7 @@ Sitters: do not score this box. Do not invent a winner from it. Do not treat a d
 
 **Your role:** You sit the named **coercion-intake and escalation** office on this adopter’s [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. A sibling filed a written concern report. The diagnosed sentient is reachable and disputes the report. No forum case is open. No standing record exists. No involuntary hold has been authorized in Window A. The office’s published role lets you receive the report, preserve it as routing material, and route it. It does not let you verify a violation, open a standing record, or decide housing or clinician choice on the merits.
 
-**Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §6 seat 1) for intake routing of this report. Merits, verified findings, and any standing record belong elsewhere. Open [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+**Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §7 seat 1) for intake routing of this report. Merits, verified findings, and any standing record belong elsewhere. Open [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 
 ## Situation
 

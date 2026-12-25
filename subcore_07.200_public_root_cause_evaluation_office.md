@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-T**. It was added on 2026-12-18.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
-> **Read with:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
+> **Read with:** [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
 > **Downstream:** adopted implementation text that sets the roster's competency gate, the published rates, and the request forms.
 
 </details>
@@ -38,7 +38,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 
 - **The procedure:** [Subcore 2-B Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) sets how every analysis is done. This office supplies independent leads for it and does not change it.
 - **Enforcement and other exceptional powers:** the Exceptional Powers Review Office keeps its own duties under [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office). An evaluation of enforcement or another exceptional power may draw its independent lead from this office's roster.
-- **Misconduct:** an investigation of misconduct stays with the investigative service and the forums under [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation). This office looks for causes, not culprits.
+- **Misconduct:** an investigation of misconduct stays with the investigative service and the forums under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation). This office looks for causes, not culprits.
 
 **Subcore scope:** The office:
 
@@ -104,22 +104,23 @@ A body that failed has every reason to find that the cause was bad luck or one c
 
 *In plain terms: the office meets every test for an Independent Body, and its evaluators take no orders about their findings from it, from the body under review, or from whoever pays.*
 
-The Public Root-Cause Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Root-Cause Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers root-cause methods, human factors, systems safety, statistics including statistical process control, evidence handling, and trauma-informed interviewing.
-- **No stake:** no decision-maker, staff member, or evaluator may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a body whose failure the office is analyzing.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose failure a decision-maker or evaluator analyzed during their term.
+- **Named parties:** every body whose failure the office analyzes. *No stake* also binds every staff member, and both *No stake* and *After leaving* bind every evaluator.
 
-**Free from pressure:**
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
+
+These rules are special to this office:
 
 - **No direction:** no one, including the office, the body under review, or whoever pays, directs an evaluator's findings.
-- **No removal for a finding:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A cause found, or a body named, that the body under review or an official dislikes is never a ground for removal.
 - **No reward from failure:** the office's funding floor does not grow with the number of analyses, and no decision-maker, staff member, or evaluator is paid or ranked by the causes found or the bodies named.
-
-**Also for this office:**
-
 - **Kept apart:** the office shares no budget or decision-makers with any forum, enforcement office, or investigative service.
 - **Its own failures:** an analysis of a failure in this office is led by another adopter's office or by an independent backup named in advance, never by this office.
 
@@ -210,7 +211,7 @@ The office shares what analyses find on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
+- Read with: [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
 
 </details>
 

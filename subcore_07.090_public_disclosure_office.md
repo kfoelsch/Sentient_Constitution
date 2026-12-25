@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-I**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-> **Read with:** [Subcore 4-F Integrity Triggers and Enforcement](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement), [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+> **Read with:** [Subcore 4-F Integrity Triggers and Enforcement](subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement), [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register), and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 > **Downstream:** adopted implementation text that sets the filing forms, the register's published format, and the adopter's major-influencer thresholds.
 
 </details>
@@ -155,7 +155,7 @@ Each filing is made within the 30-day **gift-register entry window** of [Subcore
 - each gift-register entry and funding-change-log entry of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
 - each later role, employment, contract, or benefit that a member, panelist, officer, or staff member takes with an interested party within the cooling-off period of **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and each clearance given for one.
 
-**Filed by the Electoral Office:** the entries of the [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register) that concern an [interested party](definitions/governance_architecture.md#defa-s46-interested-party), under the protected-identity route that register keeps.
+**Filed by the Electoral Office:** the entries of the [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register) that concern an [interested party](definitions/governance_architecture.md#defa-s46-interested-party), under the protected-identity route that register keeps.
 
 **Declared by interested parties:** An interested party declares each material influence contact it makes, the matter and body it concerns, and, for each gift-aggregation period, what it spent and how many sentients and systems it used to influence covered bodies. This duty applies where the interested party:
 
@@ -185,7 +185,7 @@ An adopter may set lower thresholds, and never higher ones. An institution below
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register).
+- Read with: [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register).
 
 </details>
 
@@ -200,7 +200,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
   - **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
 - **What it shows, and when:**
   - **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-  - **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
+  - **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
   - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
 
 <a id="6-reconciliation-and-pattern-flags"></a>

@@ -156,7 +156,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties); and
   - [Chapter Two §12](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (when two constitutional duties pull apart, the steps for deciding which gives way, and how far).
 
-**Under pressure, in every process:** [Chapter Six §8](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (an emergency changes the order of steps, not who owns each seat), and [Chapter Two §16.5](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (refuse, document, and escalate an unconstitutional order). Emergency measures keep the outer bounds of [Chapter Seventeen §5.1](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+**Under pressure, in every process:** [Chapter Six §8](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (an emergency changes the order of steps, not who owns each seat), and [Chapter Two §16.5](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (refuse, document, and escalate an unconstitutional order). Emergency measures keep the outer bounds of [Chapter Seventeen §6](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 ## Part 2. By institution
 

@@ -246,7 +246,7 @@ Any proposed amendment that materially affects Chapter Four Rights Floors, adjud
 
 - Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) heightened review gate.
 - Downstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 publication elements; [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) traceability of definitions to results referenced in operative text.
-- Read with: [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression compatibility as required justification content; [Subcore 7-B §4.7 Proposed Amendments](subcore_07.020_public_policy_office.md#47-proposed-amendments) independent evaluation of a proposed amendment by the **Public Policy Office**.
+- Read with: [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression compatibility as required justification content; [Subcore 7-B §4.6 Proposed Amendments](subcore_07.020_public_policy_office.md#46-proposed-amendments) independent evaluation of a proposed amendment by the **Public Policy Office**.
 </details>
 
 <br>
@@ -257,7 +257,7 @@ Proposed amendments must provide publicly auditable justification, including exp
 
 The proposer's claims are tested independently, not taken on trust:
 
-- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1 The Materiality Threshold](subcore_07.020_public_policy_office.md#41-the-materiality-threshold), or whose evaluation is asked for under Subcore 7-B §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Subcore 7-B §4.7 Proposed Amendments](subcore_07.020_public_policy_office.md#47-proposed-amendments) before the adoption decision. The proposer's justification serves as the sponsor's impact statement under Subcore 7-B §5.2 (*The Sponsor's Impact Statement*).
+- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1 The Materiality Threshold](subcore_07.020_public_policy_office.md#41-the-materiality-threshold), or whose evaluation is asked for under Subcore 7-B §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Subcore 7-B §4.6 Proposed Amendments](subcore_07.020_public_policy_office.md#46-proposed-amendments) before the adoption decision. The proposer's justification serves as the sponsor's impact statement under Subcore 7-B §6.2 (*The Sponsor's Impact Statement*).
 - **Part of the publication record:** the evaluation, the office's rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity).
 - **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty-One** or this chapter.
 

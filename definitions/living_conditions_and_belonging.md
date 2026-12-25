@@ -580,7 +580,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
   - **Secondary failure:** exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
   - **Tertiary failure:**
     - durable restriction under generalized "border-security" or "capacity" framings that do not satisfy the ordinary limitations tests;
-    - emergency-measure framings that do not satisfy **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) discipline;
+    - emergency-measure framings that do not satisfy **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) discipline;
     - fabricating or mislabeling exclusion as anti-constitutional conduct, constitutional hostility, or contempt or repudiation when those reasons are not actually present; or
     - exclusion decisions that fail [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) or leave a sentient with zero recognizing regime in violation of [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness).
 

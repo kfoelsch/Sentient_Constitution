@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 7-U is the constitutional owner of the **custody of every Independent Body's reserve**, the **receipt and tracking of reserve contributions**, and the **release of reserve funds by rule**.
+Subcore 7-U is the constitutional owner of the **custody of every Independent Body's reserve** and of each tier's **emergency response reserve**, the **receipt and tracking of reserve contributions**, and the **release of reserve funds by rule**.
 
 ---
 
@@ -44,7 +44,8 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 
 - **Its work:**
   - holds each body's reserves in its own account within one pool (§4 *Holding the Reserves*);
-  - receives and tracks each scheduled contribution (§5 *Receiving Contributions*); and
+  - holds each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), on the same terms as a body's reserve, with the tier in the place of the body;
+  - receives and tracks each scheduled contribution, and watches whether each tier's emergency money is ready (§5 *Receiving Contributions*); and
   - releases reserve funds to a body by rule (§6 *Releasing Funds*);
 - **Its bounds:**
   - works within firm limits on its power (§7 *Limits on Its Power*);
@@ -109,18 +110,16 @@ The Public Reserve Office is an Independent Body and meets [Chapter Seven §3 Wh
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for custody of money:
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers custody of public funds, investment risk, accounting, payment systems, and statistics including statistical process control.
-- **No stake:** no decision-maker or staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any issuer, bank, manager, or other firm whose assets or services the office uses.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every firm the office dealt with during a decision-maker's term.
+- **Named parties:** every issuer, bank, manager, and other firm whose assets or services the office uses. *No stake* also binds every staff member.
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no one about how it invests or releases funds:
+These rules are special to this office:
 
-- **No direction:** no one, including the governing authority or any body whose reserve the office holds, directs how the office invests or whether it releases funds the rules allow.
 - **No pay tied to returns:** no decision-maker or staff member is paid or ranked by investment returns, so that no one gains from taking risk with the reserves.
 - **Costs kept apart:** the office's own costs are paid from its own funding floor, never charged against the reserves it holds.
 - **Kept apart:** the office shares no budget, accounts, or decision-makers with the Public Tax Office, the governing authority's treasury, or any body whose reserve it holds.
@@ -182,7 +181,12 @@ The pool is invested for safety, not for gain:
 
 <br>
 
-*In plain terms: the office watches every monthly payment into every reserve, says at once in public when one is missed or short, and tells the Public Tax Office when an account reaches its target, so that no more is collected for it.*
+*In plain terms: the office watches every monthly payment into every reserve, says at once in public when one is missed or short, and tells the Public Tax Office when an account reaches its target, so that no more is collected for it. It also warns early when a community's emergency money is running low.*
+
+The office tracks contributions, and watches whether each tier's emergency money is ready, under the two subsections below.
+
+<a id="51-tracking-contributions"></a>
+#### 5.1 Tracking Contributions
 
 The office tracks each contribution on these terms:
 
@@ -190,6 +194,16 @@ The office tracks each contribution on these terms:
 - **Missed or short:** where a scheduled contribution does not arrive in full by its due date, the office publishes the shortfall at once and notifies the body, the Public Tax Office, and the Public Audit Office. The shortfall is a missed window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
 - **No lump sums in place of months:** a later lump sum is credited, but the office still reports the months it replaced as missed; and
 - **At target:** it tells the Public Tax Office at once when an account reaches its target, so that scheduled contributions stop, and when a draw or a rise in the floor puts it back below target, so that they resume.
+
+<a id="52-watching-emergency-funding"></a>
+#### 5.2 Watching Emergency Funding
+
+The office watches whether each tier could pay for an emergency today, on these terms:
+
+- **Years covered:** it publishes, and keeps current, how long each emergency response reserve would last at the tier's expected response costs, beside the emergency reserve minimum of [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding);
+- **Early warning:** when a reserve is below its minimum, or is on course to fall below it, the office publishes a warning at once and notifies the tier's assembly, the Public Tax Office, the Public Audit Office, and the Public Risk Office;
+- **Payment tested:** it tests in each [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) that it can pay a draw on the day it is asked, publishes the result, and fixes what fails; and
+- **Money only:** it does not judge a tier's plans, stocks, or staff, so that the office holding the money never gains a lever over how the money is used.
 
 <a id="6-releasing-funds"></a>
 ### 6. Releasing Funds
@@ -211,7 +225,8 @@ The office releases reserve funds on these terms:
 - **What it checks:** on a body's request, the office checks only that:
   - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
-- **How fast:** it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A surge draw is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
+- **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
+- **How fast:** for every other draw, it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A surge draw is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
 - **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the body's decisions or work.
 - **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §5.2 Starting and Ending a Surge](core_07.000_independent_bodies.md#52-starting-and-ending-a-surge).
 - **When a body ends:** where a body is dissolved or merged, its accounts pass to the body that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
@@ -283,6 +298,7 @@ These apply in full:
 
 For this office:
 
+- **Emergency funding:** how long each emergency response reserve would last, and the result of each payment test.
 - **Public trail:** each account's balance, minimum, target, and schedule; each contribution, missed month, and release; the investment policy and what the pool holds; the pool's returns; and the office's costs.
 - **Challenge:** a body whose reserve the office holds, a payer, or any sentient affected by the office's acts, including a refusal or delay to release funds, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
 

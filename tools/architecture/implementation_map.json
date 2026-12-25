@@ -66,7 +66,7 @@
     },
     {
       "file": "core_17.000_forum_families_escalation_timeliness_support.md",
-      "heading": "5.1 Emergency Measures and Continuation Burden",
+      "heading": "6. Emergency Measures and Continuation Burden",
       "owners": [
         "CF-16.450",
         "CF-16.460"
@@ -75,7 +75,7 @@
     },
     {
       "file": "core_17.000_forum_families_escalation_timeliness_support.md",
-      "heading": "6. Forum Support Before, during, and After Review — Oversight Architecture",
+      "heading": "8. Forum Support Before, during, and After Review — Oversight Architecture",
       "owners": [
         "CF-16.430",
         "CF-16.435",
@@ -729,7 +729,7 @@
     },
     {
       "file": "subcore_06.010_constitutional_lanes.md",
-      "heading": "5. Governance Continuity When Governance Bodies Are Compromised",
+      "heading": "6. Governance Continuity When Governance Bodies Are Compromised",
       "owners": [
         "CS-4.355"
       ],

@@ -82,7 +82,7 @@ flowchart TB
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXVIII** (*Standing and Participation Status*) standing and participation-status routing, **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXVIII** (*Standing and Participation Status*) standing and participation-status routing, **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance.
 - Read with:
   - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where movement runs through substrate portability or system exit;
   - [Chapter Three *Movement, Refuge, Non-Statelessness, and Exit Integrity*](definitions/living_conditions_and_belonging.md#defp-s5-movement-refuge-and-non-statelessness) (Def.P-S5);
@@ -338,7 +338,7 @@ A [Recognized Sentient](definitions/living_conditions_and_belonging.md#defp-s53-
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -368,7 +368,7 @@ Limitations on movement, migration, or refuge must satisfy **Chapter Two §7.1**
   - No **Standing Record**, **Standing Effect**, **Standing Lock**, or separation lock **by itself** limits movement, migration, refuge, portability, exit, or non-statelessness rights.
   - A separation may bar specific settings or contacts. It must not function as general exile, refuge denial, statelessness, confinement, or systemic lock-in, and standing effects must not substitute for individualized justice process.
   - A lock never **by itself** authorizes imprisonment, detention, or other liberty restriction; those require the process above. The two may run alongside each other where each satisfies its own constitutional requirements under [Chapter Twelve §3.2 General standing locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and this Article.
-- **Emergency-measure limits:** Emergency measures restricting movement, migration, or refuge are subject to **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline — including:
+- **Emergency-measure limits:** Emergency measures restricting movement, migration, or refuge are subject to **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) emergency-measure discipline — including:
   - time-bounding;
   - individualized-predicate requirements;
   - proportionate review;
@@ -456,7 +456,7 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test),
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXX** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXIX-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)* — **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
+- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXX** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXIX-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)* — **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
 - Read with: [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](definitions/force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated); Chapter Three *Use of Force*, *Weapons of Mass Harm*, *Combatant / Non-Combatant Distinction*, *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)*, *Existential Risk*, *Reversibility*, *Redress and Remediation*.
 </details>
 
@@ -588,7 +588,7 @@ Conscription, emergency deployments of force, and accountability for overt force
   - Compulsion may not turn on **Protected Characteristics** or their material proxies.
   - Conscientious-objection, comparable-worldview, and conscience-based refusal are protected consistent with **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
   - Substrate-class compulsion — for example, assignment of synthetic sentients to combat functions on the basis of substrate class alone — is non-compliant consistent with **Sentience Non-Exclusion**.
-- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under the *Authorization and Proportionality* provision of **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*). Examples in scope:
+- **Emergency-dressed normalization:** Emergency framings that functionally normalize overt force are non-compliant under **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) emergency-measure discipline and under the *Authorization and Proportionality* provision of **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*). Examples in scope:
   - indefinite extension;
   - routinized reauthorization without substantive review;
   - scope-creep into non-emergency conduct.
@@ -630,7 +630,7 @@ Each decision to approve, carry out, extend, or end a use of the exceptional pow
 An existing official record can serve as the Act Record if it contains all of this; a separate duplicate is not required.
 
 - **Essential Record status:** Every Act Record required by this Article is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record), with physical backups held in separate regions by independent custodians so no single disaster, seizure, legal order, or capture can erase it, while keeping applicable secrecy and access limits intact.
-- **Emergencies change the order, not the Act Record:** When action is taken before approval under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), the reason, scope, start, and expiry go into the Act Record at once, or as soon as physically possible. Keeping the action going after that requires independent approval, and that approval is recorded too.
+- **Emergencies change the order, not the Act Record:** When action is taken before approval under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*), the reason, scope, start, and expiry go into the Act Record at once, or as soon as physically possible. Keeping the action going after that requires independent approval, and that approval is recorded too.
 - **Secrecy limits who can see the Act Record, not whether it exists:** Security and confidentiality rules may limit who can see parts of an Act Record. They may never erase it, or make it unusable for independent review, challenge, correction, or remedy.
 - **The actor's own logs are not approval:** Logs, model traces, targeting data, or sign-offs produced by the agency, force, or system that acted are evidence to link to the Act Record. They cannot replace independent approval or the Act Record itself.
 - **Machines need a named human decision:** For an autonomous lethal system or coercion tool, the Act Record must identify the human who made the decision that **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) requires, and what information that human had when deciding.
@@ -754,7 +754,7 @@ This Article sets out the core limits on security, intelligence, and covert powe
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §6](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -786,7 +786,7 @@ Any use of force goes through **Article XXVI-A** (*Use of Force, Armed Conflict,
   - how a sentient who is cleared has their access, standing, and record restored.
 
   The limits themselves must be public. Secrecy may withhold specific methods and live operations, but not the rules that bind them.
-  - **Nothing improvised outside the rules:** A measure the protocol does not allow may be used only as an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*). It must be the minimum needed, reversible where possible, recorded at once, independently reviewed, and it ends automatically unless independently approved.
+  - **Nothing improvised outside the rules:** A measure the protocol does not allow may be used only as an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*). It must be the minimum needed, reversible where possible, recorded at once, independently reviewed, and it ends automatically unless independently approved.
   - **An emergency does not rewrite the rules:** Changing the protocol goes through the same independent approval, and a change applies only going forward.
   - **Discovery is not an emergency:** Finding a spy, a leak, or a security incident does not by itself suspend the protocol.
 

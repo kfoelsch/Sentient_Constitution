@@ -126,27 +126,27 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 
 *In plain terms: the office meets every test for an Independent Body, is kept apart from bodies that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
 
-The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** its published competency gate covers:
   - **Methods:** scientific methodology, experimental and observational design, statistical inference, replication, and research integrity; and
   - **Fields evaluated:** the fields whose claims the office evaluates, such as medicine and health, the life sciences, the physical sciences and engineering, ecology and the earth sciences, agriculture and food, labor and economics and the other social sciences, and computing and information technology, so that those who rate a claim know how evidence is made and where it misleads in that field.
 
   The members cover these fields together, and the office adds a field to its published competency gate when it begins evaluating claims in that field. The competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
+- **Named parties:** every author, sponsor, and publisher whose claim the office evaluates.
 - **No stake:** no decision-maker, staff member, or external reviewer with an authorship, funding, institutional, or other [material stake](core_00.000_preamble.md#material-stake) in a claim or its competitors may take part in evaluating it or awarding a replication of it.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every author, sponsor, and publisher whose claim a decision-maker evaluated during their term.
 
-**Free from pressure:**
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-- **No direction:** no author, sponsor, publisher, or official may direct the office's ratings, replications, or registry entries, or delay their publication.
-- **No removal for a finding:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A rating, replication result, or dissent that an author, sponsor, or official dislikes is never a cause.
-- **Not paid by those it evaluates:** no part of its budget comes from fees, charges, or gifts from authors, sponsors, or publishers whose work it evaluates.
+These rules are special to this office:
 
-**Also for this office:**
-
-- **Kept apart:** besides being kept apart from the other Independent Bodies, among them the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) that funds basic research, it shares no decision-makers or funding with any public or private research sponsor, journal, or publisher.
+- **Kept apart from research money:** the office shares no decision-makers or funding with any public or private research sponsor, journal, or publisher.
 
 <a id="4-evaluating-research-claims"></a>
 ### 4. Evaluating Research Claims

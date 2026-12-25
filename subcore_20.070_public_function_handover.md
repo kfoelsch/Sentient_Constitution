@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-G**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover); [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-> **Read with:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
+> **Read with:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
 > **Downstream:** adopted implementation text that sets the handover line forms, the standing agreement templates, the handover package checklist, and the cost schedules.
 
 </details>
@@ -32,7 +32,7 @@
 **Role:** Subcore 20-G is the constitutional owner of the **handover line**, the **standing handover agreement**, the **handover package**, and the rules on cost, independence, and return when a public function is handed over. Where it sits:
 
 - [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another body at the late body's cost. This file says how that work moves, automatically and without an order.
-- [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.
+- [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.
 - The Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
 
 **Scope:** This file covers:
@@ -54,7 +54,7 @@
 - standing arrangements in which adopters share an Independent Body or use another adopter's body, which follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*);
 - merged hosting and delegation inside one party, which follow [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting);
 - whether a body is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
-- the powers of an emergency panel, which [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) sets.
+- the powers of an emergency panel, which [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) sets.
 
 **Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) of [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
@@ -104,7 +104,7 @@ This Constitution gives many institutions windows to act and says that a missed 
 
 Each public institution publishes a **handover line** for each function it holds. It lists, in order, who receives the work:
 
-1. **Its own reserve:** its substitutes and its emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and for a forum, the emergency succession of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession);
+1. **Its own reserve:** its substitutes and its emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and for a forum, the emergency succession of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession);
 2. **The Public Backup Office:** the office of [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), lending cross-trained staff or taking on the work within its limits;
 3. **A body of the same kind at the same adopter:** where one exists and is outside the chain in question; and
 4. **A body of the same kind at another adopter:** under a standing handover agreement.
@@ -128,7 +128,7 @@ Each public institution publishes a **handover line** for each function it holds
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-- Read with: [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+- Read with: [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (17.000 §7).
 
 </details>
 
@@ -156,14 +156,14 @@ Each public institution publishes a **handover line** for each function it holds
 
 **Who receives the work:** the work goes to the first receiver in the published line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body. A receiver is skipped where it has a conflict in the matter or sits in the chain where capture is credibly alleged.
 
-**Overflow:** the capacity rules that [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) sets for forums apply to every handover line:
+**Overflow:** the capacity rules that [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) sets for forums apply to every handover line:
 
 - **Measured capacity:** a receiver has capacity only if it would stay below its published backlog threshold after taking the matter and the rest of the overflow headed to it. Receivers that share a staff pool, reserve, or funding source are counted as one, so that overload does not cascade.
 - **Verified figures:** figures that skip a receiver, or that start or end a capacity emergency, count once the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) has verified them.
 - **Declared before it spreads:** where the overflow would push two or more receivers over their thresholds, the capacity emergency below starts at once.
 - **Not an excuse:** overload does not excuse a missed window unless the institution reported it, and asked for help, before the window ended.
 
-**When no receiver has capacity:** a capacity emergency begins automatically, as it does for forums under Chapter Seventeen §5.2 (*Escalation Chain, Capacity, and Emergency Succession*):
+**When no receiver has capacity:** a capacity emergency begins automatically, as it does for forums under Chapter Seventeen §7 (*Escalation Chain, Capacity, and Emergency Succession*):
 
 - **Surge first:** the Public Backup Office and the institutions in the line draw on their reserves and surge capacity, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding) where they are Independent Bodies.
 - **Preliminary steps only:** until ordinary capacity returns, those who act in the emergency take only preliminary and protective steps, such as interim protection and steps that cannot wait. The final act on each matter is left to an ordinary holder of the function.

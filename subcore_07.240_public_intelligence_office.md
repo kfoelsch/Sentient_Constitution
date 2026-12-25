@@ -109,20 +109,20 @@ The Public Intelligence Office is an Independent Body and meets [Chapter Seven Â
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for assessment and security:
+These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the competency gate covers open-source research, analysis and its known biases, regional and technical knowledge, information security, vetting, and statistics including statistical process control;
-- **No stake:** no decision-maker or analyst may hold a [material stake](core_00.000_preamble.md#material-stake) in, or work for, a defense supplier, a security firm, or a foreign state; and
+- **Competency gate:** the competency gate covers open-source research, analysis and its known biases, regional and technical knowledge, information security, vetting, and statistics including statistical process control.
+- **Named parties:** every defense supplier, security firm, and foreign state. *No stake* also binds every analyst.
 - **Vetting:** members are vetted only under [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*).
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no one about what it finds:
+These rules are special to this office:
 
-- **No direction:** no assembly, executive, defense force, or other body directs, edits, or delays an assessment, and a request to reach a particular finding is itself recorded and reported to the oversight panel;
-- **Not part of command:** the office is part of neither the defense forces nor the executive, and shares no budget or decision-makers with either;
-- **Two divisions apart:** the assessment division and the protective-security division keep separate staff, systems, and files, so that vetting never draws on assessments and assessments never draw on vetting files; and
+- **Pressure recorded:** a request to reach a particular finding is itself recorded and reported to the oversight panel.
+- **Not part of command:** the office is part of neither the defense forces nor the executive, and shares no budget or decision-makers with either.
+- **Two divisions apart:** the assessment division and the protective-security division keep separate staff, systems, and files, so that vetting never draws on assessments and assessments never draw on vetting files.
 - **Not paid by results:** no one is paid or ranked by whether an assessment is welcome.
 
 <a id="4-open-source-assessment"></a>

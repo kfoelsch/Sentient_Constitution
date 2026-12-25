@@ -3031,6 +3031,14 @@
       "snippet": "Chapter Ten | > - **Chapter Ten:** supplies the Standing Record and verified-input gate."
     },
     {
+      "key": "core_14.000_misconduct_designation.md::5dbf6b9fd901",
+      "snippet": "Chapter Two | - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuati"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::5dbf6b9fd901#2",
+      "snippet": "Chapter Two | - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuati"
+    },
+    {
       "key": "core_14.000_misconduct_designation.md::5ec199e9d89e",
       "snippet": "Chapter Ten | *In plain terms: evaluators first accept the Chapter Ten impact slot, then build one coherent picture of what happened: "
     },
@@ -3189,14 +3197,6 @@
     {
       "key": "core_14.000_misconduct_designation.md::d987ba173dbf",
       "snippet": "Chapter Twenty | > **Downstream:** [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misc"
-    },
-    {
-      "key": "core_14.000_misconduct_designation.md::d9d4d122ca1a",
-      "snippet": "Chapter Two | - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §5.1** (*Emergency Measures and Continua"
-    },
-    {
-      "key": "core_14.000_misconduct_designation.md::d9d4d122ca1a#2",
-      "snippet": "Chapter Two | - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §5.1** (*Emergency Measures and Continua"
     },
     {
       "key": "core_14.000_misconduct_designation.md::db96acfe9e69",
@@ -3487,14 +3487,6 @@
       "snippet": "Chapter Eleven | When a certification review finds misalignment or a defect, the **Integrity** lead routes the remediation-readiness find"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::5da0f4a880cb",
-      "snippet": "Chapter Ten | - Boundary: that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration."
-    },
-    {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::5da0f4a880cb#2",
-      "snippet": "Chapter Ten | - Boundary: that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration."
-    },
-    {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::601915343b0f",
       "snippet": "Chapters Ten | - measurement or Chapters Ten or Nine dependency;"
     },
@@ -3545,6 +3537,14 @@
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::946a9d0b3787",
       "snippet": "Chapters Ten | This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) for forum supervision of the **Chap"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::97c6274a7add",
+      "snippet": "Chapter Ten | - **Boundary:** that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration."
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::97c6274a7add#2",
+      "snippet": "Chapter Ten | - **Boundary:** that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration."
     },
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::97d7cad9303c",
@@ -6143,10 +6143,6 @@
       "snippet": "Chapter Sixteen | **Forum certification and lifecycle review.** New systems with material impact, and existing systems whose scope, behavi"
     },
     {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::4c7405235494",
-      "snippet": "Chapter Three | Continuation past default expiry requires documented reauthorization under **Chapter Seventeen §5.1** (*Emergency Measur"
-    },
-    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::4e97a44bc98d",
       "snippet": "Chapter Four | That review must be consistent with Chapter Four, **Article XXIX-A** (*Justice Objective and Scope*) and **CJS-3.125 §13"
     },
@@ -6163,8 +6159,16 @@
       "snippet": "Chapter Three | **Implements.** Sentient Constitution Chapter Four, **[Article XIX](../core_04.030_rights_part_d.md#article-xix-system-l"
     },
     {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::70cef0973ca8",
+      "snippet": "Chapter Two | Continuation past default expiry requires documented reauthorization under **Chapter Seventeen §6** (*Emergency Measures"
+    },
+    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::7cfa20be5d2d",
       "snippet": "Chapter Two | **Reversibility:** Implement **Article XIX-B** (*Progressive Deployment and Reversibility*), Chapter Three (*Reversibili"
+    },
+    {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::9fad65a53771",
+      "snippet": "Chapter Three | Continuation past default expiry requires documented reauthorization under **Chapter Seventeen §6** (*Emergency Measures"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::bc49d052d520",
@@ -6181,10 +6185,6 @@
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::d9d1662806e7",
       "snippet": "Chapter Twenty-Four | This subsection states governance-side business continuity and recovery expectations. It applies to **Class A** and **Cl"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::f05add655692",
-      "snippet": "Chapter Two | Continuation past default expiry requires documented reauthorization under **Chapter Seventeen §5.1** (*Emergency Measur"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::f6cf6a8a9be2",

@@ -1,0 +1,25 @@
+<!-- locale: ur -->
+<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
+<!-- canonical-section-sha256: 56f54cbc21b47d29241e316488428eb43fa6fb99c39a36d0b8a6b18f79397102 -->
+<!-- source-title: 2.3 Window for the First Certification -->
+<!-- source-anchor: #23-window-for-the-first-certification -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="23-window-for-the-first-certification"></a>
+
+#### 2.3 پہلی توثیق کی مدت
+
+پہلا ادارہ جاتی توثیق کا ریکارڈ ادارے کی جماعت کے لیے اختیار کنندہ کی مقررہ مدت کے اندر لازم ہے۔
+
+- **نیا ادارہ:** مہلت اس دن سے شروع ہوتی ہے جب [شعبے کے لحاظ سے مادی اہمیت](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) کے مطابق اس کا دوسروں پر پہلی بار مادی اثر ہو، اور اس کی پہلی توثیق عارضی ہوگی۔
+- **اطلاع پر دوبارہ درجہ بند جماعت P کا ادارہ:** مہلت اس دن سے شروع ہوتی ہے جب وہ [ذیلی باب 9-F §4.2.2 نئے مادی اختیار کی دوبارہ توثیق](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) کے تحت اطلاع دے، بالکل نئے ادارے کی طرح؛ اور پہلے ختم ہو چکی اختیار کی منتقلی کی مہلت سے کبھی نہیں۔
+- **پہلے سے کام کرنے والا ادارہ:** مہلت [آرٹیکل XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*مرحلہ وار اختیار اور حقوق کی تہہ کا تسلسل*) کے تحت اختیار کی منتقلی کی مدت ہے، جو [باب 5 §3.5 نظام یا ادارے کا منشور کب واجب ہے](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) کی طے شدہ شرط سے مطابقت رکھتی ہے۔
+- **مہلت گزر جانا:** جو ادارہ ذیل میں دی گئی معافی کے بغیر پہلی توثیق کی کارروائی کے بغیر مہلت گزار دے، اس پر عیب درج کرکے درست کرنا لازم ہے، اور گزری ہوئی مہلت وہ کارروائی کھول دیتی ہے۔ جماعت L یا اس سے اوپر کا پہلے سے کام کرنے والا ادارہ ذیل کی سنگِ میل ناکامی کا بھی مرتکب ہے۔ ادارے کو نہ روکا جاتا ہے نہ عمل سے محروم کیا جاتا ہے، کیونکہ کوئی شرط نہیں ([§2.2 تشکیل یا چلانے پر اجازت کی شرط نہیں](#22-no-permission-and-no-gate-on-forming-or-running))۔
+  - **پہلے سے کام کرنے والا ادارہ:** یہ جماعت L یا اس سے اوپر کے اداروں کے لیے اس باب کا اپنا قاعدہ ہے، جو [آرٹیکل XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*مرحلہ وار اختیار اور حقوق کی تہہ کا تسلسل*) کے نظاموں اور ماخوذ اداروں پر قاعدے سے مشابہ ہے۔
+    - اگر اختیار کی منتقلی کی مدت ختم ہو جائے اور پہلی توثیقی کارروائی مکمل نہ ہو (یعنی عارضی یا مکمل توثیق نہ ہو، اور [ذیلی باب 9-D §4 توثیق کے نتائج](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) کے تحت کوئی نتیجہ طے نہ ہوا ہو)، تو ادارے نے آخری تاریخ گنوا دی۔
+    - مدت کے اندر درخواست دینے اور تعاون کرنے والا ادارہ اس صورت میں مہلت سے نہیں چوکتا جب فورم کے اپنی مدت سے تجاوز کرنے کے باعث کارروائی نامکمل ہو ([باب 17 §5 بروقت حل، مادی اہمیت کی سطحیں اور تاخیر روکنے کا نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)، *تجاوز کا جائزہ*؛ [ذیلی باب 8-F §4.3.4 سطح کی مدتیں](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows)) یا [ذیلی باب 9-D §4.3 ادارے کی اصلاح کی تیاری](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-for-an-institution) کے تحت واحد التوا چل رہا ہو۔
+    - [آرٹیکل XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*اختیار کی منتقلی کی حدود اور دوبارہ اجازت*) کے تحت دستاویزی دوبارہ اجازت کے ثبوت کے بغیر یہ اختیار کی منتقلی کے سنگِ میل کی ناکامی ہے، اور باب یازدہم میں تعمیل اور خلاف ورزی کا معمول کا راستہ کھلتا ہے ([ذیلی باب 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened))۔
+    - اس مادے کے ضبط کے فرائض مؤثر تاریخ سے لاگو ہوتے ہیں، اور خلا قائم رہنے سے معمول نہیں بن جاتا۔ یہ [ذیلی باب 8-D §4.1.1 پہلے سے کام کرنے والے نظام](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#411-systems-already-operating) کے متوازی ہے۔
+  - **توثیقی کارروائی:** اس کا فیصلہ کسی دوسری کی طرح ہوگا۔ اس کا اختتام [ذیلی باب 9-D §4 توثیق کے نتائج](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) کے کسی بھی نتیجے، بشمول غیر توثیق یافتہ، پر ہو سکتا ہے، جس کے اثرات [ذیلی باب 9-D §4.5 ادارے کے لیے انکار اور تنسیخ کے اثرات](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) میں ہیں۔
+  - **پابندیاں اور تحلیل:** یہ فائل ان میں سے کچھ پیدا نہیں کرتی۔ معطلی، نگران کی تقرری، ساختی علیحدگی اور تحلیل [ذیلی باب 12-C نتائج کے احکام اور تحلیل](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) کے تحت مجاز فورم کے پاس رہتے ہیں۔ اس فورم کو صرف [ذیلی باب 9-D §4.5 ادارے کے لیے انکار اور تنسیخ کے اثرات](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) میں دی گئی حوالہ بھیجنے کی وجوہ پر حوالہ ملتا ہے (امر 5، *حوالہ*)۔
+

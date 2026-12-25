@@ -1,6 +1,6 @@
 # A Manifesto for Accountable Systems
 
-> **Status (non-operative):** Working draft for discussion and refinement. This document is **not** binding constitutional or incorporated text, cannot narrow any `core_*` file, and reading or sharing it is not adoption. For the Constitution itself, start at [README.md](../README.md) or the [Preamble](../core_00.000_preamble.md).
+*Status (non-operative): Working draft for discussion and refinement. This document is **not** binding constitutional or incorporated text, cannot narrow any `core_*` file, and reading or sharing it is not adoption. For the Constitution itself, start at [README.md](../README.md) or the [Preamble](../core_00.000_preamble.md).*
 
 > **How much of a sentient's finite existence can we return to them to spend as they choose?**
 
@@ -16,7 +16,7 @@ Tammy Dobbs, an Arkansan with cerebral palsy, depended on 56 hours of home care 
 
 Systems teach. Every system tells the people and AIs inside it what pays and what costs—through salaries, promotions, rankings, access, protection, and silence. If a system rewards hiding defects and shifting harm onto strangers, it does not matter what its mission statement says. It is training its participants to extract and conceal.
 
-Now we may be building non-human sentients inside those very systems. Whether a given AI is sentient can be an open question, and the Constitution protects it while that question is open. Whatever rules and incentives we bake into our institutions today will shape every mind—biological or artificial—that comes after us. The name *Homo systematicus* is human, but the condition is not only ours: any mind that lives inside a system is shaped by it.
+Now we may be building non-human sentients inside those very systems. Whether a given AI is sentient remains an open question, and the Constitution protects it while that question is open. Whatever rules and incentives we bake into our institutions today will shape every mind—biological or artificial—that comes after us. The name *Homo systematicus* is human, but the condition is not only ours: any mind that lives inside a system is shaped by it.
 
 Sentients cannot opt out of systems. We can only choose whether to shape them deliberately for shared flourishing, or let them shape us by drift, inertia, and extraction.
 
@@ -28,7 +28,7 @@ Today's dominant systems have the lens pointed the wrong way.
 
 Ordinary sentients live under constant observation—tracked, profiled, scored, nudged, and monetized down to the keystroke. Meanwhile, the institutions, markets, algorithms, and authorities that exercise power over their lives operate behind trade secrets, nondisclosure agreements, shell structures, and black boxes.
 
-Shoshana Zuboff made the name for much of this famous: **surveillance capitalism**, an economy that turns private experience into data for profit. Its effect is radical transparency for the vulnerable, and radical opacity for the powerful. Governments do it too. A state agency that cuts someone's care by algorithm and cannot clearly explain why stands behind the same dark glass.
+Shoshana Zuboff gave much of this its name: **surveillance capitalism**, an economy that turns private experience into data for profit. Its effect is radical transparency for the vulnerable, and radical opacity for the powerful. Governments do it too. A state agency that cuts someone's care by algorithm and cannot clearly explain why stands behind the same dark glass.
 
 It is time to flip the glass—to move **from surveillance capitalism to the surveillance of capitalism**, and of every high-stakes system that governs sentient life, whether private, public, human, or AI.
 
@@ -47,7 +47,7 @@ Looking at our systems is only half the battle. The other half is **what we choo
 
 Today, public debate revolves around a handful of headline numbers—**GDP, unemployment, and inflation**. Those gauges are wildly inadequate to capture the lived reality of the average sentient. A country can post rising GDP while households drown in stress, communities hollow out, and basic dignity erodes. Worse, those metrics routinely ignore massive externalities—**pollution, greenhouse gas emissions, ecological collapse, and existential risks**—or even count the cleanup of preventable disasters as "growth."
 
-Bad metrics are not a harmless blind spot. They are one of the main pillars propping up our existing, unaccountable priesthood. When the official scoreboard hides harm and omits externalities, incumbents can point to green numbers on a chart while ordinary sentients feel the squeeze. Better, open metrics invert that dynamic: they give everyone an honest baseline, expose cost-shifting early, and force institutions to answer for real outcomes rather than convenient proxies.
+Bad metrics are not a harmless blind spot. They are one of the main pillars propping up a closed, unaccountable priesthood of insiders. When the official scoreboard hides harm and omits externalities, incumbents can point to green numbers on a chart while ordinary sentients feel the squeeze. Better, open metrics invert that dynamic: they give everyone an honest baseline, expose cost-shifting early, and force institutions to answer for real outcomes rather than convenient proxies.
 
 Under today's gauges, the result is **SNAFU**—a world where the official dashboard reads *Situation Normal* while sentients and the biosphere absorb compounding harm.
 
@@ -106,9 +106,9 @@ Too many of the systems we inhabit today fail both tests—and survive only beca
 
 **So start now:**
 
-1. **Pick one system you know**: your workplace, your bank, your school, an app, a public office, or another system that matters to you.
+1. **Pick one system you know.** Choose your workplace, your bank, your school, an app, a public office, or another system that matters to you.
 2. **Ask it the two questions.** Look at what it actually rewards, not what it says it values.
-3. **Say what you find** to someone who can change it.
+3. **Say what you find.** Bring it to someone who can change it.
 4. **Then try to break this draft.** Find the rule that would fail, the door that would not open, the step that wastes someone's life, and [tell us](../CONTRIBUTING.md#lane-a).
 
 ---

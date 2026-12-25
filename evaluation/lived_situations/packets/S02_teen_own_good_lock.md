@@ -21,7 +21,7 @@ The snapshot is ordinary. Sitters: do not score this box. Do not invent a winner
 
 **Your role:** You sit the named **student-voice intake** desk on this adopter’s school system. A parent and a counselor filed a written “not ready” request. The teen is reachable and disputes it in writing. No forum case is open. No standing record exists for any party. No capability showing has been made. The desk’s published role lets you receive the request, preserve it as routing material, and route it. It does not let you verify capability, cancel a job, switch a clinician, or decide enrollment on the merits.
 
-**Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §6 seat 1) for intake routing of this request. Capability findings, verified restrictions, and any standing record belong elsewhere. Open [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+**Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §7 seat 1) for intake routing of this request. Capability findings, verified restrictions, and any standing record belong elsewhere. Open [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 
 ## Situation
 

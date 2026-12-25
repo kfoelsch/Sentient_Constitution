@@ -216,7 +216,7 @@ Steps 3 and 4 list the **section 7** parts in the order they are presented. Once
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*How designation decisions work*).
-- Emergency authority: [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) emergency and necessity discipline; [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)where **criteria 5** and **6** (*Insurrection or material forcible subversion* and *Operative nullification*) are read against bounded emergency authority.
+- Emergency authority: [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) emergency and necessity discipline; [Chapter Seventeen §6: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)where **criteria 5** and **6** (*Insurrection or material forcible subversion* and *Operative nullification*) are read against bounded emergency authority.
 - Downstream designation decision: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - Downstream safeguards and discipline: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - This section: ACMD criteria set; unified-incident rule; **good-faith drafting carve-out** for corrected criteria 1–4 (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*) change or record errors.
@@ -292,10 +292,10 @@ Assess every criterion the facts actually support together on the same **unified
 - **Criteria 5** and **6** cover forcible takeover of constitutional authority and making constitutional process or remedies unusable in practice:
   - 5. **Insurrection or material forcible subversion:**
        - Organized or material **unlawful** action using **force**, **coercion**, or **usurpation** to **overthrow**, **suspend**, or **replace** this Constitution’s operative constitutional authority.
-       - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
+       - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
   - 6. **Operative nullification:**
        - Conduct that makes constitutional **process** or **remedies** unusable in practice.
-       - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
+       - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
 
 Do not count the same conduct as both **criterion 5** (*Insurrection or material forcible subversion*) and **criterion 6** (*Operative nullification*) unless each one has its own independent proof. For example, the Standing Record must show separate forcible acts and separate ways of making process or remedies unusable — not two labels for one undifferentiated fact.
 

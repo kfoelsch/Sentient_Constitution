@@ -29,7 +29,7 @@
   - [§10](#10-members-pay);
   - [§11](#11-foreign-affairs-treaties-and-diplomatic-service).
 - Attached subcore: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
-- Downstream: [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1) (*forum review of emergency measures*); adopted implementation text that names an adopter's assemblies, tiers, and published tier matters.
+- Downstream: [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) (*forum review of emergency measures*); adopted implementation text that names an adopter's assemblies, tiers, and published tier matters.
 </details>
 
 <br>
@@ -164,45 +164,117 @@ A community referendum follows these rules:
 <a id="8-emergencies"></a>
 ### 8. Emergencies
 
-*In plain terms: an emergency must be one of the named types. Each type unlocks only its own powers, the assembly must confirm it quickly, can end it at any time, and some things are never allowed.*
+*In plain terms: an emergency must be one of the named types, and each type unlocks only its own powers. Money set aside in calm times pays for the response, and makers can be told to produce what sentients need to survive, at a fair price. The assembly must confirm it quickly and can end it at any time, except for two kinds that start and end by measured thresholds. Some things are never allowed.*
 
-This section adds typed emergencies to the discipline every emergency already carries: time-limited, documented, overseen, reversible where feasible, and reviewable under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+This section adds typed emergencies to the discipline every emergency already carries: time-limited, documented, overseen, reversible where feasible, and reviewable under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden). It has the eight subsections below.
 
-**Renewal tiers:**
+<a id="81-emergency-types-and-their-powers"></a>
+#### 8.1 Emergency Types and Their Powers
 
-- **Tier 1:** the assembly confirms within 72 hours or the declaration lapses. Each renewal lasts up to 90 days and needs two-thirds.
-- **Tier 2:** the assembly confirms within 7 days or the declaration lapses. Each renewal lasts up to 30 days.
-
-**Emergency types:**
+The table names each type, who declares it, and the powers it may unlock:
 
 | Type | Examples | Who declares | Powers it may unlock | Renewal tier |
 | --- | --- | --- | --- | --- |
-| War or armed attack | Invasion, missile or drone strike, attack on a border region | National executive only | Mobilize defense forces; requisition goods and property with compensation; restrict access to combat zones; protect critical infrastructure; control export of military goods | Tier 1 |
+| War or armed attack | Invasion, missile or drone strike, attack on a border region | National executive only | Mobilize defense forces; requisition goods and property with compensation; restrict access to combat zones; protect critical infrastructure; control export of military goods; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 1 |
 | Insurrection | Armed rebellion, coup attempt, armed seizure of a public body | Executive of the affected tier; national if more than one region | Deploy security forces under civilian command; protect assemblies, forums, and election bodies; curfews in named areas | Tier 1 |
 | System attack or autonomous-system failure | Cyberattack, a high-autonomy system acting outside its bounds, mass system compromise | Tier where the system sits; national if it crosses regions | Isolate or shut down systems; suspend a system's autonomy; preserve evidence; require operator disclosure | Tier 1 |
-| Natural disaster | Earthquake, flood, wildfire, storm, volcanic eruption | Lowest affected tier; a higher tier joins when asked or when the lower tier's capacity is exceeded | Evacuation orders; requisition shelter, transport, and supplies with compensation; emergency procurement entered in the Act Record; caps on price gouging; mutual aid | Tier 2 |
-| Public health emergency | Epidemic, pandemic, contamination of food or water | Automatic when the Public Health Office certifies a published threshold crossed (see *Automatic health emergencies* below); otherwise the tier matching the spread | The preventive measures listed under *Automatic health emergencies* below, each with individual process and prompt review; allocation of medical supplies; temporary closure of named venues | Tier 2 for a declaration made by the tier and for each closure; an automatic declaration and its preventive measures need no confirmation |
-| Critical infrastructure failure | Grid collapse, water system failure, communications outage, failure of a critical system | Tier where the system sits | Direct operators to restore service; priority allocation of power, water, or bandwidth; temporary stewardship of the failed system under [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*) | Tier 2 |
-| Ecological or slow-onset crisis | Drought, crop failure, toxic release, ecosystem collapse | Tier matching the affected area | Equitable rationing of water or food; limits on extraction or emissions; relocation support | Tier 2 |
-| Economic or supply collapse | Payment-system failure, hyperinflation, shortage of essential goods | Tier matching the affected market | Rationing of essentials; temporary price limits; continuity of payments and benefits | Tier 2 |
-| Mass displacement | Large arrival or flight of sentients after disaster, war, or invasion | Tier receiving or losing the population | Emergency reception and shelter; requisition housing with compensation; coordination across tiers | Tier 2 |
-| Institutional breakdown | An assembly or forum cannot meet or reach quorum; or no backup in a matter's escalation chain has the capacity to rule on it in time ([Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession)) | Next tier up, or the forum fallback route | Fallback operation of the stalled body; temporary substitute seats by draw; an emergency panel giving preliminary rulings on backlogged matters of the emergency's urgency tier or a less urgent one; the body's emergency capacity reserve, reserve training, and rapid promotions; all limited to restoring and growing capacity | Tier 2, ending as soon as the body can meet; a capacity emergency is automatic and needs no confirmation (see *Capacity emergencies* below) |
+| Natural disaster | Earthquake, flood, wildfire, storm, volcanic eruption | Lowest affected tier; a higher tier joins when asked or when the lower tier's capacity is exceeded | Evacuation orders; requisition shelter, transport, and supplies with compensation; emergency procurement entered in the Act Record; caps on price gouging; mutual aid; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
+| Public health emergency | Epidemic, pandemic, contamination of food, water, air, or medicine, dangerous heat, smoke, or radiation | Automatic when the Public Health Office certifies a published threshold crossed under §8.3 (*Emergencies That Start Automatically*); otherwise the tier matching the spread or the affected area | The preventive measures listed in §8.4 (*Automatic Health Measures*), each with individual process and prompt review; allocation of medical supplies; temporary closure of named venues; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 for a declaration made by the tier, for each closure, and for each production order; an automatic declaration and its preventive measures need no confirmation |
+| Critical infrastructure failure | Grid collapse, water system failure, communications outage, failure of a critical system | Tier where the system sits | Direct operators to restore service; priority allocation of power, water, or bandwidth; temporary stewardship of the failed system under [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*); emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
+| Ecological or slow-onset crisis | Drought, crop failure, toxic release, ecosystem collapse | Tier matching the affected area | Equitable rationing of water or food; limits on extraction or emissions; relocation support; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
+| Economic or supply collapse | Payment-system failure, hyperinflation, shortage of essential goods | Tier matching the affected market | Rationing of essentials; temporary price limits; continuity of payments and benefits; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
+| Mass displacement | Large arrival or flight of sentients after disaster, war, or invasion | Tier receiving or losing the population | Emergency reception and shelter; requisition housing with compensation; coordination across tiers; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
+| Institutional breakdown | An assembly or forum cannot meet or reach quorum; or no backup in a matter's escalation chain has the capacity to rule on it in time ([Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)) | Next tier up, or the forum fallback route | Fallback operation of the stalled body; temporary substitute seats by draw; an emergency panel giving preliminary rulings on backlogged matters of the emergency's urgency tier or a less urgent one; the body's emergency capacity reserve, reserve training, and rapid promotions; all limited to restoring and growing capacity | Tier 2, ending as soon as the body can meet; a capacity emergency is automatic and needs no confirmation (see *Capacity emergencies* in §8.3 (*Emergencies That Start Automatically*)) |
 
-**Rules for every type:**
+A declaration unlocks only the powers listed for its type. Using a power of another type needs a new declaration.
+
+<a id="82-declaring-and-confirming"></a>
+#### 8.2 Declaring and Confirming
+
+A declaration lapses unless the assembly confirms it in time, and the renewal tier in §8.1 (*Emergency Types and Their Powers*) sets how long it has:
 
 - **Declared, then confirmed:** the declaration names the type, the area, the facts, and the powers used. The assembly of the declaring tier must confirm it within the tier's window, or it lapses.
-- **Revocable by the assembly:** that assembly may revoke the whole declaration, or any single power used under it, at any time by a majority of members. Revocation takes effect at once.
-- **Capacity emergencies:** an *Institutional breakdown* emergency that begins because no backup in a matter's escalation chain has capacity is one exception to the two rules above, and an automatic health emergency is the other. It is declared automatically when its published trigger is met, needs no confirmation, cannot be revoked by the assembly while the trigger holds, and ends automatically when capacity is restored, under *Automatic capacity emergency* in [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
-- **Automatic health emergencies:** a *Public health emergency* is declared automatically, for the tier matching the spread, when the Public Health Office certifies that a published threshold is crossed under [Subcore 7-Y §4.4 Emergency Thresholds](subcore_07.250_public_health_office.md#44-emergency-thresholds):
-  - **No confirmation needed:** the declaration needs no confirmation, cannot be revoked while the threshold holds, and ends when the office certifies the exit threshold met. No vote ends a preventive measure either: each ends then, or earlier when the office certifies, on data the Public Audit Office verifies, that it no longer helps. The tier may still declare one in the ordinary way before a threshold is crossed;
-  - **Preventive measures at once:** allocation of medical supplies, and the preventive measures that the office's published schedule ties to the threshold crossed, take effect as soon as the declaration does and need no confirmation. The schedule may draw only on these measures:
+- **Tier 1:** the assembly confirms within 72 hours or the declaration lapses. Each renewal lasts up to 90 days and needs two-thirds.
+- **Tier 2:** the assembly confirms within 7 days or the declaration lapses. Each renewal lasts up to 30 days.
+
+<a id="83-emergencies-that-start-automatically"></a>
+#### 8.3 Emergencies That Start Automatically
+
+Two emergencies start and end by published figures, so *Declared, then confirmed* in §8.2 (*Declaring and Confirming*) and *Revocable by the assembly* in §8.8 (*Ending, Challenge, and Afterward*) do not apply to them:
+
+- **Capacity emergencies:** an *Institutional breakdown* emergency that begins because no backup in a matter's escalation chain has capacity is declared automatically when its published trigger is met, needs no confirmation, cannot be revoked by the assembly while the trigger holds, and ends automatically when capacity is restored, under [Chapter Seventeen §7.3 Starting and Ending a Capacity Emergency](core_17.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency).
+- **Automatic health emergencies:** a *Public health emergency* is declared automatically, for the tier matching the spread or the affected area, when the Public Health Office certifies that a published threshold is crossed under [Subcore 7-Y §5 Emergency Thresholds](subcore_07.250_public_health_office.md#5-emergency-thresholds):
+  - **No confirmation needed:** the declaration needs no confirmation, cannot be revoked while the threshold holds, and ends when the office certifies the exit threshold met; and
+  - **Ordinary route stays open:** the tier may still declare one in the ordinary way before a threshold is crossed.
+
+<a id="84-automatic-health-measures"></a>
+#### 8.4 Automatic Health Measures
+
+When a health emergency starts automatically, these measures protect sentients at once, within these limits:
+
+- **Preventive measures at once:** allocation of medical supplies, and the preventive measures that the office's published schedule ties to the threshold crossed, take effect as soon as the declaration does and need no confirmation. The schedule may draw only on these measures:
+  - **For an illness that spreads:**
     - isolation of cases and suspected cases, and quarantine of exposed contacts who are not immune, for no longer than the incubation period the office publishes for the illness;
-    - testing and screening, including on arrival from an affected area, and vaccines and treatment after exposure offered free and at once, never compelled;
+    - testing and screening, including on arrival from an affected area, and vaccines and treatment after exposure offered free and at once, never compelled except under a requirement that meets the conditions of [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*);
     - infection control in care settings, including limits on visits and publishing which care settings have had exposures, and protective equipment and ventilation standards in shared indoor spaces; and
-    - safe and dignified burial of those who die of the illness, with their families taking part as far as safety allows;
-  - **Individual process and support:** isolation at home may follow a published rule that applies to anyone who tests positive, with review on request. Any other isolation or quarantine is ordered by the tier's health services for one named sentient on the office's published criteria, with prompt review under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*). The office's scheduled support comes with each order while it lasts;
-  - **Closures stay with the tier:** the closure of named venues is used only by an act of the tier's executive naming each one. Each such act must be confirmed by the tier's assembly within the Tier 2 window or it lapses, and the assembly may revoke it at any time.
-- **Only the type's powers:** a declaration unlocks only the powers listed for its type. Using a power of another type needs a new declaration.
+    - safe and dignified burial of those who die of the illness, with their families taking part as far as safety allows; and
+  - **For contamination or another harmful exposure that does not spread between sentients:**
+    - an immediate warning to everyone who may have been exposed or who relies on the source;
+    - stopping the supply and use of the named source, such as a water supply, a food, or a medicine, until tests show it is safe;
+    - safe food, water, medicine, cooling, clean air, or shelter, free to all who need it, with help to leave for those who choose to; and
+    - testing and treatment for those exposed, offered free and at once, never compelled.
+- **Individual process and support:** isolation at home may follow a published rule that applies to anyone who tests positive, with review on request. Any other isolation or quarantine is ordered by the tier's health services for one named sentient on the office's published criteria, with prompt review under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*). The office's scheduled support comes with each order while it lasts.
+- **How a measure ends:** no vote ends a preventive measure. Each ends when the office certifies the exit threshold met, or earlier when the office certifies, on data the Public Audit Office verifies, that it no longer helps.
+- **Closures stay with the tier:** the closure of named venues is used only by an act of the tier's executive naming each one. Each such act must be confirmed by the tier's assembly within the Tier 2 window or it lapses, and the assembly may revoke it at any time. The same holds for production orders under §8.5 (*Emergency Production Orders*).
+
+<a id="85-emergency-production-orders"></a>
+#### 8.5 Emergency Production Orders
+
+Where an emergency leaves sentients short of goods they need for survival, health, safety, or lawful defense, the executive of the declaring tier may order production on these terms:
+
+- **When an order may issue:**
+  - **Only for listed types:** the type's powers in §8.1 (*Emergency Types and Their Powers*) must include production orders;
+  - **Shortage shown:** the shortage is certified by the Public Health Office for medicines and medical supplies, and shown by figures the Public Audit Office verifies for other goods; and
+  - **Willing makers first:** the tier has offered contracts at a fair price, and willing makers cannot meet the need in time. Where waiting for answers would cost lives, the offer and the order may go out together.
+- **What an order may do:**
+  - **Put the need first:** require a maker or supplier to fill the tier's order before its other orders;
+  - **Turn capacity to the need:** require a maker to use existing lines, equipment, or stock for the needed goods, where it can do so safely; and
+  - **Open the design:** let other makers use a functional work needed for the goods while the order lasts, at the fee set under [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*), and require its holder to share what others need to make the goods safely.
+- **Fair terms for the maker:**
+  - **Paid fairly:** the tier pays the cost of the goods, the cost of changing over and back, and an ordinary return, but no scarcity price;
+  - **Shielded from blame:** a maker does not violate another contract by delaying it to fill the order; and
+  - **Kept in its hands:** the order takes no ownership of the maker or its works.
+- **Limits on every order:**
+  - **Named and bounded:** it names the maker, the goods, the quantity, the reason, and an end date, is entered in the Act Record, and asks for no more than the shortage needs;
+  - **Confirmed:** the assembly confirms each order within the tier's window in §8.2 (*Declaring and Confirming*) or it lapses, even where the emergency itself started automatically, and may revoke it at any time;
+  - **No compelled work:** it binds a business, never a sentient. No one may be made to work under it, and its goods meet the ordinary safety and quality rules; and
+  - **Ends with the need:** it ends when the shortage or the emergency ends, whichever comes first, and the maker may challenge it at any time under §8.8 (*Ending, Challenge, and Afterward*).
+
+<a id="86-unlocking-reserve-funding"></a>
+#### 8.6 Unlocking Reserve Funding
+
+Every tier that may declare an emergency keeps an **emergency response reserve**, so that help never waits for a budget vote:
+
+- **Building the reserve:**
+  - **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Outside an emergency it is not lent, pledged, or spent;
+  - **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
+  - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
+  - **Built month by month:** it reaches the minimum by equal monthly contributions, on the schedule *Building up* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) sets for a body's reserve.
+- **Unlocking it:**
+  - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
+  - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
+  - **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge), and a forum under [Chapter Seventeen §7.5 What an Institutional Emergency Also Unlocks](core_17.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
+- **Spending it:**
+  - **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
+  - **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward; and
+  - **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to the minimum by monthly contributions on a published schedule.
+- **When it runs out:** the response continues. The tier funds the rest at once, and may borrow under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession). A higher tier helps from its own reserve where the lower tier cannot pay.
+
+<a id="87-what-is-never-allowed"></a>
+#### 8.7 What Is Never Allowed
+
+No emergency, however grave, unlocks these, and an election may be postponed only under a narrow rule:
+
 - **Never allowed under any type:**
   - suspending the Rights Floor of Chapter Four;
   - suspending forums or contest routes;
@@ -210,12 +282,19 @@ This section adds typed emergencies to the discipline every emergency already ca
   - punishing peaceful dissent or protest under [Article XII-A](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*);
   - censorship, except narrow, time-limited operational secrets;
   - extending any assembly or executive term, or changing the draw for sitting members; and
-  - postponing an election, except under the election rule below.
-- **Elections:** an election may be postponed only during mass displacement (including displacement caused by war or invasion), or an infrastructure or system failure, that makes a fair election impossible in the affected area. The Electoral Office, not the executive, certifies whether it does, under [Subcore 7-A §5 Running and Counting Votes](subcore_07.010_electoral_office.md#5-running-and-counting-votes).
+  - postponing an election, except as *Elections* below allows.
+- **Elections:** an election may be postponed only during mass displacement (including displacement caused by war or invasion), or an infrastructure or system failure, that makes a fair election impossible in the affected area. The Electoral Office, not the executive, certifies whether it does, under [Subcore 7-A §6 Emergencies](subcore_07.010_electoral_office.md#6-emergencies).
   - Sitting members hold over only until the postponed election.
   - The election is held within 90 days after the emergency ends, and the draws for the upper assemblies resume with it.
   - A **Constitutional** forum may review any postponement.
-- **Reviewable at any time:** anyone affected may challenge a declaration or a measure in a forum under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+
+<a id="88-ending-challenge-and-afterward"></a>
+#### 8.8 Ending, Challenge, and Afterward
+
+Every emergency can be ended, challenged, and answered for:
+
+- **Revocable by the assembly:** the assembly of the declaring tier may revoke the whole declaration, or any single power used under it, at any time by a majority of members. Revocation takes effect at once.
+- **Reviewable at any time:** anyone affected may challenge a declaration or a measure in a forum under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 - **Afterward:** the executive publishes a report, compensates for everything requisitioned, and repeals every measure that depended on the emergency.
 
 <a id="9-limits-on-every-assembly"></a>
@@ -276,8 +355,8 @@ The outcome part is paid when the member leaves office, according to real median
 
 A member who holds the polity's debt could favor creditors over everyone else: high interest, low spending, or resisting borrowing in a real emergency. These rules hold that stake in balance:
 
-- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.7 (*What the Brake Never Does*).
-- **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Subcore 7-H §7.6 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
+- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.6 (*What the Brake Never Does*).
+- **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Subcore 7-H §8 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
 - **Ordinary lives:** the outcome part rewards members only when median income holds up.
 
 <a id="11-foreign-affairs-treaties-and-diplomatic-service"></a>

@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-W**. It was added on 2026-12-21, and takes over and widens the duties of the Enforcement Review Office that [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) first set.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Exceptional Powers Review Office*); [Subcore 19-F Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight).
-> **Read with:** [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation) and [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
+> **Read with:** [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) and [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
 > **Downstream:** adopted implementation text that sets the complaint routes, the sampling plan for covert measures, and the investigators' assignment rules.
 
 </details>
@@ -72,7 +72,7 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVII-F](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) (*Covert-Power Accountability and Remedy*).
-- Read with: [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
+- Read with: [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
 
 </details>
 
@@ -110,20 +110,19 @@ The Exceptional Powers Review Office is an Independent Body and meets [Chapter S
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for investigating powerful bodies:
+These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the competency gate covers investigation, forensic evidence, the law of force and covert power, the care of bereaved families and survivors, and statistics including statistical process control;
-- **Mixed backgrounds:** some investigators bring experience of the kinds of work they review, and at least half of the decision-makers have never served in a covered body; and
+- **Competency gate:** the competency gate covers investigation, forensic evidence, the law of force and covert power, the care of bereaved families and survivors, and statistics including statistical process control.
+- **Mixed backgrounds:** some investigators bring experience of the kinds of work they review, and at least half of the decision-makers have never served in a covered body.
 - **Cooling-off:** no decision-maker or investigator may have served in, or may join, a covered body within the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and no investigator works on a case involving a body it served in.
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no commander:
+These rules are special to this office:
 
-- **No direction:** no covered body, commanding authority, or executive directs what the office investigates or finds;
-- **Kept apart:** the office shares no budget, staff, systems, or premises with any covered body, with any office that brings charges, or with the forum deciding a case it investigated; and
-- **Substitute when implicated:** where the office itself is implicated or conflicted, an independent substitute takes over under Subcore 6-A §8 (*No Self-Investigation*), and Subcore 19-F §7.3 (*Who Reviews the Reviewer*) applies.
+- **Kept apart:** the office shares no budget, staff, systems, or premises with any covered body, with any office that brings charges, or with the forum deciding a case it investigated.
+- **Substitute when implicated:** where the office itself is implicated or conflicted, an independent substitute takes over under Subcore 6-A §9 (*No Self-Investigation*), and Subcore 19-F §7.3 (*Who Reviews the Reviewer*) applies.
 
 <a id="4-what-it-reviews"></a>
 ### 4. What It Reviews

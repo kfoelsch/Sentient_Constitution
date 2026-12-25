@@ -566,7 +566,7 @@ Some parts of a System Charter or Institutional Charter scale with class and som
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*);
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Read with: [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); [Standing Record](definitions/standing.md#defa312-standing-record).
 </details>
 

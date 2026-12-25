@@ -491,9 +491,12 @@ The following limits also apply:
       - degrades dignity, safety, equal standing or participation, wellbeing, rest, education, or [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) in an associational, institutional, dependency, productive-activity, care, household, digital, or similar cooperative setting.
 
       A pattern may come from repeated acts, coordinated conduct, misuse of a role, captive channels, designed conditions, or cumulative hostile-environment effects.
+    - **Using mental health to silence:** A pattern may include calling a sentient "crazy", "in denial", "just anxious", or "too sensitive" so as to discredit them or avoid answering what they said. This holds whether or not the sentient has a mental health condition.
     - **Rule:** Assess unwanted conduct against the material impact and pattern criteria listed here.
     - **Not a defense:** Calling unwanted conduct ordinary interaction does not excuse a qualifying pattern.
-  - **Out of scope:** ordinary one-off rudeness or isolated awkwardness without a material hostile-environment pattern.
+  - **Out of scope:**
+    - ordinary one-off rudeness or isolated awkwardness without a material hostile-environment pattern; and
+    - honest concern for a sentient's health, voiced with care, or an offer of help, unless it is used to discredit them or keeps on after they have asked for it to stop.
 <a id="harassment-and-bullying-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Are sentients sustained in life, safety, and access to essentials?* / *Do reward structures, market power, and answerability keep duties real?*
@@ -502,6 +505,7 @@ The following limits also apply:
 
     - how long and how intensely the conduct continues;
     - humiliation or intimidation;
+    - use of a sentient's feelings, trauma, or mental health, real or claimed, to discredit or silence them;
     - credible threats;
     - targeting by protected characteristic or proxy;
     - audience and amplification;
@@ -519,12 +523,14 @@ The following limits also apply:
     - A pattern that materially degrades protected conditions cannot be excused by pointing to:
       - formal rule compliance;
       - "just jokes";
+      - the targeted sentient being "too sensitive", or having a mental health condition;
       - an available public channel;
       - a nominal opt-out; or
       - the lack of one decisive act.
     - It is also non-compliant to:
-      - split up a course of conduct to avoid cumulative assessment; or
-      - use speech, association, discipline, moderation, caregiving, or operational authority as a pretext for materially degrading unwanted conduct.
+      - split up a course of conduct to avoid cumulative assessment;
+      - use speech, association, discipline, moderation, caregiving, or operational authority as a pretext for materially degrading unwanted conduct; or
+      - set aside a complaint of harassment or bullying because of the complaining sentient's mental health, instead of answering it on its facts.
 
 ---
 

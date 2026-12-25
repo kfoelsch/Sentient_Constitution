@@ -204,31 +204,31 @@
     },
     {
       "name": "register entry period",
-      "owner": "Subcore 7-A §6"
+      "owner": "Subcore 7-A §7"
     },
     {
       "name": "emergency full-evaluation period",
-      "owner": "Subcore 7-B §4.4"
+      "owner": "Subcore 7-B §5"
     },
     {
       "name": "screening period",
-      "owner": "Subcore 7-B §4.6"
+      "owner": "Subcore 7-B §4.5"
     },
     {
       "name": "evaluation period",
-      "owner": "Subcore 7-B §6"
-    },
-    {
-      "name": "amendment update period",
-      "owner": "Subcore 7-B §6"
-    },
-    {
-      "name": "default review interval",
       "owner": "Subcore 7-B §7"
     },
     {
-      "name": "costing lead time",
+      "name": "amendment update period",
+      "owner": "Subcore 7-B §7"
+    },
+    {
+      "name": "default review interval",
       "owner": "Subcore 7-B §8"
+    },
+    {
+      "name": "costing lead time",
+      "owner": "Subcore 7-B §9"
     },
     {
       "name": "stewardship term",
@@ -285,6 +285,10 @@
     {
       "name": "covert-power term",
       "owner": "Subcore 19-F §11"
+    },
+    {
+      "name": "emergency reserve minimum",
+      "owner": "Chapter Eighteen §8.6"
     },
     {
       "name": "deployment confirmation window",

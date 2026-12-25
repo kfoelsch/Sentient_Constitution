@@ -5,14 +5,14 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 1/69 files (1.4%), 147/10,817 lines (1.4%)
-- **Pending review:** 68/69 files (98.6%), 10,670/10,817 lines (98.6%)
+- **Signed off:** 2/69 files (2.9%), 263/10,817 lines (2.4%)
+- **Pending review:** 67/69 files (97.1%), 10,554/10,817 lines (97.6%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
 | Front Doors | 0 | 5 | 767 |
 | Guides and Overviews | 0 | 4 | 1,842 |
-| Manifestos | 1 | 2 | 263 |
+| Manifestos | 2 | 2 | 263 |
 | Adoption Kits | 0 | 10 | 2,931 |
 | Easy-Entry Guides | 0 | 27 | 2,324 |
 | Implementation Guides and References | 0 | 17 | 2,314 |
@@ -41,7 +41,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Pending | [project/MANIFESTO_DRAFT.md](../../project/MANIFESTO_DRAFT.md) | A Manifesto for Accountable Systems | 116 |
+| Signed | [project/MANIFESTO_DRAFT.md](../../project/MANIFESTO_DRAFT.md) | A Manifesto for Accountable Systems | 116 |
 | Signed | [project/MANIFESTO_REVISED.md](../../project/MANIFESTO_REVISED.md) | A Manifesto for Accountable Systems | 147 |
 
 ## Adoption Kits (10)

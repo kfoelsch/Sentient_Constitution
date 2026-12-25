@@ -117,18 +117,10 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 
 The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** its competency gate covers restoration ecology, watershed and soil science, biodiversity monitoring, place-based and indigenous stewardship, and countercyclical program management.
 - **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because ecological restoration plays out over decades and its results fall longest on the young. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise an extractive industry, major polluter, carbon-offset broker, or ecological contractor bidding on the office's work.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every such industry, polluter, broker, or contractor a decision-maker dealt with during their term.
-
-**Free from pressure:**
-
+- **Named parties:** every extractive industry, major polluter, carbon-offset broker, and ecological contractor bidding on the office's work.
 - **No direction:** neither an assembly nor an executive may alter the office's ecological baseline measurements, divert its reserve in a boom, or delay triggered restoration releases in a downturn.
-- **No removal for a measurement:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing an ecological measurement, or releasing restoration funds when a trigger is met, that an assembly, executive, or industry dislikes is never a cause.
-- **Not paid by those it measures:** no part of the office's funding comes from fees, charges, or gifts from an extractive industry, polluter, carbon-offset broker, or contractor bidding on its work.
 
 <a id="4-ecological-monitoring-and-restoration-shelf"></a>
 ### 4. Ecological Monitoring and Restoration Shelf
@@ -185,7 +177,7 @@ Beyond that steady ecological baseline, how fast the office launches large-scale
 - **Shared verified slack triggers:** the throttle uses the same verified economic-slack indicators (unemployment and underemployment, real median-income gap, and output gap) as [Subcore 7-P §5.2 Graduated Countercyclical Throttle](subcore_07.160_public_infrastructure_office.md#52-graduated-countercyclical-throttle):
   - published by the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office));
   - verified by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)); and
-  - read together with the median-sentient recession test of [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession).
+  - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
 - **Boom restraint and downturn surge:** when labor markets are tight, the office focuses on the steady ecological baseline floor and banks surplus inflows into its reserve; as verified slack widens, it automatically releases shelf projects and ramps up rapid-training conservation work, weighting releases toward regions with deeper verified slack.
 - **No mid-project abandonment:** an economic recovery never cuts off an active restoration site or its locked-in multi-year upkeep; the throttle governs the rate of *new* surge launches.
 
@@ -196,7 +188,7 @@ The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate 
 
 - **Pro-cyclical harm-tax feed:** assemblies fund the office through a published baseline formula plus a dedicated share of revenue from ecological harm taxes enacted under [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm) (after the low-income offset required by that subsection). Because harm-tax receipts naturally rise during booms, booms automatically fill the reserve.
 - **Unraidable in booms:** unspent inflows accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept into general spending.
-- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only if the reserve is exhausted during a verified recession while the fiscal-brake pause of [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession) is active may pre-authorized borrowing proceed within the polity's debt ceiling, published with its purpose.
+- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only if the reserve is exhausted during a verified recession while the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) is active may pre-authorized borrowing proceed within the polity's debt ceiling, published with its purpose.
 
 <a id="6-ecological-integrity-local-consultation-and-fair-work"></a>
 ### 6. Ecological Integrity, Local Consultation, and Fair Work

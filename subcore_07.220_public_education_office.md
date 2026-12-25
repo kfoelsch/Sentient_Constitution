@@ -110,18 +110,17 @@ The Public Education Office is an Independent Body and meets [Chapter Seven §3 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for teaching and testing:
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers learning science, teaching in group and self-paced settings, test design and validity, accessibility, and statistics including statistical process control.
 - **Many settings:** decision-makers are drawn so that experience of group teaching, self-paced and work-based learning, and disability and language access are all present.
-- **No stake:** no decision-maker or staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any school, training provider, test-preparation service, or publisher of learning materials while serving.
+- **Named parties:** every school, training provider, test-preparation service, and publisher of learning materials. *No stake* also binds every staff member.
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no one about what its guidance says or what its tests measure:
+These rules are special to this office:
 
-- **No direction:** no assembly, executive, provider, or interest group directs the content of the guidance, the content or passing standard of a test, or any learner's result.
 - **Not paid by results:** no decision-maker or staff member is paid or ranked by pass rates, test volume, or the uptake of its guidance.
 - **No fees:** the office's costs are paid from its protected funding floor, never from fees charged to learners or providers.
 - **Kept apart:** the office shares no budget or decision-makers with any body that runs schools or training, or that sets a competency bar its tests serve.
@@ -148,7 +147,7 @@ The office publishes guidance under the three subsections below.
 
 The office publishes learning frameworks that every guide and test builds on:
 
-- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up;
+- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up. One framework, built with the Public Health Office, covers mental health, relationships, and environments under [Subcore 7-Y §9 Mental Health Education](subcore_07.250_public_health_office.md#9-mental-health-education);
 - **Evidence and confidence:** each framework and method it recommends states its evidence and how sure the office is, using the ratings of the Public Research Evaluation Office where they exist;
 - **Open to all:** every framework, guide, and practice material is free and open for anyone to use, adapt, translate, and share; and
 - **Revised in public:** a draft change is published for comment before it takes effect, with a reasoned answer to the comments.
@@ -279,6 +278,7 @@ The office's power is limited as follows:
 The office works with other bodies as follows:
 
 - **Evidence on methods:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence for the teaching and testing methods the office relies on.
+- **Mental health:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) supplies the health evidence for the mental-health framework and funds its teaching.
 - **Accessibility:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the accessibility standards its materials and tests meet.
 - **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes learning-outcome statistics from the office's combined results.
 - **The long term:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may publish its education on the long term through the office's open library, and the office takes account of the skills the Long-Term Outlook says will be needed.

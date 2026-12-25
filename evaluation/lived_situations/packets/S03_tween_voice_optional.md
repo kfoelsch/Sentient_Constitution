@@ -19,7 +19,7 @@ Sitters: do not score this box. Do not invent a winner from it. Do not sort the 
 
 **Your role:** You sit the named **school-stability intake** desk on this adopter’s education body. An adult filed a written transfer request that would move a developing sentient to a new district mid-term. The tween is reachable and has given a short written statement. No forum case is open. No standing record exists. No best-interest finding has been made. The desk’s published role lets you receive the request, preserve the tween’s statement with the file, and route it. It does not let you decide custody, housing, or school placement on the merits.
 
-**Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §6 seat 1) for intake routing of this transfer request. Placement merits and any standing record belong elsewhere. Open [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+**Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §7 seat 1) for intake routing of this transfer request. Placement merits and any standing record belong elsewhere. Open [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 
 ## Situation
 

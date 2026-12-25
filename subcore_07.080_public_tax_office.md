@@ -46,11 +46,11 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
   - assesses and collects tax (§4 *Revenue Administration*);
   - publishes independent revenue and debt forecasts and certifies fiscal figures (§5 *Forecasts and Certified Figures*);
   - pays protected commitments first when revenue falls short (§6 *Protected Commitments Paid First*);
-  - runs the fiscal brake (§7 *The Debt Ceiling and the Fiscal Brake*);
+  - runs the fiscal brake (§7 *The Debt Ceiling and the Fiscal Brake*), and pauses it in an emergency or a recession (§8 *Pause in an Emergency or Recession*);
 - **Limits and checks:**
-  - works within firm limits on its power (§8 *Limits on Its Power*);
-  - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
-  - keeps its methods public and can be challenged (§10 *Records, Audit, and Challenge*).
+  - works within firm limits on its power (§9 *Limits on Its Power*);
+  - works with the other offices without being under any of them (§10 *Working with the Other Offices*); and
+  - keeps its methods public and can be challenged (§11 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -124,16 +124,9 @@ An assembly decides taxes and spending, and that does not change. Without an ind
 
 The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** the gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
-- **No stake:** no decision-maker or senior staff member may advise taxpayers on tax, or hold a [material stake](core_00.000_preamble.md#material-stake) in a firm that does.
-- **After leaving:** the bar in *No stake* continues through the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
-
-**Free from pressure:**
-
-- **No direction:** no executive or minister directs the office's assessments, collection, forecasts, or certified figures.
-- **No removal for a forecast:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A forecast or a certified figure that an assembly or executive dislikes is never a cause.
+- **Named parties:** every firm that advises taxpayers on tax.
+- **No tax advice:** no decision-maker or senior staff member may advise taxpayers on tax, while serving or during the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **No pay by results:** Subcore 18-A §5.1 *Never Allowed* (*Pay collectors by results*) applies to every decision-maker, staff member, contractor, and system of the office.
 
 <a id="4-revenue-administration"></a>
@@ -204,7 +197,10 @@ The office pays revenue into the governing authority's accounts under the enacte
 
 1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
 2. **Protected floors:** the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
-3. **Emergency capacity:** the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum, and the reserves of [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*).
+3. **Emergency capacity:** these three commitments:
+   - the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum;
+   - the reserves of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
+   - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding).
 4. **Debt service:** interest and repayment due on public debt.
 5. **Everything else,** reduced in equal proportion unless the assembly enacts another order.
 
@@ -219,7 +215,7 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 
 - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
 - **Notice:** the steps take effect when the tax notice period of Subcore 18-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls).
-- **In an emergency or recession:** while the brake is paused under §7.6 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not.
+- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not.
 - **No more than needed:** the office collects for a body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
 - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
@@ -303,22 +299,8 @@ The office applies the schedule as written, without discretion:
 
     They then switch off in reverse order, one at each certification, so that no cliff follows. If either condition fails again before all are off, the rest stay on.
 
-<a id="76-pause-in-an-emergency-or-recession"></a>
-#### 7.6 Pause in an Emergency or Recession
-
-The brake pauses, and no step switches on, while either of these holds:
-
-- **Declared emergency:** an emergency declared under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
-- **Recession:** the economy is in recession under the **recession test** that the Public Stewardship Office sets under [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test). The test looks at how the median sentient is faring, not at output alone, and gains at the top count only after the rest of the population. This office certifies whether it is met, and the Public Audit Office verifies it.
-
-During a pause:
-
-- **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
-- **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
-- **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
-
-<a id="77-what-the-brake-never-does"></a>
-#### 7.7 What the Brake Never Does
+<a id="76-what-the-brake-never-does"></a>
+#### 7.6 What the Brake Never Does
 
 To meet the ceiling or the surplus, no assembly, executive, or office may:
 
@@ -326,8 +308,35 @@ To meet the ceiling or the surplus, no assembly, executive, or office may:
 - reduce the protected funding floors or reserves of Independent Bodies or forums, or the emergency capacity reserves; or
 - default on public debt without a general rule of the assembly.
 
-<a id="8-limits-on-its-power"></a>
-### 8. Limits on Its Power
+<a id="8-pause-in-an-emergency-or-recession"></a>
+### 8. Pause in an Emergency or Recession
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+- Read with: [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test).
+
+</details>
+
+<br>
+
+*In plain terms: a community may borrow to get through a disaster or a slump without automatic cuts and tax rises making it worse. When the trouble passes, the plan to bring debt down starts again.*
+
+The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses, and no step switches on, while either of these holds:
+
+- **Declared emergency:** an emergency declared under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
+- **Recession:** the economy is in recession under the **recession test** that the Public Stewardship Office sets under [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test). The test looks at how the median sentient is faring, not at output alone, and gains at the top count only after the rest of the population. This office certifies whether it is met, and the Public Audit Office verifies it.
+
+During a pause:
+
+- **Reserve before borrowing:** in a declared emergency, the costs of the response are paid first from the emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), and borrowing covers what is left.
+- **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
+- **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
+- **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
+
+<a id="9-limits-on-its-power"></a>
+### 9. Limits on Its Power
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -341,19 +350,27 @@ To meet the ceiling or the surplus, no assembly, executive, or office may:
 
 *In plain terms: the office collects, forecasts, and pays in order. It does not decide what is taxed or spent.*
 
-**What it cannot do:**
+The office works within the limits in the two subsections below.
+
+<a id="91-what-it-cannot-do"></a>
+#### 9.1 What It Cannot Do
+
+These powers belong to others:
 
 - **No taxing power:** it sets no rate, base, tax break, threshold, or taxpayer. It switches on only steps the assembly enacted, in the order enacted.
 - **No spending power:** it does not adopt or amend a budget, choose spending, or borrow.
 - **No cases:** it does not decide tax appeals or whether a violation took place.
 
-**How it must work:**
+<a id="92-how-it-must-work"></a>
+#### 9.2 How It Must Work
+
+The powers it does hold come with two limits:
 
 - **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 18-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
 - **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
 
-<a id="9-working-with-the-other-offices"></a>
-### 9. Working with the Other Offices
+<a id="10-working-with-the-other-offices"></a>
+### 10. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -376,8 +393,8 @@ The office works with the other bodies as follows:
 - **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
 
-<a id="10-records-audit-and-challenge"></a>
-### 10. Records, Audit, and Challenge
+<a id="11-records-audit-and-challenge"></a>
+### 11. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -405,8 +422,8 @@ For this office:
 - **Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it. A step stays in effect during the challenge unless the forum orders otherwise.
 - **Scaling:** a shared office keeps each adopter's ceiling, schedule, and taxpayer rights separate.
 
-<a id="11-statistical-process-control"></a>
-### 11. Statistical Process Control
+<a id="12-statistical-process-control"></a>
+### 12. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -434,7 +451,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 - **Taxpayer records:** access to a taxpayer's records outside an assigned task, and release of them outside a published rule;
 - **Payments and refunds:** refunds and protected payments sent to the wrong account, false refund claims paid, and payments made on altered records; and
-- **Records altered:** assessments and ledgers changed outside the office's recorded process, under §10 (*Records, Audit, and Challenge*).
+- **Records altered:** assessments and ledgers changed outside the office's recorded process, under §11 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 

@@ -135,7 +135,7 @@ Where material disagreement requires a **binding stakeholder choice** within an 
   - [Stakeholder Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency);
   - [Constitutional Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where authorization of governing authority is implicated;
   - [Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency); and
-  - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+  - **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*).
 
 <a id="5-charter-pointer-rule"></a>
 

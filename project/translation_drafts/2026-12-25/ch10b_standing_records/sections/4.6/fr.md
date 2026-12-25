@@ -1,0 +1,18 @@
+<!-- locale: fr -->
+<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- canonical-section-sha256: 754ca6e8835e3a0d6ee5b13028150d0f1c7730a1177619c6d35ce2f2ec326d4c -->
+<!-- source-title: 4.6 Stage Boundary -->
+<!-- source-anchor: #46-stage-boundary -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="46-stage-boundary"></a>
+
+#### 4.6 Séparation des étapes
+
+Les étapes d’un Registre restent séparées :
+
+- La Question 1 consigne les faits vérifiés ; la Question 2 les mesure.
+- Un Registre peut s’ouvrir lorsque sa base factuelle vérifiée est complète même si la mesure de Question 2 reste en attente.
+- Avant la mesure, les champs de Question 2 doivent indiquer l’attente sans suggérer créneau ou catégorie.
+- Le Registre ne doit ni énoncer ni appliquer un **effet de statut** de Question 3.
+

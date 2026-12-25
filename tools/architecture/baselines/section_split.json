@@ -7,14 +7,6 @@
       "snippet": "§8 Continuity Aim: Introduction: 3 groups"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0f205376094a",
-      "snippet": "§6 Forum Support Before, during, and After Review — Oversight Architecture: 3 groups"
-    },
-    {
-      "key": "core_18.000_assemblies.md::2556bb2b5970",
-      "snippet": "§8 Emergencies: 4 groups"
-    },
-    {
       "key": "core_19.000_enforcement.md::2221c0010dbb",
       "snippet": "§9 Statistical Process Control in Enforcement: 2 groups"
     },
@@ -107,14 +99,6 @@
       "snippet": "§7 Push 4: Transition Legacy Institutions and Systems: 2 groups"
     },
     {
-      "key": "subcore_07.010_electoral_office.md::85854e084bed",
-      "snippet": "§10 Statistical Process Control: 2 groups"
-    },
-    {
-      "key": "subcore_07.010_electoral_office.md::95b980048823",
-      "snippet": "§3 Independence and Placement: 3 groups"
-    },
-    {
       "key": "subcore_07.030_public_stewardship_office.md::d058333352fa",
       "snippet": "§13 Coordination Without Command: 2 groups"
     },
@@ -143,20 +127,12 @@
       "snippet": "§8 Limits on Its Power: 2 groups"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::0a3d9ce6d12f",
-      "snippet": "§3 Independence and Placement: 2 groups"
-    },
-    {
       "key": "subcore_07.080_public_tax_office.md::165ebbeb7d15",
       "snippet": "§2 Why the Public Tax Office Exists: 3 groups"
     },
     {
       "key": "subcore_07.080_public_tax_office.md::69380d706f70",
       "snippet": "§4 Revenue Administration: 2 groups"
-    },
-    {
-      "key": "subcore_07.080_public_tax_office.md::dea7af608ad6",
-      "snippet": "§8 Limits on Its Power: 2 groups"
     },
     {
       "key": "subcore_07.090_public_disclosure_office.md::031ef529712a",
@@ -175,10 +151,6 @@
       "snippet": "§2 Why the Public Disclosure Office Exists: 3 groups"
     },
     {
-      "key": "subcore_07.100_public_research_evaluation_office.md::95b980048823",
-      "snippet": "§3 Independence and Placement: 3 groups"
-    },
-    {
       "key": "subcore_07.100_public_research_evaluation_office.md::c8705381cf76",
       "snippet": "§5 Commissioning Independent Replication and Adversarial Review: 3 groups"
     },
@@ -189,10 +161,6 @@
     {
       "key": "subcore_07.110_public_creation_and_invention_office.md::5770e74fd2ae",
       "snippet": "§5 Functional Works Examination, Prior Art, and Disclosure Registry: 2 groups"
-    },
-    {
-      "key": "subcore_07.110_public_creation_and_invention_office.md::95b980048823",
-      "snippet": "§3 Independence and Placement: 3 groups"
     },
     {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::626e0db6e792",
@@ -207,36 +175,8 @@
       "snippet": "§6 Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination: 2 groups"
     },
     {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::95b980048823",
-      "snippet": "§3 Independence and Placement: 3 groups"
-    },
-    {
-      "key": "subcore_07.150_public_consular_and_treaty_office.md::95b980048823",
-      "snippet": "§3 Independence and Placement: 3 groups"
-    },
-    {
-      "key": "subcore_07.160_public_infrastructure_office.md::0a3d9ce6d12f",
-      "snippet": "§3 Independence and Placement: 2 groups"
-    },
-    {
-      "key": "subcore_07.170_public_ecology_office.md::0a3d9ce6d12f",
-      "snippet": "§3 Independence and Placement: 2 groups"
-    },
-    {
-      "key": "subcore_07.180_public_contracting_office.md::0a3d9ce6d12f",
-      "snippet": "§3 Independence and Placement: 2 groups"
-    },
-    {
-      "key": "subcore_07.190_public_standards_office.md::0a3d9ce6d12f",
-      "snippet": "§3 Independence and Placement: 2 groups"
-    },
-    {
       "key": "subcore_07.200_public_root_cause_evaluation_office.md::1e0f4a5ef1bc",
       "snippet": "§4 The Evaluator Roster: 4 groups"
-    },
-    {
-      "key": "subcore_07.200_public_root_cause_evaluation_office.md::95b980048823",
-      "snippet": "§3 Independence and Placement: 3 groups"
     },
     {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::85606ac01ee8",

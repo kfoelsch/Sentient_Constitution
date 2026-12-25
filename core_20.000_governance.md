@@ -258,7 +258,7 @@ Money given or spent to influence a selection is limited by these rules:
 
 Forums judge the very authorities that govern, so those authorities must not get to pick who sits on them:
 
-- Every forum family is an **Independent Body** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent): [**Sentient**](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums), [**Institutional**](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [**Environment**](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and [**Constitutional**](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) forums, and [**Technical Forum Domains**](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Their members are drawn by lot from the sentients who pass a published competency gate, under *Appointment by sortition* in that section. The Electoral Office runs the draw under [Subcore 7-A §7 Public Draws](subcore_07.010_electoral_office.md#7-public-draws), and the governing authority has no part in it.
+- Every forum family is an **Independent Body** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent): [**Sentient**](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums), [**Institutional**](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [**Environment**](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and [**Constitutional**](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) forums, and [**Technical Forum Domains**](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Their members are drawn by lot from the sentients who pass a published competency gate, under *Appointment by sortition* in that section. The Electoral Office runs the draw under [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws), and the governing authority has no part in it.
 - Where a forum's qualified pool is too thin to draw from, as may happen in a specialized Technical Forum Domain, *Other methods* in that section allows **published**, **contested**, **rotatable** appointment for that seat, with the reason published, and every other requirement still applies.
 - Failure to appoint or fund forum benches to the [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) remedy-system durability minimum is a legitimacy and remedy failure, not a gap that implementation may leave open.
 - Who qualifies for these seats, how members rotate, and how they can be removed is set out in [Subcore 20-E — Role Holders and Interpretive Bodies](subcore_20.050_role_holders_interpretive_bodies.md#subcore-20-e-role-holders-and-interpretive-bodies). Staffing depth, periodic review, and each institution's role map are in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*). Neither may narrow this requirement.
@@ -546,7 +546,7 @@ Where material disagreement requires a **binding stakeholder choice** within an 
 - **Structured process:** deliberation starts locally, options are evaluated in more than one way, and the decision can be reopened when results diverge from the plan.
 - **Limited weighting:** stakeholder representation and weight stay within published limits.
 - **Open rights collisions:** a conflict between rights is resolved and recorded openly, under **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
-- **Narrow emergencies:** acting before deliberation is allowed only as a narrow, temporary exception, read with [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+- **Narrow emergencies:** acting before deliberation is allowed only as a narrow, temporary exception, read with [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 - **Charter Pointer:** a System Charter or Institutional Charter points to these published process rules rather than repeating them ([Subcore 20-F §5 Charter Pointer Rule](subcore_20.060_binding_collective_choice.md#5-charter-pointer-rule)).
 
 How these rules meet other chapters and implementation text is set out in [Subcore 20-F §6 Related Rules Elsewhere](subcore_20.060_binding_collective_choice.md#6-related-rules-elsewhere).
@@ -599,7 +599,7 @@ Adopters must maintain documented, auditable, and challengeable role definitions
 - set participation terms; or
 - release evidence.
 
-The seat types and boundaries are fixed in [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
+The seat types and boundaries are fixed in [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
 
 Staffing and backup scale with the class of the system, through class-scaled seat staffing and competency-redundancy interlocks:
 
@@ -658,7 +658,7 @@ This section is read with the following:
 - Read with:
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3);
   - [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) (16.000 §6.5);
-  - [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (17.000 §5.2).
+  - [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (17.000 §7).
 </details>
 
 <br>
@@ -679,7 +679,7 @@ A public function never lapses because the institution that holds it cannot carr
   - **Backup Office help first:** the Public Backup Office watches the staffing of every public institution and lends trained staff as soon as an institution nears its capacity, so that the work stays where it is. A handover starts only where that help cannot keep the institution within its capacity, or cannot remove the cause, as [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover) sets out.
 - **Starting a handover:**
   - **No chosen receiver:** the work goes to the first receiver in the line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body.
-  - **Overflow:** capacity is measured and verified as it is for forums under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession). Where no receiver has capacity, a capacity emergency starts automatically and allows only preliminary and protective steps until ordinary capacity returns.
+  - **Overflow:** capacity is measured and verified as it is for forums under [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). Where no receiver has capacity, a capacity emergency starts automatically and allows only preliminary and protective steps until ordinary capacity returns.
 - **During a handover:**
   - **Case files and sentients move together:** the case files move with the work under the same data protections. Each sentient keeps every route, protection, and window they had, and no delay counts against them.
   - **Resources follow the work:** the institution whose function it is pays the receiver at a published rate, from its own funding, then its reserve, then the governing authority that funds it. The receiver's own funding is never used up for another's work, and payment never buys direction.
@@ -692,7 +692,7 @@ A public function never lapses because the institution that holds it cannot carr
     - whether handovers are chronic is judged by statistical process control against published tolerances, so ordinary ups and downs never count, while handovers that stay out of tolerance, or a found cause that is not fixed, do.
   - **Published:** each handover is published with its cause, receiver, cost, and dates.
 
-**What this section does not change:** standing sharing between adopters stays under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), and emergency succession to a forum's deciding seats stays under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession). This section governs the case files, costs, independence, and return around them.
+**What this section does not change:** standing sharing between adopters stays under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), and emergency succession to a forum's deciding seats stays under [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). This section governs the case files, costs, independence, and return around them.
 
 ---
 

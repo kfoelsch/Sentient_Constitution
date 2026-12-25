@@ -220,7 +220,7 @@ Unless a more specific article supplies a different rule, recurring issues route
 - **Justice, restitution, and restriction boundaries** — **Article XXIX** (*Justice After Verified Violation*)
 - **Conflict resolution, rights collisions, and emergencies**
   - **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)
-  - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)
+  - **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*)
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
 - **Key Practical Process Pipelines**
   - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*)
@@ -272,7 +272,7 @@ Under [§2.2 Owner Non-Relocation](#22-owner-non-relocation), the operating rule
   - [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement), including [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards); and
   - [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 - **Expression locks:** [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks).
-- **Emergency measures:** emergency measures and their continuation burden in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+- **Emergency measures:** emergency measures and their continuation burden in [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 - **Standing:** Chapter Ten.
 
 [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) lists further protections a lock leaves open.
@@ -502,7 +502,7 @@ This Article sets out the floor that protects future generations:
   - [Ecological Recovery Capacity](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity),
   - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), and
   - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-- Downstream: **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
+- Downstream: **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
 </details>
 
 <details>
@@ -1035,7 +1035,7 @@ This Article sets out the right to care, the rules that keep it from being denie
   - public-health measures such as vaccination requirements, which must meet the safeguards in [**Article VII-A** (*Self-Ownership of Body*)](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); and
   - intervention without consent during a physical or mental health crisis — for example, where a sentient is unconscious, or is a danger to themselves or others — which is governed by [**Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*)](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) and must be the least intrusion necessary, time-limited, independently reviewed, and reversible.
   
-  Emergency measures are also subject to [**Chapter seventeen §5.1**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*). Seeking or receiving care is never, on its own, consent to further intrusion, and it does not open the internal-state boundary protected by [**Article VII-B** (*Self-Ownership of Mind*)](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind).
+  Emergency measures are also subject to [**Chapter seventeen §6**](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*). Seeking or receiving care is never, on its own, consent to further intrusion, and it does not open the internal-state boundary protected by [**Article VII-B** (*Self-Ownership of Mind*)](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind).
 - **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on care must also satisfy [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness). No implementation text may be read to narrow this right.
 
 #### Article III-C: Labor and Economic Floor
@@ -1404,6 +1404,7 @@ This Article sets out the right to capability-building education:
   - problem-solving capacity;
   - risk minimization, which means recognizing foreseeable harm to oneself and others, weighing it, preventing and containing it, and taking responsibility for risks placed on others;
   - reading variation over time, which means telling the ordinary ups and downs of a process from a real change in it, as statistical process control does, so that a sentient can improve their own work and judge the measures used about them;
+  - mental-health and relationship literacy, which means recognizing the signs of common mental-health conditions in oneself and others, telling healthy relationships and environments from harmful ones, and knowing how to find help;
   - epistemic discernment;
   - cooperative reasoning; and
   - system literacy.

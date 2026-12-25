@@ -44,12 +44,13 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 **Scope:** The office:
 
 - **The vote:**
-  - keeps the electorate roll for every governance tier (such as local, regional, and national) ([§4 The Electorate Roll](#4-the-electorate-roll));
-  - draws the voting areas, and runs elections, recall votes, and community referendums, and counts, audits, and certifies their results ([§5 Running and Counting Votes](#5-running-and-counting-votes));
+  - [§4 The Electorate Roll](#4-the-electorate-roll): keeps the electorate roll for every governance tier (such as local, regional, and national);
+  - [§5 Running and Counting Votes](#5-running-and-counting-votes): draws the voting areas, and runs elections, recall votes, and community referendums, and counts, audits, and certifies their results;
+  - [§6 Emergencies](#6-emergencies): certifies when an emergency makes a fair election impossible in an area, and sets the new date;
 - **Money and lots:**
-  - keeps the selection-funding disclosure register and compares each gift with the caps ([§6 Selection-Funding Register](#6-selection-funding-register));
-  - runs the public draws that fill seats by lot ([§7 Public Draws](#7-public-draws)); and
-- **Its own accuracy:** reports each year on turnout, access, errors found, and how each was corrected ([§8 Records, Audit, and Challenge](#8-records-audit-and-challenge)).
+  - [§7 Selection-Funding Register](#7-selection-funding-register): keeps the selection-funding disclosure register and compares each gift with the caps;
+  - [§8 Public Draws](#8-public-draws): runs the public draws that fill seats by lot; and
+- **Its own accuracy:** reports each year on turnout, access, errors found, and how each was corrected ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)).
 
 **Out of scope:** The office does not:
 
@@ -126,23 +127,24 @@ Those rules must apply equally to every kind of sentient and stay open to public
 
 *In plain terms: the office meets every test for an Independent Body, and no candidate, party, assembly, or executive can choose its members, cut its money, or tell it what to do.*
 
-The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
 - **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every candidate, party, and campaign in a vote or draw that a decision-maker ran during their term.
 
-**Free from pressure:**
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-- **No direction:** no candidate, party, assembly, or executive may direct the office's roll, the running or counting of a vote, a public draw, or the certification of a result, or delay any of them.
-- **No removal for a result:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Certifying a result, ordering a recount, or correcting the roll in a way that a candidate, party, assembly, or executive dislikes is never a cause.
-- **Not paid by candidates:** no part of the office's funding comes from fees, charges, or gifts from a candidate, party, or campaign. Its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
+These rules are special to this office:
 
-**Also for this office:**
-
+- **Funding through an election:** its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
 - **Access to information:** under *Access to information* in [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
   - births, creations, arrivals, and departures;
   - branches, merges, and deaths; and
@@ -222,8 +224,8 @@ Before each vote, the office applies four roll safeguards — fair registration 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality).
-- Read with: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies).
+- Upstream: [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) (20.000 §6.2).
+- Read with: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
 
 </details>
 
@@ -242,7 +244,7 @@ The office runs every election, recall vote, and community referendum under thes
 
 Before polls open and while voting is underway, the office enforces equal access and pre-published rules:
 
-- **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§8 Records, Audit, and Challenge).
+- **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§9 Records, Audit, and Challenge).
 - **Access:** every entitled sentient can vote in a form it can use, including sentients with disabilities and non-human sentients, at no cost to it. The office publishes how each form of voting works and keeps the secrecy of each vote.
 - **Equal treatment of candidates:** every candidate and every side of a question gets the same information, the same deadlines, and the same access to observe.
 
@@ -266,14 +268,26 @@ Before certifying any outcome, the office verifies the count through statistical
   - **Non-networked and verified before and after every vote:** voting and counting machines must be non-networked (air-gapped, with no wireless or external network hardware) and run verified software installations whose cryptographic hashes are verified before polls open and re-verified after polls close; and
   - **Long-term ROM-only architecture:** adopters must move toward read-only (ROM-only) ballot-marking and counting hardware whose ROM image, source code, and hardware design are public and fully auditable as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), carrying only enough volatile memory (RAM) to hold a single ballot until it is printed, with no persistent writable storage.
 
-<a id="54-emergencies"></a>
-#### 5.4 Emergencies
+<a id="6-emergencies"></a>
+### 6. Emergencies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+- Read with: [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) (20.000 §6.2).
+
+</details>
+
+<br>
+
+*In plain terms: those in power cannot use an emergency to put off an election. Only this office can say a fair vote is impossible, and it must say why and set a new date.*
 
 Where an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) may make a fair election impossible in an area, the office, not the executive, certifies whether it is, publishes its reasons, and sets the new date within the limits of that section.
 
-<a id="6-selection-funding-register"></a>
+<a id="7-selection-funding-register"></a>
 
-### 6. Selection-Funding Register
+### 7. Selection-Funding Register
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -299,9 +313,9 @@ The office's duties under the register are:
 - **Apparent violations:** the office publishes each apparent violation of a cap or limit and refers it to the forum that hears it. It does not itself impose a sanction.
 - **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](definitions/governance_architecture.md#defa-s46-interested-party) with the Public Disclosure Office, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects), keeping the protected-identity route.
 
-<a id="7-public-draws"></a>
+<a id="8-public-draws"></a>
 
-### 7. Public Draws
+### 8. Public Draws
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -322,8 +336,8 @@ The office runs, by the published method of [Subcore 20-D §4 Published Integrit
 
 Each body keeps its own competency gate and conflict screen; the office runs the draw from the pool the body certifies, publishes the pool size and the result together, and does not change the pool.
 
-<a id="8-records-audit-and-challenge"></a>
-### 8. Records, Audit, and Challenge
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -350,9 +364,9 @@ For this office:
   - **Before certification:** a challenge to a result filed before certification is decided before the result takes effect, unless the forum finds that it could not change the outcome; and
   - **Remedy:** a successful challenge to a result leads to a recount, a rerun of the affected vote, or a correction of the result, as fits.
 
-<a id="9-proportional-scaling"></a>
+<a id="10-proportional-scaling"></a>
 
-### 9. Proportional Scaling
+### 10. Proportional Scaling
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -368,8 +382,8 @@ For this office:
 
 *Scaling* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies. A small adopter may share an electoral office with other adopters, or use another adopter's office, by published agreement. Even then, each roll is kept separately for each adopter's electorate, every sentient keeps its access to its own entry and its routes to contest, and the post-vote audit is never skipped.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -382,7 +396,12 @@ For this office:
 
 *In plain terms: the office tracks its own mistakes over time — who was wrongly left off or put on the register, who could not vote easily, and where counts had to be corrected — and every security incident that could compromise a vote, so that it fixes causes, not just cases.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class), under the two subsections below.
+
+<a id="111-processes-it-watches"></a>
+#### 11.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Register accuracy:** eligible sentients wrongly left off the register and ineligible entries wrongly added, per thousand registrations, and how long each correction takes.
 - **Access to the vote:** sentients who could not vote, or faced long waits, unreachable sites, or inaccessible ballots, per election and place.
@@ -390,7 +409,10 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents that could compromise the vote:** the office also watches these incidents, per vote and per place, counting near misses beside incidents:
+<a id="112-security-incidents-that-could-compromise-the-vote"></a>
+#### 11.2 Security Incidents That Could Compromise the Vote
+
+The office also watches these incidents, per vote and per place, counting near misses beside incidents:
 
 - **Machines and ballots:**
   - **Voting machines:** cryptographic hash checks that fail before polls open or after they close, network or wireless hardware found in a voting or counting machine, software that differs from the published and tested version, and broken tamper seals, under [§5.3 Checking the Result](#53-checking-the-result);
@@ -400,17 +422,17 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
   - **The roll:** access to the roll outside an assigned task, changes to entries that rest on no fact about that sentient and no forum decision, and unexplained clusters of new entries, removals, or changes, under [§4 The Electorate Roll](#4-the-electorate-roll);
   - **Double and false votes:** the same subject voting more than once, and votes cast in the name of a sentient who did not cast them;
   - **Secrecy and free choice:** lapses in the secrecy of a vote, and reports of coercion, intimidation, or payment for votes, under [§5.1 Before and During the Vote](#51-before-and-during-the-vote); and
-  - **Draws:** a random source, seed, or pool for a public draw that was altered, predicted in advance, or not published, under [§7 Public Draws](#7-public-draws).
+  - **Draws:** a random source, seed, or pool for a public draw that was altered, predicted in advance, or not published, under [§8 Public Draws](#8-public-draws).
 
 **Every incident reviewed:** a compromised vote is a realistic catastrophic outcome under *Rare and catastrophic events* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires). So, whatever the monitoring class of the process:
 
 - **On its own:** the office reviews every incident and every serious near miss on its own, without waiting for a statistical signal;
 - **At least Class B methods:** it applies at least the Class B duties of that section to these measures; and
-- **No delay:** a review never delays or replaces the audit under §5.3 (*Checking the Result*) or a challenge under §8 (*Records, Audit, and Challenge*). An incident or signal does not by itself show that a result is wrong: that is decided under §8 (*Records, Audit, and Challenge*).
+- **No delay:** a review never delays or replaces the audit under §5.3 (*Checking the Result*) or a challenge under §9 (*Records, Audit, and Challenge*). An incident or signal does not by itself show that a result is wrong: that is decided under §9 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 
-**Reported with its accuracy report:** these results are published with the report under §8 (*Records, Audit, and Challenge*).
+**Reported with its accuracy report:** these results are published with the report under §9 (*Records, Audit, and Challenge*).
 
 ---
 

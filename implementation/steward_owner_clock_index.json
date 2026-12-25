@@ -30,8 +30,8 @@
         "href": "core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
       },
       "emergency_reuse": {
-        "label": "Chapter Seventeen §5.1 restore-challenge windows",
-        "href": "core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden"
+        "label": "Chapter Seventeen §6 restore-challenge windows",
+        "href": "core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
       },
       "tiers": {
         "A": "7 days",
@@ -217,8 +217,8 @@
       "fact_pattern": "A continuity incident needs rapid containment. Operators want to skip notice and challenge permanently.",
       "owners": [
         {
-          "label": "Chapter Seventeen §5.1",
-          "href": "core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden"
+          "label": "Chapter Seventeen §6",
+          "href": "core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
         },
         {
           "label": "Chapter Seventeen §5 tier outer bounds",
@@ -234,8 +234,8 @@
         "family": "article_xxvi_c_tier_outer_bounds",
         "homes": [
           {
-            "label": "Chapter Seventeen §5.1 restore-challenge windows",
-            "href": "core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden"
+            "label": "Chapter Seventeen §6 restore-challenge windows",
+            "href": "core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
           },
           {
             "label": "Chapter Seventeen §5",

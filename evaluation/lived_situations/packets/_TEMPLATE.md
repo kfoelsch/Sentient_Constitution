@@ -19,7 +19,7 @@ Optional fourth line: a gap, a trend, or who already depends on this work. Use a
 
 **Your role:** (who you are in this adopter, and what you were asked to do)
 
-**Seat:** (Subcore 6-A §6 seat type and which act it is held for). Name who holds neighboring seats if the facts say.
+**Seat:** (Subcore 6-A §7 seat type and which act it is held for). Name who holds neighboring seats if the facts say.
 
 ## Situation
 

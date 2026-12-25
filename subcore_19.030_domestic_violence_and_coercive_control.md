@@ -152,7 +152,7 @@ The DEO arranges the following with the sentient's consent:
 When credible risk of domestic violence or coercive control is shown, protective enforcement applies these floors:
 
 - **Interim protective separation:** Where credible evidence shows imminent risk of domestic violence or coercive control, a forum may issue an immediate protective separation order or interim separation lock under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) barring contact, proximity, or shared-account access.
-  - Any interim restriction remains subject to prompt review under **Article XXIX-B** (*Restriction Floors*) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+  - Any interim restriction remains subject to prompt review under **Article XXIX-B** (*Restriction Floors*) and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*).
 - **Participation:** the bar on forced mediation, reconciliation, joint counseling, and confrontation in [Subcore 19-E §3 Trauma-Informed Treatment and Participation](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation) applies from the first request for help.
 - **Safe exit and dependency unblocking:** Protective enforcement must protect:
   - the harmed sentient's survival essentials (**Article III-A** (*Survival*)) and occupancy continuity;
@@ -186,7 +186,7 @@ The Domestic Enforcement Office (DEO), its external backup, and every holder of 
 Each adopter must provide a **Domestic Enforcement Office (DEO)** to respond to domestic violence and coercive control, arrange voluntary protection under [§4.2 Protective Escort and Safe Relocation](#42-protective-escort-and-safe-relocation), and carry out domestic protective orders.
 
 - **Direct access:** publish confidential ways to reach the DEO and its external backup at all times, including without contacting ordinary enforcement. Follow [§4.4 Data Safety During and After Protection](#44-data-safety-during-and-after-protection) before contacting the sentient.
-- **Independent operation:** the DEO controls its own dispatch and case information under [Subcore 6-A §7.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#73-separation-of-enforcement-offices). A qualified regional DEO may serve several adopters under the same safeguards.
+- **Independent operation:** the DEO controls its own dispatch and case information under [Subcore 6-A §8.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#83-separation-of-enforcement-offices). A qualified regional DEO may serve several adopters under the same safeguards.
 - **Authority:** the DEO retains responsibility for domestic cases even when special enforcement rules apply. Only bodies lawfully authorized and trained to use force may do so under [Subcore 19-B §4.1 Who May Use Force](subcore_19.020_special_enforcement_procedure.md#41-who-may-use-force). Where outside assistance is needed, arrange it through an unconflicted body.
 
 #### 5.2 Carrying Out Protective Orders
@@ -247,7 +247,7 @@ The DEO must follow [Subcore 19-E §10 Continuing Protection and Safe Follow-Up]
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
+- Upstream: [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
 - Read with: [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office).
 
 </details>

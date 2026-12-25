@@ -591,7 +591,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
   Declining to obey a restriction that is itself unconstitutional is not a violation at all, and no consequence may attach to it. Conduct outside these conditions falls under the separable-conduct rule above.
 - <a id="xi-d-limits-on-protest"></a>**Limits on protest:**
   - Time, place, and manner limits on protest must satisfy the limitations discipline in [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), remain content- and viewpoint-neutral, and leave ample alternative means that reach the intended audience or target.
-  - Emergency measures under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) may limit protest only as far as **Necessity** and **Proportionality** require for the specific emergency, and never by viewpoint.
+  - Emergency measures under **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) may limit protest only as far as **Necessity** and **Proportionality** require for the specific emergency, and never by viewpoint.
 
 **Protection from consequences and pretext:**
 
