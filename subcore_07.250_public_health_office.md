@@ -162,7 +162,7 @@ The office answers to no one about what it finds or how it allocates:
 
 <br>
 
-*In plain terms: the office tracks disease and health across the population, warns as soon as something changes, and keeps the health information it holds away from anyone who could use it against a sentient.*
+*In plain terms: the office tracks disease and health across the population, warns everyone automatically as soon as something changes, and keeps the health information it holds away from anyone who could use it against a sentient.*
 
 The office watches population health under the four subsections below.
 
@@ -182,9 +182,22 @@ The office keeps a continuous watch on:
 
 The office warns on these terms:
 
-- **As soon as it is seen:** it publishes a warning as soon as its charts show a real change rather than chance variation, with its evidence, its confidence, and what it does not yet know;
-- **To those who can act:** it tells the assembly, the executive, providers, and the Public Risk Office at the same time it publishes; and
-- **No softening:** a warning is never delayed or softened because it is unwelcome, and any request to do so is recorded and published.
+- **What a warning can be about:** anything the office watches under §4.1 (*What It Watches*), such as:
+  - **Disease:**
+    - an outbreak, or a new or returning illness;
+    - an illness that treatment no longer stops; or
+    - too few sentients immune in an area to stop an illness that a vaccine prevents, such as measles;
+  - **Lasting conditions:** a rise in chronic disease, mental-health crises, overdoses, or suicide;
+  - **Exposures:** contaminated food, water, or air, or another harmful exposure; and
+  - **Access and supply:** a group or place losing access to care or medicines or falling behind in health, or a shortage, now or coming, of an essential medicine or countermeasure;
+- **How a warning goes out:**
+  - **As soon as it is seen:** it publishes a warning as soon as its charts show a real change rather than chance variation, with its evidence, its confidence, and what it does not yet know;
+  - **Automatic:** the warning goes out by itself when a chart meets its published warning rule, and no one has to approve it first. Staff check it afterward and correct any error openly under [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections); and
+  - **To everyone at once:** the public, the assembly, the executive, providers, and the Public Risk Office all receive it at the same moment; and
+- **Nothing hidden:**
+  - **Open by default:** each warning and its evidence are **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications);
+  - **Narrow exceptions:** a detail, such as one that would identify a sentient, is held back only within the limits of [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions). The rest of the warning still goes out at once, and says what was held back and why; and
+  - **No softening:** a warning is never delayed or softened because it is unwelcome, and any request to do so is recorded and published.
 
 <a id="43-health-data-kept-apart"></a>
 #### 4.3 Health Data Kept Apart
@@ -201,24 +214,33 @@ The office handles health data about sentients on these terms:
 
 The office sets and certifies the thresholds that start a public health emergency on these terms:
 
-- **The thresholds:**
-  - **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
-  - **What they measure:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing; and
-  - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip;
-- **Starting early:**
-  - **Deadlier means sooner:** the more of those it infects an illness kills, the fewer cases it takes to cross a threshold, so that a deadly illness that spreads between sentients crosses at its first confirmed or strongly suspected case in an area, however slowly it spreads;
-  - **Unknown causes count:** a cluster of severe illness or deaths with no known cause crosses a threshold while tests are pending, so that a negative test for a familiar strain does not delay the start;
-  - **Immunity gaps count:** where too few sentients in an area are immune to stop an illness that a vaccine prevents, that illness crosses a threshold at its first confirmed case there;
-- **The preventive measures schedule:**
-  - **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in Chapter Eighteen §8 (*Emergencies*) apply at each threshold, choosing the least restrictive that its evidence shows will work;
-  - **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine;
-  - **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
-  - **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public;
-- **Certifying a crossing:**
-  - **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread;
-  - **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
-  - **Fixed while in force:** no threshold may change while an emergency it governs is in force, except to correct a published error that the Public Audit Office verifies; and
-  - **Open to challenge:** the Public Audit Office verifies the data behind each certification, and anyone affected may challenge a certification in a forum.
+**The thresholds:**
+
+- **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
+- **What they measure:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing; and
+- **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip.
+
+**Starting early:**
+
+- **Deadlier means sooner:** the larger the share of infected sentients an illness kills, the fewer cases it takes to cross a threshold:
+  - **First case is enough:** a deadly illness that spreads between sentients crosses at its first confirmed or strongly suspected case in an area; and
+  - **Slow spread is no excuse:** this holds however slowly the illness spreads;
+- **Unknown causes count:** a cluster of severe illness or deaths with no known cause crosses a threshold while tests are pending, so that a negative test for a familiar strain does not delay the start; and
+- **Immunity gaps count:** where too few sentients in an area are immune to stop an illness that a vaccine prevents, that illness crosses a threshold at its first confirmed case there.
+
+**The preventive measures schedule:**
+
+- **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in Chapter Eighteen §8 (*Emergencies*) apply at each threshold, choosing the least restrictive that its evidence shows will work;
+- **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine;
+- **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
+- **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public.
+
+**Certifying a crossing:**
+
+- **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread;
+- **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
+- **Fixed while in force:** no threshold may change while an emergency it governs is in force, except to correct a published error that the Public Audit Office verifies; and
+- **Open to challenge:** the Public Audit Office verifies the data behind each certification, and anyone affected may challenge a certification in a forum.
 
 <a id="5-vaccines-and-countermeasures"></a>
 ### 5. Vaccines and Countermeasures
