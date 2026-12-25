@@ -89,6 +89,7 @@ You do not have to read everything. Pick the time you have; each path builds on 
 | See all the rights on one page | [Rights at a glance](doc_architecture/generated/rights_floor_sheet.md) |
 | Read a plain-language version of every section | [Plain-terms edition](doc_architecture/generated/plain_terms_edition.md) |
 | Look up a word | [Word lookup](doc_architecture/generated/human_definition_lookup.md) |
+| Read why this exists (manifesto draft) | [A Manifesto for Accountable Systems](project/MANIFESTO_DRAFT.md) |
 | Use or adopt it in my organization, lab, platform, or cooperative | [Using or adopting it: start here](START_HERE.md) |
 | Print it | [Print pack](implementation/PRINT_PACK.md) |
 | Read the actual text from the beginning | [The Preamble](core_00.000_preamble.md) |
@@ -188,6 +189,7 @@ If any of these disagree, **the Constitution text wins**.
 - **Share feedback or ask a question:** [open an issue](https://github.com/kfoelsch/Sentient_Constitution/issues).
 - **Contribute:** see [How to contribute](CONTRIBUTING.md). Contributing is not the same as adopting.
 - **Help translate:** fluent readers can review a translation or volunteer for a language; see the [translation lane](CONTRIBUTING.md#lane-f--translations).
+- **Read the manifesto (draft):** [A Manifesto for Accountable Systems](project/MANIFESTO_DRAFT.md) — why we need open, layered governance for complex systems.
 - **See where the project is heading:** read the [Vision](project/VISION.md).
 
 <a id="editors-and-operators"></a>

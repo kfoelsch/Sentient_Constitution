@@ -1745,11 +1745,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2338:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2338_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2338_ARCHIVED_2026-12-24.md) (base commit `695d668b2`). Entries retain their original wording.
+**Historical moves 2217–2340:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2340_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2340_ARCHIVED_2026-12-24.md) (base commit `10d6c70da`). Entries retain their original wording.
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
-
-**Two thousand three hundred and fortieth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-E: Rest and Recuperation](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and forty-first move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III: Survival and Essential Access](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-survival-and-essential-access/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
@@ -1909,5 +1907,7 @@ No rule changed.
 - **Links:** every link follows.
 
 No rule changed.
+
+**Two thousand three hundred and ninetieth move (Link project/MANIFESTO_DRAFT.md in README.md, custodian, asked in session, 2026-12-24, wording only).** Linked [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md) (*A Manifesto for Accountable Systems*) in [README.md](README.md) under *Quick Find* and *Get Involved*. No rule changed.
 
 **Next file:** [README.md](README.md)

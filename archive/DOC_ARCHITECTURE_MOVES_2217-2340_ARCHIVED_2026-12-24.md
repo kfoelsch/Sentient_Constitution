@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2338
+# Archived doc_architecture move history: moves 2217–2340
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -260,3 +260,5 @@ No definition or rule changed.
 **Two thousand three hundred and thirty-seventh move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIII-C: Recertification for New Material Authority](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and thirty-eighth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and fortieth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-E: Rest and Recuperation](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
