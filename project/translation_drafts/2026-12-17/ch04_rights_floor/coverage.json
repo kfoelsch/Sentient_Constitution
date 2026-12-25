@@ -9306,32 +9306,108 @@
       "source_anchor": "#article-viii-d-large-scale-creation",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/ar.md",
+          "draft_sha256": "6e5ee76d119787d0656240524adcf7e11a8c2b91ac6fe149e03bf5f4ff8c9af8"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/bn.md",
+          "draft_sha256": "0e7eb964ca4a026016348ae17de40aa031c2f35a8536738d5909dacf86af0900"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/es.md",
+          "draft_sha256": "2273240de6398b93491b8d78097488bbcf97c1a4eb933e8bb6da8122e0b1c97d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/fa.md",
+          "draft_sha256": "2bec1f7bf37045e09097c6e4da41e5a9a847496ce35f83ce5ffe9277dc875e68"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/fr.md",
+          "draft_sha256": "c619c6e40ec92eee254b20e788fb32b151e58c4b6e22b6383a07b0109bd8504d"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/hi.md",
+          "draft_sha256": "076582c6fb0388ac33ad59c0da0b7dab85fc2892f4419ed3c9e66af6540c0462"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/id.md",
+          "draft_sha256": "c39cb679d92306bcb91590532e7f3adb04e6af492b6f4e10590c39757088f085"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/ja.md",
+          "draft_sha256": "a88d0f48ca600a273773b3e5f36503276d041bdf4cc87421b9021c3f470aee3e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/ko.md",
+          "draft_sha256": "3fce12969f574f429086c3e9be5636e4d38cacd86f338ea4b2cf3b14386887d5"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/mr.md",
+          "draft_sha256": "8c2ba6660009637436dd353234a51dc040c9ff540096ce1985314a87f50a9a48"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/pt.md",
+          "draft_sha256": "c8e06a5f4ef0b690a94e5d83da001ef14d8395472fa03b96c2a2d75b7c43c645"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/ru.md",
+          "draft_sha256": "1c3a4c80dc0d54cb7ac446142d011afcdf7b2f7c3d8d66c2b2f62f4ab7a18b43"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/ta.md",
+          "draft_sha256": "0c93c9c661862485b143d799c21681a2f8ee211c59bacae088926ba20a8fccb8"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/te.md",
+          "draft_sha256": "b6defdf4bb9fd9557a24ca0fd811ad710abff1052c1679caa4bcb7222c5de383"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/th.md",
+          "draft_sha256": "d06e24668873a5053078cd2ab356e453ac9180fe2f297cd8a2183deb341f95eb"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/tr.md",
+          "draft_sha256": "ca531676f2e6446d0ad2ea58b4d04e095a0e1e5f73a0b9e5b0428367f435d1b4"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/ur.md",
+          "draft_sha256": "d74070bbb2b14d15019cdf2e110a56985bddcf67616a58b668b5589d7ea00d1c"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/vi.md",
+          "draft_sha256": "e7a758800ae725fd10f5103cd7f28af6c46e9c7307765f2616120fb287ce8de2"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-d-large-scale-creation/zh.md",
+          "draft_sha256": "985760fec2371b77829d79b02b445c33d7c87761dec8106c9e27ff0fc9fa4a68"
+        }
+      }
     },
     "article-viii-e-derived-sentients-and-the-parent-system-relationship": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -12305,32 +12381,108 @@
       "source_anchor": "#article-xv-non-capture-and-integrity-of-office",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "6258c3a8a2b5b63daac8273c3ee07623ecfa36a5aa6b80b2ea9dd8c02abb6036",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/ar.md",
+          "draft_sha256": "f170980e8c02c791777e5cc0c245888a010315036c8fcccb4249ce4e619a4026"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/bn.md",
+          "draft_sha256": "56d97b934f416f1939d2d142f63748faee5cb141acb69c91819f1ba76a021e3f"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/es.md",
+          "draft_sha256": "807d3a0d3c39b9f4ebfaba0defb19ad84e61470f36d737ff1372bb64d0488938"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/fa.md",
+          "draft_sha256": "0c9c2be4e2d3d908454c3ff72157600b2ef7ee62b2e1f358ffafaed8b62dc6b8"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/fr.md",
+          "draft_sha256": "14f0553db99955e23681ee2c4b31593ecccb0ca6b9e45d11eb47f67ef0b01ba9"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/hi.md",
+          "draft_sha256": "d06f8c855f4a405b4506b541ec45a4178b7d677bf71775278efe515eb4c31d0c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/id.md",
+          "draft_sha256": "c6e500a3731dde68d94c5d51f8c3158dcdab6cd34a48fff2e35040a20d75a659"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/ja.md",
+          "draft_sha256": "37dbd1e001503044a77932abe8743395042e5d70df26c850b1a091951fa55c99"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/ko.md",
+          "draft_sha256": "53df62bd38f59c706ebd96388dfad5ebff09158b55167670f24f51f88bb0b6ba"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/mr.md",
+          "draft_sha256": "fb600c68f853269cc9ad3189b9d01a4cf58ccfcc0306b7a908b5387f5ad552b3"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/pt.md",
+          "draft_sha256": "78625ac8f26ec2747ff095b133ce2b278deda80860c5e6bc2302e02d66f77cfa"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/ru.md",
+          "draft_sha256": "a9f89b102e28b37eae18fe519df036152bd1f71c4f01ee90d0781f94bc1eb27a"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/ta.md",
+          "draft_sha256": "dec198865c64d36b618e194202498e9e6fcf94c98517fb2077cc5c2c3f0ac4b5"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/te.md",
+          "draft_sha256": "78bcf3cdd7b6ff3f594277591adae69575381a4c56befb30f3a7ad5f95e67b11"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/th.md",
+          "draft_sha256": "318dcc303fd45ec127ce1a8f73fb996b5fbc0943276e20760fa5f9ec224e128c"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/tr.md",
+          "draft_sha256": "e20735e9f6c12f3f27094c1cbdb8335833261d432347a4208414d4cfd1ec8b1e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/ur.md",
+          "draft_sha256": "9d91a72a71e3037dc484f1b5d8ffd62a34249b24b893abe8149246e05a0c2eb5"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/vi.md",
+          "draft_sha256": "06032a87368d7bdb32013d565d7d61c5a6f7a03729560480ebf450484827e2bc"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-non-capture-and-integrity-of-office/zh.md",
+          "draft_sha256": "5aeebeb3a0c460c06f37cfaefe034bf705cc4ae85624b36ffc667e8b0196f987"
+        }
+      }
     },
     "article-xv-a-non-capture-structure": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -14851,32 +15003,108 @@
       "source_anchor": "#article-xxvii-a-security-intelligence-and-covert-power-limits",
       "source_file_sha256": "9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65",
       "source_section_sha256": "fb6cb015c9424444227c963d63bfef8eb640feee01936d730cf428b875af7379",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/ar.md",
+          "draft_sha256": "fee2530e9850fc8119fc7c6a3a433d4d6c67a0b5c8f2191967c810f96355df23"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/bn.md",
+          "draft_sha256": "59d33ac4e47193dc89efdf76d7f5e2c5bcf3bd733de3618de186f06456abe32f"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/es.md",
+          "draft_sha256": "1c25d75befc404da8f3447415125f66e5f083f3111223f095305e302e57d2a05"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/fa.md",
+          "draft_sha256": "7f6099bcc4bd7012a65005cb0b193b29ada61e8d609775a087ec88d7f7810329"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/fr.md",
+          "draft_sha256": "30ca8906006891be7d3e0c33d4b39be05d4f51be49fd824017f0a6801b4c7f1f"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/hi.md",
+          "draft_sha256": "034a5e6b38404c00a45846cc6bbff808c8e9231f3a7a01795a5e0da7d62b3122"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/id.md",
+          "draft_sha256": "41454da04951b63ac68a1d9d7a8e32c744e21ea1d57e174834fa2a68cf4823ef"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/ja.md",
+          "draft_sha256": "0eeac65b584bef95fb717a6f4648ba117b560fb50afa0546e0d80f83416f95ae"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/ko.md",
+          "draft_sha256": "17b2a3b632339cd6e1ba9637acc98d423989b8d7c336b9d22584bb88f03c2a49"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/mr.md",
+          "draft_sha256": "e14cf9a7574ffb1482ff5f243280f200d64b9d92e5bbe93928f84a9f2ac9be78"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/pt.md",
+          "draft_sha256": "f02733d8fe4d86275816ce27f1e7ef8e2e009240e393957bc03f7f495a191f12"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/ru.md",
+          "draft_sha256": "2cc4e81d1667dc17720e2e78b43e7024afc6daef03f4aba2bb0ed5023ff41e56"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/ta.md",
+          "draft_sha256": "c3ce2eab01df5f7303fae79ef76b47b9ec2cf92e4223d5a312879cea507e05b1"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/te.md",
+          "draft_sha256": "f3699021794a7a395451414b631dfa8c8990dd602bd0baf6373846029b0490a3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/th.md",
+          "draft_sha256": "a0c9ce6bf7bc2501fec56cf23662225ea8bd919e503c684e130308281be8c8fc"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/tr.md",
+          "draft_sha256": "96fcbd60685ac9d5160a4cd1169766ba405eb1fd61f3aba7e9ad3c5c398f6b36"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/ur.md",
+          "draft_sha256": "20920c9eec236b44e24584fb82fd337b9af98f34679e699bee6157292dcd5cda"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/vi.md",
+          "draft_sha256": "e71f6895aea8c66ab920b8ffde129f2186538992a7ed325c29e17d1106c4d34d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-a-security-intelligence-and-covert-power-limits/zh.md",
+          "draft_sha256": "45c84fb34b6df09d77e2b260d396d4ef6120abfe4fa59d04d3c0dd4ae88024ae"
+        }
+      }
     },
     "article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols": {
       "source_file": "core_04.040_rights_part_e.md",
@@ -15267,32 +15495,108 @@
       "source_anchor": "#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "7c0293469160bff3f2601df131c2f2b009ff64ae407a53d44e105dbdc7d945e3",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/ar.md",
+          "draft_sha256": "56e973f19942b90af82fbe2a1a750388606c17a4b99de1842562e24d471cd0cd"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/bn.md",
+          "draft_sha256": "810c025d9fb6d78249ad82cfe892a34cbe3d94571466000257a1cf147c2afb9a"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/es.md",
+          "draft_sha256": "a6dd51c0b7f575060abe87d66db4941dd086e1862e9355bc4d86618e4ff15bf6"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/fa.md",
+          "draft_sha256": "3b0af448eed4281817d037de76a3578a43866bf91d40dfc5c0e8eb3df41beb4f"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/fr.md",
+          "draft_sha256": "4a0b3c694b543535db8293f220a53273dd510edbed660ff38a66a7c1a351f0ff"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/hi.md",
+          "draft_sha256": "bf5b2c912999618fe157cf6367e78b11973d90c388e8532b946d9e964ea22c20"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/id.md",
+          "draft_sha256": "1d48f0a0750503d326ad313d383e2d8be4b3c6637ea561a2bedc7ba9081c550f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/ja.md",
+          "draft_sha256": "deb7bbca64730672050d439bdcedb8999bac78544affd9b45458c49e4e0f033d"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/ko.md",
+          "draft_sha256": "5cc610ee92500dbc486c5e5d2757bfc1dacbc769a70f8db6b2e0fd02ac9b3f92"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/mr.md",
+          "draft_sha256": "1fe8b3aa728f40e624390fdca4e14ff11a12d59899a907f804532e5c391761d0"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/pt.md",
+          "draft_sha256": "6fc9e39671210f2300283b7870692f2af0b1b3addedeb988d925ecea824332ef"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/ru.md",
+          "draft_sha256": "742f0855004a953ea6c1bfba484d7e4544e041d217500c61a96ad12e1ff93d74"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/ta.md",
+          "draft_sha256": "f4e921066cb1d324e2aa9d1006263f44364e846253958eaba8a404a012d50b5c"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/te.md",
+          "draft_sha256": "4e7873290573f95e6a1c5da918c7c65c39491bd1278b2ab89bc779e0e9704ceb"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/th.md",
+          "draft_sha256": "ddf29da16a951b3d8d4c002e155640de7426d5a073aa8eebcba088096be29f55"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/tr.md",
+          "draft_sha256": "6580fc6bbeadd35c87dd839a9b82616450cfc18845f005f1fcd86cb9a3eb0c71"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/ur.md",
+          "draft_sha256": "f8e740757f4410744da80c8dd0d3065463e6c35d7f23cb1ac2fddfd6893ee39a"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/vi.md",
+          "draft_sha256": "3405c7457efaa48b18bcf1c3b991b874c7a7c0ca2b5e5095587184f21b3e2692"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility/zh.md",
+          "draft_sha256": "40442c6c6f2c94abf4791f4e5201fe8a48e22f523f3f7de0caca68a516797419"
+        }
+      }
     },
     "article-xxviii-f-violations-and-standing-locks": {
       "source_file": "core_04.050_rights_part_f.md",
