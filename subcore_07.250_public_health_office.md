@@ -57,7 +57,10 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 **Out of scope:** The office does not:
 
 - **Give care:** run hospitals or clinics, employ treating clinicians, or decide any sentient's treatment;
-- **Compel:** order isolation, quarantine, closure, vaccination, or treatment, which only the procedures of Chapter Eighteen §8 (*Emergencies*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) may do;
+- **Compel:** order isolation, quarantine, closure, vaccination, or treatment, which only these procedures may do:
+  - Chapter Eighteen §8 (*Emergencies*);
+  - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); and
+  - [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*);
 - **Set standards:** set the technical standards for medicines and medical products, which the Public Standards Office sets; or
 - **Grant rights in inventions:** examine or license functional works, which the Public Creation and Invention Office does.
 
@@ -68,7 +71,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 - mental-health care stands on the same footing as physical care, and a sentient in a mental-health crisis can reach a free crisis line at any hour and is met by trained health responders;
 - every medicine on the essential medicines list is affordable at a published price, and the office acts at once to restore supply when one runs short;
 - health data about a sentient is used only for health, leaves the office only as statistics or under a published rule for care, and never reaches enforcement, intelligence, immigration, or an employer;
-- taking a vaccine or treatment the office supplies stays the sentient's own choice, within the limits of [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); and
+- taking a vaccine or treatment the office supplies is the sentient's own choice, except where a requirement that protects others, such as a vaccination requirement to prevent a measles outbreak, meets the conditions of [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*), or where [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) allows care without consent; and
 - the office's warnings, guidance, and advice are public, with their evidence and confidence, and no one who gains from the answer can direct them.
 
 <a id="2-why-the-public-health-office-exists"></a>
@@ -248,7 +251,7 @@ The office watches safety and respects choice on these terms:
 
 - **Safety watch:** it watches for adverse effects with the Public Safety Office, publishes what it finds, and stops or changes distribution as soon as a real safety signal appears;
 - **Honest information:** it publishes what each countermeasure does, how well it works, its known risks, and what is not yet known, as [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) requires;
-- **Free choice:** taking a countermeasure is the sentient's own choice. Any requirement to take one is valid only within [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*), never by the office's own act; and
+- **Free choice and its limits:** taking a countermeasure is the sentient's own choice, except where a requirement that protects others, such as a vaccination requirement to prevent a measles outbreak, meets the conditions of [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*), or where [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) allows care without consent. The office never imposes a requirement by its own act; and
 - **Harm cared for:** a sentient harmed by a countermeasure the office supplied gets care and compensation without having to prove fault, once a licensed medical professional documents the harm and its likely link to the countermeasure.
 
 <a id="6-affordable-medicines"></a>
