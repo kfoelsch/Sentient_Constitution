@@ -11148,32 +11148,108 @@
       "source_anchor": "#article-xvii-a-reliability-and-trustworthiness-baseline",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "ae898ddd68188d57c82c835158de89bbc88a6fb95661fc74b65e20686d328026",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/ar.md",
+          "draft_sha256": "1cd816ccb1e7ad8b672cfe3371311b61619afa6b5738f58d1156c7fcc2b125f5"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/bn.md",
+          "draft_sha256": "6337636f550f9095d7e3c3826e7a30fe4f10ab53212f96ee222b751d191850ca"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/es.md",
+          "draft_sha256": "50a88d5d1f5402f3ce5f26446231f89bd0cda9866c02c6cd8b6c8c8d04d821ad"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/fa.md",
+          "draft_sha256": "aa47b9bfcd5fafb6369faa7da9a5493b94b2e92a595ff69f42380d54d18daf90"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/fr.md",
+          "draft_sha256": "440f61c9a199ebeaadb870278dad3d6b47e289274b406ec4a3620e33eb4ddcbf"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/hi.md",
+          "draft_sha256": "6db84d58f0614b8478f05f5f4c4a1548d88bad164d861e4f373df767bf7ed801"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/id.md",
+          "draft_sha256": "db4cd6e725e68bc95773a2fe01e9a19c263f89a77a0c99ade9067440c7b94c9f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/ja.md",
+          "draft_sha256": "ddfa99562a95ce165c9440afffde1d965eb3dbc28c85cad79b5ccfb2e130b16a"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/ko.md",
+          "draft_sha256": "67e453e9141051460a838868ca710eec1d0d0519ef211c1c7c33ff92c93db354"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/mr.md",
+          "draft_sha256": "2723dfbfdefe0614d0ad54b4acaab9b5b61c8ceaef4d8e025e81c9ea34231082"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/pt.md",
+          "draft_sha256": "9e4033f6add5bfe505ca4aea362cd0b79457db56f6eb540d8d4847b67f18f02c"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/ru.md",
+          "draft_sha256": "85ba8f5d8d70f318b89116288c6585786d00b94536743f9287225e0d56a6574f"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/ta.md",
+          "draft_sha256": "9bbadfd5d7715343b8e151b1da5ef6d8f54fe07612f73ed0ad8de6d3c3718065"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/te.md",
+          "draft_sha256": "60c103e9cfccf89a57cc040385d9fc9c3ce8dcb3829000184501b2fdafaec18f"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/th.md",
+          "draft_sha256": "e7025ce8c178162571e021893caa3158fbd0b8020288a78d11937583d28d1a65"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/tr.md",
+          "draft_sha256": "2cbea0c07534aa47e1cb99d54198cc9a53be9caa7174b48dc3c312122541bdc7"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/ur.md",
+          "draft_sha256": "552041f231e4e7a69869504d9c462c3a372d09cb4e847cfcddb747822ff17a9a"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/vi.md",
+          "draft_sha256": "31b382ef604b070a14a0b15ddddb8d943c9b69120a2fb39405320d6c892b9bdb"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/zh.md",
+          "draft_sha256": "5c5ed8f9f2f0ed152c0c8c0fa83f46378f635aeb92cb182eb189ca4bb4924621"
+        }
+      }
     },
     "article-xvii-b-right-to-redress-and-remedy": {
       "source_file": "core_04.030_rights_part_d.md",
@@ -11181,32 +11257,108 @@
       "source_anchor": "#article-xvii-b-right-to-redress-and-remedy",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "60addcb6b204ea4e3f618a66603f6c1c7efcb9b2e73dfbd1405e1f068957acab",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/ar.md",
+          "draft_sha256": "0e1628ae52c9bbc72cc434fbaa1c4624051d3c9e2c1d954605b0fe94957be6ef"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/bn.md",
+          "draft_sha256": "977644a6f8749eaebb2a89bd38c4ab3b470e8eaf7174a2b5fd72562dca979e66"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/es.md",
+          "draft_sha256": "407d8a7a26af2bbcb655c8d5965b64b817f4d5ce82e9fd9445d5a13c991ea87e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/fa.md",
+          "draft_sha256": "e4ebbc7e7af49c36d763a7be9295d1f5a6babbfe117bd43dfc09cb88247a0393"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/fr.md",
+          "draft_sha256": "d9ccc4e0661ce880e1ff099f4cf31f313dc5a18f8818062f9c9ce7dc0f5a0f73"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/hi.md",
+          "draft_sha256": "8289b453f4b6ed39966c202648c93449e40490d0de7febfe68879d02122638fe"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/id.md",
+          "draft_sha256": "8b2bac57f3131b83eb3b7a056f58d4674b80f0ef395d787ecb2a7edd03ff9022"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/ja.md",
+          "draft_sha256": "28ceafc692aa36050dadb302fe2ae1cd635d30620b83abb4ef58e3ad0d16c7e0"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/ko.md",
+          "draft_sha256": "6ad31d38cea3a83e66941f5de697c90f5b4d7d00cb958f9c79d16d71bafb5098"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/mr.md",
+          "draft_sha256": "59d88bbdc34cb1537ff1ab065a436a680b217b77a1ad36c97af653413e8cd6ef"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/pt.md",
+          "draft_sha256": "4ab9b0b328cd866880801a51ff670c5dbb548e9ac8b9b90ea537c3cb115f7291"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/ru.md",
+          "draft_sha256": "2062668ade8d70b36679616caab507d7b376babd61af7c8a2d29a733236da9df"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/ta.md",
+          "draft_sha256": "40ef4794bd8c4711f62872cb0c853e0a1283fa1b6306015a8223c43fd778b62a"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/te.md",
+          "draft_sha256": "bac6279920f6b51d579624d15393b497273db6a8179e4988485c64a0848a8a9e"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/th.md",
+          "draft_sha256": "0491b499fd11e606c643f069c8b8ce3d3a95d28b932e520c68e1fb26c10e090b"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/tr.md",
+          "draft_sha256": "2d5c803933cabe2056271f83015e1386f25c4d45e30d75ed055238fb4b4e5b08"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/ur.md",
+          "draft_sha256": "a7259be4a2cad916cbd91b6fa11eef49dcd51c6fe906bd7c8264dc7f54732d81"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/vi.md",
+          "draft_sha256": "579b7ebcd160dbb405c622ee2c245d86964f0bee32239c9c0976f74ef9a387ff"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/zh.md",
+          "draft_sha256": "6edfd98aa04ad69fdfa0101c0d1722e2ef1bbd5447662bf516d3abfcfb8c29d5"
+        }
+      }
     },
     "article-xvii-d-incentive-alignment-constraint": {
       "source_file": "core_04.030_rights_part_d.md",

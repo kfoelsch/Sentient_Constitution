@@ -103,6 +103,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) | 19/19 | drafted_unreviewed |
 | [Article VII-B: Self-Ownership of Mind](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) | 19/19 | drafted_unreviewed |
 | [Article VII-D: Voluntary Discontinuation of One's Own Existence](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) | 19/19 | drafted_unreviewed |
+| [Article XVII-A: Reliability and Trustworthiness Baseline](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) | 19/19 | drafted_unreviewed |
+| [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -146,8 +148,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
 | [Article XVI-D: Authentic Voices and System-Mediated Influence](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) | 0/19 | needs_comparison |
 | [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 0/19 | needs_comparison |
-| [Article XVII-A: Reliability and Trustworthiness Baseline](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) | 0/19 | needs_comparison |
-| [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) | 0/19 | needs_comparison |
 | [Article XVII-D: Incentive-Alignment Constraint](core_04.030_rights_part_d.md#article-xvii-d-incentive-alignment-constraint) | 0/19 | needs_comparison |
 | [Article XVII-F: Resilience and Self-Healing Baseline](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) | 0/19 | needs_comparison |
 | [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) | 0/19 | needs_comparison |

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2299
+# Archived doc_architecture move history: moves 2217–2300
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -195,3 +195,5 @@ Whether a maker or seller also counts what its products release in use is left o
 - **Wide effects:** new guidance. Judge where the effects land, count sites under common control together, and do not require coordination or a lack of other sellers.
 
 **Two thousand two hundred and ninety-ninth move (Clarify what "bounded" means for Class L, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §5.4](../subcore_08.010_system_classification.md#54-class-l-local-limited-impact-and-non-critical-systems), "Bounded covers immediate scope" and "cumulative scale and dependency intensity over time" now read as two checks, one for now and one over time. The triggers for evaluating a growing system again are in their own entry, reworded. No test changed.
+
+**Two thousand three hundredth move (Put the Class P community-activity rules in everyday words, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §5.6 Class P Ordinary Community Activity](../subcore_08.010_system_classification.md#56-class-p-ordinary-community-activity), the first two paragraphs now say in plain language when a community group stays Class P, that size only prompts a check, and how the group shows its system class if challenged. No rule changed.
