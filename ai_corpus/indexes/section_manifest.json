@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T05:13:39+00:00",
+  "generated_at": "2026-12-25T05:18:56+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1906,9 +1906,9 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 827,
+      "total_lines": 831,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":827,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":831,"anchor":"#subcore-8-a-system-classification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":66,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Systems Are Classified","level":3,"line_start":67,"line_end":99,"anchor":"#2-why-systems-are-classified"},
         {"header":"3. How to Classify a System","level":3,"line_start":100,"line_end":199,"anchor":"#3-how-to-classify-a-system"},
@@ -1935,16 +1935,16 @@
         {"header":"8.2 Evaluation Depth for Each System Class","level":4,"line_start":629,"line_end":640,"anchor":null},
         {"header":"8.3 Moving to a Higher System Class","level":4,"line_start":641,"line_end":654,"anchor":null},
         {"header":"8.4 Insider Reporting of a Domain Crossing","level":4,"line_start":655,"line_end":675,"anchor":"#84-insider-reporting-of-a-domain-crossing"},
-        {"header":"9. Light Classification Challenge Procedure","level":3,"line_start":676,"line_end":740,"anchor":"#9-light-classification-challenge-procedure"},
+        {"header":"9. Light Classification Challenge Procedure","level":3,"line_start":676,"line_end":744,"anchor":"#9-light-classification-challenge-procedure"},
         {"header":"9.1 Where a Challenge Goes","level":4,"line_start":693,"line_end":702,"anchor":"#91-where-a-challenge-goes"},
-        {"header":"9.2 The Operating Party Answers First","level":4,"line_start":703,"line_end":710,"anchor":"#92-the-operating-party-answers-first"},
-        {"header":"9.3 Incomplete, Related, and Repeat Challenges","level":4,"line_start":711,"line_end":721,"anchor":"#93-incomplete-related-and-repeat-challenges"},
-        {"header":"9.4 Operation Continues During a Challenge","level":4,"line_start":722,"line_end":735,"anchor":"#94-operation-continues-during-a-challenge"},
-        {"header":"9.5 Forum Capacity for Waves of Challenges","level":4,"line_start":736,"line_end":740,"anchor":"#95-forum-capacity-for-waves-of-challenges"},
-        {"header":"10. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":741,"line_end":770,"anchor":"#10-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"11. Domain Taxonomy and Ordinary Examples","level":3,"line_start":771,"line_end":827,"anchor":"#11-domain-taxonomy-and-ordinary-examples"},
-        {"header":"11.1 Published Domain Map","level":4,"line_start":786,"line_end":809,"anchor":"#111-published-domain-map"},
-        {"header":"11.2 Ordinary Application Examples","level":4,"line_start":810,"line_end":827,"anchor":"#112-ordinary-application-examples"}
+        {"header":"9.2 The Operating Party Answers First","level":4,"line_start":703,"line_end":714,"anchor":"#92-the-operating-party-answers-first"},
+        {"header":"9.3 Incomplete, Related, and Repeat Challenges","level":4,"line_start":715,"line_end":725,"anchor":"#93-incomplete-related-and-repeat-challenges"},
+        {"header":"9.4 Operation Continues During a Challenge","level":4,"line_start":726,"line_end":739,"anchor":"#94-operation-continues-during-a-challenge"},
+        {"header":"9.5 Forum Capacity for Waves of Challenges","level":4,"line_start":740,"line_end":744,"anchor":"#95-forum-capacity-for-waves-of-challenges"},
+        {"header":"10. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":745,"line_end":774,"anchor":"#10-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"11. Domain Taxonomy and Ordinary Examples","level":3,"line_start":775,"line_end":831,"anchor":"#11-domain-taxonomy-and-ordinary-examples"},
+        {"header":"11.1 Published Domain Map","level":4,"line_start":790,"line_end":813,"anchor":"#111-published-domain-map"},
+        {"header":"11.2 Ordinary Application Examples","level":4,"line_start":814,"line_end":831,"anchor":"#112-ordinary-application-examples"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {

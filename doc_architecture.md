@@ -1749,8 +1749,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and forty-first move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III: Survival and Essential Access](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-survival-and-essential-access/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
-
 **Two thousand three hundred and forty-second move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIV: Stakeholder System Participation, Representation, and Due Process](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and forty-third move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XI: Conscience, Expression, Silence, and Press](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
@@ -1909,5 +1907,7 @@ No rule changed.
 No rule changed.
 
 **Two thousand three hundred and ninetieth move (Link project/MANIFESTO_DRAFT.md in README.md, custodian, asked in session, 2026-12-24, wording only).** Linked [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md) (*A Manifesto for Accountable Systems*) in [README.md](README.md) under *Quick Find* and *Get Involved*. No rule changed.
+
+**Two thousand three hundred and ninety-first move (Split the answer deadline bullet in Subcore 8-A §9.2, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §9.2 The Operating Party Answers First](subcore_08.010_system_classification.md#92-the-operating-party-answers-first), the bullet on when the answer is due now has sub-bullets for how long the window is and for the Tier C case. No rule changed.
 
 **Next file:** [README.md](README.md)

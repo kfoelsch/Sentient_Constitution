@@ -704,7 +704,11 @@ A classification finding resting on [Domain-Specific Materiality](definitions/ma
 
 A challenge goes first to the Operating Party's published challenge route:
 
-- **When the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more critical of two findings: the system class or institution class the Operating Party holds, and any one the challenge shows on a prima facie basis. Where the Operating Party holds none, or holds Class P, it is Tier C ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)).
+- **When the answer is due:** inside the **response window**, counted from the challenge.
+  - **How long the window is:** the intake target of the Tier that matches the more critical of these two findings:
+    - the system class or institution class the Operating Party holds
+    - any system class or institution class the challenge shows on a prima facie basis
+  - **If the Operating Party holds none, or holds Class P:** it is counted at Tier C, under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
 - **When a forum steps in:** when the answer does not settle the matter or does not come, and directly where delay would endanger rights, evidence, or independence.
 
 <a id="93-incomplete-related-and-repeat-challenges"></a>
