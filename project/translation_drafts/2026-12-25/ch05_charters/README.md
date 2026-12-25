@@ -78,6 +78,8 @@ Reuse aligned prose selectively, remap chapter numbers and links to current targ
 
 ## Coverage
 
+Current coverage: **32/65 sections**, 608 unreviewed locale drafts.
+
 Current coverage: **7/65 sections**, 133 unreviewed locale drafts.
 
 See [coverage.json](coverage.json) for per-section source pins, locale status and draft hashes. Sections marked `drafted_unreviewed` still require independent fluent review. The [progress ledger](../../TRANSLATION_PROGRESS.md) records the batch.

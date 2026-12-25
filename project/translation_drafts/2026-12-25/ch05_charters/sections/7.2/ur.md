@@ -1,0 +1,17 @@
+<!-- locale: ur -->
+<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- canonical-section-sha256: 289c0473b127069ecb621c9ce88606391fb78a4a4b43b6144a89fd990655a2d6 -->
+<!-- source-title: 7.2 Standing Check -->
+<!-- source-anchor: #72-standing-check -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 7.2 سٹینڈنگ چیک
+
+اس سے پہلے کہ کوئی حساس شخص احاطہ دفتر لے، چارٹرڈ پارٹی چیک کرتی ہے اور ریکارڈ کرتی ہے کہ:
+
+- نہیں [کھڑے تالا](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) یا [خصوصی تالا](core_12.000_violation_consequences.md#45-special-locks)سمیت [ادارہ جاتی اتھارٹی اسٹینڈنگ لاک](core_12.000_violation_consequences.md#45-special-locks)، نافذ ہے جو دفتر کے نامزد راستے کو روکتا ہے (بقیہ تالا گیٹ **آرٹیکل XIII-A** (*ادارہ جاتی اختیار کے قفل اور تعطل*))
+- نہیں [عبوری ہولڈ](definitions/accountability_and_redress.md#defa-s113-interim-hold) (**آرٹیکل XIII-A** (*ادارہ جاتی اختیار کے قفل اور تعطل*)) اس دفتر کے جذباتی پر نافذ ہے؛
+- شائع شدہ [قابلیت بار](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) اس نام کے راستے کو پورا کیا جاتا ہے، اہلیت کی منظوری کے ساتھ جہاں نامزد پاتھ وے کی ضرورت ہوتی ہے؛ اور
+- ہر تنازعہ کے تحت انکشاف کیا گیا ہے۔ **CI-6.210** (*تنازعہ سالمیت، اینٹی کیپچر، اور اینٹی کرپشن*) اور ہولڈر سے آزاد سیٹ اور اس کے تحت کسی بھی کولنگ آف پیریڈ کے ذریعے کلیئر کیا جاتا ہے۔ **20-E §3** (*کردار کے معیار، تقرری کے معیارات، اور ہٹانے کے راستے*) کا مشاہدہ کیا جاتا ہے۔ [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
+
+صرف تصدیق شدہ کھڑے ریکارڈ شمار ہوتے ہیں، اور صرف کے ذریعے [کھڑے ہونے کے لیے تصدیق شدہ ان پٹس](definitions/standing.md#defa316-verified-inputs-for-standing) گیٹ ایک غیر تصدیق شدہ الزام، ایک افواہ، ایک ساکھ، سماجی وقار، یا ہولڈر کی شناخت، پس منظر، صحت، یا معذوری جیسے کہ قائم نہیں ہے اور اس پر غور نہیں کیا جاتا ہے۔ یہ سیکشن کوئی لاک، کوئی ہولڈ، کوئی بار، اور کوئی سٹینڈنگ ریکارڈ نہیں بناتا ہے۔
