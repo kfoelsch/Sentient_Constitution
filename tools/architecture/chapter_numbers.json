@@ -1217,6 +1217,20 @@
       "pre_consolidation_original_file": "core_09_c_system_alignment_certification_record_recertification.md"
     },
     {
+      "old_id": "Subcore 8-A §7 (split)",
+      "original_file": "subcore_08.070_duties_by_system_class.md",
+      "machine_id": "SUB-08070",
+      "display_id": "S8-G",
+      "layer": "SUBCORE",
+      "core_home": "08",
+      "title": "S8-G",
+      "destination_file": "subcore_08.070_duties_by_system_class.md",
+      "status": "active",
+      "machine_number": "08070",
+      "layer_digit": "0",
+      "ordinal_name": "S8-G"
+    },
+    {
       "old_id": "none",
       "original_file": "subcore_10.010_system_certification_record_contents.md",
       "machine_id": "SUB-08050",
@@ -4320,6 +4334,6 @@
   ],
   "filename_number_format": "CC.LSS",
   "expected_core_count": 35,
-  "expected_subcore_count": 96,
+  "expected_subcore_count": 97,
   "expected_corpus_count": 77
 }

@@ -70,6 +70,6 @@ Institutional findings do not certify a system or displace a system's own go-liv
 
 ---
 
-**Previous file:** [subcore_08.060_system_alignment_certification_records_recertification.md](subcore_08.060_system_alignment_certification_records_recertification.md)
+**Previous file:** [subcore_08.070_duties_by_system_class.md](subcore_08.070_duties_by_system_class.md)
 
 **Next file:** [subcore_09.010_institution_class_evaluation_items.md](subcore_09.010_institution_class_evaluation_items.md)

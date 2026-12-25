@@ -649,7 +649,7 @@ A system's own governance, incentives, and contestability are still evaluated he
 
 It is published through the [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) at public-baseline fidelity, under the substitute and hold-back rules of the **[Subcore 4-B §6 Type O baseline](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)**. For **Class A**, **Class B**, and **Class C** systems it is also part of the [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and [§4.4.1 Type O Baseline Disclosure](#441-type-o-baseline-disclosure) verifies that it is actually published.
 
-For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
+For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
 
 <a id="42-systemic-scope-and-risk-factors"></a>
 #### 4.2 Systemic Scope and Risk Factors
@@ -896,7 +896,7 @@ Their consequences are set in [Subcore 8-D §4 Certification Outcomes](subcore_0
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §7 Duties for Each System Class](subcore_08.010_system_classification.md#7-duties-for-each-system-class) (S8-A §7).
+- Upstream: [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class).
 - Read with:
   - [§3.2 How System Class Scales Every Evaluation](#32-how-system-class-scales-every-evaluation);
   - [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);
@@ -909,7 +909,7 @@ Their consequences are set in [Subcore 8-D §4 Certification Outcomes](subcore_0
 
 *In plain terms: every system class comes with duties. Reviewers must see that each one is carried out in practice, not only written down.*
 
-Certification must evaluate whether the system meets, in actual operation, every duty that [Subcore 8-A §7 Duties for Each System Class](subcore_08.010_system_classification.md#7-duties-for-each-system-class) sets for its system class. The duties stay there. This subsection says how they are tested.
+Certification must evaluate whether the system meets, in actual operation, every duty that [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets for its system class. The duties stay there. This subsection says how they are tested.
 
 **Duties tested here.** For each duty, the evaluation looks for evidence from operation, at the strictness the system class sets:
 
@@ -932,11 +932,11 @@ It also looks for evidence on attack, failure, and control:
   - **Attack testing and response:** the tests its system class requires took place, the weaknesses they found were fixed, and the response to any real attack was as fast as required.
 - **Failure and recovery:**
   - **Failure and resilience:** the ways the system can fail are modeled, tested, contained, and disclosed as its system class requires.
-  - **Continuity:** fallback and recovery work within times that match the system class, under [Subcore 8-A §7.1.15 Continuity](subcore_08.010_system_classification.md#7115-continuity). A written plan alone does not show this.
+  - **Continuity:** fallback and recovery work within times that match the system class, under [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity). A written plan alone does not show this.
 - **Control and capacity:**
-  - **Concentration:** the indicators, thresholds, and mitigation plans of [Subcore 8-A §7.1.4 Concentration of Control](subcore_08.010_system_classification.md#714-concentration-of-control) exist, and a trigger that fired was acted on in time.
-  - **Scarce capacity:** where the system offers it, the priority rules of [Subcore 8-A §7.2 Scarce Capacity, APIs, and Traffic Priority](subcore_08.010_system_classification.md#72-scarce-capacity-apis-and-traffic-priority-class-abc) are published and were followed when capacity ran short.
-  - **Surcharges:** any commercial-use charge meets [Subcore 8-A §7.3 Commercial-Use Surcharges and Reinvestment](subcore_08.010_system_classification.md#73-commercial-use-surcharges-and-reinvestment).
+  - **Concentration:** the indicators, thresholds, and mitigation plans of [Subcore 8-G §5.3 Concentration of Control](subcore_08.070_duties_by_system_class.md#53-concentration-of-control) exist, and a trigger that fired was acted on in time.
+  - **Scarce capacity:** where the system offers it, the priority rules of [Subcore 8-G §10.1 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)](subcore_08.070_duties_by_system_class.md#101-scarce-capacity-apis-and-traffic-priority-class-abc) are published and were followed when capacity ran short.
+  - **Surcharges:** any commercial-use charge meets [Subcore 8-G §10.2 Commercial-Use Surcharges and Reinvestment](subcore_08.070_duties_by_system_class.md#102-commercial-use-surcharges-and-reinvestment).
 
 **Duties tested elsewhere.** These findings are cited here and not made again:
 
@@ -948,7 +948,7 @@ It also looks for evidence on attack, failure, and control:
 
 - **Other audits are used, not repeated:** a current audit or verification by an independent body counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
 - **First certification:** a system not yet in operation shows each duty by testing, and by a monitoring plan that starts when it goes live. The next recertification tests the duty in operation.
-- **Class L and Class P:** a Class L system gives simpler evidence, in proportion to its limited effects. A Class P system is evaluated only where it seeks certification, and only on the duties [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class) gives it.
+- **Class L and Class P:** a Class L system gives simpler evidence, in proportion to its limited effects. A Class P system is evaluated only where it seeks certification, and only on the duties [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) gives it.
 - **Defects:** each of these is a certification defect, with the consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes):
   - a duty that exists only on paper;
   - required monitoring that is missing or misreported; and

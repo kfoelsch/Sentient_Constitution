@@ -753,4 +753,4 @@ These items, in the System Certification Record, may supply verified input for a
 
 **Previous file:** [subcore_08.050_system_certification_record_contents.md](subcore_08.050_system_certification_record_contents.md)
 
-**Next file:** [core_09.000_institutional_alignment_certification_evaluation.md](core_09.000_institutional_alignment_certification_evaluation.md)
+**Next file:** [subcore_08.070_duties_by_system_class.md](subcore_08.070_duties_by_system_class.md)

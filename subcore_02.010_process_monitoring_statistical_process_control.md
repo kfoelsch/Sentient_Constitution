@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 2-A** under Chapter Two (*Values and Principles*).
 >
 > **Upstream:** [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
-> **Downstream:** [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
+> **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
 
 </details>
 
@@ -143,7 +143,7 @@ Each assessment is stated, published, and used on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- Read with: [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class).
+- Read with: [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class).
 
 </details>
 
@@ -167,7 +167,7 @@ Each process has a **monitoring class**, set as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class).
+- Upstream: [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class).
 - Downstream: [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) (*tested in a System's certification*); [Subcore 9-A §4 The Eight Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#4-the-eight-evaluation-items) (*item 8, tested in an Institution's certification*).
 - Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (17.000 §5) (*Review cadence*).
 
@@ -201,7 +201,7 @@ The duties are cumulative. Each class carries every duty of the classes below it
   - **Verified figures:** the Public Audit Office verifies the method and the figures at each certification and audit.
   - **Toward six sigma:** tolerances tighten as the process improves, with the long-term aim of about 3.4 results out of tolerance per million wherever the process can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a failure under this Subcore.
 
-**Continuous in Systems of Class A, B, and C:** a System of one of these system classes gathers and charts its results continuously, as they arrive, whatever the monitoring class of the process. [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class) sets this duty, and it also covers continuity and security there. The monitoring class still decides which methods, limits, and verification apply.
+**Continuous in Systems of Class A, B, and C:** a System of one of these system classes gathers and charts its results continuously, as they arrive, whatever the monitoring class of the process. [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets this duty, and it also covers continuity and security there. The monitoring class still decides which methods, limits, and verification apply.
 
 **Rare and catastrophic events:** control charts cannot see events that are too rare to chart. Where §3 (*Measuring a Process's Risk*) finds a realistic irreversible or catastrophic outcome, at any class from L upward:
 

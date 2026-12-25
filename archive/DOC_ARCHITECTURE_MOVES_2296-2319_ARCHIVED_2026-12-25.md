@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2317
+# Archived doc_architecture move history: moves 2296–2319
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -44,3 +44,5 @@ No duty changed.
 **Two thousand three hundred and seventeenth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article II-E: Data Handling and Network Dependency](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and seventeenth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article II-E: Data Handling and Network Dependency](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-ii-e-data-handling-and-network-dependency/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and nineteenth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIII-B: Institutional Formation and Business Creation](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

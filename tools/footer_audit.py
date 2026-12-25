@@ -117,6 +117,7 @@ CORE_CHAIN = (
     "subcore_08.040_system_alignment_certification_forum_process_outcomes.md",
     "subcore_08.050_system_certification_record_contents.md",
     "subcore_08.060_system_alignment_certification_records_recertification.md",
+    "subcore_08.070_duties_by_system_class.md",
     "core_09.000_institutional_alignment_certification_evaluation.md",
     "subcore_09.010_institution_class_evaluation_items.md",
     "subcore_09.020_institutional_alignment_certification_evaluation.md",
