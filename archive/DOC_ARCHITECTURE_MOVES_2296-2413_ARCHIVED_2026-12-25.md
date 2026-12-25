@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2412
+# Archived doc_architecture move history: moves 2296–2413
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -281,3 +281,5 @@ No rule changed.
 **Two thousand four hundred and eleventh move (Extend Chapter Seven translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [§3.1](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/3.1/ar.md), [§3.2](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/3.2/ar.md), [§3.6](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/3.6/ar.md), [§3.8.1](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/3.8.1/ar.md), [§3.8.2](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/3.8.2/ar.md), [§3.8.3](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/3.8.3/ar.md). The Chapter Seven tracker records source and draft hashes and locale coverage. Published translations remain unchanged. No rule changed. Committed.
 
 **Two thousand four hundred and twelfth move (Custodian sign-off on Subcore 8-A, custodian, stated in session, 2026-12-25).** The custodian signed off on [Subcore 8-A System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification). The sign-off covers the whole file, with every change through move 2401. It does not cover the sections that moved out of the file, which are now in Subcore 8-G and Subcore 9-A. The sign-off ledger and the subcore consistency tracker are updated.
+
+**Two thousand four hundred and thirteenth move (Plan a guided entry pilot, custodian, invited in session, 2026-12-25, planning only).** Saved a [future pilot](../project/plans/guided_entry_pilot.md) for testing the home care example with unfamiliar readers, separate from the manifesto. No rule changed.
