@@ -45,7 +45,7 @@ Subcore 8-A is the constitutional owner of **system classification**:
 
 - [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Subcore 8-B — System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) apply system classification to certification and review.
 - [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) owns the canonical definitions of *Risk*, *Material Impact*, and *Dependency*; this Subcore owns how systems are classified using those meanings.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §9.2 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §9 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
 - [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*) owns steward obligations. [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) decides who is a steward.
 
 **Subcore scope:** This Subcore covers:
@@ -58,9 +58,10 @@ Subcore 8-A is the constitutional owner of **system classification**:
 - **Duties and reclassification:**
   - [§7 Duties for Each System Class](#7-duties-for-each-system-class) points to the scaled duties, which [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets;
   - [§8 Reclassification](#8-reclassification) sets when a system is reassessed, how deep the evaluation goes, what moves it to a higher system class, and how insiders report that it has crossed a line;
-- **Domain-crossing procedures and examples:**
-  - [§9 Domain-Crossing Procedures: Small Businesses and Light Classification Challenges](#9-domain-crossing-procedures-small-businesses-and-light-classification-challenges) sets the small-business policy-once rule and light classification challenges;
-  - [§10 Domain Taxonomy and Ordinary Examples](#10-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples.
+- **Challenges, small businesses, and examples:**
+  - [§9 Light Classification Challenge Procedure](#9-light-classification-challenge-procedure) sets how a classification is challenged without shutting anyone down;
+  - [§10 Small Businesses: Routine Decisions and Policy-Once Rule](#10-small-businesses-routine-decisions-and-policy-once-rule) sets how a small business applies the lines to its own decisions;
+  - [§11 Domain Taxonomy and Ordinary Examples](#11-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples.
 
 <a id="2-why-systems-are-classified"></a>
 ### 2. Why Systems Are Classified
@@ -658,7 +659,7 @@ A system moves up when it comes to meet the test of a higher system class. No se
 Anyone inside an Operating Party that is below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) who notices it crossing a line has a duty to report the crossing:
 
 - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
-- **Where it goes:** the route in [§9.2 Light Classification Challenge Procedure](#92-light-classification-challenge-procedure). Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
+- **Where it goes:** the route in [§9 Light Classification Challenge Procedure](#9-light-classification-challenge-procedure). Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
 - **Protection:** the report is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) and has no protection.
 - **Records kept:** from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them ([Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)).
 - **A crossing is not a wrong:** crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
@@ -671,23 +672,85 @@ Anyone inside an Operating Party that is below every line of [Domain-Specific Ma
   - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.3 Moving to a Higher System Class](#83-moving-to-a-higher-system-class) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
 - **The burden stays:** the duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
 
-<a id="9-domain-crossing-procedures-small-businesses-and-light-classification-challenges"></a>
-### 9. Domain-Crossing Procedures: Small Businesses and Light Classification Challenges
+<a id="9-light-classification-challenge-procedure"></a>
+### 9. Light Classification Challenge Procedure
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required).
+- Upstream: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Read with: [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability); [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>
 
 <br>
 
-*In plain terms: these two operational procedures govern how small businesses apply Domain-Specific Materiality without bureaucracy, and how classification challenges run lightly without shutting anyone down.*
+*In plain terms: anyone who thinks a group is in the wrong system class can say so by naming the line it crossed. The group answers first, and nothing shuts down just because the question is open.*
 
-<a id="91-small-businesses-routine-decisions-and-policy-once-rule"></a>
-#### 9.1 Small Businesses: Routine Decisions and Policy-Once Rule
+The challenger names a specific crossing, and the Operating Party answers with its written showing and reasons. Because one yes makes an Operating Party at least Class L, the route is kept light. The subsections below say how.
+
+<a id="91-where-a-challenge-goes"></a>
+#### 9.1 Where a Challenge Goes
+
+A classification finding resting on [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
+
+- **For a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
+- **For an Institution:**
+  - [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers); and
+  - [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
+
+<a id="92-the-operating-party-answers-first"></a>
+#### 9.2 The Operating Party Answers First
+
+A challenge goes first to the Operating Party's published challenge route:
+
+- **When the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more critical of two findings: the system class or institution class the Operating Party holds, and any one the challenge shows on a prima facie basis. Where the Operating Party holds none, or holds Class P, it is Tier C ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)).
+- **When a forum steps in:** when the answer does not settle the matter or does not come, and directly where delay would endanger rights, evidence, or independence.
+
+<a id="93-incomplete-related-and-repeat-challenges"></a>
+#### 9.3 Incomplete, Related, and Repeat Challenges
+
+These rules keep each challenge clear, and keep the same question from being decided twice:
+
+- **A challenge that names no crossing is returned, not decided:** the Operating Party asks the challenger to name one:
+  - **not a ruling:** this is a completeness step, not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again; and
+  - **at a forum:** such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-3-published-intake-classes), and is not refused at intake.
+- **Related challenges are heard once:** challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), are heard as one matter under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- **A finding stands until something changes:** a finding on a named crossing holds until the Operating Party's activity changes materially or new evidence about the crossing is shown, as [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) describes. A repeat challenge with neither is answered by pointing to the finding.
+
+<a id="94-operation-continues-during-a-challenge"></a>
+#### 9.4 Operation Continues During a Challenge
+
+A challenge does not stop the Operating Party, because classification blocks no operation ([Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)):
+
+- **While it is pending:**
+  - a pending challenge leaves the Operating Party running, and the result is a System Charter or Institutional Charter to publish or correct; and
+  - a forum may still grant interim protection under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) where harm to others is shown.
+- **When a request for a System Charter or Institutional Charter is also open:**
+  - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal;
+  - a challenge is review-worthy when it names a specific crossing in a named domain, and the Operating Party's written showing leaves a real question about it. The Operating Party does not judge that for itself; and
+  - a review-worthy challenge extends the due date: a new resolution window starts when it is decided.
+- **If Class L is found:** the date of the finding counts as a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at Tier L.
+
+<a id="95-forum-capacity-for-waves-of-challenges"></a>
+#### 9.5 Forum Capacity for Waves of Challenges
+
+Forums plan capacity for challenges. Waves of classification challenges, such as when a line moves or an Operating Party on a shared system is reclassified, are a foreseeable surge under [Subcore 17-C §13 Reserve, Substitute, and Surge Capacity](subcore_17.030_forum_continuity.md#13-reserve-substitute-and-surge-capacity). Core sets no number for it.
+
+<a id="10-small-businesses-routine-decisions-and-policy-once-rule"></a>
+### 10. Small Businesses: Routine Decisions and Policy-Once Rule
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Read with: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
+
+</details>
+
+<br>
+
+*In plain terms: a small business runs its own affairs. It needs constitutional seats only for an act that crosses a line, and a policy it applies again and again counts once.*
 
 A small business — one run by a single sentient or a few — decides its own affairs without placing constitutional seats unless an act crosses a line under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
 
@@ -704,37 +767,8 @@ A small business — one run by a single sentient or a few — decides its own a
 - **Limits for routine choices:** an adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the domain tests imply, are published and open to review, and cannot move the line. Core sets no number.
 - **Seats in common:** a small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
 
-<a id="92-light-classification-challenge-procedure"></a>
-#### 9.2 Light Classification Challenge Procedure
-
-A classification finding resting on [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
-
-- **For a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
-- **For an Institution:**
-  - [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers); and
-  - [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
-
-The challenger names a specific crossing, and the Operating Party answers with its written showing and reasons. Because one yes makes an Operating Party at least Class L, the route is kept light in six ways:
-
-- **The Operating Party answers first:** a challenge goes first to the Operating Party's published challenge route:
-  - **when the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more critical of two classes: the class the Operating Party holds, and any class the challenge shows on a prima facie basis. Where the Operating Party holds no class, or holds Class P, it is Tier C ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)); and
-  - **when a forum steps in:** when the answer does not settle the matter or does not come, and directly where delay would endanger rights, evidence, or independence.
-- **A challenge that names no crossing is returned, not decided:** the Operating Party asks the challenger to name one:
-  - **not a ruling:** this is a completeness step, not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again; and
-  - **at a forum:** such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-3-published-intake-classes), and is not refused at intake.
-- **Related challenges are heard once:** challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), are heard as one matter under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
-- **A finding stands until something changes:** a finding on a named crossing holds until the Operating Party's activity changes materially or new evidence about the crossing is shown, as [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) describes. A repeat challenge with neither is answered by pointing to the finding.
-- **A challenge does not stop the Operating Party:** classification blocks no operation ([Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)):
-  - a pending challenge leaves the Operating Party running, and the result is a System Charter or Institutional Charter to publish or correct;
-  - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal;
-  - a challenge is review-worthy when it names a specific crossing in a named domain, and the Operating Party's written showing leaves a real question about it. The Operating Party does not judge that for itself;
-  - a review-worthy challenge extends the due date: a new resolution window starts when it is decided;
-  - when an Operating Party is found Class L, the date of the finding counts as a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at Tier L; and
-  - a forum may still grant interim protection under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) where harm to others is shown.
-- **Forums plan capacity for it:** waves of classification challenges, such as when a line moves or an Operating Party on a shared system is reclassified, are a foreseeable surge under [Subcore 17-C §13 Reserve, Substitute, and Surge Capacity](subcore_17.030_forum_continuity.md#13-reserve-substitute-and-surge-capacity). Core sets no number for it.
-
-<a id="10-domain-taxonomy-and-ordinary-examples"></a>
-### 10. Domain Taxonomy and Ordinary Examples
+<a id="11-domain-taxonomy-and-ordinary-examples"></a>
+### 11. Domain Taxonomy and Ordinary Examples
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -748,8 +782,8 @@ The challenger names a specific crossing, and the Operating Party answers with i
 
 *In plain terms: publish a map of real-world domains so sentients can find what is governed, and apply ordinary market and intermediary examples honestly.*
 
-<a id="101-published-domain-map"></a>
-#### 10.1 Published Domain Map
+<a id="111-published-domain-map"></a>
+#### 11.1 Published Domain Map
 
 Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace class, stewardship level, or impact analysis.
 
@@ -772,8 +806,8 @@ At minimum, publish entries for:
 
 Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real risk, impact, or dependency is higher than that domain’s usual pattern.
 
-<a id="102-ordinary-application-examples"></a>
-#### 10.2 Ordinary Application Examples
+<a id="112-ordinary-application-examples"></a>
+#### 11.2 Ordinary Application Examples
 
 Markets, payment rails, matchers, ranking engines, and other intermediaries stay in scope when sentients depend on them, when they coordinate others at scale, or when they shape what information sentients see and trust.
 
