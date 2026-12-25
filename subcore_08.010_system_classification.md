@@ -571,16 +571,21 @@ Find the system's class in the summary, then read its section. The sections gove
 | **Failure** | Tested continuously | Modeled and disclosed | Visible and controlled | Visible and contained | Stays private |
 | **Continuity** | Keeps running | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
 
+**Stepping in** means acting on a running system to prevent or stop harm: changing, limiting, pausing, isolating, or stopping it. Only those with the authority to do so may step in, whether they are inside the operator or outside it. The duty is to have a way of stepping in that works in time, is not blocked, and shows afterward who used it and why.
+
 These rules apply to every section:
 
 - **How strictness is set:** duties scale under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 - **Operating terms:** the terms in **CJS-3.105** (*Operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) apply as strictly as the core duty of the system's class.
 - **Certification:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Its evaluation under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether each duty is met in practice. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
 - **Rules behind these duties:**
-  - **SAC depth:** [§8.2 Reclassification Requirement](#82-reclassification-requirement) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
-  - **SAC timing:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) owns the intervals and the audit halfway through each one.
-  - **Being understood:** [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
-  - **Process monitoring:** [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) holds the full method.
+  - **Certification:**
+    - **Depth:** [§8.2 Reclassification Requirement](#82-reclassification-requirement) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
+    - **Timing:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) owns the intervals and the audit halfway through each one.
+  - **Other duties:**
+    - **Being understood:** [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
+    - **Process monitoring:** [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) holds the full method.
+    - **Stepping in:** **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) sets who may step in and within what limits, and **CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*) sets what makes it work.
 
 ##### 7.1.1 Class A Duties
 
