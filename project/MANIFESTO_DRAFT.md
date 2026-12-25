@@ -2,17 +2,21 @@
 
 > **Status (non-operative):** Working draft for discussion and refinement. This document is **not** binding constitutional or incorporated text, cannot narrow any `core_*` file, and reading or sharing it is not adoption. For the Constitution itself, start at [README.md](../README.md) or the [Preamble](../core_00.000_preamble.md).
 
+> **How much of a sentient's finite existence can we return to them to spend as they choose?**
+
 ---
 
 ## 1. *Homo systematicus*
 
-We used to describe ourselves as *Homo sapiens*—the wise ape, the tool-maker. That description is no longer enough. We have become ***Homo systematicus***: beings who do not merely use tools, but live inside systems.
+We call ourselves *Homo sapiens*, the wise human, and sometimes *Homo faber*, the maker of tools. Those names are no longer enough. We have become ***Homo systematicus***: beings who do not merely use tools, but live inside systems.
 
 Credit algorithms, supply chains, platforms, courts, workplaces, hospitals, markets, and now artificial intelligence decide who gets heard, who gets paid, who gets credit, who absorbs risk, and who waits in line until their claim expires. We depend on these systems to survive and flourish. Just as importantly, they shape us.
 
+Tammy Dobbs, an Arkansan with cerebral palsy, depended on 56 hours of home care a week. In 2016 the state began using an algorithm to set those hours, and [it cut them to 32](https://cdt.org/insights/what-happens-when-computer-programs-automatically-cut-benefits-that-disabled-people-rely-on-to-survive/). It took legal aid, lawsuits, and public pressure before the state stopped using it. Nobody should need a lawsuit to challenge a number that decides how they live.
+
 Systems teach. Every system tells the people and AIs inside it what pays and what costs—through salaries, promotions, rankings, access, protection, and silence. If a system rewards hiding defects and shifting harm onto strangers, it does not matter what its mission statement says. It is training its participants to extract and conceal.
 
-Now we are building non-human sentients inside those very systems. Whatever rules and incentives we bake into our institutions today will shape every mind—biological or artificial—that comes after us.
+Now we may be building non-human sentients inside those very systems. Whether a given AI is sentient can be an open question, and the Constitution protects it while that question is open. Whatever rules and incentives we bake into our institutions today will shape every mind—biological or artificial—that comes after us. The name *Homo systematicus* is human, but the condition is not only ours: any mind that lives inside a system is shaped by it.
 
 Sentients cannot opt out of systems. We can only choose whether to shape them deliberately for shared flourishing, or let them shape us by drift, inertia, and extraction.
 
@@ -24,14 +28,14 @@ Today's dominant systems have the lens pointed the wrong way.
 
 Ordinary sentients live under constant observation—tracked, profiled, scored, nudged, and monetized down to the keystroke. Meanwhile, the institutions, markets, algorithms, and authorities that exercise power over their lives operate behind trade secrets, nondisclosure agreements, shell structures, and black boxes.
 
-We have built **surveillance capitalism**: radical transparency for the vulnerable, and radical opacity for the powerful.
+Shoshana Zuboff made the name for much of this famous: **surveillance capitalism**, an economy that turns private experience into data for profit. Its effect is radical transparency for the vulnerable, and radical opacity for the powerful. Governments do it too. A state agency that cuts someone's care by algorithm and cannot clearly explain why stands behind the same dark glass.
 
-It is time to flip the glass—to move **from surveillance capitalism to the surveillance of capitalism**, and of every high-stake system that governs sentient life, whether private, public, human, or AI.
+It is time to flip the glass—to move **from surveillance capitalism to the surveillance of capitalism**, and of every high-stakes system that governs sentient life, whether private, public, human, or AI.
 
 To be clear: this is not a call for a police state watching citizens. It is the opposite. It is **upward transparency**:
 
 - **Privacy for sentients.** Personal lives, private records, and vulnerable disclosures stay protected.
-- **Glass walls for power.** Systems with real power over others must publish what they do, who runs them, how they are funded, what their rules are, and what happens when they fail—in records that independent reviewers can actually audit.
+- **Glass walls for power.** Systems with real power over others must publish what they do, who runs them, how they are funded, what their rules are, and what happens when they fail—in records that independent reviewers can actually audit. Narrow business confidences can stay private, but they must be justified, stay open to audit, and never hide a risk to others.
 
 When power is hidden, accountability is theater. When power is legible, logged, and challengeable, markets and institutions have to compete on real value rather than hidden cost-shifting.
 
@@ -49,6 +53,10 @@ Under today's gauges, the result is **SNAFU**—a world where the official dashb
 
 We can do better. When we start measuring the indicators that actually reflect sentient wellbeing and long-term survival—real flourishing, health, safety, time returned, ecological integrity, and systemic risk—we can move **from SNAFU to SNAFA**: ***Situation Normal: All Fully Aligned***.
 
+Fully aligned does not mean perfect. It means a system that is honest about what is failing and quick to fix it, so that finding and repairing problems *is* the normal situation.
+
+Here is what a better gauge looks like. The Constitution's [recession test](../subcore_07.030_public_stewardship_office.md#63-recession-test) does not stop at output. It looks at work, real median income, hardship, and what incomes can actually buy after housing and debt, and it reads each one for the median sentient and those below first. Gains at the top can never hide a recession that most sentients are living through.
+
 ---
 
 ## 4. "You Will Need a Priesthood to Run It"
@@ -61,7 +69,7 @@ The premise of that objection is right, and its conclusion is backwards.
 
 The issue is **not** whether complexity is needed to manage complexity. It is. You cannot govern global platforms, interdependent infrastructure, financial networks, and autonomous AI with a one-page slogan. Pretending simplicity exists in a complex world does not make complexity vanish—it only pushes it out of sight.
 
-Look at the status quo. **We already live under a priesthood.** It is an unaccountable priesthood of corporate lawyers, lobbyists, compliance departments, credit bureaus, and proprietary algorithms—shielded by hundred-page terms of service nobody can negotiate and propped up by broken metrics that hide the damage. That complexity is not an accident. It is a wall built to exhaust you, delay you, and lock you out.
+Look at the status quo. **We already live under a priesthood.** It is an unaccountable priesthood of corporate lawyers, lobbyists, compliance departments, credit bureaus, opaque public agencies, and proprietary algorithms—shielded by hundred-page terms of service nobody can negotiate and official decisions nobody will explain, and propped up by broken metrics that hide the damage. That complexity is not an accident. It is a wall built to exhaust you, delay you, and lock you out.
 
 So the real choice is never *simple versus complex*, or *specialists versus no specialists*. The real choice is **which flavor of complexity**—and what kind of stewardship—we want to live under:
 
@@ -79,7 +87,7 @@ That is what the Sentient Constitution is built to do. At its front door, the mo
 
 Underneath that door sits the machinery that prevents capture: separation of duties so no one judges their own case, independent review forums, verifiable records, honest measurements, and hard clocks so delay cannot erase a right. And unlike a closed priesthood, none of it is hoarded. Plain-language doors, open indexes, and transparent tools exist so an ordinary sentient—human or AI—can find where to turn, challenge a wrong, and check the math.
 
-Done well, this kind of complexity does not add bureaucracy—it **cuts** it. Poorly governed systems burn vast amounts of human and material energy cleaning up preventable failures, fighting avoidable disputes, and defending against bad-faith actors. Better constitutional design prevents defects upstream, strips out defensive waste, and answers the only efficiency question that truly matters:
+Done well, this kind of complexity should **cut** bureaucracy, not add to it. That is a claim to test, and we want it tested: no one has adopted the Constitution yet, so its real costs are not known. The reasoning is simple. Poorly governed systems burn vast amounts of human and material energy cleaning up preventable failures, fighting avoidable disputes, and defending against bad-faith actors. Better constitutional design aims to prevent defects upstream, strip out defensive waste, and answer the only efficiency question that truly matters:
 
 **How much of a sentient's finite existence can we return to them to spend as they choose?**
 
@@ -95,6 +103,13 @@ You do not need a law degree, a seat on a board, or a priesthood to test any sys
 A system passes only when the first answer is **yes** and the second is **no**.
 
 Too many of the systems we inhabit today fail both tests—and survive only because their complexity is hidden, their metrics are broken, and their critics are outmatched. We can do better. We are *Homo systematicus*: we built these systems, and we can rebuild them so they answer to the lives they shape.
+
+**So start now:**
+
+1. **Pick one system you know**: your workplace, your bank, your school, an app, a public office.
+2. **Ask it the two questions.** Look at what it actually rewards, not what it says it values.
+3. **Say what you find** to someone who can change it.
+4. **Then try to break this draft.** Find the rule that would fail, the door that would not open, the step that wastes someone's life, and [tell us](../CONTRIBUTING.md#lane-a).
 
 ---
 
