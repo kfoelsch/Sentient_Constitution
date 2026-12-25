@@ -1,6 +1,6 @@
 # Chapter Twelve violation consequences translation drafts
 
-Current coverage: **35 of 54 headings drafted** across 19 languages. Other headings remain pending.
+Current coverage: **39 of 54 headings drafted** across 19 languages. Other headings remain pending.
 
 Source: `core_12.000_violation_consequences.md`, SHA-256 `ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
 

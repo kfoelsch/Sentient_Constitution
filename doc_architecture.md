@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and forty-seventh move (Draft Subcore 10-A, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-A sections](project/translation_drafts/2026-12-25/ch10a_standing_record_fields/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
-
 **Two thousand four hundred and forty-eighth move (Draft Subcore 10-C, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-C sections](project/translation_drafts/2026-12-25/ch10c_route_and_constitutional_inputs/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and forty-ninth move (Draft Subcore 10-E, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-E sections](project/translation_drafts/2026-12-25/ch10e_integration_record_processing_order/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
@@ -1888,5 +1886,7 @@ No corpus text or audit rules changed.
 **Two thousand four hundred and ninety-fifth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4, 4.1, 4.1.1, 4.1.2, 4.1.3, 4.1.4, 4.1.5, 4.1.6, 4.1.7, 4.1.8 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and ninety-sixth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.2, 4.3, 4.4, 4.4.1 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected a mixed-script phrase in the Japanese §3.2.5 draft. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and ninety-seventh move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.4.2, 4.4.3, 4.4.4, 4.4.5 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
