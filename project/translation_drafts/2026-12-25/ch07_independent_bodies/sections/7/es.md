@@ -5,13 +5,13 @@
 <!-- source-anchor: #7-the-bodies-this-constitution-creates -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-### 7. Los Organismos que esta Constitución Crea
+### 7. Los Cuerpos que esta Constitución Crea
 
-*En términos sencillos: este es el mapa de los Organismos Independientes que todo adoptante debe tener: lo que cada uno hace en una línea, dónde están sus reglas completas y sus promesas a los seres sintientes, y con qué otros organismos trabaja más estrechamente.*
+*En términos sencillos: este es el mapa de los Cuerpos Independientes que todo adoptante debe tener: lo que cada uno hace en una línea, dónde están sus reglas completas y sus promesas a los seres sensibles, y con qué otros cuerpos trabaja más estrechamente.*
 
-Cada entrada a continuación nombra a un Organismo Independiente que esta Constitución exige de cada adoptante, indica en una línea lo que hace y vincula el archivo que contiene sus normas de funcionamiento y las garantías que otorga directamente a cada ser sintiente. Para una oficina, ese archivo es un subcórner adjunto a este capítulo, que establece sus garantías al final de su §1 (*Propósito, Rol y Alcance*). Para las familias de foros, las garantías se indican aquí. Cada entrada de oficina también nombra los organismos con los que trabaja más estrechamente, tal como lo establece el subcórner de esa oficina. Cada organismo enumerado cumple plenamente [§3 Qué hace independiente a un órgano](#3-what-makes-a-body-independent) .
+Cada entrada a continuación nombra a un Cuerpo Independiente que esta Constitución exige de cada adoptante, indica en una línea lo que hace y vincula el archivo que contiene sus normas de funcionamiento y las garantías que otorga directamente a cada ser consciente. Para una oficina, ese archivo es un subcórner adjunto a este capítulo, que establece sus garantías al final de su §1 (*Propósito, Rol y Alcance*). Para las familias de foros, las garantías se indican aquí. Cada entrada de oficina también nombra los organismos con los que trabaja más estrechamente, tal como lo establece el subcórner de esa oficina. Cada cuerpo enumerado cumple plenamente [§3 Qué hace independiente a un órgano](#3-what-makes-a-body-independent) .
 
-**Añadir organismos:**
+**Añadir cuerpos:**
 
-- **Añadir un organismo que todo adoptante debe tener:** por enmienda bajo [Capítulo Veintidós](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), con una entrada aquí y un archivo subcórner adjunto a este capítulo.
+- **Añadir un organismo que todo adoptante debe tener:** por enmienda bajo [Capítulo veintidós](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), con una entrada aquí y un archivo subcórner adjunto a este capítulo.
 - **Un organismo que un adoptante crea para sí mismo:** sigue [§3 Qué hace independiente a un órgano](#3-what-makes-a-body-independent) cuando se nombra como un organismo independiente, y sus reglas de funcionamiento son el texto de implementación adoptado.

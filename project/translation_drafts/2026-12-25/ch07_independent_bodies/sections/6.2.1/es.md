@@ -5,15 +5,15 @@
 <!-- source-anchor: #621-feeds-requests-and-response-times -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-##### 6.2.1 Flujos de información, solicitudes y tiempos de respuesta
+##### 6.2.1 Flujos, solicitudes y plazos de respuesta
 
 La información llega al organismo automáticamente donde sea posible, y solo por solicitud donde la necesidad sea excepcional:
 
 - **Cómo llega la información:**
-  - **Automático siempre que sea posible:** la información que el organismo necesita de forma regular fluye hacia él automáticamente, a medida que el titular la crea o la actualiza, a través de un flujo publicado permanente configurado con cada titular, sin necesidad de solicitarlo. Configurar y mantener cada flujo es la responsabilidad del titular, y un titular que indique que un flujo no es posible publica la razón;
-  - **Solicitudes para lo excepcional:** el organismo realiza una solicitud únicamente para lo que es excepcional en naturaleza: un asunto puntual, información que ningún flujo cubre, o una necesidad que los flujos no preveían. Cuando se repite la misma solicitud, el titular la añade a un flujo; y
-  - **Dentro de un plazo publicado:** un flujo entrega a medida que se crea o actualiza la información, y el titular proporciona la información solicitada dentro del plazo de respuesta establecido (por defecto, treinta días), o dentro de un plazo de respuesta de información más corto que el texto designado establece para una obligación con un plazo límite;
+  - **Automático cuando sea posible:** la información que el órgano necesita regularmente le llega de forma automática cuando el titular la crea o actualiza, mediante un flujo público permanente establecido con cada titular, sin solicitud. Establecer y mantener cada flujo es obligación del titular, quien publica la razón si declara imposible el flujo;
+  - **Solicitudes excepcionales:** el órgano solo solicita asuntos puntuales, información no cubierta por ningún flujo o necesidades no previstas. Si se repite la misma solicitud, el titular la incorpora a un flujo; y
+  - **Dentro del plazo publicado:** el flujo entrega la información al crearse o actualizarse, y el titular responde a una solicitud dentro del plazo de respuesta informativa, treinta días por defecto, o dentro del plazo menor que el texto de designación fije para una obligación con fecha límite;
 - **Lo que puede obtener:**
-  - **Fuentes y tipos:** los datos, registros, modelos, análisis y explicaciones que sus funciones publicadas necesiten, de la autoridad gobernante, de cualquier organismo público, y de cualquier organismo o parte al que el organismo sirva, financie, verifique, mida o sobre el que decida. El texto designado puede ampliar esta lista, pero no puede reducirla;
-  - **Solo lo que sus deberes necesitan:** cada flujo de información y cada solicitud nombra el deber que sirve, y cubre solo lo que ese deber necesita; y
-  - **Datos protegidos:** lo que el organismo obtiene permanece bajo las reglas de tipos de datos de Subnúcleo 4-A (*Tipos de datos*) y [§6.1 Gestión de la información y privacidad](#61-information-handling-and-privacy). Que la información sea de un tipo protegido exige manejarla con cuidado y nunca justifica retenerla del organismo, salvo por una excepción legal publicada.
+  - **Fuentes y tipos:** los datos, registros, modelos, análisis y explicaciones que requieren sus obligaciones publicadas, de la autoridad gobernante, de cualquier órgano público y de cualquier órgano o parte a quien sirva, financie, compruebe, mida o sobre quien decida. El texto de designación puede ampliar esta lista, pero no restringirla;
+  - **Solo lo que sus deberes necesitan:** cada alimentación y cada solicitud nombra el deber que sirve, y cubre solo lo que ese deber necesita; y
+  - **Datos protegidos:** lo que el órgano obtiene sigue sujeto a las reglas de tipos de datos del Subnúcleo 4-A (*Tipos de datos*) y de [§6.1 Gestión de la información y privacidad](#61-information-handling-and-privacy). Que la información sea de un tipo protegido exige tratarla con cuidado y nunca justifica negársela al órgano, salvo por una excepción legal publicada.

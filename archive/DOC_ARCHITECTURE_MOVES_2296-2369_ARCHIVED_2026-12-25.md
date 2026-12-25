@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2368
+# Archived doc_architecture move history: moves 2296–2369
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -149,3 +149,12 @@ No duty changed.
 No duty changed.
 
 **Two thousand three hundred and sixty-eighth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XXVI-C: Conscription, Emergency-Force Normalization, and Force Accountability](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ar.md), [Article XVI: Influence and Anti-Corruption Safeguards](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ar.md), [Article VIII-C: Creating New Sentients](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ar.md), [Article XXIX-E: Suspension](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxix-e-suspension/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and sixty-ninth move (Move the duties of each system class into the new Subcore 8-G, custodian, asked in session, 2026-12-24, wording only).** The custodian asked to give section 7 of Subcore 8-A its own file, because of its importance and size. The new file is [Subcore 8-G Duties by System Class](../subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class):
+
+- **Layout:** each category of duty is now a section, and each duty is a subsection. The order is the core duty, governance, openness, auditing, security, failure and recovery, and shared capacity.
+- **Left behind:** Subcore 8-A §7 *Duties for Each System Class* stays as a short pointer, so the sections after it keep their numbers.
+- **Name:** it takes the next free letter, so no other subcore was renamed.
+- **Matching text:** every link to the old section, the reading order, the README, Chapter Eight, and the chapter number registry follow the new file.
+
+No duty changed.

@@ -7,7 +7,7 @@
 
 ##### 6.4.3 Resultado de un desafío
 
-Un foro que sostiene un desafío corrige el acto dentro de los límites:
+Un foro que estima una impugnación corrige el acto dentro de estos límites:
 
 - **Remedio:** un desafío exitoso conduce a una corrección publicada, una revisión del acto o una nueva selección, según corresponda. El original permanece visible junto a su corrección; y
 - **Alcance de la revisión:** el foro decide si el organismo ha seguido sus reglas. Cuando el texto de designación del organismo deja la elección al organismo, y el organismo ha tomado esa decisión según sus reglas, el foro no la anula simplemente porque el foro habría elegido de manera diferente.

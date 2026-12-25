@@ -7,6 +7,6 @@
 
 #### 6.4 Auditoría y Desafío
 
-*En términos sencillos: los auditores externos revisan los libros y el trabajo de la empresa, y cualquier persona que la perjudique puede impugnarla ante un foro que no esté afectado por ella misma.*
+*En términos sencillos: auditores externos comprueban las cuentas y el trabajo del órgano, y cualquiera a quien perjudique puede impugnarlo ante un foro no afectado.*
 
-Los externos revisan el trabajo de un Organismo Independiente, y cualquier persona perjudicada por él puede impugnarlo, en el marco de [**Artículo XVIII**](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Auditoría, Transparencia y Verificación Independiente*), en las tres subsecciones siguientes.
+Los externos revisan el trabajo de un Organismo Independiente, y cualquier persona perjudicada por él puede impugnarlo, en el marco de [Artículo XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Auditoría, Transparencia y Verificación Independiente*), en las tres subsecciones siguientes.

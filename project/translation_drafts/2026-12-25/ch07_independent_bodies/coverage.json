@@ -2685,7 +2685,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/es.md",
-          "draft_sha256": "bba1b67e5f7b74d928c8542e276bf6a0ceb16774ced2c8e4df6aa20f40c933cf"
+          "draft_sha256": "24b79ee0fe228dd09319e95f85d7164763f002f5512a8fe2e1047dff12f7661b"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -2788,7 +2788,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.1/es.md",
-          "draft_sha256": "252578e04992c3eda6dfb9d6f029f3cc4199059c646d49aaef02142008c4bf40"
+          "draft_sha256": "c25161804cc36b60d7febd78da0e83125a5ca095115a0a4e580c7f50b6395b89"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -2891,7 +2891,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.1.1/es.md",
-          "draft_sha256": "13632e4b8ba53e2a091beb54143c6f401dc282b1395732470853785b259e86fe"
+          "draft_sha256": "11a193f0d216047ba489cd827faa4ba66f529766ee6bc7858e3527bec40c5f7b"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -2994,7 +2994,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.1.2/es.md",
-          "draft_sha256": "c00fcf76c5c63db2069456f0b6f81dbfd5d66f369b6c1cb01e351677836d4649"
+          "draft_sha256": "0f3eff57c6e6b5c0453f8335ca081fc6de4d1f7bcab84d34d27f84b4bc8a6fb3"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3097,7 +3097,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.1.3/es.md",
-          "draft_sha256": "3059f535f6a7bb4f0e1c56ce9f2e17045d80729a089d0b152509fe4de14a2c71"
+          "draft_sha256": "3138c1270dcae748e11a19c6118e87e2373da297aeb0f87f4b9744f67e1cea20"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3303,7 +3303,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2.1/es.md",
-          "draft_sha256": "e732a484eeeb5a39d2ce7df382a63af47089895aac89739c245924cd4433865a"
+          "draft_sha256": "17418758cea03bcde1a3fa0e4cadcfd7ff6ec8670253faee2f4d1a87d8bec759"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3406,7 +3406,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2.2/es.md",
-          "draft_sha256": "5955df30cca06e5feb835ed6f25b80de1fb08dc07ec99c37852651b0fa7c30f8"
+          "draft_sha256": "70cc10a0acc4c55b08d53af1e43b3b6da81fab80d60aa60e0dc9da4a4edda54f"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3509,7 +3509,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.3/es.md",
-          "draft_sha256": "e6db6dbcf0615c2aabcff586026cabb5c345ab8772c18af0386d1deb992e2be4"
+          "draft_sha256": "431ee8103f05e8fcfc032d0b131e04c3ab6d78fe2b0b48410eebccd7fd3167e8"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3612,7 +3612,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/es.md",
-          "draft_sha256": "0744db710603997884de599c9639f54893ad6d6a434e9be6f4ca784f785b9ccc"
+          "draft_sha256": "e4b1cfd42834b961a45edf346ab804fc81f8339e5e2cd720078fa848e540e723"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3715,7 +3715,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4.1/es.md",
-          "draft_sha256": "3375a2f6483c838e9847a29b9fedddbd85985a03f7e10c0fb8e0d6df34a3b01e"
+          "draft_sha256": "28563295a5bcec74088e38e0f305a21c200169546b834cf89976f8d06f9233bf"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3818,7 +3818,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4.2/es.md",
-          "draft_sha256": "b587eba077a83a420d4c2139ccba71db58a98642bb17e50c25c4df7de6e959ef"
+          "draft_sha256": "1d46b66dc8a4ddb3b2449a3e8dffcd738eb4b6db96a2e46a0f1096795d18e0e1"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -3921,7 +3921,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4.3/es.md",
-          "draft_sha256": "d3e8784affcab6956cde2085bf815abf7316e298c8da0153386b1941cd0f9833"
+          "draft_sha256": "fb156bb74c3663db3fa7bdc06b0df6c8d2a5e86b91f70648ed95d8f9a3ae882e"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -4024,7 +4024,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.5/es.md",
-          "draft_sha256": "b3fd4f05a6648e2fc605bec8016491df466466247042085cb758cc0f1b5121a0"
+          "draft_sha256": "7b55ac4168df15f41370969bd71fa7c0f5932619a39707585e0bc19eb20104fb"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -4127,7 +4127,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.6/es.md",
-          "draft_sha256": "8287b58a9e739d1f5c88f31caa660eee9c08b26b1b028dc1f21b048267c7c69e"
+          "draft_sha256": "0cf3f1871a7a425cfb92df7ebc2919939f40cd01dc71a5d02531c63e96e94555"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -4230,7 +4230,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/7/es.md",
-          "draft_sha256": "e06e076da557e21bdddf6abcd7063987f65145d4461a055dd6b817240b40f701"
+          "draft_sha256": "5997ec7395cb0f8100d9d0031769cf39db7e09a623d7672503cd432249465380"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -4333,7 +4333,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/7.1/es.md",
-          "draft_sha256": "e8aac92bc7c754b7b97b5aac8e71af768203105d101946183a2ab885bbf6658f"
+          "draft_sha256": "ccf74a2161cd04244fbbc4a859e1731fa6529e12c114b117ff3901d44d282290"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -4436,7 +4436,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/7.2/es.md",
-          "draft_sha256": "b9267bc4aea7c7c01ae824dd0b710eb44326ee000fe8c36c1ecdd729b34574cd"
+          "draft_sha256": "16191fb867d66733b10e1568fa5793c41b967df77acf800df688b764449c5388"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -4539,7 +4539,7 @@
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/7.3/es.md",
-          "draft_sha256": "f731b5fefaff5847c7550eb3c81823a6152357e979fa3805ed25248067abd817"
+          "draft_sha256": "717545d3dec70774953ebdb11f270d51cf20ab68fc03757aabab1323837fbc5a"
         },
         "fr": {
           "status": "drafted_unreviewed",

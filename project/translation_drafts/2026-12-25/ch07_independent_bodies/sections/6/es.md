@@ -7,6 +7,6 @@
 
 ### 6. Información, Apertura y Responsabilidad
 
-*En términos sencillos: un Organismo Independiente protege los datos personales que ve, puede exigir los hechos que su trabajo necesita, trabaja y decide en público, corrige sus errores en público y responde a auditores externos y a cualquiera que perjudique.*
+*En términos sencillos: un Cuerpo Independiente protege los datos personales que ve, puede exigir los hechos que su trabajo necesita, trabaja y decide en público, corrige sus errores en público y responde a auditores externos y a cualquiera que perjudique.*
 
-Cada Organismo Independiente nombrado bajo [§3 Qué hace independiente a un órgano](#3-what-makes-a-body-independent) cumple con cada subsección a continuación, además del resto de los requisitos estándar.
+Cada Cuerpo Independiente nombrado bajo [§3 Qué hace independiente a un órgano](#3-what-makes-a-body-independent) cumple con cada subsección a continuación, además del resto de los requisitos estándar.

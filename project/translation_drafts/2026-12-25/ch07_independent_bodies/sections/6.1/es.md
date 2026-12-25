@@ -9,4 +9,4 @@
 
 *En términos sencillos: el organismo publica patrones sobre grupos, nunca detalles sobre individuos, y nunca utiliza los datos en contra de quienes los proporcionaron.*
 
-Un organismo independiente ve datos personales que otros no pueden, por lo que publica patrones, nunca seres sintientes individuales. Aplica [**Artículo II-E**](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Tratamiento de datos y dependencia de la red*) y [**Artículo IX-B**](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Derechos de datos experienciales y derivados*) y cumple con las tres subsecciones a continuación.
+Un órgano independiente ve datos personales a los que otros no tienen acceso, por lo que publica patrones, nunca información sobre individuos identificables. Aplica [Artículo II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Tratamiento de datos y dependencia de la red*) y [Artículo IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Derechos sobre datos experienciales y derivados*) y cumple las tres subsecciones siguientes.

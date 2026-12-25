@@ -9,7 +9,7 @@
 
 El organismo recibe y proporciona datos personales únicamente de la siguiente manera:
 
-- **Clasificación al recibir:** clasifica cada elemento de datos que recopila bajo [Subnúcleo 4-A §3 Determinación de Clasificación](subcore_04.010_data_types.md#3-determination-of-classification), y maneja cada tipo según las reglas de acceso, almacenamiento y transferencia de su banda bajo [Subnúcleo 4-A §4 Bandas de postura de acceso](subcore_04.010_data_types.md#4-access-posture-bands);
+- **Clasificación al recibir:** clasifica cada dato recopilado según [Subnúcleo 4-A §3 Determinación de clasificación](subcore_04.010_data_types.md#3-determination-of-classification) y trata cada tipo conforme a las reglas de acceso, almacenamiento y transferencia de su categoría según [Subnúcleo 4-A §4 Niveles de acceso](subcore_04.010_data_types.md#4-access-posture-bands);
 - **Solo lo que sus deberes necesitan:** recopila solo los datos personales que sus deberes publicados requieren, los conserva no más tiempo del período de retención publicado y los utiliza únicamente para el deber para el que fueron recopilados;
-- **Aviso claro:** cuando recopila datos personales de un ser sintiente, explica el propósito y el manejo de la información cuando los recopila; y
-- **Sin transferencia:** no proporciona datos personales a la autoridad gobernante, a cualquier organismo o parte al que sirva, financie, verifique o mida, o sobre el que decida, ni a cualquier otra persona, excepto donde su texto de designación o una excepción legal publicada lo exija, y cada transferencia de este tipo se registra y su tipo y número se publican.
+- **Aviso claro:** cuando recopila datos personales de un ser consciente, explica el propósito y el manejo de la información cuando los recopila; y
+- **No se transmite:** no entrega datos personales a la autoridad gobernante, a ningún órgano o parte a quien sirva, financie, compruebe, mida o sobre quien decida, ni a nadie más, salvo cuando lo exijan su texto de designación o una excepción legal publicada. Cada transferencia se registra y se publican su tipo y número.
