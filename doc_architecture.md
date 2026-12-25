@@ -1752,18 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and seventy-second move (Limits merged into scope in nineteen offices, custodian, asked in session, 2026-12-25, layout and wording).** In Subcores 7-F to 7-X, *Limits on Its Power* repeated much of *Out of scope*. As in Subcore 7-Y (move 2465), each office's limits are now stated once, under *Out of scope* in its §1 (*Purpose, Role, and Scope*), and the later sections move up by one.
-
-- **Duties, not limits:** these moved to the sections they govern:
-  - **7-F, 7-G:** *Proportion* and *No reward* sit in §3 (*Independence and Placement*);
-  - **7-H:** *Same for all* and *Proportion* sit in §4 (*Revenue Administration*);
-  - **7-I:** the power to require a filing sits in §4 (*What It Collects*), and *No reward from flags* in §6 (*Reconciliation and Pattern Flags*); and
-  - **7-J:** referral of suspected misconduct sits in §4 (*Evaluating Research Claims*).
-- **Cites:** cites to renumbered sections follow, and two regression scenarios that cited a section removed from 7-E in move 2176 now cite its §3.3.
-- **Sign-off:** Subcores 7-N to 7-R were already signed off and changed here, so they need a renewed sign-off.
-
-No limit was dropped. Committed.
-
 **Two thousand four hundred and seventy-third move (Move manifesto to guides/MANIFESTO.md, relink, and record custodian re-sign-off, custodian, asked in session, 2026-12-25, relocation and sign-off).** Moved `project/MANIFESTO_DRAFT.md` to [guides/MANIFESTO.md](guides/MANIFESTO.md), updated its status note from working draft to reader-facing manifesto, relinked it in [README.md](README.md) (under *Quick Find* and *Get Involved*) and [guides/README.md](guides/README.md), recorded custodian re-sign-off on [guides/MANIFESTO.md](guides/MANIFESTO.md) in `tools/architecture/custodian_signoff.json`, and regenerated [doc_architecture/generated/support_documents_inventory.md](doc_architecture/generated/support_documents_inventory.md) under `SIGN-OFF-MERGE-01`. No rule changed.
 
 **Two thousand four hundred and seventy-fourth move (Draft Subcore 10-D standing measurement, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2, 3.3, 3.4 of [Subcore 10-D](project/translation_drafts/2026-12-25/ch10d_standing_measurement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
@@ -1901,5 +1889,7 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and twentieth move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 12-C consequence orders and dissolution](project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and twenty-first move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 6, 7 of [Subcore 12-C consequence orders and dissolution](project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and twenty-second move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 8, 9 of [Subcore 12-C consequence orders and dissolution](project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

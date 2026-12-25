@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2471
+# Archived doc_architecture move history: moves 2296–2472
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -458,3 +458,15 @@ Committed.
 **Two thousand four hundred and seventieth move (Migrate strongest passages from removed MANIFESTO_REVISED.md into project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Folded four selected elements from the removed `project/MANIFESTO_REVISED.md` into `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](../guides/MANIFESTO.md)): the supervisor/defect *Systems teach* example and plain-English framing of *sentient* in Section 1, the "Monday morning" home-care walkthrough and brief positive *That choice is the point* vignette in Section 4, and a compact *Foundations* constitutional-sources block at the bottom. No rule changed.
 
 **Two thousand four hundred and seventy-first move (Repair Subcore 10-B translation fidelity, custodian, asked in session, 2026-12-25, translation drafts only).** Compared the standing-record drafts against the current English source and replaced passages left in English in the affected locales. Localized matching citation captions where current translated headings were available, corrected two Arabic and Bengali display labels, and refreshed the draft hashes. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and seventy-second move (Limits merged into scope in nineteen offices, custodian, asked in session, 2026-12-25, layout and wording).** In Subcores 7-F to 7-X, *Limits on Its Power* repeated much of *Out of scope*. As in Subcore 7-Y (move 2465), each office's limits are now stated once, under *Out of scope* in its §1 (*Purpose, Role, and Scope*), and the later sections move up by one.
+
+- **Duties, not limits:** these moved to the sections they govern:
+  - **7-F, 7-G:** *Proportion* and *No reward* sit in §3 (*Independence and Placement*);
+  - **7-H:** *Same for all* and *Proportion* sit in §4 (*Revenue Administration*);
+  - **7-I:** the power to require a filing sits in §4 (*What It Collects*), and *No reward from flags* in §6 (*Reconciliation and Pattern Flags*); and
+  - **7-J:** referral of suspected misconduct sits in §4 (*Evaluating Research Claims*).
+- **Cites:** cites to renumbered sections follow, and two regression scenarios that cited a section removed from 7-E in move 2176 now cite its §3.3.
+- **Sign-off:** Subcores 7-N to 7-R were already signed off and changed here, so they need a renewed sign-off.
+
+No limit was dropped. Committed.
