@@ -433,7 +433,7 @@ The office gives prevention priority on these terms:
 The office removes barriers to preventive care on these terms:
 
 - **No cost:** every service on the preventive services list is free at the point of use;
-- **Close to home:** it funds providers to offer listed services at hours and places sentients can reach, including mobile services, pharmacies, places of learning, and workplaces;
+- **Close to home:** it funds providers to offer listed services at hours and places sentients can reach, including mobile services, pharmacies, schools, colleges, universities, other places of learning, and workplaces;
 - **Every language and ability:** listed services and the information about them are offered in the languages its population uses and in forms that sentients with disabilities can use; and
 - **Reaching those missed:** it publishes coverage of each listed service by group and place, and acts first where coverage falls behind.
 
@@ -483,7 +483,7 @@ Knowing one's own mind, and what helps or harms it, is a foundation for every li
   - **What to do:** how to care for oneself, support someone else, including after an assault, reach care and help, and leave a harmful relationship or place safely, including through [Subcore 19-C §4 Emergency Protection, Separation Locks, and Safe Exit](subcore_19.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit).
 - **How it reaches everyone:**
   - **One open framework:** the office and the Public Education Office publish it together under [Subcore 7-V §4.1 Open Frameworks](subcore_07.220_public_education_office.md#41-open-frameworks), with stages for every age and for every kind of sentient;
-  - **All through life:** the office funds free teaching through places of learning, providers, workplaces, and community programs, with more at times of strain, such as becoming a parent, losing someone, or living through a disaster; and
+  - **All through life:** the office funds free teaching through schools, colleges, universities, other places of learning, providers, workplaces, and community programs, with more at times of strain, such as becoming a parent, losing someone, or living through a disaster; and
   - **Measured:** it publishes how many sentients were offered the teaching, what they learned, and whether more of them found help early, and it changes what does not work.
 - **How it stays safe:**
   - **Learning, not diagnosis:** no one is diagnosed, labeled, or ranked through it, and no one is pressed to share their own story. What a learner does share stays private, except where someone is in immediate danger;
