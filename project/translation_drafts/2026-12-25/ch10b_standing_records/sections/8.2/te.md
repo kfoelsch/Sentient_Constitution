@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 చేసినవారిని తెలిపే నమోదు
 
-Every change to a Standing Record leaves a trail on these terms:
+స్థితి రికార్డులో ప్రతి మార్పు ఈ నిబంధనల ప్రకారం జాడను ఉంచుతుంది.
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **ప్రతి మార్పు తెలిపేవి:** తెరవడం, సవరణ, పూర్వప్రభావ సవరణ, గడువు ముగింపు, భర్తీ లేదా సంరక్షణ బదిలీ ప్రతిసారీ స్థితి రికార్డులోనే ఇవి తెలపాలి.
+  - **చేసినవారు:** మార్పు ఎవరు చేశారు.
+  - **అధికార మూలం:** ఏ ప్రచురిత అధికారం కింద.
+  - **సాక్ష్యం:** ఏ ధ్రువీకరణ సామగ్రిపై ఆధారపడి. అలాగే
+  - **అభ్యర్థించినవారు:** ఎవరి అభ్యర్థనపై.
+- **ఆసక్తిగలవారి అభ్యర్థనలు:** విషయం, హక్కు కోరేవారు, సవాలుదారు లేదా వారి నియంత్రణ వరుసలోని కార్యాలయం అభ్యర్థనను రెండు దశల్లో నిర్వహించాలి.
+  - **అందగానే నమోదు:** చర్య తీసుకున్నా తీసుకోకపోయినా అందిన క్షణమే అభ్యర్థనగా నమోదు చేయాలి.
+  - **ధ్రువీకరణ ద్వారానే చర్య:** రికార్డు తెరిచే అధికారమే స్వయంగా ధ్రువీకరించిన తర్వాత చర్య తీసుకోవాలి.
+- **నమోదును నిరాకరించరాదు:** సంరక్షకుడు లేదా అధికారం అభ్యర్థనను లేదా చర్య నిరాకరణను నమోదు చేయడానికి తిరస్కరించరాదు.
 

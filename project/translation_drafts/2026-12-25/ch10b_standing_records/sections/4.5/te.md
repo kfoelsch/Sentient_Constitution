@@ -7,12 +7,12 @@
 
 <a id="45-verified-input-gate"></a>
 
-#### 4.5 Verified-Input Gate
+#### 4.5 ధ్రువీకరించిన ఇన్‌పుట్ ద్వారం
 
-The gate works as follows:
+ద్వారం ఇలా పనిచేస్తుంది:
 
-- Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from the relevant **contribution Standing Records** or **violation Standing Records**.
-- Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply contribution nature or violation nature for standing by themselves.
-- A verified input is a **standing finding**: a verified contribution finding (Axis I) or a verified violation finding (Axis II).
-- Contribution and violation findings stay in separate Standing Records (see **section 4.1**).
+- స్థితి, నమ్మకం, పాత్ర, గుర్తింపు లేదా గుర్తింపు అర్హతను ప్రభావితం చేసే నిర్ణయం సంబంధిత ధ్రువీకరించిన **సహకార స్థితి రికార్డులు** లేదా **ఉల్లంఘన స్థితి రికార్డుల** ఇన్‌పుట్లనే వాడవచ్చు.
+- ఆరోపణలు, నిర్ణయం కాని దావాలు, తాత్కాలిక మార్గ ట్యాగ్‌లు, స్వీకరణ కథనాలు, ఇతర వివాద దశ పదార్థాలు తమంతట తామే స్థితికి సహకార లేదా ఉల్లంఘన స్వభావాన్ని ఇవ్వవు.
+- ధ్రువీకరించిన ఇన్‌పుట్ **స్థితి నిర్ధారణ**, అంటే ధ్రువీకరించిన సహకార నిర్ధారణ (అక్షం I) లేదా ఉల్లంఘన నిర్ధారణ (అక్షం II).
+- సహకార, ఉల్లంఘన నిర్ధారణలు వేరు స్థితి రికార్డుల్లో ఉంటాయి (**విభాగం 4.1** చూడండి).
 

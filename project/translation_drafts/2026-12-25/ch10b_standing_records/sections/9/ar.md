@@ -10,5 +10,5 @@
 
 *بعبارة بسيطة، تحافظ أربع هيئات خارج الطرف ذي الميثاق على نزاهة إيداعاته وسجلات مكانته. يتلقى المسجلون مواثيق الأنظمة والمؤسسات ونتائج التدقيق ويعطون إيصالًا مؤرخًا. تتحقق سلطة السجل الاحتياطية من السجل حين تعجز مكاتب الطرف، ويحفظه الحافظ الاحتياطي. لا تتحكم أي منها في التأسيس أو التشغيل.*
 
-يحتفظ كل متبن بهذه الهيئات. وهي تنفذ [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) و[§7 حفظ السجل وسلطة فتحه](#7-record-custody-and-opening-authority).
+يحتفظ كل متبن بهذه الهيئات. وهي تنفذ [الفصل 5 §6 خريطة أدوار الميثاق وحفظ سجلات الوضعية](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) و[§7 حفظ السجل وسلطة فتحه](#7-record-custody-and-opening-authority).
 

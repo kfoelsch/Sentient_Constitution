@@ -7,17 +7,17 @@
 
 <a id="473-what-the-forum-boundary-does-not-reduce"></a>
 
-##### 4.7.3 What the Forum Boundary Does Not Reduce
+##### 4.7.3 मंच सीमा क्या कम नहीं करती
 
-This boundary does **not** reduce challenge, remedy, interim relief, or procedural protections required under:
+यह सीमा निम्न के तहत आवश्यक चुनौती, उपचार, अंतरिम राहत या प्रक्रियात्मक सुरक्षा कम **नहीं** करती:
 
-- **Articles XVII-A and XVII-B:**
-  - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-- **Timeliness and justice:**
+- **अनुच्छेद XVII-A और XVII-B:**
+  - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*विश्वसनीयता और भरोसे का तल*);
+  - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*प्रतिकार और उपचार का अधिकार*);
+- **समयबद्धता और न्याय:**
   - [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
-  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); or
-  - related justice articles.
+  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समयबद्ध समाधान और विलंब-विरोधी तल*); या
+  - संबंधित न्याय अनुच्छेद।
 
-It requires that verified forum findings enter standing through the same gate as other verified inputs — not around it.
+यह अपेक्षा करता है कि सत्यापित मंच निष्कर्ष अन्य सत्यापित निवेशों की तरह उसी द्वार से प्रस्थिति में आएँ।
 

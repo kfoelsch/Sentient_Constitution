@@ -7,32 +7,32 @@
 
 <a id="47-forum-boundary"></a>
 
-#### 4.7 Forum Boundary
+#### 4.7 フォーラムの境界
 
 
-*In plain terms: forums are where disputes get supervised, challenged, and turned into verified outcomes — but filing a case or winning a narrative fight does not update standing. The verified-input gate in **section 4.5** still applies. When a forum verifies the facts under Subcores 3-A to 3-C, it may **open, update, or correct** a Standing Record — or **set a bad record aside on challenge**. Forums do not merge good and bad into one score or invent the standing category by themselves.*
+*平易に言えば、フォーラムは紛争を監督し、異議を受け、検証済み結果につなぐ。事件提出や叙述上の勝利では地位は変わらない。**第4.5節**の検証済み入力関門は引き続き適用される。3-Aから3-Cに従い事実を検証すれば、記録を**開設、更新、訂正**し、または**異議により誤った記録を取り置く**ことができる。善悪を一点数に合算したり、独自に地位分類を作ったりしない。*
 
-This section owns one question: how a forum's work reaches a Standing Record. The other steps in the chain belong to the owners named here, and the chain runs in this order:
+本節が扱う問いは、フォーラムの作業が地位記録にどう届くかである。他の段階はここに示す所管に属し、順序は次のとおり。
 
-1. A dispute is filed and the forum keeps a **forum case record**, which is not a Standing Record. Owner: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); see also [§4.7.1 Forum Case Record](#471-forum-case-record).
-2. The forum verifies the facts under [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md).
-3. Verified findings pass the verified-input gate. Owner: [§4.5 Verified-Input Gate](#45-verified-input-gate).
-4. A named record-opening authority, which can be a forum, opens, updates, or corrects the Standing Record, or sets a bad record aside on challenge. Owners: [§6.1 Minimum Record Contents](#61-minimum-record-contents) for what the Standing Record holds and [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority) for who may act.
-5. The Standing Record holds verified facts only, and Question 2 measures them afterward. Owners: [§4.6 Stage Boundary](#46-stage-boundary) and [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
-6. A standing effect, if any, follows under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which owns standing effects.
+1. 紛争が提出され、フォーラムは地位記録ではない**フォーラム事件記録**を保持する。所管は[Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)。[§4.7.1 フォーラム事件記録](#471-forum-case-record)も参照。
+2. フォーラムは[Subcores 3-A to 3-C](subcore_03.010_definition_structure.md)に基づき事実を検証する。
+3. 検証済み認定は検証済み入力の関門を通る。所管：[§4.5 検証済み入力の関門](#45-verified-input-gate)。
+4. フォーラムであり得る指定開設権限者は、記録を開設、更新、訂正し、または異議により誤った記録を取り置く。記録内容の所管は[§6.1 記録の最低内容](#61-minimum-record-contents)、権限者の所管は[§7 記録保管と開設権限](#7-record-custody-and-opening-authority)。
+5. 地位記録は検証済み事実のみを保持し、問い2が後に測定する。所管：[§4.6 段階の境界](#46-stage-boundary)と[Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)。
+6. 地位効果があれば、地位効果を所管する[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)に従って生じる。
 
-Forum families under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the standing pipeline. Forums supply the following under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
+[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)に基づくフォーラム群は具体的紛争が地位処理を進む過程を**監督**する。[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)と[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決と遅延防止の下限*）に基づき次を提供する。
 
-- **Challenge and review:**
-  - accessible challenge;
-  - independent review;
-- **Support and timing:**
-  - forensic support;
-  - remediation sequencing; and
-  - tier windows.
+- **異議と審査：**
+  - 利用可能な異議申立て。
+  - 独立審査。
+- **支援と時期：**
+  - 法科学的支援。
+  - 是正の順序。そして
+  - 段階別の時間枠。
 
-When those forum findings satisfy the verified-input gate under Subcores 3-A to 3-C, they may:
+フォーラム認定が3-Aから3-Cの検証済み入力関門を満たすとき、次ができる。
 
-- **open, update, or correct** Standing Records under **section 6.1**; or
-- **set a bad record aside on challenge**.
+- **第6.1節**に基づき記録を**開設、更新、訂正**する。あるいは
+- **異議により誤った記録を取り置く**。
 

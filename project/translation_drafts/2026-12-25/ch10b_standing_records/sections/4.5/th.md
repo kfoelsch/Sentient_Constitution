@@ -7,12 +7,12 @@
 
 <a id="45-verified-input-gate"></a>
 
-#### 4.5 Verified-Input Gate
+#### 4.5 ด่านข้อมูลยืนยัน
 
-The gate works as follows:
+ด่านทำงานดังนี้
 
-- Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from the relevant **contribution Standing Records** or **violation Standing Records**.
-- Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply contribution nature or violation nature for standing by themselves.
-- A verified input is a **standing finding**: a verified contribution finding (Axis I) or a verified violation finding (Axis II).
-- Contribution and violation findings stay in separate Standing Records (see **section 4.1**).
+- คำตัดสินที่กระทบสถานะ ความไว้วางใจ บทบาท การยอมรับ หรือสิทธิรับการยอมรับ ใช้ได้เฉพาะข้อมูลยืนยันจาก**บันทึกสถานะการมีส่วนช่วย**หรือ**บันทึกสถานะการละเมิด**ที่เกี่ยวข้อง
+- ข้อกล่าวหา ข้ออ้างยังไม่ตัดสิน ป้ายส่งต่อชั่วคราว เรื่องเล่ารับเรื่อง และข้อมูลข้อพิพาทอื่นไม่ให้ลักษณะการมีส่วนช่วยหรือการละเมิดสำหรับสถานะด้วยตนเอง
+- ข้อมูลยืนยันคือ**ข้อพบสถานะ** ได้แก่ข้อพบการมีส่วนช่วยยืนยัน (แกน I) หรือการละเมิดยืนยัน (แกน II)
+- ข้อพบการมีส่วนช่วยและการละเมิดอยู่ในบันทึกแยกกัน (ดู**ส่วน 4.1**)
 

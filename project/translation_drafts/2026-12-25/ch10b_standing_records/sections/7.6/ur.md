@@ -7,23 +7,23 @@
 
 <a id="76-conflicted-custodian-on-a-single-standing-record"></a>
 
-#### 7.6 Conflicted Custodian on a Single Standing Record
+#### 7.6 ایک کیفیتی ریکارڈ پر مفادات سے متصادم محافظ
 
-Sometimes the named custodian is excluded under *No self-custody* from one Standing Record, while still serving as custodian for the other Standing Records in the same chartered scope. The usual cause is that the claimant, the subject, or the challenger reports to the custodian. The exclusion covers that one Standing Record only, and lasts only as long as the conflict does. The answer is a substitute custodian for that Standing Record. The custodian does not simply step aside and leave the Standing Record waiting, and the custodian's other Standing Records do not move.
+کبھی نامزد محافظ *اپنی تحویل ممنوع* کے تحت ایک کیفیتی ریکارڈ سے خارج ہوتا ہے، جب کہ اسی چارٹر شدہ دائرے کے دوسرے کیفیتی ریکارڈوں کا محافظ رہتا ہے۔ عام وجہ یہ ہوتی ہے کہ دعوے دار، موضوع یا چیلنج کنندہ محافظ کو رپورٹ کرتا ہے۔ اخراج صرف اسی ایک کیفیتی ریکارڈ پر لاگو ہوتا ہے اور صرف تنازع برقرار رہنے تک۔ اس کا حل اس ریکارڈ کے لیے متبادل محافظ ہے۔ محافظ محض الگ ہو کر ریکارڈ کو منتظر نہیں چھوڑتا، اور محافظ کے دوسرے کیفیتی ریکارڈ منتقل نہیں ہوتے۔
 
-- **The excluded custodian and custody:**
-  - **Excluded custodian:** The excluded custodian:
-    - **Logs:** the request and the conflict on the Standing Record under *Attributed entry* below.
-    - **Preserves:** the Standing Record and its evidence unchanged under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
-    - **Keeps open:** the published challenge path.
-    - **Does not enter:** any new version of the Standing Record while the conflict lasts.
-  - **Where custody goes:** Custody of that Standing Record passes, with its full audit trail, to:
-    - **Named substitute:** the substitute Record-seat holder the System Charter, Institutional Charter, or Charter Role Map names for the system concerned (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10; the **CI-6.205 §2** (*Functional Separation and Seat Placement*) substitute outside the control line).
-    - **None named:** the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-    - **Backup Record Custodian cannot act:** the supervising forum under **section 4.7**. The forum either holds the Standing Record itself or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat).
-  - **Naming:** Whoever takes custody, whether a named substitute, the Backup Record Custodian, or the forum, is named on the Standing Record as the substitute custodian.
-- **Ending and misuse:**
-  - **When the conflict ends:** The interested party leaves the control line, or the Standing Record closes for its decision context. Custody may then return by a logged transfer under *Record custodian* above.
-  - **Entering anyway:** A custodian who keeps entering versions because they think the conflict is only a technicality commits the *No self-custody* failure. Whether a conflict is too small to matter is not the custodian's call to make.
-  - **Role map defect:** If an institution's Charter Role Map puts every custodian for a system inside the reporting line of the office that runs that system, the map has a defect under **CI-6.205 §2** (*Functional Separation and Seat Placement*) that the institution must correct. Until it does, the institution's Standing Records for that system go to a forum.
+- **خارج کردہ نگران اور تحویل:**
+  - **خارج شدہ محافظ:** خارج شدہ محافظ:
+    - **لاگ درج کرتا ہے:** درخواست اور مفاد کا ٹکراؤ ذیل کے *منسوب اندراج* کے تحت کیفیتی ریکارڈ میں درج کرتا ہے۔
+    - **محفوظ کرتا ہے:** [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) کے تحت کیفیتی ریکارڈ اور اس کے شواہد کو بدلے بغیر رکھتا ہے۔
+    - **کھلا رکھتا ہے:** شائع شدہ چیلنج راستہ کھلا رکھتا ہے۔
+    - **اندراج نہیں کرتا:** مفاد کا ٹکراؤ برقرار رہنے تک کیفیتی ریکارڈ کا کوئی نیا ورژن درج نہیں کرتا۔
+  - **تحویل کہاں جاتی ہے:** اس کیفیتی ریکارڈ کی مکمل آڈٹ سراغ کے ساتھ تحویل ان کے پاس جاتی ہے:
+    - **نامزد متبادل:** متعلقہ نظام کے لیے نظام کا منشور، ادارے کا منشور یا کردار کا نقشہ جس متبادل ریکارڈ نشست کے حامل کو نام دے (**CI-6.205 §6** (*نظام اور ادارے کے منشور کے مندرجات، جائزہ اور تشکیل کا نمونہ*) خانہ 10؛ **CI-6.205 §2** (*عملی علیحدگی اور نشست کی جگہ*) کے تحت کنٹرول کے سلسلے سے باہر متبادل)۔
+    - **کوئی نامزد نہیں:** متبادل ریکارڈ نگران ([§9.4 متبادل ریکارڈ نگران](#94-backup-record-custodian))۔
+    - **متبادل ریکارڈ نگران عمل نہیں کر سکتا:** **دفعہ 4.7** کے تحت نگران فورم۔ فورم خود ریکارڈ رکھتا ہے یا [§7.10 حیثیتی ریکارڈ کی نشست کون رکھ سکتا ہے](#710-who-may-hold-a-standing-record-seat) کی جانچ پر پورا اترنے والے حامل کو نامزد کرتا ہے۔
+  - **نام درج کرنا:** جو بھی تحویل لے — نامزد متبادل، بیک اپ ریکارڈ محافظ یا فورم — اسے کیفیتی ریکارڈ پر متبادل محافظ کے طور پر نامزد کیا جاتا ہے۔
+- **اختتام اور غلط استعمال:**
+  - **مفاد کا ٹکراؤ کب ختم ہوتا ہے:** دلچسپی رکھنے والا فریق کنٹرول لائن سے نکل جائے یا کیفیتی ریکارڈ اپنے فیصلہ جاتی سیاق میں بند ہو جائے۔ پھر تحویل اوپر *ریکارڈ محافظ* کے تحت لاگ شدہ منتقلی کے ذریعے واپس کی جا سکتی ہے۔
+  - **پھر بھی اندراج کرنا:** جو محافظ مفاد کے ٹکراؤ کو محض فنی بات سمجھ کر ورژن درج کرتا رہے، وہ *اپنی تحویل ممنوع* کی خلاف ورزی کرتا ہے۔ مفاد کا ٹکراؤ اتنا چھوٹا ہے کہ اہم نہ ہو، یہ فیصلہ محافظ کا نہیں۔
+  - **کردار کے نقشے میں نقص:** اگر ادارے کا منشوری کردار نقشہ کسی نظام کے تمام نگرانوں کو اسے چلانے والے دفتر کی رپورٹنگ کے سلسلے میں رکھتا ہے تو **CI-6.205 §2** (*عملی علیحدگی اور نشست کی جگہ*) کے تحت نقشے میں نقص ہے جسے ادارے کو درست کرنا ہے۔ تب تک اس نظام کے ریکارڈ فورم کو جاتے ہیں۔
 

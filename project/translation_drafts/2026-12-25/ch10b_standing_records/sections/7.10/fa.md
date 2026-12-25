@@ -7,29 +7,29 @@
 
 <a id="710-who-may-hold-a-standing-record-seat"></a>
 
-#### 7.10 Who May Hold a Standing-Record Seat
+#### 7.10 چه کسی می‌تواند جایگاه سابقه را داشته باشد
 
-*In plain terms: a System Charter or Institutional Charter chooses who opens, holds, and hears challenges to its Standing Records, but the choice is limited. Each holder must sit outside the reach of the subject, a claimant, and a challenger, must be named before it acts, and must be checked by someone outside the Chartered Party first.*
+*به زبان ساده، منشور سامانه یا نهاد تعیین می‌کند چه کسی سابقه را باز می‌کند، نگه می‌دارد و اعتراض را می‌شنود، ولی انتخاب محدود است. هر دارنده باید بیرون از نفوذ موضوع، مدعی و معترض باشد، پیش از عمل نام برده شود و ابتدا فردی بیرون از طرف منشورمند او را بررسی کند.*
 
-These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody) requires a System Charter or Institutional Charter to name, and to any holder a forum designates under [§7.3 Record Custodian](#73-record-custodian).
+این قواعد بر جایگاه‌هایی اعمال می‌شود که [فصل پنجم §6.6 نگهداری سابقهٔ جایگاه](core_05.000_charters.md#66-standing-record-custody) نام‌بردنشان را از منشور می‌خواهد و بر هر دارنده‌ای که مجمع طبق [§7.3 متولی سابقه](#73-record-custodian) تعیین می‌کند.
 
-- **Who may be named record custodian:** A System Charter or Institutional Charter may name any of these as record custodian, or as the substitute holder for one Standing Record, if it passes every test below:
-  - the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)), named by reference;
-  - a public archive, library, registry, or records service;
-  - a separate Institution with no control relationship to the subject, a claimant, or a challenger;
-  - a host, cooperative, or association that holds seats in common for the scope under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), where it has no power over the subject, a claimant, or a challenger beyond membership; or
-  - a records service paid under published terms by a fund the Chartered Party does not control, and over which neither the subject, a claimant, nor a challenger has practical power through its contributions, the choice of trustees, or otherwise.
+- **چه کسی می‌تواند متولی نام‌برده باشد:** منشور سامانه یا نهاد می‌تواند هر یک از موارد زیر را، در صورت گذر از همهٔ آزمون‌ها، متولی یا دارندهٔ جانشین یک سابقه نام ببرد
+  - متولی پشتیبان سابقه ([§9.4 متولی پشتیبان سابقه](#94-backup-record-custodian))، نام‌برده با ارجاع
+  - بایگانی عمومی، کتابخانه، ثبت‌خانه یا خدمت سوابق
+  - نهاد جداگانه بدون رابطهٔ کنترل با موضوع، مدعی یا معترض
+  - میزبان، تعاونی یا انجمنی که جایگاه‌های محدوده را طبق [فصل ششم §7 مقیاس‌بندی متناسب و میزبانی مشترک](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) مشترک نگه می‌دارد و جز عضویت بر موضوع، مدعی یا معترض قدرتی ندارد؛ یا
+  - خدمت سوابق با پرداخت طبق شرایط منتشرشده از صندوقی خارج از کنترل طرف منشورمند که موضوع، مدعی یا معترض از راه کمک‌ها، انتخاب امنا یا راه دیگر قدرت عملی بر آن ندارد.
 
-  The list is not closed. A body of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of body that this list does not, that is an amendment under the System Charter's or Institutional Charter's amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further body of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
-- **The tests for each seat holder:** These apply to the record custodian and its substitute holder, and to the record-opening authority and the contest seat, except the tests that speak only of custody.
-  - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the subject, each claimant, and each challenger. Appointment, funding, discipline, a shared governing body, and common control count where they give one of those parties practical power over the body for that Standing Record; membership alone does not. A body that can admit, discipline, or expel the subject or a claimant over the conduct the Standing Record concerns, or is funded by one, fails. A professional association therefore cannot hold a Standing Record about its own member's conduct where it holds that power. This narrows only these Standing-Record seats: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Joint Professional Practice*) still governs the seats for the acts themselves.
-  - **Separate seats:** No body holds two of the three seats for the same Standing Record. No body both verifies and enters.
-  - **No reciprocal or circular hosting:** Two adopters may not hold each other's records, as a closed pair at once or in turn within the same scheduled review of the System Charter or Institutional Charter, and a ring of three or more that returns control to the subject fails for the same reason.
-  - **Continuity:** It publishes how long it keeps records, preserves the audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and transfers custody with the full trail if it ends, leaves, or is replaced.
-  - **Challenge path:** It publishes the challenge path and routes a challenge to the contest seat on the day it is received.
-  - **No fee:** It charges the subject and any claimant nothing for a Standing Record.
-  - **Disclosure:** Before it acts, it publishes who funds it, who governs it, and any dealing it has with the Chartered Party, a claimant, or a challenger, so that outsiders can test the other tests.
-  - **Named in advance:** It is named in the Charter Role Map before it acts, and a change of holder is a new dated version of the map that takes effect under [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders).
-  - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian, named by reference, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) or a forum confirms that a holder passes these tests before the holder first acts, and the confirmation is published with the map version. The Chartered Party carries the burden of showing that each test is met. A later determination that a holder fails stops it acting at once, and its Standing Records move with their full trail to the Backup Record Custodian.
+فهرست بسته نیست. نهاد دیگری که همهٔ آزمون‌ها را بگذراند می‌تواند نام برده شود. نخستین بار که منشور سامانه یا نهاد نوعی نهاد خارج از این فهرست را نام می‌برد، طبق اختیار اصلاح منشور (**CI-6.205 §6.3** (*فیلدهای حداقل، الگوی تشکیل*) فیلد ۷) اصلاح محسوب می‌شود و اطلاع و مسیر اعتراض می‌خواهد. نام‌بردن نهاد دیگری از نوعی که منشور پیش‌تر استفاده می‌کند تغییر دارنده است. آزمون‌ها تعیین‌کننده‌اند.
+- **آزمون‌های هر دارندهٔ جایگاه:** این آزمون‌ها بر متولی و جانشین او، مرجع گشایش و جایگاه اعتراض اعمال می‌شوند، جز آزمون‌هایی که صرفاً نگهداری را بیان می‌کنند.
+  - **خط بیرون:** جایگاه باید بیرون [خط کنترل مؤثر](definitions/governance_architecture.md#defa-s48-material-control-line) موضوع، هر مدعی و هر معترض باشد. انتصاب، تأمین مالی، انضباط، هیئت ادارهٔ مشترک و کنترل مشترک وقتی محسوب می‌شوند که برای همان سابقه قدرت عملی یکی از آن طرف‌ها بر نهاد ایجاد کنند؛ عضویت به‌تنهایی کافی نیست. نهادی که بتواند موضوع یا مدعی را به سبب رفتار مورد سابقه بپذیرد، تنبیه یا اخراج کند، یا از یکی از آنان بودجه بگیرد، مردود است. پس انجمن حرفه‌ای دارای آن قدرت نمی‌تواند سابقهٔ رفتار عضو خود را نگه دارد. این محدودیت فقط جایگاه‌های سابقه را در بر می‌گیرد؛ [فصل ششم §7 مقیاس‌بندی متناسب و میزبانی مشترک](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*عمل حرفه‌ای مشترک*) همچنان جایگاه‌های خود اعمال را اداره می‌کند.
+  - **جایگاه‌های جدا:** هیچ نهادی دو جایگاه از سه جایگاه یک سابقه را ندارد. هیچ نهادی هم تأیید و هم ثبت نمی‌کند.
+  - **میزبانی متقابل یا دوری ممنوع:** دو پذیرنده نمی‌توانند سوابق هم را هم‌زمان در یک جفت بسته یا به نوبت در همان بازبینی برنامه‌ریزی‌شدهٔ منشور نگه دارند. حلقهٔ سه‌تایی یا بزرگ‌تر که کنترل را به موضوع بازگرداند نیز به همان دلیل مردود است.
+  - **تداوم:** مدت نگهداری را منتشر می‌کند، رد حسابرسی را طبق [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) حفظ می‌کند و در صورت پایان، خروج یا جایگزینی، نگهداری را با تمام رد منتقل می‌کند.
+  - **مسیر اعتراض:** مسیر اعتراض را منتشر می‌کند و همان روز دریافت، اعتراض را به جایگاه اعتراض می‌فرستد.
+  - **بدون هزینه:** از موضوع و هیچ مدعی برای سابقه هزینه نمی‌گیرد.
+  - **افشا:** پیش از عمل، تأمین‌کنندگان مالی، حاکمان و هر معامله با طرف منشورمند، مدعی یا معترض را منتشر می‌کند تا دیگران آزمون‌ها را بررسی کنند.
+  - **نام‌برده پیشاپیش:** پیش از عمل در نقشهٔ نقش منشور نام برده می‌شود و تغییر دارنده نسخهٔ تازه و تاریخ‌دار نقشه است که طبق [فصل پنجم §6.5 تغییر قواعد و دارندگان جایگاه](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders) اجرا می‌شود.
+  - **بررسی پیش از عمل:** جز مرجع و متولی پشتیبان که با ارجاع نام برده می‌شوند، [§9.3 مرجع پشتیبان سابقه](#93-backup-record-authority) یا مجمع پیش از نخستین عمل دارنده گذر او از آزمون‌ها را تأیید می‌کند و تأیید همراه نسخهٔ نقشه منتشر می‌شود. اثبات هر آزمون بر عهدهٔ طرف منشورمند است. تشخیص بعدی عدم صلاحیت، عمل دارنده را فوراً متوقف می‌کند و سوابق با تمام رد به متولی پشتیبان می‌روند.
 
 

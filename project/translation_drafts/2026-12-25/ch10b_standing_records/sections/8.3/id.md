@@ -7,24 +7,24 @@
 
 <a id="83-challenge-received-on-the-standing-record"></a>
 
-#### 8.3 Challenge Received on the Standing Record
+#### 8.3 Keberatan yang Diterima pada Catatan Status
 
-A challenge is handled on these terms from the moment it arrives:
+Keberatan ditangani menurut ketentuan ini sejak diterima
 
-- **Status and routing:**
-  - **Status, not suspension:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
-  - **Log, set status, notify, route:** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
-    - **Log:** logs the challenge on the Standing Record under *Attributed entry* above;
-    - **Set status:** sets the review status under **section 6.1** to *under challenge*;
-    - **Notify:** notifies the subject and any claimant; and
-    - **Route:** routes it to the contest seat, whichever of these the Standing Record's published challenge path names:
-      - **Contest seat:** the office holding the Contest seat under **CI-6.205 §2** (*Functional Separation and Seat Placement*); or
-      - **Forum:** a forum with jurisdiction under **section 4.7** and [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Contests of Standing Records*).
-  - **Published path first:** Taking the challenge along the Standing Record's published challenge path is the ordinary first step under [Dispute sequencing](core_16.000_forum.md#dispute-sequencing); a forum with jurisdiction remains available when that path is itself disputed, missing, captured, or unable to grant the needed relief.
-- **Who decides:**
-  - **Who decides:** The custodian and the authority do not decide the challenge, whether it goes along the published path or to a forum. The contest seat decides it: the office holding the Contest seat, or the forum, as above.
-  - **Challenge is not a correction request:** A challenge is not a request for correction and does not freeze one: the challenger's account, like the claimant's, is an input to verification under *Recorder statements are inputs* and **section 6.1**, never verification, and no party may treat the pending challenge as a reason to enter, or to refuse to enter, a version the record-opening authority has otherwise verified.
-- **Clock and gaps:**
-  - **Clock:** The tier windows under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
-  - **No contest seat named:** If no contest seat (the office that hears challenges) has been named, the challenge is not dropped. The missing seat is a defect in the System Charter or Institutional Charter: field 10 of **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*). The defect is written on the Standing Record, and the challenge goes to the supervising forum under **section 4.7**. Closing a challenge because there is nowhere to send it is obstruction under [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and **section 5.2** (*Obstruction of Accountability*).
+- **Status dan penerusan:**
+  - **Status, bukan penangguhan:** [*Sedang digugat*](definitions/accountability_and_redress.md#defa-s124-under-challenge) adalah status, bukan penangguhan: Catatan Status tetap dapat diperiksa, versi sebelumnya tetap berlaku, dan penggunaan versi yang digugat untuk akibat Bab Tiga Belas hanya dihentikan jika kursi pemeriksa gugatan atau forum memerintahkannya.
+  - **Catat, tetapkan status, beri tahu, alihkan:** [Kemampuan untuk menggugat](definitions/accountability_and_redress.md#defa-s17-contestability) tidak baru dimulai saat perkara tiba di forum. Ketika pihak terdampak menyanggah Catatan Status, suatu versi, atau akibat yang diklaim darinya — kepada kustodian, kewenangan pembukaan catatan, atau kantor institusi mana pun — kustodian, saat menerimanya:
+    - **Mencatat:** mencatat gugatan pada Catatan Status berdasarkan *Entri teratribusi* di atas;
+    - **Status:** mengatur status peninjauan menurut **bagian 6.1** menjadi *dalam keberatan*;
+    - **Memberi tahu:** memberi tahu subjek dan setiap pihak pengklaim; dan
+    - **Mengalihkan:** mengalihkannya ke kursi pemeriksa gugatan, sesuai jalur gugatan terbitan Catatan Status:
+      - **Posisi keberatan:** kantor pemegang posisi Keberatan menurut **CI-6.205 §2** (*Pemisahan Fungsional dan Penempatan Posisi*); atau
+      - **Forum:** forum berwenang menurut **bagian 4.7** dan [Bab Enam Belas §5 Perkara Forum: Penerimaan, Posisi, Catatan, dan Gugatan](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Keberatan atas Catatan Status*).
+  - **Dahulukan jalur terbitan:** Membawa gugatan melalui jalur gugatan terbitan Catatan Status merupakan langkah pertama yang biasa berdasarkan [Urutan penanganan sengketa](core_16.000_forum.md#dispute-sequencing); forum berwenang tetap tersedia jika jalur itu sendiri disengketakan, tidak ada, telah dikuasai, atau tidak dapat memberikan pemulihan yang dibutuhkan.
+- **Siapa memutuskan:**
+  - **Siapa memutuskan:** Pengelola dan otoritas tidak memutus keberatan, baik melalui jalur terbitan maupun forum. Posisi keberatan, yaitu kantor pemegang posisi itu atau forum, yang memutus.
+  - **Keberatan bukan permintaan koreksi:** Keberatan bukan permintaan koreksi dan tidak membekukannya. Uraian pengaju, seperti penggugat, adalah masukan verifikasi menurut *Pernyataan pencatat adalah masukan* dan **bagian 6.1**, bukan verifikasi. Pihak mana pun tidak boleh memakai keberatan tertunda sebagai alasan memasukkan atau menolak memasukkan versi yang telah diverifikasi otoritas pembuka.
+- **Waktu dan kesenjangan:**
+  - **Waktu:** Jangka tingkat menurut [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) dan [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Penyelesaian Tepat Waktu dan Batas Minimum Anti-Penundaan*) berjalan sejak penerimaan.
+  - **Posisi keberatan tidak disebut:** Jika kantor yang mendengar keberatan belum disebut, keberatan tidak dibuang. Posisi yang hilang merupakan cacat piagam sistem atau institusi, kolom 10 **CI-6.205 §6** (*Isi Piagam Sistem dan Institusi, Peninjauan, dan Templat Pembentukan*). Cacat dicatat dan keberatan menuju forum pengawas menurut **bagian 4.7**. Menutup keberatan karena tidak ada tujuan merupakan penghalangan menurut [Pasal XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Dasar Keandalan dan Keterpercayaan*) dan **bagian 5.2** (*Penghalangan Akuntabilitas*).
 

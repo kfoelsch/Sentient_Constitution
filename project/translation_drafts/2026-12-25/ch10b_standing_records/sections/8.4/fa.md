@@ -7,21 +7,21 @@
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
-#### 8.4 Custody Is Not Delay, and Custody Is Not Ownership
+#### 8.4 نگهداری تأخیر نیست و مالکیت نیست
 
-Who holds a Standing Record, and any dispute over it, is handled on these terms:
+این شرایط بر نگهداری سابقه و اختلاف دربارهٔ آن حاکم‌اند
 
-- **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
-  - **A custody dispute:** a dispute over who holds the Standing Record;
-  - **A missing recorder:** a prior recorder who cannot be reached; or
-  - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
-  - how Question 2 measurement is calibrated;
-  - the Subcore 10-F effects on standing; or
-  - the subject of the Standing Record.
-- **Misuse is its own violation:** A custodian that does any of the following becomes the subject of a separate violation Standing Record under **section 5.2** (*Obstruction of Accountability*):
-  - applies an effect;
-  - hides the challenge path; or
-  - makes entry depend on the subject's cooperation.
+- **ارجاع دهید، منتظر نمانید:** اگر روشن نیست چه کسی باید سابقهٔ جایگاه را نگه دارد یا دربارهٔ آن اقدام کند، موضوع را به مرجع نام‌برده یا مرجعی مستقل ارجاع دهید. منتظر روشن‌شدن پرسش نمانید.
+- **توقف برای انتظار ممنوع:** هیچ‌کس نباید از این سه امر برای باز نگه‌داشتن، بسته نگه‌داشتن یا اصلاح‌نکردن سابقه فراتر از مهلت‌های [فصل هفدهم §5 حل به‌هنگام، سطوح اهمیت و انضباط ضدتأخیر](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و [مادهٔ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*کف حل به‌موقع و منع تأخیر*) استفاده کند
+  - **اختلاف در نگهداری:** اختلاف دربارهٔ اینکه چه کسی سابقهٔ جایگاه را نگه می‌دارد؛
+  - **ثبت‌کنندهٔ مفقود:** ثبت‌کنندهٔ پیشینی که نمی‌توان به او دسترسی یافت؛ یا
+  - **کرسی نام‌برده‌نشده:** مرجع اختیار گشودن سابقه، متولی سابقه یا کرسی رسیدگی به اعتراض برای سابقهٔ جایگاه نام‌برده نشده است؛ یا چون منشور سیستم یا منشور نهادی آن را نام نبرده ([§۷.۷ هرگاه منشور سیستم یا منشور نهادی کرسی‌ای را نام نبرد](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) یا چون هیچ‌یک به سابقهٔ جایگاه مربوط نیست ([§۷.۸ راهکار جایگزین وقتی هیچ منشور سیستم یا منشور نهادی به سابقهٔ جایگاه مربوط نیست](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
+- **نگهداری مالکیت نیست:** نگهداری سابقهٔ جایگاه هیچ اختیاری بر این موارد نمی‌دهد:
+  - چگونگی معیارسنجیِ اندازه‌گیری پرسش ۲؛
+  - آثار فصل سیزدهم بر جایگاه؛ یا
+  - موضوع سابقهٔ جایگاه.
+- **سوءاستفاده خود تخلف است:** متولی که هر یک از موارد زیر را انجام دهد طبق **بخش 5.2** (*مانع پاسخگویی*) موضوع سابقهٔ تخلف جداگانه می‌شود
+  - اثری را اعمال کند؛
+  - مسیر اعتراض را پنهان کند؛ یا
+  - ثبت را به همکاری موضوع مشروط کند.
 

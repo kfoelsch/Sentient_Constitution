@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ मार्ग</span></strong></summary>
 
-- Upstream: **Article XXVIII** (*Standing and Participation Status*).
+- - पूर्ववर्ती: **Article XXVIII** (*प्रस्थिति और सहभागिता स्थिति*)।
 - Read with: [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*न्याय का उद्देश्य और दायरा*)।
 
 </details>

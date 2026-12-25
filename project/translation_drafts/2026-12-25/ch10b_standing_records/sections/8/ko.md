@@ -7,38 +7,38 @@
 
 <a id="8-handling-a-standing-record"></a>
 
-### 8. Handling a Standing Record
+### 8. 지위 기록의 처리
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
-- Upstream:
-  - **This file:**
-    - [§7](#7-record-custody-and-opening-authority) (*who holds each seat and who is excluded*);
-    - [§4.2](#42-silence-is-the-default) (*verified trigger; notice to the subject*);
-    - [§6.1](#61-minimum-record-contents) (*minimum contents; review status*);
-    - [§6.4](#64-versioning) (*versioning*);
-  - **Evidence:**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chain of custody for evidence*).
-- Tetrad leg(s): **accountability** (a named actor answers for every entry); **oversight** (no party verifies its own claim). Primary aim(s): **Flourishing** and **Continuity**.
-- Read with:
-  - **Evidence and good faith:**
-    - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*evidence standard the verify seat applies to recorder and party statements*);
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*candour presumption, not accuracy*);
-  - **Challenge:**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) and
-    - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
-    - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*contests of Standing Records once they reach a forum*);
-  - **Timing and copies:**
-    - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*tier windows that custody may not extend*) and
-    - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*what a copy of a sentient's own Standing Records may leave out*);
-    - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); and
-    - [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Essential Records and where their physical backups are held*).
-- Downstream: [Subcore 10-D §3 Question 2 measures only Standing Records entered under §7 and this section](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects trace to an attributed record*).
+- 상위 참조:
+  - **이 파일:**
+    - [§7](#7-record-custody-and-opening-authority)(*각 좌석 보유자와 배제자*);
+    - [§4.2](#42-silence-is-the-default)(*검증된 발동 조건, 대상 통지*);
+    - [§6.1](#61-minimum-record-contents)(*최소 내용, 검토 상태*);
+    - [§6.4](#64-versioning)(*버전 관리*);
+  - **증거:**
+    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)(*증거 보관 연계*).
+- 사중 요소: **책임성**(각 기입의 지정 책임자), **감독**(자기 주장을 스스로 검증하지 않음). 주목표: **번영**과 **연속성**.
+- 함께 읽기:
+  - **증거와 선의:**
+    - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)(S3-C §7)(*검증 좌석이 기록자와 당사자 진술에 적용하는 증거 기준*);
+    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)(*솔직함의 추정이지 정확성의 추정이 아님*);
+  - **이의:**
+    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) 및
+    - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)(*지위 기록에 제기된 이의는 제출 전 기록하고 전달함*);
+    - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(16.000 §5)(*포럼에 도달한 지위 기록의 분쟁*);
+  - **기한과 사본:**
+    - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(*보관으로 늘릴 수 없는 등급 기간*) 및
+    - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity)(*상호운용성, 이동성, 탈퇴 무결성*)(*본인 기록 사본에서 생략할 수 있는 것*);
+    - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 기준*) 및
+    - [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)(*필수 기록과 물리 백업 보관 장소*).
+- 후속 참조: [Subcore 10-D §3 Question 2 measures only Standing Records entered under §7 and this section](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it), [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)(S10-F)(*질문 3 효과는 귀속된 기록까지 추적 가능*).
 
 </details>
 
 <br>
 
-*In plain terms: once custody is settled, five rules govern how the sentients and offices that hold a Standing Record handle it. What a prior recorder says is evidence to be weighed, not a ruling ([§8.1 Recorder Statements Are Inputs](#81-recorder-statements-are-inputs)). Every change names who made it, under what authority, and at whose request ([§8.2 Attributed Entry](#82-attributed-entry)). A challenge is logged and routed the day it arrives ([§8.3 Challenge Received on the Standing Record](#83-challenge-received-on-the-standing-record)). And a custody question is never a reason to wait, and holding a Standing Record is not owning it ([§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership)). Last, the highest-slot Standing Records get physical backups in more than one region, and any sentient can ask for a certified physical copy of their own Standing Records at cost ([§8.5 Physical Backup and Certified Copies](#85-physical-backup-and-certified-copies)).*
+*쉽게 말해 보관이 정해진 뒤에는 지위 기록을 보유하는 감각 주체와 사무실에 다섯 규칙이 적용된다. 이전 기록자의 말은 판단할 증거이며 판정은 아니다([§8.1 기록자 진술은 입력 자료](#81-recorder-statements-are-inputs)). 변경마다 누가 어떤 권한으로 누구의 요청에 따라 했는지 적는다([§8.2 변경 주체를 밝힌 기입](#82-attributed-entry)). 이의는 도착한 날 기록하고 전달한다([§8.3 지위 기록에 접수된 이의](#83-challenge-received-on-the-standing-record)). 보관 문제는 기다릴 이유가 아니며 보관은 소유가 아니다([§8.4 보관은 지연이나 소유가 아니다](#84-custody-is-not-delay-and-custody-is-not-ownership)). 높은 슬롯의 기록은 여러 지역에 물리적으로 백업하며 누구나 자기 기록의 인증된 물리 사본을 실비로 요청할 수 있다([§8.5 물리 백업과 인증 사본](#85-physical-backup-and-certified-copies)).*
 

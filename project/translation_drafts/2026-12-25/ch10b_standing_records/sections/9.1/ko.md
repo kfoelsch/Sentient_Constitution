@@ -10,7 +10,7 @@
 
 *쉽게 말해 시스템 또는 기관 헌장은 당사자 밖의 누군가가 전체 제출과 날짜를 확인할 수 있어야 유용하다. 등록관은 사무 담당자이며 재판관이 아니다. 제출을 받아 필수 사항의 완전성을 확인하고 접수증과 공개 대장을 관리한다. 허가하거나 내용에 관해 판정하지 않는다.*
 
-이 절은 [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) 및 [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)(*기관 설립과 사업 창설*)을 시행하며 좁혀서는 안 된다. 등록관의 일상 행정은 [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards)가 재판과 분리한다.
+이 절은 [장 5 §3.5 시스템 헌장 또는 기관 헌장의 제출 기한](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) 및 [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)(*기관 설립과 사업 창설*)을 시행하며 좁혀서는 안 된다. 등록관의 일상 행정은 [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards)가 재판과 분리한다.
 
 **등록관의 위치.** 각 등록관은 접수 분류 기구(**CF-16.415 §4**(*접수 분류 기구*)) 또는 기능상 동등한 체계의 행정 부문이며 동일한 독립성과 분쟁 요건을 갖는다.
 
@@ -21,16 +21,16 @@
 
 **등록관의 업무.**
 - 역할 지도와 형성 점검 진술을 포함한 시스템 또는 기관 헌장을 받아 버전과 제출일을 기록한다. 공개를 택한 Class P 운영 당사자를 포함해 누구나 제출할 수 있다.
-- [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)의 최소 기준에 따라 완전성만 확인한다. 필수 항목이 있고 각 [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)가 해석되며 제출자가 통치 권한자 또는 그 대리인인지 확인한다.
+- [장 5 §5 시스템 헌장과 기관 헌장이 명시해야 하는 내용](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)의 최소 기준에 따라 완전성만 확인한다. 필수 항목이 있고 각 [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)가 해석되며 제출자가 통치 권한자 또는 그 대리인인지 확인한다.
 - 완전한지 또는 무엇이 빠졌는지 적은 날짜 있는 접수증을 준다.
 - 제출물, 버전, 개정, 검토 날짜의 공개 대장을 유지하며 두 종류 등록관은 같은 형식을 쓴다.
-- [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)에 따른 요청과 [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따른 내부자의 경계 초과 보고를 받아 판단 없이 **CF-16.415 §4**(*접수 분류 기구*)에 전달한다.
+- [장 5 §3.6 시스템 헌장 또는 기관 헌장이 없는 경우](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)에 따른 요청과 [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따른 내부자의 경계 초과 보고를 받아 판단 없이 **CF-16.415 §4**(*접수 분류 기구*)에 전달한다.
 
 **등록관이 하지 않는 일.**
 - 설립이나 운영 허가를 부여하거나 보류하지 않는다.
 - 등급, 기구가 선 아래인지 또는 제출 주장을 판정하지 않는다.
-- 지위 기록을 검증하거나 승인하지 않는다. 이는 별도 권한자인 백업 기록 권한자의 일이다([§9.3 Backup Record Authority](#93-backup-record-authority)).
-- [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)의 형성 점검을 시행하거나 판정하지 않는다.
+- 지위 기록을 검증하거나 승인하지 않는다. 이는 별도 권한자인 백업 기록 권한자의 일이다([§9.3 백업 기록 권한자](#93-backup-record-authority)).
+- [장 5 §7 성립 심사: 직책 보유자의 standing과 진정성](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)의 형성 점검을 시행하거나 판정하지 않는다.
 - 수수료를 받지 않으며 필수 항목 누락 외에는 제출을 거절하지 않는다.
 
 **기한과 대안.**

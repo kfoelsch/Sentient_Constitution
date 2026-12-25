@@ -7,11 +7,11 @@
 
 <a id="73-record-custodian"></a>
 
-#### 7.3 Record Custodian
+#### 7.3 متولی سابقه
 
-Every Standing Record has a named [**record custodian**](definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
+هر سابقهٔ جایگاه [**متولی سابقه**](definitions/governance_architecture.md#defa-s36-record-custodian) نام‌برده‌ای دارد که سابقه را نگه می‌دارد، نسخه‌بندی را طبق **بخش 6.4** کنترل می‌کند، مسیر اعتراض را طبق **بخش 6.1** منتشر می‌کند و پاسخگوی تداوم سابقه است. این جایگاه از مرجع گشایش جداست ([§7.1 جدایی وظایف](#71-separation-of-duties)).
 
-- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-- **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat). The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
-- **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
+- **نگهداری نباید قطع شود:** هنگام انحلال، تعارض یا جایگزینی متولی، نگهداری با تمام رد حسابرسی طبق [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) به جانشین نام‌برده در منشور سامانه، منشور نهاد یا تعیین پشتیبان منتقل می‌شود، یا اگر کسی نام‌برده نیست، به متولی پشتیبان سابقه ([§9.4 متولی پشتیبان سابقه](#94-backup-record-custodian)).
+- **اگر متولی پشتیبان نمی‌تواند عمل کند:** مجمع ناظر طبق **بخش 4.7** سابقه را نگه می‌دارد یا متصدی واجد آزمون‌های [§7.10 چه کسی می‌تواند جایگاه سابقه را داشته باشد](#710-who-may-hold-a-standing-record-seat) را تعیین می‌کند. موضوع، مدعی یا معترض می‌تواند فوراً سابقه را به مجمع ببرد و مجمعی که سابقه را نگه می‌دارد یا متصدی تعیین می‌کند اعتراض آن را نمی‌شنود.
+- **یک سابقهٔ جایگاه یا کل مخزن:** هرگاه فقط یک سابقهٔ جایگاه دچار تعارض باشد، فقط همان سابقه جابه‌جا می‌شود (بنگرید به *متولیِ دچار تعارض در یک سابقهٔ جایگاه* در ادامه)؛ هرگاه خود متولی پایان یابد یا نتواند به کار ادامه دهد، همهٔ سوابق جایگاهِ تحت نگهداری او، همراه با رد آن‌ها، منتقل می‌شوند.
 

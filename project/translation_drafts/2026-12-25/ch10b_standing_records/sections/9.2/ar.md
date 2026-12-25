@@ -10,7 +10,7 @@
 
 *بعبارة بسيطة، لا يحمي تدقيق المال أو الموارد المشتركة أحدًا إلا إذا وصلت النتيجة إلى جهة خارج الطرف المدقق تسجلها ولا تستطيع إخفاءها. مسجل النزاهة هو الموظف الإداري لذلك. يتلقى النتيجة ويفحص اكتمالها ويعطي إيصالًا ويحفظ السجل ويحيل ما يبدو مشكلة إلى الاستقبال. لا يقيم التدقيق أو الطرف المدقق.*
 
-ينفذ هذا القسم الفرعي ولا يضيق [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) و[Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*قابلية التدقيق والأدلة القابلة للملاحظة*). يتولى الإدارة المعتادة كما في [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) ولا يفصل في النزاعات.
+ينفذ هذا القسم الفرعي ولا يضيق [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) و[Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*قابلية التدقيق والأدلة القابلة للملاحظة*). يتولى الإدارة المعتادة كما في [§9.1 المسجلون المؤسسيون والمحليون](#91-institutional-and-local-registrars) ولا يفصل في النزاعات.
 
 **موضع مسجل النزاهة:** هو ذراع إداري لهيئة فرز الاستقبال لعائلة منتديات **النزاهة** (**CF-16.415 §4** (*هيئة فرز الاستقبال*)) أو ترتيب مكافئ وظيفيًا، مع متطلبات الاستقلال والطعن نفسها. يحول ما يودع لدى مسجل عائلة أخرى مع بقاء تاريخ الإيداع.
 

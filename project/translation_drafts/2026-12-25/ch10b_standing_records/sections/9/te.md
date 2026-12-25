@@ -10,5 +10,5 @@
 
 *సరళంగా చెప్పాలంటే చార్టర్ పక్షం వెలుపల నాలుగు సంస్థలు దాని దాఖలాలు, స్థితి రికార్డుల నిజాయితీని కాపాడతాయి. రిజిస్ట్రార్లు వ్యవస్థ, సంస్థ చార్టర్లు, ఆడిట్ ఫలితాలను స్వీకరించి తేదీతో రసీదు ఇస్తారు. పక్షం కార్యాలయాలు ధ్రువీకరించలేనప్పుడు బ్యాకప్ రికార్డు అధికారం ధ్రువీకరిస్తుంది, బ్యాకప్ సంరక్షకుడు దాన్ని ఉంచుతాడు. ఏర్పాటు లేదా నిర్వహణకు ఇవేవీ అనుమతి ద్వారాలు కావు.*
 
-ప్రతి స్వీకర్త ఈ సంస్థలను ఉంచుతుంది. ఇవి [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody), [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority) అమలు చేస్తాయి.
+ప్రతి స్వీకర్త ఈ సంస్థలను ఉంచుతుంది. ఇవి [అధ్యాయం 5 §6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody), [§7 రికార్డు భద్రత, తెరిచే అధికారం](#7-record-custody-and-opening-authority) అమలు చేస్తాయి.
 

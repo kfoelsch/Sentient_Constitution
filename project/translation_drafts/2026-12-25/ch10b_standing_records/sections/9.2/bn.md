@@ -10,7 +10,7 @@
 
 *সহজ কথায়, অর্থ বা যৌথ সম্পদের নিরীক্ষা তখনই সুরক্ষা দেয় যখন ফল নিরীক্ষিত পক্ষের বাইরের স্থানে পৌঁছে লগ হয় এবং চুপচাপ সরিয়ে রাখা যায় না। **অখণ্ডতা নিবন্ধক** এ কাজের প্রশাসনিক কর্মী। তিনি ফল নেন, পূর্ণতা দেখেন, রসিদ দেন, নিবন্ধন রাখেন ও সমস্যা গ্রহণে পাঠান। নিরীক্ষা বা নিরীক্ষিত পক্ষকে মূল্যায়ন করেন না।*
 
-এই উপবিভাগ [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) ও [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*নিরীক্ষাযোগ্যতা ও পর্যবেক্ষণযোগ্য প্রমাণ*) বাস্তবায়ন করে, সংকুচিত করে না। [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars)-এর মতো নিয়মিত প্রশাসন করে, বিচার করে না।
+এই উপবিভাগ [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) ও [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*নিরীক্ষাযোগ্যতা ও পর্যবেক্ষণযোগ্য প্রমাণ*) বাস্তবায়ন করে, সংকুচিত করে না। [§9.1 প্রাতিষ্ঠানিক ও স্থানীয় নিবন্ধক](#91-institutional-and-local-registrars)-এর মতো নিয়মিত প্রশাসন করে, বিচার করে না।
 
 **অখণ্ডতা নিবন্ধকের অবস্থান:** তিনি **অখণ্ডতা** ফোরাম পরিবারের গ্রহণ বাছাই সংস্থার প্রশাসনিক শাখা (**CF-16.415 §4** (*গ্রহণ বাছাই সংস্থা*)) বা কার্যগত সমতুল্য ব্যবস্থা, একই স্বাধীনতা ও চ্যালেঞ্জের শর্তে। অন্য পরিবারের নিবন্ধকের কাছে দাখিল ফল পাঠানো হয় ও তারিখ অক্ষুণ্ণ থাকে।
 

@@ -10,7 +10,7 @@
 
 *要するに、金銭や共有資源の監査が人を守るには、結果が被監査者の外に届き、記録され、隠せないことが必要である。**公正性登記官**はその事務担当である。結果を受け、完全性を確認し、受領証を出し、台帳を保ち、問題らしい事項を受付へ送る。監査や被監査者を評価しない。*
 
-本項は[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)と[Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)（*監査可能性と観察可能な証拠*）を実施し、狭めてはならない。[§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars)と同様に通常事務を行い、裁定しない。
+本項は[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)と[Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)（*監査可能性と観察可能な証拠*）を実施し、狭めてはならない。[§9.1 機関および地域の登記官](#91-institutional-and-local-registrars)と同様に通常事務を行い、裁定しない。
 
 **公正性登記官の位置。** **公正性**フォーラム群の受付振分け機関（**CF-16.415 §4**（*受付振分け機関*））または機能的同等組織の行政部門で、同じ独立性と争議対応が求められる。他の群の登記官に届いた結果は転送し、提出日を維持する。
 

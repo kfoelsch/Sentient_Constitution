@@ -10,7 +10,7 @@
 
 *쉽게 말해 돈이나 공유 자원의 감사 결과가 피감사자 밖에 도달해 기록되고 묻히지 않아야 사람을 보호한다. **청렴 등록관**은 그 사무 담당자다. 결과를 받아 완전성을 확인하고 접수증과 대장을 관리하며 문제로 보이는 사항을 접수 기구로 보낸다. 감사나 피감사자를 평가하지 않는다.*
 
-이 절은 [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)과 [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)(*감사 가능성과 관찰 가능한 증거*)을 시행하며 좁혀서는 안 된다. [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars)처럼 일상 행정을 수행하며 판정하지 않는다.
+이 절은 [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)과 [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)(*감사 가능성과 관찰 가능한 증거*)을 시행하며 좁혀서는 안 된다. [§9.1 기관 및 지역 등록관](#91-institutional-and-local-registrars)처럼 일상 행정을 수행하며 판정하지 않는다.
 
 **청렴 등록관의 위치.** **청렴** 포럼 계열의 접수 분류 기구(**CF-16.415 §4**(*접수 분류 기구*)) 또는 기능상 동등한 체계의 행정 부문이며 동일한 독립성과 분쟁 요건이 있다. 다른 계열 등록관에게 제출한 결과는 전달하고 제출일을 유지한다.
 

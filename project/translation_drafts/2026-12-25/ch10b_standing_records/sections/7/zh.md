@@ -14,7 +14,7 @@
 
 - 上游:
   - **原则:**
-    - [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*本节适用于地位记录的原则层要求，不得在此缩窄*);
+    - [章 6 §3 四席宪法要求](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*本节适用于地位记录的原则层要求，不得在此缩窄*);
     - [Chapter Two §19.3 *Plural detection and review*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
   - **本文件:**
     - [§4.2](#42-silence-is-the-default) (*核实触发条件、通知对象*);
@@ -24,13 +24,13 @@
   - **定义和证据:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*记录、核实和可追溯性*);
     - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*证据保管链*).
-- 四柱: **accountability** (a named actor answers for every entry); **监督** (no party verifies its own claim). 主要目标: **繁荣** and **连续性**.
+- - 四要素：**问责**（每次录入有指定责任人）；**监督**（任何一方不核实自身主张）。主要目标为**繁荣**与**延续**。
 - 结合阅读:
   - **系统和机构章程:**
     - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
     - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*章程角色图指定开启授权者和保管者的已公布范围文件*);
-    - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
-    - **CI-6.205 §6** (*系统与机构章程内容、审查和设立模板*) — the Standing-Record custody field;
+    - [章 5 §6 章程角色图与地位记录保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
+    - **CI-6.205 §6**（*系统和机构章程内容、审查与设立模板*）——地位记录保管栏；
   - **席位和角色图:**
     - [Subcore 6-A — **Subcore 6-A §3** *Seat Placement and Functional Separation*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*章程角色图必需席位安排、职责分离*);
     - **CI-6.205 §2** (*职能分离与席位安排、机构席位安排*);
@@ -49,5 +49,5 @@
 
 <br>
 
-*简言之，本节将 [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) 的四席规则用于地位记录。请求变更、核实事实、录入和保管记录、听取质疑各为独立工作，核实部门不得录入或听取质疑（[§7.1 Separation of Duties](#71-separation-of-duties)）。系统或机构章程通过 [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) 的章程角色图指定各席。本节说明记录特有的排除（[§7.4 No Self-Custody](#74-no-self-custody)）、运营者与利益相关者记录的区别（[§7.5 Two Kinds of Standing Record by Subject](#75-two-kinds-of-standing-record-by-subject)）、单份记录的利益冲突（[§7.6 Conflicted Custodian on a Single Standing Record](#76-conflicted-custodian-on-a-single-standing-record)）、未指定席位的去向（[§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)）、无适用章程时的处理（[§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)）、非正式小范围工作的适用（[§7.9 Informal and Small-Scope Records](#79-informal-and-small-scope-records)）及各席持有者条件（[§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat)）。[§8 Handling a Standing Record](#8-handling-a-standing-record) 规定保管确定后的处理。*
+*简言之，本节将 [章 6 §3 四席宪法要求](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) 的四席规则用于地位记录。请求变更、核实事实、录入和保管记录、听取质疑各为独立工作，核实部门不得录入或听取质疑（[§7.1 职责分离](#71-separation-of-duties)）。系统或机构章程通过 [章 5 §6 章程角色图与地位记录保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) 的章程角色图指定各席。本节说明记录特有的排除（[§7.4 禁止自行保管](#74-no-self-custody)）、运营者与利益相关者记录的区别（[§7.5 按对象区分的两类地位记录](#75-two-kinds-of-standing-record-by-subject)）、单份记录的利益冲突（[§7.6 单份地位记录的冲突保管者](#76-conflicted-custodian-on-a-single-standing-record)）、未指定席位的去向（[§7.7 系统或机构章程未指定席位时](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)）、无适用章程时的处理（[§7.8 无系统或机构章程适用时的后备途径](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)）、非正式小范围工作的适用（[§7.9 非正式和小范围记录](#79-informal-and-small-scope-records)）及各席持有者条件（[§7.10 谁可担任地位记录席位](#710-who-may-hold-a-standing-record-seat)）。[§8 地位记录的处理](#8-handling-a-standing-record) 规定保管确定后的处理。*
 

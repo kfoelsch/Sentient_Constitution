@@ -10,5 +10,5 @@
 
 *简言之，章程方之外的四类机构维护其备案和地位记录的诚实性。登记员接收系统章程、机构章程和审计结果并出具注明日期的收据。章程方自己的部门无法核实时，由备用记录机关核实，备用记录保管者持有记录。它们均不掌控设立或运营许可。*
 
-每个采纳者均设置这些机构。它们实施[Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)和[§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority)。
+每个采纳者均设置这些机构。它们实施[章 5 §6 章程角色图与地位记录保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)和[§7 记录保管与开启权限](#7-record-custody-and-opening-authority)。
 

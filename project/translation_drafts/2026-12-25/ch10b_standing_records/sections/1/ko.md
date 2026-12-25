@@ -31,7 +31,7 @@
   - 인증 결과는 검증 입력으로만 [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)의 관문과 기관 대응 항목 [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing)을 통해 도달한다.
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)의 네 의석 규칙은 **7절**에서 지위 기록에 적용된다.
 
-**범위:** 이 파일은 [§3 The Three Questions](#3-the-three-questions)부터 [§8 Handling a Standing Record](#8-handling-a-standing-record)까지 다룬다.
+**범위:** 이 파일은 [§3 세 질문](#3-the-three-questions)부터 [§8 지위 기록의 처리](#8-handling-a-standing-record)까지 다룬다.
 
 - **질문과 사건 유형:**
   - 세 질문(**3절**).

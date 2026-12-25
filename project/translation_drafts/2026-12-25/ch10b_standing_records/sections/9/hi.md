@@ -10,5 +10,5 @@
 
 *सरल शब्दों में: चार्टर्ड पक्ष से बाहर चार निकाय उसकी फाइलिंग और प्रस्थिति अभिलेख की सत्यनिष्ठा बनाए रखते हैं। पंजीयक सिस्टम तथा संस्थागत चार्टर और लेखापरीक्षा परिणाम लेकर दिनांकित रसीद देते हैं। बैकअप अभिलेख प्राधिकारी तब सत्यापन करता है जब पक्ष के अपने कार्यालय नहीं कर सकते, और बैकअप अभिलेख अभिरक्षक उसे रखता है। इनमें से कोई गठन या संचालन की अनुमति का द्वार नहीं है।*
 
-हर अपनाने वाला इन निकायों को रखता है। ये [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) और [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority) लागू करते हैं।
+हर अपनाने वाला इन निकायों को रखता है। ये [अध्याय 5 §6 चार्टर भूमिका मानचित्र और प्रस्थिति-अभिलेख अभिरक्षा](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) और [§7 अभिलेख अभिरक्षा और खोलने का अधिकार](#7-record-custody-and-opening-authority) लागू करते हैं।
 

@@ -7,24 +7,24 @@
 
 <a id="71-separation-of-duties"></a>
 
-#### 7.1 Separation of Duties
+#### 7.1 فرائض کی علیحدگی
 
-This applies [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Four duties touch every Standing Record, and each is a separate seat on the same Standing Record:
+یہ [چھٹا باب §3 *چار نشستوں کا آئینی تقاضا*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) کو حیثیتی ریکارڈ پر لاگو کرتا ہے۔ ہر ریکارڈ کے چار فرائض ہیں اور ہر ایک اسی ریکارڈ پر الگ نشست ہے:
 
-| Duty | What it is | Seat under [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) |
+| فرض | اس کا مطلب | [ذیلی باب 6-A §3.1 چارٹر کے کردار کے نقشے میں لازمی نشست کی تعیین](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) کے تحت نشست |
 | --- | --- | --- |
-| **Request** | asking that a Standing Record be opened, corrected, expired, or superseded, including the subject's or a claimant's own request | **Initiating seat** (the office running the system, or the requesting party on its own request, which needs no institution to do so) |
-| **Verify** | establishing the factual basis under Subcores 3-A to 3-C to the **section 4.5** gate — the record-opening authority's act | **Verify-or-Authorize seat** |
-| **Enter and hold** | writing the version under **section 6.4**, holding the Standing Record, publishing the challenge path — the record custodian's act | **Record seat** |
-| **Contest** | hearing a challenge to the Standing Record and setting it aside, correcting it, or confirming it under **section 4.7** | **Contest seat** |
+| **درخواست** | ریکارڈ کھولنے، درست کرنے، میعاد ختم کرنے یا بدلنے کی درخواست، موضوع یا دعوے دار کی اپنی درخواست سمیت | **ابتدائی نشست** (نظام چلانے والا دفتر یا خود درخواست دینے والا فریق، جسے ادارے کی ضرورت نہیں) |
+| **تصدیق** | 3-A سے 3-C کے تحت **حصہ 4.5** کے دروازے تک حقائق کی بنیاد قائم کرنا، کھولنے کے اختیار کا عمل | **تصدیق یا اجازت کی نشست** |
+| **درج اور محفوظ کرنا** | **حصہ 6.4** کے تحت نسخہ لکھنا، ریکارڈ رکھنا، اعتراض کا راستہ شائع کرنا، نگران کا عمل | **ریکارڈ نشست**
+| **اعتراض** | **حصہ 4.7** کے تحت اعتراض سننا اور ریکارڈ الگ رکھنا، درست یا تصدیق کرنا | **اعتراض نشست**
 
-Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
+ضم شدہ میزبانی پر یہ حدود لاگو ہیں (دیکھیں [باب ہشتم §7 متناسب پیمانہ بندی اور ضم شدہ میزبانی](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
 
-- **Seats held apart:**
-  - **Sharing a seat:** No office holds two of these seats on the same Standing Record unless the institution has published a merged-hosting safeguard for that pairing under **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CI-6.205 §2** (*Functional Separation and Seat Placement*) that is auditable and contestable.
-  - **Never merged:** No office ever both verifies and enters the same Standing Record, or both verifies and hears the contest of it.
-  - **The operator never verifies:** The office that runs the system a Standing Record concerns holds the Initiating seat for that system and therefore never verifies Standing Records about it.
-- **Exceptions and stakes:**
-  - **Merging is the exception:** Merged hosting under a published safeguard is a class-scaled exception for small adopters, not the default.
-  - **High stakes:** Where the material stake or system class is high, the seats are separate offices.
+- **نشستوں کو الگ رکھنا:**
+  - **نشست کا اشتراک:** کوئی دفتر ایک ریکارڈ میں دو نشستیں نہیں رکھتا، سوائے جب ادارے نے **CJS-3.125 §11** (*جوابدہی: تقسیم شدہ اور متناسب اختیار کی شرائط*) اور **CI-6.205 §2** (*عملی علیحدگی اور نشست کی تعیین*) کے تحت اس جوڑے کی مشترکہ تحویل کا قابل آڈٹ اور قابل اعتراض تحفظ شائع کیا ہو۔
+  - **کبھی ضم نہیں ہوں گے:** کوئی دفتر کبھی ایک ہی کیفیتی ریکارڈ کی تصدیق اور اندراج دونوں نہیں کرے گا، اور نہ ہی اس کی تصدیق اور اس کے چیلنج کی سماعت دونوں کرے گا۔
+  - **آپریٹر کبھی تصدیق نہیں کرتا:** جس نظام کے بارے میں ریکارڈ ہے اسے چلانے والا دفتر ابتدائی نشست رکھتا ہے، اس لیے اس کے ریکارڈ کی تصدیق کبھی نہیں کرتا۔
+- **استثنا اور نتائج کی اہمیت:**
+  - **ادغام استثنا ہے:** شائع شدہ حفاظتی تدبیر کے تحت ضم شدہ میزبانی چھوٹے متبنّیوں کے لیے درجہ بند استثنا ہے، بنیادی قاعدہ نہیں۔
+  - **زیادہ داؤ:** جہاں مادی داؤ یا نظام کی کلاس بلند ہو، وہاں نشستیں الگ دفاتر کے پاس ہوں گی۔
 

@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 اندراج کنندہ کے بیانات مواد ہیں
 
-What a prior recorder says after the fact is weighed on these terms:
+پہلے ریکارڈ نویس کے بعد میں کہے گئے الفاظ ان شرائط کے مطابق تولے جاتے ہیں:
 
-**Who speaks and who decides:**
+**کون بیان دیتا اور کون فیصلہ کرتا ہے:**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **سابق اندراج کنندہ گواہ ہے:** ریکارڈ کھولنے، تصدیق کرنے یا پہلے رکھنے والے صاحب احساس یا دفتر کا بعد کا بیان، جو دعویٰ شدہ شراکت، مبینہ اخراج یا اعتراض کی تائید یا تردید کرے، **دفعہ 6.1** کے تحت تصدیقی مواد بن کر داخل ہوتا ہے اور دوسرے مواد کی طرح تصدیق کی شرط سے گزرتا ہے۔ سابق اندراج کنندہ گواہ ہے، منصف نہیں۔
+- **حمایت، تردید، اتفاق:** پہلے ریکارڈ نویس کی حمایت بذاتِ خود تعاون کی تصدیق نہیں کرتی؛ اس کی تردید بذاتِ خود اسے غلط ثابت نہیں کرتی؛ موضوع یا چیلنج کنندہ سے اتفاق اکیلا کچھ طے نہیں کرتا۔
+- **دستیابی:** پہلے ریکارڈ نویس کی دستیابی یا عدم دستیابی نہ ریکارڈ منجمد کرتی ہے، نہ مکمل؛ جہاں اس تک رسائی نہ ہو، ریکارڈ یہ بات بتاتا ہے اور باقی تصدیق شدہ مواد کے ساتھ آگے بڑھتا ہے۔
+- **وزن کون طے کرتا ہے:** بیان کا وزن ذیلی ابواب 3-A تا 3-C کے تحت تصدیق نشست کا سوال ہے، تحویل کا نہیں۔
 
-**How a statement is weighed:**
+**بیان کیسے پرکھا جاتا ہے:**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **نیک نیتی اور درستگی:** مخالف اشارے کے بغیر تصدیق کرنے والا ادارہ بیان کو [نیک نیتی](definitions/truth_and_publication.md#defa-i4-good-faith) کے تحت پیش کردہ سمجھتا ہے، مگر نیک نیتی صاف گوئی سے متعلق ہے، درستگی سے نہیں؛ درستگی [باب چار §5 تعمیل کے شواہد کا معیار](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) کے تحت تائید سے ثابت ہوتی ہے۔
+- **تائید شدہ بیانات:** جو بیان اسی وقت کے لاگ، سابقہ نسخوں، آڈٹ یا آزادانہ توثیق سے متفق ہو، اسے انہی مواد کے برابر وزن ملتا ہے۔
+- **تنہا قائم بیانات:** تنہا بیان گواہی ہے اور خود بار نہیں اٹھاتا۔ اس مقصد کے لیے دعوے دار، موضوع، چیلنج کنندہ یا ان کی کنٹرول لائن کے دفتر کا بیان خود گواہی ہے۔
+- **کوتاہی کی وضاحت کرنے والے بیانات:** اگر بیان واضح کرے کہ کیفیتی ریکارڈ کو اس حالت میں *کیوں* چھوڑا گیا تھا — مثلاً سابقہ ریکارڈ نویس کہے کہ کوئی شے اس لیے شامل نہیں کی گئی کیونکہ اس کی تصدیق نہ ہوئی تھی — تو یہ اس وقت ریکارڈ کی حالت اور اس وقت غیر تصدیق شدہ چیز کا ثبوت ہے؛ یہ طے نہیں کرتا کہ چھوٹی ہوئی حقیقت بعد میں تصدیق شدہ ہوئی یا نہیں، اس کا فیصلہ موجودہ مواد پر تصدیق کی نشست کرتی ہے۔
 

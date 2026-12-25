@@ -14,8 +14,8 @@
 - **内容：**
   - **事项、对象及依据。** 每份记录说明属贡献还是违规、评估对象和范围，以及所依据的行为或认定。
   - **跨度和状态。** 说明涵盖时段及当前审查状态。
-  - **可证明。** 列出依 3-A 至 3-C 使其可证明、可审查和可质疑的核实材料，并依 [§6.2 Related Standing Record Cross-References](#62-related-standing-record-cross-references) 交叉引用关联记录。
+  - **可证明。** 列出依 3-A 至 3-C 使其可证明、可审查和可质疑的核实材料，并依 [§6.2 关联地位记录交叉引用](#62-related-standing-record-cross-references) 交叉引用关联记录。
 - **职权与质疑：**
-  - **两个指定职权。** 依 [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority) 说明核实事实基础的开启授权者和录入并保管的独立保管者。
+  - **两个指定职权。** 依 [§7 记录保管与开启权限](#7-record-custody-and-opening-authority) 说明核实事实基础的开启授权者和录入并保管的独立保管者。
   - **质疑方式。** 说明审查论坛或授权者、披露限制及纠正、恢复、到期或定期审查条件。
 

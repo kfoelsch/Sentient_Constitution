@@ -7,15 +7,15 @@
 
 <a id="78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"></a>
 
-#### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
+#### 7.8 எந்த அமைப்புமுறை அல்லது நிறுவனச் சாசனமும் பதிவுக்குப் பொருந்தாதபோது மாற்று
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with a body below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+பதிவுக்குரிய அமைப்புமுறை, நிறுவனம் அல்லது வணிகத்துக்குச் சாசனம் இல்லாதபோது, வகுப்பு L கீழுள்ள அமைப்பு எதையும் வெளியிடாதது போல, **CI-6.205 §2** (*செயல்பாட்டுப் பிரிப்பும் இட ஒதுக்கீடும்*) கீழ் நிறுவனத்தின் வெளியிடப்பட்ட இட ஒதுக்கீடு ஆளும்
 
-- **Published seat placement:**
-  - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)); it does not enter or hold the Standing Record.
-  - **Custodian:** The office named to hold the Record seat.
-  - **Initiating seat excluded:** Neither may be the office holding the Initiating seat for the system concerned.
-- **Gaps:**
-  - **No published seat placement either:** The Standing Record routes to independent verification under *No self-custody* above, or, for informal and small-scope records, to the relying body under *Informal and small-scope records* next.
-  - **Stewards:** A steward who is asked to fill a seat that the published seat placement does not give them follows the *Stewards* rule in [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed): they decline the seat, name the request and the gap in the log, and keep their other duties. They send the Standing Record to the office the published seat placement names or, where it names none, by the route in *No published seat placement either* above.
+- **வெளியிடப்பட்ட இட ஒதுக்கீடு:**
+  - **பதிவைத் திறக்கும் அதிகாரி:** சம்பந்தப்பட்ட அமைப்புமுறை, நிறுவனம் அல்லது வணிகத்துக்குச் சரிபார்ப்பு அல்லது அங்கீகார இடம் வகிக்கப் பெயரிடப்பட்ட அலுவலகம். அது உண்மை அடிப்படையைச் சரிபார்த்து உள்ளீட்டை அங்கீகரிக்கும் ([§7.2 பெயரிடப்பட்ட பதிவுத் திறப்பு அதிகாரி](#72-named-record-opening-authority)); பதிவை உள்ளிடவோ காக்கவோ செய்யாது.
+  - **காப்பாளர்:** பதிவிடத்துக்குப் பெயரிடப்பட்ட அலுவலகம்.
+  - **தொடக்க இடம் விலக்கப்பட்டது:** சம்பந்தப்பட்ட அமைப்புமுறையின் தொடக்க இடத்தைக் கொண்ட அலுவலகம் இரண்டிலும் இருக்கக்கூடாது.
+- **குறைகள்:**
+  - **வெளியிடப்பட்ட இட ஒதுக்கீடும் இல்லை:** *சுயக் காப்பு இல்லை* விதிப்படி பதிவு சுயாதீனச் சரிபார்ப்புக்கோ, முறைசாரா சிறு வரம்புப் பதிவுகளுக்கு அடுத்துள்ள விதிப்படி அதனைச் சாரும் அமைப்புக்கோ செல்கிறது.
+  - **பொறுப்பாளர்கள்:** வெளியிடப்பட்ட இட ஒதுக்கீடு தராத இடத்தை நிரப்பக் கேட்கப்பட்டவர் [§7.7 அமைப்பு அல்லது நிறுவனச் சாசனம் ஓர் இடத்தைப் பெயரிடாதபோது](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) இன் *பொறுப்பாளர்கள்* விதிப்படி மறுத்து, கோரிக்கையையும் குறையையும் பதிவு செய்து மற்ற கடமைகளைத் தொடர்கிறார். வெளியிடப்பட்ட ஒதுக்கீடு பெயரிடும் அலுவலகத்திற்கோ, அது இல்லாவிட்டால் *வெளியிடப்பட்ட இட ஒதுக்கீடும் இல்லை* பாதையிலோ அனுப்புகிறார்.
 

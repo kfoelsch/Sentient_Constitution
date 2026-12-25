@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 பதிவாளரின் கூற்றுகள் உள்ளீடுகள்
 
-What a prior recorder says after the fact is weighed on these terms:
+முந்தைய பதிவாளர் பின்னர் கூறுவதைப் பின்வரும் விதிகளின்படி எடைபோட வேண்டும்:
 
-**Who speaks and who decides:**
+**யார் கூறுகிறார், யார் முடிவுசெய்கிறார்:**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **முந்தைய பதிவாளர் சாட்சி:** பதிவைத் திறந்த, சரிபார்த்த அல்லது முன்பு காத்த உயிர் அல்லது அலுவலகத்தின் பிந்தைய கூற்று, கோரப்பட்ட பங்களிப்பு, கூறப்படும் விடுபாடு அல்லது முறையீட்டை ஆதரித்தோ மறுத்தோ, **பிரிவு 6.1** கீழ் சரிபார்ப்புப் பொருளாகப் பதிவில் நுழைந்து மற்ற உள்ளீடுகளைப் போலவே உறுதிப்படுத்தல் நிபந்தனையைக் கடக்கிறது. முந்தைய பதிவாளர் சாட்சியே, நீதிபதி அல்ல.
+- **ஆதரவு, மறுப்பு, ஒப்புதல்:** முந்தைய பதிவாளர் ஆதரிப்பது மட்டும் பங்களிப்பைச் சரிபார்க்காது; அவர் மறுப்பது மட்டும் அதை நிராகரிக்காது; பொருளுடனோ சவால் விடுப்பவருடனோ அவர் ஒப்புக்கொள்வதும் தானாக எதையும் தீர்மானிக்காது.
+- **கிடைப்புத்தன்மை:** முந்தைய பதிவாளர் கிடைப்பதும் கிடைக்காததும் பதிவை நிறுத்தவோ முடிக்கவோாது. அவரை அணுக முடியாதபோது, அதைப் பதிவில் குறிப்பிட்டு, மீதமுள்ள சரிபார்க்கப்பட்ட பொருட்களின் அடிப்படையில் தொடர வேண்டும்.
+- **எடையை யார் தீர்மானிக்கிறார்கள்:** பதிவாளர் கூற்றின் எடை 3-A முதல் 3-C கீழ் சரிபார்ப்பு இடத்திற்குரிய கேள்வி, காப்புக்குரியது அல்ல.
 
-**How a statement is weighed:**
+**கூற்றின் எடை எவ்வாறு மதிப்பிடப்படுகிறது:**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **நல்ல நம்பிக்கையும் துல்லியமும்:** மாறாகக் காட்டும் தகவல் இல்லாவிட்டால், சரிபார்க்கும் அதிகாரம் பதிவாளர் கூற்றை [நல்ல நம்பிக்கை](definitions/truth_and_publication.md#defa-i4-good-faith) அடிப்படையில் வாசிக்கும்; ஆனால் நல்ல நம்பிக்கை நேர்மையான வெளிப்பாட்டைக் குறிக்கும், துல்லியத்தை அல்ல. துல்லியம் [அத்தியாயம் நான்கு §5 இணக்கச் சான்றுத் தரநிலை](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) இன் கீழ் உறுதிப்படுத்தலால் நிறுவப்படும்.
+- **உறுதிப்படுத்தப்பட்ட கூற்றுகள்:** அதேகாலப் பதிவுகள், முந்தைய பதிப்புகள், தணிக்கைகள் அல்லது சுயாதீனச் சரிபார்ப்புடன் ஒத்துப்போகும் கூற்று, அந்தப் பொருட்களின் எடையைப் பெறும்.
+- **தனித்து நிற்கும் கூற்றுகள்:** தனித்து நிற்கும் கூற்று ஒரு உறுதிப்படுத்தல் மட்டுமே; அது தானாகச் சான்றுச் சுமையை ஏற்காது. கோருநர், பொருள், சவால் விடுப்பவர் அல்லது அவர்களின் கட்டுப்பாட்டுக் கோட்டிலுள்ள அலுவலகத்தின் கூற்று அந்த நோக்கத்திற்குச் சுய-உறுதிப்படுத்தலாகும்.
+- **விடுபாட்டை விளக்கும் கூற்றுகள்:** முந்தைய பதிவாளர் ஒரு பொருள் ஏன் அப்படியே விடப்பட்டது என்று — அது சரிபார்க்கப்படாததால் விடுபட்டது என்று கூறுவது போல — விளக்கினால், அது அக்காலத்தில் பதிவின் நிலை என்ன, அப்போது எது சரிபார்க்கப்படவில்லை என்பதற்கான சான்று. பின்னர் விடுபட்ட உண்மை சரிபார்க்கப்பட்டதா என்பதை அது தீர்மானிக்காது; தற்போதைய பொருட்களின் அடிப்படையில் சரிபார்ப்பு இருக்கையே அதற்குப் பதிலளிக்கும்.
 

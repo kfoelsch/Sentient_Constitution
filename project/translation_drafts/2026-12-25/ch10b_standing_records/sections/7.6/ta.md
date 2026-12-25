@@ -7,23 +7,23 @@
 
 <a id="76-conflicted-custodian-on-a-single-standing-record"></a>
 
-#### 7.6 Conflicted Custodian on a Single Standing Record
+#### 7.6 ஒரே நிலைத்தடப் பதிவில் முரண்பட்ட காப்பாளர்
 
-Sometimes the named custodian is excluded under *No self-custody* from one Standing Record, while still serving as custodian for the other Standing Records in the same chartered scope. The usual cause is that the claimant, the subject, or the challenger reports to the custodian. The exclusion covers that one Standing Record only, and lasts only as long as the conflict does. The answer is a substitute custodian for that Standing Record. The custodian does not simply step aside and leave the Standing Record waiting, and the custodian's other Standing Records do not move.
+பெயரிடப்பட்ட காப்பாளர், *சுயக் காவல் இல்லை* விதியின் கீழ் ஒரு நிலைத்தடப் பதிவிலிருந்து விலக்கப்பட்டாலும், அதே சாசன வரம்பிலுள்ள மற்ற நிலைத்தடப் பதிவுகளுக்குக் காப்பாளராகத் தொடரக்கூடும். கோருநர், பொருள் அல்லது சவால் விடுப்பவர் காப்பாளரிடம் அறிக்கை அளிப்பதே வழக்கமான காரணம். இந்த விலக்கு அந்த ஒரு நிலைத்தடப் பதிவுக்கு மட்டுமே பொருந்தும்; முரண்பாடு நீடிக்கும் வரையில்தான் நீடிக்கும். அதற்கான தீர்வு, அந்தப் பதிவுக்குப் பதிலாகக் காப்பாளரை நியமிப்பதாகும். காப்பாளர் வெறுமனே விலகி, பதிவைக் காத்திருக்க விடக்கூடாது; மற்ற பதிவுகளும் இடம் மாற்றப்படாது.
 
-- **The excluded custodian and custody:**
-  - **Excluded custodian:** The excluded custodian:
-    - **Logs:** the request and the conflict on the Standing Record under *Attributed entry* below.
-    - **Preserves:** the Standing Record and its evidence unchanged under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
-    - **Keeps open:** the published challenge path.
-    - **Does not enter:** any new version of the Standing Record while the conflict lasts.
-  - **Where custody goes:** Custody of that Standing Record passes, with its full audit trail, to:
-    - **Named substitute:** the substitute Record-seat holder the System Charter, Institutional Charter, or Charter Role Map names for the system concerned (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10; the **CI-6.205 §2** (*Functional Separation and Seat Placement*) substitute outside the control line).
-    - **None named:** the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-    - **Backup Record Custodian cannot act:** the supervising forum under **section 4.7**. The forum either holds the Standing Record itself or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat).
-  - **Naming:** Whoever takes custody, whether a named substitute, the Backup Record Custodian, or the forum, is named on the Standing Record as the substitute custodian.
-- **Ending and misuse:**
-  - **When the conflict ends:** The interested party leaves the control line, or the Standing Record closes for its decision context. Custody may then return by a logged transfer under *Record custodian* above.
-  - **Entering anyway:** A custodian who keeps entering versions because they think the conflict is only a technicality commits the *No self-custody* failure. Whether a conflict is too small to matter is not the custodian's call to make.
-  - **Role map defect:** If an institution's Charter Role Map puts every custodian for a system inside the reporting line of the office that runs that system, the map has a defect under **CI-6.205 §2** (*Functional Separation and Seat Placement*) that the institution must correct. Until it does, the institution's Standing Records for that system go to a forum.
+- **விலக்கப்பட்ட காப்பாளரும் காப்பும்:**
+  - **விலக்கப்பட்ட காப்பாளர்:** விலக்கப்பட்ட காப்பாளர்:
+    - **பதிவிடுவார்:** கீழேயுள்ள *பொறுப்பிடப்பட்ட பதிவு* விதியின்படி கோரிக்கையையும் முரண்பாட்டையும் நிலைத்தடப் பதிவில் பதிவு செய்வார்.
+    - **பாதுகாப்பார்:** [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) இன் கீழ் நிலைத்தடப் பதிவையும் அதன் சான்றுகளையும் மாற்றமின்றிக் காப்பார்.
+    - **திறந்துவைப்பார்:** வெளியிடப்பட்ட சவால் வழியைத் திறந்துவைப்பார்.
+    - **உள்ளிடமாட்டார்:** முரண்பாடு நீடிக்கும் காலத்தில் நிலைத்தடப் பதிவின் புதிய பதிப்பை உள்ளிடமாட்டார்.
+  - **காவல் எங்கு செல்கிறது:** அந்த நிலைத்தடப் பதிவின் காவல், முழுத் தணிக்கைத் தடத்துடன், பின்வருவோரிடம் செல்கிறது:
+    - **பெயரிடப்பட்ட மாற்று:** சம்பந்தப்பட்ட அமைப்புமுறைக்காக அமைப்புமுறைச் சாசனம், நிறுவனச் சாசனம் அல்லது சாசனப் பங்கு வரைபடம் பெயரிடும் மாற்றுப் பதிவிடப் பொறுப்பாளர் (**CI-6.205 §6** (*அமைப்புமுறை மற்றும் நிறுவனச் சாசன உள்ளடக்கம், மதிப்பாய்வு, உருவாக்க மாதிரி*) புலம் 10; **CI-6.205 §2** (*செயல்பாட்டுப் பிரிப்பும் இட ஒதுக்கீடும்*) படி கட்டுப்பாட்டுச் சங்கிலிக்கு வெளியேயுள்ள மாற்று).
+    - **பெயரிடப்படவில்லை:** மாற்றுப் பதிவுக் காப்பாளர் ([§9.4 மாற்றுப் பதிவுக் காப்பாளர்](#94-backup-record-custodian)).
+    - **மாற்றுப் பதிவுக் காப்பாளரால் செயல்பட முடியாது:** **பிரிவு 4.7** கீழான மேற்பார்வை மன்றம். மன்றமே பதிவைக் காக்கிறது அல்லது [§7.10 நிலைப் பதிவின் இடத்தை யார் வகிக்கலாம்](#710-who-may-hold-a-standing-record-seat) சோதனைகளில் தேறும் காப்பாளரை நியமிக்கிறது.
+  - **பெயரிடுதல்:** பெயரிடப்பட்ட மாற்றுக் காப்பாளர், மாற்றுப் பதிவுக் காப்பாளர் அல்லது மன்றம் என யார் காவலை ஏற்றாலும், அந்த நிலைத்தடப் பதிவில் மாற்றுக் காப்பாளராகப் பெயரிடப்படுவார்.
+- **முடிவும் தவறான பயன்பாடும்:**
+  - **முரண்பாடு முடியும் போது:** ஆர்வமுள்ள தரப்பு கட்டுப்பாட்டுக் கோட்டிலிருந்து வெளியேறுகிறது, அல்லது அந்த முடிவு சூழலுக்கான நிலைத்தடப் பதிவு முடிவடைகிறது. மேலுள்ள *பதிவுக் காப்பாளர்* விதியின்படி பதிவு செய்யப்பட்ட மாற்றத்தின் மூலம் காவல் திரும்ப ஒப்படைக்கப்படலாம்.
+  - **இருந்தும் உள்ளிடுதல்:** முரண்பாடு வெறும் தொழில்நுட்ப விஷயம் என்று எண்ணி பதிப்புகளைத் தொடர்ந்து உள்ளிடும் காப்பாளர் *சுயக் காவல் இல்லை* விதியை மீறுகிறார். முரண்பாடு பொருட்படுத்தத் தேவையற்ற அளவு சிறியது என்று முடிவுசெய்வது காப்பாளரின் அதிகாரமல்ல.
+  - **பங்கு வரைபடக் குறை:** நிறுவனத்தின் சாசனப் பங்கு வரைபடம் ஒரு அமைப்புமுறையின் எல்லாக் காப்பாளர்களையும் அதை இயக்கும் அலுவலகத்தின் அறிக்கையிடல் சங்கிலிக்குள் வைத்தால், **CI-6.205 §2** (*செயல்பாட்டுப் பிரிப்பும் இட ஒதுக்கீடும்*) படி குறை உள்ளது, நிறுவனம் அதைத் திருத்த வேண்டும். அதுவரை அந்த அமைப்புமுறையின் நிலைப் பதிவுகள் மன்றத்திற்குச் செல்கின்றன.
 

@@ -9,7 +9,7 @@
 
 #### 7.1 कर्तव्यों का पृथक्करण
 
-यह [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) को प्रस्थिति अभिलेखों पर लागू करता है। चार कर्तव्य हर अभिलेख से जुड़े हैं और उसी अभिलेख पर हर एक अलग सीट है:
+यह [अध्याय 6 §3 चार सीटों वाली संवैधानिक आवश्यकता](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) को प्रस्थिति अभिलेखों पर लागू करता है। चार कर्तव्य हर अभिलेख से जुड़े हैं और उसी अभिलेख पर हर एक अलग सीट है:
 
 | कर्तव्य | यह क्या है | [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) के तहत सीट |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **दर्ज करना और रखना** | **खंड 6.4** के तहत संस्करण लिखना, अभिलेख रखना, चुनौती मार्ग प्रकाशित करना, अभिरक्षक का काम। | **अभिलेख सीट** |
 | **चुनौती** | अभिलेख की चुनौती सुनना और अलग रखना, सुधारना या **खंड 4.7** के तहत पुष्टि करना। | **चुनौती सीट** |
 
-साझा संचालन निम्न तक सीमित है ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) देखें):
+साझा संचालन निम्न तक सीमित है ([अध्याय 6 §7 आनुपातिक विस्तार और संयुक्त मेज़बानी](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) देखें):
 
 - **सीटें अलग रखी जाएँ:**
   - **सीट साझा करना:** कोई कार्यालय एक अभिलेख पर दो सीटें नहीं रखता, जब तक संस्था ने उस जोड़ी के लिए **CJS-3.125 §11** (*जवाबदेही के वितरित और आनुपातिक अधिकार नियम*) और **CI-6.205 §2** (*कार्यात्मक पृथक्करण और सीट स्थान*) के तहत लेखापरीक्षा और चुनौती योग्य साझा संचालन सुरक्षा प्रकाशित न की हो।

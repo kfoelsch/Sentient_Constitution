@@ -10,7 +10,7 @@
 
 *सरल शब्दों में: धन या साझा संसाधनों की लेखापरीक्षा तभी रक्षा करती है जब परिणाम जाँचे गए पक्ष से बाहर पहुँचे, वहाँ दर्ज हो और दबाया न जा सके। **अखंडता पंजीयक** इसका लिपिक है। वह परिणाम लेता है, पूर्णता जाँचता है, रसीद देता है, रजिस्टर रखता है और संभावित समस्या प्रवेश प्रक्रिया को भेजता है। वह लेखापरीक्षा या पक्ष का मूल्यांकन नहीं करता।*
 
-यह उपखंड [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) और [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*लेखापरीक्षण-योग्यता और अवलोकनीय साक्ष्य*) लागू करता है और उन्हें सीमित नहीं कर सकता। [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) की तरह यह नियमित प्रशासन करता है, निर्णय नहीं।
+यह उपखंड [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) और [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*लेखापरीक्षण-योग्यता और अवलोकनीय साक्ष्य*) लागू करता है और उन्हें सीमित नहीं कर सकता। [§9.1 संस्थागत और स्थानीय पंजीयक](#91-institutional-and-local-registrars) की तरह यह नियमित प्रशासन करता है, निर्णय नहीं।
 
 **अखंडता पंजीयक का स्थान:** यह **अखंडता** मंच परिवार के प्रवेश छँटाई निकाय (**CF-16.415 §4** (*प्रवेश छँटाई निकाय*)) या कार्यात्मक समकक्ष व्यवस्था की प्रशासनिक शाखा है, समान स्वतंत्रता और विवाद अपेक्षाओं सहित। दूसरे मंच परिवार के पंजीयक को दिया परिणाम आगे भेजा जाता है और उसकी दाखिला तिथि बनी रहती है।
 

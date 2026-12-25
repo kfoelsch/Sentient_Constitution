@@ -9,7 +9,7 @@
 
 #### 7.1 職務分離
 
-[Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)を地位記録に適用する。各記録には四つの職務が関わり、それぞれ別の席である。
+[章 6 §3 憲法上の四議席の要件](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)を地位記録に適用する。各記録には四つの職務が関わり、それぞれ別の席である。
 
 | 職務 | 内容 | [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map)に基づく席 |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **記入と保管** | **第6.4節**による版の記入、記録保管、異議経路公表という保管者の行為。 | **記録席** |
 | **異議審理** | 記録への異議を審理し、**第4.7節**に従い取り置き、訂正、確認する。 | **異議席** |
 
-共同保有は次の制限に従う（[Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)参照）。
+共同保有は次の制限に従う（[章 6 §7 比例的な規模調整と統合運営](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)参照）。
 
 - **席の分離：**
   - **席の共有：** 制度がその組合せについて**CJS-3.125 §11**（*説明責任の分散・比例的権限条件*）と**CI-6.205 §2**（*機能分離と席配置*）に基づく監査・異議申立て可能な共同保有保障を公表していない限り、同一部局が同じ記録の二席を保有しない。

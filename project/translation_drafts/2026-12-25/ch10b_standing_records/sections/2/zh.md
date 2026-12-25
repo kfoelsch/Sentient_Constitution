@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追溯路径</span></strong></summary>
 
-- 上游：**Article XXVIII**（*地位和参与状态*）。
+- - 上游：**Article XXVIII**（*地位与参与状态*）。
 - 结合阅读：[Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)（*正义目标与范围*）。
 
 </details>

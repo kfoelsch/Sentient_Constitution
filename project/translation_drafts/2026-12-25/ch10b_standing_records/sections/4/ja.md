@@ -16,9 +16,9 @@
 - 上流: [§3](#3-the-three-questions) (*三つの問いの枠組み*); [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*記録、検証、定義から結果への追跡可能性*).
 - 四柱のうち**参加**と**監督**（異議申立て可能性とその経路）。主目的は**繁栄**と**継続性**（追跡可能な記録が後の測定のため貢献と違反を分離する）。
 - **下流：**
-  - [§4.2](#42-silence-is-the-default) through [§4.7](#47-forum-boundary) (*問い1の規則*);
-  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) through [§8](#8-handling-a-standing-record) (*出来事の種類、記録要件、保管、取扱い*);
-  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) through [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+  - [§4.2](#42-silence-is-the-default) から [§4.7](#47-forum-boundary) (*問い1の規則*);
+  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) から [§8](#8-handling-a-standing-record) (*出来事の種類、記録要件、保管、取扱い*);
+  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) から [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
   - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*問い3*).
 
 </details>

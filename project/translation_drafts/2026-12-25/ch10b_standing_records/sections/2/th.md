@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">เส้นทางอ้างอิง</span></strong></summary>
 
-- ต้นทาง: **Article XXVIII** (*สถานะและสิทธิการมีส่วนร่วม*)
+- - ต้นทาง: **Article XXVIII** (*สถานะและการมีส่วนร่วม*)
 - อ่านร่วมกับ: [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*จุดประสงค์และขอบเขตความยุติธรรม*)
 
 </details>

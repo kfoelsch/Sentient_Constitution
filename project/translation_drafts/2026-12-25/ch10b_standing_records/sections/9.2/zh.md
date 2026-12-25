@@ -10,7 +10,7 @@
 
 *简言之，资金或共享资源审计的结果须送达被审计方之外、得到登记且不能被悄然搁置，才能保护相关主体。**诚信登记员**负责收取结果、检查完整性、出具收据、维护登记册并将可能的问题转送受理。其不评判审计或被审计方。*
 
-本款实施且不得缩小[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)和[Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)（*可审计性与可观察证据*）。其与[§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars)一样执行日常行政，不作裁决。
+本款实施且不得缩小[Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)和[Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)（*可审计性与可观察证据*）。其与[§9.1 机构与地方登记员](#91-institutional-and-local-registrars)一样执行日常行政，不作裁决。
 
 **诚信登记员所在。** 其为**诚信**论坛家族受理分流机构（**CF-16.415 §4**（*受理分流机构*））或功能等同安排的行政分支，适用相同的独立和争议要求。向其他家族登记员递交的结果须转送并保留原日期。
 

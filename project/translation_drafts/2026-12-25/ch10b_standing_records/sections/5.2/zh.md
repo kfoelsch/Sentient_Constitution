@@ -7,13 +7,13 @@
 
 <a id="52-violation-event-types"></a>
 
-#### 5.2 Violation Event Types
+#### 5.2 违规事件类型
 
-**Qualification rule:** A violation event type requires a verified violation finding that remains traceable, bounded, auditable, and contestable under **Subcores 3-A to 3-C**.
+**资格规则。** 违规事件类型须有依**子核心 3-A 至 3-C** 保持可追溯、有界、可审计和可质疑的核实违规认定。
 
-- Allegations, provisional tags, forum narratives, and intake labels may support routing or triage, but they do not complete Question 1.
-- Positive contribution does not offset, excuse, undo, or relabel a verified violation.
+- 指控、临时标记、论坛叙述和受理标签可辅助路由或分流，但不能完成问题 1。
+- 正面贡献不抵减、开脱、撤销或重标核实违规。
 
-The table of common routes of verified loss, danger, or duty failure, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). More than one route may apply to the same Standing Record.
+核实损失、危险或失职的常见路径及其涉及的四柱和目标表见 [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types)。同一记录可适用多个路径。
 
 

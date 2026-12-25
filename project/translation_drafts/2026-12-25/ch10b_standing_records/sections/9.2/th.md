@@ -10,7 +10,7 @@
 
 *กล่าวโดยง่าย การตรวจสอบเงินหรือทรัพยากรร่วมจะคุ้มครองได้เมื่อผลถึงที่นอกฝ่ายที่ถูกตรวจ มีการลงบันทึก และซ่อนไม่ได้ **นายทะเบียนความซื่อตรง** เป็นเจ้าหน้าที่ธุรการ รับผล ตรวจความครบ ออกใบรับ เก็บทะเบียน และส่งเรื่องที่ดูเป็นปัญหาเข้าสู่การรับเรื่อง ไม่ให้คะแนนการตรวจหรือฝ่ายที่ถูกตรวจ*
 
-อนุบทนี้ดำเนินการตาม [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) และ [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*ความสามารถตรวจสอบและหลักฐานที่สังเกตได้*) และต้องไม่จำกัด ทำธุรการปกติเช่น [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) ไม่วินิจฉัย
+อนุบทนี้ดำเนินการตาม [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) และ [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*ความสามารถตรวจสอบและหลักฐานที่สังเกตได้*) และต้องไม่จำกัด ทำธุรการปกติเช่น [§9.1 นายทะเบียนสถาบันและท้องถิ่น](#91-institutional-and-local-registrars) ไม่วินิจฉัย
 
 **ตำแหน่งนายทะเบียนความซื่อตรง:** เป็นแขนธุรการของหน่วยคัดกรองรับเรื่องของตระกูลเวที **ความซื่อตรง** (**CF-16.415 §4** (*หน่วยคัดกรองรับเรื่อง*)) หรือเทียบเท่า มีข้อคาดหวังด้านอิสระและข้อโต้แย้งเช่นกัน ผลที่ยื่นต่อนายทะเบียนตระกูลอื่นส่งต่อโดยคงวันยื่น
 

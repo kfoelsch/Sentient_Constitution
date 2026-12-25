@@ -15,7 +15,7 @@
 - **لا إبطاء:** لا يجوز لأحد استخدام أي من الأمور الثلاثة لإبقاء السجل مفتوحًا أو مغلقًا أو دون تصحيح بعد المهل المحددة للفئات في [الفصل السابع عشر §5 الحل في الوقت المناسب ودرجات الأهمية وضوابط منع التأخير](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*حد الحسم في الوقت ومناهضة التأخير*):
   - **نزاع الحفظ:** نزاع حول من يحفظ السجل؛
   - **مسجل مفقود:** مسجل سابق لا يمكن الوصول إليه؛ أو
-  - **مقعد غير مسمى:** لم تسم سلطة فتح السجل أو حافظه أو مقعد الطعن، إما لأن ميثاقًا تركه بلا اسم ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) أو لأن أي ميثاق لا ينطبق ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
+  - **مقعد غير مسمى:** لم تسم سلطة فتح السجل أو حافظه أو مقعد الطعن، إما لأن ميثاقًا تركه بلا اسم ([§7.7 عندما يترك ميثاق النظام أو المؤسسة مقعدًا بلا اسم](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) أو لأن أي ميثاق لا ينطبق ([§7.8 عند عدم انطباق ميثاق نظام أو مؤسسة على السجل](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
 - **الحفظ ليس ملكية:** لا يمنح حفظ السجل سلطة على:
   - كيفية معايرة قياس السؤال 2؛
   - آثار المكانة في المتن الفرعي 10-F؛ أو

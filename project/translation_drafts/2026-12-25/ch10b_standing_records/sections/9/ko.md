@@ -10,5 +10,5 @@
 
 *쉽게 말해 헌장 당사자 밖의 네 기구가 신고와 지위 기록의 정직성을 지킨다. 등록관은 시스템 및 기관 헌장과 감사 결과를 받아 날짜가 있는 접수증을 준다. 당사자 사무실이 검증할 수 없으면 백업 기록 권한자가 검증하고 백업 기록 보관자가 보유한다. 어느 기구도 설립이나 운영의 허가 관문이 아니다.*
 
-모든 채택자는 이 기구들을 둔다. 이들은 [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)과 [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority)을 시행한다.
+모든 채택자는 이 기구들을 둔다. 이들은 [장 5 §6 헌장 역할 지도와 궤적 기록 보관](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)과 [§7 기록 보관과 개시 권한](#7-record-custody-and-opening-authority)을 시행한다.
 

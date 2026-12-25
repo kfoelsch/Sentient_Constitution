@@ -9,7 +9,7 @@
 
 #### 7.1 직무 분리
 
-[Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)을 지위 기록에 적용한다. 네 의무가 모든 기록에 관련되며 각기 별도 자리다.
+[장 6 §3 4석 헌법요건](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)을 지위 기록에 적용한다. 네 의무가 모든 기록에 관련되며 각기 별도 자리다.
 
 | 의무 | 내용 | [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map)에 따른 자리 |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **기입과 보관** | **6.4절**에 따른 버전 기입, 기록 보관, 이의 경로 공표는 보관자의 행위다. | **기록 자리** |
 | **이의** | 기록 이의를 심리하고 **4.7절**에 따라 보류, 정정 또는 확인한다. | **이의 자리** |
 
-통합 보유는 다음과 같이 제한된다([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) 참조).
+통합 보유는 다음과 같이 제한된다([장 6 §7 비례적 규모 조정과 통합 운영](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) 참조).
 
 - **자리 분리:**
   - **자리 공유:** 기관이 해당 조합에 대해 **CJS-3.125 §11**(*책임의 분산 및 비례 권한 조건*)과 **CI-6.205 §2**(*기능 분리와 자리 배치*)에 따른 감사 및 이의 가능한 통합 보유 보호책을 공표하지 않으면 한 사무실이 같은 기록의 두 자리를 맡지 못한다.

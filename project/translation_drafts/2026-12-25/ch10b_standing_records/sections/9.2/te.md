@@ -10,7 +10,7 @@
 
 *సరళంగా చెప్పాలంటే డబ్బు లేదా పంచుకున్న వనరుల ఆడిట్ ఫలితం పరిశీలించిన పక్షం వెలుపలకు చేరి, నమోదై, దాచలేనప్పుడే రక్షణ కలుగుతుంది. **సమగ్రత రిజిస్ట్రార్** దాని లేఖకుడు. ఫలితం స్వీకరించి సంపూర్ణత చూసి రసీదు ఇస్తాడు, రిజిస్టరు ఉంచి సమస్యగా కనిపించేదాన్ని స్వీకరణకు పంపుతాడు. ఆడిట్‌ను లేదా పక్షాన్ని అంచనా వేయడు.*
 
-ఈ ఉపవిభాగం [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*ఆడిట్ సామర్థ్యం, పరిశీలించగల సాక్ష్యం*) అమలు చేస్తుంది, వాటిని కుదించరాదు. [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) లాగా సాధారణ పరిపాలన చేస్తుంది, తీర్పు చెప్పదు.
+ఈ ఉపవిభాగం [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*ఆడిట్ సామర్థ్యం, పరిశీలించగల సాక్ష్యం*) అమలు చేస్తుంది, వాటిని కుదించరాదు. [§9.1 సంస్థ, స్థానిక రిజిస్ట్రార్లు](#91-institutional-and-local-registrars) లాగా సాధారణ పరిపాలన చేస్తుంది, తీర్పు చెప్పదు.
 
 **సమగ్రత రిజిస్ట్రార్ స్థానం:** ఇది **సమగ్రత** వేదిక కుటుంబం స్వీకరణ వర్గీకరణ సంస్థ (**CF-16.415 §4** (*స్వీకరణ వర్గీకరణ సంస్థ*)) లేదా సమాన వ్యవస్థ పరిపాలనా విభాగం, అదే స్వాతంత్ర్యం, వివాద అంచనాలు వర్తిస్తాయి. ఇతర కుటుంబ రిజిస్ట్రార్‌కు దాఖలైన ఫలితాన్ని అసలు తేదీతో పంపాలి.
 

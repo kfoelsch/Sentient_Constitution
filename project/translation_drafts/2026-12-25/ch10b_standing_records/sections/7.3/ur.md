@@ -7,11 +7,11 @@
 
 <a id="73-record-custodian"></a>
 
-#### 7.3 Record Custodian
+#### 7.3 ریکارڈ متولی
 
-Every Standing Record has a named [**record custodian**](definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
+ہر حیثیتی ریکارڈ کا نامزد [**ریکارڈ نگران**](definitions/governance_architecture.md#defa-s36-record-custodian) ہوتا ہے جو ریکارڈ رکھتا، **حصہ 6.4** کے تحت نسخوں کو قابو کرتا، **حصہ 6.1** کے تحت اعتراض کا راستہ شائع کرتا اور تسلسل کا جواب دہ ہے۔ یہ کھولنے کے اختیار سے الگ نشست ہے ([§7.1 فرائض کی علیحدگی](#71-separation-of-duties))۔
 
-- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-- **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat). The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
-- **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
+- **تحویل منقطع نہ ہو:** نگران کے تحلیل، متصادم یا تبدیل ہونے پر [ثبوت کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) کے تحت مکمل آڈٹ سراغ کے ساتھ تحویل نظام یا ادارے کے چارٹر یا متبادل نامزدگی کے جانشین کو، ورنہ متبادل ریکارڈ نگران ([§9.4 متبادل ریکارڈ نگران](#94-backup-record-custodian)) کو جاتی ہے۔
+- **متبادل نگران عمل نہ کر سکے:** **حصہ 4.7** کے تحت نگران فورم ریکارڈ رکھتا یا [§7.10 حیثیتی ریکارڈ کی نشست کون رکھ سکتا ہے](#710-who-may-hold-a-standing-record-seat) کے امتحان پورے کرنے والا حامل مقرر کرتا ہے۔ موضوع، دعوے دار یا معترض فوراً ریکارڈ فورم کو لے جا سکتا ہے، اور اسے رکھنے یا حامل مقرر کرنے والا فورم اس کا اعتراض نہیں سنتا۔
+- **ایک کیفیتی ریکارڈ یا پورا ذخیرہ:** جہاں صرف ایک کیفیتی ریکارڈ مفادات کے ٹکراؤ میں ہو، صرف وہی کیفیتی ریکارڈ منتقل ہوتا ہے (نیچے *ایک کیفیتی ریکارڈ پر متضاد مفادات رکھنے والا متولی* دیکھیں)؛ جہاں متولی خود ختم ہو یا جاری نہ رکھ سکے، اس کے پاس موجود تمام کیفیتی ریکارڈ اپنے trail سمیت منتقل ہوتے ہیں۔
 

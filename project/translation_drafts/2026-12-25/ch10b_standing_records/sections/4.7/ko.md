@@ -7,32 +7,32 @@
 
 <a id="47-forum-boundary"></a>
 
-#### 4.7 Forum Boundary
+#### 4.7 포럼 경계
 
 
-*In plain terms: forums are where disputes get supervised, challenged, and turned into verified outcomes — but filing a case or winning a narrative fight does not update standing. The verified-input gate in **section 4.5** still applies. When a forum verifies the facts under Subcores 3-A to 3-C, it may **open, update, or correct** a Standing Record — or **set a bad record aside on challenge**. Forums do not merge good and bad into one score or invent the standing category by themselves.*
+*쉽게 말해 포럼은 분쟁을 감독하고 이의를 받아 검증된 결과로 연결한다. 사건 접수나 서사 승리는 지위를 갱신하지 않는다. **4.5절** 검증 입력 관문은 계속 적용된다. 포럼은 3-A~3-C에 따라 사실을 검증하면 기록을 **개시, 갱신, 정정**하거나 **이의에 따라 잘못된 기록을 보류**할 수 있다. 선악을 한 점수로 합치거나 자체 지위 범주를 만들지 않는다.*
 
-This section owns one question: how a forum's work reaches a Standing Record. The other steps in the chain belong to the owners named here, and the chain runs in this order:
+이 절은 포럼의 작업이 지위 기록에 도달하는 방법 한 가지를 관할한다. 나머지 단계는 여기 명시된 관할에 속하며 순서는 다음과 같다.
 
-1. A dispute is filed and the forum keeps a **forum case record**, which is not a Standing Record. Owner: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); see also [§4.7.1 Forum Case Record](#471-forum-case-record).
-2. The forum verifies the facts under [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md).
-3. Verified findings pass the verified-input gate. Owner: [§4.5 Verified-Input Gate](#45-verified-input-gate).
-4. A named record-opening authority, which can be a forum, opens, updates, or corrects the Standing Record, or sets a bad record aside on challenge. Owners: [§6.1 Minimum Record Contents](#61-minimum-record-contents) for what the Standing Record holds and [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority) for who may act.
-5. The Standing Record holds verified facts only, and Question 2 measures them afterward. Owners: [§4.6 Stage Boundary](#46-stage-boundary) and [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
-6. A standing effect, if any, follows under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which owns standing effects.
+1. 분쟁이 접수되고 포럼은 지위 기록이 아닌 **포럼 사건 기록**을 보관한다. 관할은 [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)이며 [§4.7.1 포럼 사건 기록](#471-forum-case-record)도 참조한다.
+2. 포럼은 [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md)에 따라 사실을 검증한다.
+3. 검증 판단은 검증 입력 관문을 통과한다. 관할은 [§4.5 검증 입력 관문](#45-verified-input-gate)이다.
+4. 포럼일 수도 있는 지정 기록 개시 권한자는 기록을 개시, 갱신, 정정하거나 이의에 따라 잘못된 기록을 보류한다. 기록 내용은 [§6.1 최소 기록 내용](#61-minimum-record-contents), 행위 권한은 [§7 기록 보관과 개시 권한](#7-record-custody-and-opening-authority)의 관할이다.
+5. 지위 기록은 검증 사실만 보유하고 질문 2가 이후 측정한다. 관할은 [§4.6 단계 경계](#46-stage-boundary)과 [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)이다.
+6. 지위 효과가 있다면 이를 관할하는 [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)에 따라 뒤따른다.
 
-Forum families under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the standing pipeline. Forums supply the following under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
+[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)의 포럼 집단은 구체적 분쟁이 지위 처리를 거치는 과정을 **감독**한다. [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)과 [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 하한*)에 따라 다음을 제공한다.
 
-- **Challenge and review:**
-  - accessible challenge;
-  - independent review;
-- **Support and timing:**
-  - forensic support;
-  - remediation sequencing; and
-  - tier windows.
+- **이의와 검토:**
+  - 접근 가능한 이의 제기.
+  - 독립 검토.
+- **지원과 시기:**
+  - 법과학 지원.
+  - 시정 순서. 그리고
+  - 등급별 기간.
 
-When those forum findings satisfy the verified-input gate under Subcores 3-A to 3-C, they may:
+포럼 판단이 3-A~3-C의 검증 입력 관문을 충족하면 다음을 할 수 있다.
 
-- **open, update, or correct** Standing Records under **section 6.1**; or
-- **set a bad record aside on challenge**.
+- **6.1절**에 따라 기록을 **개시, 갱신, 정정**하거나.
+- **이의에 따라 잘못된 기록을 보류**한다.
 

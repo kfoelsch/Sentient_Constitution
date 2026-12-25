@@ -8,4 +8,6 @@ Source: `subcore_10.020_standing_assessment.md`, SHA-256 `05652f8f707baa893f8f01
 
 The historical Chapter Eleven drafts identify snapshot `05b7b83936e30c098a7de71882f22277354006df` (English `core_11.000_standing_assessment.md`, SHA-256 `a2d43b13aeca6b360d12ac12ddd52351378efe3c77e8c4ff2207f832673963c3`). The chapter was reorganized into Subcores 10-A and 10-B. Only drafted headings are tracked here.
 
+A follow-up source comparison replaced passages left in English and updated matching citation captions. These drafts still require fluent and fidelity review.
+
 See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.

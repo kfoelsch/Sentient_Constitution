@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- 上流: **Article XXVIII** (*地位と参加資格*).
+- - 上流：**Article XXVIII**（*地位と参加状態*）。
 - 併読: [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)（*正義の目的と範囲*）。
 
 </details>

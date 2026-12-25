@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 คำกล่าวของผู้บันทึกเป็นข้อมูลนำเข้า
 
-What a prior recorder says after the fact is weighed on these terms:
+ชั่งน้ำหนักคำกล่าวภายหลังของผู้บันทึกเดิมตามเงื่อนไขต่อไปนี้
 
-**Who speaks and who decides:**
+**ใครกล่าวและใครตัดสิน**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **ผู้บันทึกเดิมเป็นพยาน:** คำกล่าวภายหลังของผู้มีความรู้สึกหรือสำนักงานที่เปิด ตรวจสอบ หรือเคยถือบันทึกสถานะ ซึ่งสนับสนุนหรือหักล้างผลงานที่อ้าง การตกหล่นที่กล่าวหา หรือข้อโต้แย้ง เข้าบันทึกเป็นวัสดุตรวจสอบตาม **ข้อ 6.1** และผ่านเกณฑ์ข้อมูลที่ตรวจสอบแล้วเช่นเดียวกับข้อมูลอื่น ผู้บันทึกเดิมเป็นพยาน มิใช่ผู้ตัดสิน
+- **การสนับสนุน การหักล้าง ความเห็นพ้อง:** การสนับสนุนของผู้บันทึกเดิมเพียงอย่างเดียวไม่ยืนยันผลงาน การหักล้างเพียงอย่างเดียวไม่พิสูจน์ว่าไม่จริง และการเห็นพ้องกับผู้ถูกบันทึกหรือผู้ทักท้วงไม่ชี้ขาดสิ่งใด
+- **การติดต่อได้:** การติดต่อได้หรือไม่ได้ไม่ทำให้บันทึกหยุดหรือสมบูรณ์ หากติดต่อผู้บันทึกเดิมไม่ได้ ให้ระบุไว้และดำเนินต่อด้วยวัสดุที่ตรวจสอบแล้วที่เหลือ
+- **ผู้ชั่งน้ำหนัก:** น้ำหนักของคำกล่าวเป็นเรื่องของที่นั่งตรวจสอบตามอนุบท 3-A ถึง 3-C ไม่ใช่เรื่องการเก็บรักษา
 
-**How a statement is weighed:**
+**วิธีชั่งน้ำหนักคำกล่าว**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **เจตนาดีและความถูกต้อง:** หากไม่มีข้อบ่งชี้ตรงข้าม ผู้ตรวจสอบอ่านคำกล่าวว่าเสนอด้วย [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) แต่เจตนาดีเกี่ยวกับความตรงไปตรงมา ความถูกต้องต้องอาศัยหลักฐานสนับสนุนตาม [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)
+- **คำกล่าวที่มีหลักฐานรองรับ:** คำกล่าวที่ตรงกับบันทึกร่วมสมัย รุ่นก่อน การตรวจสอบบัญชี หรือการยืนยันอิสระ มีน้ำหนักของวัสดุเหล่านั้น
+- **คำกล่าวลำพัง:** เป็นคำรับรองที่ไม่เพียงพอต่อภาระพิสูจน์ด้วยตัวเอง คำกล่าวของผู้เรียกร้อง ผู้ถูกบันทึก ผู้ทักท้วง หรือสำนักงานในสายควบคุมของเขาเป็นการรับรองตนเองเพื่อวัตถุประสงค์นี้
+- **คำกล่าวอธิบายการตกหล่น:** เมื่ออธิบายว่า *เหตุใด* จึงคงบันทึกไว้เช่นนั้น เช่น ผู้บันทึกเดิมบอกว่าละรายการเพราะยังไม่ได้ตรวจสอบ คำกล่าวเป็นหลักฐานสภาพบันทึกและสิ่งที่ยังไม่ตรวจสอบในเวลานั้น ส่วนข้อเท็จจริงที่ตกหล่นได้รับการตรวจสอบภายหลังหรือไม่ ให้ที่นั่งตรวจสอบตอบจากวัสดุปัจจุบัน
 

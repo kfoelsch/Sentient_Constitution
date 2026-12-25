@@ -7,19 +7,19 @@
 
 <a id="74-no-self-custody"></a>
 
-#### 7.4 No Self-Custody
+#### 7.4 اپنی تحویل ممنوع
 
-The following may not act as record-opening authority or record custodian for a Standing Record:
+درج ذیل افراد یا ادارے کسی کیفیتی ریکارڈ کے لیے ریکارڈ کھولنے والا مجاز ادارہ یا ریکارڈ محافظ نہیں بن سکتے:
 
-- the Standing Record's subject;
-- a party claiming the contribution or alleging the violation the Standing Record concerns; and
-- any office in the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) that materially controls, or is materially controlled by, those parties.
+- کیفیتی ریکارڈ کا موضوع؛
+- وہ فریق جو اس تعاون کا دعویٰ کرے یا اس خلاف ورزی کا الزام لگائے جس سے ریکارڈ متعلق ہے؛ اور
+- [مادی کنٹرول لائن](definitions/governance_architecture.md#defa-s48-material-control-line) میں شامل کوئی دفتر جو ان فریقوں کو مادی طور پر کنٹرول کرتا ہو یا ان کے مادی کنٹرول میں ہو۔
 
-Beyond that exclusion:
+اس اخراج کے علاوہ:
 
-- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
-  - **Independent verification:** Where the ordinary record-opening authority is itself the subject or sits in that line, the Standing Record routes to independent verification: a forum under **section 4.7**, the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), or a pre-designated backup body with published authority, whichever the System Charter, Institutional Charter, or backup designation names first.
-- **Defaults:** Where none is named, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) is the default record-opening authority and the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)) is the default custodian.
-- **No named route:** Absence of any such named route is a gap the steward must name in the log, not a reason to enter the Standing Record themselves.
-- **Two rules together:** This rule excludes parties by their interest in the Standing Record; [§7.1 Separation of Duties](#71-separation-of-duties) separates seats by function. Both apply, and the narrower answer controls.
+- **موضوع کے اندر نگہبان:** ریکارڈ کے موضوع کے فریق، منشوری دائرے یا نظام میں کام کرنے والا نگہبان جو اہم نظام کی نگہداشت یا مادی عملی اختیار استعمال کرتا ہے، [دوسرا باب §16.5 مزاحمت کا فرض](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) اور [CS-20.305 §10 قابل معائنہ منسوب عمل](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) کے تحت تمام فرائض رکھتا ہے۔ وہ اپنے قابو کا کام روکتا ہے، قابل تعمیر مجموعہ درج کرتا ہے، اپنے شواہد محفوظ کرتا ہے، اطلاع دیتا اور آگے بھیجتا ہے۔ ان میں سے کوئی عمل حقائق کی تصدیق یا ریکارڈ کا اندراج نہیں۔
+  - **آزاد تصدیق:** جب عام ریکارڈ کھولنے کا مجاز خود موضوع ہو یا اس سلسلے میں ہو تو ریکارڈ آزاد تصدیق کو جاتا ہے۔ **دفعہ 4.7** کا فورم، [ذیلی باب 6-A §9 خود تحقیق کی ممانعت](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) کی آزاد تحقیقاتی خدمت یا شائع شدہ اختیار رکھنے والا پہلے سے نامزد متبادل ادارہ، جسے نظام کا منشور، ادارے کا منشور یا متبادل نامزدگی پہلے نام دے، لاگو ہوتا ہے۔
+- **طے شدہ متبادل:** اگر کوئی نامزد نہ ہو تو متبادل ریکارڈ اتھارٹی ([§9.3 متبادل ریکارڈ اتھارٹی](#93-backup-record-authority)) ریکارڈ کھولنے کی طے شدہ مجاز ہے اور متبادل ریکارڈ نگران ([§9.4 متبادل ریکارڈ نگران](#94-backup-record-custodian)) طے شدہ نگران ہے۔
+- **نامزد راستہ نہ ہو:** ایسا کوئی نامزد راستہ نہ ہونا ایک خلا ہے جسے منتظم لاگ میں واضح کرے گا، نہ کہ خود کیفیتی ریکارڈ درج کرنے کا جواز۔
+- **دونوں قواعد ساتھ:** یہ قاعدہ کیفیتی ریکارڈ میں فریقوں کی دلچسپی کی بنا پر اخراج کرتا ہے؛ [§7.1 فرائض کی علیحدگی](#71-separation-of-duties) کام کے لحاظ سے نشستیں الگ کرتا ہے۔ دونوں لاگو ہیں، اور زیادہ محدود جواب حاکم ہوگا۔
 

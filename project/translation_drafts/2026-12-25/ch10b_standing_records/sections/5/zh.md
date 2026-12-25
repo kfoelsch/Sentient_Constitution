@@ -7,17 +7,17 @@
 
 <a id="5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred"></a>
 
-### 5. Question 1 Event-Type Guide — What Kind of Help or Harm Occurred?
+### 5. 问题 1 事件类型指南——发生了何种帮助或伤害？
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">追溯路径</span></strong></summary>
 
-- Upstream: [§4 Question 1 — What Happened?](#4-question-1--what-happened).
-- Read with: [Subcore 10-A §3 Event-Type Tables](subcore_10.010_standing_record_event_types_fields_custody.md#3-event-type-tables).
+- 上游: [§4 问题 1——发生了什么？](#4-question-1--what-happened).
+- 结合阅读: [Subcore 10-A §3 Event-Type Tables](subcore_10.010_standing_record_event_types_fields_custody.md#3-event-type-tables).
 
 </details>
 
 <br>
 
-*In plain terms: use these tables to describe what happened after the facts are verified. They help identify the kind of contribution or violation involved. They do not decide how good or bad it was, assign a slot, or determine what happens because of it.*
+*简言之，事实核实后用这些表描述发生之事，帮助识别贡献或违规类型。它们不决定好坏程度、不分配档位，也不决定后果。*
 

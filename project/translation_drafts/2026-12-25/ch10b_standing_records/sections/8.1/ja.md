@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 記録者の陳述は入力資料
 
-What a prior recorder says after the fact is weighed on these terms:
+以前の記録者による事後の発言は次の条件で評価する。
 
-**Who speaks and who decides:**
+**誰が述べ、誰が決めるか**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **以前の記録者は証人である。** 地位記録を開設、検証、または以前保管した有感主体や部局の事後の陳述が、主張された貢献、指摘された欠落、争いを支持または反証する場合、**6.1節**の検証資料として記録に入り、他の入力と同じ検証済み入力の条件に従う。以前の記録者は証人であり裁定者ではない。
+- **支持、反証、同意。** 以前の記録者の支持だけでは貢献は検証されず、反証だけでは否定されず、対象者または異議申立人との同意だけでは何も決まらない。
+- **連絡可能性。** 以前の記録者への連絡可否は地位記録を凍結も完成もさせない。連絡できなければ記録にそう記し、残る検証済み資料で進める。
+- **重みを決める者。** 記録者の陳述の重みは、保管ではなく、3-Aから3-Cに基づく検証席の判断事項である。
 
-**How a statement is weighed:**
+**陳述の評価方法**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **誠実さと正確さ。** 反対の兆候がなければ検証権者は陳述が[Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)でなされたと読むが、誠実さは率直さに関わり、正確さは[Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)に基づく裏付けで確立する。
+- **裏付けられた陳述。** 同時期のログ、旧版、監査、独立検証と一致する陳述は、それらの資料の重みを持つ。
+- **単独の陳述。** 単独の陳述は自己申告的な証言であり、それだけでは立証責任を満たさない。請求者、対象者、異議申立人またはその支配系統内の部局の陳述は、この目的上、自己証明である。
+- **欠落を説明する陳述。** なぜ記録をそのままにしたかを説明する陳述、例えば未検証だったため省いたという説明は、当時の記録の状態と未検証事項の証拠である。省かれた事実がその後検証されたかは、検証席が現在の資料で判断する。
 

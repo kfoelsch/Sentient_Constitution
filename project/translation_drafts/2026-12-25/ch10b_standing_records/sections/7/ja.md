@@ -14,7 +14,7 @@
 
 - 上流:
   - **原則:**
-    - [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*本節が地位記録に適用する原則要件、ここで狭められない*);
+    - [章 6 §3 憲法上の四議席の要件](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*本節が地位記録に適用する原則要件、ここで狭められない*);
     - [Chapter Two §19.3 *Plural detection and review*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
   - **本ファイル:**
     - [§4.2](#42-silence-is-the-default) (*検証済み開始条件、対象への通知*);
@@ -24,13 +24,13 @@
   - **定義と証拠:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*記録、検証、追跡可能性*);
     - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*証拠保管連鎖*).
-- 四柱: **accountability** (a named actor answers for every entry); **監督** (no party verifies its own claim). 主目的: **繁栄** and **継続性**.
+- - 四要素：**説明責任**（各記入に責任者）、**監督**（自分の主張を自ら検証しない）。主な目的：**繁栄**と**継続性**。
 - 併読:
   - **システム・制度憲章:**
     - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
     - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*憲章役割図が範囲の開設権限者と保管者を指定する公表文書*);
-    - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
-    - **CI-6.205 §6** (*システム・制度憲章の内容、審査、形成様式*) — the Standing-Record custody field;
+    - [章 5 §6 憲章役割図と地位記録の保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
+    - **CI-6.205 §6**（*システム・機関憲章の内容、審査、形成様式*）— 地位記録保管欄；
   - **席と役割図:**
     - [Subcore 6-A — **Subcore 6-A §3** *Seat Placement and Functional Separation*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*憲章役割図の必須席配置、職務分離*);
     - **CI-6.205 §2** (*機能分離と席配置、制度の席配置*);
@@ -49,5 +49,5 @@
 
 <br>
 
-*平易に言えば、本節は[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)の四席規則を地位記録に適用する。変更要求、事実検証、記録の記入と保管、異議審理は別の仕事であり、検証した部局は記入も異議審理もしない（[§7.1 Separation of Duties](#71-separation-of-duties)）。システムまたは制度憲章は[Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)の憲章役割図で各席を名指す。本節は記録固有の除外（[§7.4 No Self-Custody](#74-no-self-custody)）、運用者と利害関係者の区別（[§7.5 Two Kinds of Standing Record by Subject](#75-two-kinds-of-standing-record-by-subject)）、単一記録の利益相反（[§7.6 Conflicted Custodian on a Single Standing Record](#76-conflicted-custodian-on-a-single-standing-record)）、未指定席の経路（[§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)）、憲章が適用されない場合（[§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)）、非公式小規模作業への適用（[§7.9 Informal and Small-Scope Records](#79-informal-and-small-scope-records)）、席の保有者の条件（[§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat)）を示す。[§8 Handling a Standing Record](#8-handling-a-standing-record)は保管確定後の取扱いを示す。*
+*平易に言えば、本節は[章 6 §3 憲法上の四議席の要件](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)の四席規則を地位記録に適用する。変更要求、事実検証、記録の記入と保管、異議審理は別の仕事であり、検証した部局は記入も異議審理もしない（[§7.1 職務分離](#71-separation-of-duties)）。システムまたは制度憲章は[章 5 §6 憲章役割図と地位記録の保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)の憲章役割図で各席を名指す。本節は記録固有の除外（[§7.4 自己保管の禁止](#74-no-self-custody)）、運用者と利害関係者の区別（[§7.5 対象による二種類の地位記録](#75-two-kinds-of-standing-record-by-subject)）、単一記録の利益相反（[§7.6 単一地位記録の相反保管者](#76-conflicted-custodian-on-a-single-standing-record)）、未指定席の経路（[§7.7 システム・制度憲章が席を指定しない場合](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)）、憲章が適用されない場合（[§7.8 システム・制度憲章が記録に及ばない場合の代替](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)）、非公式小規模作業への適用（[§7.9 非公式・小規模記録](#79-informal-and-small-scope-records)）、席の保有者の条件（[§7.10 地位記録の席を誰が保有できるか](#710-who-may-hold-a-standing-record-seat)）を示す。[§8 地位記録の取扱い](#8-handling-a-standing-record)は保管確定後の取扱いを示す。*
 

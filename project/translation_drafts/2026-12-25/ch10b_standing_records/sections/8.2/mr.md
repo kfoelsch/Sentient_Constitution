@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 आरोपित नोंद
 
-Every change to a Standing Record leaves a trail on these terms:
+प्रत्येक स्थान नोंद बदल या अटींनुसार मागोवा ठेवतो
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **प्रत्येक बदल काय सांगतो:** प्रत्येक उघडणे, दुरुस्ती, पूर्वलक्षी दुरुस्ती, मुदतसमाप्ती, अधिक्रमण किंवा ताबा हस्तांतरण नोंदीवरच पुढील बाबी सांगते
+  - **बदलकर्ता:** बदल कोणी केला;
+  - **प्राधिकाराचा स्रोत:** कोणत्या प्रकाशित प्राधिकाराखाली;
+  - **पुरावा:** कोणत्या पडताळणी-सामग्रीवर; आणि
+  - **विनंतीकर्ता:** कोणाच्या विनंतीवर.
+- **हितसंबंधितांच्या विनंत्या:** विषय, दावेदार, आव्हानकर्ता किंवा त्यांच्या नियंत्रण साखळीतील कार्यालयाची विनंती दोन टप्प्यांत हाताळली जाते
+  - **मिळाल्यावर नोंद:** कृती झाली किंवा नाही तरी मिळताच विनंती म्हणून नोंदवली जाते; आणि
+  - **फक्त पडताळणीद्वारे कृती:** अभिलेख-उघडण्याचा प्राधिकारी स्वतः पडताळणी करतो तेव्हाच त्यावर कृती होते.
+- **नोंद नाकारता येत नाही:** अभिरक्षक किंवा प्राधिकारी विनंती, किंवा तिच्यावर कृती करण्यास नकार, नोंदवण्यास नकार देऊ शकत नाही.
 

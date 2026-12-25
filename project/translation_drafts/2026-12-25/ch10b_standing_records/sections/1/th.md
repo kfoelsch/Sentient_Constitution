@@ -31,7 +31,7 @@
   - ผลรับรองมาถึงในฐานะข้อมูลยืนยันเท่านั้น ผ่านด่าน [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) และคู่ของสถาบัน [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing)
   - กฎสี่ที่นั่งของ [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) ใช้กับบันทึกสถานะใน**ส่วน 7**
 
-**ขอบเขต:** ไฟล์นี้ครอบคลุม [§3 The Three Questions](#3-the-three-questions) ถึง [§8 Handling a Standing Record](#8-handling-a-standing-record)
+**ขอบเขต:** ไฟล์นี้ครอบคลุม [§3 สามคำถาม](#3-the-three-questions) ถึง [§8 การจัดการบันทึกสถานะ](#8-handling-a-standing-record)
 
 - **คำถามและชนิดเหตุการณ์:**
   - สามคำถาม (**ส่วน 3**)

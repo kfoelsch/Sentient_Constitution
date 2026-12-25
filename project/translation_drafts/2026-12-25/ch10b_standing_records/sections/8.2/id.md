@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 Entri teratribusi
 
-Every change to a Standing Record leaves a trail on these terms:
+Setiap perubahan Catatan Status meninggalkan jejak menurut ketentuan ini
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **Apa yang disebut setiap perubahan:** Setiap pembukaan, koreksi, koreksi berlaku surut, kedaluwarsa, penggantian, atau pemindahan penguasaan menyebut pada catatan itu sendiri
+  - **Pembuat:** siapa yang membuat perubahan;
+  - **Sumber kewenangan:** berdasarkan kewenangan terbitan apa;
+  - **Bukti:** berdasarkan bahan verifikasi apa; dan
+  - **Peminta:** atas permintaan siapa.
+- **Permintaan pihak berkepentingan:** Permintaan subjek, penggugat, pengaju keberatan, atau kantor dalam garis kendali mereka ditangani dalam dua langkah
+  - **Dicatat saat diterima:** permintaan dicatat saat diterima, baik ditindaklanjuti maupun tidak; dan
+  - **Hanya ditindaklanjuti melalui verifikasi:** permintaan hanya ditindaklanjuti melalui verifikasi kewenangan pembukaan catatan itu sendiri.
+- **Tidak boleh menolak pencatatan:** Kustodian maupun kewenangan tidak boleh menolak mencatat permintaan atau penolakan untuk menindaklanjutinya.
 

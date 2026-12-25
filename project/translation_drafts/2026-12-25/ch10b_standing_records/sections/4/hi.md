@@ -16,9 +16,9 @@
 - पूर्ववर्ती: [§3](#3-the-three-questions) (*तीन-प्रश्न ढाँचा*); [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*अभिलेख, सत्यापन और परिभाषाओं से परिणाम तक पता लगाने की क्षमता*).
 - चतुष्टय के अंग, **भागीदारी** और **निगरानी** (चुनौती योग्यता और चुनौती मार्ग)। मुख्य लक्ष्य **समृद्धि** और **निरंतरता** हैं (पता लगाने योग्य अभिलेख बाद के मापन के लिए योगदान और उल्लंघन अलग रखते हैं)।
 - **परवर्ती:**
-  - [§4.2](#42-silence-is-the-default) through [§4.7](#47-forum-boundary) (*प्रश्न 1 के नियम*);
-  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) through [§8](#8-handling-a-standing-record) (*घटना प्रकार, अभिलेख आवश्यकताएँ, अभिरक्षा और संचालन*);
-  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) through [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+  - [§4.2](#42-silence-is-the-default) से [§4.7](#47-forum-boundary) (*प्रश्न 1 के नियम*);
+  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) से [§8](#8-handling-a-standing-record) (*घटना प्रकार, अभिलेख आवश्यकताएँ, अभिरक्षा और संचालन*);
+  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) से [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
   - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न 3*).
 
 </details>

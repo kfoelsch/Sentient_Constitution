@@ -10,7 +10,7 @@
 
 *সহজ কথায়, সনদধারীর বাইরের কেউ সনদ সম্পূর্ণভাবে কখন দাখিল হয়েছে বলতে পারলেই ব্যবস্থা বা প্রতিষ্ঠানের সনদ কার্যকর হয়। নিবন্ধক প্রশাসনিক কর্মী, বিচারক নন। তিনি দাখিল নেন, পূর্ণতা পরীক্ষা করেন, রসিদ দেন ও প্রকাশ্য নিবন্ধন রাখেন। অনুমতি দেন না বা বক্তব্যের বিচার করেন না।*
 
-এই উপবিভাগ [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) ও [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*) বাস্তবায়ন করে, সংকুচিত করে না। নিবন্ধক নিয়মিত প্রশাসন করেন যা [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) বিচার থেকে পৃথক রাখে।
+এই উপবিভাগ [অধ্যায় 5 §3.5 সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টার কখন দিতে হবে](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) ও [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*) বাস্তবায়ন করে, সংকুচিত করে না। নিবন্ধক নিয়মিত প্রশাসন করেন যা [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) বিচার থেকে পৃথক রাখে।
 
 **নিবন্ধকের অবস্থান:** প্রতিটি নিবন্ধক গ্রহণ বাছাই সংস্থার প্রশাসনিক শাখা (**CF-16.415 §4** (*গ্রহণ বাছাই সংস্থা*)) বা কার্যগত সমতুল্য ব্যবস্থা, একই স্বাধীনতা ও চ্যালেঞ্জের শর্তে
 
@@ -21,16 +21,16 @@
 
 **নিবন্ধকের কাজ:**
 - ব্যবস্থা বা প্রতিষ্ঠানের সনদের সঙ্গে ভূমিকা মানচিত্র ও গঠন পরীক্ষার বিবৃতি নেন এবং সংস্করণ ও দাখিলের তারিখ লেখেন। যে কেউ দাখিল করতে পারেন, প্রকাশ বেছে নেওয়া শ্রেণি P-এর পরিচালনাকারী পক্ষও।
-- [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)-এর ন্যূনতম শর্তে শুধু পূর্ণতা দেখেন। প্রতিটি আবশ্যিক বিষয় আছে, প্রতিটি [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) সঠিক স্থানে পৌঁছায় এবং দাখিলকারী পরিচালন কর্তৃপক্ষ বা তার পক্ষে কাজ করছেন কি না দেখেন।
+- [অধ্যায় 5 §5 সিস্টেম ও প্রতিষ্ঠানিক চার্টারে কী বলতে হবে](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)-এর ন্যূনতম শর্তে শুধু পূর্ণতা দেখেন। প্রতিটি আবশ্যিক বিষয় আছে, প্রতিটি [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) সঠিক স্থানে পৌঁছায় এবং দাখিলকারী পরিচালন কর্তৃপক্ষ বা তার পক্ষে কাজ করছেন কি না দেখেন।
 - তারিখযুক্ত রসিদে দাখিল সম্পূর্ণ কি না জানান বা অনুপস্থিত বিষয় তালিকাভুক্ত করেন।
 - দাখিল, সংস্করণ, সংশোধন ও পর্যালোচনার তারিখের প্রকাশ্য নিবন্ধন রাখেন। দুই ধরনের নিবন্ধক একই বিন্যাস ব্যবহার করেন।
-- [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) অনুসারে অনুরোধ ও [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) অনুসারে সীমা অতিক্রমের অভ্যন্তরীণ প্রতিবেদন নেন এবং বিচার না করে **CF-16.415 §4** (*গ্রহণ বাছাই সংস্থা*) অনুসারে পাঠান।
+- [অধ্যায় 5 §3.6 সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টার অনুপস্থিত থাকলে](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) অনুসারে অনুরোধ ও [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) অনুসারে সীমা অতিক্রমের অভ্যন্তরীণ প্রতিবেদন নেন এবং বিচার না করে **CF-16.415 §4** (*গ্রহণ বাছাই সংস্থা*) অনুসারে পাঠান।
 
 **নিবন্ধক যা করেন না:**
 - গঠন বা পরিচালনার অনুমতি দেন না বা আটকান না।
 - শ্রেণি, কোনো সংস্থা সীমার নিচে কি না বা দাখিলের দাবি বিচার করেন না।
-- অবস্থান নথি যাচাই বা অনুমোদন করেন না। তা পৃথক ব্যাকআপ নথি কর্তৃপক্ষের কাজ ([§9.3 Backup Record Authority](#93-backup-record-authority))।
-- [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)-এর গঠন পরীক্ষা চালান বা বিচার করেন না।
+- অবস্থান নথি যাচাই বা অনুমোদন করেন না। তা পৃথক ব্যাকআপ নথি কর্তৃপক্ষের কাজ ([§9.3 ব্যাকআপ নথি কর্তৃপক্ষ](#93-backup-record-authority))।
+- [অধ্যায় 5 §7 গঠন-যাচাই: পদধারকের প্রস্থিতি ও প্রামাণিকতা](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)-এর গঠন পরীক্ষা চালান বা বিচার করেন না।
 - ফি নেন না এবং আবশ্যিক বিষয় অনুপস্থিত থাকা ছাড়া দাখিল প্রত্যাখ্যান করেন না।
 
 **সময় ও বিকল্প:**

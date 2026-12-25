@@ -31,7 +31,7 @@
   - प्रमाणन परिणाम केवल सत्यापित निवेश बनकर पहुँचते हैं, [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) के द्वार और उसके संस्थागत समकक्ष [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) के माध्यम से।
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) का चार-सीट नियम प्रस्थिति अभिलेखों पर **खंड 7** में लागू होता है।
 
-**दायरा:** यह फ़ाइल [§3 The Three Questions](#3-the-three-questions) से [§8 Handling a Standing Record](#8-handling-a-standing-record) तक चलती है। इसमें शामिल हैं।
+**दायरा:** यह फ़ाइल [§3 तीन प्रश्न](#3-the-three-questions) से [§8 प्रस्थिति अभिलेख का संचालन](#8-handling-a-standing-record) तक चलती है। इसमें शामिल हैं।
 
 - **प्रश्न और घटना प्रकार:**
   - तीन प्रश्न (**खंड 3**);

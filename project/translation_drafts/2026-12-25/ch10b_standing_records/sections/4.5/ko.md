@@ -7,12 +7,12 @@
 
 <a id="45-verified-input-gate"></a>
 
-#### 4.5 Verified-Input Gate
+#### 4.5 검증 입력 관문
 
-The gate works as follows:
+관문은 다음과 같이 작동한다.
 
-- Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from the relevant **contribution Standing Records** or **violation Standing Records**.
-- Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply contribution nature or violation nature for standing by themselves.
-- A verified input is a **standing finding**: a verified contribution finding (Axis I) or a verified violation finding (Axis II).
-- Contribution and violation findings stay in separate Standing Records (see **section 4.1**).
+- 지위, 신뢰, 역할, 인정 또는 인정 자격에 영향을 주는 결정은 관련 **기여 지위 기록**이나 **위반 지위 기록**의 검증 입력만 쓸 수 있다.
+- 고발, 미판정 주장, 잠정 경로 태그, 접수 단계 서사와 기타 분쟁 단계 자료만으로 지위상 기여 또는 위반 성격을 제공하지 않는다.
+- 검증 입력은 **지위 판단**, 즉 검증 기여 판단(축 I) 또는 검증 위반 판단(축 II)이다.
+- 기여와 위반 판단은 별도 지위 기록에 남는다(**4.1절** 참조).
 

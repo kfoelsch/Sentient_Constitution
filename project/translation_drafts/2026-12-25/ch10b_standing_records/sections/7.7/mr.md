@@ -7,16 +7,16 @@
 
 <a id="77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed"></a>
 
-#### 7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed
+#### 7.7 प्रणाली किंवा संस्था सनद स्थान अनामित ठेवते तेव्हा
 
-Where a Standing Record goes when the ordinary named route is unavailable depends on three questions, which the chart below takes in order. This section covers a System Charter or Institutional Charter that leaves a seat unnamed; [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) covers the case where none reaches the Standing Record.
+सामान्य नामनिर्दिष्ट मार्ग उपलब्ध नसल्यास नोंद कुठे जाते हे आलेख क्रमाने विचारत असलेल्या तीन प्रश्नांवर अवलंबून आहे. येथे स्थान अनामित ठेवणारी प्रणाली किंवा संस्था सनद हाताळली आहे. [§7.8 कोणतीही प्रणाली किंवा संस्था सनद नोंदीला लागू नसल्यास पर्याय](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) मध्ये कोणतीही सनद लागू नसलेली स्थिती आहे.
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how to read the chart</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">वाचक मार्गदर्शन (अबंधनकारक): आलेख कसा वाचावा</span></strong></summary>
 
-> In plain terms: a Standing Record is handled by the offices the System Charter or Institutional Charter names. If the System Charter or Institutional Charter leaves a seat unnamed, it is invalid until the gap is fixed, and the Standing Record goes to the Backup Record Authority and Backup Record Custodian, or to a forum. If no System Charter or Institutional Charter reaches the Standing Record at all, the institution's published seat placement decides, and where there is none the Standing Record goes to independent verification or, for informal and small-scope work, to the body that relies on it.
+> सोप्या भाषेत, प्रणाली किंवा संस्था सनदेतील कार्यालये नोंद हाताळतात. सनद स्थान अनामित ठेवत असल्यास त्रुटी दुरुस्त होईपर्यंत ती अवैध असून नोंद पर्यायी प्राधिकरण व पर्यायी नोंदपालाकडे किंवा मंचाकडे जाते. कोणतीही सनद लागू नसल्यास संस्थेची प्रकाशित स्थान नियुक्ती लागू होते. तीही नसल्यास स्वतंत्र सत्यापन किंवा अनौपचारिक व लहान व्याप्तीच्या कामासाठी नोंदीवर अवलंबून असलेली संस्था नोंद हाताळते.
 >
-> Every path ends at the same box: one office verifies the facts and a separate one enters and holds the Standing Record, and [§8 Handling a Standing Record](#8-handling-a-standing-record) then governs what the holders do with it. Solid arrows are the main path. Dotted arrows are hand-offs, labeled with the section that makes them. The boxes with double side bars belong to another chapter, and the last one is where effects on standing are drawn, from the Standing Record, without rewriting it. The chart adds no duty, seat, or field.
+> सर्व मार्ग एकाच चौकटीत संपतात. एक कार्यालय तथ्ये तपासते व वेगळे कार्यालय नोंद करून ठेवते. पुढील काम [§8 स्थान नोंद हाताळणे](#8-handling-a-standing-record) नियंत्रित करते. सलग बाण मुख्य मार्ग, तर ठिपकेदार बाण विभागासह हस्तांतरण दाखवतात. दुहेरी कडांच्या चौकटी दुसऱ्या प्रकरणातील आहेत. शेवटच्या चौकटीत नोंद न बदलता तिच्यातून स्थानावरील परिणाम काढले जातात. आलेख नवे कर्तव्य, स्थान किंवा क्षेत्र जोडत नाही.
 
 </details>
 
@@ -24,30 +24,30 @@ Where a Standing Record goes when the ordinary named route is unavailable depend
 
 ```mermaid
 flowchart TB
-    S(["§7.2, §7.3 A Standing Record needs<br/>a record-opening authority<br/>and a record custodian"])
-    Q1{"§7.7, §7.8<br/>Does a System Charter or<br/>Institutional Charter<br/>reach the Standing Record?"}
-    Q2{"§7.7<br/>Is every required<br/>seat named and filled?"}
-    Q3{"§7.8<br/>Is there a published<br/>seat placement?"}
-    G["§7.7 A seat is unnamed or vacant<br/><br/>The Charter is invalid until it is fixed.<br/>The Backup Record Authority verifies and the<br/>Backup Record Custodian holds, or a forum<br/>under §4.7 takes it, and the standing<br/>record stays whole with one custodian"]
-    N["§7.2, §7.3 The named holders act<br/><br/>The Charter Role Map names them.<br/>§7.4 to §7.6 exclusions still apply"]
-    L["§7.8 Published seat placement decides<br/><br/>Verify-or-Authorize seat: verifies<br/>Record seat: holds<br/>The Initiating seat does neither"]
-    I["§7.8 No published seat placement either<br/><br/>Independent verification under §7.4,<br/>or the relying body under §7.9<br/>for informal and small-scope records"]
-    X[["Chapter Five §6.7<br/><br/>Outside this file<br/><br/>Gap log, response windows,<br/>and return of custody"]]
-    E["§8 Standing Record entered and held<br/><br/>One office verified it; another enters and holds it.<br/>Every entry is attributed:<br/>it names who made it and<br/>under what authority.<br/>§8 governs what the holders do next:<br/>entries, challenges, and corrections"]
-    T[["Subcore 10-F — Question 3<br/><br/>Outside this file<br/><br/>Effects on standing are drawn from the<br/>Standing Record and never rewrite it"]]
+    S(["§7.2, §7.3 स्थान नोंदीसाठी<br/>नोंद उघडण्याचा अधिकारी<br/>व नोंदपाल आवश्यक"])
+    Q1{"§7.7, §7.8<br/>प्रणाली किंवा संस्था सनद<br/>नोंदीला लागू होते का?"}
+    Q2{"§7.7<br/>प्रत्येक आवश्यक स्थानाला<br/>नाव व धारक आहे का?"}
+    Q3{"§7.8<br/>प्रकाशित स्थान नियुक्ती आहे का?"}
+    G["§7.7 स्थान अनामित किंवा रिक्त<br/><br/>दुरुस्तीपर्यंत सनद अवैध.<br/>पर्यायी प्राधिकरण सत्यापन करते व<br/>पर्यायी नोंदपाल ताबा घेतो, किंवा §4.7<br/>अंतर्गत मंच घेतो, आणि नोंद एका<br/>नोंदपालाकडे अखंड राहते"]
+    N["§7.2, §7.3 नामनिर्दिष्ट धारक काम करतात<br/><br/>सनद भूमिका नकाशा त्यांना नाव देतो.<br/>§7.4 ते §7.6 अपवाद लागू राहतात"]
+    L["§7.8 प्रकाशित स्थान नियुक्ती ठरवते<br/><br/>सत्यापन किंवा अधिकृत स्थान सत्यापन करते<br/>नोंद स्थान ताबा घेते<br/>आरंभ स्थान दोन्ही करत नाही"]
+    I["§7.8 प्रकाशित स्थान नियुक्तीही नाही<br/><br/>§7.4 अंतर्गत स्वतंत्र सत्यापन,<br/>किंवा §7.9 अंतर्गत अनौपचारिक व<br/>लहान व्याप्तीच्या नोंदींसाठी अवलंबी संस्था"]
+    X[["पाचवे प्रकरण §6.7<br/><br/>या फाइलच्या बाहेर<br/><br/>त्रुटी नोंद, प्रतिसाद कालावधी<br/>व ताबा परत देणे"]]
+    E["§8 स्थान नोंदवून जतन केली जाते<br/><br/>एका कार्यालयाने सत्यापन केले, दुसरे नोंद व ताबा घेते.<br/>प्रत्येक नोंदीला श्रेय दिले जाते:<br/>कोणी केली व कोणत्या अधिकाराने<br/>हे नमूद होते.<br/>§8 धारकांचे पुढील काम नियंत्रित करते:<br/>नोंदी, आव्हाने व दुरुस्त्या"]
+    T[["उपप्रकरण 10-F — प्रश्न ३<br/><br/>या फाइलच्या बाहेर<br/><br/>स्थानावरील परिणाम नोंदीतून काढले जातात<br/>आणि ती पुन्हा लिहीत नाहीत"]]
     S --> Q1
-    Q1 -->|"Yes"| Q2
-    Q1 -->|"No"| Q3
-    Q2 -->|"No"| G
-    Q2 -->|"Yes"| N
-    Q3 -->|"Yes"| L
-    Q3 -->|"No"| I
-    G -.->|"§7.7 gap process"| X
+    Q1 -->|"होय"| Q2
+    Q1 -->|"नाही"| Q3
+    Q2 -->|"नाही"| G
+    Q2 -->|"होय"| N
+    Q3 -->|"होय"| L
+    Q3 -->|"नाही"| I
+    G -.->|"§7.7 त्रुटी प्रक्रिया"| X
     G --> E
     N --> E
     L --> E
     I --> E
-    E -.->|"§8 Every effect must<br/>trace to an attributed entry"| T
+    E -.->|"§8 प्रत्येक परिणामाचा मागोवा<br/>श्रेय दिलेल्या नोंदीपर्यंत हवा"| T
     style S fill:#1e293b,stroke:#64748b,color:#ffffff
     style Q1 fill:#1e293b,stroke:#ea580c,color:#ffffff
     style Q2 fill:#1e293b,stroke:#ea580c,color:#ffffff
@@ -61,10 +61,10 @@ flowchart TB
     style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-The rules for Standing Records under such a System Charter or Institutional Charter are set out in full in [Subcore 10-A §5 Unnamed Seats in a System Charter or Institutional Charter](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter). Their guarantees are:
+अशा प्रणाली किंवा संस्था सनदेअंतर्गत स्थान नोंदींचे संपूर्ण नियम [उपप्रकरण 10-A §5 प्रणाली किंवा संस्था सनदेतील अनामित स्थाने](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter) मध्ये आहेत. त्यांची हमी पुढीलप्रमाणे आहे
 
-- **Invalid until fixed:** a System Charter or Institutional Charter that leaves a required record seat or the independent route unnamed is invalid, and a change that would do so is not allowed; [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) owns the gap process.
-- **No one fills the seat on the side:** while a required seat is vacant with no valid replacement, no one performs its function. The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [§4.7 Forum Boundary](#47-forum-boundary), and each Standing Record stays whole with one custodian.
-- **Held inside the line, it moves out:** once notice of the gap reaches a forum, a registrar, or the Backup Record Authority, a Standing Record held by an office inside the Chartered Party's Material Control Line moves to the Backup Record Custodian with its full trail.
-- **Access is not authority:** a steward asked to fill a seat not given to them declines it, logs the request and the gap, sends the Standing Record on, and keeps their duties to halt, log, preserve, notify, and escalate.
+- **दुरुस्तीपर्यंत अवैध:** आवश्यक नोंद स्थान किंवा स्वतंत्र मार्ग अनामित ठेवणारी प्रणाली किंवा संस्था सनद अवैध आहे आणि असा बदल अनुमत नाही. त्रुटी प्रक्रिया [पाचवे प्रकरण §6.7 परिचालक स्थान नोंदींच्या नकाशातील त्रुटी](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) नियंत्रित करते.
+- **कोणीही परस्पर स्थान भरत नाही:** वैध पर्याय नसताना आवश्यक स्थान रिक्त असल्यास त्याचे कार्य कोणी करत नाही. नोंद पर्यायी प्राधिकरण व नोंदपालाकडे किंवा [§4.7 मंचाची मर्यादा](#47-forum-boundary) अंतर्गत मंचाकडे जाते आणि प्रत्येक नोंद एका नोंदपालाकडे अखंड राहते.
+- **साखळीतील नोंद बाहेर जाते:** त्रुटीची सूचना मंच, निबंधक किंवा पर्यायी प्राधिकरणाला मिळताच सनदधारक पक्षाच्या महत्त्वपूर्ण नियंत्रण साखळीतील कार्यालयाकडील नोंद संपूर्ण मागोव्यासह पर्यायी नोंदपालाकडे जाते.
+- **प्रवेश म्हणजे अधिकार नाही:** न दिलेले स्थान भरण्यास सांगितलेला पालक ते नाकारतो, विनंती व त्रुटी नोंदवतो, नोंद पुढे पाठवतो आणि थांबवणे, नोंदवणे, जतन करणे, सूचना देणे व पुढे पाठवणे ही कर्तव्ये राखतो.
 

@@ -66,7 +66,7 @@ flowchart TB
     O --> C
     C --> K
     K --> L
-    L -.->|"§4.1 — every consequence<br/>must trace back to a record"| X
+    L -.->|"§4.1 — يجب أن تعود كل نتيجة<br/>إلى سجل يمكن تتبعها فيه"| X
     style E fill:#1e293b,stroke:#64748b,color:#ffffff
     style N fill:#1e293b,stroke:#ea580c,color:#ffffff
     style S fill:#1e293b,stroke:#64748b,color:#ffffff

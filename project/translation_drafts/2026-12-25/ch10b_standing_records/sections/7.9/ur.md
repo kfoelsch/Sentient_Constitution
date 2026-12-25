@@ -7,20 +7,20 @@
 
 <a id="79-informal-and-small-scope-records"></a>
 
-#### 7.9 Informal and Small-Scope Records
+#### 7.9 غیر رسمی اور محدود دائرے کے ریکارڈ
 
-Separation of duties scales with material stake, not with formality ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
+فرائض کی علیحدگی رسمیت کی بجائے مادی داؤ کے مطابق ہوتی ہے ([چھٹا باب §3 چار نشستوں کا آئینی تقاضا](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement))۔
 
-The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Small-Scope Records](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records). Their guarantees are:
+حل شدہ مثالوں سمیت مکمل قواعد [ذیلی باب 10-A §6 غیر رسمی اور محدود دائرے کے ریکارڈ](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records) میں ہیں۔ ان کی ضمانتیں یہ ہیں
 
-- **Who counts and who verifies:**
-  - **Informal work counts:** unpaid, peer-organized, mutual-aid, care, maintenance, repair, teaching, and community-stewardship work is recognized on equal standards.
-  - **Any independent relying body may verify:** the verify seat is satisfied by any independent body with published authority to rely on the Standing Record, not by how formal it is; where no such body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
-  - **No group needed:** a sentient acting alone may seek a record of their own contribution, and a group without a System Charter or Institutional Charter, or one that is not an Institution, does not block its members.
-- **Inputs and seats:**
-  - **Own materials are inputs:** a claimant's own account, logs, and photos, and a member's statement about another member's share of the work, are inputs and never verification.
-  - **Seats stay separate:** no one both verifies and holds the same Standing Record, and neither seat may be a claimant or inside a claimant's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); the same holds for a violation Standing Record in an informal setting.
-- **Limits:**
-  - **No formal-institution bar:** requiring verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the arbitrary-gatekeeping pattern of [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
-  - **Silence is still the default:** none of this requires a Standing Record to exist. Under [§4.2 Silence Is the Default](#42-silence-is-the-default), informal work is not recorded because it could be, and separation of duties binds only once a Standing Record is sought.
+- **کیا شمار ہوتا اور کون تصدیق کرتا ہے:**
+  - **غیر رسمی کام شمار ہوتا ہے:** بلا معاوضہ، ہم مرتبہ منظم، باہمی مدد، نگہداشت، دیکھ بھال، مرمت، تدریس اور برادری کی نگہبانی کا کام یکساں معیار پر تسلیم ہوتا ہے۔
+  - **کوئی بھی آزاد انحصار کرنے والا ادارہ تصدیق کر سکتا ہے:** ریکارڈ پر انحصار کا شائع شدہ اختیار رکھنے والا آزاد ادارہ رسمیت سے قطع نظر تصدیق نشست پوری کرتا ہے۔ ایسا ادارہ نہ ہو تو ریکارڈ [§4.7 فورم کی حد](#47-forum-boundary) کے تحت فورم کو جاتا ہے۔
+  - **گروہ ضروری نہیں:** اکیلا عمل کرنے والا صاحب احساس اپنی شراکت کا ریکارڈ مانگ سکتا ہے اور منشور کے بغیر یا ادارہ نہ ہونے والا گروہ اپنے ارکان کو نہیں روکتا۔
+- **مواد اور نشستیں:**
+  - **اپنا مواد ان پٹ ہے:** دعوے دار کا اپنا بیان، لاگ اور تصاویر اور دوسرے رکن کے کام کے حصے پر رکن کا بیان مواد ہیں، تصدیق نہیں۔
+  - **نشستیں الگ رہتی ہیں:** کوئی ایک ہی ریکارڈ کی تصدیق اور تحویل دونوں نہیں کرتا۔ کوئی نشست دعوے دار یا اس کے [مادی کنٹرول کا سلسلہ](definitions/governance_architecture.md#defa-s48-material-control-line) میں نہیں ہو سکتی۔ غیر رسمی خلاف ورزی کے ریکارڈ پر بھی یہی لاگو ہے۔
+- **حدود:**
+  - **رسمی ادارے کی رکاوٹ نہیں:** آزاد انحصار کرنے والا ادارہ دستیاب ہو تو غیر رسمی گروہ سے ناقابل رسائی رسمی ادارے کی تصدیق مانگنا [گیارھواں باب §3.2 اہلیت کی رکاوٹیں اور اجازتیں](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) کی من مانی رکاوٹ ہے۔
+  - **خاموشی اب بھی طے شدہ ہے:** ان قواعد سے ریکارڈ کا وجود لازم نہیں۔ [§4.2 خاموشی طے شدہ ہے](#42-silence-is-the-default) کے تحت غیر رسمی کام صرف اس لیے درج نہیں ہوتا کہ درج ہو سکتا ہے، اور فرائض کی علیحدگی ریکارڈ مانگے جانے پر لاگو ہوتی ہے۔
 

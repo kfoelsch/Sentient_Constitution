@@ -9,7 +9,7 @@
 
 #### 7.1 职责分离
 
-本条将 [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) 用于地位记录。每份记录涉及四项职责，各为独立席位。
+本条将 [章 6 §3 四席宪法要求](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) 用于地位记录。每份记录涉及四项职责，各为独立席位。
 
 | 职责 | 含义 | [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) 下的席位 |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **录入与保管** | 依**第 6.4 节**编写版本、保管记录并公布质疑途径，属保管者行为。 | **记录席** |
 | **质疑** | 听取记录质疑并依**第 4.7 节**搁置、纠正或确认。 | **质疑席** |
 
-合并持有受以下限制（见 [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)）。
+合并持有受以下限制（见 [章 6 §7 按比例调整与合并承载](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)）。
 
 - **席位分离：**
   - **共享席位。** 同一部门不得在同一记录上兼任两席，除非机构已依 **CJS-3.125 §11**（*问责的分散与比例授权条款*）及 **CI-6.205 §2**（*职能分离与席位安排*）为该组合公布可审计、可质疑的合并持有保障。

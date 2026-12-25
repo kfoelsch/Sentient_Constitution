@@ -16,9 +16,9 @@
 - ต้นทาง: [§3](#3-the-three-questions) (*กรอบสามคำถาม*); [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*บันทึก การยืนยัน และการสืบจากนิยามถึงผล*).
 - หลักสี่ประการ ได้แก่ **การมีส่วนร่วม** และ **การกำกับ** (การโต้แย้งได้และช่องทางทักท้วง) เป้าหมายหลัก **ความรุ่งเรือง** และ **ความต่อเนื่อง** (บันทึกที่สืบได้แยกข้อพบการมีส่วนช่วยกับการละเมิดเพื่อวัดภายหลัง)
 - **ปลายทาง:**
-  - [§4.2](#42-silence-is-the-default) through [§4.7](#47-forum-boundary) (*กฎคำถาม 1*);
-  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) through [§8](#8-handling-a-standing-record) (*ชนิดเหตุการณ์ ข้อกำหนดบันทึก การเก็บรักษา และการจัดการ*);
-  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) through [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+  - [§4.2](#42-silence-is-the-default) ถึง [§4.7](#47-forum-boundary) (*กฎคำถาม 1*);
+  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) ถึง [§8](#8-handling-a-standing-record) (*ชนิดเหตุการณ์ ข้อกำหนดบันทึก การเก็บรักษา และการจัดการ*);
+  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) ถึง [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
   - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*คำถาม 3*).
 
 </details>

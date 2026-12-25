@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 परिवर्तन का श्रेययुक्त दर्जा
 
-Every change to a Standing Record leaves a trail on these terms:
+प्रस्थिति अभिलेख में हर बदलाव इन शर्तों के अनुसार निशान छोड़ता है।
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **हर बदलाव में क्या बताया जाता है:** हर उद्घाटन, सुधार, पूर्वव्यापी सुधार, समाप्ति, प्रतिस्थापन या अभिरक्षा हस्तांतरण स्वयं अभिलेख में बताता है।
+  - **कर्ता:** बदलाव किसने किया।
+  - **अधिकार का स्रोत:** किस प्रकाशित अधिकार के तहत।
+  - **साक्ष्य:** सत्यापन की कौन सी सामग्री पर। और
+  - **अनुरोधकर्ता:** किसके अनुरोध पर।
+- **हितधारकों के अनुरोध:** विषय, दावाकर्ता, चुनौतीकर्ता या उनकी नियंत्रण रेखा के कार्यालय के अनुरोध को दो चरणों में संभाला जाता है।
+  - **प्राप्ति पर दर्ज:** मिलते ही अनुरोध के रूप में दर्ज होता है, चाहे उस पर कार्रवाई हो या न हो।
+  - **केवल सत्यापन से कार्रवाई:** अभिलेख-खोलने वाला प्राधिकारी स्वयं सत्यापन करके ही कार्रवाई करता है।
+- **दर्ज करने से इनकार नहीं:** अभिरक्षक या प्राधिकारी अनुरोध अथवा उस पर कार्रवाई से इनकार को दर्ज करने से मना नहीं कर सकता।
 

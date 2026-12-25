@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 การลงรายการพร้อมระบุผู้ทำ
 
-Every change to a Standing Record leaves a trail on these terms:
+ทุกการเปลี่ยนแปลงบันทึกสถานะทิ้งร่องรอยตามเงื่อนไขต่อไปนี้
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **สิ่งที่ระบุทุกครั้ง:** การเปิด แก้ไข แก้ไขย้อนหลัง หมดอายุ แทนที่ หรือโอนการเก็บทุกครั้งต้องระบุในบันทึกสถานะเอง
+  - **ผู้ทำ:** ใครเปลี่ยนแปลง
+  - **แหล่งอำนาจ:** ตามอำนาจที่เผยแพร่ใด
+  - **หลักฐาน:** ใช้วัสดุตรวจสอบใด และ
+  - **ผู้ร้องขอ:** ตามคำขอของใคร
+- **คำขอจากผู้มีส่วนได้เสีย:** คำขอจากผู้ถูกบันทึก ผู้เรียกร้อง ผู้ทักท้วง หรือสำนักงานในสายควบคุมของเขา จัดการสองขั้นตอน
+  - **บันทึกเมื่อได้รับ:** ลงเป็นคำขอทันทีที่ได้รับ ไม่ว่าจะดำเนินการหรือไม่
+  - **ดำเนินการผ่านการตรวจสอบเท่านั้น:** ดำเนินการได้ผ่านการตรวจสอบของผู้มีอำนาจเปิดบันทึกเองเท่านั้น
+- **ห้ามปฏิเสธการบันทึก:** ทั้งผู้เก็บและผู้มีอำนาจห้ามปฏิเสธการบันทึกคำขอหรือการปฏิเสธดำเนินการ
 

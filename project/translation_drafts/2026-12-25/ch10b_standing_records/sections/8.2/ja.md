@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 実施者を明記した記入
 
-Every change to a Standing Record leaves a trail on these terms:
+地位記録の変更はすべて次の条件で履歴を残す。
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **変更ごとの記載事項。** 開設、訂正、遡及訂正、失効、差替え、保管移管のすべてについて、地位記録自体に次を記す。
+  - **実施者。** 誰が変更したか。
+  - **権限の出所。** どの公表権限に基づくか。
+  - **証拠。** どの検証資料に基づくか。また、
+  - **依頼者。** 誰の依頼か。
+- **利害関係者からの依頼。** 対象者、請求者、異議申立人またはその支配系統内の部局からの依頼は二段階で扱う。
+  - **受領時に記録。** 対応するか否かを問わず、受領した瞬間に依頼として記録する。
+  - **検証を経てのみ対応。** 記録開設権者自身の検証を通じてのみ対応する。
+- **記録の拒否禁止。** 保管者も権限者も依頼または対応拒否の記録を拒めない。
 

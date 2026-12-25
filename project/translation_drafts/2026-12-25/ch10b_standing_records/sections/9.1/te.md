@@ -10,7 +10,7 @@
 
 *సరళంగా చెప్పాలంటే చార్టర్ పక్షం వెలుపల ఎవరైనా పూర్తిగా ఏ తేదీన దాఖలైందో చెప్పగలిగితేనే వ్యవస్థ లేదా సంస్థ చార్టర్ ఉపయోగకరం. రిజిస్ట్రార్ లేఖకుడు, న్యాయనిర్ణేత కాదు. దాఖలాను స్వీకరించి అవసరమైనవి ఉన్నాయో చూసి రసీదు ఇచ్చి బహిరంగ రిజిస్టరు ఉంచుతాడు. అనుమతి ఇవ్వడు, విషయంపై తీర్పు చెప్పడు.*
 
-ఈ ఉపవిభాగం [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due), [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*సంస్థ ఏర్పాటు, వ్యాపార సృష్టి*) అమలు చేస్తుంది, వాటిని కుదించరాదు. రిజిస్ట్రార్ సాధారణ పరిపాలన చేస్తాడు, [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) దాన్ని న్యాయనిర్ణయం నుండి వేరు చేస్తుంది.
+ఈ ఉపవిభాగం [అధ్యాయం 5 §3.5 సిస్టమ్ చార్టర్ లేదా ఇన్‌స్టిట్యూషనల్ చార్టర్ గడువు ముగిసినప్పుడు](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due), [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*సంస్థ ఏర్పాటు, వ్యాపార సృష్టి*) అమలు చేస్తుంది, వాటిని కుదించరాదు. రిజిస్ట్రార్ సాధారణ పరిపాలన చేస్తాడు, [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) దాన్ని న్యాయనిర్ణయం నుండి వేరు చేస్తుంది.
 
 **రిజిస్ట్రార్ స్థానం:** ప్రతి రిజిస్ట్రార్ స్వీకరణ వర్గీకరణ సంస్థ (**CF-16.415 §4** (*స్వీకరణ వర్గీకరణ సంస్థ*)) లేదా సమాన వ్యవస్థకు పరిపాలనా విభాగం. అదే స్వాతంత్ర్యం, వివాద అంచనాలు వర్తిస్తాయి.
 
@@ -21,16 +21,16 @@
 
 **రిజిస్ట్రార్ పనులు:**
 - పాత్రల పటం, ఏర్పాటు తనిఖీ ప్రకటనతో వ్యవస్థ లేదా సంస్థ చార్టర్ స్వీకరించి సంచిక, తేదీ నమోదు చేస్తాడు. ప్రచురించాలని ఎంచుకున్న Class P నిర్వహణ పక్షంతో సహా ఎవరైనా దాఖలు చేయవచ్చు.
-- [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) లోని కనీస ప్రమాణాల ప్రకారం సంపూర్ణత మాత్రమే చూస్తాడు. అవసరమైన అంశాలన్నీ ఉండాలి, ప్రతి [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) పనిచేయాలి, దాఖలుచేసేవారు పాలనా అధికారం లేదా దాని తరఫున పనిచేసేవారు కావాలి.
+- [అధ్యాయం 5 §5 ఏ వ్యవస్థ మరియు సంస్థాగత చార్టర్లు తప్పనిసరిగా పేర్కొనాలి](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) లోని కనీస ప్రమాణాల ప్రకారం సంపూర్ణత మాత్రమే చూస్తాడు. అవసరమైన అంశాలన్నీ ఉండాలి, ప్రతి [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) పనిచేయాలి, దాఖలుచేసేవారు పాలనా అధికారం లేదా దాని తరఫున పనిచేసేవారు కావాలి.
 - పూర్తయిందా లేదా ఏవి లేవో తెలిపే తేదీతో రసీదు ఇస్తాడు.
 - దాఖలాలు, సంచికలు, సవరణలు, సమీక్ష తేదీల బహిరంగ రిజిస్టరు ఉంచుతాడు. రెండు రకాల రిజిస్ట్రార్లు ఒకే నమూనా వాడతారు.
-- [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) కింద అభ్యర్థనను, [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) కింద సరిహద్దు దాటిన విషయంపై అంతర్గత నివేదికను స్వీకరించి తీర్పు లేకుండా **CF-16.415 §4** (*స్వీకరణ వర్గీకరణ సంస్థ*) ప్రకారం పంపేందుకు ఆ సంస్థకు ఇస్తాడు.
+- [అధ్యాయం 5 §3.6 సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ లేకుంటే](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) కింద అభ్యర్థనను, [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) కింద సరిహద్దు దాటిన విషయంపై అంతర్గత నివేదికను స్వీకరించి తీర్పు లేకుండా **CF-16.415 §4** (*స్వీకరణ వర్గీకరణ సంస్థ*) ప్రకారం పంపేందుకు ఆ సంస్థకు ఇస్తాడు.
 
 **రిజిస్ట్రార్ చేయనివి:**
 - ఏర్పాటు లేదా నిర్వహణ అనుమతిని ఇవ్వడు, నిలిపివేయడు.
 - వర్గం, సంస్థ రేఖకు దిగువన ఉందా, దాఖలు ఏమి వాదిస్తుందనే వాటిపై తీర్పు చెప్పడు.
-- స్థితి రికార్డును ధ్రువీకరించడు, ఆమోదించడు. అది ప్రత్యేక బ్యాకప్ రికార్డు అధికారం పని ([§9.3 Backup Record Authority](#93-backup-record-authority)).
-- [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) లోని ఏర్పాటు తనిఖీని నిర్వహించడు, తీర్పు ఇవ్వడు.
+- స్థితి రికార్డును ధ్రువీకరించడు, ఆమోదించడు. అది ప్రత్యేక బ్యాకప్ రికార్డు అధికారం పని ([§9.3 బ్యాకప్ రికార్డు అధికారం](#93-backup-record-authority)).
+- [అధ్యాయం 5 §7 ఫార్మేషన్ చెక్: ఆఫీస్-హోల్డర్ స్టాండింగ్ మరియు అథెంటిసిటీ](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) లోని ఏర్పాటు తనిఖీని నిర్వహించడు, తీర్పు ఇవ్వడు.
 - రుసుము వసూలు చేయడు, అవసరమైన అంశం లేకపోవడం తప్ప ఇతర కారణంతో దాఖలును తిరస్కరించడు.
 
 **కాలం, ప్రత్యామ్నాయం:**

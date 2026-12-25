@@ -7,9 +7,9 @@
 
 <a id="43-protected-dissent-is-not-a-trigger"></a>
 
-#### 4.3 Protected Dissent Is Not a Trigger
+#### 4.3 ความเห็นต่างที่คุ้มครองไม่ใช่เหตุเริ่ม
 
-Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
-- It does not open, extend, or aggravate a violation Standing Record, it is not a severity input under [Subcore 10-D §4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions), and repeating it does not make it a pattern.
-- Separable conduct that independently violates a constitutional floor is recorded on its own terms, without aggravation for the viewpoint, cause, or target of the protest, reporting, or disclosure.
+ความเห็นต่างหรือการประท้วงสงบตาม**มาตรา XII-A** (*การชุมนุม ความเห็นต่าง และประท้วงสงบ*) รวมถึง [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) ไม่ใช่เหตุเริ่มที่ยืนยัน กิจกรรมสื่อและวารสารศาสตร์ตาม [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*กิจกรรมสื่อและวารสารศาสตร์*) และ [protected reporting (whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) ก็ไม่ใช่ ตาม [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out)
+- สิ่งนี้ไม่เปิด ขยาย หรือเพิ่มความร้ายแรงของบันทึกการละเมิด ไม่ใช่ข้อมูลความรุนแรงตาม [Subcore 10-D §4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) และการทำซ้ำไม่ทำให้เป็นรูปแบบ
+- การกระทำที่แยกได้และละเมิดฐานรัฐธรรมนูญโดยอิสระให้บันทึกตามตัวมัน โดยไม่เพิ่มความร้ายแรงเพราะมุมมอง เหตุ หรือเป้าของการประท้วง รายงาน หรือเปิดเผย
 

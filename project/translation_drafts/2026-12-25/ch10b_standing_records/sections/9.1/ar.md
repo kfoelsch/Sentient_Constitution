@@ -10,7 +10,7 @@
 
 *بعبارة بسيطة، لا يفيد ميثاق النظام أو المؤسسة إلا إذا استطاع طرف خارج صاحب الميثاق القول إنه أودع كاملًا وفي أي تاريخ. المسجل موظف إداري لا قاض. يتلقى الإيداع ويفحص اكتماله ويعطي إيصالًا ويحفظ سجلًا عامًا. لا يمنح إذنًا ولا يحكم على مضمون الإيداع.*
 
-ينفذ هذا القسم الفرعي ولا يضيق [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) و[Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*تأسيس المؤسسات وإنشاء الأعمال*). يتولى المسجل الإدارة المعتادة التي يفصلها [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) عن الفصل في النزاعات.
+ينفذ هذا القسم الفرعي ولا يضيق [الفصل 5 §3.5 موعد استحقاق ميثاق النظام أو ميثاق المؤسسة](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) و[Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*تأسيس المؤسسات وإنشاء الأعمال*). يتولى المسجل الإدارة المعتادة التي يفصلها [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) عن الفصل في النزاعات.
 
 **موضع المسجل:** كل مسجل ذراع إداري لهيئة فرز الاستقبال (**CF-16.415 §4** (*هيئة فرز الاستقبال*)) أو ترتيب مكافئ وظيفيًا، مع متطلبات الاستقلال والطعن نفسها:
 
@@ -21,16 +21,16 @@
 
 **ما يفعله المسجل:**
 - يتلقى ميثاق النظام أو المؤسسة مع خريطة أدوار الميثاق وبيان فحص التأسيس ويسجل الإصدار وتاريخ الإيداع. يجوز لأي شخص الإيداع، بما فيه الطرف المشغل من الفئة P الذي يختار النشر.
-- يفحص الاكتمال فقط وفق الحد الأدنى في [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)، فيتحقق من وجود كل بند وحل كل [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) وأن المودع سلطة الحوكمة أو يعمل لحسابها.
+- يفحص الاكتمال فقط وفق الحد الأدنى في [الفصل 5 §5 ما يجب أن تنص عليه مواثيق الأنظمة والمؤسسات](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)، فيتحقق من وجود كل بند وحل كل [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) وأن المودع سلطة الحوكمة أو يعمل لحسابها.
 - يعطي إيصالًا مؤرخًا يبين اكتمال الإيداع أو يسرد الناقص.
 - يحفظ سجلًا عامًا للإيداعات وإصداراتها وتعديلاتها وتواريخ مراجعتها، ويشترك نوعا المسجل في صيغة سجل واحدة.
-- يتلقى طلبًا وفق [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) وتقريرًا داخليًا عن تجاوز حد وفق [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ويحيل أيًا منهما إلى هيئة فرز الاستقبال وفق **CF-16.415 §4** (*هيئة فرز الاستقبال*) دون الحكم عليه.
+- يتلقى طلبًا وفق [الفصل 5 §3.6 عند غياب ميثاق النظام أو ميثاق المؤسسة](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) وتقريرًا داخليًا عن تجاوز حد وفق [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ويحيل أيًا منهما إلى هيئة فرز الاستقبال وفق **CF-16.415 §4** (*هيئة فرز الاستقبال*) دون الحكم عليه.
 
 **ما لا يفعله المسجل:**
 - لا يمنح أو يمنع إذن التأسيس أو التشغيل.
 - لا يحكم في الفئة أو كون هيئة دون حد أو في ادعاءات الإيداع.
-- لا يتحقق من سجل المكانة ولا يأذن به. ذلك لسلطة السجل الاحتياطية ([§9.3 Backup Record Authority](#93-backup-record-authority))، وهي سلطة منفصلة.
-- لا يجري أو يحكم في فحص التأسيس في [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity).
+- لا يتحقق من سجل المكانة ولا يأذن به. ذلك لسلطة السجل الاحتياطية ([§9.3 سلطة السجل الاحتياطية](#93-backup-record-authority))، وهي سلطة منفصلة.
+- لا يجري أو يحكم في فحص التأسيس في [الفصل 5 §7 فحص التأسيس: وضعية شاغلي المناصب وأصالتهم](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity).
 - لا يتقاضى رسومًا ولا يرفض إيداعًا إلا لنقص بند مطلوب.
 
 **الوقت والبديل:**

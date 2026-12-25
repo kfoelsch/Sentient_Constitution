@@ -7,7 +7,7 @@
 
 <a id="471-forum-case-record"></a>
 
-##### 4.7.1 Forum Case Record
+##### 4.7.1 포럼 사건 기록
 
-The forum's own file on an open dispute is the [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), defined in [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). It is **not** a Standing Record.
+열린 분쟁에 관한 포럼 자체 파일은 [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)에 정의된 [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record)이다. 이는 지위 기록이 **아니다**.
 

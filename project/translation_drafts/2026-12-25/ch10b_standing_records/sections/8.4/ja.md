@@ -7,21 +7,21 @@
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
-#### 8.4 Custody Is Not Delay, and Custody Is Not Ownership
+#### 8.4 保管は遅延でも所有でもない
 
-Who holds a Standing Record, and any dispute over it, is handled on these terms:
+地位記録の保管者とそれをめぐる争いは次の条件で扱う。
 
-- **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
-  - **A custody dispute:** a dispute over who holds the Standing Record;
-  - **A missing recorder:** a prior recorder who cannot be reached; or
-  - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
-  - how Question 2 measurement is calibrated;
-  - the Subcore 10-F effects on standing; or
-  - the subject of the Standing Record.
-- **Misuse is its own violation:** A custodian that does any of the following becomes the subject of a separate violation Standing Record under **section 5.2** (*Obstruction of Accountability*):
-  - applies an effect;
-  - hides the challenge path; or
-  - makes entry depend on the subject's cooperation.
+- **送付し、待たない。** 誰が記録を保管し処理すべきか不明なら、指定権限者または独立した権限者へ送る。問題の解決を先に待たない。
+- **引き延ばし禁止。** 次の三つを理由に、[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)と[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)の期限を超えて記録を開いたまま、閉じたまま、または未訂正にしてはならない。
+  - **保管争議。** 誰が記録を持つかの争い。
+  - **不在の記録者。** 連絡できない以前の記録者、または
+  - **未指定の席。** システム・機関憲章が指定しないため（[§7.7 システム・制度憲章が席を指定しない場合](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)）、またはどれも記録に及ばないため（[§7.8 システム・制度憲章が記録に及ばない場合の代替](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)）、記録開設権者、保管者、争議席が指定されていない。
+- **保管は所有ではない。** 記録を持つことで次の権限は得られない。
+  - 質問2の測定の調整方法、
+  - 地位に対する10-Fの効果、または
+  - 記録の対象者。
+- **濫用自体が違反である。** 次のいずれかを行う保管者は**5.2節**（*説明責任の妨害*）に基づく別の違反記録の対象となる。
+  - 効果を適用する、
+  - 異議経路を隠す、または
+  - 記入を対象者の協力に依存させる。
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2420
+# Archived doc_architecture move history: moves 2296–2421
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -299,3 +299,5 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 **Two thousand four hundred and nineteenth move (Refine Chapter Seven Spanish drafts, custodian, asked in session, 2026-12-25, translation drafts only).** Incorporated the final Spanish review of [information and accountability](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/6/es.md) and the [office directory](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/7.3/es.md). Updated draft hashes in the tracker. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and twentieth move (Simplify the home care example, custodian, asked in session, 2026-12-25, wording only).** Shortened the sentence about when the agency's work begins in the revised manifesto (`project/MANIFESTO_REVISED.md`). The adoption condition remains. No rule changed.
+
+**Two thousand four hundred and twenty-first move (Custodian sign-off on the revised manifesto, custodian, stated in session, 2026-12-25).** Recorded sign-off on the revised manifesto (`project/MANIFESTO_REVISED.md`) as of `96b447df6`. The sign-off tool now includes project manifestos in the supporting documents inventory. The original draft remains pending. No constitutional rule changed.

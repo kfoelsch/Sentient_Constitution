@@ -7,12 +7,12 @@
 
 <a id="45-verified-input-gate"></a>
 
-#### 4.5 Verified-Input Gate
+#### 4.5 検証済み入力の関門
 
-The gate works as follows:
+関門は次のように働く。
 
-- Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from the relevant **contribution Standing Records** or **violation Standing Records**.
-- Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply contribution nature or violation nature for standing by themselves.
-- A verified input is a **standing finding**: a verified contribution finding (Axis I) or a verified violation finding (Axis II).
-- Contribution and violation findings stay in separate Standing Records (see **section 4.1**).
+- 地位、信頼、役割、承認、承認資格に影響する決定は、該当する検証済みの**貢献地位記録**または**違反地位記録**の入力のみを使える。
+- 申立て、未裁定の主張、暫定振分けタグ、受付のみの叙述その他紛争段階の資料は、それ自体では地位に関する貢献または違反の性質を供給しない。
+- 検証済み入力は**地位認定**、すなわち検証済み貢献認定（軸I）または検証済み違反認定（軸II）である。
+- 貢献と違反の認定は別々の地位記録に保持する（**第4.1節**参照）。
 

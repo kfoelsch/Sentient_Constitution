@@ -31,7 +31,7 @@
   - 认证结果仅作为核实输入，经 [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) 及其机构对应规定 [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) 的关口进入。
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) 的四席规则在**第 7 节**适用于地位记录。
 
-**范围：** 本文件从 [§3 The Three Questions](#3-the-three-questions) 至 [§8 Handling a Standing Record](#8-handling-a-standing-record)，涵盖以下事项。
+**范围：** 本文件从 [§3 三个问题](#3-the-three-questions) 至 [§8 地位记录的处理](#8-handling-a-standing-record)，涵盖以下事项。
 
 - **问题与事件类型：**
   - 三个问题（**第 3 节**）；

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సూచన మార్గం</span></strong></summary>
 
-- ఎగువ సంబంధాలు: **Article XXVIII** (*స్థితి మరియు భాగస్వామ్య స్థితి*).
+- - ఎగువ సూచన: **Article XXVIII** (*స్థితి, భాగస్వామ్య స్థితి*).
 - కలిపి చదవండి: [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*న్యాయ లక్ష్యం, పరిధి*).
 
 </details>

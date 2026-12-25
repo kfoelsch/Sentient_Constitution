@@ -10,5 +10,5 @@
 
 *กล่าวโดยง่าย หน่วยงานสี่แห่งนอกฝ่ายตามกฎบัตรรักษาความซื่อตรงของการยื่นและบันทึกสถานะ นายทะเบียนรับกฎบัตรระบบ กฎบัตรสถาบัน และผลตรวจสอบพร้อมออกใบรับลงวันที่ ผู้มีอำนาจบันทึกสำรองตรวจสอบเมื่อสำนักงานของฝ่ายนั้นทำไม่ได้ และผู้เก็บบันทึกสำรองเก็บบันทึก ทั้งหมดไม่ใช่ด่านอนุญาตให้จัดตั้งหรือดำเนินงาน*
 
-ผู้รับหลักทุกแห่งจัดหน่วยงานเหล่านี้ ซึ่งดำเนินการตาม [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) และ [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority)
+ผู้รับหลักทุกแห่งจัดหน่วยงานเหล่านี้ ซึ่งดำเนินการตาม [บท 5 §6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) และ [§7 การเก็บบันทึกและอำนาจเปิด](#7-record-custody-and-opening-authority)
 

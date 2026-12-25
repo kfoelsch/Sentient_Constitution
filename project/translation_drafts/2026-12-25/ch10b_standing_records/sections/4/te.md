@@ -16,9 +16,9 @@
 - ఎగువ సంబంధాలు: [§3](#3-the-three-questions) (*మూడు ప్రశ్నల చట్రం*); [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*రికార్డు, ధ్రువీకరణ, నిర్వచనాల నుండి ఫలితాలకు గుర్తించగలగడం*).
 - చతుష్టయంలో **భాగస్వామ్యం**, **పర్యవేక్షణ** (సవాలు చేయగలగడం, సవాలు మార్గాలు). ప్రధాన లక్ష్యాలు **సమృద్ధి**, **కొనసాగింపు** (తరువాత కొలత కోసం గుర్తించగల రికార్డులు సహకార, ఉల్లంఘన నిర్ధారణలను వేరుగా కాపాడతాయి).
 - **దిగువ సంబంధాలు:**
-  - [§4.2](#42-silence-is-the-default) through [§4.7](#47-forum-boundary) (*ప్రశ్న 1 నియమాలు*);
-  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) through [§8](#8-handling-a-standing-record) (*సంఘటన రకాలు, రికార్డు అవసరాలు, భద్రత, నిర్వహణ*);
-  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) through [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+  - [§4.2](#42-silence-is-the-default) నుండి [§4.7](#47-forum-boundary) (*ప్రశ్న 1 నియమాలు*);
+  - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) నుండి [§8](#8-handling-a-standing-record) (*సంఘటన రకాలు, రికార్డు అవసరాలు, భద్రత, నిర్వహణ*);
+  - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) నుండి [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
   - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*ప్రశ్న 3*).
 
 </details>

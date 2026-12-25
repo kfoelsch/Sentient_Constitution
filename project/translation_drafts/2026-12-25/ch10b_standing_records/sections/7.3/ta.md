@@ -7,11 +7,11 @@
 
 <a id="73-record-custodian"></a>
 
-#### 7.3 Record Custodian
+#### 7.3 பதிவுக் காப்பாளர்
 
-Every Standing Record has a named [**record custodian**](definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
+ஒவ்வொரு நிலைப் பதிவுக்கும் பெயரிடப்பட்ட [**பதிவுக் காப்பாளர்**](definitions/governance_architecture.md#defa-s36-record-custodian) உண்டு. அவர் பதிவைப் பேணி, **பகுதி 6.4** இன் பதிப்பைக் கட்டுப்படுத்தி, **பகுதி 6.1** இன் சவால் வழியை வெளியிட்டு, தொடர்ச்சிக்குப் பொறுப்பேற்கிறார். இது திறப்பு அதிகாரத்திலிருந்து தனி இடம் ([§7.1 கடமைகளின் பிரிப்பு](#71-separation-of-duties)).
 
-- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-- **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat). The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
-- **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
+- **பாதுகாப்பு துண்டிக்கப்படக்கூடாது:** காவலர் கலைக்கப்பட்டால், முரண்பாடு ஏற்பட்டால் அல்லது மாற்றப்பட்டால் [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) இன் கீழ் முழுத் தணிக்கைத் தடத்துடன் சாசனம் அல்லது மாற்று நியமனம் பெயரிட்ட வாரிசிடம், பெயரில்லாவிட்டால் மாற்றுப் பதிவுக் காவலரிடம் ([§9.4 மாற்றுப் பதிவுக் காப்பாளர்](#94-backup-record-custodian)) பாதுகாப்பு செல்கிறது.
+- **மாற்றுக் காவலர் செயல்பட முடியாவிட்டால்:** **பகுதி 4.7** இன் மேற்பார்வை மன்றம் பதிவைப் பேணும் அல்லது [§7.10 நிலைப் பதிவின் இடத்தை யார் வகிக்கலாம்](#710-who-may-hold-a-standing-record-seat) சோதனைகளில் தேர்ந்த காவலரை நியமிக்கும். பொருள், உரிமைகோருபவர் அல்லது சவால் செய்பவர் உடனே மன்றத்திற்கு எடுத்துச் செல்லலாம். பதிவைப் பேணும் அல்லது காவலரை நியமிக்கும் மன்றம் அதன் சவாலைக் கேட்காது.
+- **ஒரு நிலைத்தடப் பதிவா அல்லது முழுக் களஞ்சியமா:** ஒரே நிலைத்தடப் பதிவு மட்டும் முரண்பாட்டில் இருந்தால், அந்தப் பதிவு மட்டுமே மாற்றப்படும் (கீழே *ஒரே நிலைத்தடப் பதிவில் முரண்பட்ட காப்பாளர்* என்பதைப் பார்க்கவும்); காப்பாளர் பதவியை முடித்தாலோ தொடர இயலாவிட்டாலோ, அவர் காத்த அனைத்து பதிவுகளும் அவற்றின் தடத்துடன் மாற்றப்படும்.
 

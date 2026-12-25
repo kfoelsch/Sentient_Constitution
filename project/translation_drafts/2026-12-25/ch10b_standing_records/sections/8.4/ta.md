@@ -7,21 +7,21 @@
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
-#### 8.4 Custody Is Not Delay, and Custody Is Not Ownership
+#### 8.4 காப்பு என்பது தாமதமோ உரிமையோ அல்ல
 
-Who holds a Standing Record, and any dispute over it, is handled on these terms:
+பதிவை யார் காப்பது, அதுகுறித்த பிணக்கு ஆகியவை இந்நிபந்தனைகளின்படி கையாளப்படுகின்றன
 
-- **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
-  - **A custody dispute:** a dispute over who holds the Standing Record;
-  - **A missing recorder:** a prior recorder who cannot be reached; or
-  - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
-  - how Question 2 measurement is calibrated;
-  - the Subcore 10-F effects on standing; or
-  - the subject of the Standing Record.
-- **Misuse is its own violation:** A custodian that does any of the following becomes the subject of a separate violation Standing Record under **section 5.2** (*Obstruction of Accountability*):
-  - applies an effect;
-  - hides the challenge path; or
-  - makes entry depend on the subject's cooperation.
+- **காத்திருக்காமல் அனுப்பிவை:** யார் பதிவைக் காக்க வேண்டும் அல்லது நடவடிக்கை எடுக்க வேண்டும் என்பது தெளிவில்லாவிட்டால், பெயரிடப்பட்ட அதிகாரத்திற்கோ சுயாதீன அதிகாரத்திற்கோ விவகாரத்தை அனுப்பிவை. கேள்வி முதலில் தீரும் வரை காத்திருக்காதே.
+- **தாமதிக்கக்கூடாது:** [பதினேழாம் அத்தியாயம் §5 காலமான தீர்வு, முக்கியத்துவ நிலைகள், தாமதத் தடுப்பு ஒழுங்கு](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) மற்றும் [உறுப்புரை XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*காலத்தே தீர்வும் தாமதத் தடைக் குறைந்தபட்சமும்*) காலவரம்புகளுக்கு அப்பால் பதிவைத் திறந்தோ மூடியோ திருத்தாமலோ வைத்திருக்க இம்மூன்றையும் பயன்படுத்தக்கூடாது
+  - **காவல் சர்ச்சை:** பதிவை யார் காப்பது என்ற சர்ச்சை;
+  - **பதிவாளர் இல்லை:** அணுக முடியாத முந்தைய பதிவாளர்; அல்லது
+  - **பெயரிடப்படாத இருக்கை:** பதிவு-திறப்பு அதிகாரம், பதிவுக் காப்பாளர் அல்லது சவால் இருக்கை பெயரிடப்படவில்லை; அமைப்பு சாசனம் அல்லது நிறுவன சாசனம் அதை பெயரிடாமல் விட்டிருக்கலாம் ([§7.7 அமைப்பு சாசனம் அல்லது நிறுவன சாசனம் ஒரு இருக்கையைப் பெயரிடாமல் விடும்போது](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)), அல்லது எந்தச் சாசனமும் பதிவை அடையாமல் இருக்கலாம் ([§7.8 எந்த அமைப்பு சாசனமும் நிறுவன சாசனமும் நிலைத்தடப் பதிவை அடையாதபோதான மாற்று விதி](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
+- **காப்பது உரிமையல்ல:** நிலைத்தடப் பதிவைக் காப்பதால் பின்வருவனவற்றின் மீது அதிகாரம் கிடைக்காது:
+  - கேள்வி 2 அளவீடு எவ்வாறு கிலுவைப்படுத்தப்படுகிறது;
+  - அத்தியாயம் பதின்மூன்றின் நிலைத்தட விளைவுகள்; அல்லது
+  - நிலைத்தடப் பதிவின் பொருள்.
+- **தவறான பயன்பாடே தனி மீறல்:** பின்வருவனவற்றைச் செய்யும் காப்பாளர் **பிரிவு 5.2** (*பொறுப்புக்கூறல் தடை*) கீழ் தனி மீறல் பதிவின் பொருளாவார்
+  - விளைவைப் பயன்படுத்துதல்;
+  - சவால் வழியை மறைத்தல்; அல்லது
+  - பொருளின் ஒத்துழைப்பை உள்ளீட்டுக்கான நிபந்தனையாக்குதல்.
 

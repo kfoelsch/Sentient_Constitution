@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 अभिलेखकों के कथन इनपुट हैं
 
-What a prior recorder says after the fact is weighed on these terms:
+पूर्व अभिलेखक के बाद के कथन को इन शर्तों पर तौला जाता है।
 
-**Who speaks and who decides:**
+**कौन बोलता है और कौन तय करता है:**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **पूर्व अभिलेखक गवाह है:** जिस सेंटिएंट या कार्यालय ने प्रस्थिति अभिलेख खोला, सत्यापित किया या पहले रखा, उसका बाद का कथन किसी दावाकृत योगदान, कथित चूक या विवाद का समर्थन या खंडन करता हो तो वह **खंड 6.1** के तहत सत्यापन सामग्री के रूप में दर्ज होता है और अन्य इनपुट की तरह सत्यापित इनपुट की शर्त पूरी करता है। पूर्व अभिलेखक गवाह है, निर्णायक नहीं।
+- **समर्थन, खंडन, सहमति:** पूर्व अभिलेखक का समर्थन अपने आप योगदान सत्यापित नहीं करता, उसका खंडन उसे असत्य सिद्ध नहीं करता और विषय या चुनौतीकर्ता से उसकी सहमति अकेले कुछ तय नहीं करती।
+- **उपलब्धता:** पूर्व अभिलेखक की उपलब्धता या अनुपलब्धता अभिलेख को न रोकती है न पूरा करती है। उससे संपर्क न हो सके तो अभिलेख यह बताता है और शेष सत्यापित सामग्री पर आगे बढ़ता है।
+- **वजन कौन तय करता है:** अभिलेखक के कथन का कितना वजन है, यह उपखंड 3-A से 3-C के तहत सत्यापन सीट का प्रश्न है, अभिरक्षा का नहीं।
 
-**How a statement is weighed:**
+**कथन कैसे तौला जाता है:**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **सद्भाव और सटीकता:** विपरीत संकेत न हो तो सत्यापन प्राधिकारी कथन को [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) में दिया मानकर पढ़ता है, पर सद्भाव स्पष्टवादिता से संबंधित है, सटीकता से नहीं। सटीकता [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) के तहत पुष्टिकरण से स्थापित होती है।
+- **पुष्ट कथन:** समकालीन लॉग, पुराने संस्करणों, लेखापरीक्षाओं या स्वतंत्र सत्यापन से मेल खाने वाले कथन को उन सामग्रियों का वजन मिलता है।
+- **अकेले कथन:** अकेला कथन एक अभिप्रमाणन है और अपने आप प्रमाण का भार नहीं उठाता। दावाकर्ता, विषय, चुनौतीकर्ता या उनकी नियंत्रण रेखा के कार्यालय का कथन इस प्रयोजन के लिए स्व-अभिप्रमाणन है।
+- **चूक समझाने वाले कथन:** कथन यदि बताता है कि प्रस्थिति अभिलेख वैसा *क्यों* छोड़ा गया था, जैसे पूर्व अभिलेखक कहे कि वस्तु सत्यापित न होने से छोड़ी गई, तो वह उस समय की अभिलेख स्थिति और असत्यापित सामग्री का साक्ष्य है। छोड़ा गया तथ्य बाद में सत्यापित हुआ या नहीं, इसका उत्तर सत्यापन सीट वर्तमान सामग्री पर देती है।
 

@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 பொறுப்பிடப்பட்ட பதிவு
 
-Every change to a Standing Record leaves a trail on these terms:
+நிலைப் பதிவின் ஒவ்வொரு மாற்றமும் இந்நிபந்தனைகளின்படி தடத்தை விட்டுச் செல்கிறது
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **ஒவ்வொரு மாற்றமும் பெயரிடுவது:** ஒவ்வொரு திறப்பு, திருத்தம், பின்னோக்கித் திருத்தம், காலாவதி, மாற்றீடு அல்லது காப்பு மாற்றமும் பதிவிலேயே குறிப்பிடுவது
+  - **செய்தவர்:** மாற்றத்தைச் செய்தவர் யார்;
+  - **அதிகாரத்தின் மூலம்:** எந்த வெளியிடப்பட்ட அதிகாரத்தின் கீழ்;
+  - **சான்று:** எந்தச் சரிபார்ப்புப் பொருட்களின் அடிப்படையில்; மற்றும்
+  - **கோருநர்:** யாருடைய கோரிக்கையில்.
+- **நலனுடைய தரப்பின் கோரிக்கை:** பொருள், உரிமைகோருபவர், முறையீட்டாளர் அல்லது அவர்களின் கட்டுப்பாட்டுச் சங்கிலியிலுள்ள அலுவலகத்தின் கோரிக்கை இரு படிகளில் கையாளப்படுகிறது
+  - **பெற்றதும் பதிவு:** நடவடிக்கை எடுக்கப்பட்டதா இல்லையா என்பதைப் பொருட்படுத்தாமல், பெற்ற கணமே கோரிக்கையாகப் பதிவுசெய்யப்படும்; மற்றும்
+  - **சரிபார்ப்பின் வழியே மட்டுமே நடவடிக்கை:** பதிவு-திறப்பு அதிகாரத்தின் சொந்தச் சரிபார்ப்பின் வழியாக மட்டுமே நடவடிக்கை எடுக்கப்படும்.
+- **பதிய மறுக்கக்கூடாது:** கோரிக்கையையோ அதன் மீது நடவடிக்கை எடுக்க மறுத்ததையோ பதிவுசெய்ய காப்பாளரோ அதிகாரமோ மறுக்கக்கூடாது.
 

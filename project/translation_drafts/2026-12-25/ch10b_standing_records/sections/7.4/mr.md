@@ -7,19 +7,19 @@
 
 <a id="74-no-self-custody"></a>
 
-#### 7.4 No Self-Custody
+#### 7.4 स्वतःकडे अभिरक्षण नाही
 
-The following may not act as record-opening authority or record custodian for a Standing Record:
+पुढील व्यक्ती किंवा कार्यालये प्रस्थिति अभिलेखासाठी अभिलेख-उघडण्याचा प्राधिकारी किंवा अभिलेख अभिरक्षक म्हणून काम करू शकत नाहीत:
 
-- the Standing Record's subject;
-- a party claiming the contribution or alleging the violation the Standing Record concerns; and
-- any office in the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) that materially controls, or is materially controlled by, those parties.
+- प्रस्थिति अभिलेखाचा विषय;
+- अभिलेखाशी संबंधित योगदानाचा दावा करणारा पक्ष किंवा उल्लंघनाचा आरोप करणारा पक्ष; आणि
+- त्या पक्षांवर भौतिक नियंत्रण ठेवणारी किंवा त्यांच्या भौतिक नियंत्रणाखाली असणारी [भौतिक नियंत्रण साखळी](definitions/governance_architecture.md#defa-s48-material-control-line) मधील कोणतेही कार्यालय.
 
-Beyond that exclusion:
+या अपवादांव्यतिरिक्त:
 
-- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
-  - **Independent verification:** Where the ordinary record-opening authority is itself the subject or sits in that line, the Standing Record routes to independent verification: a forum under **section 4.7**, the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), or a pre-designated backup body with published authority, whichever the System Charter, Institutional Charter, or backup designation names first.
-- **Defaults:** Where none is named, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) is the default record-opening authority and the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)) is the default custodian.
-- **No named route:** Absence of any such named route is a gap the steward must name in the log, not a reason to enter the Standing Record themselves.
-- **Two rules together:** This rule excludes parties by their interest in the Standing Record; [§7.1 Separation of Duties](#71-separation-of-duties) separates seats by function. Both apply, and the narrower answer controls.
+- **विषयातील पालक:** नोंदीच्या विषयाचा भाग असलेला पालक (संबंधित पक्ष, सनद व्याप्ती किंवा प्रणालीमध्ये काम करणारा) आणि निर्णायक प्रणाली पालकत्व किंवा महत्त्वाचा परिचालन अधिकार वापरणारा, [दुसरे प्रकरण §16.5 प्रतिकाराचे कर्तव्य](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) व [CS-20.305 §10 तपासण्याजोगी श्रेय-निर्धार्य कृती](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) अंतर्गत सर्व कर्तव्ये राखतो. तो नियंत्रणातील काम थांबवतो, पुन्हा उभारता येईल असे संच नोंदवतो, पुरावे जतन करतो, सूचना देतो व पुढे पाठवतो. यांपैकी कोणतीही कृती तथ्यांचे सत्यापन किंवा नोंद करणे नाही.
+  - **स्वतंत्र सत्यापन:** सामान्य नोंद उघडण्याचा अधिकारी स्वतः विषय असल्यास किंवा त्या साखळीत असल्यास स्वतंत्र सत्यापनासाठी नोंद पाठवली जाते. **विभाग 4.7** अंतर्गत मंच, [उपप्रकरण 6-A §9 स्वतःची चौकशी निषिद्ध](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) अंतर्गत स्वतंत्र तपास सेवा किंवा प्रकाशित अधिकार असलेली पूर्वनियुक्त पर्यायी संस्था यांपैकी प्रणाली सनद, संस्था सनद किंवा पर्यायी नियुक्ती ज्याला प्रथम नाव देते तो मार्ग लागू होतो.
+- **पूर्वनिर्धारित पर्याय:** कोणी नामनिर्दिष्ट नसल्यास पर्यायी नोंद प्राधिकरण ([§9.3 पर्यायी नोंद प्राधिकरण](#93-backup-record-authority)) नोंद उघडण्याचे पूर्वनिर्धारित प्राधिकरण आणि पर्यायी नोंदपाल ([§9.4 पर्यायी नोंदपाल](#94-backup-record-custodian)) पूर्वनिर्धारित नोंदपाल असतो.
+- **नामित मार्ग नसल्यास:** असा नामित मार्ग नसणे ही व्यवस्थापकाने नोंदीत नमूद करायची त्रुटी आहे; स्वतःच प्रस्थिति अभिलेख नोंदवण्याचे कारण नाही.
+- **दोन्ही नियम एकत्र:** हा नियम प्रस्थिति अभिलेखातील हितसंबंधामुळे पक्षांना वगळतो; [§7.1 कर्तव्यांचे पृथक्करण](#71-separation-of-duties) कार्यानुसार आसने वेगळी करतो. दोन्ही लागू होतात आणि अधिक मर्यादित उत्तर निर्णायक ठरते.
 

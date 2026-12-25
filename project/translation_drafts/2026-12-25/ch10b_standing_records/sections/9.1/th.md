@@ -10,7 +10,7 @@
 
 *กล่าวโดยง่าย กฎบัตรระบบหรือสถาบันมีประโยชน์เมื่อคนนอกฝ่ายตามกฎบัตรยืนยันได้ว่ายื่นครบและวันใด นายทะเบียนเป็นเจ้าหน้าที่ธุรการ ไม่ใช่ผู้ตัดสิน รับเรื่อง ตรวจความครบถ้วน ออกใบรับ และเก็บทะเบียนสาธารณะ ไม่ให้อนุญาตหรือตัดสินเนื้อหา*
 
-อนุบทนี้ดำเนินการตาม [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) และ [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*การจัดตั้งสถาบันและธุรกิจ*) และต้องไม่จำกัด นายทะเบียนทำงานธุรการตามปกติซึ่ง [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) แยกจากการวินิจฉัย
+อนุบทนี้ดำเนินการตาม [บท 5 §3.5 เมื่อครบกำหนดกฎบัตรระบบหรือกฎบัตรสถาบัน](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) และ [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*การจัดตั้งสถาบันและธุรกิจ*) และต้องไม่จำกัด นายทะเบียนทำงานธุรการตามปกติซึ่ง [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) แยกจากการวินิจฉัย
 
 **ตำแหน่งนายทะเบียน:** นายทะเบียนแต่ละแห่งเป็นแขนธุรการของหน่วยคัดกรองรับเรื่อง (**CF-16.415 §4** (*หน่วยคัดกรองรับเรื่อง*)) หรือการจัดที่เทียบเท่า โดยมีความเป็นอิสระและการรับข้อโต้แย้งเช่นเดียวกัน
 
@@ -21,16 +21,16 @@
 
 **หน้าที่นายทะเบียน:**
 - รับกฎบัตรระบบหรือสถาบันพร้อมแผนที่บทบาทและคำแถลงตรวจการจัดตั้ง บันทึกรุ่นและวันที่ยื่น ทุกคนยื่นได้ รวมฝ่ายดำเนินงาน Class P ที่เลือกเผยแพร่
-- ตรวจเฉพาะความครบถ้วนตามขั้นต่ำใน [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) ว่ามีทุกรายการ [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ทุกจุดเข้าถึงได้ และผู้ยื่นเป็นผู้มีอำนาจปกครองหรือทำแทน
+- ตรวจเฉพาะความครบถ้วนตามขั้นต่ำใน [บท 5 §5 ระบบและกฎบัตรสถาบันใดที่ต้องระบุ](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) ว่ามีทุกรายการ [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ทุกจุดเข้าถึงได้ และผู้ยื่นเป็นผู้มีอำนาจปกครองหรือทำแทน
 - ออกใบรับลงวันที่ว่าครบหรือขาดอะไร
 - เก็บทะเบียนสาธารณะของการยื่น รุ่น การแก้ไข และวันทบทวน นายทะเบียนทั้งสองชนิดใช้รูปแบบเดียวกัน
-- รับคำขอตาม [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) และรายงานคนในเรื่องข้ามเส้นตาม [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) แล้วส่งทั้งสองไปหน่วยคัดกรองตาม **CF-16.415 §4** (*หน่วยคัดกรองรับเรื่อง*) โดยไม่ตัดสิน
+- รับคำขอตาม [บท 5 §3.6 หากไม่มีกฎบัตรระบบหรือกฎบัตรสถาบัน](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) และรายงานคนในเรื่องข้ามเส้นตาม [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) แล้วส่งทั้งสองไปหน่วยคัดกรองตาม **CF-16.415 §4** (*หน่วยคัดกรองรับเรื่อง*) โดยไม่ตัดสิน
 
 **สิ่งที่นายทะเบียนไม่ทำ:**
 - ไม่ให้หรือระงับอนุญาตจัดตั้งหรือดำเนินงาน
 - ไม่ตัดสินชั้น การอยู่ใต้เส้น หรือข้ออ้างที่ยื่น
-- ไม่ตรวจสอบหรืออนุมัติบันทึกสถานะ เป็นหน้าที่ผู้มีอำนาจบันทึกสำรองที่แยกต่างหาก ([§9.3 Backup Record Authority](#93-backup-record-authority))
-- ไม่ดำเนินหรือวินิจฉัยการตรวจจัดตั้งใน [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
+- ไม่ตรวจสอบหรืออนุมัติบันทึกสถานะ เป็นหน้าที่ผู้มีอำนาจบันทึกสำรองที่แยกต่างหาก ([§9.3 ผู้มีอำนาจบันทึกสำรอง](#93-backup-record-authority))
+- ไม่ดำเนินหรือวินิจฉัยการตรวจจัดตั้งใน [บท 5 §7 การตรวจสอบการก่อตัว: การยืนหยัดของผู้ถือครองสำนักงานและความถูกต้อง](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 - ไม่เก็บค่าธรรมเนียมและไม่ปฏิเสธการยื่นเว้นแต่ขาดรายการจำเป็น
 
 **เวลาและทางสำรอง:**

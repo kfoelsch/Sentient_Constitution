@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 రికార్డర్ల ప్రకటనలు ఇన్‌పుట్‌లు
 
-What a prior recorder says after the fact is weighed on these terms:
+మునుపటి రికార్డర్ ఆ తర్వాత చెప్పిన మాటను ఈ నిబంధనలపై తూచాలి.
 
-**Who speaks and who decides:**
+**ఎవరు చెబుతారు, ఎవరు నిర్ణయిస్తారు**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **మునుపటి రికార్డర్ సాక్షి.** స్థితి రికార్డును తెరిచిన, ధ్రువీకరించిన లేదా గతంలో ఉంచిన వ్యక్తి లేదా కార్యాలయం ఆ తర్వాత చేసిన ప్రకటన ఒక వాదిత సహకారం, ఆరోపిత లోపం లేదా వివాదాన్ని సమర్థించినా ఖండించినా **విభాగం 6.1** కింద ధ్రువీకరణ సామగ్రిగా రికార్డులో చేరి ఇతర ఇన్‌పుట్‌ల మాదిరిగానే ధ్రువీకృత ఇన్‌పుట్ ప్రమాణాన్ని దాటాలి. మునుపటి రికార్డర్ సాక్షి, న్యాయనిర్ణేత కాదు.
+- **సమర్థన, ఖండన, ఏకీభావం:** మునుపటి రికార్డర్ సమర్థన ఒక్కటే సహకారాన్ని ధ్రువీకరించదు, ఖండన ఒక్కటే అది లేదని నిరూపించదు, విషయం లేదా సవాలుదారుతో ఏకీభావం స్వతంత్రంగా ఏదీ తేల్చదు.
+- **అందుబాటు:** మునుపటి రికార్డర్ అందుబాటులో ఉండటం లేదా లేకపోవడం రికార్డును నిలిపివేయదు లేదా పూర్తి చేయదు. సంప్రదించలేకపోతే రికార్డు ఆ విషయాన్ని తెలిపి మిగిలిన ధ్రువీకృత సామగ్రితో కొనసాగుతుంది.
+- **బరువును నిర్ణయించేవారు:** రికార్డర్ ప్రకటనకు ఎంత బరువు ఇవ్వాలో ఉపవిభాగాలు 3-A నుండి 3-C ప్రకారం ధ్రువీకరణ స్థానమే నిర్ణయిస్తుంది, సంరక్షణ కాదు.
 
-**How a statement is weighed:**
+**ప్రకటనను ఎలా తూచాలి**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **సద్భావం, ఖచ్చితత్వం:** వ్యతిరేక సూచన లేకుంటే ధ్రువీకరణ అధికారం ప్రకటనను [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)తో ఇచ్చినదిగా చదువుతుంది. సద్భావం నిజాయితీగా చెప్పడానికి సంబంధించినది, ఖచ్చితత్వం [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) కింద ఆధారాలతో స్థిరపడుతుంది.
+- **ఆధారాలతో సరిపోలే ప్రకటనలు:** సమకాలీన లాగ్‌లు, పూర్వ సంచికలు, ఆడిట్‌లు లేదా స్వతంత్ర ధ్రువీకరణతో సరిపోలే ప్రకటనకు ఆ సామగ్రి బరువు ఉంటుంది.
+- **ఒంటరి ప్రకటనలు:** ఒంటరి ప్రకటన ఒక సాక్ష్య ప్రకటన, అది ఒక్కటే నిరూపణ భారాన్ని మోయదు. హక్కు కోరేవారు, విషయం, సవాలుదారు లేదా వారి నియంత్రణ వరుసలోని కార్యాలయం చెప్పేది ఈ ప్రయోజనానికి స్వీయ సాక్ష్యం.
+- **లోపాన్ని వివరించే ప్రకటనలు:** రికార్డు అలాగే *ఎందుకు* ఉంచారో వివరించే ప్రకటన, ఉదాహరణకు ధ్రువీకరించకపోవడం వల్ల అంశం వదిలేశామని చెప్పడం, అప్పటి రికార్డు స్థితికి, అప్పట్లో ధ్రువీకరించని అంశాలకు సాక్ష్యం. వదిలిన వాస్తవం ఆ తర్వాత ధ్రువీకరించబడిందా అనేది ప్రస్తుత సామగ్రిపై ధ్రువీకరణ స్థానమే నిర్ణయిస్తుంది.
 

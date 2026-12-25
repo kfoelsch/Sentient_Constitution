@@ -7,21 +7,21 @@
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
-#### 8.4 Custody Is Not Delay, and Custody Is Not Ownership
+#### 8.4 अभिरक्षा विलंब या स्वामित्व नहीं है
 
-Who holds a Standing Record, and any dispute over it, is handled on these terms:
+प्रस्थिति अभिलेख कौन रखता है और उससे जुड़ा विवाद इन शर्तों पर संभाले जाते हैं।
 
-- **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
-  - **A custody dispute:** a dispute over who holds the Standing Record;
-  - **A missing recorder:** a prior recorder who cannot be reached; or
-  - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
-  - how Question 2 measurement is calibrated;
-  - the Subcore 10-F effects on standing; or
-  - the subject of the Standing Record.
-- **Misuse is its own violation:** A custodian that does any of the following becomes the subject of a separate violation Standing Record under **section 5.2** (*Obstruction of Accountability*):
-  - applies an effect;
-  - hides the challenge path; or
-  - makes entry depend on the subject's cooperation.
+- **आगे भेजें, प्रतीक्षा न करें:** अभिलेख किसे रखना या उस पर काम करना चाहिए यह अस्पष्ट हो तो मामला नामित या स्वतंत्र प्राधिकारी को भेजें। प्रश्न सुलझने तक न रुकें।
+- **विलंब नहीं:** इन तीन में से किसी से भी अभिलेख को [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) और [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) की समय-सीमाओं से अधिक खुला, बंद या असुधारित नहीं रखा जा सकता।
+  - **अभिरक्षा विवाद:** अभिलेख किसके पास रहे, इस पर विवाद।
+  - **अनुपलब्ध अभिलेखक:** ऐसा पूर्व अभिलेखक जिससे संपर्क न हो सके, या
+  - **अनामित सीट:** अभिलेख का खोलने वाला प्राधिकारी, अभिरक्षक या विवाद सीट नामित नहीं है, क्योंकि सिस्टम या संस्थागत चार्टर उसे अनामित छोड़ता है ([§7.7 जब प्रणाली या संस्थागत चार्टर कोई सीट अनाम छोड़े](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) या कोई अभिलेख तक नहीं पहुँचता ([§7.8 कोई प्रणाली या संस्थागत चार्टर लागू न होने पर वैकल्पिक मार्ग](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record))।
+- **रखना स्वामित्व नहीं है:** अभिलेख रखने से इन पर अधिकार नहीं मिलता।
+  - प्रश्न 2 का मापन कैसे समायोजित हो,
+  - प्रस्थिति पर उपखंड 10-F के प्रभाव, या
+  - अभिलेख का विषय।
+- **दुरुपयोग स्वयं उल्लंघन है:** इनमें से कोई काम करने वाला अभिरक्षक **खंड 5.2** (*जवाबदेही में बाधा*) के तहत अलग उल्लंघन अभिलेख का विषय बनता है।
+  - कोई प्रभाव लागू करता है,
+  - चुनौती मार्ग छिपाता है, या
+  - प्रविष्टि को विषय के सहयोग पर निर्भर करता है।
 

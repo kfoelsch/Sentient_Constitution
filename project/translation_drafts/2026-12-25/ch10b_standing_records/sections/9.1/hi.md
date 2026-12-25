@@ -10,7 +10,7 @@
 
 *सरल शब्दों में: सिस्टम या संस्थागत चार्टर तभी उपयोगी है जब चार्टर्ड पक्ष से बाहर कोई बता सके कि वह पूरा दाखिल हुआ और किस दिन। पंजीयक लिपिक है, न्यायाधीश नहीं। वह दाखिला लेता है, आवश्यक सामग्री की पूर्णता जाँचता है, रसीद देता है और सार्वजनिक रजिस्टर रखता है। वह अनुमति नहीं देता और दाखिले के कथन पर निर्णय नहीं करता।*
 
-यह उपखंड [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) और [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*संस्थागत गठन और व्यवसाय सृजन*) लागू करता है और उन्हें संकीर्ण नहीं कर सकता। पंजीयक नियमित प्रशासन करता है जिसे [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) न्यायनिर्णय से अलग रखता है।
+यह उपखंड [अध्याय 5 §3.5 प्रणाली चार्टर या संस्थागत चार्टर कब देना होगा](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) और [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*संस्थागत गठन और व्यवसाय सृजन*) लागू करता है और उन्हें संकीर्ण नहीं कर सकता। पंजीयक नियमित प्रशासन करता है जिसे [Chapter Sixteen §3 Forum Family Supervision and Standards](core_16.000_forum.md#3-forum-family-supervision-and-standards) न्यायनिर्णय से अलग रखता है।
 
 **पंजीयक का स्थान:** हर पंजीयक प्रवेश छँटाई निकाय (**CF-16.415 §4** (*प्रवेश छँटाई निकाय*)) या समकक्ष व्यवस्था की प्रशासनिक शाखा है, समान स्वतंत्रता और विवाद अपेक्षाओं सहित।
 
@@ -21,16 +21,16 @@
 
 **पंजीयक के कार्य:**
 - वह भूमिका मानचित्र और गठन-जाँच कथन सहित सिस्टम या संस्थागत चार्टर लेता है और संस्करण व दाखिला तिथि दर्ज करता है। प्रकाशित करने वाला Class P संचालन पक्ष सहित कोई भी दाखिल कर सकता है।
-- वह [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) के न्यूनतम के अनुसार केवल पूर्णता जाँचता है। हर आवश्यक वस्तु मौजूद हो, हर [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) सही स्थान तक पहुँचे और दाखिलकर्ता शासी प्राधिकारी हो या उसकी ओर से कार्य करे।
+- वह [अध्याय 5 §5 किस प्रणाली और संस्थागत चार्टर में अवश्य बताया जाना चाहिए](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) के न्यूनतम के अनुसार केवल पूर्णता जाँचता है। हर आवश्यक वस्तु मौजूद हो, हर [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) सही स्थान तक पहुँचे और दाखिलकर्ता शासी प्राधिकारी हो या उसकी ओर से कार्य करे।
 - वह दिनांकित रसीद देता है कि दाखिला पूरा है या क्या अनुपस्थित है।
 - वह दाखिलों, संस्करणों, संशोधनों और समीक्षा तिथियों का सार्वजनिक रजिस्टर रखता है। दोनों प्रकार के पंजीयक एक प्रारूप साझा करते हैं।
-- वह [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) के तहत अनुरोध और [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) के तहत सीमा पार होने की अंदरूनी रिपोर्ट लेता है और बिना निर्णय किए दोनों को **CF-16.415 §4** (*प्रवेश छँटाई निकाय*) के तहत प्रेषण हेतु भेजता है।
+- वह [अध्याय 5 §3.6 प्रणाली या संस्थागत चार्टर अनुपस्थित होने पर](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) के तहत अनुरोध और [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) के तहत सीमा पार होने की अंदरूनी रिपोर्ट लेता है और बिना निर्णय किए दोनों को **CF-16.415 §4** (*प्रवेश छँटाई निकाय*) के तहत प्रेषण हेतु भेजता है।
 
 **पंजीयक क्या नहीं करता:**
 - वह गठन या संचालन की अनुमति देता या रोकता नहीं।
 - वह वर्ग, किसी निकाय के रेखा से नीचे होने या दाखिले के दावे पर निर्णय नहीं करता।
-- वह अभिलेख सत्यापित या अधिकृत नहीं करता। वह अलग प्राधिकारी बैकअप अभिलेख प्राधिकारी का काम है ([§9.3 Backup Record Authority](#93-backup-record-authority))।
-- वह [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) में गठन जाँच चलाता या उस पर निर्णय नहीं करता।
+- वह अभिलेख सत्यापित या अधिकृत नहीं करता। वह अलग प्राधिकारी बैकअप अभिलेख प्राधिकारी का काम है ([§9.3 बैकअप अभिलेख प्राधिकारी](#93-backup-record-authority))।
+- वह [अध्याय 5 §7 गठन-जाँच: पदधारक की प्रस्थिति और प्रामाणिकता](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) में गठन जाँच चलाता या उस पर निर्णय नहीं करता।
 - वह शुल्क नहीं लेता और आवश्यक वस्तु की कमी के अलावा किसी कारण से दाखिला नहीं ठुकराता।
 
 **समय और वैकल्पिक व्यवस्था:**
