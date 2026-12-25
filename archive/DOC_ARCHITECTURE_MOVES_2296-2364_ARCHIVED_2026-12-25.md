@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2363
+# Archived doc_architecture move history: moves 2296–2364
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -131,3 +131,5 @@ No other duty changed.
 - **Class view:** [CS-8.305 §8](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class) lists the duties of each system class in short form, with links. Subcore 8-A governs.
 
 No duty changed.
+
+**Two thousand three hundred and sixty-fourth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XV-B: Procedural Integrity and External Review](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xv-b-procedural-integrity-and-external-review/ar.md), [Article XXIV: Interoperability, Portability, and Exit Integrity](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiv-interoperability-portability-and-exit-integrity/ar.md), [Article XXVIII-F: Violations and Standing Locks](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxviii-f-violations-and-standing-locks/ar.md), [Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

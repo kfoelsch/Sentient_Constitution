@@ -57,7 +57,8 @@ Draft against the current source and preserve all link destinations and section 
 
 ## Coverage
 
-Current coverage: **9/44 sections fully drafted**, 0 partially drafted, 171 unreviewed locale drafts.
+Current coverage: **9/44 sections fully drafted**, 16 partially drafted, 267 unreviewed locale drafts.
+
 
 
 

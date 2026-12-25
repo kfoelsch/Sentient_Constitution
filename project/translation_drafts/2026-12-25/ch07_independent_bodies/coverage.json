@@ -344,8 +344,39 @@
       "source_title": "3. What Makes a Body Independent",
       "source_anchor": "3-what-makes-a-body-independent",
       "source_section_sha256": "ad2ab5c1fe30ffa10bfd20e3ada00d64e45295e83613679c12b9a473fb5f6210",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/bn.md",
+          "draft_sha256": "eee7cfe0e80e3826f4327169e5df1b772ad19de9406cbfa44be2413262000a1e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/fa.md",
+          "draft_sha256": "b2f78477aa40ab467078db4fc58719ec41e2ef1e36112353e94e4d1f650ab633"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/mr.md",
+          "draft_sha256": "d4e3730851e39c2ea32ec22756acaeb91057c17ed1ea0a92095c83fb8fade43e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ta.md",
+          "draft_sha256": "58325f2db6302a61c375dd8e679f0a38096e662ae1e551279070213fd0d2070e"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/te.md",
+          "draft_sha256": "fb4b46721faa51d304668d1dea13a9d2c2ca832411a14ecb8bd561365d1deffd"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ur.md",
+          "draft_sha256": "220c20d0a0576ae99eb962ef4067124a5ad56a76b3d175cd1cfc23dc5504b7cd"
+        }
+      }
     },
     "3.1": {
       "source_title": "3.1 Naming a Body",
@@ -557,22 +588,115 @@
       "source_title": "3.3 Appointment by Sortition",
       "source_anchor": "33-appointment-by-sortition",
       "source_section_sha256": "1443f69fcc6415455673d6f081e7940bb1074f4ad0f774268cea157d32e9a9a0",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/bn.md",
+          "draft_sha256": "788133ddfb509e58e14798d6308768fd87e11cbd405ccf292da5a130e6d776ec"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/fa.md",
+          "draft_sha256": "5a84cbf40b91b9fb2973bf9c3a625d968a1bbcacdc06ae61de1ed8b53249df5c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/mr.md",
+          "draft_sha256": "e7372807a5a1a833b3972fe8d21c9775a8fa8c293d0e45788f1844aa966ab118"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ta.md",
+          "draft_sha256": "81709f7dd7b58203857c7f0ab6316d5d003edf8ad5b50c325f8edbbc5f9015a3"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/te.md",
+          "draft_sha256": "f651f9a88aed595c36f4c15d3d3a9ef306d83ffb1cc2a2531707f1ca3fd1338b"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ur.md",
+          "draft_sha256": "7a0a048154218ecaa1c9db8d08847bb081b9082880cbf783010e90b0bb3fe6f4"
+        }
+      }
     },
     "3.4": {
       "source_title": "3.4 Removal, Seats, and Dual Roles",
       "source_anchor": "34-removal-seats-and-dual-roles",
       "source_section_sha256": "6b1aa4755afc463d7a7ac179c99f03126aad5095a8d5c39d669a61085ae61b8b",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.4/bn.md",
+          "draft_sha256": "76063fd66fe467372a60445bd1be314631b86ed78cb3f7f1ff074f9d3635bcd5"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.4/fa.md",
+          "draft_sha256": "c008d4eee1aed189dc74a5687a6ce6dffeb4559151ed43e63c6b1d799052d13f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.4/mr.md",
+          "draft_sha256": "51ea7fe9d916d8285d08938035899510e03e14e9767af9228f7cbd0118712e36"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.4/ta.md",
+          "draft_sha256": "3d31f3e8da75c64b076bea8df05388d6162c70c8cce54d86322951b4c9322f9a"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.4/te.md",
+          "draft_sha256": "232f9e275d4b729da6a2ebbf269e1ef1d161f8e9d8d4f623ccceb2c86bee6fb6"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.4/ur.md",
+          "draft_sha256": "3ab5feef9c30bf1ea2540413aa1dcd160b9a804d226776d233a5adf005ec18ff"
+        }
+      }
     },
     "3.5": {
       "source_title": "3.5 Separation from Other Independent Bodies",
       "source_anchor": "35-separation-from-other-independent-bodies",
       "source_section_sha256": "add9e66c4ca867c3e99c9db7acdb02e2f70a7bfbc67758e7c0eaf7f292e1384d",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.5/bn.md",
+          "draft_sha256": "b0e64287958b86761b2e8cc6a4f21b4bbff32251da84ca9239f1119336b131c0"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.5/fa.md",
+          "draft_sha256": "cfc36dda7bff29f1cef2e44e3225c421133937c55cb31629b9f9e3e9375ceeff"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.5/mr.md",
+          "draft_sha256": "49e331b8b683fe96033a130888808b01f0719825e67501f749e98a8391debb0e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.5/ta.md",
+          "draft_sha256": "de2b4944c9b3ed645b5110250c581fb61ff691f80acc47a22e88a29c688397b4"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.5/te.md",
+          "draft_sha256": "b033816325be568d00eb68698005fc124aad6f330264fcc2938708b213d49923"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.5/ur.md",
+          "draft_sha256": "f6c84d00606d5819eebc9c3eb1db9ee1afdcb1636c982c7573197a5fd7519304"
+        }
+      }
     },
     "3.6": {
       "source_title": "3.6 Monitoring Its Own Work",
@@ -681,15 +805,77 @@
       "source_title": "3.7 Forum Families",
       "source_anchor": "37-forum-families",
       "source_section_sha256": "13e544098f9a17593a8ac5727ad8151905b88d17bed045adaf7a8892260a803f",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.7/bn.md",
+          "draft_sha256": "0d323532bb5dfca621d4cc1b7f9ec5b5f9cb7b78644f585d252c36d84e61c87d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.7/fa.md",
+          "draft_sha256": "ba2ea2ba2e375764658c8d55f1fcc8312662fd50f0110a00cf6c403385c77790"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.7/mr.md",
+          "draft_sha256": "2fb5760f63375143227b32d54c60c62eb55752458f593d2a5f9a4e141687f22e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.7/ta.md",
+          "draft_sha256": "babd117da885802fe334a30eb9533f285e5390fc04a534c579d8fcc26aa3ef2c"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.7/te.md",
+          "draft_sha256": "5de548fbf3538ef7814e872a6db3e9f028d4a55ee30ef2989a09be58189dd246"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.7/ur.md",
+          "draft_sha256": "41a330d014719e0888dd9aaad42e435609355721b5c7579d34c381010ad559b8"
+        }
+      }
     },
     "3.8": {
       "source_title": "3.8 Scaling and Shared Bodies",
       "source_anchor": "38-scaling-and-shared-bodies",
       "source_section_sha256": "095aaf00618a7e424e5c3cc4db3fd42e49717ede27a2bb0d5e21db5a5ca2dd7b",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.8/bn.md",
+          "draft_sha256": "b55ed35329232047c143e35e009637f89cb1e32cce087f4cad8a07132358a6cc"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.8/fa.md",
+          "draft_sha256": "23a7675ff3ad64761f20341cde4e5a0dc668b8f81617272a108ae337400e84c2"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.8/mr.md",
+          "draft_sha256": "829819e8f85451bcf3802213d240c76fdc52e67d057d15d38fd151f28cea601e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.8/ta.md",
+          "draft_sha256": "10c4323cc56f7cbe03f4607d8236ca3aac1946bc13c44d0e2ed1daa4db85669d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.8/te.md",
+          "draft_sha256": "147d390c95b3a29e02bc7a38aa4c75ead3e63b28c830e1fadcaba91aa308baaa"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.8/ur.md",
+          "draft_sha256": "407dfb6deeacf79fbddbb48098c2022572ce42d5a73003aeadcc8510f5e0775d"
+        }
+      }
     },
     "3.8.1": {
       "source_title": "3.8.1 Sharing and Borrowing",
@@ -1004,71 +1190,381 @@
       "source_title": "4. Protected Funding",
       "source_anchor": "4-protected-funding",
       "source_section_sha256": "45a9180622da681ed98fa4dcc9022671f367f20dc003134e4db53b6a2673eb39",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/bn.md",
+          "draft_sha256": "01a8a67759eedc103d3c78b5cb6c0c8bbab314d4d66bb1081128d2435d2a11b8"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/fa.md",
+          "draft_sha256": "d043586bfec0dfa674941bd10778eee32483f009f37dee8e8488e58555ec155a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/mr.md",
+          "draft_sha256": "5dd7804d61e95139cefd5b96f9e19f10981d618c18c33ed217f31cae2b0b4a53"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ta.md",
+          "draft_sha256": "3f278baf14248f396d54979f22dc4b9a68b942fe5a6ee741b00f9b8c4968b423"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/te.md",
+          "draft_sha256": "5629f88eb6a7026a32555e56e8a292951ed326d83aeb9075ae897f66741d13e8"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ur.md",
+          "draft_sha256": "bcc8e1a6a084ae903af8454ffcee123b3364e140e79b5b45906854ffcf7f122e"
+        }
+      }
     },
     "4.1": {
       "source_title": "4.1 Setting the Floor",
       "source_anchor": "41-setting-the-floor",
       "source_section_sha256": "44dbc2b2f9b5cd36e3aba5c582986cd2b9eb949a79fb8252e045276e549b13d7",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/bn.md",
+          "draft_sha256": "39390075ce181e570dbf330e6faeb7398cfced7f85238a0f6c97cc17f45de547"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/fa.md",
+          "draft_sha256": "c5fe51c7fe26ff06873be71f9a900ce85bb93d12b6701116326dd19b72b40b6a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/mr.md",
+          "draft_sha256": "c79121d426ba23729f02424c64d5950f9488fb5778622fbefa88aa162f7c93ab"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ta.md",
+          "draft_sha256": "3e8b51274f9b71dbaf75c6e210ba6c644f5c8d361e4fd12f68099a846c93297f"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/te.md",
+          "draft_sha256": "96b089558104c61d5f7dc968077cd5f155944a7265d4831b8328ca9106b13200"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ur.md",
+          "draft_sha256": "1a6bf8040f7dde54263e941558fd05cb3c7f79c7a95acd32aba53d4f8af68613"
+        }
+      }
     },
     "4.2": {
       "source_title": "4.2 The Reserve",
       "source_anchor": "42-the-reserve",
       "source_section_sha256": "c9f2f90666c51534ca9a53b98e99f3e67515a062a3b47889fc5418b35393078c",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.2/bn.md",
+          "draft_sha256": "07bd748a6cff403ddbcaf19f9ac0007b39ab00dece2ccb64b55dc5473c2877a8"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.2/fa.md",
+          "draft_sha256": "2d802c425447408cecf17ccb2f3addbe52b753e94a276b6fff75059f8d120a51"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.2/mr.md",
+          "draft_sha256": "4d887538ee12c26775aacba7da9547af8014afe1fc0bc17878a54c8d722917e7"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.2/ta.md",
+          "draft_sha256": "b11246215e037d1a66269d41e6d06582d46aba53259139965f274d8e5c78bd36"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.2/te.md",
+          "draft_sha256": "70ffe96601ddfe1dcdb1f5e514a5930a70118c2c23aa1c0c0969964b3a2acdec"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.2/ur.md",
+          "draft_sha256": "596ed87eded09435351e45837d7a327e1f4d316cde0346b5f45ebc3a2afdb926"
+        }
+      }
     },
     "4.3": {
       "source_title": "4.3 Shortfalls",
       "source_anchor": "43-shortfalls",
       "source_section_sha256": "8270eec8aa9a753a216de6aa1cc82683e425b54407123cb13e07dfb49edac16d",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/bn.md",
+          "draft_sha256": "af1e11a2be47f0ead8838bcd12dac67202a48e37afa9c1e3e1d91270a42309f3"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/fa.md",
+          "draft_sha256": "1eeaaa5556f483cb0eb6ab55dcd1c0f5b78d5c5922703b604be24e661ede886c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/mr.md",
+          "draft_sha256": "a3891908605b5f3462c0ef6c7f45ad650b2fd206d4e1401c9ea39e8e98d8a625"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ta.md",
+          "draft_sha256": "b64e891a5ee40d67a88493fb19fff043db254881c96b31cfe4c33c1e1d181edb"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/te.md",
+          "draft_sha256": "c1b07c151d6ac5194d13d58061314a730a9ad5d1abaa982fa42f4004126cbbb0"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ur.md",
+          "draft_sha256": "94268c5215691ba3ca42a11dff7b46575b1a681bb1696e1f590191a44d19435b"
+        }
+      }
     },
     "5": {
       "source_title": "5. Emergency Capacity and Surge",
       "source_anchor": "5-emergency-capacity-and-surge",
       "source_section_sha256": "c1b887f666ddebfd98b18f515cd4bd02e83c8cc7f66961dd9c435b2b969096c2",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5/bn.md",
+          "draft_sha256": "0271652f559b2f275e91e023d71e8f04392f976abb0801593a3ebea2da6eb689"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5/fa.md",
+          "draft_sha256": "51a7dd8054eef5e7e22d32c543de2eda639cd7433823eb7a517894812227fbb3"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5/mr.md",
+          "draft_sha256": "7af4eb2261f56db906931ffd42ae2cafa07d13b10bea9fa570cfe6bc7d12b7b7"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5/ta.md",
+          "draft_sha256": "78ee2df9be090b1981e591046221bda796c15e74a32e7003b8e9ffd8ff088fe2"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5/te.md",
+          "draft_sha256": "534fe9314d6041ec77a8fa5a40cb461a1f4e70f3c5a27b7cbc545c5e592d6cb6"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5/ur.md",
+          "draft_sha256": "f360c11198cc6ffbc80c1da63e87f1a464c0b5b12a2976e81ba7dc49d7ac6e37"
+        }
+      }
     },
     "5.1": {
       "source_title": "5.1 Capacity Figures and Thresholds",
       "source_anchor": "51-capacity-figures-and-thresholds",
       "source_section_sha256": "b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.1/bn.md",
+          "draft_sha256": "5837e28c11a54c08d42d59f8356e185ef89e94a886f10ae8a07f53d7cf511eef"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.1/fa.md",
+          "draft_sha256": "1e2ab9001bef3f53504c42eb983a3e9cd4e9d221d0ccf0a181120fb8c3487fd8"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.1/mr.md",
+          "draft_sha256": "18886630bec0df7dd2a0e06d748cd59285e7caf78602becbc2ba27e3b7b41ab4"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.1/ta.md",
+          "draft_sha256": "e02ea245f46a385fb68a9cb27de1c2599aef1281683df4d4241e8e9152227d5d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.1/te.md",
+          "draft_sha256": "f9e8ca88cae6f1238a8cfe32fc2c7df6468b2620435d49e69ac12c7be77de41a"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.1/ur.md",
+          "draft_sha256": "761b96f24fb367bf4688ff3783ae4ab48d37f685da03916267cdc0c3a030352d"
+        }
+      }
     },
     "5.2": {
       "source_title": "5.2 Starting and Ending a Surge",
       "source_anchor": "52-starting-and-ending-a-surge",
       "source_section_sha256": "68d0d77da89631d28a35694759c18899239f5d05f634ef71a5d2ed161ced2fe4",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.2/bn.md",
+          "draft_sha256": "c7fa3f5dc08c1a82306201a8cd0f6c7034800b494e751932c138618c28db994e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.2/fa.md",
+          "draft_sha256": "1dc6957e37cb91789387cf3f7af17c62ab6bbf5907fed1245c12ea0b451b01c5"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.2/mr.md",
+          "draft_sha256": "6658151e783f9fe0ee1c34380b8d6f9d91db44002a5c4caa285b116298bb694f"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.2/ta.md",
+          "draft_sha256": "5d09c0940defa4282131cd7a7d5ecc25c87468cf0144e235ca6948d504af2312"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.2/te.md",
+          "draft_sha256": "505ef89477d109681933dcb652aa54ad752b62f19405092ecc14900ced226dce"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.2/ur.md",
+          "draft_sha256": "779e05d6ae658eb51c4dcd6e5ea6642710b83a9561e3d3e2bffb08f152497a40"
+        }
+      }
     },
     "5.3": {
       "source_title": "5.3 Paying for a Surge",
       "source_anchor": "53-paying-for-a-surge",
       "source_section_sha256": "cfa32747f106c8bb0de33a2d18ba7d2201247451fc6897b3e3e31d66d0363ef1",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.3/bn.md",
+          "draft_sha256": "11a3c0d00453d6cfd4ab06727e8594e06fd290247cf77c84521f869a1e958b68"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.3/fa.md",
+          "draft_sha256": "aeec59246189513918b8a9c82c37d374af6e660763d1a884c9a38d8b35e23662"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.3/mr.md",
+          "draft_sha256": "576659d9193377d8b284118f29d29a3fa5027d6b5d9ae5bf8732e863eef29de8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.3/ta.md",
+          "draft_sha256": "ecbe36307f808d09e7f9521af7936bc2e2f9ab69565fc7b3c5b15cd6f2a368b2"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.3/te.md",
+          "draft_sha256": "79449390d36845cdf22e7329e1743018f624fb9a79491a190555745aa16ce18e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.3/ur.md",
+          "draft_sha256": "59bd743f71d1d50f2b193761ecf0091a757fdb60640326279ac8fe78b8b235cc"
+        }
+      }
     },
     "5.4": {
       "source_title": "5.4 Staffing a Surge",
       "source_anchor": "54-staffing-a-surge",
       "source_section_sha256": "504b85da84f9edbf91349d652572a98950dc2505f40008b196377c5b1c9d30a8",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.4/bn.md",
+          "draft_sha256": "979c00c4955ec5dfa8d875aef0491005ea1f53d88f8254479cdcaf944818e6a6"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.4/fa.md",
+          "draft_sha256": "5147557e8cf67949cd97f931cd867c8d4e441a4b3b95bdfffd3dd11f46f5b14b"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.4/mr.md",
+          "draft_sha256": "3d5bb27c39146c6b5388cf480c5ac81901e3e1d0d8a33e6f1b16962a572edbb9"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.4/ta.md",
+          "draft_sha256": "1bd527dec2a397fff2682d9d29b914e6ac32b92c3e116fedc60b352b34dcbdae"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.4/te.md",
+          "draft_sha256": "28f20804c41a5625a5566db32365d9d6bc4db2fbdf9c2d496426ccfd3692e35f"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.4/ur.md",
+          "draft_sha256": "be897d6d707832a7c153df1375a12e9ce95417471d968e154f5228191ae0d4ed"
+        }
+      }
     },
     "5.5": {
       "source_title": "5.5 Persistent Surge",
       "source_anchor": "55-persistent-surge",
       "source_section_sha256": "e21268bc527585a741b9d524243535dce4937e08c7df17771d32775c01ace8ad",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.5/bn.md",
+          "draft_sha256": "e56166faaac0c12d4bd86caa22bc94ec3955d90d539c0f9efd95b5f4b83e5419"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.5/fa.md",
+          "draft_sha256": "c1fa9fe55de367f263f0d6043ab4e6d67bdc57adb4665445b3d20d1a22aa949c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.5/mr.md",
+          "draft_sha256": "e97dba2082d5cce0e122b538756b32465703bb77e152c32c2bd1626d03996a16"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.5/ta.md",
+          "draft_sha256": "d2805a935cbf50a1cb704ea8247a6338c4617c5d49469403307d9ed4bafeb471"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.5/te.md",
+          "draft_sha256": "b4aa7c6853f6949525edd91c54c970467d251f890e7d0c34e96994f65ff6fdbc"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/5.5/ur.md",
+          "draft_sha256": "4a3ce1fdc0b956684fd02e7d86c4a96aceae2441a2319cdcbfa4362cf5a4c649"
+        }
+      }
     },
     "6": {
       "source_title": "6. Information, Openness, and Accountability",
