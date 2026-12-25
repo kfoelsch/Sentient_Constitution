@@ -13,7 +13,7 @@ Sign-off status comes from `tools/architecture/custodian_signoff.json` on Decemb
 | Order | File | What the guide takes from it | If it changes |
 |---|---|---|---|
 | 1 | [definitions/materiality_and_scrutiny.md](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | The nine questions, "one yes is enough," and the written showing | Phase 1, the day-one sheet, and the example change |
-| 2 | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md#9-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges) (Subcore 8-A) | What keeps a group in Class P, and reports that it has crossed a line | Phase 4 and the exit change |
+| 2 | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md#9-domain-crossing-procedures-small-businesses-and-light-classification-challenges) (Subcore 8-A) | What keeps a group in Class P, and reports that it has crossed a line | Phase 4 and the exit change |
 | 3 | [definitions/systems_institutions_charters.md](../../definitions/systems_institutions_charters.md#defc-s911-system-charter) | What a System Charter and an Institutional Charter are | The exit changes |
 | 4 | [definitions/governance_architecture.md](../../definitions/governance_architecture.md#defa-s48-material-control-line) | Material Control Line, the test behind "someone you do not control" | Phase 3 changes |
 | 5 | [subcore_17.020_stage_targets_outer_bounds.md](../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) (Subcore 17-B) | The 4-day and 30-day figures | One sentence in Phase 3 changes |

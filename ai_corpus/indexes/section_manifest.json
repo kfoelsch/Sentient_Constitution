@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T04:48:22+00:00",
+  "generated_at": "2026-12-25T05:06:56+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1906,9 +1906,9 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 791,
+      "total_lines": 793,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":791,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":793,"anchor":"#subcore-8-a-system-classification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":65,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Systems Are Classified","level":3,"line_start":66,"line_end":98,"anchor":"#2-why-systems-are-classified"},
         {"header":"3. How to Classify a System","level":3,"line_start":99,"line_end":198,"anchor":"#3-how-to-classify-a-system"},
@@ -1930,17 +1930,17 @@
         {"header":"5.6 Class P Ordinary Community Activity","level":4,"line_start":518,"line_end":529,"anchor":null},
         {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":530,"line_end":560,"anchor":null},
         {"header":"7. Duties for Each System Class","level":3,"line_start":561,"line_end":583,"anchor":"#7-duties-for-each-system-class"},
-        {"header":"8. Reclassification","level":3,"line_start":584,"line_end":653,"anchor":"#8-reclassification"},
+        {"header":"8. Reclassification","level":3,"line_start":584,"line_end":674,"anchor":"#8-reclassification"},
         {"header":"8.1 When to Reassess a System's Class","level":4,"line_start":604,"line_end":627,"anchor":null},
         {"header":"8.2 Evaluation Depth for Each System Class","level":4,"line_start":628,"line_end":639,"anchor":null},
         {"header":"8.3 Moving to a Higher System Class","level":4,"line_start":640,"line_end":653,"anchor":null},
-        {"header":"9. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":654,"line_end":734,"anchor":"#9-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
-        {"header":"9.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":669,"line_end":686,"anchor":"#91-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"9.2 Insider Reporting of a Domain Crossing","level":4,"line_start":687,"line_end":705,"anchor":"#92-insider-reporting-of-a-domain-crossing"},
-        {"header":"9.3 Light Classification Challenge Procedure","level":4,"line_start":706,"line_end":734,"anchor":"#93-light-classification-challenge-procedure"},
-        {"header":"10. Domain Taxonomy and Ordinary Examples","level":3,"line_start":735,"line_end":791,"anchor":"#10-domain-taxonomy-and-ordinary-examples"},
-        {"header":"10.1 Published Domain Map","level":4,"line_start":750,"line_end":773,"anchor":"#101-published-domain-map"},
-        {"header":"10.2 Ordinary Application Examples","level":4,"line_start":774,"line_end":791,"anchor":"#102-ordinary-application-examples"}
+        {"header":"8.4 Insider Reporting of a Domain Crossing","level":4,"line_start":654,"line_end":674,"anchor":"#84-insider-reporting-of-a-domain-crossing"},
+        {"header":"9. Domain-Crossing Procedures: Small Businesses and Light Classification Challenges","level":3,"line_start":675,"line_end":736,"anchor":"#9-domain-crossing-procedures-small-businesses-and-light-classification-challenges"},
+        {"header":"9.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":690,"line_end":707,"anchor":"#91-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"9.2 Light Classification Challenge Procedure","level":4,"line_start":708,"line_end":736,"anchor":"#92-light-classification-challenge-procedure"},
+        {"header":"10. Domain Taxonomy and Ordinary Examples","level":3,"line_start":737,"line_end":793,"anchor":"#10-domain-taxonomy-and-ordinary-examples"},
+        {"header":"10.1 Published Domain Map","level":4,"line_start":752,"line_end":775,"anchor":"#101-published-domain-map"},
+        {"header":"10.2 Ordinary Application Examples","level":4,"line_start":776,"line_end":793,"anchor":"#102-ordinary-application-examples"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {

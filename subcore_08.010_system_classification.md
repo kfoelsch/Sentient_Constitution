@@ -45,7 +45,7 @@ Subcore 8-A is the constitutional owner of **system classification**:
 
 - [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Subcore 8-B — System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) apply system classification to certification and review.
 - [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) owns the canonical definitions of *Risk*, *Material Impact*, and *Dependency*; this Subcore owns how systems are classified using those meanings.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §9.3 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §9.2 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
 - [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*) owns steward obligations. [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) decides who is a steward.
 
 **Subcore scope:** This Subcore covers:
@@ -57,9 +57,9 @@ Subcore 8-A is the constitutional owner of **system classification**:
   - [§6 Dependency Types (Dep-A–P)](#6-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
 - **Duties and reclassification:**
   - [§7 Duties for Each System Class](#7-duties-for-each-system-class) points to the scaled duties, which [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets;
-  - [§8 Reclassification](#8-reclassification) sets when a system is reassessed, how deep the evaluation goes, and what moves it to a higher system class;
+  - [§8 Reclassification](#8-reclassification) sets when a system is reassessed, how deep the evaluation goes, what moves it to a higher system class, and how insiders report that it has crossed a line;
 - **Domain-crossing procedures and examples:**
-  - [§9 Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges](#9-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges) sets the small-business policy-once rule, insider reporting, and light classification challenges;
+  - [§9 Domain-Crossing Procedures: Small Businesses and Light Classification Challenges](#9-domain-crossing-procedures-small-businesses-and-light-classification-challenges) sets the small-business policy-once rule and light classification challenges;
   - [§10 Domain Taxonomy and Ordinary Examples](#10-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples.
 
 <a id="2-why-systems-are-classified"></a>
@@ -593,7 +593,7 @@ Every system class has the same kinds of duties, and the system class decides ho
 
 <br>
 
-*In plain terms: a system class is only as good as the facts behind it. This section says when it must be looked at again, how deep the look goes, and what moves a system to a higher system class.*
+*In plain terms: a system class is only as good as the facts behind it. This section says when it must be looked at again, how deep the look goes, what moves a system to a higher system class, and how anyone inside can report that a line has been crossed.*
 
 Classification reassessment under this section must be:
 
@@ -650,8 +650,29 @@ A system moves up when it comes to meet the test of a higher system class. No se
   - **When it counts:** where it materially increases risk, impact, or dependency
   - **How it is assessed:** under [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics)
 
-<a id="9-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"></a>
-### 9. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges
+<a id="84-insider-reporting-of-a-domain-crossing"></a>
+#### 8.4 Insider Reporting of a Domain Crossing
+
+*In plain terms: anyone inside who sees the group cross a line should say so, and is protected when they do.*
+
+Anyone inside an Operating Party that is below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) who notices it crossing a line has a duty to report the crossing:
+
+- **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
+- **Where it goes:** the route in [§9.2 Light Classification Challenge Procedure](#92-light-classification-challenge-procedure). Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
+- **Protection:** the report is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) and has no protection.
+- **Records kept:** from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them ([Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)).
+- **A crossing is not a wrong:** crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
+- **Suppression:** suppressing, burying, or refusing to receive a report through an institution or enterprise triggers the Institutional Authority Standing Lock ([Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)).
+- **Contribution:** a report made in good faith may be recognized as contribution under the Constitutional Alignment descriptor ([Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)). A report that turns out not to show a crossing is not a mark against the reporter.
+- **Limits:**
+  - **no risk to oneself:** the duty does not require anyone to act against their own safety or the Rights Floor;
+  - **the vulnerable:** a sentient who is developing, dependent, or unable to leave safely may report and is protected, and is not held to the duty;
+  - **judging silence:** silence is judged against what the sentient knew, what the sentient could safely do, and the sentient's power in the group. It is never a valid basis for punishing a sentient who was dependent or afraid; and
+  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.3 Moving to a Higher System Class](#83-moving-to-a-higher-system-class) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+- **The burden stays:** the duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
+
+<a id="9-domain-crossing-procedures-small-businesses-and-light-classification-challenges"></a>
+### 9. Domain-Crossing Procedures: Small Businesses and Light Classification Challenges
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -663,7 +684,7 @@ A system moves up when it comes to meet the test of a higher system class. No se
 
 <br>
 
-*In plain terms: these three operational procedures govern how small businesses apply Domain-Specific Materiality without bureaucracy, how insiders report a Class P to Class L crossing safely, and how classification challenges run lightly without shutting anyone down.*
+*In plain terms: these two operational procedures govern how small businesses apply Domain-Specific Materiality without bureaucracy, and how classification challenges run lightly without shutting anyone down.*
 
 <a id="91-small-businesses-routine-decisions-and-policy-once-rule"></a>
 #### 9.1 Small Businesses: Routine Decisions and Policy-Once Rule
@@ -683,27 +704,8 @@ A small business — one run by a single sentient or a few — decides its own a
 - **Limits for routine choices:** an adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the domain tests imply, are published and open to review, and cannot move the line. Core sets no number.
 - **Seats in common:** a small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
 
-<a id="92-insider-reporting-of-a-domain-crossing"></a>
-#### 9.2 Insider Reporting of a Domain Crossing
-
-Anyone inside an Operating Party that is below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) who notices it crossing a line has a duty to report the crossing:
-
-- **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
-- **Where it goes:** the route in §9.3 (*Light Classification Challenge Procedure*) below. Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
-- **Protection:** the report is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) and has no protection.
-- **Records kept:** from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them ([Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)).
-- **A crossing is not a wrong:** crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
-- **Suppression:** suppressing, burying, or refusing to receive a report through an institution or enterprise triggers the Institutional Authority Standing Lock ([Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)).
-- **Contribution:** a report made in good faith may be recognized as contribution under the Constitutional Alignment descriptor ([Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)). A report that turns out not to show a crossing is not a mark against the reporter.
-- **Limits:**
-  - **no risk to oneself:** the duty does not require anyone to act against their own safety or the Rights Floor;
-  - **the vulnerable:** a sentient who is developing, dependent, or unable to leave safely may report and is protected, and is not held to the duty;
-  - **judging silence:** silence is judged against what the sentient knew, what the sentient could safely do, and the sentient's power in the group. It is never a valid basis for punishing a sentient who was dependent or afraid; and
-  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.3 Moving to a Higher System Class](#83-moving-to-a-higher-system-class) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
-- **The burden stays:** the duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
-
-<a id="93-light-classification-challenge-procedure"></a>
-#### 9.3 Light Classification Challenge Procedure
+<a id="92-light-classification-challenge-procedure"></a>
+#### 9.2 Light Classification Challenge Procedure
 
 A classification finding resting on [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
 
