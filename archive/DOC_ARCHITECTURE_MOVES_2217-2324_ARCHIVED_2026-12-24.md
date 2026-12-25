@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2322
+# Archived doc_architecture move history: moves 2217–2324
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -242,3 +242,5 @@ No definition or rule changed.
 **Two thousand three hundred and twentieth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-F: Safe Products and Health Information](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-f-safe-products-and-health-information/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and twenty-second move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article II-B: Repair, Maintenance, and Independent Servicing](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-ii-b-repair-maintenance-and-independent-servicing/ar.md), [Article XII-A: Assembly, Dissent, and Peaceful Protest](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xii-a-assembly-dissent-and-peaceful-protest/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and twenty-fourth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article I: Environmental Survival](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-i-environmental-survival/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

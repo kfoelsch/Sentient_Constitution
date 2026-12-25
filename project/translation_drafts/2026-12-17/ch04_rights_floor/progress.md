@@ -168,26 +168,26 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 19/19 | drafted_unreviewed |
 | [Article XXVI-D: Act Records for Exceptional Powers](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) | 19/19 | drafted_unreviewed |
 | [Article XXV-F: Limitation, Custody, and Emergency Discipline](core_04.040_rights_part_e.md#article-xxv-f-limitation-custody-and-emergency-discipline) | 19/19 | drafted_unreviewed |
+| [Article XVII-F: Resilience and Self-Healing Baseline](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) | 19/19 | drafted_unreviewed |
+| [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) | 19/19 | drafted_unreviewed |
+| [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 19/19 | drafted_unreviewed |
+| [Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) | 19/19 | drafted_unreviewed |
+| [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 19/19 | drafted_unreviewed |
+| [Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits](core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
-| [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
-| [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
 | [Article XV-D: Oath of Office and Stewardship](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) | 0/19 | needs_comparison |
 | [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
 | [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 0/19 | needs_comparison |
 | [Article XVII-D: Incentive-Alignment Constraint](core_04.030_rights_part_d.md#article-xvii-d-incentive-alignment-constraint) | 0/19 | needs_comparison |
-| [Article XVII-F: Resilience and Self-Healing Baseline](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) | 0/19 | needs_comparison |
 | [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) | 0/19 | needs_comparison |
-| [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) | 0/19 | needs_comparison |
 | [Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) | 0/19 | needs_comparison |
-| [Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits](core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) | 0/19 | needs_comparison |
 | [Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) | 0/19 | needs_comparison |
 | [Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage](core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) | 0/19 | needs_comparison |
-| [Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) | 0/19 | needs_comparison |
 | [Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) | 0/19 | needs_comparison |
 | [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 0/19 | needs_comparison |
 
