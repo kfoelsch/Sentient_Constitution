@@ -149,6 +149,10 @@ This file is the constitutional owner of definitions on **community and fairness
 <a id="constitutional-community-c"></a>
 - **What must hold**
   - **Primary failure:** Denying constitutional protections to a sentient by arbitrary or discriminatory redefinition of community membership is non-compliant under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Self-Determination](agency_consent_expression.md#defp44-self-determination).
+  - **Secondary failure — voter eligibility:** Under [Subcore 20-C Voting Entitlement](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), it is non-compliant to:
+    - keep a sentient out of the electorate when it meets the published eligibility criteria and has completed its residence period, unless a standing lock on **governance voting** or a withholding of durable political voice under that file applies;
+    - lengthen or shorten the one-year residence period, or set a different one by age, substrate, or origin; or
+    - use an unfinished residence period to delay or narrow any right other than the governance vote.
 
 ---
 
