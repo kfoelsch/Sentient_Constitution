@@ -6951,32 +6951,108 @@
       "source_anchor": "#article-iii-b-bodily-maintenance-and-healthcare-access",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "a04085428aab63642526fff71403b6423e09035241f2b87a1e59b4210aca44df",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/ar.md",
+          "draft_sha256": "8e790b88e0ffb5fdd4048e1cdf48149d3c8f20285a30a0b8ce90a27130b71e0b"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/bn.md",
+          "draft_sha256": "c50d77ef46aa7acb4d3c177369d3ffbbad2993cbe7f40f6262c7e961c1302013"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/es.md",
+          "draft_sha256": "26fd8e93e95be2b7dc5094c37d62b272256d5233df48e05fa94ccebb0f76e4e3"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/fa.md",
+          "draft_sha256": "706f1d9997d1b3dd71b65d09f550fcd5a8f4cbd6fde955e57c8c92954b7be9ba"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/fr.md",
+          "draft_sha256": "8c1006fefb0662928f3cef0fea809451332dd99b0be9c8c37be70a648adec025"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/hi.md",
+          "draft_sha256": "76c3524a5006ec7dcc4895852c2aaf056404843b75782e05ee14185342df20a6"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/id.md",
+          "draft_sha256": "b545a2305c2233553883e18f058e76236b16715170bbce05ca6019237f612780"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/ja.md",
+          "draft_sha256": "3da9f5258ed6c1d0f8d65533802fd4b2803960012d73646af9a1aa75dc759773"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/ko.md",
+          "draft_sha256": "b7eaf8b72d2f4d5a0d63be3faa6e045bd083cced516c4d963b8f8f228fac974c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/mr.md",
+          "draft_sha256": "5771f328e54e185377244bd390853fb164abccb560d3280870ba612c24a0bc49"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/pt.md",
+          "draft_sha256": "87f4e648607a42a9ec77f7948e9ba19bc1c273705dbca4720948da34d48a1de7"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/ru.md",
+          "draft_sha256": "13f16d393150db3be74dfe1011079a7afda4bb7cd34af91ba095ab4055f4002e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/ta.md",
+          "draft_sha256": "b1d582b19803d1978a53d0801ad16843d07e4e64ef3a49152411c964ae70c44b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/te.md",
+          "draft_sha256": "4fb058c83d3341eab0803bb49a92872cf864fc434c6adce670dfcb9dcc65b3d7"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/th.md",
+          "draft_sha256": "f3072dcc827bbf571a7588363e900ba8275d67857a3566a6b4282fec69bb5f4f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/tr.md",
+          "draft_sha256": "6dbc169c4c42c119ba9394a801fa0f8056e6e77b63f000add1b8a7ca9f6ca37b"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/ur.md",
+          "draft_sha256": "0665f81bc467377e6a4153ebdf158bc1a6961ccddcf9d48f19e51a14479718c7"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/vi.md",
+          "draft_sha256": "4b18aef97a5c87c065a09ec39225031655a2cf0224e2132215e769f80acc1591"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/zh.md",
+          "draft_sha256": "76ba1e0771c9065c10832e9fa76f80e0db0393dbc23ae3aa6b559cfa284b90f1"
+        }
+      }
     },
     "article-iii-c-labor-and-economic-floor": {
       "source_file": "core_04.000_rights_part_a.md",
@@ -9560,32 +9636,108 @@
       "source_anchor": "#article-x-a-agency-and-freedom-from-manipulation",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "40ffec7e27823c60dbd98f1f94713cb9e464a479929e178ada008677bbec9ac2",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/ar.md",
+          "draft_sha256": "a0600badbe8db290b7b20d6d37c7b6266e5efe89266053de69e2035ebbe09266"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/bn.md",
+          "draft_sha256": "a70dee0de9a503e758bf6de338d64f1ede992c55351f6547f7c00d96442603b2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/es.md",
+          "draft_sha256": "cc5f5461532b1462612feae129ccdcbae6138725b130b2b05ebcb08d1a4761b3"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/fa.md",
+          "draft_sha256": "c382d8d865185eb903adc89ce155402b74a484362c45f2bf89016082f435f10c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/fr.md",
+          "draft_sha256": "ac90fbdba3733a5740e715b99c86160e0be49825a918ff0b5dd5c78a3e37c329"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/hi.md",
+          "draft_sha256": "ddc4bdd5f824ff1be448412131217530d54119fce0cfbfe52c0b282010de09a4"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/id.md",
+          "draft_sha256": "d0c203e482849b3c5376a49de816f8422fa7a9241d29a8faa73b282de79d0335"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/ja.md",
+          "draft_sha256": "3b4260bfbe75e46fe0c9815b15af069b2e7490cfcceb9d13e8d0789bb910612a"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/ko.md",
+          "draft_sha256": "d6aa363893685123b15dabda8f607c61d6297efec568a6e8cf4607427f7b51fb"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/mr.md",
+          "draft_sha256": "35025d4b49c88fff4de5f65ac02d11ee17a0ed7410fbb12a217a6aab3bc2feb2"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/pt.md",
+          "draft_sha256": "d8e6094cb143685c242fe6969dc9f52fa4251902cc29f7101089518a4edcfd34"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/ru.md",
+          "draft_sha256": "6a756d38a41173029f220e4b20567215587f04d89560b8a3291c506555e8837b"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/ta.md",
+          "draft_sha256": "60f7c486035ccb25cd3c3f332b97a493e621c595c73aed5c7c9b90ae333fe01f"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/te.md",
+          "draft_sha256": "086e2c5a7b9f34a91d4a7ffed77cc887332f4009de8a7c6107400c37e2ffb0a3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/th.md",
+          "draft_sha256": "1d85c94e7276c3006c8850c4f3a279de527b7af97600675ac762a08517ef142f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/tr.md",
+          "draft_sha256": "c981ed8ec059e375ad025fe1c900e3e2811eed5a9e10baad12fbd37b3c510860"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/ur.md",
+          "draft_sha256": "6328d92b4b8f3808f4f1c6a59225da2cf4a36e49c9098007fafdbf96d0a50ff8"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/vi.md",
+          "draft_sha256": "5b34d2c482c2abe83e5327ec0cedfe0707ae1775247dbb2ce9f81781aa165395"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/zh.md",
+          "draft_sha256": "5ab6032ad00a02f3c96ae2d87451e48c6827b774b9c482cba9928d35fd5d62df"
+        }
+      }
     },
     "article-x-b-governance-participation-and-voting-entitlement": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -9593,32 +9745,108 @@
       "source_anchor": "#article-x-b-governance-participation-and-voting-entitlement",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/ar.md",
+          "draft_sha256": "16ffd64eb52a5ee99362ea40acfc95052a1b291faab32334a3e936913dd2ef67"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/bn.md",
+          "draft_sha256": "c463c167f04dd735b025d84316eb4d20388bab503d4e06e9293aff5e92a15f39"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/es.md",
+          "draft_sha256": "d6dfb9eb6c77eb3ed39854ee2897ac6e3892a9948768d8d7718dea77b486f755"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/fa.md",
+          "draft_sha256": "b8cf1072c44b7a0c3aaa3a7cd5ec3163e189551dad92cdbf53aad1062fa94eb4"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/fr.md",
+          "draft_sha256": "270aab68339ccb25535d33e57935b212cd25ba4fe5812c8084caba913101bf32"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/hi.md",
+          "draft_sha256": "da0fcadf5017a1679fb36655e3715d062b36b2ed304ee07d0f44860c7534cac2"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/id.md",
+          "draft_sha256": "278ca4c47e19d79fea2a8c3b15d68de008db310064edf6fb0f104c480d249276"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/ja.md",
+          "draft_sha256": "4e9de8f3a10ac7bb4bff7111f38046e9b09e124bc2ad05a1a67296a50aa2375e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/ko.md",
+          "draft_sha256": "4c4cd5bc5224f6a4f330bbea442fa5542e7bd55a4518c079b4293f44c7709792"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/mr.md",
+          "draft_sha256": "2dd80811084e35ca72bc8868f3a868b0b899642da532cc79a8c3d5c62a11401d"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/pt.md",
+          "draft_sha256": "613cf62346e1e40775f368c4734bec0972253f484e40d816e924ad06b642a886"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/ru.md",
+          "draft_sha256": "708933526062fa7f652987f48f2cf627e82e979e91e48e0031bee58b3b31ecf5"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/ta.md",
+          "draft_sha256": "72f2887525c6ab2925215bf3d6d1d015c3fe88991d1848e92dc53a156e5d2e4b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/te.md",
+          "draft_sha256": "28aa2e2c5d04fafcb1d2f745b25b88e4f07337eb3a56de55a9c18f81420de63e"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/th.md",
+          "draft_sha256": "e7e2821a404924a18d94876077f29e3834d652545080964551d133c4aa285a10"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/tr.md",
+          "draft_sha256": "6ddf95d8107554e44e545b0c70a23527e42ec087d0815a293e7262a8db68b113"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/ur.md",
+          "draft_sha256": "07267d1d5bfd81394022fe3e0bdaa6f3798cf65db47028c838c1493160aefc76"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/vi.md",
+          "draft_sha256": "584575fd27a3b47022736f8ffcd90851efacb544d828ff0c38f78729175a36b1"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/zh.md",
+          "draft_sha256": "319157a6263b8bcb8cc310355f97b6b65f79a582ed3de82aad6cee6e4b2a226a"
+        }
+      }
     },
     "article-x-c-stakeholder-role-and-participation-rights": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -12664,32 +12892,108 @@
       "source_anchor": "#article-xxiii-f-inventions-processes-and-functional-systems",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "cda632e07756117ebce3988ec4fa0cea2b6f130b61dca56527b4c60adaaff0b5",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/ar.md",
+          "draft_sha256": "81294f4e2b4a2bfb1a30748127ef4c82d75550a49410a3cbf4f4606398c033e0"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/bn.md",
+          "draft_sha256": "fbcbc08266f59716ae03ef4cf04ba376c08bea692e0f220714214ff580b80ec6"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/es.md",
+          "draft_sha256": "dff15fde48487243cbbdfad2a7190636fd673e911f696b29dd25fb66ae6307e3"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/fa.md",
+          "draft_sha256": "48da8aff0569d050e16a5ae895573bb223ddb2715e86d9c47ec16e925b4f61d1"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/fr.md",
+          "draft_sha256": "184f762ab015a1c289755e0bb2699b9b3794524916550d2ed92c0ae56f093464"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/hi.md",
+          "draft_sha256": "a1b66ec124f5f31b972a58ed0270e054ca6f9d9185d301a3c07d93c4a1d3ef64"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/id.md",
+          "draft_sha256": "cf72459d36435317b1f4eeebbd6676141d4cd2573482faa505db3c65cdda37d1"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/ja.md",
+          "draft_sha256": "82850f6b3c927c21f01247165957bf1b02e4e40767f5fbdec1f53af1b744404f"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/ko.md",
+          "draft_sha256": "dbc9c1da92b77f02bcc6634c482f074093b88c35dd17b1184acfadd2fbf321b2"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/mr.md",
+          "draft_sha256": "f9c4dd6d653ea50016bcd961686c3d1855adf77ba60b6c2e9778be64c41fb4c3"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/pt.md",
+          "draft_sha256": "6c3d55e68adfa797f431d53985e0aa0ffc2a6ed6273c3f1a5506b7818baee7cf"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/ru.md",
+          "draft_sha256": "7aeb9bc6af3d587a4c74cedd4534f95a4f2054d67f2dc7cbf56891c2aadd878d"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/ta.md",
+          "draft_sha256": "6589f444a578dd988468ce99683f58beb6717cec26105df8106eb4f1aa001af1"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/te.md",
+          "draft_sha256": "d16dd99fd218ae8792453fe74648ed94b93d5730ebf26a4c33aaa1b442bc11d8"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/th.md",
+          "draft_sha256": "94f746ebc746a07b65e7636a44fcfd198b387c2a315af3363e526b58b2c32884"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/tr.md",
+          "draft_sha256": "a335c446f0d9e8ad10abfe404dab87acabb5dbd86678baf0e2bb46ac7e71772a"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/ur.md",
+          "draft_sha256": "7f992e0cfe3e871e296595be8a2e9bb3ab714d44cf3ab92d106f5c78004ebf72"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/vi.md",
+          "draft_sha256": "960456a77c9aa3d123a5e4bb46d203aae34f6bdcc9b127e03a5a9bd9fb01fa6a"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/zh.md",
+          "draft_sha256": "e7cf6cc0f70b2809f140e366d771387bbe0bde9a531dbaa24580ab1a73e19143"
+        }
+      }
     },
     "article-xxiv-interoperability-portability-and-exit-integrity": {
       "source_file": "core_04.030_rights_part_d.md",
@@ -13555,32 +13859,108 @@
       "source_anchor": "#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
       "source_section_sha256": "152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/ar.md",
+          "draft_sha256": "d28c01439257ec507ee879baa7df38fcbe2657e533d5fbea04c6d404c2e36f97"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/bn.md",
+          "draft_sha256": "8de0cc6559369e3c792d884405e5644d72c2218ddb6082a6936c44de045f66ed"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/es.md",
+          "draft_sha256": "2de586cfb2a1d29dda202f5b6d74905514eb3d4589dbb429d5035511abe6b0bf"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/fa.md",
+          "draft_sha256": "66cc6da5599c77a0150fe932bb85ed5d8f0647abe48482d7b8068a4e8f479930"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/fr.md",
+          "draft_sha256": "804203bbcf313471a6c975c2e440c689141c09fb91950279e6b3f1fbff58f033"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/hi.md",
+          "draft_sha256": "acc7e83a5a89dfed728c87b10a7aead04f5948cb3d67e6d12e45cbc74793601a"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/id.md",
+          "draft_sha256": "156dbe48fb02a09a36ad858789277540be45923763f1921c2e4936e4f69ce4aa"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/ja.md",
+          "draft_sha256": "f3d6f73145bda5a330fc0a3c7b30992421dca40225c086dd20be63554810a0c3"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/ko.md",
+          "draft_sha256": "d82b5192c379c3208d24cae3bdac218bb89ad26afca6dcbd5228bd13338c5f36"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/mr.md",
+          "draft_sha256": "1b7deff45bb0b8ba3017e7e451d34a22fb11fa62e33a661348908fbc9feb03f4"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/pt.md",
+          "draft_sha256": "e5fca8ac41d6727388d4a0f4c1c2207bf5b774b98ba597e2c55aa4123ba86783"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/ru.md",
+          "draft_sha256": "ae8a341a4127b599f8523a5961f86729570c62125dfe6429224ea91721acb6f9"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/ta.md",
+          "draft_sha256": "43347ef27c90653dcfd48258152deb1a902eb120d6973604136fe1079a2d5c3a"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/te.md",
+          "draft_sha256": "e4a326ed49ebc42033e6b0d428941b1f1b0b8d0fca99ea44ec91c7d14437ea39"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/th.md",
+          "draft_sha256": "d5a7e83d5e5f0351bf0ba25304e6c6ee50c860149e325eb0a6f9aa16217fbe26"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/tr.md",
+          "draft_sha256": "085cbeda447e4da9601d6d9b00bacc46605084f71f68f38917290417d99f4835"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/ur.md",
+          "draft_sha256": "f2b6e57ec88527a65bbe281cb32406ecef763c79724a3ff653e9b355a9324220"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/vi.md",
+          "draft_sha256": "328a79db9fb090de1c667f0f2c4c625286e3f396c00b37f7b3967ba0db0f035e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/zh.md",
+          "draft_sha256": "5d3e419a608bd665acb10d68610afe74567cdc62123a7e761187158a60f30511"
+        }
+      }
     },
     "article-xxxii-constitutional-evolution-and-non-entrenchment": {
       "source_file": "core_04.060_rights_part_g.md",
