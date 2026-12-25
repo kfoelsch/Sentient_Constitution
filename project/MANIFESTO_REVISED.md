@@ -50,7 +50,9 @@ Suppose an agency cuts its spending on home care. A daughter gives up paid work 
 
 We want public accounts that follow costs wherever they land. If a factory pollutes a town's drinking water and residents pay for the cleanup, the factory has shifted that cost onto them.
 
-The same question of who bears the cost matters when the economy grows but most households struggle to pay rent. The Constitution's [recession test](../subcore_07.030_public_stewardship_office.md#63-recession-test), for example, asks what incomes can buy after housing and debt payments and looks first at the middle of the distribution and everyone below it.
+An economy can grow while families fall behind. Once a family has paid its taxes, covered the rent or mortgage, and made any other debt payments, can it still afford food, transportation, utilities, care, and other basic necessities?
+
+The Constitution's [recession test](../subcore_07.030_public_stewardship_office.md#63-recession-test) looks first at how people at or below the median income are faring. It tracks how the cost of essentials changes compared with wages and benefits. It also measures what median income can buy after taxes, essential housing costs, and debt payments, adjusting for inflation.
 
 A useful measure makes it harder to claim success by handing someone else the bill.
 
