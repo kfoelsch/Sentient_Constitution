@@ -14,7 +14,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Fontes anteriores: [§3](#3-the-three-questions) (*estrutura das três perguntas*); [Subnúcleos 3-A a 3-C](subcore_03.010_definition_structure.md) (*registro, verificação e rastreabilidade de definições a resultados*).
-- Componentes da Tríade: **participação**; **supervisão** (contestabilidade e vias de recurso). Fins principais: **Florescimento** e **Continuidade** (registros rastreáveis que preservam constatações separadas para medição posterior).
+- Componentes da Tétrade: **participação**; **supervisão** (contestabilidade e vias de recurso). Fins principais: **Florescimento** e **Continuidade** (registros rastreáveis que preservam constatações separadas para medição posterior).
 - Desenvolvimentos posteriores:
   - [§4.2](#42-silence-is-the-default) a [§4.7](#47-forum-boundary) (*the Questão 1 rules*);
   - [§5](#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred) a [§8](#8-handling-a-standing-record) (*tipos de eventos, requisitos, custódia e manuseio*);

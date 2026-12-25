@@ -24,7 +24,7 @@ As garantias do Subnúcleo 10-F dependem da ordem dos passos e do que mostra o r
 **Fundamentação:**
 
 - Preâmbulo:
-  - [Tríade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
+  - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
     - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada resultado nomeia os Registros e regras em que se baseia;
     - [Supervisão](definitions/apex_oversight_leg.md#oversight): revisores podem inspecionar cada passo, inclusive os manuais durante interrupção;
     - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): passos estabelecidos são automáticos e interrupção não para prazos;

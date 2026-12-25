@@ -305,7 +305,7 @@
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/pt.md",
-          "draft_sha256": "05d777d917798e8de62027fecd1efa67eb655cb5e0e32b5532cc3fe4d07fda8b"
+          "draft_sha256": "e949fc7655d84f3304e57af1e37dad1a903f2c264f0a624f4b6bc02ea88375d2"
         },
         "ru": {
           "status": "drafted_unreviewed",

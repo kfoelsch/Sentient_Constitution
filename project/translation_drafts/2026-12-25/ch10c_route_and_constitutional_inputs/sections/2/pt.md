@@ -24,7 +24,7 @@ Registros de Status circulam entre adotantes e deles se extraem efeitos no statu
 **Fundamentação:**
 
 - Preâmbulo:
-- [Tríade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
+- [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
   - [Responsabilização](definitions/apex_accountability_leg.md#accountability): toda medição nomeia a via e as fontes em que se apoia;
   - [Supervisão](definitions/apex_oversight_leg.md#oversight): revisores podem verificar uma medição com as mesmas tabelas em toda parte;
 - [Duas Metas Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambas as metas a que este arquivo serve:

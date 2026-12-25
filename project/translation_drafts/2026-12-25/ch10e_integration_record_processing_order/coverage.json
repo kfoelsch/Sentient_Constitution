@@ -296,7 +296,7 @@
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/pt.md",
-          "draft_sha256": "cae1957243ce502499e8cf65f1061770487b4e5b0a804860bf887d9ca1705f78"
+          "draft_sha256": "7fd7c3802f6791553638d8d83e0a2799e288529f3ba322d9b210fc66624aa37d"
         },
         "ru": {
           "status": "drafted_unreviewed",

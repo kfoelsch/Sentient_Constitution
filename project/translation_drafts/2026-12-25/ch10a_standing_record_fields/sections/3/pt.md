@@ -11,7 +11,7 @@
 
 Cada linha nomeia uma via comum de perda, perigo ou falha de dever verificados e sua relevância constitucional. Mais de uma linha pode aplicar-se ao mesmo Registro de Status.
 
-| Tipo de perda ou perigo verificado | O que ocorreu | Elementos da Tríade | Metas principais |
+| Tipo de perda ou perigo verificado | O que ocorreu | Elementos da Tétrade | Metas principais |
 | --- | --- | --- | --- |
 | Privação de sobrevivência ou manutenção corporal | Ocorreu morte evitável, recusa de cuidados, condições inseguras ou privação material de sobrevivência | **Responsabilização**, **Participação** | **Florescimento** |
 | Encargo grave evitável | Encargos esmagadores, impostos ou sistematicamente transferidos prejudicaram materialmente o bem-estar ou a autonomia | **Responsabilização**, **Participação** | **Florescimento** |

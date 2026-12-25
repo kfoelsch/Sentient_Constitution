@@ -24,7 +24,7 @@ Registros de Status circulam entre adotantes, fóruns e sistemas, e seus efeitos
 **Fundamentação:**
 
 - Preâmbulo:
-  - [Tríade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
+  - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
     - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada Registro de Status nomeia quem o verificou e quem o guarda, e ninguém guarda o próprio;
     - [Supervisão](definitions/apex_oversight_leg.md#oversight): cada Registro lista os materiais que permitem revisão e como contestá-lo;
     - [Participação](definitions/apex_participation_leg.md#participation): trabalho não remunerado e informal pode ser reconhecido sem grupo, Carta de Sistema ou Institucional ou instituição formal;

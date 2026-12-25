@@ -25,7 +25,7 @@ Uma sociedade que reconhece ajuda e responde ao dano precisa estabelecer justame
 **Fundamento:**
 
 - Preâmbulo:
-  - [Tríade Constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes deste arquivo:
+  - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes deste arquivo:
     - [Responsabilização](definitions/apex_accountability_leg.md#accountability): o status se baseia em fatos estabelecidos para atribuir mérito e culpa a quem cabe;
     - [Supervisão](definitions/apex_oversight_leg.md#oversight): os fatos são verificados e escritos antes de alguém se apoiar neles;
   - [Duas Metas Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins a que este arquivo serve:

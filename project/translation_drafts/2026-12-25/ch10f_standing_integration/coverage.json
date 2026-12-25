@@ -193,7 +193,7 @@
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/pt.md",
-          "draft_sha256": "dedda29722ac62543e81aae32259af1c106bc12065404f3875fb88ee4770ef6a"
+          "draft_sha256": "901a9a329e8585e544f5879732188e91cd13a67357308c5cf5d63359e1920983"
         },
         "ru": {
           "status": "drafted_unreviewed",
@@ -296,7 +296,7 @@
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/pt.md",
-          "draft_sha256": "b03c4a5401573fe8fe17aa58e6795c4a382c94365deb570c878421798a4bc08d"
+          "draft_sha256": "698dda8f2bc51c1c95b6d656e8fce3c7d4319934bacfbed28c347675f858c9a6"
         },
         "ru": {
           "status": "drafted_unreviewed",

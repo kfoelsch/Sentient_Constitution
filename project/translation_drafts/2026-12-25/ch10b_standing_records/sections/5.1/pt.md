@@ -14,5 +14,5 @@
 - Danos externalizados, dependências coercitivas, redução do Piso de Direitos ou encargos ocultos podem desqualificar ou limitar a contribuição alegada.
 - Contribuição alegada não compensa constatação separada de violação.
 
-A tabela de vias comuns de ajuda verificada, com componentes e fins da Tríade pertinentes, está em [Subnúcleo 10-A §3.1 Tipos de eventos de contribuição](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types). Mais de uma via pode aplicar-se ao mesmo Registro.
+A tabela de vias comuns de ajuda verificada, com componentes e fins da Tétrade pertinentes, está em [Subnúcleo 10-A §3.1 Tipos de eventos de contribuição](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types). Mais de uma via pode aplicar-se ao mesmo Registro.
 
